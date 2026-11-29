@@ -1,14 +1,80 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sat, 28 Nov 2026 13:47:00 GMT
+pubDate: Sun, 29 Nov 2026 13:00:44 GMT
 aggregateOf: "food.md"
-dateModified: Sat, 28 Nov 2026 14:46:03 GMT
-itemCount: 287
+dateModified: Sun, 29 Nov 2026 14:47:26 GMT
+itemCount: 293
 generator: antenna/0.2.1
 ---
 
 # Healthy Eats
+
+## [It’s Beginning To Look A Lot Like A Curated List Of Coffees From The Sprudge Roaster’s Village](https://sprudge.com/its-beginning-to-look-a-lot-like-a-curated-list-of-coffees-from-the-sprudge-roasters-village-1697137.html)
+
+via The Sprudge · 2026-11-29, updated 2026-11-27
+
+**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
+
+## [80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves](https://www.bonappetit.com/story/black-friday-kitchen-deals-11-29-2026)
+
+via Bon Appetet · 2026-11-29
+
+$500 off luxury pizza ovens, 20% off Vitamix blenders, 40% off Made In cookware, and more.
+
+## [23 Easy Weeknight Dinners for December](https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes)
+
+via Bon Appetet · 2026-11-29
+
+Broiled teriyaki salmon, kale Reubens, cheeseburger fried rice, and more dinners to ease you into winter.
+
+## [Tiramisu Crinkle Cookies](https://www.bonappetit.com/recipe/tiramisu-crinkle-cookies)
+
+via Bon Appetet · 2026-11-29
+
+Grown-up and not-too-sweet, with mascarpone, espresso, and cocoa.
+
+## [Hibiscus Lime Tiles](https://www.bonappetit.com/recipe/hibiscus-lime-tiles)
+
+via Bon Appetet · 2026-11-29
+
+They’re hot pink and ripping with flavor.
+
+## [Peppermint-Bark Rice Krispies Treats](https://www.bonappetit.com/recipe/peppermint-bark-rice-krispies-treats)
+
+via Bon Appetet · 2026-11-29
+
+It’s the ultimate no-bake, last-minute holiday treat.
+
+## [6 New Holiday Cookie Recipes for 2026](https://www.bonappetit.com/story/holiday-cookies-2026)
+
+via Bon Appetet · 2026-11-29
+
+Peppermint-bark Rice Krispies treats, hibiscus-lime shortbread, gingerbread swirls, and three more brand-new recipes from Jesse Szewczyk.
+
+## [Honey-Roasted Peanut “Pignoli” Cookies](https://www.bonappetit.com/recipe/honey-roasted-peanut-pignoli-cookies)
+
+via Bon Appetet · 2026-11-29
+
+The sweet and salty nuts give these cookies a delightfully crunchy texture.
+
+## [New York Cheesecake Thumbprint Cookies](https://www.bonappetit.com/recipe/new-york-cheesecake-thumbprints)
+
+via Bon Appetet · 2026-11-29
+
+Like miniature cheesecakes, complete with jammy topping.
+
+## [Gingerbread Swirl Cookies](https://www.bonappetit.com/recipe/gingerbread-swirls)
+
+via Bon Appetet · 2026-11-29
+
+In the words of Chris Morocco, “It’s gingerbread you actually want to eat.”
+
+## [Le Creuset Black Friday Deals On Its Iconic Dutch Oven & More](https://www.bonappetit.com/story/black-friday-le-creuset-deals-11-28-2026)
+
+via Bon Appetet · 2026-11-28, updated 2026-11-29
+
+Snag a piece of the brand's coveted enameled cast iron cookware for up to 41% off right now.
 
 ## [80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves](https://www.bonappetit.com/story/black-friday-kitchen-deals-11-28-2026)
 
@@ -24,13 +90,13 @@ via The Sprudge · 2026-11-28, updated 2026-11-27
 
 ## [Chocolate Mousse With Salty Orange Whip](https://www.bonappetit.com/recipe/chocolate-mousse-with-salty-orange-whip)
 
-via Bon Appetet · 2026-11-28
+via Bon Appetet · 2026-11-28, updated 2026-11-29
 
 Chocolate mousse is always a good idea—a classic for a reason. The bitterness of chocolate is paired with a lightly sweet and salty cream, but it tastes just as good on its own.
 
 ## [Sacha Beef](https://www.bonappetit.com/recipe/sacha-beef)
 
-via Bon Appetet · 2026-11-28
+via Bon Appetet · 2026-11-28, updated 2026-11-29
 
 For anyone who grew up in Taiwan, sacha is a very nostalgic flavor. It's extremely savory and just barely sweet, and is a go-to flavor for stir-fries at Taiwanese beer houses.
 
@@ -48,19 +114,19 @@ A mistletoe martini is holiday sparkle you can sip. It tastes like a frosty-cold
 
 ## [Black Friday Cookware Deals on Our Buy It For Life Pieces (2026)](https://www.bonappetit.com/story/black-friday-cookware-11-27-2026)
 
-via Bon Appetet · 2026-11-28
+via Bon Appetet · 2026-11-28, updated 2026-11-29
 
 Deep discounts on Staub, Hestan, All-Clad, Made In and more.
 
 ## [16 Best Black Friday Air Fryer Deals for Crisping on the Cheap (2026)](https://www.bonappetit.com/story/black-friday-air-fryer-deals-11-27-2026)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 Some of our favorite air fryers and air fryer ovens are up to 40% off right now.
 
 ## [The Best Black Friday Coffee Deals, Up to 50% Off (2026)](https://www.bonappetit.com/story/black-friday-coffee-deals-11-27-2026)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 Discounts on brewers, espresso machines, grinders, and all the other caffeinated accoutrement.
 
@@ -86,13 +152,13 @@ Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee 
 
 ## [Breville Oracle Jet Review: This Beginner-Friendly Espresso Machine Is $200 Off Right Now](https://www.bonappetit.com/story/breville-oracle-jet-review)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 If you dream of pulling pro-level espresso shots and perfecting your latte art, listen up.
 
 ## [The Coffee Mug I Rave About to Strangers Is on Sale for Black Friday](https://www.bonappetit.com/story/fellow-move-mug-hightly-recommend)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 My cup of joe has never stayed—and looked—hotter.
 
@@ -114,7 +180,7 @@ The post [These 3-Ingredient Salt Dough Ornaments Are a Christmas Tradition Wort
 
 ## [Fresh Cup’s 2026 Coffee Gift Guide](https://freshcup.com/fresh-cups-2026-coffee-gift-guide/)
 
-via The Fresh Cup · 2026-11-27
+via The Fresh Cup · 2026-11-27, updated 2026-11-28
 
 The Fresh Cup team and contributors share their favorite coffee gifts this year including a buy-it-for-life bottle, a rising star home coffee grinder, and an instant chai.
 
@@ -122,13 +188,13 @@ The post [Fresh Cup’s 2026 Coffee Gift Guide](https://freshcup.com/fresh-cups-
 
 ## [Pickled Celery Gibson](https://www.bonappetit.com/recipe/pickled-celery-gibson)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 A Gibson usually substitutes a cocktail onion for the olive. This version features easy homemade pickled celery and has the same clean, briny qualities as the classic.
 
 ## [Herby Cottage Cheese Scones](https://www.bonappetit.com/recipe/herby-cottage-cheese-scones)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 These garden-­inspired scones are a hit year round, but extra special in the spring and early summer when fragrant herbs grow rampant
 
@@ -146,19 +212,19 @@ The post [Black Friday eCookbook Sale](https://www.closetcooking.com/black-frida
 
 ## [The Best Black Friday Meal Kit Deals Offer Deep Discounts](https://www.bonappetit.com/story/black-friday-meal-kit-deals-11-27-2026)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 Per serving prices are as low as $4—that's less than a fast-food burger.
 
 ## [The Most-Saved Recipes on Bon Appétit in November](https://www.bonappetit.com/gallery/most-saved-recipes-november-2026)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 Lots of winner-winner chicken dinners, and a few pies for good measure.
 
 ## [The Best Vitamix Black Friday Deals (2026)](https://www.bonappetit.com/story/black-friday-vitamix-deals-11-27-2026)
 
-via Bon Appetet · 2026-11-27, updated 2026-11-28
+via Bon Appetet · 2026-11-27, updated 2026-11-29
 
 Get up to $220 off a whole range of equipment from the maker of the best blenders in the world.
 
@@ -170,7 +236,7 @@ $500 off luxury pizza ovens, 20% off Vitamix blenders, 40% off Made In cookware,
 
 ## [What’s in a Name? How Coffee Businesses Shape Their Identity](https://freshcup.com/whats-in-a-name-how-coffee-businesses-shape-their-identity/)
 
-via The Fresh Cup · 2026-11-26, updated 2026-11-27
+via The Fresh Cup · 2026-11-26, updated 2026-11-28
 
 A pet parrot, a beloved town, a fresh start: four coffee business owners share how heritage and craft philosophy shaped the names that extend beyond borders.
 
@@ -178,13 +244,13 @@ The post [What’s in a Name? How Coffee Businesses Shape Their Identity](https:
 
 ## [Striped Malted Pound Cake](https://www.bonappetit.com/recipe/striped-malted-pound-cake)
 
-via Bon Appetet · 2026-11-26, updated 2026-11-28
+via Bon Appetet · 2026-11-26, updated 2026-11-29
 
 Layering the malted vanilla and chocolate batters so they create a striped pattern isn’t just an aesthetic choice. Doing so really does keep the flavors distinct.
 
 ## [Citrus Madeleines](https://www.bonappetit.com/recipe/citrus-madeleines)
 
-via Bon Appetet · 2026-11-26, updated 2026-11-28
+via Bon Appetet · 2026-11-26, updated 2026-11-29
 
 Madeleines are small sponge cakes baked in molds shaped like seashells with the signature bump, la bosse, proudly protruding from the top.
 
@@ -202,7 +268,7 @@ The post [Thanksgiving Leftover Recipes](https://www.closetcooking.com/thanksgvi
 
 ## [The Ideal Thanksgiving Place Setting for Every Member of the Family](https://www.bonappetit.com/story/thanksgiving-family-place-settings)
 
-via Bon Appetet · 2026-11-25, updated 2026-11-28
+via Bon Appetet · 2026-11-25, updated 2026-11-29
 
 Think: Judy Chicago’s The Dinner Party meets the 1995 film Home for the Holidays.
 
@@ -248,7 +314,7 @@ The post [Why Pizza Has Become an Unofficial Thanksgiving Tradition](https://www
 
 ## [The Best Single-Serve Coffee Maker for All the Pod People Out There (2026)](https://www.bonappetit.com/story/best-single-serve-coffee-maker)
 
-via Bon Appetet · 2026-11-25, updated 2026-11-28
+via Bon Appetet · 2026-11-25, updated 2026-11-29
 
 You can get an easy cup that really tastes good, but you can also get…something else.
 
@@ -268,7 +334,7 @@ Per serving prices are as low as $4—that's less than a fast-food burger.
 
 ## [Peppermint Mocha Pistachio Milk, Olive Wood Steak Knives, and More Things BA Editors Loved in November](https://www.bonappetit.com/story/november-editors-picks-2026)
 
-via Bon Appetet · 2026-11-25, updated 2026-11-28
+via Bon Appetet · 2026-11-25, updated 2026-11-29
 
 Like a sleek new wine fridge, a countertop water filter, and masala simmer sauce.
 
@@ -356,7 +422,7 @@ via The Sprudge · 2026-11-25, updated 2026-11-27
 
 ## [From Cart to Counter: Using the Cart to Test Your Concept](https://freshcup.com/from-cart-to-counter-using-the-cart-to-test-your-concept/)
 
-via The Fresh Cup · 2026-11-25, updated 2026-11-27
+via The Fresh Cup · 2026-11-25, updated 2026-11-28
 
 “Go big or go home” sounds bold, but it’s a risky way to open a shop. A cart can show you if your concept works before you bet on a permanent space.
 
@@ -364,13 +430,13 @@ The post [From Cart to Counter: Using the Cart to Test Your Concept](https://fre
 
 ## [Kimchi Bolognese](https://www.bonappetit.com/recipe/kimchi-bolognese)
 
-via Bon Appetet · 2026-11-25, updated 2026-11-28
+via Bon Appetet · 2026-11-25, updated 2026-11-29
 
 Using kimchi and fish sauce results in the Bolognese you know and love, but with a deep, tangy twist.
 
 ## [Egg Noodles Al Limone, Limone, Limone, Limone](https://www.bonappetit.com/recipe/egg-noodles-al-limone-limone-limone-limone)
 
-via Bon Appetet · 2026-11-25, updated 2026-11-28
+via Bon Appetet · 2026-11-25, updated 2026-11-29
 
 One pot, four hits of lemon: Juice (limone #1) and zest (limone #2) in the cooking water, then more juice (limone #3) and zest (limone #4) to ﬁnish.
 
@@ -408,7 +474,7 @@ The post [We’ve Been Using Our Gravy Boats Wrong for Decades—Here’s How Yo
 
 ## [Hanukkah Salad](https://www.bonappetit.com/recipe/hanukkah-salad)
 
-via Bon Appetet · 2026-11-24, updated 2026-11-28
+via Bon Appetet · 2026-11-24, updated 2026-11-29
 
 Bright, crunchy, and decked out with latke croutons.
 
@@ -462,7 +528,7 @@ How to grow Prairie Fire peppers: when to plant where you live, starting seeds, 
 
 ## [Free Drinks and a Boycott Truck: Starbucks Workers Try a New Playbook](https://freshcup.com/free-drinks-and-a-boycott-truck-starbucks-workers-try-a-new-playbook/)
 
-via The Fresh Cup · 2026-11-24, updated 2026-11-27
+via The Fresh Cup · 2026-11-24, updated 2026-11-28
 
 Instead of strikes alone, Starbucks Workers United is asking customers to boycott, touring a coffee truck, and rallying at more than 40 campuses.
 
@@ -634,7 +700,7 @@ Welcome to Design Details, an ongoing editorial feature in Daily Coffee News fo
 
 ## [Coffee News Club: November 23rd](https://freshcup.com/coffee-news-club-november-23rd/)
 
-via The Fresh Cup · 2026-11-23, updated 2026-11-27
+via The Fresh Cup · 2026-11-23, updated 2026-11-28
 
 This year’s hottest coffee brewer is plastic-free. Plus, Fair Trade USA raises minimum prices, and the Starbucks Workers United boycott truck is on tour.
 
@@ -796,7 +862,7 @@ Rocket Introduces Modular Retail Concept With Chronic Coffee in Geneva Italian e
 
 ## [New Product: Bellwether’s Updated Shop Roaster Gets Rebuilt On The Inside and Out](https://freshcup.com/new-product-bellwethers-updated-shop-roaster-gets-rebuilt-on-the-inside-and-out/)
 
-via The Fresh Cup · 2026-11-20, updated 2026-11-27
+via The Fresh Cup · 2026-11-20, updated 2026-11-28
 
 Roasting coffee usually means vents, permits, and construction. Bellwether’s updated Shop Roaster model only needs a standard outlet.
 
@@ -914,7 +980,7 @@ Author and illustrator Wendra Lynne has released her second picture book, “The
 
 ## [Arabica Market Falls to Its Lowest Since June](https://freshcup.com/arabica-market-falls-to-its-lowest-since-june/)
 
-via The Fresh Cup · 2026-11-19, updated 2026-11-27
+via The Fresh Cup · 2026-11-19, updated 2026-11-28
 
 An election in Brazil, a weakened real against the dollar, and a strong harvest have pushed prices downward.
 
@@ -1052,7 +1118,7 @@ Fair Trade USA is raising its minimum price for washed arabica coffee from $1.40
 
 ## [The Smile Test Will Tell You if Your Hospitality Training Works](https://freshcup.com/the-smile-test-will-tell-you-if-your-hospitality-training-works/)
 
-via The Fresh Cup · 2026-11-18, updated 2026-11-27
+via The Fresh Cup · 2026-11-18, updated 2026-11-28
 
 You can’t easily measure hospitality, but you can watch for it. The smile test shows you how quickly your guests warm up, and whether your training is working.
 
@@ -1190,7 +1256,7 @@ The best US cities for spicy food, sorted by the things we could check: a local 
 
 ## [New Product: The Hojicha Tea Latte Blend From Two Leaves and a Bud is Like Matcha, But Roasted](https://freshcup.com/new-product-the-hojicha-tea-latte-blend-from-two-leaves-and-a-bud-is-like-matcha-but-roasted/)
 
-via The Fresh Cup · 2026-11-17, updated 2026-11-27
+via The Fresh Cup · 2026-11-17, updated 2026-11-28
 
 Hojicha is gaining ground on U.S. menus. Two Leaves and a Bud’s new Hojicha Tea Latte Blend removes the guesswork of adding it to the menu, hot or iced.
 
@@ -1318,7 +1384,7 @@ via The Sprudge · 2026-11-16, updated 2026-11-19
 
 ## [Coffee News Club: November 16th](https://freshcup.com/coffee-news-club-november-16th/)
 
-via The Fresh Cup · 2026-11-16, updated 2026-11-27
+via The Fresh Cup · 2026-11-16, updated 2026-11-28
 
 Scientists create a filter to remove caffeine during brewing. Plus, arabica prices are falling, and Blueprint Coffee is returning tariff refunds to customers.
 
@@ -2009,36 +2075,4 @@ Start Thanksgiving off on the right foot with one of these tasty breakfast/brunc
 [Read On →](https://www.closetcooking.com/thanksgiving-breakfast-recipes/)
 
 The post [Thanksgiving Breakfast Recipes](https://www.closetcooking.com/thanksgiving-breakfast-recipes/) appeared first on [Closet Cooking](https://www.closetcooking.com).
-
-## [The Red Savina Habanero Planting Guide](https://pepperscale.com/red-savina-habanero-planting/)
-
-via Pepper Scale · 2026-11-07, updated 2026-11-25
-
-When to start Red Savina habanero seeds, when to plant them out, how to water, feed and pick them, and how to grow one in a pot, with a zip code planner.
-
-## [A Costa Rican Beach Resort with a World-Class Coffee Program](https://www.bonappetit.com/story/a-costa-rican-beach-resort-with-a-world-class-coffee-program)
-
-via Bon Appetet · 2026-11-07, updated 2026-11-13
-
-The roastery at Nekajui on the Papagayo Peninsula shows off the country’s rich coffee culture.
-
-## [20 Food Advent Calendars to Buy Before They Sell Out (2026)](https://www.bonappetit.com/story/best-food-advent-calendars-2026)
-
-via Bon Appetet · 2026-11-07, updated 2026-11-13
-
-From cookies and chocolates to wine and cheese, these are the best food advent calendars to buy in 2026.
-
-## [31 Thanksgiving Pies Worth a Second Slice at Breakfast](https://www.bonappetit.com/gallery/thanksgiving-pies)
-
-via Bon Appetet · 2026-11-07, updated 2026-11-13
-
-Bourbon-caramel apple, marshmallow-butterscotch, cranberry meringue, and more reasons to save room for dessert.
-
-## [Chocolate-Covered Caramel Apple Slices Are the Easiest Treats for Fall Get-Togethers](https://www.tasteofhome.com/article/chocolate-caramel-apple-slices/)
-
-via Taste of Home · 2026-11-07, updated 2026-11-16
-
-These chocolate-covered caramel apple slices turn the fruit into a glorified candy bar. Bring them to Friendsgiving or keep them in the fridge for a quick weekday snack.
-
-The post [Chocolate-Covered Caramel Apple Slices Are the Easiest Treats for Fall Get-Togethers](https://www.tasteofhome.com/article/chocolate-caramel-apple-slices/) appeared first on [Taste of Home](https://www.tasteofhome.com).
 

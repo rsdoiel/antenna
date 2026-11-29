@@ -1,14 +1,54 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sat, 28 Nov 2026 13:00:00 GMT
+pubDate: Sun, 29 Nov 2026 14:03:32 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 28 Nov 2026 14:30:27 GMT
-itemCount: 285
+dateModified: Sun, 29 Nov 2026 14:30:56 GMT
+itemCount: 286
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [Beach Boys co-founder Mike Love dies](https://laist.com/news/arts-and-entertainment/beach-boys-co-founder-mike-love-dies)
+
+via The LAist · 2026-11-29
+
+Love sang lead vocals on songs like "Surfin' U.S.A." and "California Girls" for the Beach Boys. He was 85.
+
+## [Trump effectively ended asylum. Advocates look to the Supreme Court to restore it](https://laist.com/news/trump-effectively-ended-asylum-advocates-look-to-the-supreme-court-to-restore-it)
+
+via The LAist · 2026-11-29
+
+Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider their legality.
+
+## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
+
+via San Fernando Sun · 2026-11-29
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JaKhai-Johnson-4th-quarter.png?fit=1024%2C439&ssl=1)
+
+By Matthew Robinson LAKE BALBOA-Football can be so cruel sometimes. There were three plays in Friday’s Division II Championship game between the San Fernando Tigers (SF) and the Marquez Gladiators \[…\]
+
+The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks](https://laist.com/news/climate-environment/earthquake-off-manhattan-beach)
+
+via The LAist · 2026-11-28
+
+The first quake was centered off the coast of Manhattan Beach, in L.A.'s South Bay, and as felt across the region. An aftershock of 4.6 followed about two hours later.
+
+## [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://laist.com/news/climate-environment/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it)
+
+via The LAist · 2026-11-28
+
+King tides and coastal flooding have snarl major arteries and flood coastal areas. It’s a test of the state’s preparations for El Niño. Will it be enough?
+
+## [Vinyl culture is thriving in Long Beach. These record shop owners explain why](https://laist.com/news/los-angeles-activities/vinyl-culture-is-thriving-in-long-beach-these-record-shop-owners-explain-why)
+
+via The LAist · 2026-11-28
+
+Vinyl rules in Long Beach, and shops like Fingerprints Music and Dizzy on Vinyl, and others, know why.
 
 ## [Tang’s Donut in Silver Lake closed 13 years ago. Its sign just found a new home](https://laist.com/news/los-angeles-activities/tangs-donuts-silver-lake-sign-new-home)
 
@@ -18,7 +58,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28
+via Vandenberg Base News · 2026-11-28, updated 2026-11-29
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -38,21 +78,27 @@ Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and 
 
 The post [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026) appeared first on [L.A. TACO](https://lataco.com).
 
+## [LA’s city attorney used tax dollars to pay her court penalty. A complaint claims that’s illegal](https://laist.com/news/politics/city-attorney-court-penalty-la-sanctions)
+
+via The LAist · 2026-11-27, updated 2026-11-28
+
+Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested the records. A judge ordered the sanctions against her and her chief deputy, not the city.
+
+## [Bruins and Trojans face off in the ‘Battle for LA’ — the whole city will be watching](https://laist.com/news/los-angeles-activities/bruins-and-trojans-face-off-in-the-battle-for-la-the-whole-city-will-be-watching)
+
+via The LAist · 2026-11-27, updated 2026-11-28
+
+The crosstown college football rivalry between the USC Trojans and the UCLA Bruins takes place is on Saturday. How I picked my side — and then switched.
+
 ## [LA’s city attorney used tax dollars to pay her court penalty. A complaint claims that’s illegal](https://laist.com/news/city-attorney-court-penalty-la-sanctions)
 
 via The LAist · 2026-11-27
 
 Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested the records. A judge ordered the sanctions against her and her chief deputy, not the city.
 
-## [Bruins and Trojans face off in the ‘Battle for LA’ — the whole city will be watching](https://laist.com/news/los-angeles-activities/bruins-and-trojans-face-off-in-the-battle-for-la-the-whole-city-will-be-watching)
-
-via The LAist · 2026-11-27
-
-The crosstown college football rivalry between the USC Trojans and the UCLA Bruins takes place is on Saturday. How I picked my side — and then switched.
-
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-11-28
+via Vandenberg Base News · 2026-11-27, updated 2026-11-29
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -158,7 +204,7 @@ Critics Claudia Puig and Manuel Betancourt review The Further Mis-Adventures of 
 
 ## [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-003-1.jpeg?fit=1024%2C666&ssl=1)
 
@@ -168,7 +214,7 @@ The post [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus
 
 ## [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-2E2A0290-scaled-e1795625605300.jpg?fit=1024%2C577&ssl=1)
 
@@ -178,7 +224,7 @@ The post [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanf
 
 ## [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-1-e1795625440740.jpg?fit=1024%2C825&ssl=1)
 
@@ -188,7 +234,7 @@ The post [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción 
 
 ## [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ARIES (21 de mar – 19 de abr) Este es un buen fin de semana para relajarte y desconectarte, Aries. Si te dan ganas de recibir gente, abre tu casa \[…\]
 
@@ -196,7 +242,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/) appe
 
 ## [EVENTOS Locales – Semana de 26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 Lunes – Jueves de noviembre Ayuda con las Tareas en Student Zone Biblioteca de Pacoima 13605 Van Nuys Blvd. Pacoima 3 p.m. – 6 p.m. Student Zone es un recurso \[…\]
 
@@ -204,7 +250,7 @@ The post [EVENTOS Locales – Semana de  26 de noviembre, 2026](https://sanfern
 
 ## [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1-1.jpg?fit=1024%2C683&ssl=1)
 
@@ -214,7 +260,7 @@ The post [Disfruta el Día de Acción de Gracias sin el “coma” de la comida:
 
 ## [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys-1.jpg?fit=1024%2C768&ssl=1)
 
@@ -224,7 +270,7 @@ The post [Dando gracias por los Latin Grammy, los estudiantes, la familia y los 
 
 ## [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_1936-scaled-e1795624987673.png?fit=887%2C1024&ssl=1)
 
@@ -234,7 +280,7 @@ The post [Identifican a conductora de 20 años que murió al estrellarse contra 
 
 ## [Confrontación entre ICE y activistas en hospital de Burbank desata indignación](https://sanfernandosun.com/2026/11/25/confrontacion-entre-ice-y-activistas-en-hospital-de-burbank-desata-indignacion/)
 
-via San Fernando Sun · 2026-11-25
+via San Fernando Sun · 2026-11-25, updated 2026-11-29
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/HansonB_BurbankICE_112326-5-e1795624858942.jpg?fit=1024%2C683&ssl=1)
 
@@ -404,7 +450,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-11-28
+via Vandenberg Base News · 2026-11-24, updated 2026-11-29
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1120,7 +1166,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-11-28
+via Vandenberg Base News · 2026-11-17, updated 2026-11-29
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1186,7 +1232,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-11-28
+via Vandenberg Base News · 2026-11-16, updated 2026-11-29
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1290,7 +1336,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-11-28
+via Vandenberg Base News · 2026-11-14, updated 2026-11-29
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1690,7 +1736,7 @@ The century-old diner brings back its pancakes and coleslaw, plus new dishes lik
 
 ## [Solvang holds 2026 Veterans Day observance with support of Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646630/solvang-holds-2026-veterans-day-observance-with-support-of-vandenberg-space-for/)
 
-via Vandenberg Base News · 2026-11-11, updated 2026-11-28
+via Vandenberg Base News · 2026-11-11, updated 2026-11-29
 
 U.S. Space Force Chief Master Sgt. Shannan Sanchez, Space Launch Delta 30 command senior enlisted leader, delivered the keynote address during a Veterans Day ceremony at the Solvang Veterans Memorial Hall in Solvang, California, Nov. 11, 2026.
 
@@ -1778,7 +1824,7 @@ Those in Little Bangladesh say they are often ignored, but Raman spent time list
 
 ## [Not Just Child’s Play: Space Force Technicians Assist Children’s Museum with Restoration Project](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646428/not-just-childs-play-space-force-technicians-assist-childrens-museum-with-resto/)
 
-via Vandenberg Base News · 2026-11-10, updated 2026-11-28
+via Vandenberg Base News · 2026-11-10, updated 2026-11-29
 
 After painstaking restoration, a museum’s interactive recycling display recently whirred back to life thanks to the technicians of the 30th Operations Support Squadron’s Training Device Design and Engineering Center at Vandenberg Space Force Base.
 
@@ -1969,44 +2015,4 @@ via San Fernando Sun · 2026-11-08, updated 2026-11-11
 LOS ANGELES – There were quite a few offensive drives in last night’s Division III playoff contest when the Monroe Vikings could have taken over the game, but fate had \[…\]
 
 The post [Monroe Ends Season with Frustrating 31-14 Loss to Contreras](https://sanfernandosun.com/2026/11/07/monroe-ends-season-with-frustrating-31-14-loss-to-contreras/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [UFC's Dana White says he will meet with Trump Monday over offer to be White House press secretary](https://laist.com/news/politics/trump-says-hes-asked-ufcs-dana-white-to-be-his-press-secretary-no-one-will-say-if-hes-joking)
-
-via The LAist · 2026-11-07, updated 2026-11-08
-
-President Donald Trump says he's offered the job of White House press secretary to his friend and UFC boss Dana White.
-
-## [ICE detains two US citizens protesting outside White Memorial Hospital, rapid response groups say](https://laist.com/news/politics/ice-detains-two-u-s-citizens-protesting-outside-white-memorial-hospital-rapid-response-groups-say)
-
-via The LAist · 2026-11-07
-
-It appears the incident began after people witnessed someone being detained and taken into the hospital before a crowd of protesters came to rally against ICE agents.
-
-## [Light Up Main Street Returns to Old Town Newhall](https://santaclarita.gov/blog/2026/11/07/light-up-main-street-returns-to-old-town-newhall/)
-
-via City of Santa Clarita · 2026-11-07, updated 2026-11-16
-
-By City Manager Ken Striplin             It is that time of year again! The holiday spirit is upon us, and if you happen to find yourself in Old Town Newhall on Saturday, November 21, from 4:00 p.m. to 8:00 p.m., you will be welcomed to Santa Clarita’s most popular holiday event, Light Up Main Street, \[…\]
-
-The post [Light Up Main Street Returns to Old Town Newhall](https://santaclarita.gov/blog/2026/11/07/light-up-main-street-returns-to-old-town-newhall/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [How LAUSD’s famed coffee cake became this Valley bride’s wedding cake](https://laist.com/news/los-angeles-activities/lausd-coffee-wedding-cake-san-fernando-valley-bride)
-
-via The LAist · 2026-11-07
-
-For her big day, Micki Boden went with an old favorite from her school years — with the help of LAUSD staff.
-
-## [US Justice Department drops bid to force California to set aside disputed ballots](https://laist.com/news/politics/us-justice-department-drops-bid-to-force-california-to-set-aside-disputed-ballots)
-
-via The LAist · 2026-11-07
-
-The U.S. Department of Justice on Friday moved to dismiss its own lawsuit that sought to stop California from counting roughly 20,000 ballots.
-
-## [Family Literacy Festival 2026](https://library.santaclarita.gov/2026/11/06/family-literacy-festival-2026/)
-
-via Santa Clarita Public Library · 2026-11-07
-
-![](https://library.santaclarita.gov/files/2026/11/FLF-Social-Media-Ad.png)
-
-Family Literacy Festival A Midwinter Night’s Dream Step into a world where fairy tales come to life, knights embark on daring adventures and a little imagination can turn an ordinary day into something magical! The Santa Clarita Public Library invites families to the 19th Annual Family Literacy Festival on Saturday, December 5, from 9:00 a.m. \[…\]
 

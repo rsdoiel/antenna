@@ -5,7 +5,7 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>28 Nov 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>29 Nov 26 06:48 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -855,86 +855,6 @@
       </description>
       <source:markdown>Language: English</source:markdown>
       <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>En route by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79928</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>Prince of peril by Otis Adelbert Kline</title>
-      <link>https://www.gutenberg.org/ebooks/79932</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>The radio man returns by Ralph Milne Farley</title>
-      <link>https://www.gutenberg.org/ebooks/79934</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>The big tick by Ross Rocklynne</title>
-      <link>https://www.gutenberg.org/ebooks/79933</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>The Scientific American handbook of travel :</title>
-      <link>https://www.gutenberg.org/ebooks/79935</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>It all begins again by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79931</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>The soul-maker by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79938</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>Mei : by Herman Gorter</title>
-      <link>https://www.gutenberg.org/ebooks/79929</link>
-      <description>
-        <![CDATA[Language: Dutch]]>
-      </description>
-      <source:markdown>Language: Dutch</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>Miss Lavender&#39;s boy : by Amy Le Feuvre</title>
-      <link>https://www.gutenberg.org/ebooks/79937</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
-    </item>    <item>
-      <title>A history of Japanese colour-prints by Woldemar von Seidlitz</title>
-      <link>https://www.gutenberg.org/ebooks/79936</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sat, 07 Nov 2026 10:51:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

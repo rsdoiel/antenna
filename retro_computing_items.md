@@ -1,14 +1,38 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sat, 28 Nov 2026 06:21:00 GMT
+pubDate: Sun, 29 Nov 2026 12:36:21 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sat, 28 Nov 2026 14:45:22 GMT
-itemCount: 49
+dateModified: Sun, 29 Nov 2026 14:46:45 GMT
+itemCount: 51
 generator: antenna/0.2.1
 ---
 
 # Retro
+
+## [Andrew Youll talks porting and AI assistance to WROCC – 2nd December](https://www.riscository.com/2026/andrew-youll-ai-and-ports-wrocc-2nd-december/)
+
+via RiscOS Story · 2026-11-29
+
+The next meeting of the Wakefield RISC OS Computer Club (WROCC) will take place on Wednesday, 2nd December, and the guest speaker will be Andrew Youll, talking to the group about his use of AI and his ports, his original software, and RISC OS on Linux. The meeting will kick off at 7:45pm, and like all WROCC meetings, it will be held online using the Zoom video conferencing system, allowing you to join from the comfort of your own home. The only things you’ll need in order to do so…
+
+## [Meetings and events in December 2026](https://www.riscository.com/2026/meetings-and-events-december-2026/)
+
+via RiscOS Story · 2026-11-29
+
+It’s the final weekend of November, which means it’s time to take a quick look at the user group meetings coming up in December. Wakefield RISC OS Computer Club (WROCC) meeting – 2nd December, 7:45pm WROCC usually meets up online, using Zoom, on the first Wednesday of each month, and Andrew Youll will be taking the virtual podium for the group’s December meeting to talk about his use of AI in both porting software to RISC OS an developing original applications. Wessex ARM User Group (WAUG) meeting – 12th December,…
+
+## [b.log 2026/11/28 - Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.](https://heyrick.eu/blog/entry/20261128)
+
+via Richard Murray's blog · 2026-11-28
+
+Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
+
+## [4VIEW text viewer for DOS](https://sourceforge.net/p/freedos/news/2026/11/4view-text-viewer-for-dos/)
+
+via FreeDOS News · 2026-11-28
+
+4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW).
 
 ## [November 2026 News Summary](http://www.iconbar.com/comments/rss/news2417.html)
 
@@ -18,7 +42,7 @@ Some things we noticed this month. What did you see?
 
 ## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
 
-via Richard Murray's blog · 2026-11-27
+via Richard Murray's blog · 2026-11-27, updated 2026-11-28
 
 Expression evaluation, Cheeseburger, Mars madness.
 
@@ -30,13 +54,13 @@ The Rhythm of Life
 
 ## [Desk updated and rehomed](https://www.riscository.com/2026/desk-updated-rehomed/)
 
-via RiscOS Story · 2026-11-27
+via RiscOS Story · 2026-11-27, updated 2026-11-29
 
 RISC OS developers who use Desk for their projects can now update their bookmarks to find the library in its new home – and along with the move, there have been some updates, bringing Desk up to version 3.3.0. A library is a set of (often pre-compiled) functions, definitions, and other resources that is designed not just for use in a single piece of software, but for repeated use in different projects. This allows a programmer to save a certain amount of unnecessary effort when writing functions that may be…
 
 ## [b.log 2026/11/26 - Dear oh dear...](https://heyrick.eu/blog/entry/20261126)
 
-via Richard Murray's blog · 2026-11-26, updated 2026-11-27
+via Richard Murray's blog · 2026-11-26, updated 2026-11-28
 
 Dear oh dear...
 
@@ -56,7 +80,7 @@ via C64 OS Blog · 2026-11-24
 
 ## [b.log 2026/11/22 - Windy and rainy, Tea v0.04.](https://heyrick.eu/blog/entry/20261122)
 
-via Richard Murray's blog · 2026-11-22, updated 2026-11-27
+via Richard Murray's blog · 2026-11-22, updated 2026-11-28
 
 Windy and rainy, Tea v0.04.
 
@@ -68,13 +92,13 @@ For the last few years, TIB has run an advent calender over the festive season. 
 
 ## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/11/mtcp-netcd/)
 
-via FreeDOS News · 2026-11-21
+via FreeDOS News · 2026-11-21, updated 2026-11-28
 
 NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it possible to install software from CD-ROM on a machine that doesn't have a CD-ROM, by using the network. Mike Brutman writes: "Although I think the code is solid, I'd like to get some more varied testing on it. I've packaged up a test release - the details and download links can be found at [NetCD website](http://www.brutman.com/mTCP/NetCD)." Please have a look and test if you can. Mike will incorporate feedback and figure out the next steps.
 
 ## [b.log 2026/11/21 - Not working, TeaBASIC v0.03, A Time War doesn't make sense.](https://heyrick.eu/blog/entry/20261121)
 
-via Richard Murray's blog · 2026-11-21, updated 2026-11-27
+via Richard Murray's blog · 2026-11-21, updated 2026-11-28
 
 Not working, TeaBASIC v0.03, A Time War doesn't make sense.
 
@@ -86,7 +110,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [b.log 2026/11/20 - A bigger better Arduino.](https://heyrick.eu/blog/entry/20261120)
 
-via Richard Murray's blog · 2026-11-20, updated 2026-11-27
+via Richard Murray's blog · 2026-11-20, updated 2026-11-28
 
 A bigger better Arduino.
 
@@ -104,7 +128,7 @@ I have been using TASM32 for a very long time. A simple DOS based assembler, cal
 
 ## [b.log 2026/11/19 - I am SO done with this shit. \[NSFW\]](https://heyrick.eu/blog/entry/20261119)
 
-via Richard Murray's blog · 2026-11-19, updated 2026-11-27
+via Richard Murray's blog · 2026-11-19, updated 2026-11-28
 
 I am SO done with this shit. \[NSFW\]
 
@@ -116,13 +140,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-11-28
+via Linux Magazine · 2026-11-19, updated 2026-11-29
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-11-28
+via Linux Magazine · 2026-11-18, updated 2026-11-29
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -140,7 +164,7 @@ Rougols's November talk (appropriately enough for 42 people) was a double bill f
 
 ## [b.log 2026/11/16 - TeaBASIC v0.02](https://heyrick.eu/blog/entry/20261116)
 
-via Richard Murray's blog · 2026-11-16, updated 2026-11-27
+via Richard Murray's blog · 2026-11-16, updated 2026-11-28
 
 TeaBASIC v0.02
 
@@ -152,7 +176,7 @@ I acquired a VIDEO PLUS card. A video card for AIM 65 KIM or SYM-1. This is one 
 
 ## [b.log 2026/11/15 - TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!](https://heyrick.eu/blog/entry/20261115)
 
-via Richard Murray's blog · 2026-11-15, updated 2026-11-27
+via Richard Murray's blog · 2026-11-15, updated 2026-11-28
 
 TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!
 
@@ -164,13 +188,13 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [A 64-bit RISC OS is coming – take a deep dive into it with ROUGOL](https://www.riscository.com/2026/64-bit-risc-os-at-rougol/)
 
-via RiscOS Story · 2026-11-14, updated 2026-11-27
+via RiscOS Story · 2026-11-14, updated 2026-11-29
 
 The RISC OS London Show took place only a few weeks ago, and the big news that came from it was that not only had work been started on a 64-bit version of RISC OS, but that it was already at a point where it could be demonstrated. Indeed, it was the key subject of the talk given in the show theatre by Andrew Rawnsley on behalf of RISC OS Developments. Andrew’s demonstration in the theatre could only be fairly limited due to time constraints, as well as the status…
 
 ## [b.log 2026/11/13 - AI can be useful.](https://heyrick.eu/blog/entry/20261113)
 
-via Richard Murray's blog · 2026-11-13, updated 2026-11-27
+via Richard Murray's blog · 2026-11-13, updated 2026-11-28
 
 AI can be useful.
 
@@ -182,13 +206,13 @@ The November 2026 Rougol meeting is on Monday.
 
 ## [b.log 2026/11/12 - Jitters.](https://heyrick.eu/blog/entry/20261112)
 
-via Richard Murray's blog · 2026-11-12, updated 2026-11-27
+via Richard Murray's blog · 2026-11-12, updated 2026-11-28
 
 Jitters.
 
 ## [New KORA Linux Distro to Harness the Power of Local AI](http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI)
 
-via Linux Magazine · 2026-11-12, updated 2026-11-28
+via Linux Magazine · 2026-11-12, updated 2026-11-29
 
 The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.
 
@@ -218,25 +242,25 @@ If you were inspired by the recent London Show (or looking to catch-up on what y
 
 ## [Epic Games Targets Linux for New Launcher](http://www.linux-magazine.com/Online/News/Epic-Games-Targets-Linux-for-New-Launcher)
 
-via Linux Magazine · 2026-11-11, updated 2026-11-28
+via Linux Magazine · 2026-11-11, updated 2026-11-29
 
 The Epic Games new launcher is still in preview, but it looks to land on several Linux distributions.
 
 ## [b.log 2026/11/11 - Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.](https://heyrick.eu/blog/entry/20261111)
 
-via Richard Murray's blog · 2026-11-11, updated 2026-11-27
+via Richard Murray's blog · 2026-11-11, updated 2026-11-28
 
 Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.
 
 ## [Jemm v5.87](https://sourceforge.net/p/freedos/news/2026/11/jemm-v587/)
 
-via FreeDOS News · 2026-11-11, updated 2026-11-21
+via FreeDOS News · 2026-11-11, updated 2026-11-28
 
 Jemm is an "Expanded Memory Manager" (EMM), based on the source of FreeDOS EMM386. Jemm is split into two versions: Jemm386 is the standard version which also needs an external extended memory manager like HIMEM to be loaded, and JemmEx is the extended version that already has an extended memory manager in it. Japheth recently released a new version of Jemm with several fixes, such as + fixed regression in v5.86: exceptions in PL0 were displayed incorrectly + AHCICD: driver now supports long reads in "raw mode" + Int 15h, ah=87h: returns error 02 instead of 80h if limit out of range. See the [Jemm 5.87 release](https://github.com/Baron-von-Riedesel/Jemm/releases/tag/v5.87) page for the full list of changes, and to download the latest version. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/dos/emm386/jemm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/emm386/jemm/5.87/)
 
 ## [JWasm 2.21](https://sourceforge.net/p/freedos/news/2026/11/jwasm-221/)
 
-via FreeDOS News · 2026-11-11, updated 2026-11-21
+via FreeDOS News · 2026-11-11, updated 2026-11-28
 
 JWasm is a MASM-compatible assembler that runs under DOS and other operating systems. Japheth has released a new version of JWasm with a bunch of fixes and changes, including: + macro arguments: curly braces now handled Masm-compatible + operator MOD returned wrong results for negative operands + model TINY, predefined symbol `@code`: changed from `_TEXT` to `DGROUP` \+ fixed GPF in jwasm: assembling MOV instruction with destination of type prototype, but without pointer type definition. Check out the full change log and download the latest version on the [JWasm 2.21 release](https://github.com/Baron-von-Riedesel/JWasm/releases/tag/v2.21) page. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/devel/asm/jwasm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/asm/jwasm/2.21/)
 
@@ -461,7 +485,7 @@ I recently revived an open source Apple II Agent project I began in January: An 
 
 ## [Developers’ fireside chat – 14th November](https://www.riscository.com/2026/developers-fireside-chat-14th-november/)
 
-via RiscOS Story · 2026-11-09, updated 2026-11-27
+via RiscOS Story · 2026-11-09, updated 2026-11-29
 
 The next opportunity for people with an interest in RISC OS software development to gather around the fire for a chat about all things related to the subject is this coming Saturday – 14th November. Starting at around 7:30pm via the Zoom video conferencing system, these meetings are way for for anyone who develops software for RISC OS, and anyone with an interest in the topic, to talk to other like-minded people, enabling them to discuss what they’re up to, the problems and issues they’ve come up against, and how…
 
@@ -473,31 +497,19 @@ How a childhood memory, a forgotten online service, and two years of reverse eng
 
 ## [b.log 2026/11/08 - Dreary, Initial Public Offering.](https://heyrick.eu/blog/entry/20261108)
 
-via Richard Murray's blog · 2026-11-08, updated 2026-11-27
+via Richard Murray's blog · 2026-11-08, updated 2026-11-28
 
 Dreary, Initial Public Offering.
 
 ## [Ghost Hunter now in !Store](https://www.riscository.com/2026/ghost-hunter-now-in-store/)
 
-via RiscOS Story · 2026-11-08, updated 2026-11-27
+via RiscOS Story · 2026-11-08, updated 2026-11-29
 
 Unveiled at the recent London Show, the latest title from AMCOG Games – their 25th – is Ghost Hunter, and it is now available to purchase from !Store – and the version found there is 1.03, so anyone who purchased at the show is encouraged to upgrade, which they can do for free using the code they will have received at time of purchase. In the game, you control a fire spirit, summoned by the wizard Orzabal to clear his castle of the ghosts and ghouls that have manifested there…
 
 ## [RISC OS in video #2](https://www.riscository.com/2026/risc-os-in-video-2/)
 
-via RiscOS Story · 2026-11-08, updated 2026-11-27
+via RiscOS Story · 2026-11-08, updated 2026-11-29
 
 Back in September, RISCOSitory published the first article in a new series – and now it is time to publish the second – it’s time for another round up of new videos that relate to RISC OS (or which may be of interest to its users) that have appeared on YouTube. In that first entry, I noted that it would be an occasional series, and – although this one is appearing only two months later – a likely frequency has been decided upon. You can expect to see each post…
-
-## [RISC OS Open source developments weekly update (7th November 2026)](http://www.iconbar.com/comments/rss/news2421.html)
-
-via Icon Bar, RISC OS News · 2026-11-07
-
-Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
-
-## [b.log 2026/11/07 - Linguine, TeaBASIC, Texas, One last tweak.](https://heyrick.eu/blog/entry/20261107)
-
-via Richard Murray's blog · 2026-11-07, updated 2026-11-27
-
-Linguine, TeaBASIC, Texas, One last tweak.
 

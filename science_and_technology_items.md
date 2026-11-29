@@ -1,14 +1,32 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sat, 28 Nov 2026 09:24:00 GMT
+pubDate: Sun, 29 Nov 2026 10:13:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 28 Nov 2026 14:44:39 GMT
-itemCount: 397
+dateModified: Sun, 29 Nov 2026 14:46:03 GMT
+itemCount: 394
 generator: antenna/0.2.1
 ---
 
 # STEM
+
+## [Bus display knows its name, but not when any services are arriving](https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337)
+
+via The Register (UK I.T. News) · 2026-11-29
+
+The modern world is great: even bus stops can get stuck booting
+
+## [BOFH: I've started, so I'll blame someone else](https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478)
+
+via The Register (UK I.T. News) · 2026-11-29
+
+Our unfriendly neighborhood sysadmin takes the hot seat for two minutes
+
+## [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/)
+
+via NASA breaking news · 2026-11-29
+
+APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark \[…\]
 
 ## [Quantum: 'Five years, that's all we got…'](https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034)
 
@@ -24,7 +42,7 @@ A fun demo has the potential to flip computing inside-out
 
 ## [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/)
 
-via NASA breaking news · 2026-11-28
+via NASA breaking news · 2026-11-28, updated 2026-11-29
 
 APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP \[…\]
 
@@ -36,13 +54,13 @@ Counterpoint forecasts another 6% shipment drop in 2027, with volumes still belo
 
 ## [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/)
 
-via NASA breaking news · 2026-11-27, updated 2026-11-28
+via NASA breaking news · 2026-11-27, updated 2026-11-29
 
 NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion \[…\]
 
 ## [NASA’s NG-25 Mission to Launch Pioneering Space Crops Research](https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/)
 
-via NASA breaking news · 2026-11-27, updated 2026-11-28
+via NASA breaking news · 2026-11-27, updated 2026-11-29
 
 NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking \[…\]
 
@@ -118,13 +136,13 @@ Emulating Android, too, but offers just two handsets and one tablet
 
 ## [APOD: 2026 November 27 – The Moon Watchers](https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/)
 
-via NASA breaking news · 2026-11-27, updated 2026-11-28
+via NASA breaking news · 2026-11-27, updated 2026-11-29
 
 APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers \[…\]
 
 ## [Shivelyuch Socked In](https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/)
 
-via NASA breaking news · 2026-11-27, updated 2026-11-28
+via NASA breaking news · 2026-11-27, updated 2026-11-29
 
 A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.
 
@@ -232,13 +250,13 @@ ICO reprimand follows failings that risked wrongful detention, with a temporary 
 
 ## [APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis](https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/)
 
-via NASA breaking news · 2026-11-26, updated 2026-11-28
+via NASA breaking news · 2026-11-26, updated 2026-11-29
 
 APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in \[…\]
 
 ## [Seeking Refuge on Resolution Island](https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/)
 
-via NASA breaking news · 2026-11-26, updated 2026-11-28
+via NASA breaking news · 2026-11-26, updated 2026-11-29
 
 New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.
 
@@ -268,7 +286,7 @@ And intruders don't always need to exploit bugs to break in
 
 ## [NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement](https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/)
 
-via NASA breaking news · 2026-11-25, updated 2026-11-28
+via NASA breaking news · 2026-11-25, updated 2026-11-29
 
 How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE \[…\]
 
@@ -286,7 +304,7 @@ Chip design software leans heavily into 3D packaging and multi-node assemblies
 
 ## [NASA Eyes Crop Candidates for Future Menus](https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/)
 
-via NASA breaking news · 2026-11-25, updated 2026-11-28
+via NASA breaking news · 2026-11-25, updated 2026-11-29
 
 As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.    Recent testing points to strawberries, \[…\]
 
@@ -990,7 +1008,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-11-28
+via Public AI blog · 2026-11-22, updated 2026-11-29
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -2513,40 +2531,4 @@ On Sunday, NASA announced the opening of its $1 million Moon Base Student Challe
 via NASA breaking news · 2026-11-08, updated 2026-11-09
 
 APOD Science APOD APOD: 2026 November 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Major Fireball Meteor \[…\]
-
-## [NASA Awards Moon Base Transportation, Technology, Science Projects](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/)
-
-via NASA breaking news · 2026-11-07, updated 2026-11-09
-
-NASA announced a suite of awards and mission updates on Saturday to expand the agency’s Moon Base exploration, science, and infrastructure capabilities. The investments will advance commercial robotic deliveries, a nuclear-powered rover named PROMISE, launch and orbital transfer services, and surface infrastructure as the agency works with American industry to establish a sustained presence on \[…\]
-
-## [MorphOS 3.21 released with new office suite](https://www.osnews.com/story/146332/morphos-3-21-released-with-new-office-suite/)
-
-via OS News · 2026-11-07, updated 2026-11-16
-
-About five months after the previous release, the MorphOS team has released MorphOS 3.21. It brings the usual list of big fixes and smaller improvements, but there’s a few big ticket items in here as well. MorphOS 3.21 introduces BasicWorks, an office suite made up of CellBasics and PageBasics. It offers document and spreadsheet authoring and loads and saves Microsoft Office and OpenOffice documents. Also new are NVMEMount, an auto-mounter for booting from and mounting NVMe partitions, and the Marbles and Cyber 3D blankers. Graphics performance has been improved, with a faster Radeon driver on cards with little video memory thanks to GART backed bitmap transfers, quicker TinyGL texture copies, hardware accelerated antialiased text in TTEngine and much faster color SVG glyph rendering in Cairo. The Bcm43xx wireless driver has been substantially reworked, with automatic transmit rate selection, updated firmware and numerous connection fixes. PowerBook and iMac hotkeys are now fully configurable. ↫ MorphOS 3.21 release announcement The BasicWorks office suite has been in the works for a while now, and more information on it can be found in a thread on the MorphZone forums and on the website for the spreadsheet component of the suite, CellBasics. The formula loaders and xlsx loaders are ports of open source projects, but the rest of the application is new code based on ObjectiveC++ and Cairo/Harfbuzz. It uses its own file format, but can import csv and xslsx files, so I’m assuming the same more or else applies to the word processor (but with docx, of course). Alongside MorphOS 3.21 also comes a new release for Wayfarer, the web browser the Amiga-inspired operating system uses. Wayfarer 12.0 moves to WebKitGTK 2.52.5 (which was released in July of 2026, so it’s quite up to date), and now uses the Skia graphics library. R300-R500 Radeons will render websites with Skia-GL for some massive performance improvements, helped further along by a slew of additional performance optimisations. Adblocking has been improved as well, YouTube should work a lot better now, and much more. The full release notes for MorphOS 3.21 give you all the details.
-
-## [The port that does not exist](https://www.osnews.com/story/146330/the-port-that-does-not-exist/)
-
-via OS News · 2026-11-07, updated 2026-11-15
-
-Ask any program to listen on port 0 and it will hand you a socket on port 47193…or 58037…or whatever the kernel felt like that day. Port 0 is not a port you can have. It is the number you pass when you want the operating system to pick one for you. But a TCP header is just bytes. The destination port field is 16 bits wide, and 0x0000 fits in 16 bits as well as anything else does. Nothing on the wire stops a packet from being addressed to port 0. Your tools will refuse it, your browser will block it, and your scanner’s default port list skips it, because everyone agrees it isn’t a real port. Which makes it a pretty good place to hide things, whether anyone meant to or not. So we did some TCP cowboy shit & port scanned the entire fucking internet for open ports on port 0, which uncovered some interesting unexpected findings. ↫ acidvegas An awesome and entertaining read. Don’t skip this one.
-
-## [Windows 11 27H2 might be a more substantial upgrade](https://www.osnews.com/story/146328/windows-11-27h2-might-be-a-more-substantial-upgrade/)
-
-via OS News · 2026-11-07, updated 2026-11-13
-
-A little tidbit of news regarding the nest major update to Windows, known as Windows 11 27H2. Apparently, it’s going to come with some more serious changes to the codebase, therefore necessitating a full operating system swap instead of a mere enablement package, much like Windows 11 24H2 was. For those who need a refresher, Microsoft has long been rumored to be running on a three-year release cadence and for a while, it was even thought that the company would launch Windows 12 in 2H 2024. That evidently didn’t happen, as instead we got Windows 11 24H2, but it was a major upgrade, a full OS swap compared to Windows 11 23H2 and 22H2. Essentially, it looks like every three releases, Microsoft is performing a full swap with major changes in the underlying codebase, and it seems to line up with Windows 11 27H2 as well. At the moment it’s not known if system requirements will change or not. ↫ Sayan Sen at Neowin.net Microsoft is currently testing adding support for Intel’s Advanced Performance Extensions, which should yield improved 64bit performance and reduced power consumption. It makes sense to assume this support will be coming with Windows 11 27H2, which should hopefully lead to tangible performance improvements across the board. Also, there’s going to be a new default wallpaper. Be still my beating heart.
-
-## [NASA Seeks Next Generation of Explorers to Join Astronaut Corps](https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/)
-
-via NASA breaking news · 2026-11-07, updated 2026-11-09
-
-NASA is looking for the explorers who will help write the next chapter of human spaceflight. Applications are now open for the agency’s next class of astronauts, who will join NASA as America returns to the Moon, builds the Moon Base, and lays the groundwork for the first crewed missions to Mars. The next generation \[…\]
-
-## [APOD: 2026 November 7 – De Gerlache-Kocher Massif](https://science.nasa.gov/image-article/apod-2026-november-7-de-gerlache-kocher-massif/)
-
-via NASA breaking news · 2026-11-07, updated 2026-11-09
-
-APOD Science APOD APOD: 2026 November 7 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. De Gerlache-Kocher Massif \[…\]
 

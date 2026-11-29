@@ -3,7 +3,7 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Fri, 27 Nov 2026 15:02:21 GMT
 aggregateOf: "libraries.md"
-dateModified: Sat, 28 Nov 2026 14:47:07 GMT
+dateModified: Sun, 29 Nov 2026 14:48:28 GMT
 itemCount: 62
 generator: antenna/0.2.1
 ---
@@ -427,7 +427,7 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-11-28
+via The Meta Archivist blog · 2026-11-19, updated 2026-11-29
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
@@ -527,7 +527,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-11-28
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-11-29
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -561,7 +561,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-11-28
+via The Meta Archivist blog · 2026-11-17, updated 2026-11-29
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
@@ -623,7 +623,7 @@ Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sy
 
 ## [Appraising Permanence, Sustaining the Promise](https://metaarchivist.substack.com/p/appraising-permanence-sustaining)
 
-via The Meta Archivist blog · 2026-11-15, updated 2026-11-28
+via The Meta Archivist blog · 2026-11-15, updated 2026-11-29
 
 What NARA’s appraisal process reveals about the distance between deciding that federal records should survive and ensuring that they can.
 
@@ -699,7 +699,7 @@ The post [Transfer Explorer Comes to Ohio](https://sr.ithaka.org/blog/transfer-e
 
 ## [Who Will Keep the Archive?](https://metaarchivist.substack.com/p/who-will-keep-the-archive)
 
-via The Meta Archivist blog · 2026-11-12, updated 2026-11-28
+via The Meta Archivist blog · 2026-11-12, updated 2026-11-29
 
 From Copenhagen to the DPC's workforce research, a question about the human infrastructure of preservation.
 
@@ -737,7 +737,7 @@ The post [Guest Post — The Hidden Work of Integrating Scholarly Publishing](ht
 
 ## [Who Decides What the AI Sees?​](https://aarontay.substack.com/p/who-decides-what-the-ai-sees)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-11-28
+via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-11-29
 
 The Third Discovery War: From Federated Search and Central Indexes to MCP and Agentic AI​
 
@@ -821,7 +821,7 @@ The post [Guest Post — We Have Enough Declarations. Now What? A Critique from 
 
 ## [The Context We Carry Forward](https://metaarchivist.substack.com/p/the-context-we-carry-forward)
 
-via The Meta Archivist blog · 2026-11-08, updated 2026-11-28
+via The Meta Archivist blog · 2026-11-08, updated 2026-11-29
 
 Remembering Stephen Clarke, one year on, and the unfinished possibilities of epidata
 

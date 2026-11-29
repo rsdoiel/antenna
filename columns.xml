@@ -5,7 +5,7 @@
     <title><![CDATA[Columns]]></title>
     <description><![CDATA[Blogs, columns and snapshots from around the web.]]></description>
     <link>https://rsdoiel.github.io/antenna/columns.xml</link>
-    <lastBuildDate>28 Nov 26 06:43 -0800</lastBuildDate>
+    <lastBuildDate>29 Nov 26 06:45 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -36,6 +36,783 @@ Slides can be added in a few ways:
 Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page.</source:markdown>
       <guid isPermaLink="false">cid://https://notes.peter-baumgartner.net/event/example/</guid>
       <pubDate>Sat, 01 Jun 2030 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Noscript November challenge</title>
+      <link>https://dbushell.com/2026/11/30/no-javascript-november-challenge/</link>
+      <description>
+        <![CDATA[For the entire month of November I blocked JavaScript by default in my web browser. The idea of “Noscript November”† came to me when I had to dismiss one of the Beeb’s incessant nag modals for the umpteenth time that day. Dear BBC: no I won’t sign up, but thank you accessibility team for a wonderful […]]]>
+      </description>
+      <source:markdown>For the entire month of November I blocked JavaScript by default in my web browser. The idea of “Noscript November”† came to me when I had to dismiss one of the Beeb’s incessant nag modals for the umpteenth time that day. Dear BBC: no I won’t sign up, but thank you accessibility team for a wonderful \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://dbushell.com/2026/11/30/no-javascript-november-challenge/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>“Hello, I&#39;m Johnny Cash”</title>
+      <link>https://steady.substack.com/p/hello-im-johnny-cash</link>
+      <description>
+        <![CDATA[A Reason To Smile]]>
+      </description>
+      <source:markdown>A Reason To Smile</source:markdown>
+      <dc:creator>Dan Rather</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!KbvJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde01f1fe-3ece-44a3-84bf-8aba702a1268_4295x2847.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://steady.substack.com/p/hello-im-johnny-cash</guid>
+      <pubDate>Sun, 29 Nov 2026 13:00:58 +0000</pubDate>
+    </item>    <item>
+      <title>On Stoner</title>
+      <link>https://dbarkhuff.substack.com/p/on-stoner</link>
+      <description>
+        <![CDATA[I finished Stoner over the long weekend, and it reminded me of, in one particular facet at least, the first novel I fell in love with.]]>
+      </description>
+      <source:markdown>I finished Stoner over the long weekend, and it reminded me of, in one particular facet at least, the first novel I fell in love with.</source:markdown>
+      <dc:creator>Daniel Barkhuff</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!HLvc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96344c9f-d9ff-4038-9443-a66f00503314_726x1154.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://dbarkhuff.substack.com/p/on-stoner</guid>
+      <pubDate>Sun, 29 Nov 2026 12:37:13 +0000</pubDate>
+    </item>    <item>
+      <title>The Trump Tariffs, Round IV</title>
+      <link>https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv</link>
+      <description>
+        <![CDATA[The protectionism will continue until morale improves]]>
+      </description>
+      <source:markdown>The protectionism will continue until morale improves</source:markdown>
+      <dc:creator>Paul Krugman</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!kY3V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49922f03-c045-4528-95da-9fafe6aff672_1432x892.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv</guid>
+      <pubDate>Sun, 29 Nov 2026 11:31:03 +0000</pubDate>
+    </item>    <item>
+      <title>Go proposal tracker</title>
+      <link>https://antonz.org/go-proposals/</link>
+      <description>
+        <![CDATA[Accepted and implemented proposals for the next Go release.]]>
+      </description>
+      <source:markdown>Accepted and implemented proposals for the next Go release.</source:markdown>
+      <guid isPermaLink="false">cid://https://antonz.org/go-proposals/</guid>
+      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Devrel is more journalism than marketing - hire accordingly</title>
+      <link>https://christianheilmann.com/2026/11/29/devrel-is-more-journalism-than-marketing/</link>
+      <description>
+        <![CDATA[The job of a developer relations person is not to sing the praise of your products, but to collect outside feedback and improve internal communication to make them better. Much like a journalist has to report the facts instead of advertisements.]]>
+      </description>
+      <source:markdown>The job of a developer relations person is not to sing the praise of your products, but to collect outside feedback and improve internal communication to make them better. Much like a journalist has to report the facts instead of advertisements.</source:markdown>
+      <dc:creator>Chris Heilmann</dc:creator>
+      <category>General</category>
+      <pubDate>Sun, 29 Nov 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Sunday thought: The Long Game</title>
+      <link>https://robertreich.substack.com/p/sunday-thought-the-long-game</link>
+      <description>
+        <![CDATA[Friends,]]>
+      </description>
+      <source:markdown>Friends,</source:markdown>
+      <dc:creator>Robert Reich</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!6diR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffec979ea-bf04-44e5-a090-5516616a797a_2575x1182.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-thought-the-long-game</guid>
+      <pubDate>Sun, 29 Nov 2026 09:03:02 +0000</pubDate>
+    </item>    <item>
+      <title>November 28, 2026</title>
+      <link>https://heathercoxrichardson.substack.com/p/november-28-2026</link>
+      <description>
+        <![CDATA[We woke up this morning to the news that there was, as Zach Everson of Public Citizen put it, an &#8220;[a]bsolute bloodbath last night/early this [morning] for Trump&#8217;s crypto schemes.&#8221; The Trump and Melania meme coins dropped to new lows, but the big shift was in WLFI, the token of the Trump-family-backed World Liberty Financial.]]>
+      </description>
+      <source:markdown>We woke up this morning to the news that there was, as Zach Everson of Public Citizen put it, an “\[a\]bsolute bloodbath last night/early this \[morning\] for Trump’s crypto schemes.” The Trump and Melania meme coins dropped to new lows, but the big shift was in WLFI, the token of the Trump-family-backed World Liberty Financial.</source:markdown>
+      <dc:creator>Heather Cox Richardson</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!yKDv!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b47f775-3df7-41dd-8bc9-a64cdd72d948_600x600.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/november-28-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 06:21:33 +0000</pubDate>
+    </item>    <item>
+      <title>The Galloway Ring of Power</title>
+      <link>https://margaretatwood.substack.com/p/the-galloway-ring-of-power</link>
+      <description>
+        <![CDATA[In which the Ring melts in the fires of Mount Doom]]>
+      </description>
+      <source:markdown>In which the Ring melts in the fires of Mount Doom</source:markdown>
+      <dc:creator>Margaret Atwood</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!J1bI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F119b6e38-36d2-429e-8dcd-138a6a3c006c_1200x800.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://margaretatwood.substack.com/p/the-galloway-ring-of-power</guid>
+      <pubDate>Sun, 29 Nov 2026 05:06:49 +0000</pubDate>
+    </item>    <item>
+      <title>Introducing TBR Sunday Funnies!</title>
+      <link>https://www.borowitzreport.com/p/introducing-tbr-sunday-funnies</link>
+      <description>
+        <![CDATA[Cartoons that are guaranteed 100% news-free.]]>
+      </description>
+      <source:markdown>Cartoons that are guaranteed 100% news-free.</source:markdown>
+      <dc:creator>The Bob</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!iyZ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa90c3ac2-5603-4013-a092-02a2139daf53_1484x1328.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/introducing-tbr-sunday-funnies</guid>
+      <pubDate>Sun, 29 Nov 2026 05:01:31 +0000</pubDate>
+    </item>    <item>
+      <title>Bookmarks - ai, art, degrowth, politics</title>
+      <link>https://inkdroid.org/2026/11/29/bookmarks/</link>
+      <description>
+        <![CDATA[These are some things I’ve wandered across on the web this week.
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.nature.com/articles/s41893-026-01985-7">
+        Assessing the carbon emissions and energy consumption of US hyperscale
+        data centres </a>
+        </h2>
+        <section class="p-summary">
+        The rapid proliferation of hyperscale data centres (HDCs) in the
+        USA—mainly driven by the adoption of artificial intelligence—has raised
+        concerns about this industry’s carbon footprint. We compiled
+        facility-level information on 403 US hyperscale data centres operating
+        between May 2024 and April 2025 and estimated their electricity
+        consumption, electricity sources and attributable CO2 emissions. Across
+        facility-load scenarios, these HDCs consumed approximately 68–99 TWh of
+        electricity and were associated with approximately 21–31 million metric
+        tons of CO2 under a location-based, total-output balancing-authority
+        attribution method. Under the central scenario, HDC electricity demand
+        was approximately 82 TWh, corresponding to about 1.8% of total US
+        electricity consumption, and attributable CO2 emissions were
+        approximately 25.7 Mt. Roughly 54% of attributed generation was supplied
+        by fossil-fuel sources. The HDC electricity-weighted total-output carbon
+        intensity was approximately 314 gCO2 kWh−1, compared with a US
+        total-output average of approximately 348 gCO2 kWh−1. Our approach
+        provides a facility-resolved attributional framework for assessing the
+        carbon footprint of hyperscale data centres using plant-level
+        electricity-generation and emissions data.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/data-centers/">data-centers</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/environment/">environment</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/sustainability/">sustainability</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww.bitnik.org/howtosabotageworkbetter">
+        HowToSabotageWorkBetter_2027.pdf </a>
+        </h2>
+        <section class="p-summary">
+        HowToSabotageWorkBetter_2027.pdf is a large-scale intervention in public
+        space that confronts the logic of today’s workplace with a series of
+        instructions that call for slowness, detours, inefficiency and refusal.
+        It transforms the façade of the Energiezentrale Josefstrasse in Zurich
+        into an (anti-)billboard addressed to the city’s tech workers and
+        commuters, taking aim at the logic of a world fixated on efficiency,
+        optimization, and productivity.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/art/">art</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/degrowth/">degrowth</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/labour/">labour</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/politics/">politics</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/work/">work</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://sneakernet.eu/"> Sneakernet </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Sneakernet is a system for securely sending digital messages to other
+        people without using the Internet. Instead, messages are automatically
+        passed on to other Sneakernet users on your local network – at your
+        hackerspace, an event or conference, your local cafe, etc — and then
+        physically carried to their destination on your “sneakers”, where they
+        will be automatically delivered to any recipients on the same network
+        (or handed over to be carried further on by someone else).
+        </p>
+        Sneakernet encourages slow, thoughtful participation in community and
+        face-to-face meetings with the users who will carry your messages
+        onwards to their destination, and entrust their own messages to you.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/localfirst/">localfirst</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/messaging/">messaging</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/protocol/">protocol</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/storage/">storage</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://danmcquillan.org/cork_workshop.html">
+        Education, Entropy and Conviviality </a>
+        </h2>
+        <section class="p-summary">
+        I like the definition of degrowth that says it includes a utopia
+        (espérance) to be reached via a decrease (décroissance), itself made
+        possible by a disbelief (décroyance)’. If we’re saying that nihilist
+        technics isn’t inevitable, if we choose to disbelieve it, then we need
+        to convey the possibility of a good life. One paradigm is the Latin
+        American concept of buen vivir, which means good living, the plentiful
+        life or living well, and refers to forms of sufficiency socialism that
+        draw on the communitarian outlook of the indigenous Qeuchua people.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/degrowth/">degrowth</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/politics/">politics</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.blumenhaus-magazine.com/journal/daisy-rickman">
+        Daisy Rickman interview - Blumenhaus </a>
+        </h2>
+        <section class="p-summary">
+        Growing up by the sea in Mousehole, Cornwall, Daisy Rickman learned
+        early on to treat painting and music not as separate disciplines, but as
+        two embers of the same creative fire. Photographed and interviewed at
+        home by Leonie Freeman, Rickman reflects on late-night home recordings,
+        Cornish folklore, seasonal rituals, and how ancient landscapes continue
+        to shape art made for the present.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/art/">art</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/interviews/">interviews</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/music/">music</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/6_4_4">
+        The Psychic Apparatus: ELIZA Between Computers and Psychoanalysis </a>
+        </h2>
+        <section class="p-summary">
+        This article situates ELIZA within a discourse on psychology,
+        psychoanalysis, and their connections to natural and formal languages.
+        First, a historical overview illuminates the relationships between
+        psychoanalysis, computer science, and artificial intelligence as they
+        have developed beyond ELIZA, from Turkle’s diagnosis of a “new alliance”
+        between the two fields to current debates about the therapeutic use of
+        large language models. We then examine ELIZA itself, focusing on how
+        this artificial intelligence functions in relation to the psychoanalytic
+        model of human consciousness, and on the role of language in both
+        domains. Although Weizenbaum and Freud share no direct connection, this
+        paper pays particular attention to Freud’s argument for lay analysis,
+        understanding it as a precursor to the question of who may occupy the
+        analyst’s position. Starting with the original version, developed in
+        MAD-SLIP, and continuing through the adaptations in BASIC that
+        circulated among home computer users in the 1970s and 1980s, the article
+        presents the structural homologies between psychoanalytic thinking, the
+        use of ELIZA, and its programming, and argues that the program’s editing
+        and learning modes turn its users into lay analysts and lay programmers
+        alike.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/psychology/">psychology</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://homepages.ucl.ac.uk/~ucqnmve/malicemodelsmiddlemen/">
+        Malice, Models and Middlemen </a>
+        </h2>
+        <section class="p-summary">
+        In Malice, Models and Middlemen, we argue that in order to understand
+        policies and enforcement in the AI stack, we need to pay much more
+        attention to a much wider array of intermediaries. Rather than focusing
+        on the big AI labs training models, or on evaluations of frontier
+        systems, we examine the past, present and emerging practices of many of
+        the intermediaries which malicious users of AI interact with and through
+        today: cloud providers, operating systems and hardware, network
+        services, model hosting platforms, communications services and more.
+        Code-based “technoregulation,” private governance and law in this area
+        are fast growing and entwining. Trying to animate any single layer of
+        the AI stack to fully achieve a complex policy aim against motivated,
+        malicious users of these computational systems usually brings far too
+        many trade-offs to rights and freedoms, if such an approach even works
+        at all. More promising is what we call full-stack AI governance, where
+        interventions are spread across many actors, coordinating to leave
+        technological “loops” — governance residue like watermarks, logs, hashes
+        and blocking capabilities — that other stack actors can “hook” into. We
+        look back before the generative AI rush to historical analogies that
+        bring significant lessons for today, while deeply probing practices and
+        research we see in the current moment for lessons for the future
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/books/">books</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/regulation/">regulation</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://github.com/p2p-ld/btmc"> btmc -
+        bittorrent microclient </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        ~ alpha software primarily intended for use with sciop, use at your own
+        risk! ~
+        </p>
+        <p>
+        A small asyncio bittorrent client for fetching specific pieces of
+        torrents, and the files inside zip files inside torrents (like WACZ web
+        archives), without downloading the whole thing.
+        </p>
+        <ul>
+        <li>
+        Pure python on asyncio (through anyio), no native client library
+        </li>
+        <li>
+        v1, v2, and hybrid torrents. Hybrids are fetched from both their v1 and
+        v2 swarms, since a hybrid torrent’s swarm can have v1-only and v2-only
+        clients in it
+        </li>
+        <li>
+        HTTP and UDP trackers, known peers, and incoming connections
+        </li>
+        <li>
+        Fetch pieces by index, byte ranges of files, or members of zip files
+        </li>
+        <li>
+        One client for many torrents, shared between jobs, with connection
+        limits
+        </li>
+        <li>
+        An fsspec filesystem: torrent://{infohash}/{path}, which can show zip
+        files as directories
+        </li>
+        <li>
+        Mount a torrent as a directory with FUSE, with what’s in its zip files
+        as directories too
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/bittorrent/">bittorrent</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/python/">python</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens">
+        Three breaches, endless leaks: Your AI supply chain needs canaries </a>
+        </h2>
+        <section class="p-summary">
+        A canary token is a secret that only exists in one place – if anyone
+        ever uses it, you know that place has been exposed. We started in July
+        by seeding prompts with Thinkst Canarytokens, and every request carried
+        an AWS key, a DNS name, and a URL that had never been seen anywhere
+        else. Tokens started firing within days, and the tokens from July are
+        still firing today.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/aws/">aws</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/security/">security</a>
+        </p>
+        </article>
+        </li>
+        </ul>]]>
+      </description>
+      <source:markdown>These are some things I’ve wandered across on the web this week.
+
+## 🔖 [Assessing the carbon emissions and energy consumption of US hyperscale\ data centres](https://www.nature.com/articles/s41893-026-01985-7)
+
+The rapid proliferation of hyperscale data centres (HDCs) in the
+USA—mainly driven by the adoption of artificial intelligence—has raised
+concerns about this industry’s carbon footprint. We compiled
+facility-level information on 403 US hyperscale data centres operating
+between May 2024 and April 2025 and estimated their electricity
+consumption, electricity sources and attributable CO2 emissions. Across
+facility-load scenarios, these HDCs consumed approximately 68–99 TWh of
+electricity and were associated with approximately 21–31 million metric
+tons of CO2 under a location-based, total-output balancing-authority
+attribution method. Under the central scenario, HDC electricity demand
+was approximately 82 TWh, corresponding to about 1.8% of total US
+electricity consumption, and attributable CO2 emissions were
+approximately 25.7 Mt. Roughly 54% of attributed generation was supplied
+by fossil-fuel sources. The HDC electricity-weighted total-output carbon
+intensity was approximately 314 gCO2 kWh−1, compared with a US
+total-output average of approximately 348 gCO2 kWh−1. Our approach
+provides a facility-resolved attributional framework for assessing the
+carbon footprint of hyperscale data centres using plant-level
+electricity-generation and emissions data.
+
+[ai](https://inkdroid.org/tag/ai/) [data-centers](https://inkdroid.org/tag/data-centers/) [environment](https://inkdroid.org/tag/environment/) [sustainability](https://inkdroid.org/tag/sustainability/)
+
+## 🔖 [HowToSabotageWorkBetter\_2027.pdf](https://wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww.bitnik.org/howtosabotageworkbetter)
+
+HowToSabotageWorkBetter\_2027.pdf is a large-scale intervention in public
+space that confronts the logic of today’s workplace with a series of
+instructions that call for slowness, detours, inefficiency and refusal.
+It transforms the façade of the Energiezentrale Josefstrasse in Zurich
+into an (anti-)billboard addressed to the city’s tech workers and
+commuters, taking aim at the logic of a world fixated on efficiency,
+optimization, and productivity.
+
+[art](https://inkdroid.org/tag/art/) [degrowth](https://inkdroid.org/tag/degrowth/) [labour](https://inkdroid.org/tag/labour/) [politics](https://inkdroid.org/tag/politics/) [work](https://inkdroid.org/tag/work/)
+
+## 🔖 [Sneakernet](https://sneakernet.eu/)
+
+Sneakernet is a system for securely sending digital messages to other
+people without using the Internet. Instead, messages are automatically
+passed on to other Sneakernet users on your local network – at your
+hackerspace, an event or conference, your local cafe, etc — and then
+physically carried to their destination on your “sneakers”, where they
+will be automatically delivered to any recipients on the same network
+(or handed over to be carried further on by someone else).
+
+Sneakernet encourages slow, thoughtful participation in community and
+face-to-face meetings with the users who will carry your messages
+onwards to their destination, and entrust their own messages to you.
+
+[localfirst](https://inkdroid.org/tag/localfirst/) [messaging](https://inkdroid.org/tag/messaging/) [protocol](https://inkdroid.org/tag/protocol/) [storage](https://inkdroid.org/tag/storage/)
+
+## 🔖 [Education, Entropy and Conviviality](https://danmcquillan.org/cork_workshop.html)
+
+I like the definition of degrowth that says it includes a utopia
+(espérance) to be reached via a decrease (décroissance), itself made
+possible by a disbelief (décroyance)’. If we’re saying that nihilist
+technics isn’t inevitable, if we choose to disbelieve it, then we need
+to convey the possibility of a good life. One paradigm is the Latin
+American concept of buen vivir, which means good living, the plentiful
+life or living well, and refers to forms of sufficiency socialism that
+draw on the communitarian outlook of the indigenous Qeuchua people.
+
+[ai](https://inkdroid.org/tag/ai/) [degrowth](https://inkdroid.org/tag/degrowth/) [politics](https://inkdroid.org/tag/politics/)
+
+## 🔖 [Daisy Rickman interview - Blumenhaus](https://www.blumenhaus-magazine.com/journal/daisy-rickman)
+
+Growing up by the sea in Mousehole, Cornwall, Daisy Rickman learned
+early on to treat painting and music not as separate disciplines, but as
+two embers of the same creative fire. Photographed and interviewed at
+home by Leonie Freeman, Rickman reflects on late-night home recordings,
+Cornish folklore, seasonal rituals, and how ancient landscapes continue
+to shape art made for the present.
+
+[art](https://inkdroid.org/tag/art/) [interviews](https://inkdroid.org/tag/interviews/) [music](https://inkdroid.org/tag/music/)
+
+## 🔖 [The Psychic Apparatus: ELIZA Between Computers and Psychoanalysis](https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/6_4_4)
+
+This article situates ELIZA within a discourse on psychology,
+psychoanalysis, and their connections to natural and formal languages.
+First, a historical overview illuminates the relationships between
+psychoanalysis, computer science, and artificial intelligence as they
+have developed beyond ELIZA, from Turkle’s diagnosis of a “new alliance”
+between the two fields to current debates about the therapeutic use of
+large language models. We then examine ELIZA itself, focusing on how
+this artificial intelligence functions in relation to the psychoanalytic
+model of human consciousness, and on the role of language in both
+domains. Although Weizenbaum and Freud share no direct connection, this
+paper pays particular attention to Freud’s argument for lay analysis,
+understanding it as a precursor to the question of who may occupy the
+analyst’s position. Starting with the original version, developed in
+MAD-SLIP, and continuing through the adaptations in BASIC that
+circulated among home computer users in the 1970s and 1980s, the article
+presents the structural homologies between psychoanalytic thinking, the
+use of ELIZA, and its programming, and argues that the program’s editing
+and learning modes turn its users into lay analysts and lay programmers
+alike.
+
+[ai](https://inkdroid.org/tag/ai/) [psychology](https://inkdroid.org/tag/psychology/)
+
+## 🔖 [Malice, Models and Middlemen](https://homepages.ucl.ac.uk/~ucqnmve/malicemodelsmiddlemen/)
+
+In Malice, Models and Middlemen, we argue that in order to understand
+policies and enforcement in the AI stack, we need to pay much more
+attention to a much wider array of intermediaries. Rather than focusing
+on the big AI labs training models, or on evaluations of frontier
+systems, we examine the past, present and emerging practices of many of
+the intermediaries which malicious users of AI interact with and through
+today: cloud providers, operating systems and hardware, network
+services, model hosting platforms, communications services and more.
+Code-based “technoregulation,” private governance and law in this area
+are fast growing and entwining. Trying to animate any single layer of
+the AI stack to fully achieve a complex policy aim against motivated,
+malicious users of these computational systems usually brings far too
+many trade-offs to rights and freedoms, if such an approach even works
+at all. More promising is what we call full-stack AI governance, where
+interventions are spread across many actors, coordinating to leave
+technological “loops” — governance residue like watermarks, logs, hashes
+and blocking capabilities — that other stack actors can “hook” into. We
+look back before the generative AI rush to historical analogies that
+bring significant lessons for today, while deeply probing practices and
+research we see in the current moment for lessons for the future
+
+[ai](https://inkdroid.org/tag/ai/) [books](https://inkdroid.org/tag/books/) [llm](https://inkdroid.org/tag/llm/) [regulation](https://inkdroid.org/tag/regulation/)
+
+## 🔖 [btmc -\ bittorrent microclient](https://github.com/p2p-ld/btmc)
+
+~ alpha software primarily intended for use with sciop, use at your own
+risk! ~
+
+A small asyncio bittorrent client for fetching specific pieces of
+torrents, and the files inside zip files inside torrents (like WACZ web
+archives), without downloading the whole thing.
+
+- Pure python on asyncio (through anyio), no native client library
+
+- v1, v2, and hybrid torrents. Hybrids are fetched from both their v1 and
+  v2 swarms, since a hybrid torrent’s swarm can have v1-only and v2-only
+  clients in it
+
+- HTTP and UDP trackers, known peers, and incoming connections
+
+- Fetch pieces by index, byte ranges of files, or members of zip files
+
+- One client for many torrents, shared between jobs, with connection
+  limits
+
+- An fsspec filesystem: torrent://{infohash}/{path}, which can show zip
+  files as directories
+
+- Mount a torrent as a directory with FUSE, with what’s in its zip files
+  as directories too
+
+
+[bittorrent](https://inkdroid.org/tag/bittorrent/) [python](https://inkdroid.org/tag/python/)
+
+## 🔖 [Three breaches, endless leaks: Your AI supply chain needs canaries](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)
+
+A canary token is a secret that only exists in one place – if anyone
+ever uses it, you know that place has been exposed. We started in July
+by seeding prompts with Thinkst Canarytokens, and every request carried
+an AWS key, a DNS name, and a URL that had never been seen anywhere
+else. Tokens started firing within days, and the tokens from July are
+still firing today.
+
+[ai](https://inkdroid.org/tag/ai/) [aws](https://inkdroid.org/tag/aws/) [llm](https://inkdroid.org/tag/llm/) [security](https://inkdroid.org/tag/security/)</source:markdown>
+      <guid isPermaLink="false">cid://https://inkdroid.org/2026/11/29/bookmarks/</guid>
+      <category>ai</category>
+      <category>art</category>
+      <category>aws</category>
+      <category>bittorrent</category>
+      <category>bookmarks</category>
+      <category>books</category>
+      <category>data-centers</category>
+      <category>degrowth</category>
+      <category>environment</category>
+      <category>interviews</category>
+      <category>labour</category>
+      <category>llm</category>
+      <category>localfirst</category>
+      <category>messaging</category>
+      <category>music</category>
+      <category>politics</category>
+      <category>protocol</category>
+      <category>psychology</category>
+      <category>python</category>
+      <category>regulation</category>
+      <category>security</category>
+      <category>storage</category>
+      <category>sustainability</category>
+      <category>work</category>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Trump’s crypto company scrambles to save a loan backed by its own token</title>
+      <link>https://www.citationneeded.news/world-liberty-dolomite-loan/</link>
+      <description>
+        <![CDATA[To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.]]>
+      </description>
+      <source:markdown>To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.</source:markdown>
+      <dc:creator>Molly White</dc:creator>
+      <guid isPermaLink="false">cid://6b0b2cfebfe0f805d55ae68a</guid>
+      <pubDate>Sun, 29 Nov 2026 01:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>The rise of Christianity: Greek language and Roman Roads</title>
+      <link>https://branko2f7.substack.com/p/the-rise-of-christianity-greek-language</link>
+      <description>
+        <![CDATA[A note on Tim Whitmarsh &#8220;Rome&#8217;s Age of Revolution: Augustus, Empire and the Making of Christianity&#8221;]]>
+      </description>
+      <source:markdown>A note on Tim Whitmarsh “Rome’s Age of Revolution: Augustus, Empire and the Making of Christianity”</source:markdown>
+      <dc:creator>Branko Milanovic</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/0062be34-fd23-4cd1-8fd7-50c96cf1b0f9_136x206.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://branko2f7.substack.com/p/the-rise-of-christianity-greek-language</guid>
+      <pubDate>Sun, 29 Nov 2026 00:59:28 +0000</pubDate>
+    </item>    <item>
+      <title>The “Montana Plan” Update We’ve Waited For</title>
+      <link>https://plus.briantylercohen.com/p/the-montana-plan-update-weve-waited</link>
+      <description>
+        <![CDATA[Marc Elias discusses how the legal battle surrounding Montana&#8217;s effort to end unlimited corporate spending in elections will play out]]>
+      </description>
+      <source:markdown>Marc Elias discusses how the legal battle surrounding Montana’s effort to end unlimited corporate spending in elections will play out</source:markdown>
+      <dc:creator>Brian Tyler Cohen</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/f69f4a23-1611-4b8d-9158-09e22bb65bd3_1200x675.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://plus.briantylercohen.com/p/the-montana-plan-update-weve-waited</guid>
+      <pubDate>Sun, 29 Nov 2026 00:26:41 +0000</pubDate>
+    </item>    <item>
+      <title>Liberalism and Literacy</title>
+      <link>https://deadsimpletech.com/blog/liberalism-and-literacy</link>
+      <description>
+        <![CDATA[Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider that they may be wrong and that people who differ may have strong reasons for believing what they believe, and from that basis work out ways in which we can live together. Notably, this is intellectual work that is very difficult to do without writing anything down, and difficult to grasp without being able to read it. The idea that we can't be entirely certain about our religious beliefs and that we should thus tolerate differences in belief without attempting to coerce belief by force is a lot harder to argue in speech, where it's liable to simply be shouted down, than it is in writing, where one can construct a strong argument that has to be argued against in in writing with an equally strong counterargument, to give just one example.]]>
+      </description>
+      <source:markdown>Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider that they may be wrong and that people who differ may have strong reasons for believing what they believe, and from that basis work out ways in which we can live together. Notably, this is intellectual work that is very difficult to do without writing anything down, and difficult to grasp without being able to read it. The idea that we can&#39;t be entirely certain about our religious beliefs and that we should thus tolerate differences in belief without attempting to coerce belief by force is a lot harder to argue in speech, where it&#39;s liable to simply be shouted down, than it is in writing, where one can construct a strong argument that has to be argued against in in writing with an equally strong counterargument, to give just one example.</source:markdown>
+      <guid isPermaLink="false">cid://https://deadsimpletech.com/blog/liberalism-and-literacy</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>    <item>
+      <link>https://mastodon.social/@Migueldeicaza/117696500153499818</link>
+      <description>
+        <![CDATA[<p>Instruments and chill.</p>]]>
+      </description>
+      <source:markdown>Instruments and chill.</source:markdown>
+      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117696500153499818</guid>
+      <pubDate>Sat, 28 Nov 2026 22:47:49 +0000</pubDate>
+    </item>    <item>
+      <title>Getting the best deal</title>
+      <link>https://robertreich.substack.com/p/getting-the-best-deal</link>
+      <description>
+        <![CDATA[The tension between our consumer brain and our citizen brain]]>
+      </description>
+      <source:markdown>The tension between our consumer brain and our citizen brain</source:markdown>
+      <dc:creator>Robert Reich</dc:creator>
+      <enclosure url="https://substackcdn.com/image/youtube/w_728,c_limit/m7CHiUQoExs" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/getting-the-best-deal</guid>
+      <pubDate>Sat, 28 Nov 2026 22:07:44 +0000</pubDate>
+    </item>    <item>
+      <title>Dragoncatcher: Public service announcement (November 2026)</title>
+      <link>https://www.robinsloan.com/lab/psa-2/</link>
+      <description>
+        <![CDATA[<p>Just leaving this here, too. <a href="https://www.robinsloan.com/lab/psa-2/">Read here.</a></p>]]>
+      </description>
+      <source:markdown>Just leaving this here, too. [Read here.](https://www.robinsloan.com/lab/psa-2/)</source:markdown>
+      <guid isPermaLink="false">cid://https://www.robinsloan.com/lab/psa-2/</guid>
+      <pubDate>Sat, 28 Nov 2026 22:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>ShrinkedIn</title>
+      <link>https://doc.searls.com/2026/11/28/shrinkedin/</link>
+      <description>
+        <![CDATA[I got on LinkedIn before you had to. It was after a business meeting with Reid Hoffman over coffee in early 2003, in the upstairs cafe that bore the name of the late Printers Ink bookstore in Mountain View but had no books. Among other things, Reid told me about this new thing called LinkedIn, [&#8230;]]]>
+      </description>
+      <source:markdown>I got on LinkedIn before you had to. It was after a business meeting with Reid Hoffman over coffee in early 2003, in the upstairs cafe that bore the name of the late Printers Ink bookstore in Mountain View but had no books. Among other things, Reid told me about this new thing called LinkedIn, \[…\]</source:markdown>
+      <dc:creator>Doc Searls</dc:creator>
+      <guid isPermaLink="false">cid://https://doc.searls.com/?p=23086</guid>
+      <category>Advice</category>
+      <category>Business</category>
+      <category>Research</category>
+      <category>Social</category>
+      <pubDate>Sat, 28 Nov 2026 21:52:03 +0000</pubDate>
+    </item>    <item>
+      <title>Interference</title>
+      <link>https://heathercoxrichardson.substack.com/p/interference</link>
+      <description>
+        <![CDATA[To read this letter, click here:]]>
+      </description>
+      <source:markdown>To read this letter, click here:</source:markdown>
+      <dc:creator>Heather Cox Richardson</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/226959736/edb895c80bfa474c6e34030a35c840a6.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/interference</guid>
+      <pubDate>Sat, 28 Nov 2026 21:45:08 +0000</pubDate>
+    </item>    <item>
+      <link>https://bsky.app/profile/rsdoiel.bsky.social/post/3n3fnvhtmdk2r</link>
+      <description>
+        <![CDATA[I've been rethinking search engines in light of the Markdown Web and BonBon. https://rsdoiel.github.io/blog/2026/11/28/rethinking_web_search_p1.html]]>
+      </description>
+      <source:markdown>I&#39;ve been rethinking search engines in light of the Markdown Web and BonBon. https://rsdoiel.github.io/blog/2026/11/28/rethinking\_web\_search\_p1.html</source:markdown>
+      <guid isPermaLink="false">cid://at://did:plc:nbdlhw2imk2m2yqhwxb5ycgy/app.bsky.feed.post/3n3fnvhtmdk2r</guid>
+      <pubDate>Sat, 28 Nov 2026 21:36:00 +0000</pubDate>
+    </item>    <item>
+      <title>The Strange Case of Stephen Galloway</title>
+      <link>https://margaretatwood.substack.com/p/the-strange-case-of-stephen-galloway</link>
+      <description>
+        <![CDATA[Sherlocking through the underbrush...]]>
+      </description>
+      <source:markdown>Sherlocking through the underbrush...</source:markdown>
+      <dc:creator>Margaret Atwood</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!Klfj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69efb0d0-7488-4bc3-a594-95b9cd8eb7e7_411x486.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://margaretatwood.substack.com/p/the-strange-case-of-stephen-galloway</guid>
+      <pubDate>Sat, 28 Nov 2026 20:15:02 +0000</pubDate>
+    </item>    <item>
+      <title>Some Reflections On Doing......</title>
+      <link>https://www.hopiumchronicles.com/p/some-reflections-on-doing</link>
+      <description>
+        <![CDATA[Democrats have done big things over the past 80+ years. Let&#8217;s be inspired by our historic achievements to now do the hard work of ushering in a new era of reform, renewal, and freedom]]>
+      </description>
+      <source:markdown>Democrats have done big things over the past 80+ years. Let’s be inspired by our historic achievements to now do the hard work of ushering in a new era of reform, renewal, and freedom</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!V-L7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F244366c6-2577-494e-8b39-55bb7434a236_750x903.webp" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/some-reflections-on-doing</guid>
+      <pubDate>Sat, 28 Nov 2026 17:15:34 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/11/28.html#a170615</link>
+      <description>
+        <![CDATA[<a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md">Teaser</a> -- what's coming next. ;-)]]>
+      </description>
+      <source:markdown>[Teaser](https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md) -- what&#39;s coming next. ;-)</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/11/28.html#a170615</guid>
+      <pubDate>Sat, 28 Nov 2026 17:06:15 +0000</pubDate>
+    </item>    <item>
+      <title>Re-inventing Netscape, not Google Reader</title>
+      <link>http://scripting.com/2026/11/28/164659.html?title=reinventingNetscapeNotGoogleReader</link>
+      <description>
+        <![CDATA[<p>On Bluesky I was accused of re-inventing Google Reader.  </p>
+        <ul>
+        <li>not really. we're reinventing netscape navigator, using markdown in place of html.</li>
+        <li>we noticed that a lot of great writing was already flowing through markdown, despite all the efforts to lock in writing to twitter, bluesky, substack, et al.</li>
+        <li>there <i>are</i> new ideas. and btw google reader was <a href="http://scripting.com/davenet/1995/09/03/wemakeshittysoftware.html">shitty</a>.</li>
+        </ul>]]>
+      </description>
+      <source:markdown>On Bluesky I was accused of re-inventing Google Reader.
+
+*   not really. we&#39;re reinventing netscape navigator, using markdown in place of html.
+*   we noticed that a lot of great writing was already flowing through markdown, despite all the efforts to lock in writing to twitter, bluesky, substack, et al.
+*   there _are_ new ideas. and btw google reader was [shitty](http://scripting.com/davenet/1995/09/03/wemakeshittysoftware.html).</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/11/28/164659.html</guid>
+      <pubDate>Sat, 28 Nov 2026 16:46:59 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/11/28.html#a162517</link>
+      <description>
+        <![CDATA[We noticed that a lot of great writing was already flowing through Markdown. So we are creating a web just for that kind of writing.  It will be locked open, like podcasting.]]>
+      </description>
+      <source:markdown>We noticed that a lot of great writing was already flowing through Markdown. So we are creating a web just for that kind of writing. It will be locked open, like podcasting.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/11/28.html#a162517</guid>
+      <pubDate>Sat, 28 Nov 2026 16:25:17 +0000</pubDate>
+    </item>    <item>
+      <title>Mask and Sounds</title>
+      <link>https://thebrowser.com/free/mask-and-sounds/</link>
+      <description>
+        <![CDATA[Today, enjoy our audio and video picks]]>
+      </description>
+      <source:markdown>Today, enjoy our audio and video picks</source:markdown>
+      <dc:creator>Caroline Crampton</dc:creator>
+      <guid isPermaLink="false">cid://6b09909656992d00010a0e7a</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>RSS 2.0 ==&#62; Markdown</title>
+      <link>http://scripting.com/2026/11/28/155455.html?title=rss20Markdown</link>
+      <description>
+        <![CDATA[<p>I've been wringing my hands for weeks about how we're going to get beautiful new ideas flowing into BonBon. </p>
+        <p>Then, this last week, we found the first step down the road. Bring RSS 2.0 feeds into the Markdown web. </p>
+        <p>So, here's a <a href="https://feedread.bonbonweb.org/?url=https://manton.org/feed.xml">new app</a>, feedread.bonbonweb.org, you can use to turn a feed into a Markdown home page. And here's that page <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fmanton.org%2Ffeed.xml">viewed</a> in the BonBon demo app. It's open source, in the <a href="https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead">utils folder</a> in the BonBon repo.</p>
+        <p>This is a simple low tech way to view the home page of a news site or blog. It works. It was patterned after the <a href="https://daveverse.org/">daveverse</a> site that is a mirror of what's on scripting.com. I wanted this to be this simple, so the server app could be easy to understand <a href="https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead">example code</a>. </p>
+        <p>Inbound RSS is half the new social web for writers. The other half, unsurprisingly is Outbound RSS, which is far more common. </p>
+        <p>I started a <a href="https://github.com/scripting/bonBon/issues/26">discussion thread</a> on the BonBon repo, which goes into more detail and is a good place to help explore this idea.</p>]]>
+      </description>
+      <source:markdown>I&#39;ve been wringing my hands for weeks about how we&#39;re going to get beautiful new ideas flowing into BonBon.
+
+Then, this last week, we found the first step down the road. Bring RSS 2.0 feeds into the Markdown web.
+
+So, here&#39;s a [new app](https://feedread.bonbonweb.org/?url=https://manton.org/feed.xml), feedread.bonbonweb.org, you can use to turn a feed into a Markdown home page. And here&#39;s that page [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fmanton.org%2Ffeed.xml) in the BonBon demo app. It&#39;s open source, in the [utils folder](https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead) in the BonBon repo.
+
+This is a simple low tech way to view the home page of a news site or blog. It works. It was patterned after the [daveverse](https://daveverse.org/) site that is a mirror of what&#39;s on scripting.com. I wanted this to be this simple, so the server app could be easy to understand [example code](https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead).
+
+Inbound RSS is half the new social web for writers. The other half, unsurprisingly is Outbound RSS, which is far more common.
+
+I started a [discussion thread](https://github.com/scripting/bonBon/issues/26) on the BonBon repo, which goes into more detail and is a good place to help explore this idea.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/11/28/155455.html</guid>
+      <pubDate>Sat, 28 Nov 2026 15:54:55 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/11/28.html#a153950</link>
+      <description>
+        <![CDATA[New <a href="https://github.com/scripting/bonBon/tree/main/download">version</a> of BonBon. <a href="https://github.com/scripting/bonBon/blob/main/download/readme.md">Download</a>. <a href="https://github.com/scripting/bonBon/blob/main/worknotes.md#112826-100731-am-by-dw----v0658">Features/fixes</a>.]]>
+      </description>
+      <source:markdown>New [version](https://github.com/scripting/bonBon/tree/main/download) of BonBon. [Download](https://github.com/scripting/bonBon/blob/main/download/readme.md). [Features/fixes](https://github.com/scripting/bonBon/blob/main/worknotes.md#112826-100731-am-by-dw----v0658).</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/11/28.html#a153950</guid>
+      <pubDate>Sat, 28 Nov 2026 15:39:50 +0000</pubDate>
+    </item>    <item>
+      <title>BREAKING: Trump’s Crypto Scam Just Collapsed Overnight. He Already Got His Money. You Didn’t.</title>
+      <link>https://deanblundell.substack.com/p/breaking-trumps-crypto-scam-just</link>
+      <description>
+        <![CDATA[A president, a pardon, a Gulf state fund and a coin worth 2 cents. The most obvious grift in American history just cracked as Trump robbed you of BILLIONS.]]>
+      </description>
+      <source:markdown>A president, a pardon, a Gulf state fund and a coin worth 2 cents. The most obvious grift in American history just cracked as Trump robbed you of BILLIONS.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!bmv5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50176df8-c746-49ef-bf3e-234d2eaf79c2_1190x1004.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/breaking-trumps-crypto-scam-just</guid>
+      <pubDate>Sat, 28 Nov 2026 15:20:28 +0000</pubDate>
     </item>    <item>
       <title>The Purge Backfires: Trump’s DOJ Rejects Are Lining Up To Investigate Him</title>
       <link>https://deanblundell.substack.com/p/the-purge-backfires-trumps-doj-rejects</link>
@@ -190,6 +967,72 @@ But I like this.</source:markdown>
       <category>Micro.Blog</category>
       <category>WordPress</category>
       <pubDate>Sat, 28 Nov 2026 01:14:05 +0000</pubDate>
+    </item>    <item>
+      <title>Rethinking static site search for the Markdown Web</title>
+      <link>https://rsdoiel.github.io/blog/2026/11/28/rethinking_web_search_p1.html</link>
+      <description>
+        <![CDATA[An exploration of how the PageFind approach to static site search
+                could be adapted for the Markdown Web]]>
+      </description>
+      <source:markdown>---
+author: R. S. Doiel
+dateCreated: 2026-11-26T00:00:00Z
+dateModified: &#34;2026-11-28&#34;
+datePublished: 2026-11-28T00:00:00Z
+description: |
+    An exploration of how the PageFind approach to static site search
+    could be adapted for the Markdown Web
+keywords:
+    - search
+    - indexing
+    - markdown web
+postPath: blog/2026/11/28/rethinking_web_search_p1.md
+title: Rethinking static site search for the Markdown Web
+
+---
+
+
+# Rethinking a static site search for a Markdown Web
+
+By R. S. Doiel, 2026-11-28
+
+I think the Markdown Web gives us a great opportunity to rethink how we do things including how we implement search engines. An idea I&#39;ve been mulling over is largely inspired by [PageFind](https://pagefind.app &#34;HTML website about PageFind from Cloud Cannon&#34;) and [Open Search Description Format](https://developer.mozilla.org/en-US/docs/Web/XML/Guides/OpenSearch &#34;link to HTML page about Open Search Description Format&#34;). The former gave us a robust browser side search for static HTML and the latter provides a means for a Web Browser to include a site&#39;s search as a standard search engine web service (examples DuckDuckGo, Wikipedia). I think both ideas can be aligned with the Markdown Web and useful to it.
+
+The PageFind app provides a nice set of indexes that enable browser side site search for static sites[^1]. These indexes can be aggregated across sites or sub-sites. PageFind search setup can even be described by an Open Search Description so it becomes a supported search service in your web browser like DuckDuckGo or Wikipedia search. Of course this can&#39;t work for the Markdown Web. Neither WASM nor JavaScript are supported. Then there is the problem that Markdown can&#39;t express a web form without embedding HTML. What then supplies the search UI for a search service?
+
+[^1]: PageFind is clever. When it indexes your HTML it actually creates a set of partial indexes. Only the part that is needed for a query is downloaded to your web browser. This let&#39;s PageFind support a larger number of index pages than earlier approaches like Oliver Nightengale&#39;s &#60;https://lunrjs.com&#62;.
+
+The [BonBon](https://github.com/scripting/bonBon &#34;GitHub project link, HTML&#34;) gives us a hint in the direction we might explore. In `/.well-known/bonbon.json` there is an attribute that can point at a search engine&#39;s URLs. The Open Search Description works because an HTML page can point to the XML file describing the supported search. Since the Open Search Description Format already exists why not use that? What if a similar JSON file points at an existing document that provides an Open Search Description? The existing standard document we use to be able to easily add a searching to our HTML Web browser could be reused for the Markdown Web. We only need to know if it exists and what the URL is needed to retrieve it. The search template string provides the missing piece of how to form the search query that a browser can request. Unlike the HTML Web the search UI would be part of the browser, not a web page. Markdown can&#39;t express a web form without embedded HTML so is invisible on the Markdown Web.
+
+What about running the search. We have existing heavy weight search engines we could run like Solr and OpenSearch. These can index lots of document types and reply with a JSON or XML response. We&#39;d need to have some sort of service that would turn those into Markdown results for the Markdown Web. I think we can skip them and build something lighter weight focused on the news of the Markdown Web.
+
+## How does Web search really work?
+
+Search engines can be abstracted into several parts. There is an indexer which takes a document, tokenizes it&#39;s content and adds or updates an index. A Markdown Web oriented indexer focuses on Markdown documents rather thank HTML, PDF, etc. Since Markdown documents can carry front mater (metadata), we can take advantage of that in our indexer. 
+
+How do you know what documents to index? You need a mechanism to discover what documents are available to be tokenized and indexed. This is sometimes referred to as a crawler or spider. On the early HTML web a spider would retrieve a URL, tokenize the content and add it to an index. It would collect any links found in the content and queue them to be retrieved and tokenized next. That&#39;s the simple version. To improve and simplify crawling several additional document types were developed for publication by websites. These include sitemaps and the robots.txt. The sitemap&#39;s job was to quickly identify the content available on the site and the robots.txt was the rules a crawler or spider should follow to remain polite. The Markdown Web provides an additional document, `/.well-known/toc.opml`. These three documents can provide enough to safely index a Markdown Web site or HTML Web site. A lightweight, Markdown Web oriented search engine could provide such a crawler and that could be used to index sites and provide a web service suitable for a Markdown Web browser like BonBon.
+
+## Taking things a step further
+
+I opened this post mentioning browser side search enabled by PageFind. We can take a page from PageFind and publish indexes along side our Markdown content. If a browser like [BonBon](https://github.com/scripting/bonBon &#34;GitHub repository for BonBon, HTML&#34;) or [CMarkFind](https://rsdoiel.github.io/cmarkfind/index.md &#34;Documentation on CMarkFind&#34;) is capable of using those indexes it could hold the search engine core to provide site search directly in the browser.
+
+Publicly published indexes can also be aggregated across sites. This would allow you to build a personalize search engine right in your browser for sites that publish their own indexes. It could also allow you to run a personal search engine for the Markdown Web sites you track. When you consider that Cloudflare sites publish Markdown for the HTML content, there is a large corpus of Markdown content on the web that could be included in your personal search engine.
+
+I think there is an incentive for sites to publish their own indexes. We&#39;ve seen this in site searches and the adoption of PageFind. First you control what gets indexed on your site. Second they control when the site is index. If you index as part of your publication workflow your site&#39;s indexes are always up to date. You don&#39;t wait on services like DuckDuckGo, Google, Bing et el. to catch up with your site&#39;s updates. The browser side search engine can use a manifest to determine if it needs to retrieve a fresh index or if it could use the one it cached previously. A search engine service indexer can use that same manifist to make sure they&#39;re up to date too. They even can point at your published copies rather than coping the indexes to the local system.
+
+## But wait, no one publishes there indexes today!
+
+We have a chicken and egg problem for our public index ecosystem. There are no published indexes to use in my browser&#39;s search engine today (November 26, 2026). Some sites may never publish indexes. How do we handle the bootstrap and sites that don&#39;t host public index sets? We fall back to the traditional way web search engines work. We use the sitemaps, robots.txt and the new toc.opml to identify what could be index. We could even use RSS feeds that have source markdown elements that can be indexed. We retrieve the Markdown documents and index them locally. Even our browser&#39;s bookmarks can be leveraged. This could be done by the browser for small sized Markdown Web sites. Larger sites would need a tool so you don&#39;t leave your browser running all the time. It&#39;s a solvable problem.
+
+## Key points
+
+The browser would be responsible presenting the UI needed to run a search query. The search could be a single site or cross site based on the index sets available locally or remotely. Search can also be a service provided at a known URL. This aligns well with the writer and reader paradigms of the Markdown Web. The Open Search Description Format XML or JSON file provides enough information for a browser to form the search query. Search results are just Markdown documents when produced by search engine. A browser embedded search could choose to use Markdown or any other useful UI (say something integrate into the Bookmark menu system). By standardizing the index format and schema the search engine could be implemented directly in the browser, as a local service or a remote Markdown Web service. Plenty of flexibility.
+
+I&#39;ve started an experiment, [CMarkFind](https://rsdoiel.github.io/cmarkfind/index.md) to explore this idea. Hopefully others will attempt something similar. In the meantime I&#39;ll be developing my personal search engine for the Markdown Web. If you have ideas, suggestion or other feedback you can open an issue at &#60;https://github.com/rsdoiel/cmarkfind/issues&#62;.</source:markdown>
+      <dc:creator>R. S. Doiel</dc:creator>
+      <enclosure url="https://rsdoiel.github.io/blog/2026/11/28/rethinking_web_search_p1.md" length="8777" type="text/markdown" />
+      <guid isPermaLink="false">cid://https://rsdoiel.github.io/blog/2026/11/28/rethinking_web_search_p1.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>    <item>
       <title>A Bet</title>
       <link>https://elijahpotter.dev/articles/a_bet</link>
@@ -350,9 +1193,9 @@ As usual, you can also use this squid post to talk about the security stories in
       <title>Savage Gets Real</title>
       <link>https://doc.searls.com/2026/11/27/savage-gets-real/</link>
       <description>
-        <![CDATA[For as long as I&#8217;ve known him, Chris Savage has topped my personal short list for FCC Chairman. The dude knows has been in the fray all his working life, totally knows his stuff, is freaking brilliant, and equally grounded in the real and the ideal. He&#8217;s also experienced and wise around AI, and has [&#8230;]]]>
+        <![CDATA[For as long as I&#8217;ve known him, my personal short list for FCC Chairman has been Chris Savage. The dude knows his shit, is freaking brilliant, original, and equally grounded in the real and the ideal. He&#8217;s also experienced and wise around AI, and has things to say about it you won&#8217;t hear from anyone [&#8230;]]]>
       </description>
-      <source:markdown>For as long as I’ve known him, Chris Savage has topped my personal short list for FCC Chairman. The dude knows has been in the fray all his working life, totally knows his stuff, is freaking brilliant, and equally grounded in the real and the ideal. He’s also experienced and wise around AI, and has \[…\]</source:markdown>
+      <source:markdown>For as long as I’ve known him, my personal short list for FCC Chairman has been Chris Savage. The dude knows his shit, is freaking brilliant, original, and equally grounded in the real and the ideal. He’s also experienced and wise around AI, and has things to say about it you won’t hear from anyone \[…\]</source:markdown>
       <dc:creator>Doc Searls</dc:creator>
       <guid isPermaLink="false">cid://https://doc.searls.com/?p=23066</guid>
       <category>Activism</category>
@@ -410,9 +1253,9 @@ As usual, you can also use this squid post to talk about the security stories in
       <title>On Leverage</title>
       <link>https://doc.searls.com/2026/11/27/on-leverage/</link>
       <description>
-        <![CDATA[Back when the Internet, Linux and open source were new to the world, and covering them was my beat at Linux Journal, I was often asked how one could make money with any of them, because none had a business model of its own. Their economic value, I explained, was in a form of leverage [&#8230;]]]>
+        <![CDATA[Back when the Internet, Linux and open source were still new to the world, covering them was my beat at Linux Journal. In that work, I was often asked how one could make money with any of those graces, because none had a business model of its own. Their economic value, I explained, was in [&#8230;]]]>
       </description>
-      <source:markdown>Back when the Internet, Linux and open source were new to the world, and covering them was my beat at Linux Journal, I was often asked how one could make money with any of them, because none had a business model of its own. Their economic value, I explained, was in a form of leverage \[…\]</source:markdown>
+      <source:markdown>Back when the Internet, Linux and open source were still new to the world, covering them was my beat at Linux Journal. In that work, I was often asked how one could make money with any of those graces, because none had a business model of its own. Their economic value, I explained, was in \[…\]</source:markdown>
       <dc:creator>Doc Searls</dc:creator>
       <guid isPermaLink="false">cid://https://doc.searls.com/?p=23054</guid>
       <category>Business</category>
@@ -5417,7 +6260,9 @@ The Markdown Web makes room for innovation too. For example, a server-side dynam
 We write, read and innovate. That is the simple answer. Large language models have opened the door for individuals beyond the trained programmer types to explore this space too. The Markdown Web is about content creators not publishers. It&#39;s about personal innovation not corporations. It&#39;s about us readers. Think about a search engine like [Marginalia](https://marginalia-search.com/) that returned Markdown content instead of HTML when requested with the text/markdown content type. Many have assumed that search is a solved problem, but that isn&#39;t true. Do search engines even need to be centralized at all? Why not have the browser build in the capabilities of PageFind for sites you visit by aggregating the indexes of those sites through its own search interface? This could be done without shipping JavaScript and WASM-encoded indexes, by leveraging the `.well-known/toc.opml` files you encounter along with existing services like [OAI-PMH](https://en.wikipedia.org/wiki/Open_Archives_Initiative_Protocol_for_Metadata_Harvesting) or even the API of sites like the Wayback Machine and the Internet Archive. It would be cool if Wikipedia provided a Markdown Web view of content; that would be a huge boost. 
 
 So, as Dave suggests in the [Big Undo](https://dave.writersweb.org/scripting/2026/10/26/233752.md), this is a reset that opens the Web back up to all of us. We just need to embrace it.</source:markdown>
+      <dc:creator>R. S. Doiel</dc:creator>
       <enclosure url="https://rsdoiel.github.io/blog/2026/11/22/The_Markdown_Web.md" length="10971" type="text/markdown" />
+      <guid isPermaLink="false">cid://https://rsdoiel.github.io/blog/2026/11/22/The_Markdown_Web.html</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>    <item>
       <title>GSoC 2026: llvm-advisor - Optimization Remarks &#38; Visualizations</title>
@@ -15892,12 +16737,12 @@ So we&#39;ll be back to double-digit megabytes RAM and megaHertz class CPUs, if 
 
 ![comment count unavailable](https://www.dreamwidth.org/tools/commentcount?user=liam_on_linux&#38;ditemid=100119) comments</source:markdown>
       <guid isPermaLink="false">cid://https://liam-on-linux.dreamwidth.org/100119.html</guid>
-      <category>tcpip</category>
       <category>networking</category>
+      <category>tcpip</category>
       <category>llms</category>
+      <category>tech</category>
       <category>geopolitics</category>
       <category>climate change</category>
-      <category>tech</category>
       <pubDate>Sun, 15 Nov 2026 13:50:10 +0000</pubDate>
     </item>    <item>
       <title>R-E-S-P-E-C-T</title>
@@ -16720,9 +17565,9 @@ Well that&#39;s no fun.
 ![comment count unavailable](https://www.dreamwidth.org/tools/commentcount?user=liam_on_linux&#38;ditemid=99912) comments</source:markdown>
       <guid isPermaLink="false">cid://https://liam-on-linux.dreamwidth.org/99912.html</guid>
       <category>nas</category>
-      <category>freebsd</category>
-      <category>freecore</category>
       <category>hp microserver</category>
+      <category>freecore</category>
+      <category>freebsd</category>
       <category>truenas</category>
       <pubDate>Sat, 14 Nov 2026 20:26:10 +0000</pubDate>
     </item>    <item>
@@ -24024,7 +24869,7 @@ La entrada [Los días de Poncho (FICM 2026): rimas y versos para madurar](https:
           <p>The women of Afghanistan were awarded the Chatham House Prize 2026 at a ceremony on Monday 9 November.</p><p>Chatham House recognized the women of Afghanistan for their courage and resilience in the face of systematic gender persecution by the Taliban, and for their determination to defend the rights and futures of women and girls.</p><p>Speaking on a panel that brought together women from the Afghan diaspora, Zahra Joya, the founder and Editor-in-Chief of Rukhshana Media, said the prize <span style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(30, 30, 30);display:inline !important;float:none;font-family:charter, Garamond, Baskerville, &quot;Hoefler Text&quot;, &quot;Times New Roman&quot;, serif;font-size:20px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">‘</span>sends a powerful message that the world will not forget about us. They will listen to us. They will see our strength and power’.</p><p>In a conversation with BBC Chief International Correspondent Lyse Doucet, who moderated the panel, former Chatham House Academy Associate Shaharzad Akbar said that for girls denied an education in Afghanistan the Chatham House Prize shows them ‘they are being remembered, that they are not forgotten’. That, she said, ‘gives them courage’.</p><p>Dr Orzala Nemat, the founder and director of Development Research Group LTD, highlighted the voices of the women humanitarian aid workers with whom she collaborates, who asked that the audience help to ‘continue to raise our voices for girls’ education, continue to raise our voices for our right to work’.</p><p>Fawzia Koofi, former Deputy Speaker of the Parliament of Afghanistan and President of the Board of Women for Afghanistan, said the Taliban practised double standards in prohibiting girls from accessing secondary and higher education. ‘They have modernized themselves for their own daughters, not for our girls. Their own daughters go to school, university, probably the best universities in the world, but our daughters are confined,’ she said.</p><p>Assessing the international community’s engagement with Afghanistan, specifically the UK<span style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(30, 30, 30);display:inline !important;float:none;font-family:charter, Garamond, Baskerville, &quot;Hoefler Text&quot;, &quot;Times New Roman&quot;, serif;font-size:20px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">’</span>s halt on issuing study visas to nationals from certain countries including Afghanistan, Dr Benafsha Yaqoobi, founder and director of The Rahyab Initiative, said the ‘world has failed us in fulfilling their responsibility towards Afghanistan’. &nbsp;</p><div data-entity-type="media" data-entity-uuid="285d7448-8433-4cd6-8770-6ccb08b284d5" data-embed-button="media" data-entity-embed-display="view_mode:media.embed" class="align-right embedded-entity embed" data-langcode="en" data-entity-embed-display-settings="[]">
         <figure class="media media-embed media-video">
           
-                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Chatham House Prize 2026 | The Women of Afghanistan&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-75&quot; src=&quot;https://www.youtube.com/embed/QPw4X5a4bwk?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
+                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Chatham House Prize 2026 | The Women of Afghanistan&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-36&quot; src=&quot;https://www.youtube.com/embed/QPw4X5a4bwk?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
         &lt;/div&gt;
         " class="video-embed-field-lazy"><img src="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/video_thumbnails/QPw4X5a4bwk.jpg?itok=0ryDr--L" width="750" height="422" alt loading="lazy">
         
@@ -28918,890 +29763,6 @@ I’m [MJ Pooladkhay](https://pooladkhay.com), and for the past couple of months
 Both are fun pieces of work on their own, but they are really the first steps of a bigger effort with two directions:</source:markdown>
       <guid isPermaLink="false">cid://https://www.redox-os.org/news/virtualized-redox/</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>They Voted</title>
-      <link>https://heathercoxrichardson.substack.com/p/they-voted</link>
-      <description>
-        <![CDATA[To read this letter, click here:]]>
-      </description>
-      <source:markdown>To read this letter, click here:</source:markdown>
-      <dc:creator>Heather Cox Richardson</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/223957061/6cde5d9169e01b3c9a7f53372b9949ce.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/they-voted</guid>
-      <pubDate>Sat, 07 Nov 2026 23:10:23 +0000</pubDate>
-    </item>    <item>
-      <title>Multipolarity, neutrality and peace</title>
-      <link>https://branko2f7.substack.com/p/multipolarity-neutrality-and-peace</link>
-      <description>
-        <![CDATA[Why the world peace depends on small counties&#8217; not taking sides?]]>
-      </description>
-      <source:markdown>Why the world peace depends on small counties’ not taking sides?</source:markdown>
-      <dc:creator>Branko Milanovic</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/d1bcbe82-5e5e-41e5-afad-4160e4d42bd6_933x611.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://branko2f7.substack.com/p/multipolarity-neutrality-and-peace</guid>
-      <pubDate>Sat, 07 Nov 2026 22:18:56 +0000</pubDate>
-    </item>    <item>
-      <title>The Morning After on Bourbon Street</title>
-      <link>https://danismart.substack.com/p/the-morning-after-on-bourbon-street</link>
-      <description>
-        <![CDATA[A party we weren&#8217;t invited to, a morning swept clean, and the fragile hope floating over the French Quarter after the 2026 midterms.]]>
-      </description>
-      <source:markdown>A party we weren’t invited to, a morning swept clean, and the fragile hope floating over the French Quarter after the 2026 midterms.</source:markdown>
-      <dc:creator>Dani Smart</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/d33bf3f1-4483-409b-99f5-6f98d31b4cb0_1200x630.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://danismart.substack.com/p/the-morning-after-on-bourbon-street</guid>
-      <pubDate>Sat, 07 Nov 2026 19:23:55 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a183637</link>
-      <description>
-        <![CDATA[And this is what my <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F07%2F181537.md&fbclid=IwY2xjawVcTb9leHRuA2FlbQIxMABwZG9mBWJyaWQRMVEwcDRTWlBWb1RKR0dhQ1ZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfhUGKUrpim5I-fZ4Zmxqo9TGFMOQb6WeBKlgzvGnI_60ovwLAm7x1QqgGBcg_aem_kc_8lec8YL7GIociDxlv2Q">long-form Markdown-based posts</a> look like.]]>
-      </description>
-      <source:markdown>And this is what my [long-form Markdown-based posts](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F07%2F181537.md&#38;fbclid=IwY2xjawVcTb9leHRuA2FlbQIxMABwZG9mBWJyaWQRMVEwcDRTWlBWb1RKR0dhQ1ZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfhUGKUrpim5I-fZ4Zmxqo9TGFMOQb6WeBKlgzvGnI_60ovwLAm7x1QqgGBcg_aem_kc_8lec8YL7GIociDxlv2Q) look like.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a183637</guid>
-      <pubDate>Sat, 07 Nov 2026 18:36:37 +0000</pubDate>
-    </item>    <item>
-      <title>Flushing is a cultural center!??</title>
-      <link>http://scripting.com/2026/11/07/181537.html?title=flushingIsACulturalCenter</link>
-      <description>
-        <![CDATA[<p><img class="imgRightMargin" src="https://imgs.scripting.com/2026/11/07/abdulElSayed.png" border="0" style="float: right; padding-left: 25px; padding-bottom: 10px; padding-top: 10px; padding-right: 15px;"><a href="https://x.com/Taniel/status/2118879907040411772">This is so heartening</a>. America never disappeared, it just was asleep, lulled into naivete by the dashing figure Trump cast on his TV show, and he said some of the right things in his 2016 campaign. Truthful things people had never heard from a candidate and wanted to hear and wanted to believe something would be done to make it better. I got this perspective listening to Dave Chappelle explain it. And Trump helped us buy straight talk from candidates. We're getting it now from the new crop of inspiring senators and governors. Remarkable times we live in, such highs and lows. </p>
-        <p>People from NY, such as myself, saw right through him. A typical bully -- we knew these people in grade school. There are people in my freaking family who are like Trump on a personality level. They push people around, but if you stand your ground they fade away.</p>
-        <p>Well now we've gotten together -- that's all we ever had to do -- work with each other -- and remember the greatness of the country that gave a home to us or our ancestors. We have not only got a big heart but we're also collectively smart enough to know that we always need to be growing, and for that we need fresh new citizens from around the world to keep things interesting. </p>
-        <p>I grew up in Flushing, NY -- part of NYC -- which was a sleepy Queens neighborhood made up of mostly Catholic and Jewish families when I was a child. Over the years, it became more Chinese and Korean. And it now has one of the best bagel places in the city. Everything is more alive there now. Main Street is both familiar and foreign. </p>
-        <p>(Utopia Bagels, on Utopia Parkway, technically in Whitestone.)</p>
-        <p>My mother, a refugee from the German Nazis as a child, didn't like that the neighborhood was changing, but I think it's fine, it's what makes the US and NY in particular so great. And while I still love a NYC diner breakfast or deli lunch, the Chinese and Korean food in Flushing is world-renowned and very tasty. </p>
-        <p>It still freaks me out that Flushing is famous for something so totally un-Flushing! </p>
-        <p><b>This election was like the 2008 election on steroids</b>. We saw the election of Obama as a turning point. It was, but after his term was over, we snapped back to our slavery roots in reaction. This year, we re-asserted our love of country, not wanting to deprive the US of the fresh inspiration of immigrants of all races and genders, faiths, and and beliefs both religious and political. And once we, collectively, saw the aftermath of our turn toward fascism said, passionately -- no way, not here. The US is a melting pot. And we're <i>good</i> at it. </p>
-        <p>No one knew until Tuesday whether the old America of our parents and grandparents was still here, thankfully it is. </p>
-        <p>Now we have to continue to work together, to acknowledge our differences but also celebrate what we agree on. We are a democracy. We elect leaders but it is <i>our</i> country. The Trumps are still struggling with that, but don't ever forget it. This is the country that works, going through a really rough period.</p>]]>
-      </description>
-      <source:markdown>![](https://imgs.scripting.com/2026/11/07/abdulElSayed.png)[This is so heartening](https://x.com/Taniel/status/2118879907040411772). America never disappeared, it just was asleep, lulled into naivete by the dashing figure Trump cast on his TV show, and he said some of the right things in his 2016 campaign. Truthful things people had never heard from a candidate and wanted to hear and wanted to believe something would be done to make it better. I got this perspective listening to Dave Chappelle explain it. And Trump helped us buy straight talk from candidates. We&#39;re getting it now from the new crop of inspiring senators and governors. Remarkable times we live in, such highs and lows.
-
-People from NY, such as myself, saw right through him. A typical bully -- we knew these people in grade school. There are people in my freaking family who are like Trump on a personality level. They push people around, but if you stand your ground they fade away.
-
-Well now we&#39;ve gotten together -- that&#39;s all we ever had to do -- work with each other -- and remember the greatness of the country that gave a home to us or our ancestors. We have not only got a big heart but we&#39;re also collectively smart enough to know that we always need to be growing, and for that we need fresh new citizens from around the world to keep things interesting.
-
-I grew up in Flushing, NY -- part of NYC -- which was a sleepy Queens neighborhood made up of mostly Catholic and Jewish families when I was a child. Over the years, it became more Chinese and Korean. And it now has one of the best bagel places in the city. Everything is more alive there now. Main Street is both familiar and foreign.
-
-(Utopia Bagels, on Utopia Parkway, technically in Whitestone.)
-
-My mother, a refugee from the German Nazis as a child, didn&#39;t like that the neighborhood was changing, but I think it&#39;s fine, it&#39;s what makes the US and NY in particular so great. And while I still love a NYC diner breakfast or deli lunch, the Chinese and Korean food in Flushing is world-renowned and very tasty.
-
-It still freaks me out that Flushing is famous for something so totally un-Flushing!
-
-**This election was like the 2008 election on steroids**. We saw the election of Obama as a turning point. It was, but after his term was over, we snapped back to our slavery roots in reaction. This year, we re-asserted our love of country, not wanting to deprive the US of the fresh inspiration of immigrants of all races and genders, faiths, and and beliefs both religious and political. And once we, collectively, saw the aftermath of our turn toward fascism said, passionately -- no way, not here. The US is a melting pot. And we&#39;re _good_ at it.
-
-No one knew until Tuesday whether the old America of our parents and grandparents was still here, thankfully it is.
-
-Now we have to continue to work together, to acknowledge our differences but also celebrate what we agree on. We are a democracy. We elect leaders but it is _our_ country. The Trumps are still struggling with that, but don&#39;t ever forget it. This is the country that works, going through a really rough period.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07/181537.html</guid>
-      <pubDate>Sat, 07 Nov 2026 18:15:37 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a173030</link>
-      <description>
-        <![CDATA[<a href="https://demo.rss.chat/?id=801">I wrote a post</a> on demo.rss.chat and you can <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fdemo.bonbonweb.org%2Fdemo.rss.chat%2Fdave%2F2026%2F11%2F07%2F801.md">read it</a> on BonBonWeb. Markdown and RSS 2.0. We will provide a user-level way to connect between the two, but we're still a few steps from that. Today we proved that once we have the UI for setting it up, it should "just work." <i>Small parts loosely joined.</i>]]>
-      </description>
-      <source:markdown>[I wrote a post](https://demo.rss.chat/?id=801) on demo.rss.chat and you can [read it](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdemo.bonbonweb.org%2Fdemo.rss.chat%2Fdave%2F2026%2F11%2F07%2F801.md) on BonBonWeb. Markdown and RSS 2.0. We will provide a user-level way to connect between the two, but we&#39;re still a few steps from that. Today we proved that once we have the UI for setting it up, it should &#34;just work.&#34; _Small parts loosely joined._</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a173030</guid>
-      <pubDate>Sat, 07 Nov 2026 17:30:30 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a172254</link>
-      <description>
-        <![CDATA[What the big tech companies don't get is that independent developers can come up with big ideas and if they put limits in the way of those ideas being done in their world, then they aren't the <a href="https://en.wikipedia.org/wiki/Petri_dish">petri dish</a> or <a href="http://scripting.com/stories/2007/04/28/twitterAsCoralReef.html">coral reef</a> they aspire to be.]]>
-      </description>
-      <source:markdown>What the big tech companies don&#39;t get is that independent developers can come up with big ideas and if they put limits in the way of those ideas being done in their world, then they aren&#39;t the [petri dish](https://en.wikipedia.org/wiki/Petri_dish) or [coral reef](http://scripting.com/stories/2007/04/28/twitterAsCoralReef.html) they aspire to be.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a172254</guid>
-      <pubDate>Sat, 07 Nov 2026 17:22:54 +0000</pubDate>
-    </item>    <item>
-      <title>Slow inefficient (non-derogatory) guestbook</title>
-      <link>https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/</link>
-      <description>
-        <![CDATA[<p>I made a <a href="https://kwon.nyc/guestbook">guestbook</a>, like we used to have in the old days, except this one has a physical component. It&rsquo;s pretty inefficient and impractical, and I love it. My soul has been yearning to decouple the &lt;making of a Thing&gt; from &lt;being productive&gt; and to rediscover the joy of making things that are not really necessary but just fun. And, connected to the internet but with an IRL component. I got an old thermal receipt printer years ago (2019, according to the purchase confirmation email) that I was going to use for an Arduino project with the intention of doing something clever with it, but never did, until I felt a random spark of intrinsic motivation amongst the sea of external demands on my time and attention. Story of my life.</p>
-        <p>This project was kind of a nice meditation on connection and translating the virtual into the physical and back again. This is what it looks like right now:</p>
-        <figure>
-            <img loading="lazy" src="https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/first-test-print_hu_91c89f9f0255e8a3.webp" srcset="https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/first-test-print_hu_dabed946e50a13f.webp 800w, https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/first-test-print_hu_91c89f9f0255e8a3.webp 1152w" sizes="(max-width: 1152px) 100vw, 1152px" alt="Photo of the actual setup, with the receipt printer and Pi connected via UART. A test receipt is seen " width="1152" height="1536" />
-        
-            <figcaption><p>IRL version of the setup</p></figcaption>
-        </figure><p>There&rsquo;s nothing like having struggled with something that just wasn&rsquo;t working, and then the  euphoria of the moment where it just&hellip; works. I was intimidated by using breadboard wires, because they seemed so VISCERAL, and how I am supposed to know which wire goes where?</p>
-        <p>Well, you&rsquo;re not going to believe this, but the green wire connects to the—wait for it—other green wire (!). Who knew.</p>
-        <p>Speaking of viscera, it kind of reminded me of doing kidney transplants where you have to hook up all the pipes correctly (anastomose vein to vein first, then artery to artery), release the floodgates (unclamp the vessels to perfuse blood to the new kidney) and cross your fingers (metaphorically speaking). If everything goes right, the new kidney turns a nice deep pinkish color and starts making urine within seconds (you literally see pee coming out of the open ureter) and then you know you can safely implant it into the bladder.</p>
-        <p>Anyway, it&rsquo;s a very nice feeling when something you&rsquo;ve been working on actually works and you can see and hear and feel it working whether it&rsquo;s a transplanted kidney that makes urine or a raspberry pi receipt printer that prints receipts.</p>
-        <p>I have gotten some very nice messages and was honestly very overwhelmed initially &ndash; the internet is not really known for being a kind place for person to person connection these days, but seeing these messages print out one by one and reading them has been very uplifting. I received some messages from people who remembered my old blog from almost a quarter of a century ago when I was probably writing about my favorite tv shows and complaining about medical school (lol), and messages from newer internet neighbors through Mastodon and Bluesky, and emails from people ABOUT the actual guestbook, and it is all just very warm and fuzzy.</p>
-        <p>I did have two hiccups including a small set (I think 3-5) of lost tickets :( which was entirely my fault because in my state of pure unadulterated bliss of having gotten things working, I forgot that paper is a finite resource and the paper roll ran out in the middle of printing a batch and I had it set so that the submissions are deleted after being sent to the printer, and the printer is not smart enough to stop if it&rsquo;s out of paper, so they are lost forever. I am sad about that<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> and if you had submitted a message on or around Oct 22-23 and didn&rsquo;t see it on the page, I&rsquo;m sorry, and if you want, you should be able to try again now. In addition to obsessively checking the paper supply manually before printing now, I also have the data stored on the Pi for 7 days before deletion now.</p>
-        <p>The other hiccup was spam (massive eyeroll) which necessitated some basic spam protections which are now in place (knock on wood).</p>
-        <p>Anywho this is roughly how it works (I apologize for the terrible quality image; apparently the frequency of the overhead fluorescent lighting conflicts with my phone camera leading to the zebra stripe effect, and I&rsquo;m too lazy to re-do it):</p>
-        <figure>
-            <img loading="lazy" src="https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/guestbook-full-schematic_hu_fe15716e854c9f1f.webp" srcset="https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/guestbook-full-schematic_hu_13d3b212c958a4b2.webp 800w, https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/guestbook-full-schematic_hu_fe15716e854c9f1f.webp 1600w" sizes="(max-width: 1200px) 100vw, 1200px" alt="Full schematic diagram of the printer setup" width="1600" height="1139" />
-        
-            <figcaption><p>Life of a guestbook submission</p></figcaption>
-        </figure><p>Step by step showing which parts are in the physical world, virtual world, or both:</p>
-        <table>
-          <thead>
-              <tr>
-                  <th>Step</th>
-                  <th>What</th>
-                  <th>Physical</th>
-                  <th>Virtual</th>
-                  <th>Notes</th>
-              </tr>
-          </thead>
-          <tbody>
-              <tr>
-                  <td>1</td>
-                  <td>Visitor submits form</td>
-                  <td>x</td>
-                  <td>x</td>
-                  <td>This was the last part I built even tho it&rsquo;s the first thing you see</td>
-              </tr>
-              <tr>
-                  <td>2</td>
-                  <td>Form data goes to Firebase</td>
-                  <td></td>
-                  <td>x</td>
-                  <td>Spent a good bit of time noodling on the best way to handle the data. Ended up choosing Firebase but also considered a form-forwarder like Formspree that would send submissions as email that Pi could then access through IMAP.</td>
-              </tr>
-              <tr>
-                  <td>3</td>
-                  <td>Pi poller script pulls data from Firebase</td>
-                  <td>x</td>
-                  <td>x</td>
-                  <td>Set this up to run automagically when the Pi is physically switched on</td>
-              </tr>
-              <tr>
-                  <td>4</td>
-                  <td>Pi tells printer to print tickets</td>
-                  <td>x</td>
-                  <td></td>
-                  <td>(Also from the poller script)</td>
-              </tr>
-              <tr>
-                  <td>5</td>
-                  <td>Tickets are printed</td>
-                  <td>x</td>
-                  <td></td>
-                  <td>This is the fun part!</td>
-              </tr>
-              <tr>
-                  <td>6</td>
-                  <td>Kwon separates tickets and scans to iCloud Drive</td>
-                  <td>x</td>
-                  <td></td>
-                  <td>Also fun. I have to hand rip the paper and get to read each one. I am not very familiar with iCloud Drive and find it cumbersome to work with but this seemed like the lowest barrier approach to get the physical tickets back into the virtual world on an ongoing basis.</td>
-              </tr>
-              <tr>
-                  <td>7</td>
-                  <td>Local processing scripts process images</td>
-                  <td></td>
-                  <td>x</td>
-                  <td>Learned more about the Apple developer ecosystem here with Swift and Apple&rsquo;s version of OCR which is called &ldquo;Vision&rdquo;. Also decided to obscure email addresses but show URLs.</td>
-              </tr>
-              <tr>
-                  <td>8</td>
-                  <td>Hugo generates guestbook webpage with updated tickets</td>
-                  <td></td>
-                  <td>x</td>
-                  <td>Standard Hugo templating here</td>
-              </tr>
-          </tbody>
-        </table>
-        <p>I store the Pi + printer in my studio, so the submissions are queued up and get printed only when I&rsquo;m physically there, which is usually a couple times a week. There&rsquo;s more detail on how it&rsquo;s wired up in the <a href="https://github.com/rjkwon/blog/tree/main/scripts/guestbook">README</a> in my repo.</p>
-        <p>I&rsquo;m now working on building a small custom plywood box to house the setup, which I&rsquo;ve also never done before and honestly isn&rsquo;t going very well. I&rsquo;m coping badly. Literally &ndash; I <a href="https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/coping.jpg">tried using a coping saw</a> for the first time and I <a href="https://www.youtube.com/watch?v=2IRcM9qwDwo">just</a> &ndash;</p>
-        <p>Here are some other guestbooks by internet neighbors (if you have one you can email me the link and I&rsquo;ll sign it and add it here):</p>
-        <ul>
-        <li><a href="https://burgeonlab.com/guestbook/">https://burgeonlab.com/guestbook/</a></li>
-        <li><a href="https://zinzy.website/guestbook/">https://zinzy.website/guestbook/</a></li>
-        <li><a href="https://jeddacp.me/guestbook/">https://jeddacp.me/guestbook/</a></li>
-        <li><a href="https://bjhess.com/guestbook">https://bjhess.com/guestbook</a></li>
-        <li><a href="https://vhbelvadi.com/guestbook">https://vhbelvadi.com/guestbook</a></li>
-        <li><a href="https://lr0.org/guestbook/">https://lr0.org/guestbook/</a></li>
-        <li><a href="https://lunarloony.co.uk/guestbook/">https://lunarloony.co.uk/guestbook/</a></li>
-        <li><a href="https://bluebottles.bearblog.dev/guestbook/">https://bluebottles.bearblog.dev/guestbook/</a></li>
-        <li><a href="https://www.yourworldoftext.com/~talyssa.txt/">https://www.yourworldoftext.com/~talyssa.txt/</a></li>
-        <li><a href="https://www.yourworldoftext.com/~skw">https://www.yourworldoftext.com/~skw</a></li>
-        </ul>
-        <p>Other resources that were helpful in my journey:</p>
-        <ul>
-        <li><a href="https://cdn-learn.adafruit.com/downloads/pdf/networked-thermal-printer-using-cups-and-raspberry-pi.pdf">https://cdn-learn.adafruit.com/downloads/pdf/networked-thermal-printer-using-cups-and-raspberry-pi.pdf</a></li>
-        <li><a href="https://www.youtube.com/watch?v=r6KvQShmRJg">https://www.youtube.com/watch?v=r6KvQShmRJg</a></li>
-        <li><a href="https://simon-says.info/2014/2014-05-28-cashinotech-csn-a2-t-thermal-printer">https://simon-says.info/2014/2014-05-28-cashinotech-csn-a2-t-thermal-printer</a></li>
-        <li><a href="https://github.com/exciting-io/printer/wiki/Making-your-own-printer-with-a-Raspberry-Pi">https://github.com/exciting-io/printer/wiki/Making-your-own-printer-with-a-Raspberry-Pi</a></li>
-        <li><a href="https://developer.apple.com/documentation/vision/recognizing-text-in-images">https://developer.apple.com/documentation/vision/recognizing-text-in-images</a></li>
-        </ul>
-        <div class="footnotes" role="doc-endnotes">
-        <hr>
-        <ol>
-        <li id="fn:1">
-        <p>it&rsquo;s sad but I got even sadder thinking about how those were real messages from real people that have been lost to the ether but meanwhile I buy one thing at a store with a credit card or have one meal at a restaurant via some reservation platform and for the rest of time I have to get emails or text messages from bots asking me to provide a rating and review of the thing or a reminder that I can get 10% off if I come back and spend more money at the establishment and so on and so forth&hellip; makes me so cranky. Sometimes I wanna just be like&hellip; guys. what are we doing. Like how there&rsquo;s a Whole Foods on the Gowanus Canal which is an EPA superfund site. There&rsquo;s something about buying organic vegetables and free range heirloom eggs from a store built next to a toxic dump (I&rsquo;m not exaggerating&hellip; I can walk 10 steps from the &ldquo;waterfront&rdquo; into the store entrance) that makes me feel like we have really lost the plot.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
-        </li>
-        </ol>
-        </div>]]>
-      </description>
-      <source:markdown>I made a [guestbook](https://kwon.nyc/guestbook), like we used to have in the old days, except this one has a physical component. It’s pretty inefficient and impractical, and I love it. My soul has been yearning to decouple the &#60;making of a Thing&#62; from &#60;being productive&#62; and to rediscover the joy of making things that are not really necessary but just fun. And, connected to the internet but with an IRL component. I got an old thermal receipt printer years ago (2019, according to the purchase confirmation email) that I was going to use for an Arduino project with the intention of doing something clever with it, but never did, until I felt a random spark of intrinsic motivation amongst the sea of external demands on my time and attention. Story of my life.
-
-This project was kind of a nice meditation on connection and translating the virtual into the physical and back again. This is what it looks like right now:
-
-![Photo of the actual setup, with the receipt printer and Pi connected via UART. A test receipt is seen ](https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/first-test-print_hu_91c89f9f0255e8a3.webp)
-
-IRL version of the setup
-
-There’s nothing like having struggled with something that just wasn’t working, and then the euphoria of the moment where it just… works. I was intimidated by using breadboard wires, because they seemed so VISCERAL, and how I am supposed to know which wire goes where?
-
-Well, you’re not going to believe this, but the green wire connects to the—wait for it—other green wire (!). Who knew.
-
-Speaking of viscera, it kind of reminded me of doing kidney transplants where you have to hook up all the pipes correctly (anastomose vein to vein first, then artery to artery), release the floodgates (unclamp the vessels to perfuse blood to the new kidney) and cross your fingers (metaphorically speaking). If everything goes right, the new kidney turns a nice deep pinkish color and starts making urine within seconds (you literally see pee coming out of the open ureter) and then you know you can safely implant it into the bladder.
-
-Anyway, it’s a very nice feeling when something you’ve been working on actually works and you can see and hear and feel it working whether it’s a transplanted kidney that makes urine or a raspberry pi receipt printer that prints receipts.
-
-I have gotten some very nice messages and was honestly very overwhelmed initially – the internet is not really known for being a kind place for person to person connection these days, but seeing these messages print out one by one and reading them has been very uplifting. I received some messages from people who remembered my old blog from almost a quarter of a century ago when I was probably writing about my favorite tv shows and complaining about medical school (lol), and messages from newer internet neighbors through Mastodon and Bluesky, and emails from people ABOUT the actual guestbook, and it is all just very warm and fuzzy.
-
-I did have two hiccups including a small set (I think 3-5) of lost tickets :( which was entirely my fault because in my state of pure unadulterated bliss of having gotten things working, I forgot that paper is a finite resource and the paper roll ran out in the middle of printing a batch and I had it set so that the submissions are deleted after being sent to the printer, and the printer is not smart enough to stop if it’s out of paper, so they are lost forever. I am sad about that[1](#fn:1) and if you had submitted a message on or around Oct 22-23 and didn’t see it on the page, I’m sorry, and if you want, you should be able to try again now. In addition to obsessively checking the paper supply manually before printing now, I also have the data stored on the Pi for 7 days before deletion now.
-
-The other hiccup was spam (massive eyeroll) which necessitated some basic spam protections which are now in place (knock on wood).
-
-Anywho this is roughly how it works (I apologize for the terrible quality image; apparently the frequency of the overhead fluorescent lighting conflicts with my phone camera leading to the zebra stripe effect, and I’m too lazy to re-do it):
-
-![Full schematic diagram of the printer setup](https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/guestbook-full-schematic_hu_fe15716e854c9f1f.webp)
-
-Life of a guestbook submission
-
-Step by step showing which parts are in the physical world, virtual world, or both:
-
-StepWhatPhysicalVirtualNotes1Visitor submits formxxThis was the last part I built even tho it’s the first thing you see2Form data goes to FirebasexSpent a good bit of time noodling on the best way to handle the data. Ended up choosing Firebase but also considered a form-forwarder like Formspree that would send submissions as email that Pi could then access through IMAP.3Pi poller script pulls data from FirebasexxSet this up to run automagically when the Pi is physically switched on4Pi tells printer to print ticketsx(Also from the poller script)5Tickets are printedxThis is the fun part!6Kwon separates tickets and scans to iCloud DrivexAlso fun. I have to hand rip the paper and get to read each one. I am not very familiar with iCloud Drive and find it cumbersome to work with but this seemed like the lowest barrier approach to get the physical tickets back into the virtual world on an ongoing basis.7Local processing scripts process imagesxLearned more about the Apple developer ecosystem here with Swift and Apple’s version of OCR which is called “Vision”. Also decided to obscure email addresses but show URLs.8Hugo generates guestbook webpage with updated ticketsxStandard Hugo templating here
-
-I store the Pi + printer in my studio, so the submissions are queued up and get printed only when I’m physically there, which is usually a couple times a week. There’s more detail on how it’s wired up in the [README](https://github.com/rjkwon/blog/tree/main/scripts/guestbook) in my repo.
-
-I’m now working on building a small custom plywood box to house the setup, which I’ve also never done before and honestly isn’t going very well. I’m coping badly. Literally – I [tried using a coping saw](https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/coping.jpg) for the first time and I [just](https://www.youtube.com/watch?v=2IRcM9qwDwo) –
-
-Here are some other guestbooks by internet neighbors (if you have one you can email me the link and I’ll sign it and add it here):
-
-- [https://burgeonlab.com/guestbook/](https://burgeonlab.com/guestbook/)
-- [https://zinzy.website/guestbook/](https://zinzy.website/guestbook/)
-- [https://jeddacp.me/guestbook/](https://jeddacp.me/guestbook/)
-- [https://bjhess.com/guestbook](https://bjhess.com/guestbook)
-- [https://vhbelvadi.com/guestbook](https://vhbelvadi.com/guestbook)
-- [https://lr0.org/guestbook/](https://lr0.org/guestbook/)
-- [https://lunarloony.co.uk/guestbook/](https://lunarloony.co.uk/guestbook/)
-- [https://bluebottles.bearblog.dev/guestbook/](https://bluebottles.bearblog.dev/guestbook/)
-- [https://www.yourworldoftext.com/~talyssa.txt/](https://www.yourworldoftext.com/~talyssa.txt/)
-- [https://www.yourworldoftext.com/~skw](https://www.yourworldoftext.com/~skw)
-
-Other resources that were helpful in my journey:
-
-- [https://cdn-learn.adafruit.com/downloads/pdf/networked-thermal-printer-using-cups-and-raspberry-pi.pdf](https://cdn-learn.adafruit.com/downloads/pdf/networked-thermal-printer-using-cups-and-raspberry-pi.pdf)
-- [https://www.youtube.com/watch?v=r6KvQShmRJg](https://www.youtube.com/watch?v=r6KvQShmRJg)
-- [https://simon-says.info/2014/2014-05-28-cashinotech-csn-a2-t-thermal-printer](https://simon-says.info/2014/2014-05-28-cashinotech-csn-a2-t-thermal-printer)
-- [https://github.com/exciting-io/printer/wiki/Making-your-own-printer-with-a-Raspberry-Pi](https://github.com/exciting-io/printer/wiki/Making-your-own-printer-with-a-Raspberry-Pi)
-- [https://developer.apple.com/documentation/vision/recognizing-text-in-images](https://developer.apple.com/documentation/vision/recognizing-text-in-images)
-
-* * *
-
-1. it’s sad but I got even sadder thinking about how those were real messages from real people that have been lost to the ether but meanwhile I buy one thing at a store with a credit card or have one meal at a restaurant via some reservation platform and for the rest of time I have to get emails or text messages from bots asking me to provide a rating and review of the thing or a reminder that I can get 10% off if I come back and spend more money at the establishment and so on and so forth… makes me so cranky. Sometimes I wanna just be like… guys. what are we doing. Like how there’s a Whole Foods on the Gowanus Canal which is an EPA superfund site. There’s something about buying organic vegetables and free range heirloom eggs from a store built next to a toxic dump (I’m not exaggerating… I can walk 10 steps from the “waterfront” into the store entrance) that makes me feel like we have really lost the plot. [↩︎](#fnref:1)</source:markdown>
-      <guid isPermaLink="false">cid://https://kwon.nyc/notes/slow-inefficient-non-derogatory-guestbook/</guid>
-      <pubDate>Sat, 07 Nov 2026 17:14:21 +0000</pubDate>
-    </item>    <item>
-      <title>Computer History</title>
-      <link>https://doc.searls.com/2026/11/07/computer-history/</link>
-      <description>
-        <![CDATA[I invested (not just spent) this last week at the Computer History Museum here in Silicon Valley, enjoying a series of unconferences, each building toward, and on, the wacky, vast, sometimes scary, but mostly promising capabilities of AI—especially of the personal kind. I&#8217;ll have more to say about those when my links can go to [&#8230;]]]>
-      </description>
-      <source:markdown>I invested (not just spent) this last week at the Computer History Museum here in Silicon Valley, enjoying a series of unconferences, each building toward, and on, the wacky, vast, sometimes scary, but mostly promising capabilities of AI—especially of the personal kind. I’ll have more to say about those when my links can go to \[…\]</source:markdown>
-      <dc:creator>Doc Searls</dc:creator>
-      <guid isPermaLink="false">cid://https://doc.searls.com/2026/11/07/computer-history/</guid>
-      <category>AI</category>
-      <category>Artificial Intelligence</category>
-      <category>Business</category>
-      <category>Geology</category>
-      <category>language</category>
-      <category>MyTerms (IEEE P7012)</category>
-      <category>Politics</category>
-      <category>Story</category>
-      <pubDate>Sat, 07 Nov 2026 15:58:48 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a155034</link>
-      <description>
-        <![CDATA[<a href="https://x.com/davewiner/status/2119094415285465426">Poll</a>: If we want democracy we have to have a web that isn't controlled by the big tech companies.]]>
-      </description>
-      <source:markdown>[Poll](https://x.com/davewiner/status/2119094415285465426): If we want democracy we have to have a web that isn&#39;t controlled by the big tech companies.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a155034</guid>
-      <pubDate>Sat, 07 Nov 2026 15:50:34 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a154042</link>
-      <description>
-        <![CDATA[BTW, this is what the <a href="https://dave.writersweb.org/scripting/2026/11/06.md?format=markdown">MD version</a> of one of my blog posts looks like.]]>
-      </description>
-      <source:markdown>BTW, this is what the [MD version](https://dave.writersweb.org/scripting/2026/11/06.md?format=markdown) of one of my blog posts looks like.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a154042</guid>
-      <pubDate>Sat, 07 Nov 2026 15:40:42 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/07.html#a153140</link>
-      <description>
-        <![CDATA[<img class="imgRightMargin" src="https://imgs.scripting.com/2026/08/14/paulBunyonBrainerd.png" border="0" style="float: right; padding-left: 25px; padding-bottom: 10px; padding-top: 10px; padding-right: 15px;"><a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F06.md">Yesterday's rollout of BonBonWeb</a> was a great success. I think we have actually launched a new genre of the web, based on the original web before it was taken over by the silos. Everyone loves Markdown, which was not news to me. It's so simple you can't hide any michegas. And it gives writers control of the things <a href="https://textcasting.org/">we want control of</a>, without miring us in the details of CSS. And then expert web designers can create stylesheets that work for us, and we will make it easy to add those to your BonBon, and presumably our competitors will do the same. Because I'm doing the initial implementations of each component of this web, and setting the expectation of the separation power between writers and readers, any competitor is going to have to do the same. I learned this from podcasting. The first podcast client, which I wrote, established OPML as the format for interchanging subscription lists. Doing the same kind of thing here. Setting user expectations from the start.]]>
-      </description>
-      <source:markdown>![](https://imgs.scripting.com/2026/08/14/paulBunyonBrainerd.png)[Yesterday&#39;s rollout of BonBonWeb](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F06.md) was a great success. I think we have actually launched a new genre of the web, based on the original web before it was taken over by the silos. Everyone loves Markdown, which was not news to me. It&#39;s so simple you can&#39;t hide any michegas. And it gives writers control of the things [we want control of](https://textcasting.org/), without miring us in the details of CSS. And then expert web designers can create stylesheets that work for us, and we will make it easy to add those to your BonBon, and presumably our competitors will do the same. Because I&#39;m doing the initial implementations of each component of this web, and setting the expectation of the separation power between writers and readers, any competitor is going to have to do the same. I learned this from podcasting. The first podcast client, which I wrote, established OPML as the format for interchanging subscription lists. Doing the same kind of thing here. Setting user expectations from the start.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/07.html#a153140</guid>
-      <pubDate>Sat, 07 Nov 2026 15:31:40 +0000</pubDate>
-    </item>    <item>
-      <title>More Notes On The Historic 2026 Election, Let’s Keep Rallying For Colom and Peltola, Stephen Miller = Trump Is Decompensating</title>
-      <link>https://www.hopiumchronicles.com/p/more-notes-on-the-historic-2026-election</link>
-      <description>
-        <![CDATA[In 2026 we delivered a mighty blow to MAGA. Over these next two years we need to finish the job......]]>
-      </description>
-      <source:markdown>In 2026 we delivered a mighty blow to MAGA. Over these next two years we need to finish the job......</source:markdown>
-      <dc:creator>Simon Rosenberg</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/66d16681-7d5f-4ce9-9bd2-45319011a7aa_992x477.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/more-notes-on-the-historic-2026-election</guid>
-      <pubDate>Sat, 07 Nov 2026 15:05:34 +0000</pubDate>
-    </item>    <item>
-      <title>Unattended reboots with encrypted disks</title>
-      <link>https://blogsystem5.substack.com/p/zkeys-intro</link>
-      <description>
-        <![CDATA[An introduction to ZKeys: a new service that stores encryption keys off-site and automatically locks access to them if the client machines go offline for a long period of time.]]>
-      </description>
-      <source:markdown>An introduction to ZKeys: a new service that stores encryption keys off-site and automatically locks access to them if the client machines go offline for a long period of time.</source:markdown>
-      <dc:creator>Julio Merino</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!rXPW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39e7a8d5-7d6f-4888-93c0-16defd7efb49_2274x2274.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://blogsystem5.substack.com/p/zkeys-intro</guid>
-      <pubDate>Sat, 07 Nov 2026 15:02:58 +0000</pubDate>
-    </item>    <item>
-      <link>https://bsky.app/profile/altusds.altgov.info/post/3mzq42eatns2r</link>
-      <description>
-        <![CDATA[We're hearing that DOGE disciples at GSA are restarting the tired old "what did you do last week?" emails. Remember that bad idea?
-        
-        Are they having big feelings about election results spurning their dear leader's money power play and don't know how to handle it except to be bullies????
-        https://static.klipy.com/ii/d6b0ce929193df3c242ac34b5654d2ce/27/10/jJxv8RJe.gif?hh=498&ww=485&mp4=Y0FrzDvyUMHPQASSc&webm=LDHmZcvPS7DFxRSLKeK]]>
-      </description>
-      <source:markdown>We&#39;re hearing that DOGE disciples at GSA are restarting the tired old &#34;what did you do last week?&#34; emails. Remember that bad idea?
-
-Are they having big feelings about election results spurning their dear leader&#39;s money power play and don&#39;t know how to handle it except to be bullies????
-https://static.klipy.com/ii/d6b0ce929193df3c242ac34b5654d2ce/27/10/jJxv8RJe.gif?hh=498&#38;ww=485&#38;mp4=Y0FrzDvyUMHPQASSc&#38;webm=LDHmZcvPS7DFxRSLKeK</source:markdown>
-      <guid isPermaLink="false">cid://at://did:plc:fuovrvjiloafdym65x3oloqc/app.bsky.feed.post/3mzq42eatns2r</guid>
-      <pubDate>Sat, 07 Nov 2026 14:25:00 +0000</pubDate>
-    </item>    <item>
-      <title>Pluralistic: JS Tan and Clarissa Redwine&#39;s &#34;Against Tech Oligarchy&#34; (07 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/07/aeiou-but-sometimes-why/</link>
-      <description>
-        <![CDATA[Today's links JS Tan and Clarissa Redwine's "Against Tech Oligarchy": Inventing a new labor playbook for a unique and powerful industry. Hey look at this: Delights to delectate. Object permanence: EMI x Gnutella; ETCON photos; Piracy loss claims are "self-serving hyperbole"; Shareholder supremacy let Google conquer and enshittify the world; Cat causes kernel panic; HK erupts; National Guard x 1 weed plant; Enshittification of labor. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. JS Tan and Clarissa Redwine's "Against Tech Oligarchy" (permalink) JS Tan and Clarissa Redwine are veterans of a string of hard-fought unionization drives at tech workplaces that started with some astounding successes but ran up against ferocious resistance in the second Trump term; their book about tech labor, Against Tech Oligarchy, is a superb analysis of the challenges and potential for tech labor organizing: https://againsttecholigarchy.com/ For decades, tech workers enjoyed extraordinary power, despite the fact that virtually no tech workers were in unions. That's because tech workers were both extremely valuable to their employers (each engineer hired by a Silicon Valley firm added about $1m to the company's bottom line) and extremely scarce. This won tech workers very favorable working conditions, high compensation, and a great deal of control over their employers' products (because if a worker refused to work on a project, it was hard to find someone else to do the work). What's more, there has always been a sizable cohort of tech workers whose own lives were profoundly improved by access to digital networks and wanted more than anything to distribute those benefits to everyone else. I call these workers "Tron-pilled," because they fought for the user: https://pluralistic.net/2026/04/11/obvious-terrible-ideas/#bayesian-terrorism During the era of tech worker scarcity, few tech workers saw themselves as workers at all &#8211; rather, the tech worker's self-conception was as an entrepreneur in waiting, a temporarily embarrassed founder. Tech bosses played on this perception, promoting the idea of tech workers and managers as peers and/or family members. Tech CEOs affected hoodies and jeans and hosted company-wide meetings where they allowed engineers to pepper them with impertinent questions about the company's technical and commercial direction. But scarcity-based power only lasts until supply catches up with demand. As the number of workers outstripped the number of jobs, bosses showed their true colors. That's what happened at Kickstarter, when one of the bosses forced out his co-founders and declared himself CEO and proceeded to override the decisions of the company's Trust and Safety team. This sparked one of tech's first unionization drives, and it was a bitter fight, with management pulling out every dirty tactic in the union-busting playbook: https://kickstarterunited.org/oral-history/ The labor militancy at Kickstarter United wasn't an isolated incident. Workers at much bigger companies like Google and Microsoft had a long tradition of pushing back against management through internal channels, open letters, and, starting in 2018, mass walkouts: https://en.wikipedia.org/wiki/2018_Google_walkouts But post-Trump, bosses at these companies were much less willing to countenance dissent, and waves of vicious retaliation and reprisals radicalized many workers at these companies, driving them to more traditional, organized forms of labor activism. At the same time, workers at smaller, "mission-driven" shops like Bandcamp were inspired by the success of Kickstarter United and they started their own drives. All this attracted the interest of the "internationals" &#8211; big, established unions like the Communications Workers of America &#8211; who trained union organizers at all kinds of tech shops and started laying the groundwork for traditional union drives. Most of Against Tech Oligarchy tells the story of these drives in a gripping you-are-there style (it helps that both of the authors are veterans of several of these campaigns). The stakes got much higher during the pandemic, of course, as tech came to play a more central role in the lives of hundreds of millions of locked-down workers, and as the tech companies themselves went on uncontrolled hiring sprees, putting workers on the payroll without any duties or responsibilities, often just to ensure that a rival company couldn't hire them. The pandemic also prompted many tech bosses to express far more worker-hostile sentiments than they'd ever let slip in public before. Fully remote workforces both frustrated tech bosses and also significantly reduced the opportunities for in-person labor organizing. All of this built to a series of rising crescendos, such as Musk's Twitter takeover and mass layoffs, and Israel's tech-fueled genocide in Gaza. Confrontations between tech workers and bosses grew more bitter and direct, even as solidarity between white-collar tech workers and their blue-collar peers (notably Amazon warehouse workers) increased. If all Against Tech Oligarchy did was lay out the cut-and-thrust of these labor struggles during these momentous years, it would be worth the price of admission. But it's in the final chapters that the book really distinguishes itself, because it's here that the authors embark on a pitiless postmortem of their own failed campaigns and the failures of their peers, and ask themselves what it will take to unionize tech workers. They start with the observation that most American union organizing is built around maintaining "labor peace" (by swiftly moving to recognition and a contract) but that tech bosses are ready to wage "labor war" (through illegal union-busting and retaliation). A labor peace strategy avoids costly and dangerous risks to established unions, such as decertification of locals and expensive and bruising court battles. But for tech bosses, labor war pays off, because their workforce is transient, fragmented, and skeptical of the very idea that they are workers. They have little to no experience with unions and can barely imagine how a union might improve their working lives. The traditional labor playbook calls for workers to quietly build their power, taking no overt action while conducting a series of personal, one-to-one conversations that contribute to an eventual quorum of workers that's large enough to win a unionization vote. This strategy is like building a bonfire, where the pieces of fuel are piled one atop the other, but not lit until the pile is done. But in a tech shop where workers turn over frequently and work in isolated teams, often from home, this strategy fails. Workers who have been won to the union side leave or grow demoralized in their isolation. Reaching new workers is difficult, and since the whole union drive occurs in secret, new workers don't know to reach out to organizers in their shops. For Tan and Redwine, this fact militates for a strategy that revives some of the pre-labor activism of tech workers, noisy public/private fights whenever product decisions and management conduct violate some mix of worker rights and workers' values. They see this as a way to build momentum within a shop, bringing workers off the sidelines and giving organizers chances to bring those workers into a sustained, structured labor drive. Tan and Redwine see tech worker organizing as the frontrunners of an age of new labor militancy and labor war, of the sort that pre-dated the labor peace that arose after the passage of the National Labor Relations Act. That labor peace was the result of bosses learning that hardball tactics would be met with equally hardcore responses. This is especially important for tech workers, whose strikes cannot inflict the same pain on their bosses as earlier industrial workers' strikes did. Digital systems are designed to operate themselves after they are built, so when the workers involved in those systems withdraw their labor, the systems continue to run, often for a very long time, before needing maintenance (this is also the lesson of Musk's mass layoffs at Twitter). Tech bosses have metabolized this lesson, and they are increasingly willing to wage all-out war at the first sign of labor unrest, with waves of retaliatory firings. These bosses have figured out devilish tactics for constructive dismissal, like the CEO of Mapbox, who retaliated against union supporters by targeting them with "return to office" mandates that forced them to report in person to offices that were in distant states. This prompted many of these workers to quit, which spared Mapbox from even paying them a severance package. Against this backdrop, strikes need to be seen not as a way to bring the business operations to a halt, but rather as a way to galvanize workers and bring them into the union drive. As New York Times Tech Guild organizer John Cruickshank put it, Action builds capacity for action. This is the ethos of the Microsoft workers who have campaigned tirelessly to halt the company's participation in the genocide in Gaza. They barricaded themselves in executives' offices, livestreaming the confrontation; they disrupted Microsoft's livecast 50th anniversary celebration; and they paddled a flotilla of protest kayaks outside of top Microsoft executives' waterfront homes. All of this paid off, with Microsoft halting sales of its tools to a particularly notorious unit of the Israeli military who had been using the company's products to conduct surveillance in Gaza and the West Bank. Tan and Redwine see these novel tactics as a rewilding of the labor movement, a return to the militant roots that led to the labor peace, but only after all-out labor war. They cite the 1934 Minneapolis truck drivers' strike, where workers invented the "flying picket" by swarming scab trucks far from the factory gates, defeating the trucks' police protection, which led to a general strike and a total victory for labor. This is important historical context. The genteel business of getting everyone's cards signed and having the NLRB certify your union was the compromise bosses agreed to after they learned that the alternative was far worse for them. Today, it's not just bosses who've forgotten that lesson &#8211; many workers have, too. Against Tech Oligarchy aims to rekindle those old boilers and get the unstoppable labor train running again. Hey look at this (permalink) Text Watermarking https://www.tbray.org/ongoing/When/202x/2026/08/24/Text-Watermarking Every Past and Tomorrow: The Physical Landscape of AI https://www.kickstarter.com/projects/stephenvoss/every-past-and-tomorrow-a-survey-of-virginia-data-centers Reflecting on Digital Rights Wins and Losses in Sacramento https://www.eff.org/deeplinks/2026/11/reflecting-digital-rights-wins-and-losses-sacramento Join EFF to Celebrate the Life of Aaron Swartz https://www.eff.org/deeplinks/2026/11/join-eff-celebrate-life-aaron-swartz Goodbye from Salon https://www.salon.com/2026/11/05/goodbye-from-salon/ Object permanence (permalink) #25yrsago EMI will distribute music on Gnutella https://web.archive.org/web/20011106153328/https://www.wired.com/news/print/0,1294,48147,00.html #25yrsago Photos from O'Reilly P2P Con https://web.archive.org/web/20011124163254/http://www.openp2p.com/pub/a/p2p/2001/11/05/monday_photos.html #20yrsago Aussie Institute of Criminology calls piracy losses “self-serving hyperbole” https://web.archive.org/web/20061208043648/http://australianit.news.com.au/articles/0,7204,20713160^15306^^nbv^,00.html #20yrsago UK airport cop: gun-shaped shirt decoration is illegal https://memex.craphound.com/2006/11/07/uk-airport-cop-gun-shaped-shirt-decoration-is-illegal/ #15yrsago Bug report: “Simultaneous cat and external keyboard input causing kernel panic” https://web.archive.org/web/20120112020023/https://lkml.org/lkml/2011/11/3/110 #10yrsago Hong Kong erupts after Beijing refuses to allow dissident lawmakers to re-take oath https://globalvoices.org/2016/11/06/street-protests-as-beijing-preempts-hong-kong-courts-with-new-interpretation-of-basic-law/ #10yrsago “Massive scale” shut-down of polling places in districts known for suppressing Black voters https://www.commondreams.org/news/2016/11/04/voting-rights-protections-gutted-polling-places-shuttered-massive-scale #10yrsago Donald Trump’s campaign takes away his right to tweet without supervision https://www.nytimes.com/2016/11/07/us/politics/donald-trump-presidential-race.html?_r=1 #10yrsago National Guard helicopter, 7 cop cars sent to warrantlessly seize a single marijuana plant from an 81-year-old grandmother https://www.loweringthebar.net/2016/11/national-guard-one-plant.html #5yrsago Bait and Switch https://pluralistic.net/2021/11/07/bait-and-switch/ #1yrago The enshittification of labor https://pluralistic.net/2025/11/07/postwar-social-contract/#a-defense-of-social-contracts #1yrago The 40-year economic mistake that let Google conquer (and enshittify) the world https://pluralistic.net/2025/11/06/vertical-blinds/#invest-dont-acquire Upcoming appearances (permalink) Kilkenny (Kilkenomics), Nov 6-8 https://kilkenomics.com/ Courtenay: Enshittification (Sid Williams Theatre Society), Nov 10 https://www.sidwilliamstheatre.com/events/cory-doctorow-talks-enshittification/ Vancouver: BC Policy Solutions Gala, Nov 12 https://bcpolicy.ca/gala/ Folkestone Writers Festival, Nov 16 https://www.creativefolkestone.org.uk/whats-on/cory-doctorow-the-internet-is-broken-now-what/ Oxford: Ministry of the Future, Nov 23 https://ministryforthefuture.co.uk/events.html Sheffield: Reverse Centaur at Juno Books, Nov 25 https://www.outsavvy.com/event/40274/cory-doctorow-in-conversation Virtual: Enshittification, AI, and the Future of Technology (UBC Master of Educational Technology), Nov 28 https://met.ubc.ca/2026/09/met-speaker-series-cory-doctorow-enshittification-ai-and-the-future-of-technology/ Oxford: Bennett Oxford Symposium on Open Code in Science, Dec 9 https://www.bennett.ox.ac.uk/events/2026-bennett-institute-symposium/ Santa Barbara: UCSB Reads, Apr 29 https://www.library.ucsb.edu/events-exhibitions/ucsb-reads-2027-presents-author-cory-doctorow Montreal: World Science Fiction Convention, Sep 2-6 https://montreal2027.ca/en Recent appearances (permalink) Clint Eastwood (No Gods No Mayors) https://www.patreon.com/NoGodsNoMayors/posts/clint-eastwood-173008088 Life After AI (Brain Bar) https://www.youtube.com/watch?v=IPPa43-n0vI Terms of Service with Clare Duffy (CNN) https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/458ce968-af5d-11f0-b539-13ed2afe25f8 AI, Work, and Power (Software Engineering Daily) AI, Work, and Power https://softwareengineeringdaily.com/podcasts/cory-doctorow-on-ai-work-and-power/ AI, Corporate Power, and the Fight for Worker Control (Plutopia) https://plutopia.io/cory-doctorow-ai-corporate-power-and-the-fight-for-worker-control/ Latest books (permalink) "The Reverse-Centaur's Guide to AI," a short book about being a better AI critic, Farrar, Straus and Giroux, June 2026 https://us.macmillan.com/books/9780374621568/thereversecentaursguidetolifeafterai/ "Canny Valley": A limited edition collection of the collages I create for Pluralistic, self-published, September 2025 https://pluralistic.net/2025/09/04/illustrious/#chairman-bruce "Enshittification: Why Everything Suddenly Got Worse and What to Do About It," Farrar, Straus, Giroux, October 7 2025 https://us.macmillan.com/books/9780374619329/enshittification/ "Picks and Shovels": a sequel to "Red Team Blues," about the heroic era of the PC, Tor Books (US), Head of Zeus (UK), February 2025 (https://us.macmillan.com/books/9781250865908/picksandshovels). "The Bezzle": a sequel to "Red Team Blues," about prison-tech and other grifts, Tor Books (US), Head of Zeus (UK), February 2024 (thebezzle.org). "The Lost Cause:" a solarpunk novel of hope in the climate emergency, Tor Books (US), Head of Zeus (UK), November 2023 (http://lost-cause.org). "The Internet Con": A nonfiction book about interoperability and Big Tech (Verso) September 2023 (http://seizethemeansofcomputation.org). Signed copies at Book Soup (https://www.booksoup.com/book/9781804291245). "Red Team Blues": "A grabby, compulsive thriller that will leave you knowing more about how the world works than you did before." Tor Books http://redteamblues.com. "Chokepoint Capitalism: How to Beat Big Tech, Tame Big Content, and Get Artists Paid, with Rebecca Giblin", on how to unrig the markets for creative labor, Beacon Press/Scribe 2022 https://chokepointcapitalism.com Upcoming books (permalink) "The Post-American Internet," a geopolitical sequel of sorts to Enshittification, Farrar, Straus and Giroux, 2027 "Unauthorized Bread": a middle-grades graphic novel adapted from my novella about refugees, toasters and DRM, FirstSecond, April 20, 2027 "Enshittification, Why Everything Suddenly Got Worse and What to Do About It" (the graphic novel), Firstsecond, 2027 "The Memex Method," Farrar, Straus, Giroux, 2027 Colophon (permalink) Today's top sources: Currently writing: “Once Is Enemy Action,” a science fiction novel about the origins of modern technofascism. Today's words: 532 (33976 total). "The Post-American Internet," a sequel to "Enshittification," about the better world the rest of us get to have now that Trump has torched America. Fourth draft completed. Submitted to editor. A Little Brother short story about DIY insulin PLANNING This work &#8211; excluding any serialized fiction &#8211; is licensed under a Creative Commons Attribution 4.0 license. That means you can use it any way you like, including commercially, provided that you attribute it to me, Cory Doctorow, and include a link to pluralistic.net. https://creativecommons.org/licenses/by/4.0/ Quotations and images are not included in this license; they are included either under a limitation or exception to copyright, or on the basis of a separate license. Please exercise caution. How to get Pluralistic: Blog (no ads, tracking, or data-collection): Pluralistic.net Newsletter (no ads, tracking, or data-collection): https://pluralistic.net/plura-list Mastodon (no ads, tracking, or data-collection): https://mamot.fr/@pluralistic Bluesky (no ads, possible tracking and data-collection): https://bsky.app/profile/doctorow.pluralistic.net Medium (no ads, paywalled): https://doctorow.medium.com/ Tumblr (mass-scale, unrestricted, third-party surveillance and advertising): https://mostlysignssomeportents.tumblr.com/tagged/pluralistic "When life gives you SARS, you make sarsaparilla" -Joey "Accordion Guy" DeVilla READ CAREFULLY: By reading this, you agree, on behalf of your employer, to release me from all obligations and waivers arising from any and all NON-NEGOTIATED agreements, licenses, terms-of-service, shrinkwrap, clickwrap, browsewrap, confidentiality, non-disclosure, non-compete and acceptable use policies ("BOGUS AGREEMENTS") that I have entered into with your employer, its partners, licensors, agents and assigns, in perpetuity, without prejudice to my ongoing rights and privileges. You further represent that you have the authority to release me from any BOGUS AGREEMENTS on behalf of your employer. ISSN: 3066-764X]]>
-      </description>
-      <source:markdown>Today&#39;s links JS Tan and Clarissa Redwine&#39;s &#34;Against Tech Oligarchy&#34;: Inventing a new labor playbook for a unique and powerful industry. Hey look at this: Delights to delectate. Object permanence: EMI x Gnutella; ETCON photos; Piracy loss claims are &#34;self-serving hyperbole&#34;; Shareholder supremacy let Google conquer and enshittify the world; Cat causes kernel panic; HK erupts; National Guard x 1 weed plant; Enshittification of labor. Upcoming appearances: Kilkenny, Courtenay, Vancouver, Folkestone, Oxford, Sheffield, Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I&#39;ve been. Latest books: You keep readin&#39; em, I&#39;ll keep writin&#39; &#39;em. Upcoming books: Like I said, I&#39;ll keep writin&#39; &#39;em. Colophon: All the rest. JS Tan and Clarissa Redwine&#39;s &#34;Against Tech Oligarchy&#34; (permalink) JS Tan and Clarissa Redwine are veterans of a string of hard-fought unionization drives at tech workplaces that started with some astounding successes but ran up against ferocious resistance in the second Trump term; their book about tech labor, Against Tech Oligarchy, is a superb analysis of the challenges and potential for tech labor organizing: https://againsttecholigarchy.com/ For decades, tech workers enjoyed extraordinary power, despite the fact that virtually no tech workers were in unions. That&#39;s because tech workers were both extremely valuable to their employers (each engineer hired by a Silicon Valley firm added about $1m to the company&#39;s bottom line) and extremely scarce. This won tech workers very favorable working conditions, high compensation, and a great deal of control over their employers&#39; products (because if a worker refused to work on a project, it was hard to find someone else to do the work). What&#39;s more, there has always been a sizable cohort of tech workers whose own lives were profoundly improved by access to digital networks and wanted more than anything to distribute those benefits to everyone else. I call these workers &#34;Tron-pilled,&#34; because they fought for the user: https://pluralistic.net/2026/04/11/obvious-terrible-ideas/#bayesian-terrorism During the era of tech worker scarcity, few tech workers saw themselves as workers at all – rather, the tech worker&#39;s self-conception was as an entrepreneur in waiting, a temporarily embarrassed founder. Tech bosses played on this perception, promoting the idea of tech workers and managers as peers and/or family members. Tech CEOs affected hoodies and jeans and hosted company-wide meetings where they allowed engineers to pepper them with impertinent questions about the company&#39;s technical and commercial direction. But scarcity-based power only lasts until supply catches up with demand. As the number of workers outstripped the number of jobs, bosses showed their true colors. That&#39;s what happened at Kickstarter, when one of the bosses forced out his co-founders and declared himself CEO and proceeded to override the decisions of the company&#39;s Trust and Safety team. This sparked one of tech&#39;s first unionization drives, and it was a bitter fight, with management pulling out every dirty tactic in the union-busting playbook: https://kickstarterunited.org/oral-history/ The labor militancy at Kickstarter United wasn&#39;t an isolated incident. Workers at much bigger companies like Google and Microsoft had a long tradition of pushing back against management through internal channels, open letters, and, starting in 2018, mass walkouts: https://en.wikipedia.org/wiki/2018\_Google\_walkouts But post-Trump, bosses at these companies were much less willing to countenance dissent, and waves of vicious retaliation and reprisals radicalized many workers at these companies, driving them to more traditional, organized forms of labor activism. At the same time, workers at smaller, &#34;mission-driven&#34; shops like Bandcamp were inspired by the success of Kickstarter United and they started their own drives. All this attracted the interest of the &#34;internationals&#34; – big, established unions like the Communications Workers of America – who trained union organizers at all kinds of tech shops and started laying the groundwork for traditional union drives. Most of Against Tech Oligarchy tells the story of these drives in a gripping you-are-there style (it helps that both of the authors are veterans of several of these campaigns). The stakes got much higher during the pandemic, of course, as tech came to play a more central role in the lives of hundreds of millions of locked-down workers, and as the tech companies themselves went on uncontrolled hiring sprees, putting workers on the payroll without any duties or responsibilities, often just to ensure that a rival company couldn&#39;t hire them. The pandemic also prompted many tech bosses to express far more worker-hostile sentiments than they&#39;d ever let slip in public before. Fully remote workforces both frustrated tech bosses and also significantly reduced the opportunities for in-person labor organizing. All of this built to a series of rising crescendos, such as Musk&#39;s Twitter takeover and mass layoffs, and Israel&#39;s tech-fueled genocide in Gaza. Confrontations between tech workers and bosses grew more bitter and direct, even as solidarity between white-collar tech workers and their blue-collar peers (notably Amazon warehouse workers) increased. If all Against Tech Oligarchy did was lay out the cut-and-thrust of these labor struggles during these momentous years, it would be worth the price of admission. But it&#39;s in the final chapters that the book really distinguishes itself, because it&#39;s here that the authors embark on a pitiless postmortem of their own failed campaigns and the failures of their peers, and ask themselves what it will take to unionize tech workers. They start with the observation that most American union organizing is built around maintaining &#34;labor peace&#34; (by swiftly moving to recognition and a contract) but that tech bosses are ready to wage &#34;labor war&#34; (through illegal union-busting and retaliation). A labor peace strategy avoids costly and dangerous risks to established unions, such as decertification of locals and expensive and bruising court battles. But for tech bosses, labor war pays off, because their workforce is transient, fragmented, and skeptical of the very idea that they are workers. They have little to no experience with unions and can barely imagine how a union might improve their working lives. The traditional labor playbook calls for workers to quietly build their power, taking no overt action while conducting a series of personal, one-to-one conversations that contribute to an eventual quorum of workers that&#39;s large enough to win a unionization vote. This strategy is like building a bonfire, where the pieces of fuel are piled one atop the other, but not lit until the pile is done. But in a tech shop where workers turn over frequently and work in isolated teams, often from home, this strategy fails. Workers who have been won to the union side leave or grow demoralized in their isolation. Reaching new workers is difficult, and since the whole union drive occurs in secret, new workers don&#39;t know to reach out to organizers in their shops. For Tan and Redwine, this fact militates for a strategy that revives some of the pre-labor activism of tech workers, noisy public/private fights whenever product decisions and management conduct violate some mix of worker rights and workers&#39; values. They see this as a way to build momentum within a shop, bringing workers off the sidelines and giving organizers chances to bring those workers into a sustained, structured labor drive. Tan and Redwine see tech worker organizing as the frontrunners of an age of new labor militancy and labor war, of the sort that pre-dated the labor peace that arose after the passage of the National Labor Relations Act. That labor peace was the result of bosses learning that hardball tactics would be met with equally hardcore responses. This is especially important for tech workers, whose strikes cannot inflict the same pain on their bosses as earlier industrial workers&#39; strikes did. Digital systems are designed to operate themselves after they are built, so when the workers involved in those systems withdraw their labor, the systems continue to run, often for a very long time, before needing maintenance (this is also the lesson of Musk&#39;s mass layoffs at Twitter). Tech bosses have metabolized this lesson, and they are increasingly willing to wage all-out war at the first sign of labor unrest, with waves of retaliatory firings. These bosses have figured out devilish tactics for constructive dismissal, like the CEO of Mapbox, who retaliated against union supporters by targeting them with &#34;return to office&#34; mandates that forced them to report in person to offices that were in distant states. This prompted many of these workers to quit, which spared Mapbox from even paying them a severance package. Against this backdrop, strikes need to be seen not as a way to bring the business operations to a halt, but rather as a way to galvanize workers and bring them into the union drive. As New York Times Tech Guild organizer John Cruickshank put it, Action builds capacity for action. This is the ethos of the Microsoft workers who have campaigned tirelessly to halt the company&#39;s participation in the genocide in Gaza. They barricaded themselves in executives&#39; offices, livestreaming the confrontation; they disrupted Microsoft&#39;s livecast 50th anniversary celebration; and they paddled a flotilla of protest kayaks outside of top Microsoft executives&#39; waterfront homes. All of this paid off, with Microsoft halting sales of its tools to a particularly notorious unit of the Israeli military who had been using the company&#39;s products to conduct surveillance in Gaza and the West Bank. Tan and Redwine see these novel tactics as a rewilding of the labor movement, a return to the militant roots that led to the labor peace, but only after all-out labor war. They cite the 1934 Minneapolis truck drivers&#39; strike, where workers invented the &#34;flying picket&#34; by swarming scab trucks far from the factory gates, defeating the trucks&#39; police protection, which led to a general strike and a total victory for labor. This is important historical context. The genteel business of getting everyone&#39;s cards signed and having the NLRB certify your union was the compromise bosses agreed to after they learned that the alternative was far worse for them. Today, it&#39;s not just bosses who&#39;ve forgotten that lesson – many workers have, too. Against Tech Oligarchy aims to rekindle those old boilers and get the unstoppable labor train running again. Hey look at this (permalink) Text Watermarking https://www.tbray.org/ongoing/When/202x/2026/08/24/Text-Watermarking Every Past and Tomorrow: The Physical Landscape of AI https://www.kickstarter.com/projects/stephenvoss/every-past-and-tomorrow-a-survey-of-virginia-data-centers Reflecting on Digital Rights Wins and Losses in Sacramento https://www.eff.org/deeplinks/2026/11/reflecting-digital-rights-wins-and-losses-sacramento Join EFF to Celebrate the Life of Aaron Swartz https://www.eff.org/deeplinks/2026/11/join-eff-celebrate-life-aaron-swartz Goodbye from Salon https://www.salon.com/2026/11/05/goodbye-from-salon/ Object permanence (permalink) #25yrsago EMI will distribute music on Gnutella https://web.archive.org/web/20011106153328/https://www.wired.com/news/print/0,1294,48147,00.html #25yrsago Photos from O&#39;Reilly P2P Con https://web.archive.org/web/20011124163254/http://www.openp2p.com/pub/a/p2p/2001/11/05/monday\_photos.html #20yrsago Aussie Institute of Criminology calls piracy losses “self-serving hyperbole” https://web.archive.org/web/20061208043648/http://australianit.news.com.au/articles/0,7204,20713160^15306^^nbv^,00.html #20yrsago UK airport cop: gun-shaped shirt decoration is illegal https://memex.craphound.com/2006/11/07/uk-airport-cop-gun-shaped-shirt-decoration-is-illegal/ #15yrsago Bug report: “Simultaneous cat and external keyboard input causing kernel panic” https://web.archive.org/web/20120112020023/https://lkml.org/lkml/2011/11/3/110 #10yrsago Hong Kong erupts after Beijing refuses to allow dissident lawmakers to re-take oath https://globalvoices.org/2016/11/06/street-protests-as-beijing-preempts-hong-kong-courts-with-new-interpretation-of-basic-law/ #10yrsago “Massive scale” shut-down of polling places in districts known for suppressing Black voters https://www.commondreams.org/news/2016/11/04/voting-rights-protections-gutted-polling-places-shuttered-massive-scale #10yrsago Donald Trump’s campaign takes away his right to tweet without supervision https://www.nytimes.com/2016/11/07/us/politics/donald-trump-presidential-race.html?\_r=1 #10yrsago National Guard helicopter, 7 cop cars sent to warrantlessly seize a single marijuana plant from an 81-year-old grandmother https://www.loweringthebar.net/2016/11/national-guard-one-plant.html #5yrsago Bait and Switch https://pluralistic.net/2021/11/07/bait-and-switch/ #1yrago The enshittification of labor https://pluralistic.net/2025/11/07/postwar-social-contract/#a-defense-of-social-contracts #1yrago The 40-year economic mistake that let Google conquer (and enshittify) the world https://pluralistic.net/2025/11/06/vertical-blinds/#invest-dont-acquire Upcoming appearances (permalink) Kilkenny (Kilkenomics), Nov 6-8 https://kilkenomics.com/ Courtenay: Enshittification (Sid Williams Theatre Society), Nov 10 https://www.sidwilliamstheatre.com/events/cory-doctorow-talks-enshittification/ Vancouver: BC Policy Solutions Gala, Nov 12 https://bcpolicy.ca/gala/ Folkestone Writers Festival, Nov 16 https://www.creativefolkestone.org.uk/whats-on/cory-doctorow-the-internet-is-broken-now-what/ Oxford: Ministry of the Future, Nov 23 https://ministryforthefuture.co.uk/events.html Sheffield: Reverse Centaur at Juno Books, Nov 25 https://www.outsavvy.com/event/40274/cory-doctorow-in-conversation Virtual: Enshittification, AI, and the Future of Technology (UBC Master of Educational Technology), Nov 28 https://met.ubc.ca/2026/09/met-speaker-series-cory-doctorow-enshittification-ai-and-the-future-of-technology/ Oxford: Bennett Oxford Symposium on Open Code in Science, Dec 9 https://www.bennett.ox.ac.uk/events/2026-bennett-institute-symposium/ Santa Barbara: UCSB Reads, Apr 29 https://www.library.ucsb.edu/events-exhibitions/ucsb-reads-2027-presents-author-cory-doctorow Montreal: World Science Fiction Convention, Sep 2-6 https://montreal2027.ca/en Recent appearances (permalink) Clint Eastwood (No Gods No Mayors) https://www.patreon.com/NoGodsNoMayors/posts/clint-eastwood-173008088 Life After AI (Brain Bar) https://www.youtube.com/watch?v=IPPa43-n0vI Terms of Service with Clare Duffy (CNN) https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/458ce968-af5d-11f0-b539-13ed2afe25f8 AI, Work, and Power (Software Engineering Daily) AI, Work, and Power https://softwareengineeringdaily.com/podcasts/cory-doctorow-on-ai-work-and-power/ AI, Corporate Power, and the Fight for Worker Control (Plutopia) https://plutopia.io/cory-doctorow-ai-corporate-power-and-the-fight-for-worker-control/ Latest books (permalink) &#34;The Reverse-Centaur&#39;s Guide to AI,&#34; a short book about being a better AI critic, Farrar, Straus and Giroux, June 2026 https://us.macmillan.com/books/9780374621568/thereversecentaursguidetolifeafterai/ &#34;Canny Valley&#34;: A limited edition collection of the collages I create for Pluralistic, self-published, September 2025 https://pluralistic.net/2025/09/04/illustrious/#chairman-bruce &#34;Enshittification: Why Everything Suddenly Got Worse and What to Do About It,&#34; Farrar, Straus, Giroux, October 7 2025 https://us.macmillan.com/books/9780374619329/enshittification/ &#34;Picks and Shovels&#34;: a sequel to &#34;Red Team Blues,&#34; about the heroic era of the PC, Tor Books (US), Head of Zeus (UK), February 2025 (https://us.macmillan.com/books/9781250865908/picksandshovels). &#34;The Bezzle&#34;: a sequel to &#34;Red Team Blues,&#34; about prison-tech and other grifts, Tor Books (US), Head of Zeus (UK), February 2024 (thebezzle.org). &#34;The Lost Cause:&#34; a solarpunk novel of hope in the climate emergency, Tor Books (US), Head of Zeus (UK), November 2023 (http://lost-cause.org). &#34;The Internet Con&#34;: A nonfiction book about interoperability and Big Tech (Verso) September 2023 (http://seizethemeansofcomputation.org). Signed copies at Book Soup (https://www.booksoup.com/book/9781804291245). &#34;Red Team Blues&#34;: &#34;A grabby, compulsive thriller that will leave you knowing more about how the world works than you did before.&#34; Tor Books http://redteamblues.com. &#34;Chokepoint Capitalism: How to Beat Big Tech, Tame Big Content, and Get Artists Paid, with Rebecca Giblin&#34;, on how to unrig the markets for creative labor, Beacon Press/Scribe 2022 https://chokepointcapitalism.com Upcoming books (permalink) &#34;The Post-American Internet,&#34; a geopolitical sequel of sorts to Enshittification, Farrar, Straus and Giroux, 2027 &#34;Unauthorized Bread&#34;: a middle-grades graphic novel adapted from my novella about refugees, toasters and DRM, FirstSecond, April 20, 2027 &#34;Enshittification, Why Everything Suddenly Got Worse and What to Do About It&#34; (the graphic novel), Firstsecond, 2027 &#34;The Memex Method,&#34; Farrar, Straus, Giroux, 2027 Colophon (permalink) Today&#39;s top sources: Currently writing: “Once Is Enemy Action,” a science fiction novel about the origins of modern technofascism. Today&#39;s words: 532 (33976 total). &#34;The Post-American Internet,&#34; a sequel to &#34;Enshittification,&#34; about the better world the rest of us get to have now that Trump has torched America. Fourth draft completed. Submitted to editor. A Little Brother short story about DIY insulin PLANNING This work – excluding any serialized fiction – is licensed under a Creative Commons Attribution 4.0 license. That means you can use it any way you like, including commercially, provided that you attribute it to me, Cory Doctorow, and include a link to pluralistic.net. https://creativecommons.org/licenses/by/4.0/ Quotations and images are not included in this license; they are included either under a limitation or exception to copyright, or on the basis of a separate license. Please exercise caution. How to get Pluralistic: Blog (no ads, tracking, or data-collection): Pluralistic.net Newsletter (no ads, tracking, or data-collection): https://pluralistic.net/plura-list Mastodon (no ads, tracking, or data-collection): https://mamot.fr/@pluralistic Bluesky (no ads, possible tracking and data-collection): https://bsky.app/profile/doctorow.pluralistic.net Medium (no ads, paywalled): https://doctorow.medium.com/ Tumblr (mass-scale, unrestricted, third-party surveillance and advertising): https://mostlysignssomeportents.tumblr.com/tagged/pluralistic &#34;When life gives you SARS, you make sarsaparilla&#34; -Joey &#34;Accordion Guy&#34; DeVilla READ CAREFULLY: By reading this, you agree, on behalf of your employer, to release me from all obligations and waivers arising from any and all NON-NEGOTIATED agreements, licenses, terms-of-service, shrinkwrap, clickwrap, browsewrap, confidentiality, non-disclosure, non-compete and acceptable use policies (&#34;BOGUS AGREEMENTS&#34;) that I have entered into with your employer, its partners, licensors, agents and assigns, in perpetuity, without prejudice to my ongoing rights and privileges. You further represent that you have the authority to release me from any BOGUS AGREEMENTS on behalf of your employer. ISSN: 3066-764X</source:markdown>
-      <dc:creator>Cory Doctorow</dc:creator>
-      <guid isPermaLink="false">cid://https://pluralistic.net/?p=13483</guid>
-      <category>Uncategorized</category>
-      <category>books</category>
-      <category>clarissa redwine</category>
-      <category>gift guide</category>
-      <category>js tan</category>
-      <category>labor</category>
-      <category>labor militancy</category>
-      <category>reviews</category>
-      <category>tech solidarity</category>
-      <category>tech workers</category>
-      <category>tech workers coalition</category>
-      <pubDate>Sat, 07 Nov 2026 13:03:46 +0000</pubDate>
-    </item>    <item>
-      <title>After the Bluenami</title>
-      <link>https://www.borowitzreport.com/p/what-comes-next</link>
-      <description>
-        <![CDATA[TBR Weekend Read]]>
-      </description>
-      <source:markdown>TBR Weekend Read</source:markdown>
-      <dc:creator>Andy Borowitz</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!7GsH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F177dadbf-68bf-4087-aab6-0d4c64696410_1024x692.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/what-comes-next</guid>
-      <pubDate>Sat, 07 Nov 2026 12:01:14 +0000</pubDate>
-    </item>    <item>
-      <title>Talking to Martin Wolf About the Midterms</title>
-      <link>https://paulkrugman.substack.com/p/talking-to-martin-wolf-about-the</link>
-      <description>
-        <![CDATA[A conversation with the legendary Financial Times writer]]>
-      </description>
-      <source:markdown>A conversation with the legendary Financial Times writer</source:markdown>
-      <dc:creator>Paul Krugman</dc:creator>
-      <enclosure url="https://substackcdn.com/image/youtube/w_728,c_limit/bMvLILBpuH8" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/talking-to-martin-wolf-about-the</guid>
-      <pubDate>Sat, 07 Nov 2026 11:30:57 +0000</pubDate>
-    </item>    <item>
-      <title>Lit Hub Weekly: November 2 – 6, 2026</title>
-      <link>https://lithub.com/lit-hub-weekly-november-2-6-2026/</link>
-      <description>
-        <![CDATA[How J.R.R. Tolkien’s Catholicism impacted his writing: “Tolkien, it is fair to say, saw God everywhere…above all, in his art.” &#124; Lit Hub Biography Ed Simon explores the symbol of Guy Fawkes and V for Vendetta‘s anti-authoritarian afterlives. &#124; Lit]]>
-      </description>
-      <source:markdown>How J.R.R. Tolkien’s Catholicism impacted his writing: “Tolkien, it is fair to say, saw God everywhere…above all, in his art.” \| Lit Hub Biography Ed Simon explores the symbol of Guy Fawkes and V for Vendetta‘s anti-authoritarian afterlives. \| Lit</source:markdown>
-      <dc:creator>Lit Hub Daily</dc:creator>
-      <guid isPermaLink="false">cid://https://lithub.com/?p=279593</guid>
-      <category>Lit Hub Daily</category>
-      <pubDate>Sat, 07 Nov 2026 11:30:56 +0000</pubDate>
-    </item>    <item>
-      <title>Quick reflections on Tuesday</title>
-      <link>https://www.publicnotice.co/p/midterm-reflections-2026</link>
-      <description>
-        <![CDATA[If feels good, doesn&#8217;t it?]]>
-      </description>
-      <source:markdown>If feels good, doesn’t it?</source:markdown>
-      <dc:creator>Aaron Rupar</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!HKqT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc8adb36-61f1-4761-952a-bc06c7337d7e_8640x5760.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.publicnotice.co/p/midterm-reflections-2026</guid>
-      <pubDate>Sat, 07 Nov 2026 11:17:30 +0000</pubDate>
-    </item>    <item>
-      <title>Release 2026.11.07 - Improved dark mode clarity and Android Auto perspective/UI improvements</title>
-      <link>https://www.comaps.app/news/2026-11-07/Release-2026.11.07-release-notes/</link>
-      <description>
-        <![CDATA[<p><strong>Available on</strong>: <a rel="noopener external" target="_blank" href="https://apps.apple.com/app/comaps/id6747180809">App Store</a> | <a rel="noopener external" target="_blank" href="https://f-droid.org/packages/app.comaps.fdroid/">F-Droid</a> | <a rel="noopener external" target="_blank" href="https://flathub.org/en/apps/app.comaps.comaps">Flathub</a> | <a rel="noopener external" target="_blank" href="https://codeberg.org/comaps/comaps/releases/tag/v2026.11.07-16">Codeberg</a>. <em>Available soon on Google Play</em>.</p>
-        <h2 id="highlights">Highlights</h2>
-        <p>Some of the highlights of this release are:</p>
-        <ul>
-        <li>Improve dark mode clarity with more legible text and roads - by @eatham</li>
-        <li>Android Auto: Improve Android Auto UI, fix accidental routing touches - by @kvanrooyen</li>
-        <li>Android: Show POI branch names - by @eisa01</li>
-        <li>Android: Add route preview mode during route planning (tap a route step to zoom to it) - by @LMBishop</li>
-        <li>CarPlay: Overhaul turn guidance system to fix many bugs - by @eisa01</li>
-        <li>Split Tanzania, Vietnam, Malaysia, China Guangdong into smaller maps - by vng and Emilevillette via OM and @pastk</li>
-        <li>Routing engine optimisations - by @marko and @W-Floyd</li>
-        <li>New POIs and styles: Music Venue, Cafeteria, Game Shop, Swimming Pool, Customer Parking, Club, Research Institute, Storage Rental - by @matheusgomesms, @scarcekoi, @Parakeet3850, @patepelo</li>
-        </ul>
-        <h2 id="full-release-notes">Full release notes</h2>
-        <p>These release notes are also <a rel="noopener external" target="_blank" href="https://codeberg.org/comaps/comaps/releases/tag/v2026.11.07-16">available on Codeberg</a>.</p>
-        <p><strong>General/Map:</strong></p>
-        <ul>
-        <li>OpenStreetMap data as of November 5 (make sure to update for all changes to have effect)</li>
-        <li>Improve dark mode contrast: more legible text and roads by @eatham</li>
-        <li>Add Hazardous Areas by @ldcuof</li>
-        <li>Distinguish Vegetarian "options" vs "only" by @osmuser63783</li>
-        <li>Stop saying "go straight" when crossing large roads by @esposm03</li>
-        <li>Split Tanzania, Vietnam, Malaysia, China Guangdong into smaller maps by vng and Emilevillette via OM and @pastk</li>
-        <li>Show second-hand information on place page by @dmlls</li>
-        <li>“?reviews” search keyword, which finds places that have reviews by @mmakowski</li>
-        <li>New POIs and styles:
-        <ul>
-        <li>Music Venue by @matheusgomesms</li>
-        <li>Cafeteria by @scarcekoi</li>
-        <li>Game Shop by @Parakeet3850</li>
-        <li>Swimming Pool Shop by @Parakeet3850</li>
-        <li>Customer Parking by @matheusgomesms</li>
-        <li>Club by @patepelo</li>
-        <li>Research Institute by @matheusgomesms</li>
-        <li>Storage Rental icon by @scarcekoi</li>
-        </ul>
-        </li>
-        <li>Fix label color for mountain rescue stations by @RamblingBanjo</li>
-        <li>More outdoor_seating values are recognized by @osmuser63783</li>
-        <li>Fix cafeterias being tagged as plain fast food by @pastk</li>
-        <li>Improve long route calculation time by @W-Floyd</li>
-        <li>Routing engine optimizations by @marko</li>
-        </ul>
-        <p><strong>Android:</strong></p>
-        <ul>
-        <li>Add route preview mode during route planning (tap a route step to zoom to it) by @LMBishop</li>
-        <li>Show POI branch names by @eisa01</li>
-        <li>Star rating fix: ratings no longer always show 5 stars on older Android versions by @mmakowski</li>
-        <li>Make review text selectable by @mmakowski</li>
-        <li>Disable checkbox on the first screen when location is not available by @kvanrooyen</li>
-        </ul>
-        <p><strong>Android Auto:</strong></p>
-        <ul>
-        <li>Improve car/phone switching by @libf-de</li>
-        <li>Improve Android Auto UI, fix accidental routing touches by @kvanrooyen</li>
-        <li>Fix label size increasing to 400% by @kvanrooyen</li>
-        </ul>
-        <p><strong>CarPlay:</strong></p>
-        <ul>
-        <li>CarPlay turn guidance rewrite: Solves several bugs, e.g., instructions being lagged, next turn showing wrong direction, next turn only working with TTS on by @eisa01</li>
-        <li>Fix arrow position when starting navigation from dashboard and moving to main view by @eisa01</li>
-        <li>Fix category search started on phone continuing in background on CarPlay by @eisa01</li>
-        <li>Handle cars that limit list displays in CarPlay when driving, show notice that lists are limited by @eisa01</li>
-        <li>Solve long-standing crash in CarPlay search results and move to non-deprecated list methods by @eisa01</li>
-        <li>Fix invisible settings icons on iOS 27 in CarPlay by @eisa01</li>
-        <li>Remove stairs routing option on CarPlay by @eisa01</li>
-        </ul>
-        <p><strong>iOS:</strong></p>
-        <ul>
-        <li>Prevent negative map scale when zooming too fast with a trackpad by @eisa01</li>
-        </ul>
-        <p><strong>Qt / desktop:</strong></p>
-        <ul>
-        <li>Fix errors on map updates on macOS by @esposm03</li>
-        <li>Fix crash on search due to missing categories_brands.txt by @eisa01</li>
-        </ul>
-        <h2 id="translations">Translations</h2>
-        <p>Thank you to everyone who translated CoMaps since the October release!</p>
-        <p>Release notes and store descriptions:</p>
-        <p>Bovi887, Cooper_Wire, desoter, dmlls, gedankenstuecke, Growebis, IanGandol, justbispo, mmakowski, pastk, shuuji3</p>
-        <p>App translations on Codeberg Translate (Weblate):</p>
-        <p>alexgabi, artnay, Bemoz, Benitardem, Bovi887, Burak Onder, codebergian42, Codimp, Coehill, Diabolo68, dmlls, dobridabar, ERYpTION, Fjuro, gaaelgarciia, GalaxyShard, gallegonovato, gideone, Ginsway, Growebis, impromptux, Ivana47, JanezPavelZebovec, javnik, jimkats, jmontane, joandg, Jonatan Nyberg, laspun, ldmpub, Linus_W_Frische, LiveTracks, Mannivu, map-per, matheusgomesms, mattanelkaim, maxihuenu, Mickael81, muralito, nebras, osmuser63783, patepelo, phama, Porrumentzio, Priit Jõerüüt, scarcekoi, shuuji3, snchart, SPLATPLAYS, Stephan-P, sunsand, Supaplextw, thesupertechie, Undecided, WEB0, Weicat, ygorigor, 玄枵</p>]]>
-      </description>
-      <source:markdown>**Available on**: [App Store](https://apps.apple.com/app/comaps/id6747180809) \| [F-Droid](https://f-droid.org/packages/app.comaps.fdroid/) \| [Flathub](https://flathub.org/en/apps/app.comaps.comaps) \| [Codeberg](https://codeberg.org/comaps/comaps/releases/tag/v2026.11.07-16). _Available soon on Google Play_.
-
-## Highlights
-
-Some of the highlights of this release are:
-
-- Improve dark mode clarity with more legible text and roads - by @eatham
-- Android Auto: Improve Android Auto UI, fix accidental routing touches - by @kvanrooyen
-- Android: Show POI branch names - by @eisa01
-- Android: Add route preview mode during route planning (tap a route step to zoom to it) - by @LMBishop
-- CarPlay: Overhaul turn guidance system to fix many bugs - by @eisa01
-- Split Tanzania, Vietnam, Malaysia, China Guangdong into smaller maps - by vng and Emilevillette via OM and @pastk
-- Routing engine optimisations - by @marko and @W-Floyd
-- New POIs and styles: Music Venue, Cafeteria, Game Shop, Swimming Pool, Customer Parking, Club, Research Institute, Storage Rental - by @matheusgomesms, @scarcekoi, @Parakeet3850, @patepelo
-
-## Full release notes
-
-These release notes are also [available on Codeberg](https://codeberg.org/comaps/comaps/releases/tag/v2026.11.07-16).
-
-**General/Map:**
-
-- OpenStreetMap data as of November 5 (make sure to update for all changes to have effect)
-- Improve dark mode contrast: more legible text and roads by @eatham
-- Add Hazardous Areas by @ldcuof
-- Distinguish Vegetarian &#34;options&#34; vs &#34;only&#34; by @osmuser63783
-- Stop saying &#34;go straight&#34; when crossing large roads by @esposm03
-- Split Tanzania, Vietnam, Malaysia, China Guangdong into smaller maps by vng and Emilevillette via OM and @pastk
-- Show second-hand information on place page by @dmlls
-- “?reviews” search keyword, which finds places that have reviews by @mmakowski
-- New POIs and styles:
-  - Music Venue by @matheusgomesms
-  - Cafeteria by @scarcekoi
-  - Game Shop by @Parakeet3850
-  - Swimming Pool Shop by @Parakeet3850
-  - Customer Parking by @matheusgomesms
-  - Club by @patepelo
-  - Research Institute by @matheusgomesms
-  - Storage Rental icon by @scarcekoi
-- Fix label color for mountain rescue stations by @RamblingBanjo
-- More outdoor\_seating values are recognized by @osmuser63783
-- Fix cafeterias being tagged as plain fast food by @pastk
-- Improve long route calculation time by @W-Floyd
-- Routing engine optimizations by @marko
-
-**Android:**
-
-- Add route preview mode during route planning (tap a route step to zoom to it) by @LMBishop
-- Show POI branch names by @eisa01
-- Star rating fix: ratings no longer always show 5 stars on older Android versions by @mmakowski
-- Make review text selectable by @mmakowski
-- Disable checkbox on the first screen when location is not available by @kvanrooyen
-
-**Android Auto:**
-
-- Improve car/phone switching by @libf-de
-- Improve Android Auto UI, fix accidental routing touches by @kvanrooyen
-- Fix label size increasing to 400% by @kvanrooyen
-
-**CarPlay:**
-
-- CarPlay turn guidance rewrite: Solves several bugs, e.g., instructions being lagged, next turn showing wrong direction, next turn only working with TTS on by @eisa01
-- Fix arrow position when starting navigation from dashboard and moving to main view by @eisa01
-- Fix category search started on phone continuing in background on CarPlay by @eisa01
-- Handle cars that limit list displays in CarPlay when driving, show notice that lists are limited by @eisa01
-- Solve long-standing crash in CarPlay search results and move to non-deprecated list methods by @eisa01
-- Fix invisible settings icons on iOS 27 in CarPlay by @eisa01
-- Remove stairs routing option on CarPlay by @eisa01
-
-**iOS:**
-
-- Prevent negative map scale when zooming too fast with a trackpad by @eisa01
-
-**Qt / desktop:**
-
-- Fix errors on map updates on macOS by @esposm03
-- Fix crash on search due to missing categories\_brands.txt by @eisa01
-
-## Translations
-
-Thank you to everyone who translated CoMaps since the October release!
-
-Release notes and store descriptions:
-
-Bovi887, Cooper\_Wire, desoter, dmlls, gedankenstuecke, Growebis, IanGandol, justbispo, mmakowski, pastk, shuuji3
-
-App translations on Codeberg Translate (Weblate):
-
-alexgabi, artnay, Bemoz, Benitardem, Bovi887, Burak Onder, codebergian42, Codimp, Coehill, Diabolo68, dmlls, dobridabar, ERYpTION, Fjuro, gaaelgarciia, GalaxyShard, gallegonovato, gideone, Ginsway, Growebis, impromptux, Ivana47, JanezPavelZebovec, javnik, jimkats, jmontane, joandg, Jonatan Nyberg, laspun, ldmpub, Linus\_W\_Frische, LiveTracks, Mannivu, map-per, matheusgomesms, mattanelkaim, maxihuenu, Mickael81, muralito, nebras, osmuser63783, patepelo, phama, Porrumentzio, Priit Jõerüüt, scarcekoi, shuuji3, snchart, SPLATPLAYS, Stephan-P, sunsand, Supaplextw, thesupertechie, Undecided, WEB0, Weicat, ygorigor, 玄枵</source:markdown>
-      <author>hello@comaps.app</author>
-      <guid isPermaLink="false">cid://https://www.comaps.app/news/2026-11-07/Release-2026.11.07-release-notes/</guid>
-      <pubDate>Sat, 07 Nov 2026 10:43:33 +0000</pubDate>
-    </item>    <item>
-      <title>What We Must Do Now | The Coffee Klatch for Saturday, November 7, 2026</title>
-      <link>https://robertreich.substack.com/p/what-we-must-do-now-the-coffee-klatch</link>
-      <description>
-        <![CDATA[With Heather Lofthouse, Michael Lahanas-Calderon, and yours truly, Robert Reich]]>
-      </description>
-      <source:markdown>With Heather Lofthouse, Michael Lahanas-Calderon, and yours truly, Robert Reich</source:markdown>
-      <dc:creator>Robert Reich</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/223844720/08196811dd6c0b8f4345b72ba0e711e6.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/what-we-must-do-now-the-coffee-klatch</guid>
-      <pubDate>Sat, 07 Nov 2026 09:02:16 +0000</pubDate>
-    </item>    <item>
-      <title>November 6, 2026</title>
-      <link>https://heathercoxrichardson.substack.com/p/november-6-2026</link>
-      <description>
-        <![CDATA[On Tuesday, Americans rejected the Trump administration.]]>
-      </description>
-      <source:markdown>On Tuesday, Americans rejected the Trump administration.</source:markdown>
-      <dc:creator>Heather Cox Richardson</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!yKDv!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b47f775-3df7-41dd-8bc9-a64cdd72d948_600x600.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/november-6-2026</guid>
-      <pubDate>Sat, 07 Nov 2026 05:12:57 +0000</pubDate>
-    </item>    <item>
-      <title>TASCAM recovery part 3</title>
-      <link>https://inkdroid.org/2026/11/07/tascam3/</link>
-      <description>
-        <![CDATA[<p>
-        In my <a href="https://inkdroid.org/2026/10/26/tascam2/">last post</a> I
-        was waiting on a second CD-RW drive from eBay, hoping it would let
-        John’s TASCAM 788 export his songs to WAV. It arrived, and it half
-        works. The 788 sometimes writes a disc and sometimes stops with the same
-        PANIC message as before. At one point I deleted every song from the 788
-        except the one I was exporting, and that export worked, so I wondered if
-        the 788 was running out of disk space. But then later exports failed
-        anyway. After a lot of experimenting with two different drives I
-        couldn’t find any pattern to it, which was incredibly frustrating. I
-        could hook the TASCAM 788 to an audio interface and get each track and
-        mix off that way, but that would take even more time.
-        </p>
-        <p>
-        So I’m going back to the plan I mentioned at the end of the last post:
-        rip the raw data from each CD, extract the audio as one long WAV file,
-        and cut the tracks apart by hand in Audacity or another DAW. It means
-        more manual work per song, but it doesn’t depend on early-2000s hardware
-        behaving itself.
-        </p>
-        <p>
-        Working on the ripping with Claude turned up a few things I’m glad we
-        caught before imaging all the discs:
-        </p>
-        <ul>
-        <li>
-        My first images were scrambled. On macOS the regular disk device
-        (<code>/dev/disk4</code>) goes through a cache that seems to mishandle
-        these discs’ 2352-byte sectors, and about a fifth of the sectors came
-        back as copies of their neighbors. ddrescue still reported 100% rescued.
-        Reading the raw device (<code>/dev/rdisk4</code>) fixed it.
-        </li>
-        <li>
-        Each sector on a data CD carries its own address and a checksum, so a
-        script can now check every sector of every image instead of trusting the
-        ripping tool’s percentage. A second copy made with cdrdao serves as a
-        cross-check.
-        </li>
-        <li>
-        When I first extracted audio from one disc it was all static. It turns
-        out some of the discs hold 16-bit audio and some 24-bit, and on one the
-        audio starts a byte later than the others. The extraction script now
-        works out which is which, and plays me a few clips from each disc so I
-        can hear that it’s music before moving on.
-        </li>
-        </ul>
-        <p>
-        The scripts, and notes on what I tried along the way, are in the <a
-        href="https://github.com/edsu/jas-discs">jas-discs</a> repository on
-        GitHub.
-        </p>
-        <p>
-        Claude was a big help with all of this, though maybe not in the way I
-        expected. It wrote most of the code, but some of its earlier code was
-        part of the problem: the first version of the rip script had the two
-        sector sizes backwards, and the first extraction script assumed every
-        disc was 24-bit. What helped was its habit of checking the files instead
-        of trusting what a tool reported. It read the address in every sector of
-        an image that ddrescue said was perfect, and found the scrambling. When
-        I said a WAV sounded like static, it measured which reading of the bytes
-        looked like audio, and found the 16-bit discs. Once there was a check
-        like that, I could trust the results, whoever (or whatever) wrote the
-        code. And when it came down to whether something was music, the test was
-        me listening.
-        </p>
-        <p>
-        The images, the audio, and a checksum manifest all go into a <a
-        href="https://www.rfc-editor.org/rfc/rfc8493">BagIt</a> bag, so I’ll be
-        able to tell if anything changes when I copy them around later. I’m
-        going to periodically upload the bags to a personal S3 bucket for
-        safekeeping. Each disc gets four files, the raw image, ddrescue’s map of
-        what it read, the cdrdao copy, and the extracted audio:
-        </p>
-        <pre><code>backups/
-        ├── bagit.txt
-        ├── manifest-md5.txt
-        └── data/
-            ├── exp_number_11.bin    134M
-            ├── exp_number_11.map    462B
-            ├── exp_number_11.raw    154M
-            ├── exp_number_11.wav    133M
-            └── ...</code></pre>
-        <p>
-        and the manifest lists a checksum for each of them:
-        </p>
-        <pre><code>d29a6bb44ad27e955ba8553c9286b6b0  data/exp_number_11.raw
-        1380e2112a41460c4529b4d3efba4cc0  data/exp_number_11.map
-        505669c9b4e7c25d41526185bcb86aa8  data/exp_number_11.bin
-        7cefcee860cf341689eff007b78cf85e  data/exp_number_11.wav</code></pre>
-        <p>
-        I’ve imaged 18 discs so far, and have about 80 to go. Then comes the
-        slow (but fun) part: listening to each long WAV and finding where one
-        track ends and the next begins. The tracks come out back to back, but
-        the gaps between them vary, which is why my earlier script kept cutting
-        songs in the wrong places. I’m not that experienced in using a DAW, so
-        this should be another phase in the experiment. I’ve been wanting to
-        have a practical project to learn <a
-        href="https://www.ableton.com/en/live/">Ableton</a> which a lot of field
-        recording and musicians I follow in Bandcamp seem to use. But it’s kind
-        of expensive so I might go with <a
-        href="https://www.reaper.fm/">Reaper</a> for now. If you have thoughts
-        or opinions please get in touch.
-        </p>]]>
-      </description>
-      <source:markdown>In my [last post](https://inkdroid.org/2026/10/26/tascam2/) I
-was waiting on a second CD-RW drive from eBay, hoping it would let
-John’s TASCAM 788 export his songs to WAV. It arrived, and it half
-works. The 788 sometimes writes a disc and sometimes stops with the same
-PANIC message as before. At one point I deleted every song from the 788
-except the one I was exporting, and that export worked, so I wondered if
-the 788 was running out of disk space. But then later exports failed
-anyway. After a lot of experimenting with two different drives I
-couldn’t find any pattern to it, which was incredibly frustrating. I
-could hook the TASCAM 788 to an audio interface and get each track and
-mix off that way, but that would take even more time.
-
-So I’m going back to the plan I mentioned at the end of the last post:
-rip the raw data from each CD, extract the audio as one long WAV file,
-and cut the tracks apart by hand in Audacity or another DAW. It means
-more manual work per song, but it doesn’t depend on early-2000s hardware
-behaving itself.
-
-Working on the ripping with Claude turned up a few things I’m glad we
-caught before imaging all the discs:
-
-- My first images were scrambled. On macOS the regular disk device
-  ( `/dev/disk4`) goes through a cache that seems to mishandle
-  these discs’ 2352-byte sectors, and about a fifth of the sectors came
-  back as copies of their neighbors. ddrescue still reported 100% rescued.
-  Reading the raw device ( `/dev/rdisk4`) fixed it.
-
-- Each sector on a data CD carries its own address and a checksum, so a
-  script can now check every sector of every image instead of trusting the
-  ripping tool’s percentage. A second copy made with cdrdao serves as a
-  cross-check.
-
-- When I first extracted audio from one disc it was all static. It turns
-  out some of the discs hold 16-bit audio and some 24-bit, and on one the
-  audio starts a byte later than the others. The extraction script now
-  works out which is which, and plays me a few clips from each disc so I
-  can hear that it’s music before moving on.
-
-
-The scripts, and notes on what I tried along the way, are in the [jas-discs](https://github.com/edsu/jas-discs) repository on
-GitHub.
-
-Claude was a big help with all of this, though maybe not in the way I
-expected. It wrote most of the code, but some of its earlier code was
-part of the problem: the first version of the rip script had the two
-sector sizes backwards, and the first extraction script assumed every
-disc was 24-bit. What helped was its habit of checking the files instead
-of trusting what a tool reported. It read the address in every sector of
-an image that ddrescue said was perfect, and found the scrambling. When
-I said a WAV sounded like static, it measured which reading of the bytes
-looked like audio, and found the 16-bit discs. Once there was a check
-like that, I could trust the results, whoever (or whatever) wrote the
-code. And when it came down to whether something was music, the test was
-me listening.
-
-The images, the audio, and a checksum manifest all go into a [BagIt](https://www.rfc-editor.org/rfc/rfc8493) bag, so I’ll be
-able to tell if anything changes when I copy them around later. I’m
-going to periodically upload the bags to a personal S3 bucket for
-safekeeping. Each disc gets four files, the raw image, ddrescue’s map of
-what it read, the cdrdao copy, and the extracted audio:
-
-```
-backups/
-├── bagit.txt
-├── manifest-md5.txt
-└── data/
-    ├── exp_number_11.bin    134M
-    ├── exp_number_11.map    462B
-    ├── exp_number_11.raw    154M
-    ├── exp_number_11.wav    133M
-    └── ...
-```
-
-and the manifest lists a checksum for each of them:
-
-```
-d29a6bb44ad27e955ba8553c9286b6b0  data/exp_number_11.raw
-1380e2112a41460c4529b4d3efba4cc0  data/exp_number_11.map
-505669c9b4e7c25d41526185bcb86aa8  data/exp_number_11.bin
-7cefcee860cf341689eff007b78cf85e  data/exp_number_11.wav
-```
-
-I’ve imaged 18 discs so far, and have about 80 to go. Then comes the
-slow (but fun) part: listening to each long WAV and finding where one
-track ends and the next begins. The tracks come out back to back, but
-the gaps between them vary, which is why my earlier script kept cutting
-songs in the wrong places. I’m not that experienced in using a DAW, so
-this should be another phase in the experiment. I’ve been wanting to
-have a practical project to learn [Ableton](https://www.ableton.com/en/live/) which a lot of field
-recording and musicians I follow in Bandcamp seem to use. But it’s kind
-of expensive so I might go with [Reaper](https://www.reaper.fm/) for now. If you have thoughts
-or opinions please get in touch.</source:markdown>
-      <guid isPermaLink="false">cid://https://inkdroid.org/2026/11/07/tascam3/</guid>
-      <category>preservation</category>
-      <category>music</category>
-      <category>llm</category>
-      <category>john</category>
-      <pubDate>Sat, 07 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>More great recipes from the New York Times</title>
-      <link>https://andysylvester.com/2026/11/06/more-great-recipes-from-the-new-york-times/</link>
-      <description>
-        <![CDATA[As I mentioned in an earlier post, I signed up for a one year subscription to be able to get access to NYT Cooking. Here are some recent recipes I have made (all were excellent! (gift links below)): Also, here are some recent collections I am looking through:]]>
-      </description>
-      <source:markdown>As I mentioned in an earlier post, I signed up for a one year subscription to be able to get access to NYT Cooking. Here are some recent recipes I have made (all were excellent! (gift links below)): Also, here are some recent collections I am looking through:</source:markdown>
-      <dc:creator>Andy</dc:creator>
-      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4673</guid>
-      <category>Cooking</category>
-      <category>Food</category>
-      <category>Micro.Blog</category>
-      <category>Recipes</category>
-      <pubDate>Sat, 07 Nov 2026 02:43:35 +0000</pubDate>
-    </item>    <item>
-      <title>Trump Makes His Chief Bigot His Chief of Staff</title>
-      <link>https://robertreich.substack.com/p/trump-makes-his-chief-bigot-his-chief</link>
-      <description>
-        <![CDATA[Not good news]]>
-      </description>
-      <source:markdown>Not good news</source:markdown>
-      <dc:creator>Robert Reich</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!K4Sz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5987472-0e73-464e-a40f-0253bf6242e1_1200x720.webp" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/trump-makes-his-chief-bigot-his-chief</guid>
-      <pubDate>Sat, 07 Nov 2026 01:07:05 +0000</pubDate>
-    </item>    <item>
-      <title>On Firing Petey</title>
-      <link>https://dbarkhuff.substack.com/p/on-firing-petey</link>
-      <description>
-        <![CDATA[Donald Trump loves to fire people.]]>
-      </description>
-      <source:markdown>Donald Trump loves to fire people.</source:markdown>
-      <dc:creator>Daniel Barkhuff</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!LK9c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea951a8d-8af5-4737-99a1-cb96c446f39f_1250x840.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://dbarkhuff.substack.com/p/on-firing-petey</guid>
-      <pubDate>Sat, 07 Nov 2026 00:53:32 +0000</pubDate>
-    </item>    <item>
-      <title>Background patterns</title>
-      <link>https://buttondown.com/blog/background-patterns</link>
-      <description>
-        <![CDATA[Add chevrons, polka dots, graph paper, and more to the background of your website.]]>
-      </description>
-      <source:markdown>Add chevrons, polka dots, graph paper, and more to the background of your website.</source:markdown>
-      <category>changelog</category>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Waterfox 6.7.8 - iCloud Passwords and a Feeds sidebar</title>
-      <link>https://www.waterfox.com/releases/6.7.8/</link>
-      <description>
-        <![CDATA[Experimental iCloud Passwords support, a Feeds sidebar and fixes for feeds, external links and browser updates.]]>
-      </description>
-      <source:markdown>Experimental iCloud Passwords support, a Feeds sidebar and fixes for feeds, external links and browser updates.</source:markdown>
-      <guid isPermaLink="false">cid://https://www.waterfox.com/releases/6.7.8/</guid>
-      <category>release</category>
-      <category>desktop</category>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

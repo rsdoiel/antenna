@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Fri, 20 Nov 2026 17:17:24 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sat, 28 Nov 2026 14:47:13 GMT
-itemCount: 106
+dateModified: Sun, 29 Nov 2026 14:48:34 GMT
+itemCount: 96
 generator: antenna/0.2.1
 ---
 
@@ -583,66 +583,6 @@ Language: English
 ## [Dies and die making by James Lewis Lucas](https://www.gutenberg.org/ebooks/79940)
 
 via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [En route by Helen R. Hull](https://www.gutenberg.org/ebooks/79928)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [Prince of peril by Otis Adelbert Kline](https://www.gutenberg.org/ebooks/79932)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [The radio man returns by Ralph Milne Farley](https://www.gutenberg.org/ebooks/79934)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [The big tick by Ross Rocklynne](https://www.gutenberg.org/ebooks/79933)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [The Scientific American handbook of travel :](https://www.gutenberg.org/ebooks/79935)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [It all begins again by Helen R. Hull](https://www.gutenberg.org/ebooks/79931)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [The soul-maker by Helen R. Hull](https://www.gutenberg.org/ebooks/79938)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [Mei : by Herman Gorter](https://www.gutenberg.org/ebooks/79929)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: Dutch
-
-## [Miss Lavender's boy : by Amy Le Feuvre](https://www.gutenberg.org/ebooks/79937)
-
-via Project Gutenberg (New Books) · 2026-11-07
-
-Language: English
-
-## [A history of Japanese colour-prints by Woldemar von Seidlitz](https://www.gutenberg.org/ebooks/79936)
-
-via Project Gutenberg (New Books) · 2026-11-07
 
 Language: English
 
