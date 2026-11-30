@@ -5,10 +5,61 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>28 Nov 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>30 Nov 26 06:47 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text</title>
+      <link>https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/</link>
+      <description>
+        <![CDATA[<p>STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.</p>
+        <p>The post <a href="https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/">From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text</a> appeared first on <a href="https://scholarlykitchen.sspnet.org">The Scholarly Kitchen</a>.</p>]]>
+      </description>
+      <source:markdown>STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
+
+The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).</source:markdown>
+      <dc:creator>Beth Richard, Lorna Notsch, Hong Zhou</dc:creator>
+      <guid isPermaLink="false">cid://https://scholarlykitchen.sspnet.org/?p=63389</guid>
+      <category>Diversity, Equity, Inclusion, and Accessibility</category>
+      <category>Infrastructure</category>
+      <category>Innovation</category>
+      <category>Research</category>
+      <category>Tools</category>
+      <category>User Experience</category>
+      <category>Accessibility</category>
+      <category>alt-text</category>
+      <category>alternative text</category>
+      <category>image accessibility</category>
+      <category>image description</category>
+      <category>industry best practices</category>
+      <category>STM Alt Text Group</category>
+      <pubDate>Mon, 30 Nov 2026 10:30:27 +0000</pubDate>
+    </item>    <item>
+      <title>Director’s cut #2: a mission, lots of artefacts</title>
+      <link>https://opencitations.hypotheses.org/4403</link>
+      <description>
+        <![CDATA[“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) &#8230; <a href="https://opencitations.hypotheses.org/4403" class="more-link">Continue reading <span class="screen-reader-text">Director’s cut #2: a mission, lots of artefacts</span></a>]]>
+      </description>
+      <source:markdown>“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)</source:markdown>
+      <dc:creator>Silvio Peroni</dc:creator>
+      <guid isPermaLink="false">cid://https://opencitations.hypotheses.org/?p=4403</guid>
+      <category>Bibliographic references</category>
+      <category>Citations as First-Class Data Entities</category>
+      <category>Data publication</category>
+      <category>Director&#39;s cut</category>
+      <category>Open Citations</category>
+      <category>Open Science</category>
+      <category>OpenCitations</category>
+      <category>OpenCitations Indexes</category>
+      <category>OpenCitations Meta</category>
+      <category>LODE</category>
+      <category>membership</category>
+      <category>mission statement</category>
+      <category>Open Citation Corpus</category>
+      <category>SKG-IF</category>
+      <category>SPAR ontologies</category>
+      <pubDate>Mon, 30 Nov 2026 08:34:38 +0000</pubDate>
+    </item>    <item>
       <title>New Online at the Library of Congress: November 2026</title>
       <link>https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/</link>
       <description>
@@ -429,10 +480,10 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
       <title>Fall 2026</title>
       <link>https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/</link>
       <description>
-        <![CDATA[<p>Last Updated on November 20, 2026, 11:07 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...</p>
+        <![CDATA[<p>Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...</p>
         <p>The post <a href="https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/">Fall 2026</a> appeared first on <a href="https://www.arl.org">Association of Research Libraries</a>.</p>]]>
       </description>
-      <source:markdown>Last Updated on November 20, 2026, 11:07 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
+      <source:markdown>Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
 The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/) appeared first on [Association of Research Libraries](https://www.arl.org).</source:markdown>
       <dc:creator>Linh Nguyen</dc:creator>
@@ -1730,34 +1781,6 @@ The post [Guest Post — We Have Enough Declarations. Now What? A Critique from 
       <category>open access policy</category>
       <category>participation illusion</category>
       <pubDate>Mon, 09 Nov 2026 10:30:54 +0000</pubDate>
-    </item>    <item>
-      <title>The Context We Carry Forward</title>
-      <link>https://metaarchivist.substack.com/p/the-context-we-carry-forward</link>
-      <description>
-        <![CDATA[Remembering Stephen Clarke, one year on, and the unfinished possibilities of epidata]]>
-      </description>
-      <source:markdown>Remembering Stephen Clarke, one year on, and the unfinished possibilities of epidata</source:markdown>
-      <dc:creator>Andrew Potter</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!WWhM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe042394c-46f7-4f18-a3c0-acfd5e7472da_1491x1055.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://metaarchivist.substack.com/p/the-context-we-carry-forward</guid>
-      <pubDate>Sun, 08 Nov 2026 21:46:14 +0000</pubDate>
-    </item>    <item>
-      <title>New Journal Article: Large Language Model Developments</title>
-      <link>https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/</link>
-      <description>
-        <![CDATA[<p>The full text article linked below was recently published by Royal Society Open Science. Title Large Language Model Developments Authors Philip Treleaven University College London Edward Sharkey University College London Sara Craciun University College London Source Royal Society Open Science (2026) 13 (11): 252099 DOI: 10.1098/rsos.252099 Abstract Large language models (LLMs) are generative artificial intelligence [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/">New Journal Article: Large Language Model Developments</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>The full text article linked below was recently published by Royal Society Open Science. Title Large Language Model Developments Authors Philip Treleaven University College London Edward Sharkey University College London Sara Craciun University College London Source Royal Society Open Science (2026) 13 (11): 252099 DOI: 10.1098/rsos.252099 Abstract Large language models (LLMs) are generative artificial intelligence \[…\]
-
-The post [New Journal Article: Large Language Model Developments](https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169163</guid>
-      <category>Data Files</category>
-      <category>Journal Articles</category>
-      <category>News</category>
-      <category>Open Access</category>
-      <pubDate>Sun, 08 Nov 2026 15:46:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

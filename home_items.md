@@ -1,14 +1,120 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sun, 29 Nov 2026 01:16:06 GMT
+pubDate: Mon, 30 Nov 2026 06:40:26 GMT
 aggregateOf: "home.md"
-dateModified: Sun, 29 Nov 2026 14:47:12 GMT
-itemCount: 376
+dateModified: Mon, 30 Nov 2026 14:46:00 GMT
+itemCount: 379
 generator: antenna/0.2.1
 ---
 
 # Urban Farm
+
+## [25 Cozy and Festive Dishes to Make This December](https://sunset.com/food-wine/kitchen-assistant/25-cozy-and-festive-dishes-to-make-this-december)
+
+via Sunset Magazine - Living in the West · 2026-11-30
+
+Simplify the task of menu planning for December with these recipes, whether you're hosting a holiday party or cooking on a busy weeknight.
+
+## [What Happens When Red-Tailed Hawks Attack Western Diamondback Rattlesnakes in Texas](https://ownyardlife.com/what-happens-when-red-tailed-hawks-attack-western-diamondback-rattlesnakes-in-texas/)
+
+via Yard Life blog · 2026-11-30
+
+In West Texas, western diamondback rattlesnakes often seek shelter from the intense sun, slipping beneath rocky ledges, dense brush, or ...
+
+[Read more](https://ownyardlife.com/what-happens-when-red-tailed-hawks-attack-western-diamondback-rattlesnakes-in-texas/#more-70468 "What Happens When Red-Tailed Hawks Attack Western Diamondback Rattlesnakes in Texas")
+
+The post [What Happens When Red-Tailed Hawks Attack Western Diamondback Rattlesnakes in Texas](https://ownyardlife.com/what-happens-when-red-tailed-hawks-attack-western-diamondback-rattlesnakes-in-texas/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Red-Tailed Hawks and Rattlesnakes Face Off in Arizona](https://ownyardlife.com/what-happens-when-red-tailed-hawks-and-rattlesnakes-face-off-in-arizona/)
+
+via Yard Life blog · 2026-11-30
+
+Across Arizona’s desert valleys, a rattlesnake can remain almost invisible beneath dry grass, scattered rocks, or the shadow of a ...
+
+[Read more](https://ownyardlife.com/what-happens-when-red-tailed-hawks-and-rattlesnakes-face-off-in-arizona/#more-70461 "What Happens When Red-Tailed Hawks and Rattlesnakes Face Off in Arizona")
+
+The post [What Happens When Red-Tailed Hawks and Rattlesnakes Face Off in Arizona](https://ownyardlife.com/what-happens-when-red-tailed-hawks-and-rattlesnakes-face-off-in-arizona/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Connecticut](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-connecticut/)
+
+via Yard Life blog · 2026-11-30
+
+Connecticut has an unusual wildlife story. Despite its dense network of roads, suburban neighborhoods, and developed communities, the state has ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-connecticut/#more-70455 "What Happens When Bobcats and Domestic Cats Meet in Connecticut")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Connecticut](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-connecticut/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Alabama](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-alabama/)
+
+via Yard Life blog · 2026-11-30
+
+Alabama has a surprising amount of habitat where a wild feline can live close to farms, hunting properties, and rural ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-alabama/#more-70447 "What Happens When Bobcats and Domestic Cats Meet in Alabama")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Alabama](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-alabama/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Oklahoma](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oklahoma/)
+
+via Yard Life blog · 2026-11-30
+
+Oklahoma’s landscape changes considerably from one region to another. In the east, wooded hills and creek bottoms provide thick cover ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oklahoma/#more-70440 "What Happens When Bobcats and Domestic Cats Meet in Oklahoma")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Oklahoma](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oklahoma/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Arkansas](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-arkansas/)
+
+via Yard Life blog · 2026-11-30
+
+Arkansas has the kind of landscape where a wild predator can live surprisingly close to people without being noticed. A ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-arkansas/#more-70433 "What Happens When Bobcats and Domestic Cats Meet in Arkansas")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Arkansas](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-arkansas/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in South Dakota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-dakota/)
+
+via Yard Life blog · 2026-11-30
+
+In South Dakota’s Black Hills, a domestic cat wandering beyond a farmhouse or cabin may be entering a landscape very ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-dakota/#more-70426 "What Happens When Bobcats and Domestic Cats Meet in South Dakota")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in South Dakota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-dakota/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Colorado](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-colorado/)
+
+via Yard Life blog · 2026-11-30
+
+A domestic cat watching birds from a backyard fence in Boulder may be only a few steps away from a ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-colorado/#more-70419 "What Happens When Bobcats and Domestic Cats Meet in Colorado")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Colorado](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-colorado/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Iowa](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-iowa/)
+
+via Yard Life blog · 2026-11-30
+
+Iowa’s bobcat population has been gradually recovering, bringing this elusive wild feline back to wooded areas, river valleys, and rural ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-iowa/#more-70412 "What Happens When Bobcats and Domestic Cats Meet in Iowa")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Iowa](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-iowa/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Ohio](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-ohio/)
+
+via Yard Life blog · 2026-11-30
+
+A house cat slipping through a backyard at dusk may seem to have the neighborhood to itself. It knows the ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-ohio/#more-70405 "What Happens When Bobcats and Domestic Cats Meet in Ohio")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Ohio](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-ohio/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
 ## [What Those Strange Worms Crawling Out of Montana Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-montana-bathroom-drains-actually-are/)
 
@@ -112,7 +218,7 @@ The post [What Most Florida Homeowners Don’t Know About the Hidden Lives of Ho
 
 ## [Your Favorite Foods Are Having an Identity Crisis—and It’s Actually the Next Biggest Trend](https://sunset.com/food-wine/whole-foods-trend-predictions-2027)
 
-via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-30
 
 From birria soup dumplings to cinnamon roll focaccia, familiar dishes are getting unexpected makeovers. It's the latest food trend.
 
@@ -126,7 +232,7 @@ The post [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenersp
 
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-30
 
 Flowers & Plants, Travel Your Ultimate Guide to Seeing Holiday Lights in Western Gardens This Season Discover the best holiday light displays at botanical gardens, arboretums, and outdoor destinations across the West. [Read More](https://sunset.com/)
 
@@ -232,7 +338,7 @@ The post [What Happens When Opossums and Water Moccasins Encounter Each Other in
 
 ## [Experts Say These Simple Home Changes Can Make Your Space Less Gloomy in the Winter](https://sunset.com/home-garden/design/make-home-less-gloomy-in-winter)
 
-via Sunset Magazine - Living in the West · 2026-11-27, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-27, updated 2026-11-30
 
 From brighter bulbs to better evening routines, sleep experts share simple ways to make your home feel cozier during winter time.
 
@@ -454,13 +560,13 @@ The post [What Happens When Bobcats and Domestic Cats Meet in New Mexico](https:
 
 ## [How This ADU’s Living Room Became Los Angeles’ Hottest Cafe](https://sunset.com/home-garden/home-tours/granada-adu-los-angeles)
 
-via Sunset Magazine - Living in the West · 2026-11-26, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-26, updated 2026-11-30
 
 Interior designer Sydney Wayser and architect Isaac Watters turned their ADU home into a coffee shop for their community.
 
 ## [These Are the Best Black Friday and Cyber Monday Deals This Year](https://sunset.com/lifestyle/shopping/best-black-friday-cyber-monday-deals-2026)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 Our editors are sharing the best deals to shop this Black Friday and Cyber Monday in the categories of home, kitchen, travel, and wellness.
 
@@ -472,9 +578,15 @@ Naturalized daffodils are great for hard-to-landscape areas and can last for dec
 
 The post [How to Create a Naturalized Daffodil Planting](https://gardenerspath.com/plants/flowers/naturalizing-daffodils/) appeared first on [Gardener's Path](https://gardenerspath.com).
 
+## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
+
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+
+Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
+
 ## [Sneezing After You Put Up the Tree? You Might Have Christmas Tree Syndrome](https://www.familyhandyman.com/article/christmas-tree-syndrome/)
 
-via Family Handyman Blog · 2026-11-25, updated 2026-11-28
+via Family Handyman Blog · 2026-11-25, updated 2026-11-30
 
 Christmas tree syndrome can cause allergy-like symptoms during the holidays. Learn what triggers it and how to keep trees and decor clean.
 
@@ -498,13 +610,13 @@ The post [Agencies Team Up at Mountain Mandarin Festival to Protect California A
 
 ## [Travel the West](https://sunset.com/travel)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 The West is cities and small towns, national parks and wine country, natural wonders and manmade amusements. We have all the tips, guides, ideas, and road-trip routes you need to plan an adventure!
 
 ## [This DIY Coffee Station Can Be Built Using Only Scrap Wood](https://www.familyhandyman.com/project/coffee-station-scrap-build/)
 
-via Family Handyman Blog · 2026-11-25, updated 2026-11-28
+via Family Handyman Blog · 2026-11-25, updated 2026-11-30
 
 Clear the counter clutter and fuel your mornings with a scrap-wood coffee station that has a spot for everything.
 
@@ -512,7 +624,7 @@ The post [This DIY Coffee Station Can Be Built Using Only Scrap Wood](https://ww
 
 ## [Has That Final Destination Truck Scene Ever Actually Happened in Real Life?](https://www.familyhandyman.com/article/has-that-final-destination-truck-scene-ever-actually-happened-in-real-life/)
 
-via Family Handyman Blog · 2026-11-25, updated 2026-11-28
+via Family Handyman Blog · 2026-11-25, updated 2026-11-30
 
 Here's what real-world crash data actually says about the likelihood of a Final Destination truck scene.
 
@@ -520,67 +632,73 @@ The post [Has That Final Destination Truck Scene Ever Actually Happened in Real 
 
 ## [From Empanadas to a Noodle Stir Fry, Here’s How to Make Your Thanksgiving Leftovers More Exciting](https://sunset.com/food-wine/holidays-occasions/thanksgiving-leftover-recipes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 It's just not Thanksgiving without leftovers. Try these recipes for some great ways to reinvent Thanksgiving leftovers.
 
 ## [The Most Surprising Things Chefs Serve for Thanksgiving](https://sunset.com/food-wine/surprising-thanksgiving-dishes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 We asked professional chefs for the surprising and unique Thanksgiving dishes they serve their family and friends.
 
 ## [Even Chefs Dread Making These Holiday Dishes. Here’s What They’d Cook Instead](https://sunset.com/food-wine/chefs-least-favorite-holiday-dishes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 We asked chefs across the West which holiday staples aren't worth the hassle. Their answers might surprise you.
 
 ## [Your Ultimate Guide to Seeing Holiday Lights in Western Gardens This Season](https://sunset.com/home-garden/flowers-plants/holiday-lights-in-western-gardens-2026)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 Discover the best holiday light displays at botanical gardens, arboretums, and outdoor destinations across the West.
 
 ## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
 
 ## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
 
 ## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
 
+## [10 Designer-Approved Tips for Decorating Your Christmas Tree](https://sunset.com/home-garden/design/christmas-tree-decorating-ideas)
+
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+
+Designers shared their best tips and tricks for decorating Christmas trees, from how to choose the right size to ideas for faux trees.
+
 ## [These Hacks Will Save You Time on Thanksgiving Day](https://sunset.com/food-wine/time-saving-thanksgiving-tips)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 There never seems to be enough time when you’re hosting Thanksgiving, but if you plan you can manage your time wisely with these tips.
 
 ## [15 Thanksgiving Pie Recipes That Aren’t All Pumpkin](https://sunset.com/food-wine/kitchen-assistant/thanksgiving-pie-recipes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 We love a classic pumpkin pie, but there are other fall flavors to tuck into a crust for Thanksgiving. Try these Thanksgiving pie recipes.
 
 ## [These 10 Thanksgiving Hacks Will Save Your Holiday Feast](https://sunset.com/food-wine/holidays/thanksgiving-hacks)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 For every Thanksgiving crisis, we’ve got a delicious hack—each equally useful even when all is going according to plan.
 
 ## [These Thanksgiving Dishes Are Often an Afterthought—and That’s a Big Mistake](https://sunset.com/food-wine/underrated-thanksgiving-dishes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
 
 On Thanksgiving Day, the emphasis is always on the turkey, but chefs say not to forget about these overlooked dishes.
 
@@ -710,7 +828,7 @@ The post [What Most New York Homeowners Don’t Know About Stink Bugs in Winter]
 
 ## [Waymo Is Banned From California Freeways, For Now — Here’s Why](https://www.familyhandyman.com/article/california-bans-waymos-freeway/)
 
-via Family Handyman Blog · 2026-11-24, updated 2026-11-28
+via Family Handyman Blog · 2026-11-24, updated 2026-11-30
 
 California banned Waymo from freeways after a series of safety incidents. Here's why regulators stepped in and what it means for riders.
 
@@ -724,7 +842,7 @@ From freshly roasted beans to a milk frother, here’s what to keep on hand to m
 
 ## [This Christmas Chimney Decor Is Cute—But Is It Dangerous? Experts Weigh In](https://www.familyhandyman.com/article/christmas-chimney-hack-safe/)
 
-via Family Handyman Blog · 2026-11-24, updated 2026-11-28
+via Family Handyman Blog · 2026-11-24, updated 2026-11-30
 
 This DIY Santa chimney decoration looks festive, but cardboard, winter weather, and fireplace heat can create serious safety concerns.
 
@@ -732,7 +850,7 @@ The post [This Christmas Chimney Decor Is Cute—But Is It Dangerous? Experts We
 
 ## [Is Heat Escaping Your House? A RISION Thermal Imaging Camera Can Help](https://www.familyhandyman.com/article/rision-thermal-imaging-camera/)
 
-via Family Handyman Blog · 2026-11-24, updated 2026-11-28
+via Family Handyman Blog · 2026-11-24, updated 2026-11-30
 
 Drafty windows, cold walls and rising heating bills? The RISION Magic Series helps you spot potential trouble areas before they become expensive problems.
 
@@ -1228,7 +1346,7 @@ The post [What Those Creepy Larvae Crawling Around Colorado Bathroom Drains Actu
 
 ## [Jonathan Scott’s Trick for Making a Fake Christmas Tree Look Real Is Brilliant](https://www.familyhandyman.com/article/jonathan-scott-christmas-decor-hacks/)
 
-via Family Handyman Blog · 2026-11-20, updated 2026-11-28
+via Family Handyman Blog · 2026-11-20, updated 2026-11-30
 
 Learn Jonathan Scott's Christmas decor hacks for a fuller-looking tree, fresh holiday displays, and decorations that are easier to store.
 
@@ -1462,7 +1580,7 @@ The post [Mounting a Comeback](https://www.cnps.org/flora-magazine/mount-lassen-
 
 ## [You Can Actually Repair a House in GTA6—But How Realistic Is It?](https://www.familyhandyman.com/article/gta6-home-improvement-jobs/)
 
-via Family Handyman Blog · 2026-11-19, updated 2026-11-28
+via Family Handyman Blog · 2026-11-19, updated 2026-11-30
 
 GTA6 let's you take a break from a life of crime to make some much-needed home repairs on Jason and Lucia's house.
 
@@ -1470,7 +1588,7 @@ The post [You Can Actually Repair a House in GTA6—But How Realistic Is It?](ht
 
 ## [If You See a Taco Bell With THIS On It, Here’s What It Means](https://www.familyhandyman.com/article/taco-bell-open-metal-frame/)
 
-via Family Handyman Blog · 2026-11-19, updated 2026-11-28
+via Family Handyman Blog · 2026-11-19, updated 2026-11-30
 
 The open metal frame on some new Taco Bell buildings looks unfinished, but it's intentional. Here's how it fits into the Kitchen X design.
 
@@ -1486,7 +1604,7 @@ The post [Natural Wonders](https://www.cnps.org/flora-magazine/sensitive-natural
 
 ## [What Actually Happens When Semi-Trucks Stop at Weigh Stations?](https://www.familyhandyman.com/article/truck-stop-weigh-stations/)
 
-via Family Handyman Blog · 2026-11-19, updated 2026-11-28
+via Family Handyman Blog · 2026-11-19, updated 2026-11-30
 
 Truck weigh stations check more than weight. Learn how the process works, what inspectors look for, and why some trucks drive past.
 
@@ -1502,7 +1620,7 @@ The post [What Actually Happens When Semi-Trucks Stop at Weigh Stations?](https:
 
 ## [The Safest Way to Shovel Snow, According to Experts](https://www.familyhandyman.com/article/shovel-snow-safely/)
 
-via Family Handyman Blog · 2026-11-19, updated 2026-11-28
+via Family Handyman Blog · 2026-11-19, updated 2026-11-30
 
 Avoid injury with these expert-backed snow shoveling safety tips.
 
@@ -1510,7 +1628,7 @@ The post [The Safest Way to Shovel Snow, According to Experts](https://www.famil
 
 ## [7 Surfaces You Should Never Use Ice Melt On](https://www.familyhandyman.com/article/surfaces-melting-salt/)
 
-via Family Handyman Blog · 2026-11-19, updated 2026-11-28
+via Family Handyman Blog · 2026-11-19, updated 2026-11-30
 
 Avoid damaging salt-sensitive outdoor surfaces with these expert-backed suggestions.
 
@@ -1666,7 +1784,7 @@ The post [How to Acclimate Plants for Winter Indoors](https://gardenerspath.com/
 
 ## [The Reason Some Parking Lots Have Angled Spaces Instead of Straight Ones](https://www.familyhandyman.com/article/parking-lots-angled-spaces/)
 
-via Family Handyman Blog · 2026-11-18, updated 2026-11-28
+via Family Handyman Blog · 2026-11-18, updated 2026-11-30
 
 Diagonal parking spaces can make parking easier, but there's a trade-off. Learn why lots use them and how they affect traffic flow and safety.
 
@@ -1838,7 +1956,7 @@ The post [10 Fisher Secrets Most Maine Residents Never Knew](https://ownyardlife
 
 ## [18 Kitchen Hacks Our Readers Swear By](https://www.familyhandyman.com/list/kitchen-hacks-from-homeowners/)
 
-via Family Handyman Blog · 2026-11-17, updated 2026-11-28
+via Family Handyman Blog · 2026-11-17, updated 2026-11-30
 
 Readers share smart solutions for everyday problems in the heart of your home.
 
@@ -1854,7 +1972,7 @@ The post [Why Is My Christmas Cactus Turning Yellow?](https://gardenerspath.com/
 
 ## [What It Really Means When Your Mayor Awards Someone the “Key to the City”](https://www.familyhandyman.com/article/key-to-the-city/)
 
-via Family Handyman Blog · 2026-11-17, updated 2026-11-28
+via Family Handyman Blog · 2026-11-17, updated 2026-11-30
 
 What does a key to the city actually do? Learn how the tradition began, who receives the honor, and whether the key opens anything.
 
@@ -1892,7 +2010,7 @@ We asked professional chefs what they would never serve at Thanksgiving. They di
 
 ## [Electrical Tape Color Meanings: What Each Color Tells Electricians](https://www.familyhandyman.com/article/electrical-tape-color-meaning/)
 
-via Family Handyman Blog · 2026-11-17, updated 2026-11-28
+via Family Handyman Blog · 2026-11-17, updated 2026-11-30
 
 From black and red to white and green, learn what electrical tape colors mean, how electricians use them, and when colors can mislead.
 
@@ -2032,7 +2150,7 @@ The post [10 Black Widow Secrets Most Texas Residents Never Discover](https://ow
 
 ## [How to Shovel the Trickiest Surfaces the Right Way, From Pavers to Your Roof](https://www.familyhandyman.com/list/how-to-shovel-the-trickiest-surfaces-the-right-way-from-pavers-to-your-roof/)
 
-via Family Handyman Blog · 2026-11-16, updated 2026-11-28
+via Family Handyman Blog · 2026-11-16, updated 2026-11-30
 
 From lawns to sealed concrete, you might be surprised at how much damage a snow shovel can do.
 
@@ -2410,7 +2528,7 @@ The post [How to Prepare Your Trees For Winter](https://gardenerspath.com/plants
 
 ## [Before or After the Snow? Here’s the Right Time to Salt Your Driveway This Winter](https://www.familyhandyman.com/article/when-to-ice-your-driveway/)
 
-via Family Handyman Blog · 2026-11-13, updated 2026-11-28
+via Family Handyman Blog · 2026-11-13, updated 2026-11-30
 
 Salt your driveway like a pro this winter with these expert-backed tips.
 
@@ -2424,7 +2542,7 @@ Veterans Day on November 11 means free national parks entry, just in time for fa
 
 ## [Recurring Plumbing Problems? The SANYIPACE S830ASMKT Sewer Camera Can Help](https://www.familyhandyman.com/article/sanyipace-s830asmkt-sewer-camera/)
 
-via Family Handyman Blog · 2026-11-13, updated 2026-11-28
+via Family Handyman Blog · 2026-11-13, updated 2026-11-30
 
 Take a closer look at this professional-grade sewer camera designed to make pipe inspections easier and more efficient.
 
@@ -2552,7 +2670,7 @@ The post [Enjoy Old-Fashioned Farm Fun at Sunflower Pumpkin Patch](https://calif
 
 ## [The Different Police Sirens You Hear Aren’t Totally Random — Here’s What They Mean](https://www.familyhandyman.com/article/police-siren-sounds/)
 
-via Family Handyman Blog · 2026-11-12, updated 2026-11-28
+via Family Handyman Blog · 2026-11-12, updated 2026-11-30
 
 Police cars use wails, yelps, and other siren tones to alert drivers. Learn what the sounds mean, when officers use them, and how to respond.
 
@@ -2592,7 +2710,7 @@ The post [Learn How to Grow and Care for Cedar Trees](https://gardenerspath.com/
 
 ## [Can You Really Turn Your Riding Lawnmower Into a Snow Plow?](https://www.familyhandyman.com/article/riding-lawnmower-snow-plow/)
 
-via Family Handyman Blog · 2026-11-12, updated 2026-11-28
+via Family Handyman Blog · 2026-11-12, updated 2026-11-30
 
 Your riding lawnmower can do double duty this winter by adding a snow plow. Here’s what you need to know before adding a plow to your riding mower.
 
@@ -2600,7 +2718,7 @@ The post [Can You Really Turn Your Riding Lawnmower Into a Snow Plow?](https://w
 
 ## [Yard Eyesores That Ruin Your Curb Appeal](https://www.familyhandyman.com/article/eyesores-in-yards/)
 
-via Family Handyman Blog · 2026-11-12, updated 2026-11-28
+via Family Handyman Blog · 2026-11-12, updated 2026-11-30
 
 Realtors weigh in on these common yard eyesores that can hurt curb appeal and make a home look less than its best.
 
@@ -2608,7 +2726,7 @@ The post [Yard Eyesores That Ruin Your Curb Appeal](https://www.familyhandyman.c
 
 ## [What Should You Do With Pumpkins After Halloween?](https://www.familyhandyman.com/article/pumpkins-after-halloween/)
 
-via Family Handyman Blog · 2026-11-12, updated 2026-11-28
+via Family Handyman Blog · 2026-11-12, updated 2026-11-30
 
 Should you compost pumpkins after Halloween, toss them in the trash or leave them out for wildlife? Experts explain the options.
 
@@ -2916,7 +3034,7 @@ The post [10 Water Moccasin Secrets Most Georgia Residents Never Knew](https://o
 
 ## [Elon Musk Is Pulling the Plug on Cybertrucks to Focus on Something New](https://www.familyhandyman.com/article/cybertruck-production-cybercab/)
 
-via Family Handyman Blog · 2026-11-10, updated 2026-11-28
+via Family Handyman Blog · 2026-11-10, updated 2026-11-30
 
 Elon Musk says Tesla will wind down Cybertruck production to focus on Cybercab. Here's what the decision means for owners and future buyers.
 
@@ -3058,7 +3176,7 @@ The post [10 Water Moccasin Secrets Most Alabama Residents Never Knew](https://o
 
 ## [What Those Little Holes in Your Plug Prongs Are Actually For](https://www.familyhandyman.com/article/holes-electrical-plug-prongs/)
 
-via Family Handyman Blog · 2026-11-09, updated 2026-11-28
+via Family Handyman Blog · 2026-11-09, updated 2026-11-30
 
 The holes in electrical plug prongs once helped keep plugs in outlets. Find out what they're used for now and whether they're required.
 
@@ -3171,98 +3289,4 @@ In Oklahoma, cockroaches can appear in places where homeowners least expect them
 [Read more](https://ownyardlife.com/10-cockroach-facts-that-reveal-their-hidden-survival-skills-in-oklahoma/#more-68944 "10 Cockroach Facts That Reveal Their Hidden Survival Skills in Oklahoma")
 
 The post [10 Cockroach Facts That Reveal Their Hidden Survival Skills in Oklahoma](https://ownyardlife.com/10-cockroach-facts-that-reveal-their-hidden-survival-skills-in-oklahoma/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Raccoon Secrets That Most Georgia Homeowners Never Discover](https://ownyardlife.com/10-raccoon-secrets-that-most-georgia-homeowners-never-discover/)
-
-via Yard Life blog · 2026-11-08, updated 2026-11-09
-
-In Georgia, raccoons often appear after sunset, moving across fences, exploring trash cans, or disappearing beneath decks before homeowners have ...
-
-[Read more](https://ownyardlife.com/10-raccoon-secrets-that-most-georgia-homeowners-never-discover/#more-68937 "10 Raccoon Secrets That Most Georgia Homeowners Never Discover")
-
-The post [10 Raccoon Secrets That Most Georgia Homeowners Never Discover](https://ownyardlife.com/10-raccoon-secrets-that-most-georgia-homeowners-never-discover/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Water Moccasin Facts That Surprise South Carolina Residents](https://ownyardlife.com/10-water-moccasin-facts-that-surprise-south-carolina-residents/)
-
-via Yard Life blog · 2026-11-08, updated 2026-11-09
-
-South Carolina residents may encounter water moccasins along wooded wetlands, quiet ponds, drainage ditches, or the edges of slow-moving streams. ...
-
-[Read more](https://ownyardlife.com/10-water-moccasin-facts-that-surprise-south-carolina-residents/#more-68930 "10 Water Moccasin Facts That Surprise South Carolina Residents")
-
-The post [10 Water Moccasin Facts That Surprise South Carolina Residents](https://ownyardlife.com/10-water-moccasin-facts-that-surprise-south-carolina-residents/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Chipmunk Secrets Most Michigan Residents Never Knew](https://ownyardlife.com/10-chipmunk-secrets-most-michigan-residents-never-knew/)
-
-via Yard Life blog · 2026-11-08, updated 2026-11-09
-
-Michigan homeowners may notice chipmunks darting across sidewalks, disappearing beneath porch steps, or stopping beside garden beds with their cheeks ...
-
-[Read more](https://ownyardlife.com/10-chipmunk-secrets-most-michigan-residents-never-knew/#more-68923 "10 Chipmunk Secrets Most Michigan Residents Never Knew")
-
-The post [10 Chipmunk Secrets Most Michigan Residents Never Knew](https://ownyardlife.com/10-chipmunk-secrets-most-michigan-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Why ‘Scandi-Cowboy’ Is My Go-to Entertaining Style This Holiday Season](https://sunset.com/home-garden/design/scandinavian-cowboy-design)
-
-via Sunset Magazine - Living in the West · 2026-11-08, updated 2026-11-11
-
-Decorating for the holidays? Let me introduce to you Scandinavian-Cowboy design, which pairs rustic materials with playful patterns.
-
-## [How to Grow Medusa’s Head Euphorbia](https://gardenerspath.com/plants/succulents/grow-medusas-head-euphorbia/)
-
-via The Gardener's Path · 2026-11-08, updated 2026-11-19
-
-Medusa’s head is a medusoid euphorbia, a distinctive type of succulent with a rounded central core ringed by a fringe of long, snake-like branches. Hardy in Zones 9 to 12, it grows well in the landscape but also makes an eye-catching houseplant. Learn how to grow and care for Medusa’s head in this guide. Read more now.
-
-The post [How to Grow Medusa’s Head Euphorbia](https://gardenerspath.com/plants/succulents/grow-medusas-head-euphorbia/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [10 Stink Bug Secrets That Most Virginia Residents Never Knew](https://ownyardlife.com/10-stink-bug-secrets-that-most-virginia-residents-never-knew/)
-
-via Yard Life blog · 2026-11-08
-
-Virginia homeowners notice strange, shield-shaped insects gathering around windows, crawling across porch walls, or appearing inside rooms when the weather ...
-
-[Read more](https://ownyardlife.com/10-stink-bug-secrets-that-most-virginia-residents-never-knew/#more-68916 "10 Stink Bug Secrets That Most Virginia Residents Never Knew")
-
-The post [10 Stink Bug Secrets That Most Virginia Residents Never Knew](https://ownyardlife.com/10-stink-bug-secrets-that-most-virginia-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Drain Fly Secrets That North Carolina Homeowners Should Know](https://ownyardlife.com/10-drain-fly-secrets-that-north-carolina-homeowners-should-know/)
-
-via Yard Life blog · 2026-11-08
-
-North Carolina homeowners sometimes notice tiny, fuzzy insects resting on bathroom walls, gathering near kitchen sinks, or appearing around drains ...
-
-[Read more](https://ownyardlife.com/10-drain-fly-secrets-that-north-carolina-homeowners-should-know/#more-68909 "10 Drain Fly Secrets That North Carolina Homeowners Should Know")
-
-The post [10 Drain Fly Secrets That North Carolina Homeowners Should Know](https://ownyardlife.com/10-drain-fly-secrets-that-north-carolina-homeowners-should-know/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Strange Velvet Ant Behaviors That Surprise Oregon Homeowners](https://ownyardlife.com/10-strange-velvet-ant-behaviors-that-surprise-oregon-homeowners/)
-
-via Yard Life blog · 2026-11-08
-
-Oregon homeowners sometimes notice a brightly colored insect moving across a driveway, garden path, or patch of dry soil during ...
-
-[Read more](https://ownyardlife.com/10-strange-velvet-ant-behaviors-that-surprise-oregon-homeowners/#more-68902 "10 Strange Velvet Ant Behaviors That Surprise Oregon Homeowners")
-
-The post [10 Strange Velvet Ant Behaviors That Surprise Oregon Homeowners](https://ownyardlife.com/10-strange-velvet-ant-behaviors-that-surprise-oregon-homeowners/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Housefly Secrets That California Residents Rarely Notice](https://ownyardlife.com/10-housefly-secrets-that-california-residents-rarely-notice/)
-
-via Yard Life blog · 2026-11-08
-
-Houseflies can appear almost anywhere in California, from sunny backyard patios and outdoor kitchens to garages, compost bins, and busy ...
-
-[Read more](https://ownyardlife.com/10-housefly-secrets-that-california-residents-rarely-notice/#more-68895 "10 Housefly Secrets That California Residents Rarely Notice")
-
-The post [10 Housefly Secrets That California Residents Rarely Notice](https://ownyardlife.com/10-housefly-secrets-that-california-residents-rarely-notice/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Ant Secrets That Reveal Why They Invade Texas Homes](https://ownyardlife.com/10-ant-secrets-that-reveal-why-they-invade-texas-homes/)
-
-via Yard Life blog · 2026-11-08
-
-Ants have a way of appearing in Texas homes when homeowners least expect them. A few insects may suddenly march ...
-
-[Read more](https://ownyardlife.com/10-ant-secrets-that-reveal-why-they-invade-texas-homes/#more-68888 "10 Ant Secrets That Reveal Why They Invade Texas Homes")
-
-The post [10 Ant Secrets That Reveal Why They Invade Texas Homes](https://ownyardlife.com/10-ant-secrets-that-reveal-why-they-invade-texas-homes/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

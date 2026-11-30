@@ -1,14 +1,40 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sun, 29 Nov 2026 14:03:32 GMT
+pubDate: Mon, 30 Nov 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sun, 29 Nov 2026 14:30:56 GMT
-itemCount: 286
+dateModified: Mon, 30 Nov 2026 14:30:29 GMT
+itemCount: 283
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [Should DWP managers making over $400,000 a year be entitled to overtime? They think so](https://laist.com/news/climate-environment/ladwp-managers-overtime-palisades-fire-conflict-interest)
+
+via The LAist · 2026-11-30
+
+An ongoing dispute about millions in overtime pay led the L.A. City Attorney’s Office to flag a potential conflict of interest involving DWP’s acting top leader.
+
+## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
+
+via L. A. Taco · 2026-11-29, updated 2026-11-28
+
+Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
+
+The post [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above) appeared first on [L.A. TACO](https://lataco.com).
+
+## [This weekend's cluster of quakes was good reminder:Take earthquake alerts seriously](https://laist.com/news/climate-environment/why-i-take-earthquake-alerts-seriously-i-once-watched-a-quake-head-right-for-me)
+
+via The LAist · 2026-11-29, updated 2026-11-30
+
+Two alerts during a newscast took me back to Ridgecrest, as I watched an aftershock speed toward us in Pasadena.
+
+## [Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains](https://laist.com/news/housing-homelessness/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains)
+
+via The LAist · 2026-11-29
+
+Newsom — a likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.
 
 ## [Beach Boys co-founder Mike Love dies](https://laist.com/news/arts-and-entertainment/beach-boys-co-founder-mike-love-dies)
 
@@ -58,7 +84,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-11-29
+via Vandenberg Base News · 2026-11-28, updated 2026-11-30
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -72,7 +98,7 @@ Most of the tenants at the Westlake apartment are elderly and worry about the lo
 
 ## [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026)
 
-via L. A. Taco · 2026-11-27, updated 2026-11-26
+via L. A. Taco · 2026-11-27, updated 2026-11-28
 
 Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and gifts benefiting the causes we care about.
 
@@ -98,7 +124,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-11-29
+via Vandenberg Base News · 2026-11-27, updated 2026-11-30
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -112,7 +138,7 @@ Tides are dropping after a record high, but a strong storm is all but certain to
 
 ## [A Federal Agent Shot This Independent Journalist. Now He’s Been Released After A Year in ICE Detention](https://lataco.com/richard-la-release)
 
-via L. A. Taco · 2026-11-26
+via L. A. Taco · 2026-11-26, updated 2026-11-28
 
 Carlitos Ricardo Parias Ramales, aka Richard LA, was shot and arrested by federal agents in October 2025. He had been detained inside the Adelanto ICE Processing Center since November 2025.
 
@@ -144,7 +170,7 @@ In just 30 days, Long Beach’s new speed cameras sent roughly 130,000 warnings 
 
 ## [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish)
 
-via L. A. Taco · 2026-11-25, updated 2026-11-26
+via L. A. Taco · 2026-11-25, updated 2026-11-28
 
 A Copenhagen-style cardamom bun, almond flour lemon loaf, and currant-laced London bun are just a few of the handmade goods from this DIY bakery.
 
@@ -450,7 +476,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-11-29
+via Vandenberg Base News · 2026-11-24, updated 2026-11-30
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -464,7 +490,7 @@ L.A. City Councilmember Katy Yaroslavsky called the corporate sponsorship deal �
 
 ## [Letter From the Editor: The State of Tacos In L.A. In 2026 and Why We Will Stop Ranking Our Guides](https://lataco.com/stop-ranking-guides-2026)
 
-via L. A. Taco · 2026-11-24, updated 2026-11-26
+via L. A. Taco · 2026-11-24, updated 2026-11-28
 
 A year in review is a hell of a lot more exciting if measured in tacos.
 
@@ -478,7 +504,7 @@ Roughly half the businesses in the shopping center at the corner or Florence Ave
 
 ## [The Legend of L.A.’s Labor-Inducing Salad, Explained](https://lataco.com/pregnancy-salad-studio-city)
 
-via L. A. Taco · 2026-11-24, updated 2026-11-26
+via L. A. Taco · 2026-11-24, updated 2026-11-28
 
 “We have about 5 to 10 pregnant women come in here a day," one server tells us.
 
@@ -576,7 +602,7 @@ Because the last thing you want to do for a holiday is sit in your car for way t
 
 ## [Kratom Culture: The Messy Battle to Regulate a Smoke Shop Opioid](https://lataco.com/kratom-7-oh-drug-los-angeles)
 
-via L. A. Taco · 2026-11-23, updated 2026-11-26
+via L. A. Taco · 2026-11-23, updated 2026-11-28
 
 An L.A. TACO investigation shows that the two main combatants in the fight over the drug include influencers fighting chronic pain and right-wing politicians supporting "pure" kratom. Despite neither camp deploying much scientific research.
 
@@ -636,7 +662,7 @@ Grocery costs have been on the rise, but food-price analysts say it's unclear if
 
 ## [Investigations Newsletter: Should Railroad Companies Do More To Secure Their Trains?](https://lataco.com/22-million-train-robbery)
 
-via L. A. Taco · 2026-11-23, updated 2026-11-26
+via L. A. Taco · 2026-11-23, updated 2026-11-28
 
 A Union Pacific official declined to specify how many police officers the multi-billion dollar company has assigned to the Los Angeles area.
 
@@ -692,7 +718,7 @@ Estrada will be the newly created creative chair for Latin music.
 
 ## [ICE Agents Smash Car Windows, Pepper Spray Community Patroller in Santa Clarita](https://lataco.com/ice-smash-windows-pepper-spray-santa-clarita)
 
-via L. A. Taco · 2026-11-21, updated 2026-11-26
+via L. A. Taco · 2026-11-21, updated 2026-11-28
 
 Community patrollers at a sheriff's station offered a ride to a man leaving the station. Video shared with L.A. TACO shows that ICE agents surrounded their vehicle, then threatened and sprayed various people at the parking lot.
 
@@ -742,7 +768,7 @@ City Councilmember Ysabel Jurado and Mayor-elect Nithya Raman have introduced a 
 
 ## [Our Nine Favorite Punk Movie Moments Filmed in L.A., Ranked](https://lataco.com/punk-movie-scenes-filmed-in-la)
 
-via L. A. Taco · 2026-11-20, updated 2026-11-26
+via L. A. Taco · 2026-11-20, updated 2026-11-28
 
 Spoilers ahead! From South L.A. to the Valley, from Downtown to the Westside, here's our guide to the locations of nine punk movie moments filmed in L.A.
 
@@ -1166,7 +1192,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-11-29
+via Vandenberg Base News · 2026-11-17, updated 2026-11-30
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1232,7 +1258,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-11-29
+via Vandenberg Base News · 2026-11-16, updated 2026-11-30
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1336,7 +1362,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-11-29
+via Vandenberg Base News · 2026-11-14, updated 2026-11-30
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1736,7 +1762,7 @@ The century-old diner brings back its pancakes and coleslaw, plus new dishes lik
 
 ## [Solvang holds 2026 Veterans Day observance with support of Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646630/solvang-holds-2026-veterans-day-observance-with-support-of-vandenberg-space-for/)
 
-via Vandenberg Base News · 2026-11-11, updated 2026-11-29
+via Vandenberg Base News · 2026-11-11, updated 2026-11-30
 
 U.S. Space Force Chief Master Sgt. Shannan Sanchez, Space Launch Delta 30 command senior enlisted leader, delivered the keynote address during a Veterans Day ceremony at the Solvang Veterans Memorial Hall in Solvang, California, Nov. 11, 2026.
 
@@ -1824,7 +1850,7 @@ Those in Little Bangladesh say they are often ignored, but Raman spent time list
 
 ## [Not Just Child’s Play: Space Force Technicians Assist Children’s Museum with Restoration Project](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646428/not-just-childs-play-space-force-technicians-assist-childrens-museum-with-resto/)
 
-via Vandenberg Base News · 2026-11-10, updated 2026-11-29
+via Vandenberg Base News · 2026-11-10, updated 2026-11-30
 
 After painstaking restoration, a museum’s interactive recycling display recently whirred back to life thanks to the technicians of the 30th Operations Support Squadron’s Training Device Design and Engineering Center at Vandenberg Space Force Base.
 
@@ -1969,50 +1995,4 @@ Raman’s successful campaign hinged on a policy platform that centers basic cit
 via The LAist · 2026-11-09
 
 There’s no vaccine and no cure. And a wet El Niño winter could set up an even bigger mosquito boom.
-
-## [Californians vote to keep environmental protections, even with the red tape](https://laist.com/news/climate-environment/californians-vote-to-keep-environmental-protections-even-with-the-red-tape)
-
-via The LAist · 2026-11-08
-
-Backed by business groups, Prop. 45 would have put deadlines on environmental reviews and lawsuits for housing, water, broadband and transit projects.
-
-## [How Gen Z voters helped fuel a blue wave for Democrats](https://laist.com/news/politics/how-gen-z-voters-helped-fuel-a-blue-wave-for-democrats)
-
-via The LAist · 2026-11-08
-
-Republicans made gains with young voters in 2024, but in this year's midterms Americans under 30 issued a strong rebuke of President Trump and his party.
-
-## [Democrats plan to widen their probes of fatal ICE shootings](https://laist.com/news/politics/democrats-plan-to-widen-their-probes-of-fatal-ice-shootings)
-
-via The LAist · 2026-11-08
-
-The killings of Renee Good and Alex Pretti during the ICE surge in Minneapolis last winter was a pivotal moment for the country.
-
-## [Fireworks, whistles, pots and pans: How neighbors came together to push ICE out of Boyle Heights](https://laist.com/news/politics/fireworks-whistles-pots-and-pans-how-neighbors-came-together-to-push-ice-out-of-boyle-heights)
-
-via The LAist · 2026-11-08
-
-Residents, clergy and organizers faced off with federal immigration agents outside Adventist White Memorial.
-
-## [Naples Boat Parade canceled as El Niño season threatens dangerously high tides over Christmas week](https://laist.com/news/los-angeles-activities/naples-boat-parade-canceled-as-el-nino-season-threatens-dangerously-high-tides-over-christmas-week)
-
-via The LAist · 2026-11-08, updated 2026-11-10
-
-The Naples Improvement Association says it wouldn’t be safe to welcome large crowds to the island.
-
-## [Community, LA leaders denounce ICE activity at White Memorial](https://laist.com/news/politics/community-la-leaders-denounce-ice-activity-at-white-memorial)
-
-via The LAist · 2026-11-08
-
-Protesters gathered at White Memorial early Saturday morning as masked federal agents held a blockade outside the hospital’s emergency room entrance for hours.
-
-## [Monroe Ends Season with Frustrating 31-14 Loss to Contreras](https://sanfernandosun.com/2026/11/07/monroe-ends-season-with-frustrating-31-14-loss-to-contreras/)
-
-via San Fernando Sun · 2026-11-08, updated 2026-11-11
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Screenshot-2026-11-07-072441.png?fit=1024%2C546&ssl=1)
-
-LOS ANGELES – There were quite a few offensive drives in last night’s Division III playoff contest when the Monroe Vikings could have taken over the game, but fate had \[…\]
-
-The post [Monroe Ends Season with Frustrating 31-14 Loss to Contreras](https://sanfernandosun.com/2026/11/07/monroe-ends-season-with-frustrating-31-14-loss-to-contreras/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

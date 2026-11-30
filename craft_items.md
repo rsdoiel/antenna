@@ -1,14 +1,24 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Fri, 27 Nov 2026 16:29:52 GMT
+pubDate: Sun, 29 Nov 2026 04:28:00 GMT
 aggregateOf: "craft.md"
-dateModified: Sat, 28 Nov 2026 14:47:47 GMT
-itemCount: 33
+dateModified: Mon, 30 Nov 2026 14:47:58 GMT
+itemCount: 34
 generator: antenna/0.2.1
 ---
 
 # Craft
+
+## [120. Kris Barnett](https://luthieronluthier.libsyn.com/120-kris-barnett)
+
+via Luthier on Luthier with Michael Bashkin · 2026-11-29
+
+Kris Barnett is an inventive American classical guitar builder who has been living and working in Germany for the past 15 years. For episode 120 of the podcast, Kris discusses his numerous side projects, including guitar supports, removable arm bevels, tuning machines and guitar cases. Kris also shares with us his path into guitar making and how he manages to keep his diverse projects afloat.
+
+[https://www.krisbarnettguitars.com/](https://www.krisbarnettguitars.com/)
+
+Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://www.bashkinguitars.com) and brought to you by the [Fretboard Journal](https://shop.fretboardjournal.com/products/fretboard-journal-annual-subscription). This episode is sponsored by [the Looth Group](https://loothgroup.com), [Dream Guitars](https://www.dreamguitars.com/) and [StewMac](https://www.stewmac.com/?irclickid=VA-TmuXZ%3AxyPUn0Ut-05ZTupUkHUPAzGE2bmy00&utm_source=3755630&utm_medium=Impact&utm_campaign=3755630&utm_content=Online%20Tracking%20Link_1303370&irgwc=1&partner=Fretboard%20Journal&mpid=3755630&group=).
 
 ## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
 

@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Fri, 20 Nov 2026 17:17:24 GMT
+pubDate: Mon, 30 Nov 2026 03:17:06 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sun, 29 Nov 2026 14:48:34 GMT
-itemCount: 96
+dateModified: Mon, 30 Nov 2026 14:47:24 GMT
+itemCount: 86
 generator: antenna/0.2.1
 ---
 
 # eBooks
+
+## [An Enquiry Concerning the Principles of Morals](https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals)
+
+via Standard Books · 2026-11-30
+
+Philosopher David Hume argues that the general principles of morality are to be understood not in terms of reason but rather in terms of the “sentiment of humanity.”
 
 ## [Confessions of Zeno](https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete)
 
@@ -378,7 +384,7 @@ An American castaway finds himself in an island inhabited by stone-age people.
 
 ## [With Edged Tools](https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools)
 
-via Standard Books · 2026-11-10, updated 2026-11-15
+via Standard Books · 2026-11-10, updated 2026-11-30
 
 Two English gentlemen journey to West Africa, staking their lives for a chance at a fortune which will change their futures.
 
@@ -519,70 +525,4 @@ Language: Finnish
 via Project Gutenberg (New Books) · 2026-11-09
 
 Language: Finnish
-
-## [A Hive of Busy Bees by Effie Mae Hency Williams](https://www.gutenberg.org/ebooks/7027)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Riding the whirlwind by Helen R. Hull](https://www.gutenberg.org/ebooks/79930)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [The Secret Garden by Frances Hodgson Burnett](https://www.gutenberg.org/ebooks/113)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Ragged Lady — Complete by William Dean Howells](https://www.gutenberg.org/ebooks/4270)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Anting-Anting Stories, and Other Strange Tales of the Filipinos by Sargent Kayme](https://www.gutenberg.org/ebooks/24690)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [My fair lady by Louis Hémon](https://www.gutenberg.org/ebooks/79939)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Building the pacific railway : by Edwin L. Sabin](https://www.gutenberg.org/ebooks/79941)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Jessica, the Heiress by Evelyn Raymond](https://www.gutenberg.org/ebooks/30074)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Scenes in the lives of St. Matthew, St. Jude, and Saint Simon : by Anonymous](https://www.gutenberg.org/ebooks/79943)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [The Fearsome Island : by Albert Kinross](https://www.gutenberg.org/ebooks/79942)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
-
-## [Dies and die making by James Lewis Lucas](https://www.gutenberg.org/ebooks/79940)
-
-via Project Gutenberg (New Books) · 2026-11-08
-
-Language: English
 

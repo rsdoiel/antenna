@@ -1,14 +1,28 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Fri, 27 Nov 2026 15:02:21 GMT
+pubDate: Mon, 30 Nov 2026 10:30:27 GMT
 aggregateOf: "libraries.md"
-dateModified: Sun, 29 Nov 2026 14:48:28 GMT
+dateModified: Mon, 30 Nov 2026 14:47:19 GMT
 itemCount: 62
 generator: antenna/0.2.1
 ---
 
 # GLAM
+
+## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
+
+via Scholarly Kitchen · 2026-11-30, updated 2026-11-27
+
+STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
+
+The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
+
+via Open Citation blog at Hypotheses.org · 2026-11-30
+
+“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
 
 ## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
 
@@ -26,7 +40,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26
+via Front Matter Blog · 2026-11-26, updated 2026-11-30
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -194,7 +208,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-23, updated 2026-11-30
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -202,7 +216,7 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-23, updated 2026-11-27
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
@@ -226,21 +240,21 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
 
 ## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
 
-via Invest In Open · 2026-11-20, updated 2026-11-26
+via Invest In Open · 2026-11-20, updated 2026-11-30
 
 A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-20, updated 2026-11-30
 
-Last Updated on November 20, 2026, 11:07 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
+Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
 The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
 ## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
 
-via Scholarly Kitchen · 2026-11-20, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-20, updated 2026-11-27
 
 \[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
 
@@ -427,13 +441,13 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-11-29
+via The Meta Archivist blog · 2026-11-19, updated 2026-11-30
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
 ## [WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
-via Open Citation blog at Hypotheses.org · 2026-11-19
+via Open Citation blog at Hypotheses.org · 2026-11-19, updated 2026-11-30
 
 Workshop on Open Citations and Open Scholarly Metadata 2027 (WOOC 2027) 27–28 May 2027 \| University of Bologna, Bologna, Italy OpenCitations and the University of Bologna are pleased to announce the 6th Workshop on Open Citations and Open Scholarly Metadata (WOOC 2027), which will take place on 27–28 May 2027 in Bologna, Italy. This year’s workshop will focus on “Interoperability of Scholarly Infrastructures in a Federated Environment”, bringing together researchers, infrastructure providers, scholarly publishers, libraries, and other stakeholders interested in open scholarly metadata and … [Continue reading WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
@@ -447,7 +461,7 @@ The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books�
 
 ## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
 
-via Scholarly Kitchen · 2026-11-19, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-19, updated 2026-11-27
 
 To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
 
@@ -527,7 +541,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-11-29
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-11-30
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -541,7 +555,7 @@ The post [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to
 
 ## [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/)
 
-via Scholarly Kitchen · 2026-11-18, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-18, updated 2026-11-27
 
 Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies.
 
@@ -561,7 +575,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-11-29
+via The Meta Archivist blog · 2026-11-17, updated 2026-11-30
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
@@ -583,7 +597,7 @@ The post [AI is Reshaping the Role of Academic Librarians; Elsevier Releases Lib
 
 ## [Just-in-Time Synthesis: A New Approach to an Old Genre](https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/)
 
-via Scholarly Kitchen · 2026-11-17, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-17, updated 2026-11-27
 
 A commissioned review article and a just-in-time generated overview answer the same reader need; what differs is how each is made and whether a reader can tell enough about it to trust it.​​​​
 
@@ -591,7 +605,7 @@ The post [Just-in-Time Synthesis: A New Approach to an Old Genre](https://schola
 
 ## [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-16-19/)
 
-via Association of Research Libraries News · 2026-11-16, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-16, updated 2026-11-30
 
 Last Updated on November 20, 2026, 2:59 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -607,7 +621,7 @@ The post [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digi
 
 ## [Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/)
 
-via Scholarly Kitchen · 2026-11-16, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-16, updated 2026-11-27
 
 New usage metrics are needed to represent AI assistants intermediating researchers and content. What should count, and what can those numbers tell us about the value of research?
 
@@ -615,7 +629,7 @@ The post [Guest Post — Beyond the Download: What Counts as Scholarly Content U
 
 ## [Defter helps manage your Zotero references](https://blog.front-matter.de/posts/defter-helps-manage-your-zotero-references/)
 
-via Front Matter Blog · 2026-11-16, updated 2026-11-26
+via Front Matter Blog · 2026-11-16, updated 2026-11-30
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
 
@@ -623,7 +637,7 @@ Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sy
 
 ## [Appraising Permanence, Sustaining the Promise](https://metaarchivist.substack.com/p/appraising-permanence-sustaining)
 
-via The Meta Archivist blog · 2026-11-15, updated 2026-11-29
+via The Meta Archivist blog · 2026-11-15, updated 2026-11-30
 
 What NARA’s appraisal process reveals about the distance between deciding that federal records should survive and ensuring that they can.
 
@@ -667,7 +681,7 @@ The post [Schools, Health & Libraries Broadband (SHLB) Coalition Files Reply Com
 
 ## [The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright](https://scholarlykitchen.sspnet.org/2026/11/13/the-anatomy-of-harm-an-interview-with-ifrro-ceo-anita-huss-ekerhult-on-ai-and-copyright/)
 
-via Scholarly Kitchen · 2026-11-13, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-13, updated 2026-11-27
 
 Across different creative sectors, existing studies point to measurable and, in some cases, already quantified economic and commercial harm. At the same time, a market for AI licensing is already an established and growing commercial reality and this is continually undermined by unauthorized use.
 
@@ -699,13 +713,13 @@ The post [Transfer Explorer Comes to Ohio](https://sr.ithaka.org/blog/transfer-e
 
 ## [Who Will Keep the Archive?](https://metaarchivist.substack.com/p/who-will-keep-the-archive)
 
-via The Meta Archivist blog · 2026-11-12, updated 2026-11-29
+via The Meta Archivist blog · 2026-11-12, updated 2026-11-30
 
 From Copenhagen to the DPC's workforce research, a question about the human infrastructure of preservation.
 
 ## [Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray](https://scholarlykitchen.sspnet.org/2026/11/12/digital-humanities-research-infrastructures-an-interview-with-barbara-mcgillivray/)
 
-via Scholarly Kitchen · 2026-11-12, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-12, updated 2026-11-27
 
 An interview with Barbara McGillivray about the Journal of Open Humanities Data, which “features peer reviewed publications describing humanities data or techniques with high potential for reuse.”
 
@@ -729,7 +743,7 @@ The post [Supporting Veterans as Adult Learners](https://sr.ithaka.org/blog/supp
 
 ## [Guest Post — The Hidden Work of Integrating Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/11/guest-post-the-hidden-work-of-integrating-scholarly-publishing/)
 
-via Scholarly Kitchen · 2026-11-11, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-11, updated 2026-11-27
 
 As scholarly publishing becomes increasingly interconnected, are we paying enough attention to its operational sustainability?
 
@@ -737,7 +751,7 @@ The post [Guest Post — The Hidden Work of Integrating Scholarly Publishing](ht
 
 ## [Who Decides What the AI Sees?​](https://aarontay.substack.com/p/who-decides-what-the-ai-sees)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-11-29
+via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-11-30
 
 The Third Discovery War: From Federated Search and Central Indexes to MCP and Agentic AI​
 
@@ -767,7 +781,7 @@ The post [2027 Public Domain Film Contest: The Internet Archive is Looking For C
 
 ## [Libraries, Publishers, and the Users We Both Serve](https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/)
 
-via Scholarly Kitchen · 2026-11-10, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-10, updated 2026-11-27
 
 Libraries and publishers can claim agency in the AI age by once again investigating and deeply understanding how our users work.
 
@@ -783,7 +797,7 @@ The post [Report: The Free Library of Philadelphia’s Online Catalog Was Taken 
 
 ## [ARL Daily Intelligence (November 9–12)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-9-12/)
 
-via Association of Research Libraries News · 2026-11-09, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-09, updated 2026-11-30
 
 Last Updated on November 12, 2026, 3:08 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -813,23 +827,9 @@ CORE has become a not-for-profit legal entity dedicated to CORE’s mission. We 
 
 ## [Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA](https://scholarlykitchen.sspnet.org/2026/11/09/guest-post-we-have-enough-declarations-now-what-a-critique-from-inside-diamond-oa/)
 
-via Scholarly Kitchen · 2026-11-09, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-09, updated 2026-11-27
 
 The Diamond OA community has built a declaration machine that runs in parallel with the under-resourced publishing machine it claims to serve, and the gap between them grows wider with every new communiqué.
 
 The post [Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA](https://scholarlykitchen.sspnet.org/2026/11/09/guest-post-we-have-enough-declarations-now-what-a-critique-from-inside-diamond-oa/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [The Context We Carry Forward](https://metaarchivist.substack.com/p/the-context-we-carry-forward)
-
-via The Meta Archivist blog · 2026-11-08, updated 2026-11-29
-
-Remembering Stephen Clarke, one year on, and the unfinished possibilities of epidata
-
-## [New Journal Article: Large Language Model Developments](https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/)
-
-via Library Jounral · 2026-11-08, updated 2026-11-17
-
-The full text article linked below was recently published by Royal Society Open Science. Title Large Language Model Developments Authors Philip Treleaven University College London Edward Sharkey University College London Sara Craciun University College London Source Royal Society Open Science (2026) 13 (11): 252099 DOI: 10.1098/rsos.252099 Abstract Large language models (LLMs) are generative artificial intelligence \[…\]
-
-The post [New Journal Article: Large Language Model Developments](https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 

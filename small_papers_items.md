@@ -3,8 +3,8 @@ title: "Small Papers"
 description: "Small regional papers, blogs and news."
 pubDate: Sun, 29 Nov 2026 05:36:42 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sun, 29 Nov 2026 14:48:39 GMT
-itemCount: 91
+dateModified: Mon, 30 Nov 2026 14:47:30 GMT
+itemCount: 88
 generator: antenna/0.2.1
 ---
 
@@ -869,34 +869,4 @@ via Long Beach Post · 2026-11-09, updated 2026-11-12
 California is seeing the highest level of West Nile Virus activity in five years. Experts say El Niño and other extreme weather events could fuel an even worse season next year.
 
 The post [LA had its worst mosquito year this decade. El Niño could make it even worse](https://lbpost.com/news/health/l-a-had-its-worst-mosquito-year-this-decade-el-nino-could-make-it-even-worse) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [‘The Mosquito Bowl’ movie tells a tragic WWII story. For this 102-year-old veteran, it was personal](https://lbpost.com/news/mosquito-bowl-102-year-old-wwii-veteran-personal-story)
-
-via Long Beach Post · 2026-11-08, updated 2026-11-12
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/03153404/29oct26-john-112-841581-guesmdrr-577520-ntoDuPYN-1024x720.jpg)
-
-The film centers on a group of young athletes who volunteered for the Marines before enduring the brutal battle of Okinawa. Long Beach resident John McConnell still remembers the devastation it wrought.
-
-The post [‘The Mosquito Bowl’ movie tells a tragic WWII story. For this 102-year-old veteran, it was personal](https://lbpost.com/news/mosquito-bowl-102-year-old-wwii-veteran-personal-story) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Monroe Ends Season with Frustrating 31-14 Loss to Contreras](https://sanfernandosun.com/2026/11/07/monroe-ends-season-with-frustrating-31-14-loss-to-contreras/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-08, updated 2026-11-11
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Screenshot-2026-11-07-072441.png?fit=1024%2C546&ssl=1)
-
-LOS ANGELES – There were quite a few offensive drives in last night’s Division III playoff contest when the Monroe Vikings could have taken over the game, but fate had \[…\]
-
-The post [Monroe Ends Season with Frustrating 31-14 Loss to Contreras](https://sanfernandosun.com/2026/11/07/monroe-ends-season-with-frustrating-31-14-loss-to-contreras/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Naples Boat Parade canceled as El Niño season threatens dangerously high tides over Christmas week](https://lbpost.com/news/naples-boat-parade-canceled-el-nino-tides-christmas)
-
-via Long Beach Post · 2026-11-08, updated 2026-11-12
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/11/13132159/11nov24-house-6-944623-tj0ltlfy-411976-iE5hpHTP-1024x557.jpg)
-
-The Naples Improvement Association says it wouldn’t be safe to bring crowds to the island given this year’s strong El Niño, and the group accused the city of failing to invest in coastal infrastructure.
-
-The post [Naples Boat Parade canceled as El Niño season threatens dangerously high tides over Christmas week](https://lbpost.com/news/naples-boat-parade-canceled-el-nino-tides-christmas) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

@@ -5,10 +5,28 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>29 Nov 26 06:48 -0800</lastBuildDate>
+    <lastBuildDate>30 Nov 26 06:47 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>An Enquiry Concerning the Principles of Morals</title>
+      <link>https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals</link>
+      <description>
+        <![CDATA[Philosopher David Hume argues that the general principles of morality are to be understood not in terms of reason but rather in terms of the “sentiment of humanity.”]]>
+      </description>
+      <source:markdown>Philosopher David Hume argues that the general principles of morality are to be understood not in terms of reason but rather in terms of the “sentiment of humanity.”</source:markdown>
+      <dc:creator>David Hume</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/david-hume_an-enquiry-concerning-the-principles-of-morals.epub?source=feed" length="643785" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/david-hume_an-enquiry-concerning-the-principles-of-morals_advanced.epub?source=feed" length="1052053" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/david-hume_an-enquiry-concerning-the-principles-of-morals.kepub.epub?source=feed" length="505140" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/david-hume_an-enquiry-concerning-the-principles-of-morals.azw3?source=feed" length="648657" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/text/single-page" length="450992" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals</guid>
+      <category>Ethics</category>
+      <category>Nonfiction</category>
+      <category>Philosophy</category>
+      <pubDate>Mon, 30 Nov 2026 03:17:06 +0000</pubDate>
+    </item>    <item>
       <title>Confessions of Zeno</title>
       <link>https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete</link>
       <description>
@@ -573,11 +591,11 @@
       </description>
       <source:markdown>Two English gentlemen journey to West Africa, staking their lives for a chance at a fortune which will change their futures.</source:markdown>
       <dc:creator>Henry Seton Merriman</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.epub?source=feed" length="892208" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools_advanced.epub?source=feed" length="1756258" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.kepub.epub?source=feed" length="835989" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.azw3?source=feed" length="996356" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/text/single-page" length="743890" type="application/xhtml+xml" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.epub?source=feed" length="892273" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools_advanced.epub?source=feed" length="1756321" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.kepub.epub?source=feed" length="836055" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.azw3?source=feed" length="996370" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/text/single-page" length="743907" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools</guid>
       <category>London (England)--Fiction</category>
       <category>Africa, West--Fiction</category>
@@ -767,94 +785,6 @@
       </description>
       <source:markdown>Language: Finnish</source:markdown>
       <pubDate>Mon, 09 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>A Hive of Busy Bees by Effie Mae Hency Williams</title>
-      <link>https://www.gutenberg.org/ebooks/7027</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Riding the whirlwind by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79930</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>The Secret Garden by Frances Hodgson Burnett</title>
-      <link>https://www.gutenberg.org/ebooks/113</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Ragged Lady — Complete by William Dean Howells</title>
-      <link>https://www.gutenberg.org/ebooks/4270</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Anting-Anting Stories, and Other Strange Tales of the Filipinos by Sargent Kayme</title>
-      <link>https://www.gutenberg.org/ebooks/24690</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>My fair lady by Louis Hémon</title>
-      <link>https://www.gutenberg.org/ebooks/79939</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Building the pacific railway : by Edwin L.  Sabin</title>
-      <link>https://www.gutenberg.org/ebooks/79941</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Jessica, the Heiress by Evelyn Raymond</title>
-      <link>https://www.gutenberg.org/ebooks/30074</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Scenes in the lives of St. Matthew, St. Jude, and Saint Simon : by Anonymous</title>
-      <link>https://www.gutenberg.org/ebooks/79943</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>The Fearsome Island : by Albert Kinross</title>
-      <link>https://www.gutenberg.org/ebooks/79942</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Dies and die making by James Lewis Lucas</title>
-      <link>https://www.gutenberg.org/ebooks/79940</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 08 Nov 2026 10:51:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
