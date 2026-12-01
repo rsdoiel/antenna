@@ -1,24 +1,152 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Mon, 30 Nov 2026 06:40:26 GMT
+pubDate: Tue, 01 Dec 2026 01:11:38 GMT
 aggregateOf: "home.md"
-dateModified: Mon, 30 Nov 2026 14:46:00 GMT
-itemCount: 379
+dateModified: Tue, 01 Dec 2026 14:54:07 GMT
+itemCount: 380
 generator: antenna/0.2.1
 ---
 
 # Urban Farm
 
+## [What Most Florida Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-01
+
+Bright red, orange, and black insects sometimes move across Florida lawns with an unusual confidence. Their fuzzy bodies make them ...
+
+[Read more](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-velvet-ant-venom/#more-70532 "What Most Florida Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Florida Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What a White Moth Appearing Inside Your North Carolina Home Could Mean](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-north-carolina-home-could-mean/)
+
+via Yard Life blog · 2026-12-01
+
+Sometimes, an unexpected visitor appears in a house at a moment when someone is already thinking about a person they ...
+
+[Read more](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-north-carolina-home-could-mean/#more-70525 "What a White Moth Appearing Inside Your North Carolina Home Could Mean")
+
+The post [What a White Moth Appearing Inside Your North Carolina Home Could Mean](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-north-carolina-home-could-mean/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What a White Moth Appearing Inside Your Tennessee Home Could Mean](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-tennessee-home-could-mean/)
+
+via Yard Life blog · 2026-12-01
+
+A pale moth resting quietly against a bedroom wall can make an ordinary evening feel unexpectedly meaningful. Its wings may ...
+
+[Read more](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-tennessee-home-could-mean/#more-70518 "What a White Moth Appearing Inside Your Tennessee Home Could Mean")
+
+The post [What a White Moth Appearing Inside Your Tennessee Home Could Mean](https://ownyardlife.com/what-a-white-moth-appearing-inside-your-tennessee-home-could-mean/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Washington](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-washington/)
+
+via Yard Life blog · 2026-12-01
+
+Quiet backyards in Washington can sit only a few steps away from habitat used by wild predators. A fence may ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-washington/#more-70511 "What Happens When Bobcats and Domestic Cats Meet in Washington")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Washington](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-washington/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Nevada](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nevada/)
+
+via Yard Life blog · 2026-12-01
+
+Bobcats move through Nevada’s neighborhoods in ways that most residents rarely notice. One may slip behind a row of desert ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nevada/#more-70504 "What Happens When Bobcats and Domestic Cats Meet in Nevada")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Nevada](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nevada/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Utah](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-utah/)
+
+via Yard Life blog · 2026-12-01
+
+A bobcat crossing a Utah backyard may look almost like an oversized house cat at first glance. Its spotted coat, ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-utah/#more-70497 "What Happens When Bobcats and Domestic Cats Meet in Utah")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Utah](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-utah/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in North Dakota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-dakota/)
+
+via Yard Life blog · 2026-12-01
+
+In North Dakota, a bobcat can move through a ranch property without attracting much attention, especially when its route follows ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-dakota/#more-70490 "What Happens When Bobcats and Domestic Cats Meet in North Dakota")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in North Dakota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-dakota/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Nebraska](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nebraska/)
+
+via Yard Life blog · 2026-12-01
+
+A trail camera placed beside a Nebraska farmstead may capture something unexpected after sunset: a spotted wildcat moving silently along ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nebraska/#more-70483 "What Happens When Bobcats and Domestic Cats Meet in Nebraska")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Nebraska](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-nebraska/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Happens When Bobcats and Domestic Cats Meet in Kentucky](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-kentucky/)
+
+via Yard Life blog · 2026-12-01
+
+Kentucky’s wooded hills, creek bottoms, and brush-covered farmland provide excellent habitat for bobcats, even in places where houses and small ...
+
+[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-kentucky/#more-70476 "What Happens When Bobcats and Domestic Cats Meet in Kentucky")
+
+The post [What Happens When Bobcats and Domestic Cats Meet in Kentucky](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-kentucky/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Tips for Growing Mint Indoors](https://gardenerspath.com/plants/herbs/grow-mint-indoors/)
+
+via The Gardener's Path · 2026-11-30
+
+Aromatic and zesty, refreshing mint is used to flavor a variety of beverages and foods from mojitos to ice cream. Plants are easily cultivated in the garden and go dormant in cold weather – but you can still enjoy this tasty herb year-round by growing plants inside. Learn the easy steps to grow mint indoors now.
+
+The post [Tips for Growing Mint Indoors](https://gardenerspath.com/plants/herbs/grow-mint-indoors/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [Snow Is Dumping in the West—Here’s How to Enjoy it (Even If You Don’t Ski)](https://sunset.com/travel/where-to-see-snow-in-the-west)
+
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
+
+It's finally time for some fun in the snow. And even if you don't ski or snowboard, there's still activities to enjoy. See where to see snow in the West.
+
+## [Here’s Exactly What to Do in South Lake Tahoe, According to Locals](https://sunset.com/travel/things-to-do-south-lake-tahoe)
+
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
+
+South Lake Tahoe is magical no matter the time of year. Consider this local's take the official guide to this gem of the Sierra.
+
+## [This Electric Hydrofoil Ferry Could Skip the Lake Tahoe Traffic Jam](https://sunset.com/travel/flytahoe-hydrofoil-ferry)
+
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
+
+The proposed FlyTahoe ferry by Candela could cut Lake Tahoe traffic and protect lake clarity. Here’s what to know.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
+
+Outdoor Adventure, Road Trips, Travel Tips How to Plan the Ultimate Cowboy Christmas in Jackson Hole We take a holiday trip to Jackson Hole built around an itinerary that embraces the spirit of the… [Read More](https://sunset.com/)
+
+## [Food and Drink](https://sunset.com/food-wine)
+
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
+
+Delicious recipes, food and wine pairings, and more ways to savor the West.
+
 ## [25 Cozy and Festive Dishes to Make This December](https://sunset.com/food-wine/kitchen-assistant/25-cozy-and-festive-dishes-to-make-this-december)
 
-via Sunset Magazine - Living in the West · 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-30, updated 2026-12-01
 
 Simplify the task of menu planning for December with these recipes, whether you're hosting a holiday party or cooking on a busy weeknight.
 
 ## [What Happens When Red-Tailed Hawks Attack Western Diamondback Rattlesnakes in Texas](https://ownyardlife.com/what-happens-when-red-tailed-hawks-attack-western-diamondback-rattlesnakes-in-texas/)
 
-via Yard Life blog · 2026-11-30
+via Yard Life blog · 2026-11-30, updated 2026-12-01
 
 In West Texas, western diamondback rattlesnakes often seek shelter from the intense sun, slipping beneath rocky ledges, dense brush, or ...
 
@@ -218,23 +346,17 @@ The post [What Most Florida Homeowners Don’t Know About the Hidden Lives of Ho
 
 ## [Your Favorite Foods Are Having an Identity Crisis—and It’s Actually the Next Biggest Trend](https://sunset.com/food-wine/whole-foods-trend-predictions-2027)
 
-via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-12-01
 
 From birria soup dumplings to cinnamon roll focaccia, familiar dishes are getting unexpected makeovers. It's the latest food trend.
 
 ## [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/)
 
-via The Gardener's Path · 2026-11-28
+via The Gardener's Path · 2026-11-28, updated 2026-11-30
 
 Did you know that you can grow ginger indoors all year long? In fact, growing ginger in containers alongside your other houseplants is surprisingly easy, and will reward you with a consistent supply of fresh juicy roots. Learn tips and tricks for growing this tropical herb in containers indoors in any climate.
 
 The post [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-11-30
-
-Flowers & Plants, Travel Your Ultimate Guide to Seeing Holiday Lights in Western Gardens This Season Discover the best holiday light displays at botanical gardens, arboretums, and outdoor destinations across the West. [Read More](https://sunset.com/)
 
 ## [10 House Centipede Secrets That Most California Homeowners Overlook](https://ownyardlife.com/10-house-centipede-secrets-that-most-california-homeowners-overlook/)
 
@@ -338,13 +460,13 @@ The post [What Happens When Opossums and Water Moccasins Encounter Each Other in
 
 ## [Experts Say These Simple Home Changes Can Make Your Space Less Gloomy in the Winter](https://sunset.com/home-garden/design/make-home-less-gloomy-in-winter)
 
-via Sunset Magazine - Living in the West · 2026-11-27, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-27, updated 2026-12-01
 
 From brighter bulbs to better evening routines, sleep experts share simple ways to make your home feel cozier during winter time.
 
 ## [How to Manage Winter Damage in Yews](https://gardenerspath.com/plants/ornamentals/yew-winter-damage/)
 
-via The Gardener's Path · 2026-11-27, updated 2026-11-28
+via The Gardener's Path · 2026-11-27, updated 2026-11-30
 
 Winter damage can really put a dent in a yew’s evergreen status, often causing the foliage to die and turn brown. In this guide, we’ll cover the various forms winter damage can take in these plants, and provide prevention and treatment strategies for dealing with this unwanted condition. Read more now.
 
@@ -452,7 +574,7 @@ The post [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Act
 
 ## [How to Grow and Care for Key Lime Pie Plants](https://gardenerspath.com/plants/succulents/grow-key-lime-pie-plant/)
 
-via The Gardener's Path · 2026-11-26, updated 2026-11-28
+via The Gardener's Path · 2026-11-26, updated 2026-11-30
 
 Key lime pie aka crinkle leaf plants are distinctive succulents with attractive foliage and plenty of ornamental flexibility. Whether grown as houseplants or outdoors, they make eye-catching specimens wherever you choose to put them. Learn how to grow and care for key lime pie plants in this guide. Read more now.
 
@@ -560,19 +682,19 @@ The post [What Happens When Bobcats and Domestic Cats Meet in New Mexico](https:
 
 ## [How This ADU’s Living Room Became Los Angeles’ Hottest Cafe](https://sunset.com/home-garden/home-tours/granada-adu-los-angeles)
 
-via Sunset Magazine - Living in the West · 2026-11-26, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-26, updated 2026-12-01
 
 Interior designer Sydney Wayser and architect Isaac Watters turned their ADU home into a coffee shop for their community.
 
 ## [These Are the Best Black Friday and Cyber Monday Deals This Year](https://sunset.com/lifestyle/shopping/best-black-friday-cyber-monday-deals-2026)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Our editors are sharing the best deals to shop this Black Friday and Cyber Monday in the categories of home, kitchen, travel, and wellness.
 
 ## [How to Create a Naturalized Daffodil Planting](https://gardenerspath.com/plants/flowers/naturalizing-daffodils/)
 
-via The Gardener's Path · 2026-11-25, updated 2026-11-28
+via The Gardener's Path · 2026-11-25, updated 2026-11-30
 
 Naturalized daffodils are great for hard-to-landscape areas and can last for decades, providing springtime color year after year. To make these drifts of flowers look like they were designed by nature’s hand rather than your own, you’ll want to plan your layout before you plant in the fall. Keep reading to learn more.
 
@@ -580,7 +702,7 @@ The post [How to Create a Naturalized Daffodil Planting](https://gardenerspath.c
 
 ## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
 
@@ -610,9 +732,23 @@ The post [Agencies Team Up at Mountain Mandarin Festival to Protect California A
 
 ## [Travel the West](https://sunset.com/travel)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 The West is cities and small towns, national parks and wine country, natural wonders and manmade amusements. We have all the tips, guides, ideas, and road-trip routes you need to plan an adventure!
+
+## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
+
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
+
+There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
+
+## [I Accidentally Cut Into My House’s Main Water Line and It Was a Disaster!](https://www.familyhandyman.com/article/main-water-cut-disaster-domestic-disaster/)
+
+via Family Handyman Blog · 2026-11-25, updated 2026-11-30
+
+A couple’s attempt to remove a mystery pipe in the yard ended in chaos. In this installment of Domestic Disasters, we dive into their calamity, and how to prevent it from happening at your home.
+
+The post [I Accidentally Cut Into My House’s Main Water Line and It Was a Disaster!](https://www.familyhandyman.com/article/main-water-cut-disaster-domestic-disaster/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
 ## [This DIY Coffee Station Can Be Built Using Only Scrap Wood](https://www.familyhandyman.com/project/coffee-station-scrap-build/)
 
@@ -632,43 +768,43 @@ The post [Has That Final Destination Truck Scene Ever Actually Happened in Real 
 
 ## [From Empanadas to a Noodle Stir Fry, Here’s How to Make Your Thanksgiving Leftovers More Exciting](https://sunset.com/food-wine/holidays-occasions/thanksgiving-leftover-recipes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 It's just not Thanksgiving without leftovers. Try these recipes for some great ways to reinvent Thanksgiving leftovers.
 
 ## [The Most Surprising Things Chefs Serve for Thanksgiving](https://sunset.com/food-wine/surprising-thanksgiving-dishes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 We asked professional chefs for the surprising and unique Thanksgiving dishes they serve their family and friends.
 
 ## [Even Chefs Dread Making These Holiday Dishes. Here’s What They’d Cook Instead](https://sunset.com/food-wine/chefs-least-favorite-holiday-dishes)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 We asked chefs across the West which holiday staples aren't worth the hassle. Their answers might surprise you.
 
 ## [Your Ultimate Guide to Seeing Holiday Lights in Western Gardens This Season](https://sunset.com/home-garden/flowers-plants/holiday-lights-in-western-gardens-2026)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Discover the best holiday light displays at botanical gardens, arboretums, and outdoor destinations across the West.
 
 ## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
 
 ## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
 
 ## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
 
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
+via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
 
@@ -858,7 +994,7 @@ The post [Is Heat Escaping Your House? A RISION Thermal Imaging Camera Can Help]
 
 ## [How to Overwinter Garden Geraniums](https://gardenerspath.com/plants/flowers/geranium-winter-care/)
 
-via The Gardener's Path · 2026-11-24, updated 2026-11-28
+via The Gardener's Path · 2026-11-24, updated 2026-11-30
 
 Garden, or zonal geraniums are popular herbaceous perennials in Zones 10 and 11 that grow as annuals in colder regions. Instead of letting them die at season’s end, you can overwinter your plants indoors for planting out the following spring. Learn all you need to know to winter over garden geraniums in this guide.
 
@@ -1106,7 +1242,7 @@ The post [What Most Michigan Homeowners Don’t Know About Stink Bugs in Winter]
 
 ## [How to Grow Butterfly Pea (Blue Tea Flower)](https://gardenerspath.com/plants/flowers/grow-butterfly-pea/)
 
-via The Gardener's Path · 2026-11-22, updated 2026-11-28
+via The Gardener's Path · 2026-11-22, updated 2026-11-30
 
 Butterfly peas have bright, bold blue flowers and can be used as fodder. They also give back to the garden by fixing nitrogen in the soil. The blossoms are edible and they even change color from vibrant blue to brilliant purple when you put them in water and add lemon juice. Learn how to grow butterfly pea in this guide.
 
@@ -1164,7 +1300,7 @@ The post [What Happens When Coyotes and Domestic Dogs Breed in Texas](https://ow
 
 ## [The Best Cold Hardy Rosemary Varieties](https://gardenerspath.com/plants/herbs/cold-hardy-rosemary/)
 
-via The Gardener's Path · 2026-11-22, updated 2026-11-28
+via The Gardener's Path · 2026-11-22, updated 2026-11-30
 
 Do you live in Zones 5 to 7 and would like to overwinter rosemary? This pungent, warm-weather herb from the Mediterranean is commonly used to season savory dishes and provides interest in the garden. Learn about the different cold-hardy varieties that can withstand brutally cold weather. Read more now.
 
@@ -1428,12 +1564,6 @@ via Sunset Magazine - Living in the West · 2026-11-20, updated 2026-11-24
 
 These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
 
-## [Food and Drink](https://sunset.com/food-wine)
-
-via Sunset Magazine - Living in the West · 2026-11-20, updated 2026-11-24
-
-Delicious recipes, food and wine pairings, and more ways to savor the West.
-
 ## [Chefs Share Their Genius Ingredient Substitution Hacks That Will Save Your Thanksgiving Meal](https://sunset.com/food-wine/ingredient-substitutions)
 
 via Sunset Magazine - Living in the West · 2026-11-20, updated 2026-11-24
@@ -1448,7 +1578,7 @@ The next shipment of Sunset Wine Club bottles matches beautifully with the dishe
 
 ## [What Is Xerophytic Garden Design?](https://gardenerspath.com/plants/succulents/xerophytic-garden-design/)
 
-via The Gardener's Path · 2026-11-20, updated 2026-11-28
+via The Gardener's Path · 2026-11-20, updated 2026-11-30
 
 Nowadays, we’re all concerned about natural resources and the environment – and rightly so! But there are steps that we can take to reduce our environmental impact, like landscaping with plant species that need less water to thrive. Learn how to plan a xerophytic garden and choose the best plants for your needs.
 
@@ -1556,7 +1686,7 @@ The post [What Those Strange Worms Crawling Out of Ohio Bathroom Drains Actually
 
 ## [What To Do About Woody Stems on Your Christmas Cactus](https://gardenerspath.com/plants/succulents/woody-christmas-cactus/)
 
-via The Gardener's Path · 2026-11-19, updated 2026-11-28
+via The Gardener's Path · 2026-11-19, updated 2026-11-30
 
 Tropical Christmas cactus is a relatively easy houseplant to grow. Native to the rainforests of South America, it thrives with indirect sunlight in organically-rich, well-draining potting medium. The fleshy stems are green and segmented, but sometimes they turn brown and become woody. Read on to learn what this means.
 
@@ -3173,120 +3303,4 @@ In Alabama, a dark snake resting beside a pond can disappear into the water befo
 [Read more](https://ownyardlife.com/10-water-moccasin-secrets-most-alabama-residents-never-knew/#more-68994 "10 Water Moccasin Secrets Most Alabama Residents Never Knew")
 
 The post [10 Water Moccasin Secrets Most Alabama Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-alabama-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Little Holes in Your Plug Prongs Are Actually For](https://www.familyhandyman.com/article/holes-electrical-plug-prongs/)
-
-via Family Handyman Blog · 2026-11-09, updated 2026-11-30
-
-The holes in electrical plug prongs once helped keep plugs in outlets. Find out what they're used for now and whether they're required.
-
-The post [What Those Little Holes in Your Plug Prongs Are Actually For](https://www.familyhandyman.com/article/holes-electrical-plug-prongs/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Lifestyle](https://sunset.com/lifestyle)
-
-via Sunset Magazine - Living in the West · 2026-11-09, updated 2026-11-12
-
-Lifestyle ideas and inspiration for every life stage, from gift guides and gear recommendations to wedding planning, living with kids and pets, and saving for home remodels.
-
-## [CDFA kicks off annual State Employees Food Drive](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/09/cdfa-kicks-off-annual-state-employees-food-drive/)
-
-via Calfifornia Dept. Aggriculture blog · 2026-11-09, updated 2026-11-25
-
-The California Department of Food and Agriculture (CDFA) announces the State Employees Food Drive will take place November 9, 2026, through January 8, 2027. Every year, CDFA leads the State Employees Food Drive, raising food, funds and awareness regarding hunger … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/09/cdfa-kicks-off-annual-state-employees-food-drive/)
-
-The post [CDFA kicks off annual State Employees Food Drive](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/09/cdfa-kicks-off-annual-state-employees-food-drive/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
-
-## [Stop Cubing Your Cheese—and Other Tips for Building the Perfect Cheese Board](https://sunset.com/food-wine/how-to-build-the-perfect-cheese-board)
-
-via Sunset Magazine - Living in the West · 2026-11-09, updated 2026-11-12
-
-The Cheese Store of Beverly Hills owner Dominick DiBartolomeo shares his rules for building the perfect cheese board.
-
-## [This Electric Hydrofoil Ferry Could Skip the Lake Tahoe Traffic Jam](https://sunset.com/travel/flytahoe-hydrofoil-ferry)
-
-via Sunset Magazine - Living in the West · 2026-11-09, updated 2026-11-11
-
-The proposed FlyTahoe ferry by Candela could cut Lake Tahoe traffic and protect lake clarity. Here’s what to know.
-
-## [This Is Why Your Home Needs Its Own Merch](https://sunset.com/home-garden/design/house-merch-trend)
-
-via Sunset Magazine - Living in the West · 2026-11-09, updated 2026-11-11
-
-Custom matchbooks, coasters, and other little keepsakes are bringing hotel-style souvenirs home. House merch is the latest decor trend.
-
-## [10 Hidden Bobcat Facts That Reveal Their Secret Lives in California](https://ownyardlife.com/10-hidden-bobcat-facts-that-reveal-their-secret-lives-in-california/)
-
-via Yard Life blog · 2026-11-09
-
-California residents sometimes catch a brief glimpse of a bobcat moving along a hillside, crossing a quiet road, or disappearing ...
-
-[Read more](https://ownyardlife.com/10-hidden-bobcat-facts-that-reveal-their-secret-lives-in-california/#more-68987 "10 Hidden Bobcat Facts That Reveal Their Secret Lives in California")
-
-The post [10 Hidden Bobcat Facts That Reveal Their Secret Lives in California](https://ownyardlife.com/10-hidden-bobcat-facts-that-reveal-their-secret-lives-in-california/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Silverfish Secrets That Washington Homeowners Rarely Know](https://ownyardlife.com/10-silverfish-secrets-that-washington-homeowners-rarely-know/)
-
-via Yard Life blog · 2026-11-09
-
-In Washington, homeowners sometimes discover silverfish moving across bathroom floors, hiding beneath cardboard boxes, or disappearing into narrow gaps near ...
-
-[Read more](https://ownyardlife.com/10-silverfish-secrets-that-washington-homeowners-rarely-know/#more-68980 "10 Silverfish Secrets That Washington Homeowners Rarely Know")
-
-The post [10 Silverfish Secrets That Washington Homeowners Rarely Know](https://ownyardlife.com/10-silverfish-secrets-that-washington-homeowners-rarely-know/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Coyote Secrets Most Arizona Residents Never Knew](https://ownyardlife.com/10-coyote-secrets-most-arizona-residents-never-knew/)
-
-via Yard Life blog · 2026-11-09
-
-Arizona residents sometimes hear a strange series of yips and howls after sunset, especially around neighborhoods bordering desert washes, rocky ...
-
-[Read more](https://ownyardlife.com/10-coyote-secrets-most-arizona-residents-never-knew/#more-68973 "10 Coyote Secrets Most Arizona Residents Never Knew")
-
-The post [10 Coyote Secrets Most Arizona Residents Never Knew](https://ownyardlife.com/10-coyote-secrets-most-arizona-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Cardinal Secrets Most Pennsylvania Residents Never Knew](https://ownyardlife.com/10-cardinal-secrets-most-pennsylvania-residents-never-knew/)
-
-via Yard Life blog · 2026-11-09
-
-Pennsylvania residents often recognize the bright red Northern Cardinal before they notice anything else in the yard. A male may ...
-
-[Read more](https://ownyardlife.com/10-cardinal-secrets-most-pennsylvania-residents-never-knew/#more-68966 "10 Cardinal Secrets Most Pennsylvania Residents Never Knew")
-
-The post [10 Cardinal Secrets Most Pennsylvania Residents Never Knew](https://ownyardlife.com/10-cardinal-secrets-most-pennsylvania-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Blue Jay Behaviors That Reveal Their Hidden Intelligence in West Virginia](https://ownyardlife.com/10-blue-jay-behaviors-that-reveal-their-hidden-intelligence-in-west-virginia/)
-
-via Yard Life blog · 2026-11-09
-
-West Virginia homeowners often recognize the blue jay before they see it, thanks to its loud calls and distinctive way ...
-
-[Read more](https://ownyardlife.com/10-blue-jay-behaviors-that-reveal-their-hidden-intelligence-in-west-virginia/#more-68959 "10 Blue Jay Behaviors That Reveal Their Hidden Intelligence in West Virginia")
-
-The post [10 Blue Jay Behaviors That Reveal Their Hidden Intelligence in West Virginia](https://ownyardlife.com/10-blue-jay-behaviors-that-reveal-their-hidden-intelligence-in-west-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Wild Rabbit Secrets Most Illinois Residents Never Knew](https://ownyardlife.com/10-wild-rabbit-secrets-most-illinois-residents-never-knew/)
-
-via Yard Life blog · 2026-11-09
-
-In Illinois, wild rabbits can appear almost anywhere that offers a combination of vegetation, shelter, and a little space to ...
-
-[Read more](https://ownyardlife.com/10-wild-rabbit-secrets-most-illinois-residents-never-knew/#more-68951 "10 Wild Rabbit Secrets Most Illinois Residents Never Knew")
-
-The post [10 Wild Rabbit Secrets Most Illinois Residents Never Knew](https://ownyardlife.com/10-wild-rabbit-secrets-most-illinois-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Are Zero-Proof Cocktails Actually Mocktails? Bartenders Share Their Thoughts](https://sunset.com/food-wine/wine-pairings/are-zero-proof-cocktails-actually-mocktails)
-
-via Sunset Magazine - Living in the West · 2026-11-09, updated 2026-11-11
-
-Are cocktails with zero-proof or non-alcoholic spirits actually mocktails? Do they contain some traces of alcohol? Bartenders explain.
-
-## [10 Cockroach Facts That Reveal Their Hidden Survival Skills in Oklahoma](https://ownyardlife.com/10-cockroach-facts-that-reveal-their-hidden-survival-skills-in-oklahoma/)
-
-via Yard Life blog · 2026-11-09
-
-In Oklahoma, cockroaches can appear in places where homeowners least expect them, from damp corners beneath kitchen sinks to garages, ...
-
-[Read more](https://ownyardlife.com/10-cockroach-facts-that-reveal-their-hidden-survival-skills-in-oklahoma/#more-68944 "10 Cockroach Facts That Reveal Their Hidden Survival Skills in Oklahoma")
-
-The post [10 Cockroach Facts That Reveal Their Hidden Survival Skills in Oklahoma](https://ownyardlife.com/10-cockroach-facts-that-reveal-their-hidden-survival-skills-in-oklahoma/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

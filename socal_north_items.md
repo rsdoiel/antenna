@@ -1,14 +1,121 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Mon, 30 Nov 2026 13:00:00 GMT
+pubDate: Tue, 01 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Mon, 30 Nov 2026 14:30:29 GMT
-itemCount: 283
+dateModified: Tue, 01 Dec 2026 14:30:25 GMT
+itemCount: 290
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [Many recent earthquakes are more coincidence than cause for concern, scientists say](https://laist.com/news/climate-environment/many-recent-earthquakes-are-more-coincidence-than-cause-for-concern-scientists-say)
+
+via The LAist · 2026-12-01
+
+Fifteen significant earthquakes have rumbled recently with two relatively large ones just 10.5 hours apart Sunday into Monday. While it may seem uncommon, it’s not unexpected.
+
+## [These photos show how SoCal is preparing for the massive storm](https://laist.com/news/climate-environment/photos-show-how-socal-is-preparing-for-massive-storm)
+
+via The LAist · 2026-12-01
+
+Take a look at how people are getting ready for heavy rains.
+
+## [How do parents decide if it’s safe to send children to school during big storms?](https://laist.com/news/education/los-angeles-county-school-closures-el-nino-december-2026-storm)
+
+via The LAist · 2026-11-30, updated 2026-12-01
+
+Los Angeles Unified says families rely on schools for essential services, including meals.
+
+## [Got a spare umbrella? This LA County drive wants your help](https://laist.com/news/climate-environment/los-angeles-county-umbrella-rain-jacket-drive)
+
+via The LAist · 2026-11-30
+
+In the most L.A. fashion, there’s a drive to gather wet weather gear because a lot of us aren’t ready for all this rain.
+
+## [How to ride the Metro in the rain this El Niño season](https://thesource.metro.net/how-to-ride-the-metro-in-the-rain-this-el-nino-season/)
+
+via The Source MTA blog · 2026-11-30
+
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/pexels-veeterzy-304875-scaled.jpg?fit=1200%2C801&ssl=1)Buses and trains keep rolling when it rains. And let’s be honest: Angelenos don’t exactly drive well in the rain. So, skip the stressful drive and let Metro take you there, dry and cozy. Before I share my Metro-Ologist rainy-day tips, let’s talk about El Niño and what it could mean for our winter. What \[…\]
+
+## [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lighting Ceremony](https://santaclarita.gov/blog/2026/11/30/the-cube-kicks-off-the-holidays-with-its-sixth-annual-holiday-tree-lighting-ceremony/)
+
+via City of Santa Clarita · 2026-11-30
+
+Plus, a Special Preview of This Year’s Holiday Skate Show – A Christmas Carol!             Celebrate the season at the City of Santa Clarita’s sixth annual Holiday Tree Lighting Ceremony on Friday, December 4 at 7:00 p.m. at The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint (27745 Smyth Drive). The Santa \[…\]
+
+The post [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lighting Ceremony](https://santaclarita.gov/blog/2026/11/30/the-cube-kicks-off-the-holidays-with-its-sixth-annual-holiday-tree-lighting-ceremony/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [Become a Lifeguard at the City of Santa Clarita for Summer 2027!](https://santaclarita.gov/blog/2026/11/30/become-a-lifeguard-at-the-city-of-santa-clarita-for-summer-2027/)
+
+via City of Santa Clarita · 2026-11-30
+
+Applications Are Now Open for the Summer 2027 Lifeguard Season The City of Santa Clarita is seeking enthusiastic individuals with strong customer service skills and a commitment to community engagement to join our lifeguard team. This is a great opportunity to make a difference, promote water safety and gain valuable experience while making a positive \[…\]
+
+The post [Become a Lifeguard at the City of Santa Clarita for Summer 2027!](https://santaclarita.gov/blog/2026/11/30/become-a-lifeguard-at-the-city-of-santa-clarita-for-summer-2027/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [Thomas Noguchi, coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99](https://laist.com/news/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99)
+
+via The LAist · 2026-11-30
+
+Noguchi, who performed autopsies in the high-profile deaths of Marilyn Monroe and others during his years as chief medical examiner and coroner for L.A. has died at 99.
+
+## [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://laist.com/news/criminal-justice/people-stealing-fire-hydrants-long-beach)
+
+via The LAist · 2026-11-30
+
+Here’s what to do if you notice a fire hydrant missing in your neighborhood.
+
+## [Santa Ynez Chumash Donates $25,000 to Central Coast Toys for Tots Campaign for 23rd Year](https://www.independent.com/2026/11/30/santa-ynez-chumash-donates-25000-to-central-coast-toys-for-tots-campaign-for-23rd-year/)
+
+via Chumash News · 2026-11-30
+
+SANTA YNEZ, CA – November 30, 2026 – The Santa Ynez Band of Chumash Indians
+recently donated $25,000 to the Central Coast Marine Corps Reserves Toys
+for Tots campaign, marking the 23rd consecutive year of supporting the
+nonprofit’s mission to provide holiday gifts to local children in need. The
+latest donation brings the tribe’s total contributions over the years to
+$575,000.
+
+## [New California insurance commissioner has a bold plan for state-run wildfire insurance](https://laist.com/news/politics/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance)
+
+via The LAist · 2026-11-30
+
+Jane Kim’s election as California’s insurance commissioner could transform how the state insures homes against wildfires.
+
+## [College Board says hackers likely used AI to access student accounts](https://laist.com/news/education/college-board-says-hackers-likely-used-ai-to-access-student-accounts)
+
+via The LAist · 2026-11-30
+
+The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid.
+
+## [New schedules for some Metro bus and rail lines begin Sunday, December 13](https://thesource.metro.net/new-schedules-for-some-metro-bus-and-rail-lines-begin-sunday-december-13/)
+
+via The Source MTA blog · 2026-11-30
+
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/service-change-image-scaled.jpg?fit=1200%2C799&ssl=1)As part of our usual twice-yearly service updates, Metro is making changes to some bus and rail schedules beginning Sunday, Dec. 13, to improve reliability, better match service to ridership and make connections easier for riders.  The changes include more frequent early-morning B Line trains, revised bus routes to better connect to the K and \[…\]
+
+## [A new law aims to help retirees decide when to claim Social Security benefits. Here’s what to know](https://laist.com/news/politics/new-law-aims-to-help-retirees-decide-when-to-claim-social-security-benefits)
+
+via The LAist · 2026-11-30
+
+President Donald Trump has signed into law a bill that aims to help Social Security recipients understand they can get larger monthly benefits by waiting longer to claim them.
+
+## [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking)
+
+via L. A. Taco · 2026-11-30, updated 2026-12-01
+
+As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting.
+
+The post [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Heavy rains hit Southern California, with 'torrential' downpours forecast. What you need to know](https://laist.com/news/climate-environment/storm-el-nino-flood-watch)
+
+via The LAist · 2026-11-30, updated 2026-12-01
+
+The National Weather Service warns: "The amount of water with this storm cannot be overemphasized. There is going to be a lot of water."
 
 ## [Should DWP managers making over $400,000 a year be entitled to overtime? They think so](https://laist.com/news/climate-environment/ladwp-managers-overtime-palisades-fire-conflict-interest)
 
@@ -18,13 +125,13 @@ An ongoing dispute about millions in overtime pay led the L.A. City Attorney’s
 
 ## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
 
-via L. A. Taco · 2026-11-29, updated 2026-11-28
+via L. A. Taco · 2026-11-29, updated 2026-12-01
 
 Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
 
 The post [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above) appeared first on [L.A. TACO](https://lataco.com).
 
-## [This weekend's cluster of quakes was good reminder:Take earthquake alerts seriously](https://laist.com/news/climate-environment/why-i-take-earthquake-alerts-seriously-i-once-watched-a-quake-head-right-for-me)
+## [This weekend's cluster of quakes was good reminder: Take earthquake alerts seriously](https://laist.com/news/climate-environment/why-i-take-earthquake-alerts-seriously-i-once-watched-a-quake-head-right-for-me)
 
 via The LAist · 2026-11-29, updated 2026-11-30
 
@@ -84,7 +191,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-11-30
+via Vandenberg Base News · 2026-11-28, updated 2026-12-01
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -98,7 +205,7 @@ Most of the tenants at the Westlake apartment are elderly and worry about the lo
 
 ## [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026)
 
-via L. A. Taco · 2026-11-27, updated 2026-11-28
+via L. A. Taco · 2026-11-27, updated 2026-12-01
 
 Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and gifts benefiting the causes we care about.
 
@@ -124,7 +231,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-11-30
+via Vandenberg Base News · 2026-11-27, updated 2026-12-01
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -138,7 +245,7 @@ Tides are dropping after a record high, but a strong storm is all but certain to
 
 ## [A Federal Agent Shot This Independent Journalist. Now He’s Been Released After A Year in ICE Detention](https://lataco.com/richard-la-release)
 
-via L. A. Taco · 2026-11-26, updated 2026-11-28
+via L. A. Taco · 2026-11-26, updated 2026-12-01
 
 Carlitos Ricardo Parias Ramales, aka Richard LA, was shot and arrested by federal agents in October 2025. He had been detained inside the Adelanto ICE Processing Center since November 2025.
 
@@ -170,7 +277,7 @@ In just 30 days, Long Beach’s new speed cameras sent roughly 130,000 warnings 
 
 ## [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish)
 
-via L. A. Taco · 2026-11-25, updated 2026-11-28
+via L. A. Taco · 2026-11-25, updated 2026-12-01
 
 A Copenhagen-style cardamom bun, almond flour lemon loaf, and currant-laced London bun are just a few of the handmade goods from this DIY bakery.
 
@@ -202,7 +309,7 @@ Tucked into Hollywood’s Sycamore District, in a former prop warehouse, Sightgl
 
 ## [Step Into a World of Fantasy at the 19th Annual Family Literacy Festival](https://santaclarita.gov/blog/2026/11/25/step-into-a-world-of-fantasy-at-the-19th-annual-family-literacy-festival/)
 
-via City of Santa Clarita · 2026-11-25
+via City of Santa Clarita · 2026-11-25, updated 2026-11-30
 
 Knights, Fairies and Magical Adventures Come to Life at the Old Town Newhall Branch! Hear ye, hear ye! Calling all knights, princes, princesses and curious adventurers! Get ready to step into a world where fairy tales come to life and imagination knows no bounds! The Santa Clarita Public Library invites families to the 19th Annual \[…\]
 
@@ -216,7 +323,7 @@ If a deal for Black Friday or Cyber Monday sounds too good to be true, it probab
 
 ## [Applications Now Being Accepted for Several Santa Clarita Local Appointment Vacancies](https://santaclarita.gov/blog/2026/11/25/applications-now-being-accepted-for-several-santa-clarita-local-appointment-vacancies-3/)
 
-via City of Santa Clarita · 2026-11-25
+via City of Santa Clarita · 2026-11-25, updated 2026-11-30
 
 The City of Santa Clarita encourages interested and qualified residents to apply for several positions serving on the Arts Commission; the Parks, Recreation and Community Services Commission; the Planning Commission; the Open Space Preservation District Financial Accountability and Audit Panel (FAAP); and the Greater Los Angeles County Vector Control Board of Trustees as the City \[…\]
 
@@ -430,7 +537,7 @@ The post [From Every Walk of Life, They Came to Celebrate the Life of Dolores Hu
 
 ## [City to Celebrate Ribbon Cutting of New SCVTV Studio](https://santaclarita.gov/blog/2026/11/24/city-to-celebrate-ribbon-cutting-of-new-scvtv-studio/)
 
-via City of Santa Clarita · 2026-11-25
+via City of Santa Clarita · 2026-11-25, updated 2026-11-30
 
 New 5,100-Square-Foot Facility Gives Santa Clarita Stories a Bigger Home The City of Santa Clarita will celebrate the ribbon cutting of SCVTV, the Santa Clarita Valley’s community and public access television station, new studio on Monday, November 30, at 11:00 a.m. at 26330 Citrus Street. Through programs such as Community Corner and Finding Art, SCVTV \[…\]
 
@@ -448,7 +555,7 @@ The post [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Ch
 
 ## [Chumash Artists’ Designs Fly on Banners During Native American Heritage Month](https://www.noozhawk.com/chumash-artists-designs-fly-on-banners-for-native-american-heritage-month/)
 
-via Chumash News · 2026-11-24, updated 2026-11-25
+via Chumash News · 2026-11-24, updated 2026-11-30
 
 Chumash-inspired artwork is on display throughout Buellton in November as
 part of Native American Heritage Month, with 35 banners installed along
@@ -476,7 +583,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-11-30
+via Vandenberg Base News · 2026-11-24, updated 2026-12-01
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -490,7 +597,7 @@ L.A. City Councilmember Katy Yaroslavsky called the corporate sponsorship deal �
 
 ## [Letter From the Editor: The State of Tacos In L.A. In 2026 and Why We Will Stop Ranking Our Guides](https://lataco.com/stop-ranking-guides-2026)
 
-via L. A. Taco · 2026-11-24, updated 2026-11-28
+via L. A. Taco · 2026-11-24, updated 2026-12-01
 
 A year in review is a hell of a lot more exciting if measured in tacos.
 
@@ -504,7 +611,7 @@ Roughly half the businesses in the shopping center at the corner or Florence Ave
 
 ## [The Legend of L.A.’s Labor-Inducing Salad, Explained](https://lataco.com/pregnancy-salad-studio-city)
 
-via L. A. Taco · 2026-11-24, updated 2026-11-28
+via L. A. Taco · 2026-11-24, updated 2026-12-01
 
 “We have about 5 to 10 pregnant women come in here a day," one server tells us.
 
@@ -602,7 +709,7 @@ Because the last thing you want to do for a holiday is sit in your car for way t
 
 ## [Kratom Culture: The Messy Battle to Regulate a Smoke Shop Opioid](https://lataco.com/kratom-7-oh-drug-los-angeles)
 
-via L. A. Taco · 2026-11-23, updated 2026-11-28
+via L. A. Taco · 2026-11-23, updated 2026-12-01
 
 An L.A. TACO investigation shows that the two main combatants in the fight over the drug include influencers fighting chronic pain and right-wing politicians supporting "pure" kratom. Despite neither camp deploying much scientific research.
 
@@ -634,7 +741,7 @@ Willie Herrón III’s iconic Centro Joaquin Murieta de Aztlan mural has returne
 
 ## [Metro Board to consider Locally Preferred Alternative for LA River Path project](https://thesource.metro.net/metro-board-to-consider-locally-preferred-alternative-for-la-river-path-project/)
 
-via The Source MTA blog · 2026-11-23
+via The Source MTA blog · 2026-11-23, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Proposed-Top-of-Bank-Path-with-access-point.png?fit=936%2C648&ssl=1)Metro is recommending Modified Option 2 as the Locally Preferred Alternative (LPA) for the LA River Path Project that would close the eight-mile gap in the walking and bicycle trail between the Elysian Valley and Vernon. Here’s a map of the LPA: Staff are also recommending building two initial segments simultaneously. The northern segment would be \[…\]
 
@@ -662,7 +769,7 @@ Grocery costs have been on the rise, but food-price analysts say it's unclear if
 
 ## [Investigations Newsletter: Should Railroad Companies Do More To Secure Their Trains?](https://lataco.com/22-million-train-robbery)
 
-via L. A. Taco · 2026-11-23, updated 2026-11-28
+via L. A. Taco · 2026-11-23, updated 2026-12-01
 
 A Union Pacific official declined to specify how many police officers the multi-billion dollar company has assigned to the Los Angeles area.
 
@@ -676,7 +783,7 @@ Here’s how you can help hold our elected officials accountable.
 
 ## [What Metro is studying for a potential rail maintenance facility in Sherman Oaks](https://thesource.metro.net/what-metro-is-studying-for-a-potential-rail-maintenance-facility-in-sherman-oaks/)
 
-via The Source MTA blog · 2026-11-23
+via The Source MTA blog · 2026-11-23, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/24-1299_Alternative5_mod_IOS-scaled-1.jpg?fit=1124%2C1200&ssl=1)If you’ve been on your socials or following the news this week, you’ve probably heard that Metro is looking at a site that partly includes the parking lots by Westfield Fashion Square mall in Sherman Oaks as a possible location for a rail maintenance facility. Many of you have told us clearly that you oppose \[…\]
 
@@ -718,7 +825,7 @@ Estrada will be the newly created creative chair for Latin music.
 
 ## [ICE Agents Smash Car Windows, Pepper Spray Community Patroller in Santa Clarita](https://lataco.com/ice-smash-windows-pepper-spray-santa-clarita)
 
-via L. A. Taco · 2026-11-21, updated 2026-11-28
+via L. A. Taco · 2026-11-21, updated 2026-12-01
 
 Community patrollers at a sheriff's station offered a ride to a man leaving the station. Video shared with L.A. TACO shows that ICE agents surrounded their vehicle, then threatened and sprayed various people at the parking lot.
 
@@ -850,7 +957,7 @@ The post [ICE Watch: Remembering the Summer ICE Took the Parents of Two San Dieg
 
 ## [Go Metro to the LA Auto Show and the best fall events in Los Angeles: November 20-22](https://thesource.metro.net/go-metro-to-the-la-auto-show-and-the-best-fall-events-in-los-angeles-november-20-22/)
 
-via The Source MTA blog · 2026-11-20, updated 2026-11-23
+via The Source MTA blog · 2026-11-20, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/2G3A3068-copy-scaled.jpg?fit=1200%2C800&ssl=1)The LA Auto Show rolls into the Convention Center, USC hosts Maryland at the Coliseum, and women’s college hoops makes its Intuit Dome debut. The Lakers and Chargers are home too, and Long Beach keeps its monthly party going on The Promenade. Skip the parking hunt and let Metro drive. Here’s what’s happening. All Weekend \[…\]
 
@@ -862,7 +969,7 @@ Thinking of going turkey-free this Thanksgiving? You’re not alone.
 
 ## [City Hall’s First Floor Gallery Welcomes “CalArts Showcase”](https://santaclarita.gov/blog/2026/11/19/city-halls-first-floor-gallery-welcomes-calarts-showcase/)
 
-via City of Santa Clarita · 2026-11-19, updated 2026-11-25
+via City of Santa Clarita · 2026-11-19, updated 2026-11-30
 
 The City of Santa Clarita is pleased to present “CalArts Showcase,” on display in the First Floor Gallery at City Hall (23920 Valencia Boulevard) now through February 10, 2027. This juried exhibition celebrates the creativity and talents of current students and alumni of California Institute of the Arts (CalArts). Featuring a diverse collection of artworks \[…\]
 
@@ -896,7 +1003,7 @@ The post [These Rare Blue Corn Tamales Sell Out Every Saturday in Sherman Oaks](
 
 ## [Federal Disaster Loans Now Available for Businesses Impacted by Old Town Newhall Fire](https://santaclarita.gov/blog/2026/11/19/federal-disaster-loans-now-available-for-businesses-impacted-by-old-town-newhall-fire/)
 
-via City of Santa Clarita · 2026-11-19, updated 2026-11-25
+via City of Santa Clarita · 2026-11-19, updated 2026-11-30
 
 Small Business Administration to Provide In-Person Application Assistance Beginning November 18 The City of Santa Clarita is announcing that the U.S. Small Business Administration (SBA) has issued a disaster declaration in response to the devastating August 24, 2026, fire in Old Town Newhall. The declaration makes low-interest Economic Injury Disaster Loans (EIDL) available to eligible \[…\]
 
@@ -1052,7 +1159,7 @@ One of LA’s oldest restaurants reopens with a new menu, new owners and the sam
 
 ## [You’re Invited to the 11th Annual Union Station Tree Lighting](https://thesource.metro.net/youre-invited-to-the-11th-annual-union-station-tree-lighting/)
 
-via The Source MTA blog · 2026-11-18, updated 2026-11-23
+via The Source MTA blog · 2026-11-18, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/image-1.png?fit=936%2C624&ssl=1)The 11th Annual Tree Lighting Ceremony will take place on Thursday, November 19, from 6 p.m. to 8 p.m. in Union Station’s historic Ticket Concourse, kicking off the holiday season.   Hosted by Charles Phoenix, the event will feature live musical performances from Mariachi Ausente and Lizzy & the Triggermen presented by Metro Art. Santa and \[…\]
 
@@ -1192,7 +1299,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-11-30
+via Vandenberg Base News · 2026-11-17, updated 2026-12-01
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1230,7 +1337,7 @@ Neighbors say nearly 400 new homes would also increase fire danger and eliminate
 
 ## [Free Drive-Thru Sandbag Distribution at Central Park](https://santaclarita.gov/blog/2026/11/16/free-drive-thru-sandbag-distribution-at-central-park/)
 
-via City of Santa Clarita · 2026-11-16, updated 2026-11-25
+via City of Santa Clarita · 2026-11-16, updated 2026-11-30
 
 The City of Santa Clarita, in partnership with the Los Angeles County Fire Department, invites the community to prepare for the upcoming rainy season with a FREE Drive-Thru Sandbag Distribution on Sunday, November 22, from 12:00 to 3:00 p.m., at Central Park (27150 Bouquet Canyon Road). With El Niño conditions continuing to develop and the \[…\]
 
@@ -1258,7 +1365,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-11-30
+via Vandenberg Base News · 2026-11-16, updated 2026-12-01
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1288,7 +1395,7 @@ The post [Gather Around the Table for Santa Clarita’s Thanksgiving Community D
 
 ## [Draft Environmental Document now available for I-405 Sepulveda Pass ExpressLanes project](https://thesource.metro.net/draft-environmental-document-now-available-for-i-405-sepulveda-pass-expresslanes-project/)
 
-via The Source MTA blog · 2026-11-16, updated 2026-11-23
+via The Source MTA blog · 2026-11-16, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Sepulveda-ExpressLanes-edited.jpg?fit=1082%2C1131&ssl=1)Update: the public comment period has been extended and is through Feb. 2, 2027. Weary of gridlock and soul-sucking traffic on the 405 through the Sepulveda Pass? We’re studying ways to move people more efficiently on the 405 as part of our I-405 Sepulveda Pass ExpressLanes Project. The slides below show the project options under \[…\]
 
@@ -1362,7 +1469,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-11-30
+via Vandenberg Base News · 2026-11-14, updated 2026-12-01
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1528,7 +1635,7 @@ As online classes proliferate, community college professors have found a hack �
 
 ## [Go Metro to Camp Flog Gnaw and the best fall events in Los Angeles: November 13-15](https://thesource.metro.net/go-metro-to-camp-flog-gnaw-and-the-best-fall-events-in-los-angeles-november-13-15/)
 
-via The Source MTA blog · 2026-11-12, updated 2026-11-23
+via The Source MTA blog · 2026-11-12, updated 2026-11-30
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/799308283_1630785628403621_4173385629581106395_n.jpg?fit=1200%2C800&ssl=1)Space Shuttle Endeavour gets its permanent home, Tyler, the Creator throws his carnival at Dodger Stadium and Pasadena closes its streets to cars for CicLAvia. It’s a big weekend, and Metro can get you to all of it without a parking headache. Here’s what’s happening. All Weekend Camp Flog Gnaw takes over the Dodger Stadium \[…\]
 
@@ -1762,7 +1869,7 @@ The century-old diner brings back its pancakes and coleslaw, plus new dishes lik
 
 ## [Solvang holds 2026 Veterans Day observance with support of Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646630/solvang-holds-2026-veterans-day-observance-with-support-of-vandenberg-space-for/)
 
-via Vandenberg Base News · 2026-11-11, updated 2026-11-30
+via Vandenberg Base News · 2026-11-11, updated 2026-12-01
 
 U.S. Space Force Chief Master Sgt. Shannan Sanchez, Space Launch Delta 30 command senior enlisted leader, delivered the keynote address during a Veterans Day ceremony at the Solvang Veterans Memorial Hall in Solvang, California, Nov. 11, 2026.
 
@@ -1850,7 +1957,7 @@ Those in Little Bangladesh say they are often ignored, but Raman spent time list
 
 ## [Not Just Child’s Play: Space Force Technicians Assist Children’s Museum with Restoration Project](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646428/not-just-childs-play-space-force-technicians-assist-childrens-museum-with-resto/)
 
-via Vandenberg Base News · 2026-11-10, updated 2026-11-30
+via Vandenberg Base News · 2026-11-10, updated 2026-12-01
 
 After painstaking restoration, a museum’s interactive recycling display recently whirred back to life thanks to the technicians of the 30th Operations Support Squadron’s Training Device Design and Engineering Center at Vandenberg Space Force Base.
 
@@ -1884,7 +1991,7 @@ The post [The Untold Origin Story of L.A.’s Most Iconic Shrimp Taco](https://l
 
 ## [Chumash Charity Golf Classic raises $240K for two nonprofits and school program](https://www.newspress.com/2026/11/10/chumash-charity-golf-classic-raises-240k-for-two-nonprofits-and-school-program/)
 
-via Chumash News · 2026-11-10, updated 2026-11-25
+via Chumash News · 2026-11-10, updated 2026-11-30
 
 SANTA YNEZ, CA – November 10, 2026 – The Santa Ynez Band of Chumash Indians
 has announced that its annual Chumash Charity Golf Classic raised $240,000
@@ -1935,64 +2042,4 @@ The post [Community Development Block Grant Funding Available](https://santaclar
 via The LAist · 2026-11-10
 
 LAUSD said it’s reviewing Google’s announcement that it would not allow schools to use its search engine unless they opt in to using artificial intelligence.
-
-## [Investigations Newsletter: D.A. Nathan Hochman Wants the State to Keep Killing People](https://lataco.com/nathan-hochman-death-penalty)
-
-via L. A. Taco · 2026-11-09, updated 2026-11-15
-
-Pursuing death penalty cases at a time when approval for state-sanctioned killings is at an all-time low is a weird hill to die on (no pun intended).
-
-The post [Investigations Newsletter: D.A. Nathan Hochman Wants the State to Keep Killing People](https://lataco.com/nathan-hochman-death-penalty) appeared first on [L.A. TACO](https://lataco.com).
-
-## [In ‘Cop City,’ Young Santa Clarita Activists Are Fighting Flock Cameras](https://lataco.com/flock-santa-clarita)
-
-via L. A. Taco · 2026-11-09, updated 2026-11-15
-
-“I came back from college. I was applying for jobs, and no one was responding,” Jaechan Lee says. “So I decided I’m just going to make experiences for myself. I had seen the local media post an Instagram poll where 80% of people were against Flock cameras."
-
-The post [In ‘Cop City,’ Young Santa Clarita Activists Are Fighting Flock Cameras](https://lataco.com/flock-santa-clarita) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Be The First To See The Newest Rides From Porsche DTLA, Chevy, Alfa Romeo, and Dozens More At L.A. Auto Show](https://lataco.com/la-auto-show-2026)
-
-via L. A. Taco · 2026-11-09, updated 2026-11-13
-
-Look, touch, get inside of, and even test-drive the most cutting edge vehicles at the esteemed 10-day celebration of the newest 2027 cars. With plenty of classics among its one-million square feet.
-
-The post [Be The First To See The Newest Rides From Porsche DTLA, Chevy, Alfa Romeo, and Dozens More At L.A. Auto Show](https://lataco.com/la-auto-show-2026) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Rep. Thomas Massie of Kentucky launches bid to impeach Defense Secretary Pete Hegseth](https://laist.com/news/politics/rep-thomas-massie-of-kentucky-launches-bid-to-impeach-defense-secretary-pete-hegseth)
-
-via The LAist · 2026-11-09
-
-Massie said the secretary’s actions amount to “high crimes and misdemeanors” and his leadership at the Pentagon “thus warrants impeachment.”
-
-## [New Metro Art “Through the Eyes of Artists” poster celebrates Tujunga](https://thesource.metro.net/new-metro-art-through-the-eyes-of-artists-poster-celebrates-tujunga/)
-
-via The Source MTA blog · 2026-11-09, updated 2026-11-23
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/26-0384_obp_tujunga_tte_28x11_viewing-1-scaled.jpeg?fit=1200%2C471&ssl=1)Metro Art has released the latest onboard neighborhood poster in the popular Through the Eyes of Artists series, celebrating the foothills neighborhood of Tujunga, and it can now be enjoyed across Metro buses and trains. For over 20 years, the series has showcased the cities and neighborhoods that Metro serves from the unique perspective of \[…\]
-
-## [Congress is coming back to Washington. Here's what to expect](https://laist.com/news/politics/congress-returns-washington-what-to-expect)
-
-via The LAist · 2026-11-09
-
-Lawmakers are coming back to Washington this week after the midterm elections.
-
-## [California’s fifth consecutive Catholic governor exemplifies the faith’s deep roots](https://laist.com/news/politics/californias-fifth-consecutive-catholic-governor-exemplifies-the-faiths-deep-roots)
-
-via The LAist · 2026-11-09
-
-Xavier Becerra's recent election as California governor highlights the state's unique blend of Catholicism and progressive politics.
-
-## [Raman’s win triggers surge of optimism among advocates of transit and safer streets in LA](https://laist.com/news/transportation/nithya-raman-mayor-bass-transit-metro)
-
-via The LAist · 2026-11-09
-
-Raman’s successful campaign hinged on a policy platform that centers basic city services, like improving sidewalks and fixing potholes.
-
-## [LA had its worst mosquito year this decade. El Niño could make it even worse](https://laist.com/news/climate-environment/la-had-worst-mosquito-year-this-decade-el-nino-could-make-it-even-worse)
-
-via The LAist · 2026-11-09
-
-There’s no vaccine and no cure. And a wet El Niño winter could set up an even bigger mosquito boom.
 

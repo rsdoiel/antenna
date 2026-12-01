@@ -1,14 +1,30 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Sun, 29 Nov 2026 04:28:00 GMT
+pubDate: Tue, 01 Dec 2026 07:14:31 GMT
 aggregateOf: "craft.md"
-dateModified: Mon, 30 Nov 2026 14:47:58 GMT
-itemCount: 34
+dateModified: Tue, 01 Dec 2026 14:56:03 GMT
+itemCount: 31
 generator: antenna/0.2.1
 ---
 
 # Craft
+
+## [December to Remember 2026](https://www.popularwoodworking.com/article/december-to-remember-2026/)
+
+via Popular Woodworking · 2026-12-01, updated 2026-11-30
+
+![](https://media.popularwoodworking.com/app/uploads/2025/11/25140045/dtr-1024x819.jpg)
+
+[Source](https://www.popularwoodworking.com/article/december-to-remember-2026/)
+
+## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
+
+via Popular Woodworking · 2026-11-30
+
+![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
+
+[Source](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
 
 ## [120. Kris Barnett](https://luthieronluthier.libsyn.com/120-kris-barnett)
 
@@ -22,7 +38,7 @@ Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://ww
 
 ## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-11-25
+via Popular Woodworking · 2026-11-27, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25133747/splinter-report-11-27-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at historically accurate furniture, what I’m...
 
@@ -30,7 +46,7 @@ via Popular Woodworking · 2026-11-27, updated 2026-11-25
 
 ## [Power Play](https://www.popularwoodworking.com/tools/power-play/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-11-25
+via Popular Woodworking · 2026-11-27, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25093032/ajblog-1277-image-copy-1024x768.jpg)Cordless technology keeps getting better, more powerful, and closer to the promise of replacing corded tools The first time I held a cordless tool, other than a drill, was around...
 
@@ -50,7 +66,7 @@ The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by
 
 ## [Giving Thanks at the Sawhorse: An 89th Birthday, a First Shaving, and the Rig That Started It All](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
 
-via Popular Woodworking · 2026-11-25
+via Popular Woodworking · 2026-11-25, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23114115/img_20261123_141814_hdr-1024x771.jpeg)Every woodworker remembers the shop that shaped them, though for most of us, that first workspace looked nothing like the studios we dream about today. This Thanksgiving finds me in...
 
@@ -58,7 +74,7 @@ via Popular Woodworking · 2026-11-25
 
 ## [Nano Truer by Nano Hone Review](https://www.popularwoodworking.com/toolreviews/nano-truer-by-nano-hone-review/)
 
-via Popular Woodworking · 2026-11-25
+via Popular Woodworking · 2026-11-25, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25092557/nanotrue-1024x768.jpg)Tool: Nano Truer Shop Now Manufacturer: Nano Hone MSRP: $48 Ask a dozen woodworkers how to sharpen a tool and you’ll get twenty different answers—and it’s probably 50/50 whether any of...
 
@@ -72,7 +88,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Ch
 
 ## [Why Ailanthus?](https://www.popularwoodworking.com/editors-blog/why-ailanthus/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-25
+via Popular Woodworking · 2026-11-24, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17101731/4d47abed-e110-46b9-a4c2-fe27c7a6b247_2856x2142-768x1024.jpg)Challenging our perspective. The forests in the United States have suffered irreparable harm since their colonization a few hundred years ago. We (non-indigenous Americans) have altered entire landscapes and caused...
 
@@ -80,7 +96,7 @@ via Popular Woodworking · 2026-11-24, updated 2026-11-25
 
 ## [Set-Up Gauges Save Time](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-25
+via Popular Woodworking · 2026-11-24, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/24102325/feb01-set-up-gauges-save-time-photo-copy-1024x768.jpg)Setting the bit on a router table by trial and error requires a lot of time-consuming futzing around. Simplify your life by making gauges for the setups you use most...
 
@@ -88,7 +104,7 @@ via Popular Woodworking · 2026-11-24, updated 2026-11-25
 
 ## [Turned Christmas Tree](https://www.popularwoodworking.com/projects/turned-christmas-tree/)
 
-via Popular Woodworking · 2026-11-23, updated 2026-11-25
+via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/23095158/aw_16317_-013-1024x768.jpg)Create controlled, curled shavings with a modified skew chisel. These trees come all the way from the Erzgebirge (’erts-gә-bir-gә). Actually, I made them in Wisconsin, but the unique curl-turning technique...
 
@@ -96,7 +112,7 @@ via Popular Woodworking · 2026-11-23, updated 2026-11-25
 
 ## [ShopNotes Podcast Episode 293 — Personality: ACTIVATED](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-293-personality-activated/)
 
-via Popular Woodworking · 2026-11-23, updated 2026-11-25
+via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23093202/screenshot-2026-11-23-at-8.22.17am-1024x1024.png)What’s the secret to finding great vintage woodworking tools at antique stores? In ShopNotes Podcast Episode 293, Phil Huber, Logan Wittmer, and John Doyle talk about hunting for old hand...
 
@@ -233,38 +249,4 @@ via Popular Woodworking · 2026-11-10, updated 2026-11-18
 ![](https://media.popularwoodworking.com/app/uploads/2020/11/awnov06_125_18_013-1024x667.jpg)Is the back of your chisel really flat? For accurate paring, it has to be as flat as flat can be, for at least 2 to 3“. Even though your...
 
 [Source](https://www.popularwoodworking.com/tricks/accurate-paring-requires-a-flat-back/)
-
-## [The Dovetail Decade](https://www.popularwoodworking.com/editors-blog/the-dovetail-decade/)
-
-via Popular Woodworking · 2026-11-09, updated 2026-11-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/09120118/magspread-copy-1024x768.jpg)How history, habit, and retirement created the modern hobbyist.  I was recently doing some research for an article when I had the sudden realization that almost every major woodworking publication...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-dovetail-decade/)
-
-## [Holiday (& Other) Store Hours](https://blog.lostartpress.com/2026/11/09/holiday-other-store-hours/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-The Lost Art Press bricks-and-mortar store will be closed this Friday (Nov. 13), because we have collective paraskevidekatriaphobia. Or because we are short-staffed due to vacations, out-of-town classed, teaching obligations and the like. One of those two. Apologies for the short notice. (But we are open 10 a.m.-2 p.m. today, Tuesday and Wednesday). And upcoming...
-
-## [ShopNotes Podcast Episode 291 — I Mean… Okay.](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-291-i-mean-okay/)
-
-via Popular Woodworking · 2026-11-09, updated 2026-11-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/09110247/screenshot-2026-11-09-at-10.00.55am-1024x1024.png)What’s the best Christmas gift you’ve ever made in your workshop? This week on the ShopNotes Podcast, Phil Huber, Logan Wittmer, and John Doyle share some of their favorite handmade...
-
-[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-291-i-mean-okay/)
-
-## [My Favorite (but Least Successful) Book: ‘Ingenious Mechanicks’](https://blog.lostartpress.com/2026/11/08/my-favorite-but-least-successful-book-ingenious-mechanicks/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-If I could write 10 more books like “Ingenious Mechanicks,” I would be a happy guy. The book is exactly what I thought I would be doing as a writer and woodworker: That is the script for “Ingenious Mechanicks.” But there’s more. We flushed thousands of dollars away trying to translate a 1505 Germanic codex...
-
-## [12 Years of Living With ‘Campaign Furniture’](https://blog.lostartpress.com/2026/11/08/12-years-of-living-with-campaign-furniture/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-I grew up with campaign furniture. My grandparents collected it. And my dad was fond of building it. We had stacking campaign chests (and, weirdly, side tables) in our house in Arkansas. I didn’t think anything was odd about it. It was simple and rugged stuff. Nothing fancy. But when I started working at Popular...
 

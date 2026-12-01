@@ -5,10 +5,642 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>30 Nov 26 06:44 -0800</lastBuildDate>
+    <lastBuildDate>01 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Iran-linked crew takes aim at US waterworks, Britain&#39;s energy sector</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622</link>
+      <description>
+        <![CDATA[CyberAv3ngers graduates from defacing industrial equipment to meddling with safety controls]]>
+      </description>
+      <source:markdown>CyberAv3ngers graduates from defacing industrial equipment to meddling with safety controls</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5285760&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313622</guid>
+      <category>cyber-crime</category>
+      <pubDate>Tue, 01 Dec 2026 14:44:00 +0000</pubDate>
+    </item>    <item>
+      <title>Raspberry Pi moves to daily OS images in the name of security</title>
+      <link>https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625</link>
+      <description>
+        <![CDATA[Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot]]>
+      </description>
+      <source:markdown>Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1681247&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313625</guid>
+      <category>security</category>
+      <pubDate>Tue, 01 Dec 2026 14:02:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK prime minister urges global safeguards against losing control of AI</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631</link>
+      <description>
+        <![CDATA[Security institute warns automated research could outpace oversight following attack on welfare systems]]>
+      </description>
+      <source:markdown>Security institute warns automated research could outpace oversight following attack on welfare systems</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5301929&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313631</guid>
+      <category>ai and ml</category>
+      <pubDate>Tue, 01 Dec 2026 13:14:00 +0000</pubDate>
+    </item>    <item>
+      <title>These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play</title>
+      <link>https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/</link>
+      <description>
+        <![CDATA[Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke of Tuscany through visual propaganda and magnificent artworks]]>
+      </description>
+      <source:markdown>Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de&#39; Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke of Tuscany through visual propaganda and magnificent artworks</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/6SOuxjxwn70YvBGvvZdgOVJmUXE=/420x240/filters:focal(931x647:932x648)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/88/85/88855629-1430-4df9-8aab-41c9774e4927/workshop_of_flaminio_fontana_wine_cooler_1574__wallace_collection.jpg" length="504174" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/</guid>
+      <pubDate>Tue, 01 Dec 2026 13:10:00 +0000</pubDate>
+    </item>    <item>
+      <title>Fancy a taste of Mint 27? It&#39;s just gone into testing – and its Wayland session has graduated</title>
+      <link>https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426</link>
+      <description>
+        <![CDATA[A seasonal gift for the bold, but we suggest waiting for the release – or a month or two after]]>
+      </description>
+      <source:markdown>A seasonal gift for the bold, but we suggest waiting for the release – or a month or two after</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313584&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313426</guid>
+      <category>software</category>
+      <pubDate>Tue, 01 Dec 2026 12:32:00 +0000</pubDate>
+    </item>    <item>
+      <title>Microsoft&#39;s advent calendar opens with a Windows Mixed Reality funeral</title>
+      <link>https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595</link>
+      <description>
+        <![CDATA[Official support ends, but Oasis keeps compatible headsets running through SteamVR]]>
+      </description>
+      <source:markdown>Official support ends, but Oasis keeps compatible headsets running through SteamVR</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=243487&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313595</guid>
+      <category>personal tech</category>
+      <pubDate>Tue, 01 Dec 2026 11:45:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK ministers blame AI-assisted hackers for benefits system meltdown</title>
+      <link>https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605</link>
+      <description>
+        <![CDATA[Government orders three security reviews but offers no timeline for restoring online services]]>
+      </description>
+      <source:markdown>Government orders three security reviews but offers no timeline for restoring online services</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313609&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313605</guid>
+      <category>public sector</category>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>AI won&#39;t kill open source. It&#39;ll just work the maintainers into the ground</title>
+      <link>https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261</link>
+      <description>
+        <![CDATA[What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help]]>
+      </description>
+      <source:markdown>What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help</source:markdown>
+      <dc:creator>Steven J. Vaughan-Nichols</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252710&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313261</guid>
+      <category>columnists</category>
+      <pubDate>Tue, 01 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Advances Wireless Networks as Platforms for Physical AI</title>
+      <link>https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</link>
+      <description>
+        <![CDATA[Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets [&#8230;]]]>
+      </description>
+      <source:markdown>Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets \[…\]</source:markdown>
+      <dc:creator>Soma Velayutham</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100210</guid>
+      <category>AI</category>
+      <category>6G</category>
+      <category>AI-RAN</category>
+      <category>GTC 2026</category>
+      <category>Open Source</category>
+      <category>Physical AI</category>
+      <category>Telecommunications</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:52 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit</title>
+      <link>https://blogs.nvidia.com/blog/geonemo-open-toolkit/</link>
+      <description>
+        <![CDATA[Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]]]>
+      </description>
+      <source:markdown>Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and \[…\]</source:markdown>
+      <dc:creator>May Casterline</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100262</guid>
+      <category>Accelerated Analytics</category>
+      <category>AI</category>
+      <category>Agentic AI</category>
+      <category>Artificial Intelligence</category>
+      <category>Climate</category>
+      <category>Customer Stories</category>
+      <category>GTC 2026</category>
+      <category>Inception</category>
+      <category>Jetson</category>
+      <category>Omniverse</category>
+      <category>Open Source</category>
+      <category>Physical AI</category>
+      <category>Science</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:47 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources</title>
+      <link>https://blogs.nvidia.com/blog/genesis-mission-fusion-research/</link>
+      <description>
+        <![CDATA[Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]]]>
+      </description>
+      <source:markdown>Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed \[…\]</source:markdown>
+      <dc:creator>Chris Porter</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100191</guid>
+      <category>Research</category>
+      <category>Software</category>
+      <category>CUDA-X</category>
+      <category>Energy</category>
+      <category>GTC 2026</category>
+      <category>Omniverse</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:31 +0000</pubDate>
+    </item>    <item>
+      <title>Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research</title>
+      <link>https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/</link>
+      <description>
+        <![CDATA[NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&#8230;]]]>
+      </description>
+      <source:markdown>NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone \[…\]</source:markdown>
+      <dc:creator>Rory Kelleher</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100194</guid>
+      <category>AI</category>
+      <category>Robotics</category>
+      <category>Agentic AI</category>
+      <category>AI for Good</category>
+      <category>Cosmos</category>
+      <category>GTC 2026</category>
+      <category>Healthcare and Life Sciences</category>
+      <category>Nemotron</category>
+      <category>Physical AI</category>
+      <category>Public Sector</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:26 +0000</pubDate>
+    </item>    <item>
+      <title>From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies</title>
+      <link>https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</link>
+      <description>
+        <![CDATA[Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor [&#8230;]]]>
+      </description>
+      <source:markdown>Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor \[…\]</source:markdown>
+      <dc:creator>Deepu Talla</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100219</guid>
+      <category>Robotics</category>
+      <category>Agriculture and Food</category>
+      <category>Artificial Intelligence</category>
+      <category>Cosmos</category>
+      <category>Customer Stories</category>
+      <category>GTC 2026</category>
+      <category>Industrial and Manufacturing</category>
+      <category>Isaac</category>
+      <category>Jetson</category>
+      <category>NVIDIA Halos</category>
+      <category>NVIDIA Holoscan</category>
+      <category>Omniverse</category>
+      <category>Open Source</category>
+      <category>Physical AI</category>
+      <category>Simulation and Design</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:08 +0000</pubDate>
+    </item>    <item>
+      <title>America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers</title>
+      <link>https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/</link>
+      <description>
+        <![CDATA[Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, [&#8230;]]]>
+      </description>
+      <source:markdown>Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, \[…\]</source:markdown>
+      <dc:creator>Rev Lebaredian</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100192</guid>
+      <category>AI</category>
+      <category>Artificial Intelligence</category>
+      <category>Customer Stories</category>
+      <category>Events</category>
+      <category>GTC 2026</category>
+      <category>Industrial and Manufacturing</category>
+      <category>Physical AI</category>
+      <category>Simulation</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:05 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks</title>
+      <link>https://blogs.nvidia.com/blog/open-model-risk-management-framework/</link>
+      <description>
+        <![CDATA[NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]]]>
+      </description>
+      <source:markdown>NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared \[…\]</source:markdown>
+      <dc:creator>Kari Briski</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100280</guid>
+      <category>AI</category>
+      <category>Agentic AI</category>
+      <category>Cybersecurity</category>
+      <category>NVIDIA NIM</category>
+      <category>Open Source</category>
+      <category>Trustworthy AI</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:04 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction</title>
+      <link>https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</link>
+      <description>
+        <![CDATA[A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers.  Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has [&#8230;]]]>
+      </description>
+      <source:markdown>A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers.  Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has \[…\]</source:markdown>
+      <dc:creator>Sam Stanwyck</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100197</guid>
+      <category>AI Infrastructure</category>
+      <category>Research</category>
+      <category>Supercomputing</category>
+      <category>CUDA</category>
+      <category>GTC 2026</category>
+      <category>Quantum Computing</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:02 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device</title>
+      <link>https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/</link>
+      <description>
+        <![CDATA[As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, [&#8230;]]]>
+      </description>
+      <source:markdown>As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, \[…\]</source:markdown>
+      <dc:creator>Gerardo Delgado</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100239</guid>
+      <category>AI</category>
+      <category>Agentic AI</category>
+      <category>Artificial Intelligence</category>
+      <category>DGX Spark</category>
+      <category>GTC 2026</category>
+      <category>Local AI</category>
+      <category>NVIDIA RTX</category>
+      <category>Open Source</category>
+      <category>RTX Spark</category>
+      <pubDate>Tue, 01 Dec 2026 10:00:02 +0000</pubDate>
+    </item>    <item>
+      <title>UK Departure Boards gives trainspotters a reason to look up</title>
+      <link>https://www.theregister.com/offbeat/2026/12/01/uk-departure-boards-gives-trainspotters-a-reason-to-look-up/5313342</link>
+      <description>
+        <![CDATA[Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra]]>
+      </description>
+      <source:markdown>Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313362&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313342</guid>
+      <category>offbeat</category>
+      <pubDate>Tue, 01 Dec 2026 09:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Are mushroom supplements legit?</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science</link>
+      <description>
+        <![CDATA[Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?<br/><br/>Science reporter <a href="https://www.npr.org/people/297147967/ari-daniel"target="_blank"   >Ari Daniel</a> takes us through the research.<br/><br/><strong>Read more of Ari’s </strong><a href="https://www.npr.org/2026/11/25/nx-s1-6047791-e1/mushroom-supplements-promise-health-benefits-what-does-the-science-say"target="_blank"   ><strong>mushroom reporting here</strong></a><strong>.</strong><br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="http://lnk.to/7nirNn"target="_blank"   ><strong>multivitamins</strong></a><strong>.</strong><br/><br/><em>Interested in more health or hype science? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org/"target="_blank"   ><em>plus.npr.org</em></a><em>.</em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
+
+Science reporter [Ari Daniel](https://www.npr.org/people/297147967/ari-daniel) takes us through the research.
+
+**Read more of Ari’s** [**mushroom reporting here**](https://www.npr.org/2026/11/25/nx-s1-6047791-e1/mushroom-supplements-promise-health-benefits-what-does-the-science-say) **.**
+
+**If you liked this episode, check out our episode on** [**multivitamins**](http://lnk.to/7nirNn) **.**
+
+_Interested in more health or hype science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org/) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/edf65996-7669-4705-8a42-9eee467d22dd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=edf65996-7669-4705-8a42-9eee467d22dd&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6050957&#38;p=510351&#38;d=605&#38;size=9690009" length="9690009" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://332fa5a3-0229-4472-810c-f62e94602ee5</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>AWS gives itself kick in the PaaS by adding agents for easier deployments</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574</link>
+      <description>
+        <![CDATA[Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service]]>
+      </description>
+      <source:markdown>Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=246368&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313574</guid>
+      <category>ai and ml</category>
+      <pubDate>Tue, 01 Dec 2026 05:51:17 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</guid>
+      <category>APOD</category>
+      <pubDate>Tue, 01 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Nor’easter Churns Atlantic Waters</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</link>
+      <description>
+        <![CDATA[Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.]]>
+      </description>
+      <source:markdown>Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/</guid>
+      <category>Earth Observatory</category>
+      <category>Extreme Weather Events</category>
+      <category>Terra</category>
+      <category>Water Quality</category>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Phew! AI hasn’t broken encryption and thrown the world into chaos</title>
+      <link>https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561</link>
+      <description>
+        <![CDATA[After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards]]>
+      </description>
+      <source:markdown>After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313569&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313561</guid>
+      <category>security</category>
+      <pubDate>Tue, 01 Dec 2026 04:19:46 +0000</pubDate>
+    </item>    <item>
+      <title>South Korean think tank plots how to preserve memory dominance as Chinese tech catches up</title>
+      <link>https://www.theregister.com/systems/2026/12/01/south-korean-think-tank-plots-how-to-preserve-memory-dominance-as-chinese-tech-catches-up/5313545</link>
+      <description>
+        <![CDATA[Professor warns current ‘golden time’ and the high prices it’s created won’t last without action]]>
+      </description>
+      <source:markdown>Professor warns current ‘golden time’ and the high prices it’s created won’t last without action</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=231267&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313545</guid>
+      <category>systems</category>
+      <pubDate>Tue, 01 Dec 2026 01:15:24 +0000</pubDate>
+    </item>    <item>
+      <title>These UI style guides remind us UIs used to be better</title>
+      <link>https://www.osnews.com/story/146467/these-ui-style-guides-remind-us-uis-used-to-be-better/</link>
+      <description>
+        <![CDATA[Way back in 2012, I lamented the death of consistency in user interface design. We&#8217;re now fourteen years down the line, and the damage done by the anti-consistency crowd is finally obvious for everyone to see. So many platforms that were once paragons of consistent UI design have all rapidly deteriorated into inconsistent, confusing, and unintuitive messes, and it&#8217;s unlikely that terrible trend is going to turn around any time soon. So today, let&#8217;s bask in the glory of countless user interface style guides from the olden times, when both developers and managers alike cared about making beautiful, consistent, functional, and readable user interfaces &#8211; usually based on proper testing and scientific findings. This is a collection of preserved UI style guides a.k.a. interface guidelines from various companies, starting from the early 1980s and continuing to today. Many of the PDFs have been floating around, but I collected them in one place. Within each set, I tried to group them depending on themes and eras, and highlight the most important ones. Some required more effort to find, I scanned a few myself, plus also created standalone mirrors of various minisites. Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Enjoy! ↫ Marcin Wichary The various screenshots and examples are such breaths of fresh air compared to the stuff we have to deal with these days. Of course, nostalgia definitely plays a role here, but looking around and talking to all kinds of people, I don&#8217;t think that can account for all of this longing to older UIs you can see everywhere. I genuinely believe these older interfaces are objectively better than the stuff we get nowadays. Sadly, it&#8217;s unlikely we&#8217;ll ever go back.]]>
+      </description>
+      <source:markdown>Way back in 2012, I lamented the death of consistency in user interface design. We’re now fourteen years down the line, and the damage done by the anti-consistency crowd is finally obvious for everyone to see. So many platforms that were once paragons of consistent UI design have all rapidly deteriorated into inconsistent, confusing, and unintuitive messes, and it’s unlikely that terrible trend is going to turn around any time soon. So today, let’s bask in the glory of countless user interface style guides from the olden times, when both developers and managers alike cared about making beautiful, consistent, functional, and readable user interfaces – usually based on proper testing and scientific findings. This is a collection of preserved UI style guides a.k.a. interface guidelines from various companies, starting from the early 1980s and continuing to today. Many of the PDFs have been floating around, but I collected them in one place. Within each set, I tried to group them depending on themes and eras, and highlight the most important ones. Some required more effort to find, I scanned a few myself, plus also created standalone mirrors of various minisites. Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Enjoy! ↫ Marcin Wichary The various screenshots and examples are such breaths of fresh air compared to the stuff we have to deal with these days. Of course, nostalgia definitely plays a role here, but looking around and talking to all kinds of people, I don’t think that can account for all of this longing to older UIs you can see everywhere. I genuinely believe these older interfaces are objectively better than the stuff we get nowadays. Sadly, it’s unlikely we’ll ever go back.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146467</guid>
+      <category>Graphics</category>
+      <pubDate>Mon, 30 Nov 2026 23:27:49 +0000</pubDate>
+    </item>    <item>
+      <title>For their next big CPU, Nuvacore&#39;s founders are putting the ISA on back burner</title>
+      <link>https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515</link>
+      <description>
+        <![CDATA[Veterans of Apple, Nuvia, and Qualcomm are flipping the script on CPU development with a 'core-first' approach]]>
+      </description>
+      <source:markdown>Veterans of Apple, Nuvia, and Qualcomm are flipping the script on CPU development with a &#39;core-first&#39; approach</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313520&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313515</guid>
+      <category>systems</category>
+      <pubDate>Mon, 30 Nov 2026 23:07:44 +0000</pubDate>
+    </item>    <item>
+      <title>Uncovering hidden TCP throttling in the Linux kernel</title>
+      <link>https://www.osnews.com/story/146465/uncovering-hidden-tcp-throttling-in-the-linux-kernel/</link>
+      <description>
+        <![CDATA[Who doesn&#8217;t love a good detective story? One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, there were no error codes. We couldn&#8217;t reproduce the issue. The only thing we could see was lower traffic on the network interface. The strangest part was that it happened randomly, recovered on its own, and it didn&#8217;t affect all clients connected to that server. CDNs are usually built in a multi-layer setup. When a client requests content, the closest edge node serves it from its cache. If the content isn&#8217;t there, the edge fetches it from an upper layer. The request can travel further up until it reaches a shield node, which finally fetches the content from the customer&#8217;s origin. At CDN77, all these layers run heavily modified nginx. As we would eventually discover, nginx was an important part of this story. ↫ Daniel Sedlak The actual issue is a bit too technical for me to fully grasp, but it was reported upstream to the Linux kernel and it&#8217;s being worked on.]]>
+      </description>
+      <source:markdown>Who doesn’t love a good detective story? One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, there were no error codes. We couldn’t reproduce the issue. The only thing we could see was lower traffic on the network interface. The strangest part was that it happened randomly, recovered on its own, and it didn’t affect all clients connected to that server. CDNs are usually built in a multi-layer setup. When a client requests content, the closest edge node serves it from its cache. If the content isn’t there, the edge fetches it from an upper layer. The request can travel further up until it reaches a shield node, which finally fetches the content from the customer’s origin. At CDN77, all these layers run heavily modified nginx. As we would eventually discover, nginx was an important part of this story. ↫ Daniel Sedlak The actual issue is a bit too technical for me to fully grasp, but it was reported upstream to the Linux kernel and it’s being worked on.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146465</guid>
+      <category>Linux</category>
+      <pubDate>Mon, 30 Nov 2026 22:38:08 +0000</pubDate>
+    </item>    <item>
+      <title>ARTEX may be dangerous, but it&#39;s also dumb enough to hack itself</title>
+      <link>https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498</link>
+      <description>
+        <![CDATA[AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground]]>
+      </description>
+      <source:markdown>AI-powered pentesting tool can&#39;t tell its 127.0.0.1 from a hole in the ground</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313502&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313498</guid>
+      <category>security</category>
+      <pubDate>Mon, 30 Nov 2026 21:28:18 +0000</pubDate>
+    </item>    <item>
+      <title>At This German Art Museum, You Can Work Out Your Mind and Your Muscles All at Once</title>
+      <link>https://www.smithsonianmag.com/smart-news/at-this-german-art-museum-you-can-work-out-your-mind-and-your-muscles-all-at-once-180989956/</link>
+      <description>
+        <![CDATA[A new project at the Kunstpalast in Düsseldorf lets visitors exercise while admiring its artworks. It's a gambit to draw more young visitors and break down the binary choice between arts and exercise]]>
+      </description>
+      <source:markdown>A new project at the Kunstpalast in Düsseldorf lets visitors exercise while admiring its artworks. It&#39;s a gambit to draw more young visitors and break down the binary choice between arts and exercise</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/apz3T4OunvwxXjehabIc3ZnY3ec=/420x240/filters:focal(1772x1181:1773x1182)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/51/e8/51e88d75-761f-4e65-8884-98a0f78f2606/ao_26-534-92-1jpg.jpg" length="1176999" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/at-this-german-art-museum-you-can-work-out-your-mind-and-your-muscles-all-at-once-180989956/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:47:46 +0000</pubDate>
+    </item>    <item>
+      <title>Malware devs weaponize tool that hinders AI-assisted reverse engineering</title>
+      <link>https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478</link>
+      <description>
+        <![CDATA[Suspected banking malware masquerades as a security product, too]]>
+      </description>
+      <source:markdown>Suspected banking malware masquerades as a security product, too</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=261849&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313478</guid>
+      <category>security</category>
+      <pubDate>Mon, 30 Nov 2026 20:32:07 +0000</pubDate>
+    </item>    <item>
+      <title>In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid. New Images Reveal the Collision Created a Stadium-Size Crater</title>
+      <link>https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/</link>
+      <description>
+        <![CDATA[The European Space Agency's Hera mission is investigating the aftermath of the world's first planetary defense experiment. The data will help researchers better understand the crash site and asteroids in general]]>
+      </description>
+      <source:markdown>The European Space Agency&#39;s Hera mission is investigating the aftermath of the world&#39;s first planetary defense experiment. The data will help researchers better understand the crash site and asteroids in general</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/U8QEjWvfM-4DJA2CoPj99NKYMwI=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c6/72/c672de8f-07ea-4973-aeca-696129172d51/hera-main.png" length="97929" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:18:19 +0000</pubDate>
+    </item>    <item>
+      <title>Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate</title>
+      <link>https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464</link>
+      <description>
+        <![CDATA[GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight]]>
+      </description>
+      <source:markdown>GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5309407&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313464</guid>
+      <category>public sector</category>
+      <pubDate>Mon, 30 Nov 2026 19:58:00 +0000</pubDate>
+    </item>    <item>
+      <title>Token seller proposes encrypting your AI prompts so nobody can read them</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448</link>
+      <description>
+        <![CDATA[New York Token Exchange champions confidential computing to protect sensitive business data]]>
+      </description>
+      <source:markdown>New York Token Exchange champions confidential computing to protect sensitive business data</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313458&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313448</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 30 Nov 2026 19:28:00 +0000</pubDate>
+    </item>    <item>
+      <title>Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation</title>
+      <link>https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/</link>
+      <description>
+        <![CDATA[The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it "a space for dialogue between the past and the present"]]>
+      </description>
+      <source:markdown>The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece&#39;s culture minister calls it &#34;a space for dialogue between the past and the present&#34;</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/R4Yb_KQLoKxFiyr2iCnuGHx4Bag=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ca/93/ca936f43-1ec1-4600-9a55-1348c38640bf/gettyimages-2306017659.jpg" length="216786" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/</guid>
+      <pubDate>Mon, 30 Nov 2026 19:07:41 +0000</pubDate>
+    </item>    <item>
+      <title>Amazon wants you to forget it killed its last office suite so you&#39;ll try its new office suite</title>
+      <link>https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451</link>
+      <description>
+        <![CDATA[This time, Charlie Brown will actually get to kick the football]]>
+      </description>
+      <source:markdown>This time, Charlie Brown will actually get to kick the football</source:markdown>
+      <dc:creator>Corey Quinn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313454&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313451</guid>
+      <category>saas</category>
+      <pubDate>Mon, 30 Nov 2026 18:59:00 +0000</pubDate>
+    </item>    <item>
+      <title>Siri AI will start regurgitating news articles from major publishers</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439</link>
+      <description>
+        <![CDATA[What 2024 AI headline summary disaster?]]>
+      </description>
+      <source:markdown>What 2024 AI headline summary disaster?</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5296699&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313439</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 30 Nov 2026 18:31:48 +0000</pubDate>
+    </item>    <item>
+      <title>An Experimental Combination Therapy Might Be the &#39;Closest to Cure&#39; Ever Found for Pancreatic Cancer, One of the Deadliest Cancers</title>
+      <link>https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/</link>
+      <description>
+        <![CDATA[A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients]]>
+      </description>
+      <source:markdown>A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/OVQIZX821zgWIF_BadNMYWI8n9U=/420x240/filters:focal(480x270:481x271)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9b/02/9b02a776-1f91-4176-8cba-2fe5cd361dc3/rasonque_daraxonrasib.jpg" length="197523" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:13:30 +0000</pubDate>
+    </item>    <item>
+      <title>Swiss to test wood in space, see if they can stick with it</title>
+      <link>https://www.theregister.com/offbeat/2026/11/30/swiss-to-test-wood-in-space-see-if-they-can-stick-with-it/5313429</link>
+      <description>
+        <![CDATA[Manufacturers could go cuckoo for new materials if six-month trial goes well]]>
+      </description>
+      <source:markdown>Manufacturers could go cuckoo for new materials if six-month trial goes well</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313436&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313429</guid>
+      <category>offbeat</category>
+      <pubDate>Mon, 30 Nov 2026 17:35:00 +0000</pubDate>
+    </item>    <item>
+      <title>US tells network operator RETN to pack its bags</title>
+      <link>https://www.theregister.com/networks/2026/11/30/us-tells-network-operator-retn-to-pack-its-bags/5313402</link>
+      <description>
+        <![CDATA[UK-headquartered firm must end covered services by January 1 over undisclosed security concerns]]>
+      </description>
+      <source:markdown>UK-headquartered firm must end covered services by January 1 over undisclosed security concerns</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5219655&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313402</guid>
+      <category>networks</category>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Divers Discover the Wreck of the &#39;Spitfire,&#39; the First Australian-Built Warship, Exactly 128 Years After It Sank</title>
+      <link>https://www.smithsonianmag.com/smart-news/divers-discover-the-wreck-of-the-spitfire-the-first-australian-built-warship-exactly-128-years-after-it-sank-180989950/</link>
+      <description>
+        <![CDATA[The schooner served the colonial government of New South Wales during the Crimean War. After it foundered in an 1898 cyclone, archival sources reported conflicting information about its final location]]>
+      </description>
+      <source:markdown>The schooner served the colonial government of New South Wales during the Crimean War. After it foundered in an 1898 cyclone, archival sources reported conflicting information about its final location</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/FcrJiP4b_1mBRrXbZ8y2Pc_z8Kg=/420x240/filters:focal(2000x1505:2001x1506)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e6/43/e6432a65-bc08-4e85-ad9d-45bb70b8d5da/20261119adf8710603_0003_1.jpeg" length="999776" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/divers-discover-the-wreck-of-the-spitfire-the-first-australian-built-warship-exactly-128-years-after-it-sank-180989950/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:41:30 +0000</pubDate>
+    </item>    <item>
+      <title>Hubble Studies Galaxy Similar to Milky Way</title>
+      <link>https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/</link>
+      <description>
+        <![CDATA[A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able [&#8230;]]]>
+      </description>
+      <source:markdown>A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1068118</guid>
+      <pubDate>Mon, 30 Nov 2026 16:16:57 +0000</pubDate>
+    </item>    <item>
+      <title>Russian Post hacking defendant ordered to undergo psychiatric treatment</title>
+      <link>https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391</link>
+      <description>
+        <![CDATA[Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions]]>
+      </description>
+      <source:markdown>Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252194&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313391</guid>
+      <category>security</category>
+      <pubDate>Mon, 30 Nov 2026 16:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>AI barely dents mobile traffic as Ericsson warns of heavier demands ahead</title>
+      <link>https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321</link>
+      <description>
+        <![CDATA[Generative apps' share grew fivefold on one network over 18 months, with uploads accounting for 30%]]>
+      </description>
+      <source:markdown>Generative apps&#39; share grew fivefold on one network over 18 months, with uploads accounting for 30%</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313339&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313321</guid>
+      <category>networks</category>
+      <pubDate>Mon, 30 Nov 2026 15:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Does Behavior Emerge From Beyond the Physical World?</title>
+      <link>https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/</link>
+      <description>
+        <![CDATA[The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.            <p>The post <a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/" target="_blank">Does Behavior Emerge From Beyond the Physical World?</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
+      </description>
+      <source:markdown>The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
+
+The post [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
+      <dc:creator>Natalie Wolchover</dc:creator>
+      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169635</guid>
+      <category>Biology</category>
+      <pubDate>Mon, 30 Nov 2026 15:14:15 +0000</pubDate>
+    </item>    <item>
+      <title>A Mysterious Extra Planet Orbiting Beyond Neptune Might Be Shaping the Outer Solar System, Computer Models Suggest</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-mysterious-extra-planet-orbiting-beyond-neptune-might-be-shaping-the-outer-solar-system-computer-models-suggest-180989945/</link>
+      <description>
+        <![CDATA[Scientists don’t know why some distant icy objects have unexpectedly tilted orbits, and it could be because of a previously unknown planet with a greater mass than Earth. But astronomers will need to gather more data to get a clearer idea of this region]]>
+      </description>
+      <source:markdown>Scientists don’t know why some distant icy objects have unexpectedly tilted orbits, and it could be because of a previously unknown planet with a greater mass than Earth. But astronomers will need to gather more data to get a clearer idea of this region</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/qNQZ3RpkGRkD5JZUZ7FOX101kgM=/420x240/filters:focal(425x243:426x244)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/46/d346ee60-02d0-4079-93bf-558183f7e197/planet_x2_-_artistic_impression.png" length="266952" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-mysterious-extra-planet-orbiting-beyond-neptune-might-be-shaping-the-outer-solar-system-computer-models-suggest-180989945/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Microsoft keeps Agent Framework offline after malware mess</title>
+      <link>https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365</link>
+      <description>
+        <![CDATA[Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access]]>
+      </description>
+      <source:markdown>Credential-stealing PyPI releases trigger cleanup warnings, but there&#39;s still no timetable for restoring repo access</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5274310&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313365</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 30 Nov 2026 14:45:00 +0000</pubDate>
+    </item>    <item>
+      <title>Norway&#39;s biggest universities resist an identity crisis made in America</title>
+      <link>https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264</link>
+      <description>
+        <![CDATA[NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control]]>
+      </description>
+      <source:markdown>NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=244169&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313264</guid>
+      <category>security</category>
+      <pubDate>Mon, 30 Nov 2026 14:23:43 +0000</pubDate>
+    </item>    <item>
+      <title>The computer that brought business into the digital age turns 75</title>
+      <link>https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314</link>
+      <description>
+        <![CDATA[Former LEO programmers recall flowcharts, punched tape, and waiting overnight to see whether their code worked]]>
+      </description>
+      <source:markdown>Former LEO programmers recall flowcharts, punched tape, and waiting overnight to see whether their code worked</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=202529&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313314</guid>
+      <category>offbeat</category>
+      <pubDate>Mon, 30 Nov 2026 13:13:00 +0000</pubDate>
+    </item>    <item>
       <title>The U.S. Forest Service Just Published Three Documents Detailing Supposed Sightings of Bigfoot Over 62 Years. What&#39;s Behind the Release?</title>
       <link>https://www.smithsonianmag.com/smart-news/the-us-forest-service-just-published-three-bigfoot-documents-detailing-supposed-sightings-over-62-years-whats-behind-the-release-180989949/</link>
       <description>
@@ -18,6 +650,18 @@
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/f_LGbUo0vhyZ6RuR-bs1K02bQD4=/420x240/filters:focal(512x366:513x367)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b1/8c/b18c92d8-17ff-4673-8a77-0d21394d1ee9/gettyimages-1966063914.jpg" length="253977" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-us-forest-service-just-published-three-bigfoot-documents-detailing-supposed-sightings-over-62-years-whats-behind-the-release-180989949/</guid>
       <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Ofcom slaps porn providers with £875K in fines for skipping age checks</title>
+      <link>https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325</link>
+      <description>
+        <![CDATA[Regulator has plenty of practice issuing penalties, rather less success collecting them overseas]]>
+      </description>
+      <source:markdown>Regulator has plenty of practice issuing penalties, rather less success collecting them overseas</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=239983&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313325</guid>
+      <category>security</category>
+      <pubDate>Mon, 30 Nov 2026 12:52:19 +0000</pubDate>
     </item>    <item>
       <title>Pop!_OS 26.04 is here – for new installs, anyway</title>
       <link>https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349</link>
@@ -102,9 +746,9 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <title>Microsoft binning Telnet client in future Windows release</title>
       <link>https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254</link>
       <description>
-        <![CDATA[Cisco also losing enthusiasm for internet legend John Postel’s unencrypted remote access protocol]]>
+        <![CDATA[Cisco also losing enthusiasm for internet legend Jon Postel’s unencrypted remote access protocol]]>
       </description>
-      <source:markdown>Cisco also losing enthusiasm for internet legend John Postel’s unencrypted remote access protocol</source:markdown>
+      <source:markdown>Cisco also losing enthusiasm for internet legend Jon Postel’s unencrypted remote access protocol</source:markdown>
       <dc:creator>Simon Sharwood</dc:creator>
       <enclosure url="https://image.theregister.com/?imageId=248430&#38;width=800" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5313254</guid>
@@ -155,6 +799,40 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5313239</guid>
       <category>ai and ml</category>
       <pubDate>Mon, 30 Nov 2026 00:09:45 +0000</pubDate>
+    </item>    <item>
+      <title>Chinese giants reveal best open-weight model they&#39;ve made with only local hardware</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-reveal-best-open-weight-model-theyve-made-with-only-local-hardware/5313239</link>
+      <description>
+        <![CDATA[PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!]]>
+      </description>
+      <source:markdown>PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=227490&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313239</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 30 Nov 2026 00:09:45 +0000</pubDate>
+    </item>    <item>
+      <title>Windows Server 2028 axes WSUS, BIOS support; Windows 11 loses its Telnet client</title>
+      <link>https://www.osnews.com/story/146461/windows-server-2028-axes-wsus-bios-support-windows-11-loses-its-telnet-client/</link>
+      <description>
+        <![CDATA[Support for 32bit applications isn&#8217;t the only thing on the chopping block for Windows Server 2028 &#8211; in fact, there&#8217;s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You&#8217;d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you&#8217;re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there&#8217;s no upgrade path or alternative offered by Microsoft, but they do state they are &#8220;invested in supporting these scenarios&#8221;. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.]]>
+      </description>
+      <source:markdown>Support for 32bit applications isn’t the only thing on the chopping block for Windows Server 2028 – in fact, there’s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You’d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you’re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there’s no upgrade path or alternative offered by Microsoft, but they do state they are “invested in supporting these scenarios”. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146461</guid>
+      <category>Windows</category>
+      <pubDate>Sun, 29 Nov 2026 22:16:36 +0000</pubDate>
+    </item>    <item>
+      <title>Another NetBSD installation guide</title>
+      <link>https://www.osnews.com/story/146459/another-netbsd-installation-guide/</link>
+      <description>
+        <![CDATA[I&#8217;m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I&#8217;d like to install it perhaps on my primary laptop. I&#8217;m going to start with a VM first, and I&#8217;ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I&#8217;ll try to point out options beyond the base install as well. ↫ Rachel (&#8220;Moose&#8221;) I hope the Americans among us had a great holiday weekend.]]>
+      </description>
+      <source:markdown>I’m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I’d like to install it perhaps on my primary laptop. I’m going to start with a VM first, and I’ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I’ll try to point out options beyond the base install as well. ↫ Rachel (“Moose”) I hope the Americans among us had a great holiday weekend.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146459</guid>
+      <category>NetBSD</category>
+      <pubDate>Sun, 29 Nov 2026 21:55:09 +0000</pubDate>
     </item>    <item>
       <title>NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25</title>
       <link>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/</link>
@@ -4714,337 +5392,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/</guid>
       <category>Blogs</category>
       <pubDate>Tue, 10 Nov 2026 01:05:48 +0000</pubDate>
-    </item>    <item>
-      <title>Rubies on Mars?</title>
-      <link>https://science.nasa.gov/blog/rubies-on-mars/</link>
-      <description>
-        <![CDATA[Written by Roger C. Wiens, SuperCam Principal Investigator for NASA’s Perseverance rover at Purdue University Nov. 4, 2026 Exploration on Mars turns up the unexpected. Perseverance is equipped with a fantastic set of instruments for studying the rock record of this ancient planet. Both PIXL and SuperCam have great capabilities for detecting all kinds of […]]]>
-      </description>
-      <source:markdown>Written by Roger C. Wiens, SuperCam Principal Investigator for NASA’s Perseverance rover at Purdue University Nov. 4, 2026 Exploration on Mars turns up the unexpected. Perseverance is equipped with a fantastic set of instruments for studying the rock record of this ancient planet. Both PIXL and SuperCam have great capabilities for detecting all kinds of \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/rubies-on-mars/</guid>
-      <category>Blogs</category>
-      <pubDate>Mon, 09 Nov 2026 22:27:12 +0000</pubDate>
-    </item>    <item>
-      <title>Newest Sample, Oldest Rock?</title>
-      <link>https://science.nasa.gov/blog/newest-sample-oldest-rock/</link>
-      <description>
-        <![CDATA[Written by Tasha Coelho, Mastcam-Z Student Collaborator at Arizona State University Nov. 1, 2026 Perseverance’s most recent abrasion “Pumbe” bears a striking resemblance to an earlier abrasion, “Badger Peak.” That’s no coincidence. As previously reported, that rock had a hardness too high to core. However, the team felt strongly that it was worth the effort […]]]>
-      </description>
-      <source:markdown>Written by Tasha Coelho, Mastcam-Z Student Collaborator at Arizona State University Nov. 1, 2026 Perseverance’s most recent abrasion “Pumbe” bears a striking resemblance to an earlier abrasion, “Badger Peak.” That’s no coincidence. As previously reported, that rock had a hardness too high to core. However, the team felt strongly that it was worth the effort \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/newest-sample-oldest-rock/</guid>
-      <category>Blogs</category>
-      <pubDate>Mon, 09 Nov 2026 22:25:52 +0000</pubDate>
-    </item>    <item>
-      <title>While Cleaning Out Her Aunt&#39;s Manhattan Apartment, a Woman Found a Long-Lost Georgia O&#39;Keeffe Painting Buried Beneath Fur Coats in the Closet</title>
-      <link>https://www.smithsonianmag.com/smart-news/while-cleaning-out-her-aunts-manhattan-apartment-a-woman-found-a-long-lost-georgia-okeeffe-painting-buried-beneath-fur-coats-in-the-closet-180989848/</link>
-      <description>
-        <![CDATA[Painted in 1930, "Near Abiquiu, New Mexico I" sat in the closet for 40 years, with only a single photograph, by O'Keeffe’s husband, Alfred Stieglitz, attesting to its existence. It could fetch upwards of $3 million at auction this month]]>
-      </description>
-      <source:markdown>Painted in 1930, &#34;Near Abiquiu, New Mexico I&#34; sat in the closet for 40 years, with only a single photograph, by O&#39;Keeffe’s husband, Alfred Stieglitz, attesting to its existence. It could fetch upwards of $3 million at auction this month</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/ipk9klVoOYAFt-q3Pc40sPfr_9I=/420x240/filters:focal(2000x819:2001x820)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8b/99/8b99bff6-55f0-4b63-a550-48a6b71ccfb0/near_abiquiu_new_mexico_i_by_georgia_okeeffe.jpg" length="2359812" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/while-cleaning-out-her-aunts-manhattan-apartment-a-woman-found-a-long-lost-georgia-okeeffe-painting-buried-beneath-fur-coats-in-the-closet-180989848/</guid>
-      <pubDate>Mon, 09 Nov 2026 19:55:32 +0000</pubDate>
-    </item>    <item>
-      <title>La NASA busca a la próxima generación de astronautas</title>
-      <link>https://www.nasa.gov/news-release/la-nasa-busca-a-la-proxima-generacion-de-astronautas/</link>
-      <description>
-        <![CDATA[Read this release in English here.La NASA busca a los exploradores que ayudarán a escribir el próximo capítulo de los vuelos espaciales tripulados. Ya está abierto el plazo de inscripción para la próxima promoción de astronautas de la agencia, que se incorporarán a la NASA en un momento en el que Estados Unidos regresa a [&#8230;]]]>
-      </description>
-      <source:markdown>Read this release in English here.La NASA busca a los exploradores que ayudarán a escribir el próximo capítulo de los vuelos espaciales tripulados. Ya está abierto el plazo de inscripción para la próxima promoción de astronautas de la agencia, que se incorporarán a la NASA en un momento en el que Estados Unidos regresa a \[…\]</source:markdown>
-      <dc:creator>María José Viñas</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1064000</guid>
-      <category>NASA en español</category>
-      <pubDate>Mon, 09 Nov 2026 19:27:20 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Chandra Finds Source of Star’s Mysterious Outbursts</title>
-      <link>https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/</link>
-      <description>
-        <![CDATA[Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star. A new study, published Monday in the latest issue of The Astrophysical Journal, details the discovery of a previously hidden companion object that keeps pulling material away from the massive star every 113 days as they orbit […]]]>
-      </description>
-      <source:markdown>Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star. A new study, published Monday in the latest issue of The Astrophysical Journal, details the discovery of a previously hidden companion object that keeps pulling material away from the massive star every 113 days as they orbit \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/chandra/nasas-chandra-finds-source-of-stars-mysterious-outbursts/</guid>
-      <category>Astrophysics</category>
-      <category>Black Holes</category>
-      <category>Chandra X-Ray Observatory</category>
-      <category>Galaxies</category>
-      <category>Galaxies, Stars, &#38; Black Holes</category>
-      <category>Marshall Astrophysics</category>
-      <category>Marshall Space Flight Center</category>
-      <category>Neutron Stars</category>
-      <category>Science &#38; Research</category>
-      <category>Stars</category>
-      <category>The Universe</category>
-      <pubDate>Mon, 09 Nov 2026 18:55:50 +0000</pubDate>
-    </item>    <item>
-      <title>Neolithic Cannibalism Wasn&#39;t an Act of Desperation. Almost 1,000 Skeletal Fragments From Caves in Southern Spain Show How Eating Human Flesh Was a Continual Practice</title>
-      <link>https://www.smithsonianmag.com/smart-news/neolithic-cannibalism-wasnt-an-act-of-desperation-almost-1000-skeletal-fragments-from-caves-in-southern-spain-show-how-eating-human-flesh-was-a-continual-practice-180989849/</link>
-      <description>
-        <![CDATA[More than five decades after hordes of prehistoric bones were unearthed from three caves in Granada, new forensic techniques show how communities continued to consume their dead across distinct cultural eras]]>
-      </description>
-      <source:markdown>More than five decades after hordes of prehistoric bones were unearthed from three caves in Granada, new forensic techniques show how communities continued to consume their dead across distinct cultural eras</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/_LSBQq6L6lhNG7ERlotLZD9gGag=/420x240/filters:focal(492x368:493x369)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/12/47/124702ff-87e1-40ab-8f47-6827f37127f8/4176_medium.webp" length="84460" type="image/webp" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/neolithic-cannibalism-wasnt-an-act-of-desperation-almost-1000-skeletal-fragments-from-caves-in-southern-spain-show-how-eating-human-flesh-was-a-continual-practice-180989849/</guid>
-      <pubDate>Mon, 09 Nov 2026 18:11:35 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Advanced Mid-Power Electric Rocket Challenge</title>
-      <link>https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nasa-advanced-mid-power-electric-rocket-challenge/</link>
-      <description>
-        <![CDATA[Mid-power (3-7 kW) Hall effect thruster systems have been identified by government and industry stakeholders as critical capabilities for satellite, defense, and exploration missions. Given the need for this capability, NASA is launching the Advanced Mid-Power Electric Rocket (AMPERE) Challenge. The NASA AMPERE Challenge invites U.S. commercial companies to develop and demonstrate mid-power Hall effect [&#8230;]]]>
-      </description>
-      <source:markdown>Mid-power (3-7 kW) Hall effect thruster systems have been identified by government and industry stakeholders as critical capabilities for satellite, defense, and exploration missions. Given the need for this capability, NASA is launching the Advanced Mid-Power Electric Rocket (AMPERE) Challenge. The NASA AMPERE Challenge invites U.S. commercial companies to develop and demonstrate mid-power Hall effect \[…\]</source:markdown>
-      <dc:creator>Bailey Light</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1063873</guid>
-      <category>Center of Excellence for Collaborative Innovation (CoECI)</category>
-      <category>CoECI News</category>
-      <category>General</category>
-      <category>Get Involved</category>
-      <category>Opportunities to Contribute to NASA Missions &#38; Get Involved</category>
-      <category>Prizes, Challenges, &#38; Crowdsourcing News</category>
-      <category>Prizes, Challenges, and Crowdsourcing Program</category>
-      <pubDate>Mon, 09 Nov 2026 17:42:42 +0000</pubDate>
-    </item>    <item>
-      <title>La NASA destina un millón de dólares al reto estudiantil Base Lunar</title>
-      <link>https://www.nasa.gov/news-release/la-nasa-destina-un-millon-de-dolares-al-reto-estudiantil-base-lunar/</link>
-      <description>
-        <![CDATA[Read this release in English here.El domingo 8 de noviembre de 2026, la NASA anunció la convocatoria del reto estudiantil Base Lunar, dotado con un millón de dólares, durante un acto de MAX POWER celebrado en el Complejo de Visitantes del Centro Espacial Kennedy, en Florida. En el marco de una edad de oro de [&#8230;]]]>
-      </description>
-      <source:markdown>Read this release in English here.El domingo 8 de noviembre de 2026, la NASA anunció la convocatoria del reto estudiantil Base Lunar, dotado con un millón de dólares, durante un acto de MAX POWER celebrado en el Complejo de Visitantes del Centro Espacial Kennedy, en Florida. En el marco de una edad de oro de \[…\]</source:markdown>
-      <dc:creator>María José Viñas</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1063865</guid>
-      <category>NASA en español</category>
-      <pubDate>Mon, 09 Nov 2026 17:36:33 +0000</pubDate>
-    </item>    <item>
-      <title>The Great Pacific Garbage Patch Has Accumulated So Many Microplastics They Might Be Changing the Color of the Ocean</title>
-      <link>https://www.smithsonianmag.com/smart-news/the-great-pacific-garbage-patch-has-accumulated-so-many-microplastics-they-might-be-changing-the-color-of-the-ocean-180989828/</link>
-      <description>
-        <![CDATA[Satellite data suggests water in and around the huge area filled with human-made debris has become more blue-green over the past two decades. Computer simulations suggest microplastics are to blame, but researchers need samples to confirm their hypothesis]]>
-      </description>
-      <source:markdown>Satellite data suggests water in and around the huge area filled with human-made debris has become more blue-green over the past two decades. Computer simulations suggest microplastics are to blame, but researchers need samples to confirm their hypothesis</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/4b-1MdoqiJ3DerOwuoiDcmGkjsk=/420x240/filters:focal(2808x1872:2809x1873)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/bf/9a/bf9ad9d7-3157-4ed9-ae8c-9659c8c9357f/ocean-garbage2.jpg" length="11434574" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-great-pacific-garbage-patch-has-accumulated-so-many-microplastics-they-might-be-changing-the-color-of-the-ocean-180989828/</guid>
-      <pubDate>Mon, 09 Nov 2026 16:36:58 +0000</pubDate>
-    </item>    <item>
-      <title>Humans May Have Been Getting High on Weed 2,800 Years Ago. Cannabis Seeds and Hair With Traces of THC Were Found in an Ancient Tomb</title>
-      <link>https://www.smithsonianmag.com/smart-news/humans-may-have-been-getting-high-on-weed-2800-years-ago-cannabis-seeds-and-hair-with-traces-of-thc-were-found-in-an-ancient-tomb-180989829/</link>
-      <description>
-        <![CDATA[A tomb discovered in Siberia and associated with Scythians—a nomadic, horse-riding people that once roamed the Eurasian steppe—might provide the earliest direct evidence of cannabis use]]>
-      </description>
-      <source:markdown>A tomb discovered in Siberia and associated with Scythians—a nomadic, horse-riding people that once roamed the Eurasian steppe—might provide the earliest direct evidence of cannabis use</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/vKCNH7e99rX9960yLn54S__uyXY=/420x240/filters:focal(600x337:601x338)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c3/4e/c34ed070-2a21-4586-a215-0a2115fbce75/01_20261105_medienmitteilung_unibe_cannabiskonsum_vor_2800j_t_wallace_web.png" length="1503836" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/humans-may-have-been-getting-high-on-weed-2800-years-ago-cannabis-seeds-and-hair-with-traces-of-thc-were-found-in-an-ancient-tomb-180989829/</guid>
-      <pubDate>Mon, 09 Nov 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Did Life Begin in an RNA World?</title>
-      <link>https://www.quantamagazine.org/did-life-begin-in-an-rna-world-20261109/</link>
-      <description>
-        <![CDATA[Some believe the earliest life emerged from self-copying molecules that could mutate and even evolve. But that may not have been enough.            <p>The post <a href="https://www.quantamagazine.org/did-life-begin-in-an-rna-world-20261109/" target="_blank">Did Life Begin in an RNA World?</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
-      </description>
-      <source:markdown>Some believe the earliest life emerged from self-copying molecules that could mutate and even evolve. But that may not have been enough.
-
-The post [Did Life Begin in an RNA World?](https://www.quantamagazine.org/did-life-begin-in-an-rna-world-20261109/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
-      <dc:creator>Philip Ball</dc:creator>
-      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=168601</guid>
-      <category>Biology</category>
-      <pubDate>Mon, 09 Nov 2026 15:20:29 +0000</pubDate>
-    </item>    <item>
-      <title>Even Replacing Some of Your Dietary Dairy With Plant-Based Alternatives Can Lead to Nutrient Deficiencies, Study Suggests</title>
-      <link>https://www.smithsonianmag.com/smart-news/even-replacing-some-of-your-dietary-dairy-with-plant-based-alternatives-can-lead-to-nutrient-deficiencies-study-suggests-180989825/</link>
-      <description>
-        <![CDATA[More people are swapping animal products with vegan milks, yogurts and cheeses, so scientists wanted to investigate the potential public health effects. Their findings hint that consumers should look for items with extra nutrients added, called fortified foods]]>
-      </description>
-      <source:markdown>More people are swapping animal products with vegan milks, yogurts and cheeses, so scientists wanted to investigate the potential public health effects. Their findings hint that consumers should look for items with extra nutrients added, called fortified foods</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/HKcXzTNOqSUztx320fB339U8DQI=/420x240/filters:focal(1900x1267:1901x1268)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/88/af/88af8239-52c2-4b42-89b4-135a09347593/dairy.jpg" length="6778247" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/even-replacing-some-of-your-dietary-dairy-with-plant-based-alternatives-can-lead-to-nutrient-deficiencies-study-suggests-180989825/</guid>
-      <pubDate>Mon, 09 Nov 2026 15:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>OpenIndiana Hipster 2026.10 released</title>
-      <link>https://www.osnews.com/story/146337/openindiana-hipster-2026-10-released/</link>
-      <description>
-        <![CDATA[OpenIndiana is a rolling-release illumos distribution, but they do release snapshots twice a year to serve as a base for installations, which they call Hipster. The project&#8217;s just released OpenIndiana Hipster 2026.10, and it brings a number of welcome changes. First, there&#8217;s UEFI framebuffer support on the live image, which is automatically configured when loading up the image. Second, Firefox and Thunderbird versions have been bumped to 159.0, and a whole slew of development tools have been updated to newer versions as well. This snapshot also brings QEMU 11.1.2 and VirtualBox 7.2.22, and a number of new applications have been added as well. In addition, SPARC build support has been improved to enable new and updated packages for Sun&#8217;s dead ISA as well. You can download a fresh image, or update an existing installation through IPS.]]>
-      </description>
-      <source:markdown>OpenIndiana is a rolling-release illumos distribution, but they do release snapshots twice a year to serve as a base for installations, which they call Hipster. The project’s just released OpenIndiana Hipster 2026.10, and it brings a number of welcome changes. First, there’s UEFI framebuffer support on the live image, which is automatically configured when loading up the image. Second, Firefox and Thunderbird versions have been bumped to 159.0, and a whole slew of development tools have been updated to newer versions as well. This snapshot also brings QEMU 11.1.2 and VirtualBox 7.2.22, and a number of new applications have been added as well. In addition, SPARC build support has been improved to enable new and updated packages for Sun’s dead ISA as well. You can download a fresh image, or update an existing installation through IPS.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146337</guid>
-      <category>Solaris</category>
-      <pubDate>Mon, 09 Nov 2026 14:23:18 +0000</pubDate>
-    </item>    <item>
-      <title>Making musl and proprietary NVIDIA drivers work together</title>
-      <link>https://www.osnews.com/story/146335/making-musl-and-proprietary-nvidia-drivers-work-together/</link>
-      <description>
-        <![CDATA[Creator and lead developer of Chimera Linux, Nina &#8220;q66&#8221;, write about their efforts to get NVIDIA drivers to work properly on musl-based distributions. As you may be aware, one of the limitations of musl-based distributions is that they will not function to their proper extent when used in computers with various NVIDIA graphics cards. This is due to the proprietary nature of the driver, being built for glibc. I have been experimenting with trying to make this work, and this post is the summary of that effort. ↫ Nina &#8220;q66&#8221; on the Chimera blog What follows is a deeply technical exploration of the problem, and the steps Nina q66 and the Chimera team are taking to try and fix it. With how popular and widespread NVIDIA hardware still is, this is a hugely important issue to try and address, and I&#8217;m grateful they&#8217;re trying to address it.]]>
-      </description>
-      <source:markdown>Creator and lead developer of Chimera Linux, Nina “q66”, write about their efforts to get NVIDIA drivers to work properly on musl-based distributions. As you may be aware, one of the limitations of musl-based distributions is that they will not function to their proper extent when used in computers with various NVIDIA graphics cards. This is due to the proprietary nature of the driver, being built for glibc. I have been experimenting with trying to make this work, and this post is the summary of that effort. ↫ Nina “q66” on the Chimera blog What follows is a deeply technical exploration of the problem, and the steps Nina q66 and the Chimera team are taking to try and fix it. With how popular and widespread NVIDIA hardware still is, this is a hugely important issue to try and address, and I’m grateful they’re trying to address it.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146335</guid>
-      <category>Linux</category>
-      <pubDate>Mon, 09 Nov 2026 14:17:06 +0000</pubDate>
-    </item>    <item>
-      <title>Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation</title>
-      <link>https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/</link>
-      <description>
-        <![CDATA[Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components.  The shift from locomotion to manipulation is taking center stage at this week’s Conference on Robot Learning (CoRL) in [&#8230;]]]>
-      </description>
-      <source:markdown>Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components.  The shift from locomotion to manipulation is taking center stage at this week’s Conference on Robot Learning (CoRL) in \[…\]</source:markdown>
-      <dc:creator>Sasa Docca</dc:creator>
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/groot-2-shipping-label.mp4" length="2908942" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/egohand-demo.mp4" length="9611394" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/newton-strawberry.mp4" length="1989701" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/newton-physx-web.mp4" length="949677" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/robotics-montage-8s.mp4" length="8704810" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/flexion-newton-isaac-lab.mp4" length="10947153" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/alphanist-6-16s-web.mp4" length="2092344" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/task-tool-sorting.mp4" length="640183" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/wipe-the-bar.mp4" length="213015" type="video/mp4" />
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99751</guid>
-      <category>Robotics</category>
-      <category>Agentic AI</category>
-      <category>Artificial Intelligence</category>
-      <category>Cosmos</category>
-      <category>Events</category>
-      <category>Industrial and Manufacturing</category>
-      <category>Isaac</category>
-      <category>NVIDIA Research</category>
-      <category>Omniverse</category>
-      <category>Open Source</category>
-      <category>Physical AI</category>
-      <category>Simulation and Design</category>
-      <pubDate>Mon, 09 Nov 2026 14:00:01 +0000</pubDate>
-    </item>    <item>
-      <title>CHAPEA Mission 2 Crew Reflects After 378 Days on Simulated Mars</title>
-      <link>https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/</link>
-      <description>
-        <![CDATA[After 378 days without windows, the sounds of the outside world, or real-time calls with family and friends, four research volunteers stepped out of NASA’s Mars Dune Alpha habitat on Oct. 31, completing the agency’s second yearlong Mars surface simulation.&#160; Ross Elder, Ellen Ellis, James Spicer, and Matthew Montgomery&#160;entered the roughly 1,700-square-foot, 3D-printed habitat at [&#8230;]]]>
-      </description>
-      <source:markdown>After 378 days without windows, the sounds of the outside world, or real-time calls with family and friends, four research volunteers stepped out of NASA’s Mars Dune Alpha habitat on Oct. 31, completing the agency’s second yearlong Mars surface simulation.  Ross Elder, Ellen Ellis, James Spicer, and Matthew Montgomery entered the roughly 1,700-square-foot, 3D-printed habitat at \[…\]</source:markdown>
-      <dc:creator>Sumer Loggins</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1061576</guid>
-      <category>Johnson Space Center</category>
-      <category>CHAPEA Mission 2</category>
-      <category>Crew Health and Performance Exploration Analog (CHAPEA)</category>
-      <category>General</category>
-      <category>Human Health and Performance</category>
-      <pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum</title>
-      <link>https://blogs.nvidia.com/blog/korean-startup-investments-msit/</link>
-      <description>
-        <![CDATA[Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Representatives from the Ministry of Science and ICT and NVIDIA met with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors. NVIDIA also announced an investment in Korean startup Point2, with additional investments [&#8230;]]]>
-      </description>
-      <source:markdown>Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Representatives from the Ministry of Science and ICT and NVIDIA met with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors. NVIDIA also announced an investment in Korean startup Point2, with additional investments \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99744</guid>
-      <category>AI</category>
-      <category>Agentic AI</category>
-      <category>Events</category>
-      <category>Inception</category>
-      <category>Physical AI</category>
-      <category>Robotics</category>
-      <pubDate>Mon, 09 Nov 2026 08:00:53 +0000</pubDate>
-    </item>    <item>
-      <title>An ‘Ozempic baby boom’? The GLP-1 pregnancy plot twist</title>
-      <link>https://www.npr.org/2026/11/09/nx-s1-6023369/glp1-ozempic-babies-pregnancy</link>
-      <description>
-        <![CDATA[The explosion of GLP-1 drugs has created a gray zone for pregnancy. That recently prompted the American College of Obstetricians and Gynecologists to issue <a href="https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation/"target="_blank"   >its first ever guidance</a> on the topic. In a twist, the drugs may boost fertility for some, leading to more pregnancies – a phenomenon known on social media as “Ozempic babies”. But doctors caution against using the drugs during pregnancy itself. In fact, the more we looked into this story, the more twists and nuances we found. So, we brought Dr. <a href="https://www.ohsu.edu/providers/amy-valent-do"target="_blank"   >Amy Valent</a> of Oregon Health and Science University onto the show to break down the latest on what’s known about how these drugs affect fertility and pregnancy. <br/><br/><em>Interested in more health news? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>The explosion of GLP-1 drugs has created a gray zone for pregnancy. That recently prompted the American College of Obstetricians and Gynecologists to issue [its first ever guidance](https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation/) on the topic. In a twist, the drugs may boost fertility for some, leading to more pregnancies – a phenomenon known on social media as “Ozempic babies”. But doctors caution against using the drugs during pregnancy itself. In fact, the more we looked into this story, the more twists and nuances we found. So, we brought Dr. [Amy Valent](https://www.ohsu.edu/providers/amy-valent-do) of Oregon Health and Science University onto the show to break down the latest on what’s known about how these drugs affect fertility and pregnancy.
-
-_Interested in more health news? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0d99d962-f901-4f83-8f26-403789a8e0bd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=0d99d962-f901-4f83-8f26-403789a8e0bd&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6023369&#38;p=510351&#38;d=730&#38;size=11687061" length="11687061" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://1750ca3b-507f-4cfa-a546-d93fb64bafe1</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 9 – Rigel and the Witch Head Nebula</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-9-rigel-and-the-witch-head-nebula/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 9 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Rigel and the [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 9 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Rigel and the \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-9-rigel-and-the-witch-head-nebula/</guid>
-      <category>APOD</category>
-      <pubDate>Mon, 09 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Korea Advances Physical AI Across Industries With NVIDIA</title>
-      <link>https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/</link>
-      <description>
-        <![CDATA[Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem. The country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles. These efforts are helping bring physical AI from development into real-world production. Samsung Advances Semiconductor Engineering With [&#8230;]]]>
-      </description>
-      <source:markdown>Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem. The country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles. These efforts are helping bring physical AI from development into real-world production. Samsung Advances Semiconductor Engineering With \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99712</guid>
-      <category>Driving</category>
-      <category>Robotics</category>
-      <category>CUDA</category>
-      <category>Industrial and Manufacturing</category>
-      <category>Isaac</category>
-      <category>NVIDIA Halos</category>
-      <category>NVIDIA Jetson</category>
-      <category>NVIDIA PhysicsNeMo</category>
-      <category>Physical AI</category>
-      <pubDate>Mon, 09 Nov 2026 05:00:40 +0000</pubDate>
-    </item>    <item>
-      <title>Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA</title>
-      <link>https://blogs.nvidia.com/blog/korea-secure-agentic-ai/</link>
-      <description>
-        <![CDATA[As AI agents take on more work, they need capable open models and security that advances alongside them. Hyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime, while AIM Intelligence is integrating its Starfort platform with NVIDIA OpenShell to support secure AI agents for employee productivity and enterprise workflows. A key [&#8230;]]]>
-      </description>
-      <source:markdown>As AI agents take on more work, they need capable open models and security that advances alongside them. Hyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime, while AIM Intelligence is integrating its Starfort platform with NVIDIA OpenShell to support secure AI agents for employee productivity and enterprise workflows. A key \[…\]</source:markdown>
-      <dc:creator>Nicola Sessions</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99736</guid>
-      <category>AI</category>
-      <category>Agentic AI</category>
-      <category>Nemotron</category>
-      <category>Open Source</category>
-      <category>OpenShell</category>
-      <pubDate>Mon, 09 Nov 2026 05:00:39 +0000</pubDate>
-    </item>    <item>
-      <title>From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration</title>
-      <link>https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/</link>
-      <description>
-        <![CDATA[NVIDIA and Korea’s Ministry of Science and ICT (MSIT) are expanding their collaboration across the country’s sovereign AI ecosystem, from AI semiconductors and data center infrastructure to talent, startups, models, agents and security. The collaboration lays the groundwork for Korean NPU and XPU companies to explore participation in the NVIDIA NVLink Fusion ecosystem, and includes [&#8230;]]]>
-      </description>
-      <source:markdown>NVIDIA and Korea’s Ministry of Science and ICT (MSIT) are expanding their collaboration across the country’s sovereign AI ecosystem, from AI semiconductors and data center infrastructure to talent, startups, models, agents and security. The collaboration lays the groundwork for Korean NPU and XPU companies to explore participation in the NVIDIA NVLink Fusion ecosystem, and includes \[…\]</source:markdown>
-      <dc:creator>Jesse Clayton</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99721</guid>
-      <category>AI</category>
-      <category>Dynamo</category>
-      <category>NVLink</category>
-      <category>Sovereign AI</category>
-      <pubDate>Mon, 09 Nov 2026 05:00:04 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production</title>
-      <link>https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/</link>
-      <description>
-        <![CDATA[NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom, K-EXAONE 2.0 from LG AI Research, Solar Open 2 from Upstage and Motif-3 from Motif Technologies. As models grow beyond the capacity of a single GPU, they must be split across multiple GPUs, requiring careful coordination of request routing [&#8230;]]]>
-      </description>
-      <source:markdown>NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom, K-EXAONE 2.0 from LG AI Research, Solar Open 2 from Upstage and Motif-3 from Motif Technologies. As models grow beyond the capacity of a single GPU, they must be split across multiple GPUs, requiring careful coordination of request routing \[…\]</source:markdown>
-      <dc:creator>Amr Elmeleegy</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99731</guid>
-      <category>AI</category>
-      <category>Dynamo</category>
-      <category>Inference</category>
-      <category>Open Source</category>
-      <pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Ozone Hole Reaches Its 2026 Maximum</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/ozone-hole-reaches-its-2026-maximum/</link>
-      <description>
-        <![CDATA[The ozone hole ranked seventh largest by area in 48 years of monitoring, but it was not as deep as other large holes on record.]]>
-      </description>
-      <source:markdown>The ozone hole ranked seventh largest by area in 48 years of monitoring, but it was not as deep as other large holes on record.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/ozone-hole-reaches-its-2026-maximum/</guid>
-      <category>Aura</category>
-      <category>Earth Observatory</category>
-      <category>Nimbus</category>
-      <category>NOAA-20 (JPSS-1)</category>
-      <category>Ozone Layer</category>
-      <category>Suomi NPP (Suomi National Polar-orbiting Partnership)</category>
-      <pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

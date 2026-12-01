@@ -1,14 +1,54 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Sun, 29 Nov 2026 05:36:42 GMT
+pubDate: Tue, 01 Dec 2026 14:00:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Mon, 30 Nov 2026 14:47:30 GMT
-itemCount: 88
+dateModified: Tue, 01 Dec 2026 14:55:36 GMT
+itemCount: 90
 generator: antenna/0.2.1
 ---
 
 # Small Papers
+
+## [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules)
+
+via Long Beach Post · 2026-12-01
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/06210901/06oct26-voice-7176-354199-ykdqzpxb-191227-VfEDbuNf-1024x663.jpg)
+
+People are disrupting meetings, shouting expletives and making other attendees feel unsafe, city officials say. Others argue the response is stifling legitimate criticism.
+
+The post [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area)
+
+via Long Beach Post · 2026-12-01
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01093403/flooding-feb-1-2024-952209-7d58wcmx-379370-VhbzvHfn-1024x636.jpg)
+
+Here’s some advice if you find yourself in a tricky situation.
+
+The post [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare)
+
+via Long Beach Post · 2026-11-30, updated 2026-12-01
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01110632/01feb24-flood-0-681072-sizw3u1j-826990-HN8Q5MVB-1024x604.jpg)
+
+Thunderstorms, hail, waterspouts and rainfall rates of up to two inches per hour are all possible, forecasters say.
+
+The post [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do)
+
+via Long Beach Post · 2026-11-30, updated 2026-12-01
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/30122255/hydrant-theftjpg-275852-ccpd81wz-271274-nb8aqq4q-scaled-e1796070232849-1024x641.jpg)
+
+Here’s what to do if you notice a fire hydrant missing in your neighborhood.
+
+The post [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
 
@@ -22,7 +62,7 @@ The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in
 
 ## [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://lbpost.com/news/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it)
 
-via Long Beach Post · 2026-11-25
+via Long Beach Post · 2026-11-25, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25143319/112426-alameda-flooding-ap-cm-01-161304-7rjai2l9-481479-dWywPOJ2-1024x682.webp)
 
@@ -32,7 +72,7 @@ The post [El Niño-fueled king tides batter California’s coast — what is the
 
 ## [Photos: Dramatic king tides in Long Beach — and how neighbors handled them](https://lbpost.com/news/el-nino/photos-king-tides-in-long-beach)
 
-via Long Beach Post · 2026-11-25
+via Long Beach Post · 2026-11-25, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114515/king-tide-001-176770-rcbvz966-376143-irIiVAh6-1024x612.jpg)
 
@@ -238,7 +278,7 @@ The post [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://s
 
 ## [Long Beach finishes $11 million dredging project to help protect the Peninsula, with plans for another soon](https://lbpost.com/news/peninsula-beach-dredging-finished-whats-next)
 
-via Long Beach Post · 2026-11-25
+via Long Beach Post · 2026-11-25, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/23133649/20nov26-peninsula-7715-744713-rfvtoevx-834305-h6nIkOPE-1024x568.jpg)
 
@@ -278,7 +318,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Gasoline prices may be inching down, but some have already canceled Thanksgiving travel plans](https://lbpost.com/news/business/trade-transportation/gas-prices-cancel-thanksgiving-travel)
 
-via Long Beach Post · 2026-11-24, updated 2026-11-25
+via Long Beach Post · 2026-11-24, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/24125836/travel-plans-gas-scprbrightspotcdn-333687-3dohjjkm-326845-UZNwAdCw-1024x768.webp)
 
@@ -288,7 +328,7 @@ The post [Gasoline prices may be inching down, but some have already canceled Th
 
 ## [Long Beach speed cameras send 130,000 warnings in their first month, city official says](https://lbpost.com/news/traffic-safety/speed-cameras/speed-cameras-130000-warnings-first-month-how-many)
 
-via Long Beach Post · 2026-11-24, updated 2026-11-25
+via Long Beach Post · 2026-11-24, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124859/friday-sept-112026-speed-7-095170-swv0ffns-395558-DbD9XOu9-1024x710.jpg)
 
@@ -298,7 +338,7 @@ The post [Long Beach speed cameras send 130,000 warnings in their first month, c
 
 ## [No foul play suspected after man’s body found floating in marina, Long Beach police say](https://lbpost.com/news/crime/body-marina-long-beach-shoreline-village)
 
-via Long Beach Post · 2026-11-24, updated 2026-11-25
+via Long Beach Post · 2026-11-24, updated 2026-12-01
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/07/28133644/0824-shoreline-176-970x489-821844-z9hyujb2-147241-a9Dc0uj2.jpg)
 
@@ -849,24 +889,4 @@ via Long Beach Post · 2026-11-10, updated 2026-11-13
 It’s run by a local nonprofit that brings preschools to where they’re needed most. It also has a food pantry, special education services and access to medical and dental clinics.
 
 The post [A no-cost preschool is opening in West Long Beach. Anyone can apply](https://lbpost.com/news/education/free-preschool-in-west-long-how-to-apply) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Off-duty sheriff’s deputy killed in motorcycle crash. It’s Long Beach’s 41st fatal wreck this year](https://lbpost.com/news/crime/motorcyclist-killed-in-belmont-shore-crash-its-long-beachs-41st-fatal-wreck-this-year)
-
-via Long Beach Post · 2026-11-09, updated 2026-11-13
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/09180627/screenshot-2026-11-09-at-60141-pm-383747-tgzfdzzy-898080-OKhDjLe8-1024x557.png)
-
-He worked at the Norwalk Station as a motorcycle deputy, according to the Sheriff's Department.
-
-The post [Off-duty sheriff’s deputy killed in motorcycle crash. It’s Long Beach’s 41st fatal wreck this year](https://lbpost.com/news/crime/motorcyclist-killed-in-belmont-shore-crash-its-long-beachs-41st-fatal-wreck-this-year) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [LA had its worst mosquito year this decade. El Niño could make it even worse](https://lbpost.com/news/health/l-a-had-its-worst-mosquito-year-this-decade-el-nino-could-make-it-even-worse)
-
-via Long Beach Post · 2026-11-09, updated 2026-11-12
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/06/27134738/ap25253571523640-736315-no9ngekf-024075-LH1vDHGv-1024x683.jpg)
-
-California is seeing the highest level of West Nile Virus activity in five years. Experts say El Niño and other extreme weather events could fuel an even worse season next year.
-
-The post [LA had its worst mosquito year this decade. El Niño could make it even worse](https://lbpost.com/news/health/l-a-had-its-worst-mosquito-year-this-decade-el-nino-could-make-it-even-worse) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

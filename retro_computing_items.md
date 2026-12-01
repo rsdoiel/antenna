@@ -1,24 +1,36 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 30 Nov 2026 08:32:00 GMT
+pubDate: Tue, 01 Dec 2026 07:56:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Mon, 30 Nov 2026 14:45:33 GMT
-itemCount: 52
+dateModified: Tue, 01 Dec 2026 14:53:11 GMT
+itemCount: 51
 generator: antenna/0.2.1
 ---
 
 # Retro
 
+## [RISC OS 'Advent' Calendar 2026 - Mark Stephens vibe codes !Claude](http://www.iconbar.com/comments/rss/news2433.html)
+
+via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-13
+
+I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....
+
+## [FreeDOS development in "DOScember"](https://sourceforge.net/p/freedos/news/2026/12/freedos-development-in-doscember/)
+
+via FreeDOS News · 2026-12-01
+
+For "DOScember," I want to celebrate _real people_ writing programs for DOS! This month, share a DOS program you're working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but "classic" tools are also fine. I don't have a "prize" for this, but I'll make a new page on the FreeDOS website to highlight any "DOScember" entries. Maybe it's a small DOS tool (like this) or maybe it's a larger app or game. Big or small! Useful or just for fun! There are only few "rules" to get highlighted on the "DOScember" page: 1. Must run on FreeDOS (I'd be surprised if it doesn't) 2. Must be open source 3. Must be 100% written by a human (let's make this "DOScember" about real people writing for DOS, not bots writing code for you)
+
 ## [WROCC December 2026 talk on Wednesday with Andrew Youll](http://www.iconbar.com/comments/rss/news2423.html)
 
-via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-13
 
 The December 2026 WROCC talk is on Wednesday 2nd December and starts at 7.45pm on Zoom. This month the speaker is Andrew Youll.
 
 ## [Refurb weekend: Silicon Graphics Fuel ... times two](https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 
-via Old Ventage Computing Research · 2026-11-30, updated 2026-11-29
+via Old Ventage Computing Research · 2026-11-30
 
 We refurbished [a big purple Silicon Graphics machine](https://oldvcr.blogspot.com/2025/09/refurb-weekend-silicon-graphics-indigo.html) recently. Now it's time for a red minitower one that won't turn on.
 
@@ -127,7 +139,7 @@ The first step to removing the power supply is to swing out the lower hard disk 
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjivkTtye44MGl0CeX3S_vXnssVMGcFNDcigKS1_A_8OWu6UinFNqOYG2ZgSEY1NYlWgEGiTJJeZNIzKJzfr3MuRh_ZMfHICZiP0NtIo4zsRQAW9O7U91u223usuu4TIBIrI0hhMMRKtAYnIwGjYerLn8KEfu4CWxq38lz-YALgFFGDv4w2hXU2pWh7QS8/s320/PXL_20260612_202333458.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjivkTtye44MGl0CeX3S_vXnssVMGcFNDcigKS1_A_8OWu6UinFNqOYG2ZgSEY1NYlWgEGiTJJeZNIzKJzfr3MuRh_ZMfHICZiP0NtIo4zsRQAW9O7U91u223usuu4TIBIrI0hhMMRKtAYnIwGjYerLn8KEfu4CWxq38lz-YALgFFGDv4w2hXU2pWh7QS8/s4080/PXL_20260612_202333458.jpg)
 
-... frees the bay to come out (a little lock tab under it is pulled to rotate it back in).
+... frees the bay to come out (a little lock tab under it is pulled to allow it to rotate).
 
 [![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc5oJQySo_o6WQRgWNDr8tdFYRkjFoScZVMLKdd2WlcSgrQm-oH5kXcjYWopIq5YK6T_j43qf9jVCCrs90yxXE3NKWmHlYtpcCx0YXbjHum92TxaE7KM5cC0n82wqJwfI0FOwo02EWeBZ_RcJfD7TgAHOHmr9dmHwYGxJqk-xDJOdSbasLU-5q-bUFGHQ/s320/PXL_20260612_202354158.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc5oJQySo_o6WQRgWNDr8tdFYRkjFoScZVMLKdd2WlcSgrQm-oH5kXcjYWopIq5YK6T_j43qf9jVCCrs90yxXE3NKWmHlYtpcCx0YXbjHum92TxaE7KM5cC0n82wqJwfI0FOwo02EWeBZ_RcJfD7TgAHOHmr9dmHwYGxJqk-xDJOdSbasLU-5q-bUFGHQ/s4080/PXL_20260612_202354158.jpg)
 
@@ -1061,19 +1073,19 @@ Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
 ## [RISC OS open source developments weekly update (28th November 2026)](http://www.iconbar.com/comments/rss/news2431.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-13
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
 ## [4VIEW text viewer for DOS](https://sourceforge.net/p/freedos/news/2026/11/4view-text-viewer-for-dos/)
 
-via FreeDOS News · 2026-11-28
+via FreeDOS News · 2026-11-28, updated 2026-12-01
 
 4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW).
 
 ## [November 2026 News Summary](http://www.iconbar.com/comments/rss/news2417.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-13
 
 Some things we noticed this month. What did you see?
 
@@ -1123,13 +1135,13 @@ Windy and rainy, Tea v0.04.
 
 ## [Announcing the TIB 2026 Advent Calendar](http://www.iconbar.com/comments/rss/news2429.html)
 
-via Icon Bar, RISC OS News · 2026-11-22, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-22, updated 2026-11-13
 
 For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...
 
 ## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/11/mtcp-netcd/)
 
-via FreeDOS News · 2026-11-21, updated 2026-11-28
+via FreeDOS News · 2026-11-21, updated 2026-12-01
 
 NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it possible to install software from CD-ROM on a machine that doesn't have a CD-ROM, by using the network. Mike Brutman writes: "Although I think the code is solid, I'd like to get some more varied testing on it. I've packaged up a test release - the details and download links can be found at [NetCD website](http://www.brutman.com/mTCP/NetCD)." Please have a look and test if you can. Mike will incorporate feedback and figure out the next steps.
 
@@ -1141,7 +1153,7 @@ Not working, TeaBASIC v0.03, A Time War doesn't make sense.
 
 ## [RISC OS open source developments weekly update (21st November 2026)](http://www.iconbar.com/comments/rss/news2428.html)
 
-via Icon Bar, RISC OS News · 2026-11-21, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-21, updated 2026-11-13
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
@@ -1177,25 +1189,25 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-11-30
+via Linux Magazine · 2026-11-19, updated 2026-12-01
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-11-30
+via Linux Magazine · 2026-11-18, updated 2026-12-01
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
 ## [WROCC Newsletter Volume 43:03 reviewed](http://www.iconbar.com/comments/rss/news2425.html)
 
-via Icon Bar, RISC OS News · 2026-11-17, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-17, updated 2026-11-13
 
 WROCC subscribers should have received the November edition of WROCC's mini magazine.
 
 ## [ROUGOL November 2026 meeting - RISC OS 10](http://www.iconbar.com/comments/rss/news2426.html)
 
-via Icon Bar, RISC OS News · 2026-11-17, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-17, updated 2026-11-13
 
 Rougols's November talk (appropriately enough for 42 people) was a double bill from Andrew Rawnsley and Richard Brown doing a deep dive into RISC OS 10.
 
@@ -1219,7 +1231,7 @@ TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought
 
 ## [RISC OS open source developments weekly update (14th November 2026)](http://www.iconbar.com/comments/rss/news2424.html)
 
-via Icon Bar, RISC OS News · 2026-11-15, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-15, updated 2026-11-13
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
@@ -1237,7 +1249,7 @@ AI can be useful.
 
 ## [Rougol November 2026 meeting on monday - RISC OS 10 deep dive](http://www.iconbar.com/comments/rss/news2416.html)
 
-via Icon Bar, RISC OS News · 2026-11-13, updated 2026-11-12
+via Icon Bar, RISC OS News · 2026-11-13
 
 The November 2026 Rougol meeting is on Monday.
 
@@ -1249,7 +1261,7 @@ Jitters.
 
 ## [New KORA Linux Distro to Harness the Power of Local AI](http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI)
 
-via Linux Magazine · 2026-11-12, updated 2026-11-30
+via Linux Magazine · 2026-11-12, updated 2026-12-01
 
 The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.
 
@@ -1279,7 +1291,7 @@ If you were inspired by the recent London Show (or looking to catch-up on what y
 
 ## [Epic Games Targets Linux for New Launcher](http://www.linux-magazine.com/Online/News/Epic-Games-Targets-Linux-for-New-Launcher)
 
-via Linux Magazine · 2026-11-11, updated 2026-11-30
+via Linux Magazine · 2026-11-11, updated 2026-12-01
 
 The Epic Games new launcher is still in preview, but it looks to land on several Linux distributions.
 
@@ -1291,13 +1303,13 @@ Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.
 
 ## [Jemm v5.87](https://sourceforge.net/p/freedos/news/2026/11/jemm-v587/)
 
-via FreeDOS News · 2026-11-11, updated 2026-11-28
+via FreeDOS News · 2026-11-11, updated 2026-12-01
 
 Jemm is an "Expanded Memory Manager" (EMM), based on the source of FreeDOS EMM386. Jemm is split into two versions: Jemm386 is the standard version which also needs an external extended memory manager like HIMEM to be loaded, and JemmEx is the extended version that already has an extended memory manager in it. Japheth recently released a new version of Jemm with several fixes, such as + fixed regression in v5.86: exceptions in PL0 were displayed incorrectly + AHCICD: driver now supports long reads in "raw mode" + Int 15h, ah=87h: returns error 02 instead of 80h if limit out of range. See the [Jemm 5.87 release](https://github.com/Baron-von-Riedesel/Jemm/releases/tag/v5.87) page for the full list of changes, and to download the latest version. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/dos/emm386/jemm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/emm386/jemm/5.87/)
 
 ## [JWasm 2.21](https://sourceforge.net/p/freedos/news/2026/11/jwasm-221/)
 
-via FreeDOS News · 2026-11-11, updated 2026-11-28
+via FreeDOS News · 2026-11-11, updated 2026-12-01
 
 JWasm is a MASM-compatible assembler that runs under DOS and other operating systems. Japheth has released a new version of JWasm with a bunch of fixes and changes, including: + macro arguments: curly braces now handled Masm-compatible + operator MOD returned wrong results for negative operands + model TINY, predefined symbol `@code`: changed from `_TEXT` to `DGROUP` \+ fixed GPF in jwasm: assembling MOV instruction with destination of type prototype, but without pointer type definition. Check out the full change log and download the latest version on the [JWasm 2.21 release](https://github.com/Baron-von-Riedesel/JWasm/releases/tag/v2.21) page. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/devel/asm/jwasm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/asm/jwasm/2.21/)
 
@@ -1513,22 +1525,4 @@ The last step was to vacuum the floor and reorganize the Pong stack so that the 
 The old TV is out in the garage and as I have time I'll extract its circuit boards and go over them more thoroughly, since I had a lot of good times with that television and it would be nice to fix. If I do, I'll [write it up here](https://oldvcr.blogspot.com/search/label/tv), since it's an actual _old VCR_. Meanwhile, I have some possible projects in mind for [the Tandyvision](https://oldvcr.blogspot.com/search/label/intellivision) and [Astrocade](https://oldvcr.blogspot.com/search/label/astrocade), and maybe some mods to go in the [VCS](https://oldvcr.blogspot.com/search/label/2600), and you can read about those in future articles too.
 
 In the end, with the new TV all set up, the 1980s can live again in my rear office. Or, as my wife likes to point out, they never actually _died_ there either.
-
-## [Apple II Agent: An AI coding environment for the Apple II](https://www.vintagecomputing.com/index.php/archives/3746/apple-ii-agent-an-ai-coding-environment-for-the-apple-ii)
-
-via Vintage Computing · 2026-11-09
-
-I recently revived an open source Apple II Agent project I began in January: An Apple IIe with a custom client that allows AI to easily write software through a chat taking place on the machine itself, similar to Anthropic’s Claude Code. Through an Ethernet card, the client links to Anthropic’s Claude Opus AI model \[…\]
-
-## [Developers’ fireside chat – 14th November](https://www.riscository.com/2026/developers-fireside-chat-14th-november/)
-
-via RiscOS Story · 2026-11-09, updated 2026-11-29
-
-The next opportunity for people with an interest in RISC OS software development to gather around the fire for a chat about all things related to the subject is this coming Saturday – 14th November. Starting at around 7:30pm via the Zoom video conferencing system, these meetings are way for for anyone who develops software for RISC OS, and anyone with an interest in the topic, to talk to other like-minded people, enabling them to discuss what they’re up to, the problems and issues they’ve come up against, and how…
-
-## [Resurrecting Prodigy’s Dead Graphics Language](https://www.vintagecomputing.com/index.php/archives/3700/resurrecting-prodigys-dead-graphics-language)
-
-via Vintage Computing · 2026-11-09
-
-How a childhood memory, a forgotten online service, and two years of reverse engineering led me to bring NAPLPS back to life. A before-and-after look at an image translated into NAPLPS format. \[ Please welcome Joe Hammond, a graphic designer and amateur software developer who has spent the past couple of years reverse-engineering NAPLPS — \[…\]
 

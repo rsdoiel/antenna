@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Columns</title>
-        <dateCreated>28 Nov 26 06:43 -0800</dateCreated>
+        <dateCreated>01 Dec 26 06:50 -0800</dateCreated>
     </head>
     <body>
         <outline text="404 Media Group" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/,https://www.404media.co/rss/" description="404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox." url="https://www.404media.co/rss/"></outline>
@@ -182,7 +182,7 @@
         <outline text="Jeremy Keith Blog" type="rss" xmlUrl="https://adactio.com/rss/" htmlUrl="https://adactio.com/,https://adactio.com/rss" description="The online home of Jeremy Keith, an author and web developer living and working in Brighton, England." url="https://adactio.com/rss"></outline>
         <outline text="Jim Eli&#39;s experiments in microcontrollers" type="rss" xmlUrl="https://ucexperiment.wordpress.com/feed/" htmlUrl="https://ucexperiment.wordpress.com,https://ucexperiment.wordpress.com/feed/" description="Experimentation with microcontrollers." url="https://ucexperiment.wordpress.com/feed/"></outline>
         <outline text="Jim Nielsen blog" type="rss" xmlUrl="https://blog.jim-nielsen.com/feed.xml" htmlUrl="https://blog.jim-nielsen.com,https://blog.jim-nielsen.com/feed.xml" url="https://blog.jim-nielsen.com/feed.xml"></outline>
-        <outline text="Jirka&#39;s blog" type="rss" xmlUrl="http://jirka.1-2-8.net/blog-rss.xml" htmlUrl="http://jirka.1-2-8.net/"></outline>
+        <outline text="Jirka&#39;s blog" type="rss" xmlUrl="http://jirka.1-2-8.net/blog-rss.xml" htmlUrl="https://jirka.1-2-8.net/"></outline>
         <outline text="Joan Westenberg Blog" type="rss" xmlUrl="https://www.joanwestenberg.com/rss/" htmlUrl="https://www.joanwestenberg.com/,https://www.joanwestenberg.com/rss/" description="Field Notes on Now." url="https://www.joanwestenberg.com/rss/"></outline>
         <outline text="Joel on Software" type="rss" xmlUrl="https://www.joelonsoftware.com/feed/" htmlUrl="https://www.joelonsoftware.com,https://www.joelonsoftware.com/feed/" url="https://www.joelonsoftware.com/feed/"></outline>
         <outline text="Johan Brandhorst blog" type="rss" xmlUrl="https://jbrandhorst.com/post/index.xml" htmlUrl="https://jbrandhorst.com/post/,https://jbrandhorst.com/post/index.xml" description="Recent content in Blog on Go Ahead" url="https://jbrandhorst.com/post/index.xml"></outline>
