@@ -1,18 +1,89 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Tue, 01 Dec 2026 14:00:02 GMT
+pubDate: Wed, 02 Dec 2026 14:18:33 GMT
 aggregateOf: "libraries.md"
-dateModified: Tue, 01 Dec 2026 14:55:24 GMT
-itemCount: 64
+dateModified: Wed, 02 Dec 2026 14:49:18 GMT
+itemCount: 69
 generator: antenna/0.2.1
 ---
 
 # GLAM
 
+## [OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
+
+via Open Citation blog at Hypotheses.org · 2026-12-02
+
+OpenCitations is pleased to announce that Javier Arias has been elected by the OpenCitations Council as a new member of its International Advisory Board. Javier brings extensive expertise in open-source infrastructure, scholarly metadata, and open-access publishing. He is CTO and Lead Software Engineer at Thoth Open Metadata, the open-source metadata management and dissemination platform for open-access books, which originated in the COPIM project. At Thoth, he leads the platform’s technical development, overseeing its APIs and integrations with libraries, aggregators, and discovery services. He also … [Continue reading OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
+
+## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
+
+via Invest In Open · 2026-12-02
+
+Status
+Active
+Partners
+Curtin Open Knowledge Initiative
+Team members
+Sarah Lippincott, Katherine Skinner, Jennifer Kemp, Karl Huang, Cameron Neylon
+
+Overview
+
+At Invest in Open Infrastructure, our work relies on a deep understanding of how infrastructure is funded, and by whom.
+
+This 2026 grant funding dashboard provides a snapshot of the
+
+## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
+
+via Invest In Open · 2026-12-02
+
+Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
+
+## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
+
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-01
+
+Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
+
+The post [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Public Domain Film Contest](https://archive.org/details/future-knowledge-episode-47)
+
+via Future Knowledge Podcast · 2026-12-02
+
+What happens when filmmakers take works from the public domain and transform them into something entirely new? The Internet Archive’s annual Public Domain Film Contest brings together creators who find unexpected inspiration in classic films, music, and art.
+
+In this episode, Internet Archive researcher Sterling Dudley talks with the creative teams behind two winning films from the 2026 contest and one of its judges. They explore what draws artists to the public domain, how archival materials spark new creative possibilities, and what judges look for in a winning submission.
+
+Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
+
+## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
+
+via Association of Research Libraries News · 2026-12-01
+
+Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
+
+The post [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/)
+
+via Library Jounral · 2026-12-01
+
+New from Ithaka S+R. From the Introduction to the Report: Academic libraries build collections in the context of their parent institutions, primarily to support their research, teaching, and learning missions. They also serve a broader societal role by documenting and preserving cultural and scientific heritage to ensure that collections reflect a wide range of perspectives, \[…\]
+
+The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
+
+via Internet Archive Blog · 2026-12-01
+
+Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
+
+The post [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
 ## [On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern](https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/)
 
-via Library of Congress · 2026-12-01, updated 2026-11-30
+via Library of Congress · 2026-12-01
 
 In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.
 
@@ -32,7 +103,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-11-30
+via Scholarly Kitchen · 2026-12-01
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -52,11 +123,61 @@ via Open Library (blog) · 2026-12-01
 
 For twenty years, the Open Library’s mission has remained constant: to be the Internet’s open catalog of every book published. For more than a decade the Open Library has increased the public value of this catalog by linking to readable and borrowable books from the Internet Archive’s lending library. This library consists of millions of \[…\]
 
+## [The web deposit form is planning its retirement](https://www.crossref.org/blog/the-web-deposit-form-is-planning-its-retirement/)
+
+via Crossref Blog · 2026-12-01
+
+After decades of loyal service, the [web deposit form](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/) will retire at the end of 2027. Members who are still using it are encouraged to revisit their workflows over the coming months and to switch to an alternative content registration method, such as our new Metadata Manager tool, which will replace the key functionalities of the web deposit form.
+
+### Consolidating our helper tools
+
+In the past few years, we have been [developing a modern content registration helper tool](https://doi.org/10.64000/30vzx-r5x16) with the aim of creating a single interface where members can create and update various types of DOI metadata records, rather than having to rely on multiple disparate tools to fulfil this key [obligation of Crossref membership](https://www.crossref.org/membership/terms/). The new [Metadata Manager](https://www.crossref.org/documentation/register-maintain-records/metadata-manager/) allows members to register [all the content types supported by the web deposit form, and then some](https://doi.org/10.64000/8pqqa-kg818).
+
+As part of our [system redesign](https://doi.org/10.64000/enn8e-31771) effort, we are looking to deprecate outdated services, so that we can focus our time and resources on the ones that really add value to our members and community.
+
+### Switching to Metadata Manager makes registering richer metadata and maintaining records over time more straightforward
+
+![Comparison of the Web Deposit Form and Metadata Manager.](https://www.crossref.org/images/blog/2026/wdf-vs-mm-v5.png)
+
+Comparison of the Web Deposit Form and Metadata Manager.
+
+It does not take a professional designer’s eye to see that the web deposit form is not a child of this decade. But the effects of its advancing age are more than skin-deep: the technologies that the form is built on are outdated, it’s difficult to update or extend, and it is inextricably linked with parts of our legacy system that need to be replaced as part of our system redesign.
+
+While the trusty web deposit form has generally had good uptime and not too many bugs, its technical limitations and dated user experience have been the cause of some metadata quality issues. By far the biggest shortcoming of the form is that it does not allow members to register [references](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/references/), unlike the new Metadata Manager.
+
+Another major drawback of the web deposit form is the fact that it does not support the editing of existing records: if the metadata associated with an existing DOI has changed, a web deposit form user has to re-enter all the metadata from scratch to overwrite the record, rather than just updating the fields that have changed. The same applies when a submission from the web deposit form fails: as it submits metadata deposits asynchronously, users have to start over from scratch whenever our deposit system returns an error, e.g. due to a [typo in a journal title](https://community.crossref.org/t/ticket-of-the-month-may-2024-journal-title-management-and-best-practices/5936).
+
+By contrast, members using the new Metadata Manager can load in the latest metadata for any of their journal article, book, chapter, proceeding, conference paper, report/working paper, dissertation, or grant records—including those that were originally registered in the web deposit form.
+
+![The Edit Record feature in Crossref's Metadata Manager](https://www.crossref.org/images/documentation/record-form-edit.png)
+
+The Edit Record feature in Crossref’s Metadata Manager.
+
+As of November 2026, the web deposit form is still being used by members to register about 1100 records per day. The new Metadata Manager tool already took it over and supports roughly 1200 submissions per day. When a new member joins Crossref and tells us that they’re going to need a manual content registration helper tool, we routinely point them at the Metadata Manager now. So the transition is already well underway, but there is more to be done.
+
+### What happens next
+
+We are announcing the plan to retire the web deposit form early so that members have enough time to revisit their workflows. If your organisation still uses the web deposit form to register metadata records, we recommend that you start this process sooner rather than later: consider registering your next record in [Metadata Manager](https://manage.crossref.org/records), use the tool to [update an existing record](https://manage.crossref.org/records/edit), or have a look at the [alternative content registration methods](https://www.crossref.org/documentation/register-maintain-records/choose-content-registration-method/) available to you.
+
+You can already [register to join our upcoming webinar](https://crossref.zoom.us/webinar/register/WN_FJYmwip-Tu6zcIi9NR4HJQ) about switching from the web deposit form to Metadata Manager on 27 January 2027, 12:00 PM (UTC) (which will be recorded for those who miss it).
+
+Meanwhile, we will work throughout 2027 to add more functionality to Metadata Manager to ensure it offers a suitable replacement for all the key workflows supported by the web deposit form, such as registering journal content without an ISSN or uploading .csv files for [supplemental metadata deposits](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/#00318).
+
+The web deposit form will no longer be accessible from January 2028. We will be sending reminders about the form’s retirement and updates about alternative registration methods through the coming months.
+
+Have you made the move to Metadata Manager already and would like to share your feedback? Or are you still using the web deposit form and want to tell us what you value about it? Join the discussion in our [community forum](https://community.crossref.org/t/feedback-on-new-helper-tool/1721).
+
+### References
+
+1. Bowman, S. (2021). Next steps for Content Registration. Crossref. [https://doi.org/10.64000/30vzx-r5x16](https://doi.org/10.64000/30vzx-r5x16)
+2. Stoll, L. (2026). Registering rich metadata for books, chapters, reports, dissertations, and updates just got easier. Crossref. [https://doi.org/10.64000/8pqqa-kg818](https://doi.org/10.64000/8pqqa-kg818)
+3. Cousijn, H., Hendricks, G., Ofiesh, L., Tkaczyk, D. (2026). Investing $4.9 million of our surplus in rebuilding the Crossref system. Crossref. [https://doi.org/10.64000/enn8e-31771](https://doi.org/10.64000/enn8e-31771)
+
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-01
 
-Last Updated on November 30, 2026, 4:31 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 1, 2026, 3:23 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -70,7 +191,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-01
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -78,13 +199,13 @@ The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative
 
 ## [Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
 
-via Open Citation blog at Hypotheses.org · 2026-11-30
+via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
 
 “Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
 
 ## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
 
-via Library of Congress · 2026-11-27, updated 2026-11-30
+via Library of Congress · 2026-11-27, updated 2026-12-01
 
 In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
 
@@ -98,7 +219,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-01
+via Front Matter Blog · 2026-11-26, updated 2026-12-02
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -252,7 +373,7 @@ For years, I carefully placed books in the right locations on library shelves �
 
 ## [“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian](https://blogs.loc.gov/thesignal/2026/11/barak-stussman/)
 
-via Library of Congress · 2026-11-24, updated 2026-11-30
+via Library of Congress · 2026-11-24, updated 2026-12-01
 
 Today’s guest post is from Barak Stussman, an IT Specialist at the Library of Congress. Barak has worked at the Library of Congress for the past 28 years, supporting both information technology colleagues and librarians. As Barak nears his retirement, he reflects on his background, his unique path at the Library, and on what belonging means to him.
 
@@ -266,7 +387,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-11-30
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-01
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -274,7 +395,7 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-23, updated 2026-12-01
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
@@ -298,13 +419,13 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
 
 ## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
 
-via Invest In Open · 2026-11-20, updated 2026-12-01
+via Invest In Open · 2026-11-20, updated 2026-12-02
 
 A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-11-30
+via Association of Research Libraries News · 2026-11-20, updated 2026-12-01
 
 Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
@@ -312,7 +433,7 @@ The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusi
 
 ## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
 
-via Scholarly Kitchen · 2026-11-20, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-20, updated 2026-12-01
 
 \[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
 
@@ -499,13 +620,13 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-12-01
+via The Meta Archivist blog · 2026-11-19, updated 2026-12-02
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
 ## [WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
-via Open Citation blog at Hypotheses.org · 2026-11-19, updated 2026-11-30
+via Open Citation blog at Hypotheses.org · 2026-11-19, updated 2026-12-02
 
 Workshop on Open Citations and Open Scholarly Metadata 2027 (WOOC 2027) 27–28 May 2027 \| University of Bologna, Bologna, Italy OpenCitations and the University of Bologna are pleased to announce the 6th Workshop on Open Citations and Open Scholarly Metadata (WOOC 2027), which will take place on 27–28 May 2027 in Bologna, Italy. This year’s workshop will focus on “Interoperability of Scholarly Infrastructures in a Federated Environment”, bringing together researchers, infrastructure providers, scholarly publishers, libraries, and other stakeholders interested in open scholarly metadata and … [Continue reading WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
@@ -519,7 +640,7 @@ The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books�
 
 ## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
 
-via Scholarly Kitchen · 2026-11-19, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-19, updated 2026-12-01
 
 To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
 
@@ -599,7 +720,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-01
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-02
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -613,7 +734,7 @@ The post [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to
 
 ## [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/)
 
-via Scholarly Kitchen · 2026-11-18, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-18, updated 2026-12-01
 
 Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies.
 
@@ -621,7 +742,7 @@ The post [Guest Post — African Knowledge Production in the Global North: The A
 
 ## [The Future of the Library of Congress](https://archive.org/details/future-knowledge-episode-46)
 
-via Future Knowledge Podcast · 2026-11-18
+via Future Knowledge Podcast · 2026-11-18, updated 2026-12-02
 
 The Library of Congress is more than the nation’s library: it is a vital part of the infrastructure supporting research, creativity, and the circulation of knowledge. But recent leadership changes and proposals to restructure the Library and its relationship with the Copyright Office have raised important questions about its independence, mission, and future.
 
@@ -633,7 +754,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-12-01
+via The Meta Archivist blog · 2026-11-17, updated 2026-12-02
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
@@ -655,7 +776,7 @@ The post [AI is Reshaping the Role of Academic Librarians; Elsevier Releases Lib
 
 ## [Just-in-Time Synthesis: A New Approach to an Old Genre](https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/)
 
-via Scholarly Kitchen · 2026-11-17, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-17, updated 2026-12-01
 
 A commissioned review article and a just-in-time generated overview answer the same reader need; what differs is how each is made and whether a reader can tell enough about it to trust it.​​​​
 
@@ -663,7 +784,7 @@ The post [Just-in-Time Synthesis: A New Approach to an Old Genre](https://schola
 
 ## [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-16-19/)
 
-via Association of Research Libraries News · 2026-11-16, updated 2026-11-30
+via Association of Research Libraries News · 2026-11-16, updated 2026-12-01
 
 Last Updated on November 20, 2026, 2:59 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -679,7 +800,7 @@ The post [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digi
 
 ## [Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/)
 
-via Scholarly Kitchen · 2026-11-16, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-16, updated 2026-12-01
 
 New usage metrics are needed to represent AI assistants intermediating researchers and content. What should count, and what can those numbers tell us about the value of research?
 
@@ -687,7 +808,7 @@ The post [Guest Post — Beyond the Download: What Counts as Scholarly Content U
 
 ## [Defter helps manage your Zotero references](https://blog.front-matter.de/posts/defter-helps-manage-your-zotero-references/)
 
-via Front Matter Blog · 2026-11-16, updated 2026-12-01
+via Front Matter Blog · 2026-11-16, updated 2026-12-02
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
 
@@ -695,7 +816,7 @@ Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sy
 
 ## [Appraising Permanence, Sustaining the Promise](https://metaarchivist.substack.com/p/appraising-permanence-sustaining)
 
-via The Meta Archivist blog · 2026-11-15, updated 2026-12-01
+via The Meta Archivist blog · 2026-11-15, updated 2026-12-02
 
 What NARA’s appraisal process reveals about the distance between deciding that federal records should survive and ensuring that they can.
 
@@ -739,7 +860,7 @@ The post [Schools, Health & Libraries Broadband (SHLB) Coalition Files Reply Com
 
 ## [The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright](https://scholarlykitchen.sspnet.org/2026/11/13/the-anatomy-of-harm-an-interview-with-ifrro-ceo-anita-huss-ekerhult-on-ai-and-copyright/)
 
-via Scholarly Kitchen · 2026-11-13, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-13, updated 2026-12-01
 
 Across different creative sectors, existing studies point to measurable and, in some cases, already quantified economic and commercial harm. At the same time, a market for AI licensing is already an established and growing commercial reality and this is continually undermined by unauthorized use.
 
@@ -771,13 +892,13 @@ The post [Transfer Explorer Comes to Ohio](https://sr.ithaka.org/blog/transfer-e
 
 ## [Who Will Keep the Archive?](https://metaarchivist.substack.com/p/who-will-keep-the-archive)
 
-via The Meta Archivist blog · 2026-11-12, updated 2026-12-01
+via The Meta Archivist blog · 2026-11-12, updated 2026-12-02
 
 From Copenhagen to the DPC's workforce research, a question about the human infrastructure of preservation.
 
 ## [Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray](https://scholarlykitchen.sspnet.org/2026/11/12/digital-humanities-research-infrastructures-an-interview-with-barbara-mcgillivray/)
 
-via Scholarly Kitchen · 2026-11-12, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-12, updated 2026-12-01
 
 An interview with Barbara McGillivray about the Journal of Open Humanities Data, which “features peer reviewed publications describing humanities data or techniques with high potential for reuse.”
 
@@ -801,7 +922,7 @@ The post [Supporting Veterans as Adult Learners](https://sr.ithaka.org/blog/supp
 
 ## [Guest Post — The Hidden Work of Integrating Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/11/guest-post-the-hidden-work-of-integrating-scholarly-publishing/)
 
-via Scholarly Kitchen · 2026-11-11, updated 2026-11-30
+via Scholarly Kitchen · 2026-11-11, updated 2026-12-01
 
 As scholarly publishing becomes increasingly interconnected, are we paying enough attention to its operational sustainability?
 
@@ -809,39 +930,7 @@ The post [Guest Post — The Hidden Work of Integrating Scholarly Publishing](ht
 
 ## [Who Decides What the AI Sees?​](https://aarontay.substack.com/p/who-decides-what-the-ai-sees)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-12-01
+via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-12-02
 
 The Third Discovery War: From Federated Search and Central Indexes to MCP and Agentic AI​
-
-## [Keystone Comeback Launches, Helping Adult Learners Return to College Across Southwestern Pennsylvania](https://sr.ithaka.org/blog/keystone-comeback-launches-helping-adult-learners-return-to-college-across-southwestern-pennsylvania/)
-
-via Ithaka S+R · 2026-11-10, updated 2026-11-18
-
-Thousands of adults across Southwestern Pennsylvania leave college before earning a credential. While many learners want to return, they face financial challenges, competing work and family responsibilities, and difficulty navigating institutional processes. Some also carry an outstanding balance at a school they previously attended, creating another barrier. The Keystone Comeback, a newly launched regional collaboration, will provide such students with the support they need to return to college and finish what they started.
-
-The post [Keystone Comeback Launches, Helping Adult Learners Return to College Across Southwestern Pennsylvania](https://sr.ithaka.org/blog/keystone-comeback-launches-helping-adult-learners-return-to-college-across-southwestern-pennsylvania/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [2026 AI100 Report Released: (AI Goes Mainstream: The Scaling Era and the Rise of Generative AI; New From Stanford )](https://www.infodocket.com/2026/11/10/2026-ai100-report-released-ai-goes-mainstream-the-scaling-era-and-the-rise-of-generative-ai-new-from-stanford/)
-
-via Library Jounral · 2026-11-10, updated 2026-11-22
-
-From a Stanford University Human-Centered Artificial Intelligence (HAI) Post/Summary: The One Hundred Year Study on Artificial Intelligence, known as AI100, released its third report, painting a striking picture of a technology transforming nearly every corner of human society faster than anyone anticipated. Launched in 2014 with an endowment from Eric and Mary Horvitz, AI100 is \[…\]
-
-The post [2026 AI100 Report Released: (AI Goes Mainstream: The Scaling Era and the Rise of Generative AI; New From Stanford )](https://www.infodocket.com/2026/11/10/2026-ai100-report-released-ai-goes-mainstream-the-scaling-era-and-the-rise-of-generative-ai-new-from-stanford/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [2027 Public Domain Film Contest: The Internet Archive is Looking For Creative Short Films Made By You!](https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/)
-
-via Internet Archive Blog · 2026-11-10, updated 2026-12-01
-
-We invite filmmakers, artists, and creatives of all skill levels and backgrounds to celebrate Public Domain Day, by creating and uploading a short film not exceeding 4 minutes to the \[…\]
-
-The post [2027 Public Domain Film Contest: The Internet Archive is Looking For Creative Short Films Made By You!](https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Libraries, Publishers, and the Users We Both Serve](https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/)
-
-via Scholarly Kitchen · 2026-11-10, updated 2026-11-30
-
-Libraries and publishers can claim agency in the AI age by once again investigating and deeply understanding how our users work.
-
-The post [Libraries, Publishers, and the Users We Both Serve](https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 

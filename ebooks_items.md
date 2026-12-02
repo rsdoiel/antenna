@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Mon, 30 Nov 2026 03:17:06 GMT
+pubDate: Tue, 01 Dec 2026 22:15:35 GMT
 aggregateOf: "ebooks.md"
-dateModified: Tue, 01 Dec 2026 14:55:29 GMT
-itemCount: 63
+dateModified: Wed, 02 Dec 2026 14:49:24 GMT
+itemCount: 55
 generator: antenna/0.2.1
 ---
 
 # eBooks
+
+## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
+
+via Standard Books · 2026-12-01
+
+The union of two young lovers is threatened by a scheming monk.
 
 ## [An Enquiry Concerning the Principles of Morals](https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals)
 
@@ -24,7 +30,7 @@ To quit smoking, a man writes his memoirs.
 
 ## [The Duke of York’s Steps](https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps)
 
-via Standard Books · 2026-11-18, updated 2026-11-19
+via Standard Books · 2026-11-18, updated 2026-12-01
 
 After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.
 
@@ -333,58 +339,4 @@ Language: English
 via Project Gutenberg (New Books) · 2026-11-11
 
 Language: English
-
-## [Stories from the Faerie Queene by Mary Macleod and Edmund Spenser](https://www.gutenberg.org/ebooks/79406)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [Utopia by Saint Thomas More](https://www.gutenberg.org/ebooks/2130)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [...Divided we fall by Raymond F. Jones](https://www.gutenberg.org/ebooks/79961)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [The girl in scarlet; or, the loves of Silvère and Miette. (La fortune des Rougon.) by Émile Zola](https://www.gutenberg.org/ebooks/79959)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [The Complete Story of the Galveston Horror](https://www.gutenberg.org/ebooks/34304)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [The mysterious Miss Morrisot by Valentine Williams](https://www.gutenberg.org/ebooks/79960)
-
-via Project Gutenberg (New Books) · 2026-11-10
-
-Language: English
-
-## [Sir Nigel](https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel)
-
-via Standard Books · 2026-11-10, updated 2026-11-15
-
-A young English squire seeks honor by doing knightly deeds in the Hundred Years’ War.
-
-## [The Cave Girl](https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl)
-
-via Standard Books · 2026-11-10, updated 2026-11-23
-
-An American castaway finds himself in an island inhabited by stone-age people.
-
-## [With Edged Tools](https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools)
-
-via Standard Books · 2026-11-10, updated 2026-11-30
-
-Two English gentlemen journey to West Africa, staking their lives for a chance at a fortune which will change their futures.
 

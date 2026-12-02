@@ -1,26 +1,42 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Tue, 01 Dec 2026 07:14:31 GMT
+pubDate: Tue, 01 Dec 2026 16:21:23 GMT
 aggregateOf: "craft.md"
-dateModified: Tue, 01 Dec 2026 14:56:03 GMT
+dateModified: Wed, 02 Dec 2026 14:49:58 GMT
 itemCount: 31
 generator: antenna/0.2.1
 ---
 
 # Craft
 
+## [Judging Gravity](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
+
+via Popular Woodworking · 2026-12-01
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/17102406/d726b4f1-50cb-4fc0-af40-61e373671ffe_2856x2142-768x1024.jpg)Establishing a baseline for Ailanthus moisture content. Recently I pulled a board sample from the Ailanthus for some testing. Being a disregarded species one issue is it does not appear...
+
+[Source](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
+
+## [Woodpeckers Joint Bridge Review](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
+
+via Popular Woodworking · 2026-12-01
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/01101245/woodpeckers-copy-819x1024.jpg)Tool: Joint Bridges Shop Now Manufacturer: Woodpeckers MSRP: $49.99+ Sometimes, the handiest tool in the shop isn’t one you use every day. Take these Joint Bridges from Woodpeckers. They’re simple enough—a...
+
+[Source](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
+
 ## [December to Remember 2026](https://www.popularwoodworking.com/article/december-to-remember-2026/)
 
-via Popular Woodworking · 2026-12-01, updated 2026-11-30
+via Popular Woodworking · 2026-12-01
 
-![](https://media.popularwoodworking.com/app/uploads/2025/11/25140045/dtr-1024x819.jpg)
+![](https://media.popularwoodworking.com/app/uploads/2026/12/01102455/december-to-remember-1024x768.png)
 
 [Source](https://www.popularwoodworking.com/article/december-to-remember-2026/)
 
 ## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
 
-via Popular Woodworking · 2026-11-30
+via Popular Woodworking · 2026-11-30, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
 
@@ -38,7 +54,7 @@ Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://ww
 
 ## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-11-30
+via Popular Woodworking · 2026-11-27, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25133747/splinter-report-11-27-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at historically accurate furniture, what I’m...
 
@@ -46,7 +62,7 @@ via Popular Woodworking · 2026-11-27, updated 2026-11-30
 
 ## [Power Play](https://www.popularwoodworking.com/tools/power-play/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-11-30
+via Popular Woodworking · 2026-11-27, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25093032/ajblog-1277-image-copy-1024x768.jpg)Cordless technology keeps getting better, more powerful, and closer to the promise of replacing corded tools The first time I held a cordless tool, other than a drill, was around...
 
@@ -66,7 +82,7 @@ The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by
 
 ## [Giving Thanks at the Sawhorse: An 89th Birthday, a First Shaving, and the Rig That Started It All](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
 
-via Popular Woodworking · 2026-11-25, updated 2026-11-30
+via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23114115/img_20261123_141814_hdr-1024x771.jpeg)Every woodworker remembers the shop that shaped them, though for most of us, that first workspace looked nothing like the studios we dream about today. This Thanksgiving finds me in...
 
@@ -74,7 +90,7 @@ via Popular Woodworking · 2026-11-25, updated 2026-11-30
 
 ## [Nano Truer by Nano Hone Review](https://www.popularwoodworking.com/toolreviews/nano-truer-by-nano-hone-review/)
 
-via Popular Woodworking · 2026-11-25, updated 2026-11-30
+via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25092557/nanotrue-1024x768.jpg)Tool: Nano Truer Shop Now Manufacturer: Nano Hone MSRP: $48 Ask a dozen woodworkers how to sharpen a tool and you’ll get twenty different answers—and it’s probably 50/50 whether any of...
 
@@ -88,7 +104,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Ch
 
 ## [Why Ailanthus?](https://www.popularwoodworking.com/editors-blog/why-ailanthus/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-30
+via Popular Woodworking · 2026-11-24, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17101731/4d47abed-e110-46b9-a4c2-fe27c7a6b247_2856x2142-768x1024.jpg)Challenging our perspective. The forests in the United States have suffered irreparable harm since their colonization a few hundred years ago. We (non-indigenous Americans) have altered entire landscapes and caused...
 
@@ -96,7 +112,7 @@ via Popular Woodworking · 2026-11-24, updated 2026-11-30
 
 ## [Set-Up Gauges Save Time](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-30
+via Popular Woodworking · 2026-11-24, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/24102325/feb01-set-up-gauges-save-time-photo-copy-1024x768.jpg)Setting the bit on a router table by trial and error requires a lot of time-consuming futzing around. Simplify your life by making gauges for the setups you use most...
 
@@ -233,20 +249,4 @@ via Popular Woodworking · 2026-11-11, updated 2026-11-18
 ![](https://media.popularwoodworking.com/app/uploads/2020/07/pinnailerballgouge-6-1024x683.jpg)Tool: Ball Gouge Buy Now Manufacturer: Arbortech MSRP: $129 The Arbortech ball gouge is one of the most fun tools I’ve used in recent memory. It turns an angle grinder – a...
 
 [Source](https://www.popularwoodworking.com/toolreviews/tool-test-arbortech-ball-gouge/)
-
-## [Wooden Router Plane](https://www.popularwoodworking.com/projects/wooden-router-plane/)
-
-via Popular Woodworking · 2026-11-10, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/02/10152512/aw_16933_-012-1024x767.jpg)Make this classic hand tool in an afternoon for less than ten bucks! The modern router didn’t arrive on the scene fully evolved; it descended from a hand-powered tool called...
-
-[Source](https://www.popularwoodworking.com/projects/wooden-router-plane/)
-
-## [Accurate Paring Requires A Flat Back](https://www.popularwoodworking.com/tricks/accurate-paring-requires-a-flat-back/)
-
-via Popular Woodworking · 2026-11-10, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/11/awnov06_125_18_013-1024x667.jpg)Is the back of your chisel really flat? For accurate paring, it has to be as flat as flat can be, for at least 2 to 3“. Even though your...
-
-[Source](https://www.popularwoodworking.com/tricks/accurate-paring-requires-a-flat-back/)
 

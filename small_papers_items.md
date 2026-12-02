@@ -1,18 +1,56 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Tue, 01 Dec 2026 14:00:00 GMT
+pubDate: Wed, 02 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Tue, 01 Dec 2026 14:55:36 GMT
-itemCount: 90
+dateModified: Wed, 02 Dec 2026 14:49:30 GMT
+itemCount: 92
 generator: antenna/0.2.1
 ---
 
 # Small Papers
 
+## [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone)
+
+via Long Beach Post · 2026-12-02
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01131354/05-del-amo-boulevard-and-orange-avenue-intersection-october-2026-256359-z2xwbqba-481097-sJgw91mU-1024x676.jpg)
+
+The last phase of a near decade-long project will repave parts of the street, add protected bike lanes and upgrade crosswalks along the major north-south thoroughfare.
+
+The post [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-02
+
+ARIES (March 21-April 19) Your energy is contagious this week, Aries. Expect bursts of creativity and spontaneous fun to ensue. Perhaps an unexpected adventure will pop up? Take the lead \[…\]
+
+The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Long Beach gets over 2.8 inches of rain and counting as storm floods 710 Freeway, douses SoCal](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
+
+via Long Beach Post · 2026-12-02
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01161830/35773d3f-6b6d-4bea-8a57-6852dd182449-550771-hvy8pue2-210863-NhknYoVv-1024x625.jpg)
+
+The most dire warnings didn't materialize in Long Beach, but there was heavy rain, thunder and flooding.
+
+The post [Long Beach gets over 2.8 inches of rain and counting as storm floods 710 Freeway, douses SoCal](https://lbpost.com/news/rainfall-totals-flooding-710-freeway) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket)
+
+via Long Beach Post · 2026-12-01, updated 2026-12-02
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/07122147/07oct26-speed-639-437045-hujhf5ws-599983-DRiUQNDJ-1024x600.jpg)
+
+We’re publishing updates on Long Beach’s new speed cameras each Tuesday. Follow along at LBPost.com/speedcameras.
+
+The post [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules)
 
-via Long Beach Post · 2026-12-01
+via Long Beach Post · 2026-12-01, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/06210901/06oct26-voice-7176-354199-ykdqzpxb-191227-VfEDbuNf-1024x663.jpg)
 
@@ -22,7 +60,7 @@ The post [Long Beach lays groundwork to kick more people out of rowdy City Counc
 
 ## [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area)
 
-via Long Beach Post · 2026-12-01
+via Long Beach Post · 2026-12-01, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01093403/flooding-feb-1-2024-952209-7d58wcmx-379370-VhbzvHfn-1024x636.jpg)
 
@@ -32,9 +70,9 @@ The post [What you should do if you end up driving in a flooded area](https://lb
 
 ## [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare)
 
-via Long Beach Post · 2026-11-30, updated 2026-12-01
+via Long Beach Post · 2026-11-30, updated 2026-12-02
 
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01110632/01feb24-flood-0-681072-sizw3u1j-826990-HN8Q5MVB-1024x604.jpg)
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/01080248/ea147b7f-8a78-49bc-a7f4-244eb0d5f4ef-308506-evu2hngt-764046-lAJUncqq-1024x610.jpg)
 
 Thunderstorms, hail, waterspouts and rainfall rates of up to two inches per hour are all possible, forecasters say.
 
@@ -42,7 +80,7 @@ The post [Long Beach braces for a fast, fierce storm that could bring a month’
 
 ## [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do)
 
-via Long Beach Post · 2026-11-30, updated 2026-12-01
+via Long Beach Post · 2026-11-30, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/30122255/hydrant-theftjpg-275852-ccpd81wz-271274-nb8aqq4q-scaled-e1796070232849-1024x641.jpg)
 
@@ -52,7 +90,7 @@ The post [People are stealing fire hydrants. Dozens have gone missing from Long 
 
 ## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-29, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JaKhai-Johnson-4th-quarter.png?fit=1024%2C439&ssl=1)
 
@@ -62,7 +100,7 @@ The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in
 
 ## [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://lbpost.com/news/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it)
 
-via Long Beach Post · 2026-11-25, updated 2026-12-01
+via Long Beach Post · 2026-11-25, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25143319/112426-alameda-flooding-ap-cm-01-161304-7rjai2l9-481479-dWywPOJ2-1024x682.webp)
 
@@ -72,7 +110,7 @@ The post [El Niño-fueled king tides batter California’s coast — what is the
 
 ## [Photos: Dramatic king tides in Long Beach — and how neighbors handled them](https://lbpost.com/news/el-nino/photos-king-tides-in-long-beach)
 
-via Long Beach Post · 2026-11-25, updated 2026-12-01
+via Long Beach Post · 2026-11-25, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114515/king-tide-001-176770-rcbvz966-376143-irIiVAh6-1024x612.jpg)
 
@@ -82,7 +120,7 @@ The post [Photos: Dramatic king tides in Long Beach — and how neighbors handle
 
 ## [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-003-1.jpeg?fit=1024%2C666&ssl=1)
 
@@ -92,7 +130,7 @@ The post [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus
 
 ## [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-2E2A0290-scaled-e1795625605300.jpg?fit=1024%2C577&ssl=1)
 
@@ -102,7 +140,7 @@ The post [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanf
 
 ## [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-1-e1795625440740.jpg?fit=1024%2C825&ssl=1)
 
@@ -112,7 +150,7 @@ The post [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción 
 
 ## [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ARIES (21 de mar – 19 de abr) Este es un buen fin de semana para relajarte y desconectarte, Aries. Si te dan ganas de recibir gente, abre tu casa \[…\]
 
@@ -120,7 +158,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/) appe
 
 ## [EVENTOS Locales – Semana de 26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 Lunes – Jueves de noviembre Ayuda con las Tareas en Student Zone Biblioteca de Pacoima 13605 Van Nuys Blvd. Pacoima 3 p.m. – 6 p.m. Student Zone es un recurso \[…\]
 
@@ -128,7 +166,7 @@ The post [EVENTOS Locales – Semana de  26 de noviembre, 2026](https://sanfern
 
 ## [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1-1.jpg?fit=1024%2C683&ssl=1)
 
@@ -138,7 +176,7 @@ The post [Disfruta el Día de Acción de Gracias sin el “coma” de la comida:
 
 ## [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys-1.jpg?fit=1024%2C768&ssl=1)
 
@@ -148,7 +186,7 @@ The post [Dando gracias por los Latin Grammy, los estudiantes, la familia y los 
 
 ## [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_1936-scaled-e1795624987673.png?fit=887%2C1024&ssl=1)
 
@@ -278,7 +316,7 @@ The post [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://s
 
 ## [Long Beach finishes $11 million dredging project to help protect the Peninsula, with plans for another soon](https://lbpost.com/news/peninsula-beach-dredging-finished-whats-next)
 
-via Long Beach Post · 2026-11-25, updated 2026-12-01
+via Long Beach Post · 2026-11-25, updated 2026-12-02
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/23133649/20nov26-peninsula-7715-744713-rfvtoevx-834305-h6nIkOPE-1024x568.jpg)
 
@@ -869,24 +907,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-11
 LA County invites residents to community listening sessions to help guide future investments in housing, health, youth development, and community-based services. What does your community need to thrive? More affordable \[…\]
 
 The post [Your Voice, Your Community, Your Future: Help Shape How LA County Invests in Our Communities](https://sanfernandosun.com/2026/11/11/your-voice-your-community-your-future-help-shape-how-la-county-invests-in-our-communities/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Have you gotten a speed camera warning yet? Long Beach is tight-lipped on how many it’s sent](https://lbpost.com/news/traffic-safety/speed-cameras/how-many-speed-camera-warnings-sent-long-beach)
-
-via Long Beach Post · 2026-11-10, updated 2026-11-13
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/09125405/friday-sept-42026-peninsula-93-01-877371-vxcokswp-923288-UAPk9K30-1024x570.jpg)
-
-Warnings have started to go out, and we'll be tracking what happens. Here's what other cities have seen.
-
-The post [Have you gotten a speed camera warning yet? Long Beach is tight-lipped on how many it’s sent](https://lbpost.com/news/traffic-safety/speed-cameras/how-many-speed-camera-warnings-sent-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [A no-cost preschool is opening in West Long Beach. Anyone can apply](https://lbpost.com/news/education/free-preschool-in-west-long-how-to-apply)
-
-via Long Beach Post · 2026-11-10, updated 2026-11-13
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/09191538/fullsizerender-1aba8951-313c-4eac-9941-e20c81a6fda5-580352-8onwtm8k-475090-NCCdzr7I-768x1024.jpeg)
-
-It’s run by a local nonprofit that brings preschools to where they’re needed most. It also has a food pantry, special education services and access to medical and dental clinics.
-
-The post [A no-cost preschool is opening in West Long Beach. Anyone can apply](https://lbpost.com/news/education/free-preschool-in-west-long-how-to-apply) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

@@ -1,14 +1,78 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Tue, 01 Dec 2026 13:00:00 GMT
+pubDate: Wed, 02 Dec 2026 13:01:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Tue, 01 Dec 2026 14:30:25 GMT
-itemCount: 290
+dateModified: Wed, 02 Dec 2026 14:31:23 GMT
+itemCount: 285
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [California must redefine college, career readiness in age of AI, report says](https://laist.com/news/education/california-must-redefine-college-career-readiness-in-age-of-ai-report-says)
+
+via The LAist · 2026-12-02
+
+California should ensure its college and career readiness requirements better prepare students for a workforce reshaped by artificial intelligence, according to a report.
+
+## [House sends sweeping permitting bill that's split environmentalists to Trump's desk](https://laist.com/news/climate-environment/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk)
+
+via The LAist · 2026-12-02
+
+The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects.
+
+## [Newsom plans executive order to fast-track AI safety laws — before they pass](https://laist.com/news/politics/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass)
+
+via The LAist · 2026-12-02
+
+Gov. Gavin Newsom said he plans to highlight new AI safety bills in an executive order next week.
+
+## [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/)
+
+via San Fernando Sun · 2026-12-02
+
+ARIES (March 21-April 19) Your energy is contagious this week, Aries. Expect bursts of creativity and spontaneous fun to ensue. Perhaps an unexpected adventure will pop up? Take the lead \[…\]
+
+The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [During winter storm, LA lists just 54 emergency shelter beds for thousands of unhoused people](https://laist.com/news/housing-homelessness/during-winter-storm-la-lists-just-54-emergency-shelter-beds-for-thousands-of-unhoused-people)
+
+via The LAist · 2026-12-02
+
+The City Council will vote Wednesday on allocating $1.5 million set aside for winter shelters for motel vouchers instead.
+
+## [Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96](https://laist.com/news/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96)
+
+via The LAist · 2026-12-01
+
+Warren Buffett died on Tuesday. He was 96.
+
+## [Orange County's John Wayne Airport renamed in fight over actor's troubled legacy](https://laist.com/news/politics/john-wayne-airport-name-change-orange-county-board-of-supervisors)
+
+via The LAist · 2026-12-01, updated 2026-12-02
+
+Orange County’s main airport will now be the Orange County Airport.
+
+## [UCLA locks up coach Bob Chesney with a long-term extension after team's stunning turnaround](https://laist.com/news/ucla-locks-up-coach-bob-chesney-with-a-long-term-extension-after-a-stunning-turnaround)
+
+via The LAist · 2026-12-01
+
+Bob Chesney is staying put after guiding UCLA to a rapid first-year turnaround.
+
+## [The 69 Tacos You Need to Try in Los Angeles](https://lataco.com/69-best-tacos-in-la)
+
+via L. A. Taco · 2026-12-01, updated 2026-12-02
+
+The city's taco scene exploded this year, bringing us asada tacos cooked in coals, buttery brain tacos, and an outstanding fish taco from one of the most legendary restaurants in L.A. Welcome to this year's 69.
+
+The post [The 69 Tacos You Need to Try in Los Angeles](https://lataco.com/69-best-tacos-in-la) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93](https://laist.com/news/arts-and-entertainment/michael-caine-oscar-winning-actor-dies-at-93)
+
+via The LAist · 2026-12-01
+
+Sir Michael Caine, who rose from the squalor of Cockney London to become a prolific actor, has died at 93.
 
 ## [Many recent earthquakes are more coincidence than cause for concern, scientists say](https://laist.com/news/climate-environment/many-recent-earthquakes-are-more-coincidence-than-cause-for-concern-scientists-say)
 
@@ -16,11 +80,11 @@ via The LAist · 2026-12-01
 
 Fifteen significant earthquakes have rumbled recently with two relatively large ones just 10.5 hours apart Sunday into Monday. While it may seem uncommon, it’s not unexpected.
 
-## [These photos show how SoCal is preparing for the massive storm](https://laist.com/news/climate-environment/photos-show-how-socal-is-preparing-for-massive-storm)
+## [These photos show how SoCal is weathering Tuesday's massive storm](https://laist.com/news/climate-environment/photos-show-how-socal-is-preparing-for-massive-storm)
 
-via The LAist · 2026-12-01
+via The LAist · 2026-12-01, updated 2026-12-02
 
-Take a look at how people are getting ready for heavy rains.
+Heavy rains have arrived. See how people prepared and how the region is faring now.
 
 ## [How do parents decide if it’s safe to send children to school during big storms?](https://laist.com/news/education/los-angeles-county-school-closures-el-nino-december-2026-storm)
 
@@ -105,17 +169,17 @@ President Donald Trump has signed into law a bill that aims to help Social Secur
 
 ## [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking)
 
-via L. A. Taco · 2026-11-30, updated 2026-12-01
+via L. A. Taco · 2026-11-30, updated 2026-12-02
 
 As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting.
 
 The post [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking) appeared first on [L.A. TACO](https://lataco.com).
 
-## [Heavy rains hit Southern California, with 'torrential' downpours forecast. What you need to know](https://laist.com/news/climate-environment/storm-el-nino-flood-watch)
+## [After a day of flooding and debris flows in SoCal, the rain keeps coming. Here's where things stand](https://laist.com/news/climate-environment/storm-el-nino-flood-watch)
 
-via The LAist · 2026-11-30, updated 2026-12-01
+via The LAist · 2026-11-30, updated 2026-12-02
 
-The National Weather Service warns: "The amount of water with this storm cannot be overemphasized. There is going to be a lot of water."
+More than 10 inches of rain fell on Thousand Oaks. The rest of Southern California got a drenching, too, with roads flooded and several people rescued from rushing water.
 
 ## [Should DWP managers making over $400,000 a year be entitled to overtime? They think so](https://laist.com/news/climate-environment/ladwp-managers-overtime-palisades-fire-conflict-interest)
 
@@ -125,7 +189,7 @@ An ongoing dispute about millions in overtime pay led the L.A. City Attorney’s
 
 ## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
 
-via L. A. Taco · 2026-11-29, updated 2026-12-01
+via L. A. Taco · 2026-11-29, updated 2026-12-02
 
 Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
 
@@ -157,7 +221,7 @@ Trump's sweeping immigration changes — an asylum ban, mass firings and new leg
 
 ## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
 
-via San Fernando Sun · 2026-11-29
+via San Fernando Sun · 2026-11-29, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JaKhai-Johnson-4th-quarter.png?fit=1024%2C439&ssl=1)
 
@@ -191,7 +255,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-01
+via Vandenberg Base News · 2026-11-28, updated 2026-12-02
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -205,7 +269,7 @@ Most of the tenants at the Westlake apartment are elderly and worry about the lo
 
 ## [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026)
 
-via L. A. Taco · 2026-11-27, updated 2026-12-01
+via L. A. Taco · 2026-11-27, updated 2026-12-02
 
 Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and gifts benefiting the causes we care about.
 
@@ -231,7 +295,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-01
+via Vandenberg Base News · 2026-11-27, updated 2026-12-02
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -245,7 +309,7 @@ Tides are dropping after a record high, but a strong storm is all but certain to
 
 ## [A Federal Agent Shot This Independent Journalist. Now He’s Been Released After A Year in ICE Detention](https://lataco.com/richard-la-release)
 
-via L. A. Taco · 2026-11-26, updated 2026-12-01
+via L. A. Taco · 2026-11-26, updated 2026-12-02
 
 Carlitos Ricardo Parias Ramales, aka Richard LA, was shot and arrested by federal agents in October 2025. He had been detained inside the Adelanto ICE Processing Center since November 2025.
 
@@ -277,7 +341,7 @@ In just 30 days, Long Beach’s new speed cameras sent roughly 130,000 warnings 
 
 ## [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish)
 
-via L. A. Taco · 2026-11-25, updated 2026-12-01
+via L. A. Taco · 2026-11-25, updated 2026-12-02
 
 A Copenhagen-style cardamom bun, almond flour lemon loaf, and currant-laced London bun are just a few of the handmade goods from this DIY bakery.
 
@@ -337,7 +401,7 @@ Critics Claudia Puig and Manuel Betancourt review The Further Mis-Adventures of 
 
 ## [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-003-1.jpeg?fit=1024%2C666&ssl=1)
 
@@ -347,7 +411,7 @@ The post [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus
 
 ## [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-2E2A0290-scaled-e1795625605300.jpg?fit=1024%2C577&ssl=1)
 
@@ -357,7 +421,7 @@ The post [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanf
 
 ## [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-1-e1795625440740.jpg?fit=1024%2C825&ssl=1)
 
@@ -367,7 +431,7 @@ The post [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción 
 
 ## [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ARIES (21 de mar – 19 de abr) Este es un buen fin de semana para relajarte y desconectarte, Aries. Si te dan ganas de recibir gente, abre tu casa \[…\]
 
@@ -375,7 +439,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/) appe
 
 ## [EVENTOS Locales – Semana de 26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 Lunes – Jueves de noviembre Ayuda con las Tareas en Student Zone Biblioteca de Pacoima 13605 Van Nuys Blvd. Pacoima 3 p.m. – 6 p.m. Student Zone es un recurso \[…\]
 
@@ -383,7 +447,7 @@ The post [EVENTOS Locales – Semana de  26 de noviembre, 2026](https://sanfern
 
 ## [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1-1.jpg?fit=1024%2C683&ssl=1)
 
@@ -393,7 +457,7 @@ The post [Disfruta el Día de Acción de Gracias sin el “coma” de la comida:
 
 ## [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys-1.jpg?fit=1024%2C768&ssl=1)
 
@@ -403,7 +467,7 @@ The post [Dando gracias por los Latin Grammy, los estudiantes, la familia y los 
 
 ## [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/)
 
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
+via San Fernando Sun · 2026-11-25, updated 2026-12-02
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_1936-scaled-e1795624987673.png?fit=887%2C1024&ssl=1)
 
@@ -583,7 +647,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-01
+via Vandenberg Base News · 2026-11-24, updated 2026-12-02
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -597,7 +661,7 @@ L.A. City Councilmember Katy Yaroslavsky called the corporate sponsorship deal �
 
 ## [Letter From the Editor: The State of Tacos In L.A. In 2026 and Why We Will Stop Ranking Our Guides](https://lataco.com/stop-ranking-guides-2026)
 
-via L. A. Taco · 2026-11-24, updated 2026-12-01
+via L. A. Taco · 2026-11-24, updated 2026-12-02
 
 A year in review is a hell of a lot more exciting if measured in tacos.
 
@@ -611,7 +675,7 @@ Roughly half the businesses in the shopping center at the corner or Florence Ave
 
 ## [The Legend of L.A.’s Labor-Inducing Salad, Explained](https://lataco.com/pregnancy-salad-studio-city)
 
-via L. A. Taco · 2026-11-24, updated 2026-12-01
+via L. A. Taco · 2026-11-24, updated 2026-12-02
 
 “We have about 5 to 10 pregnant women come in here a day," one server tells us.
 
@@ -709,7 +773,7 @@ Because the last thing you want to do for a holiday is sit in your car for way t
 
 ## [Kratom Culture: The Messy Battle to Regulate a Smoke Shop Opioid](https://lataco.com/kratom-7-oh-drug-los-angeles)
 
-via L. A. Taco · 2026-11-23, updated 2026-12-01
+via L. A. Taco · 2026-11-23, updated 2026-12-02
 
 An L.A. TACO investigation shows that the two main combatants in the fight over the drug include influencers fighting chronic pain and right-wing politicians supporting "pure" kratom. Despite neither camp deploying much scientific research.
 
@@ -769,7 +833,7 @@ Grocery costs have been on the rise, but food-price analysts say it's unclear if
 
 ## [Investigations Newsletter: Should Railroad Companies Do More To Secure Their Trains?](https://lataco.com/22-million-train-robbery)
 
-via L. A. Taco · 2026-11-23, updated 2026-12-01
+via L. A. Taco · 2026-11-23, updated 2026-12-02
 
 A Union Pacific official declined to specify how many police officers the multi-billion dollar company has assigned to the Los Angeles area.
 
@@ -1231,7 +1295,7 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/11/17/horoscope-290/) appea
 
 ## [Judge makes it official: LAHSA loses control of LA’s federal homeless money to the county](https://laist.com/news/housing-homelessness/lahsa-hud-settlement-federal-homeless-funding-la-county)
 
-via The LAist · 2026-11-18
+via The LAist · 2026-11-18, updated 2026-11-23
 
 A federal judge has signed off on a step-by-step handoff. Here’s a breakdown of when the switch happens, what it means for shelters and outreach, and who will watch the money.
 
@@ -1299,7 +1363,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-01
+via Vandenberg Base News · 2026-11-17, updated 2026-12-02
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1365,7 +1429,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-12-01
+via Vandenberg Base News · 2026-11-16, updated 2026-12-02
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1469,7 +1533,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-12-01
+via Vandenberg Base News · 2026-11-14, updated 2026-12-02
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1761,6 +1825,12 @@ via The LAist · 2026-11-12, updated 2026-11-21
 
 Cool gift ideas based on our Explore LA stories.
 
+## [AirTalk host Larry Mantle's book recommendations](https://laist.com/news/los-angeles-activities/gift-guide-2026-airtalk-host-larry-mantle-book-recommendations)
+
+via The LAist · 2026-11-12, updated 2026-11-21
+
+Mantle is back again with his annual book recommendations, many with deep Southern California ties.
+
 ## [Higher-Income Parents More Likely to Use AI, Encourage Teens to Do the Same](https://www.rand.org/news/press/2026/11/higher-income-parents-more-likely-to-use-ai-encourage.html)
 
 via RAND press releases · 2026-11-12
@@ -1869,7 +1939,7 @@ The century-old diner brings back its pancakes and coleslaw, plus new dishes lik
 
 ## [Solvang holds 2026 Veterans Day observance with support of Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646630/solvang-holds-2026-veterans-day-observance-with-support-of-vandenberg-space-for/)
 
-via Vandenberg Base News · 2026-11-11, updated 2026-12-01
+via Vandenberg Base News · 2026-11-11, updated 2026-12-02
 
 U.S. Space Force Chief Master Sgt. Shannan Sanchez, Space Launch Delta 30 command senior enlisted leader, delivered the keynote address during a Veterans Day ceremony at the Solvang Veterans Memorial Hall in Solvang, California, Nov. 11, 2026.
 
@@ -1936,110 +2006,4 @@ The post [Your Voice, Your Community, Your Future: Help Shape How LA County Inve
 via The LAist · 2026-11-11, updated 2026-11-12
 
 Veterans Day celebrations, $1 churros, a Meow Wolf DJ night, The Who’s Tommy at the Pantages, the Grove tree lighting and more of the best things to do this week.
-
-## [OC’s Bolsa Chica Conservancy’s braces for more flooding after damage from El Niño high tides](https://laist.com/news/climate-environment/ocs-bolsa-chica-conservancys-braces-for-more-flooding-after-damage-from-el-nino-high-tides)
-
-via The LAist · 2026-11-10, updated 2026-11-11
-
-Orange County’s Bolsa Chica Conservancy is one of several organizations affected by recent flooding. They’re bracing for even higher king tide forecasts.
-
-## [Dan Shimell unseats incumbent Valerie Amezcua as Santa Ana’s next mayor](https://laist.com/news/politics/dan-shimell-unseats-valerie-amezcua-santa-ana-mayor)
-
-via The LAist · 2026-11-10
-
-His win has become one of the most surprising upsets in Orange County’s general election and marks a shift in city politics.
-
-## [In LA’s Little Bangladesh, Raman’s visits won votes. Now residents have a to-do list for her](https://laist.com/news/politics/south-asians-voted-mayor-nithya-raman-little-bangladesh)
-
-via The LAist · 2026-11-10
-
-Those in Little Bangladesh say they are often ignored, but Raman spent time listening to their concerns this fall.
-
-## [Not Just Child’s Play: Space Force Technicians Assist Children’s Museum with Restoration Project](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4646428/not-just-childs-play-space-force-technicians-assist-childrens-museum-with-resto/)
-
-via Vandenberg Base News · 2026-11-10, updated 2026-12-01
-
-After painstaking restoration, a museum’s interactive recycling display recently whirred back to life thanks to the technicians of the 30th Operations Support Squadron’s Training Device Design and Engineering Center at Vandenberg Space Force Base.
-
-![People stand together for a group photo](https://media.defense.gov/2026/Nov/10/2004025983/300/300/0/261103-X-DW038-1183.JPG)
-
-## [In tight South LA race, one city council candidate accuses the other of alleged voter fraud](https://laist.com/news/politics/south-la-race-city-council-candidate-accuses-other-of-alleged-voter-fraud)
-
-via The LAist · 2026-11-10
-
-City council candidate Estuardo Mazariegos is accusing his opponent Jose Ugarte’s campaign of potentially tampering with ballots
-
-## [Off-duty sheriff’s deputy killed in motorcycle crash. It’s Long Beach’s 41st fatal wreck this year](https://laist.com/news/transportation/off-duty-sheriffs-deputy-killed-in-motorcycle-crash-its-long-beachs-41st-fatal-wreck-this-year)
-
-via The LAist · 2026-11-10
-
-He worked at the Norwalk Station as a motorcycle deputy, according to the Sheriff's Department.
-
-## [Gas prices dip below $4 but inflation remains stubbornly high](https://laist.com/news/gas-prices-dip-below-4-but-inflation-remains-stubbornly-high)
-
-via The LAist · 2026-11-10
-
-Gasoline prices fell below $4 a gallon Tuesday for the first time in three months — but the overall cost of living remains stubbornly high.
-
-## [The Untold Origin Story of L.A.’s Most Iconic Shrimp Taco](https://lataco.com/mariscos-jalisco-untold-story)
-
-via L. A. Taco · 2026-11-10, updated 2026-11-15
-
-“I sold DVDs on the street,” Raul Ortega tells L.A. TACO. “I was a custodian, I was a mechanic; all while going to school to learn English. I did everything that was needed to feed my family.”
-
-The post [The Untold Origin Story of L.A.’s Most Iconic Shrimp Taco](https://lataco.com/mariscos-jalisco-untold-story) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Chumash Charity Golf Classic raises $240K for two nonprofits and school program](https://www.newspress.com/2026/11/10/chumash-charity-golf-classic-raises-240k-for-two-nonprofits-and-school-program/)
-
-via Chumash News · 2026-11-10, updated 2026-11-30
-
-SANTA YNEZ, CA – November 10, 2026 – The Santa Ynez Band of Chumash Indians
-has announced that its annual Chumash Charity Golf Classic raised $240,000
-this year, with proceeds benefiting Hidden Wings, Olive Crest’s Hope Refuge
-Campus and the Chumash Foundation’s Technology in Schools Program – each
-received $80,000.
-
-## [Breaking down the vote for LA mayor: Raman’s path to victory](https://laist.com/news/politics/breaking-down-the-vote-for-la-mayor-ramans-path-to-victory)
-
-via The LAist · 2026-11-10
-
-An analysis of precinct-level data so far shows a very different electoral map than the one that won the office for Karen Bass in 2022.
-
-## [How Do Veterans Fare in the Civilian Workforce?](https://www.rand.org/pubs/podcasts/policy-minded/2026/how-do-veterans-fare-in-the-civilian-workforce.html)
-
-via RAND Policy Minded podcast · 2026-11-10
-
-Roughly 200,000 service members leave the U.S. military each year. For many, the next step is finding a civilian job. But what happens after that? On this Veterans Day episode, RAND economist Lisa Abraham discusses how the earnings of veterans and non-veterans compare over time.
-
-## [The company behind Garden Grove hazmat scare opens a center to help victims file claims](https://laist.com/news/climate-environment/the-company-behind-garden-grove-hazmat-scare-opens-a-center-to-help-victims-file-claims)
-
-via The LAist · 2026-11-10
-
-GKN Aerospace opened its program for people impacted by the chemical emergency in Garden Grove last May.
-
-## [LAHSA shuts down its computers over ‘potential security issue’](https://laist.com/news/housing-homelessness/lahsa-shuts-down-computers-potential-security-issue)
-
-via The LAist · 2026-11-10
-
-The Los Angeles Homeless Services Authority says it has brought in outside cybersecurity specialists and doesn't yet know whether personal information was accessed.
-
-## [LA County Supervisor Horvath announces run for new elected CEO position](https://laist.com/news/politics/la-county-supervisor-horvath-announces-run-for-new-elected-ceo-position)
-
-via The LAist · 2026-11-10
-
-The new executive post will take the place of the county’s appointed CEO and implement key priorities of the L.A. County Board of Supervisors.
-
-## [Community Development Block Grant Funding Available](https://santaclarita.gov/blog/2026/11/09/community-development-block-grant-funding-available/)
-
-via City of Santa Clarita · 2026-11-10, updated 2026-11-19
-
-Santa Clarita Non-Profits Invited to Apply for 2027-28 Funding Cycle The City of Santa Clarita is pleased to announce the release of the 2027-2028 Notice of Funding Availability (NOFA) and has scheduled informational meetings for organizations interested in applying for 2027-28 Community Development Block Grant (CDBG) funding. The City invites non-profit organizations that serve low- \[…\]
-
-The post [Community Development Block Grant Funding Available](https://santaclarita.gov/blog/2026/11/09/community-development-block-grant-funding-available/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [How will LAUSD respond to Google’s AI mandate? You can weigh in](https://laist.com/news/education/lausd-google-artificial-intelligence-search-gemini)
-
-via The LAist · 2026-11-10
-
-LAUSD said it’s reviewing Google’s announcement that it would not allow schools to use its search engine unless they opt in to using artificial intelligence.
 

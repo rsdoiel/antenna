@@ -1,14 +1,250 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Tue, 01 Dec 2026 14:44:00 GMT
+pubDate: Wed, 02 Dec 2026 14:33:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Tue, 01 Dec 2026 14:52:04 GMT
-itemCount: 433
+dateModified: Wed, 02 Dec 2026 14:46:44 GMT
+itemCount: 453
 generator: antenna/0.2.1
 ---
 
 # STEM
+
+## [NHS shops around for its next data platform while keeping Palantir on board](https://www.theregister.com/public-sector/2026/12/02/nhs-shops-around-for-its-next-data-platform-while-keeping-palantir-on-board/5313981)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Supplier talks precede competition expected in late 2027, with incumbent eligible to bid
+
+## [Microsoft will now sell you Copilot without the 365 baggage](https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Standalone business plan starts at $18 per user per month, billed annually, with Google Workspace plugins included
+
+## [Rival hackers put BreachForums on the wrong side of a data dump](https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+More than 711,000 email addresses exposed, including registered users' details plus information shared in posts and private messages
+
+## [Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options](https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Civil service members face further delays addressing unlawful age discrimination, with corrections due by summer 2030
+
+## [Windows updates trigger false firewall alarms and garble Autodesk downloads](https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Protection intact despite startup errors, while enterprise customers must contact Microsoft for a file corruption workaround
+
+## [Microsoft veteran reminds devs that version control won't number their releases](https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Comic Chat shipped different code bearing identical labels – Raymond Chen blames a missed publishing step
+
+## [Oxford University Press crowns 'slopaganda' its 2026 Word of the Year](https://www.theregister.com/ai-and-ml/2026/12/02/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/5313688)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+AI-generated propaganda joins brain rot and rage bait in the linguistic hall of shame
+
+## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
+
+via NPR Short Wave · 2026-12-02
+
+It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
+
+_Interested in more_ _discoveries in science and medicine?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [The Best Heretical Ideas in Networking (so far)](https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Gigabit networks seemed impractical, and buffer sizing debates raged for ages
+
+## [APOD: 2026 December 2 – The Curious Case of Abell 35](https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/)
+
+via NASA breaking news · 2026-12-02
+
+APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious \[…\]
+
+## [Shades of Autumn and Winter in Japan](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/)
+
+via NASA breaking news · 2026-12-02
+
+Early-season snowfall topped mountains whose slopes were still tinged with fall color.
+
+## [Airbus flies autonomous helicopter it thinks could become a mothership for drones](https://www.theregister.com/offbeat/2026/12/02/airbus-flies-autonomous-helicopter-it-thinks-could-become-a-mothership-for-drones/5313901)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Getting rid of a cockpit on the workhorse H145 means more room for cargo and fewer fears when carrying it into nasty places
+
+## [Huawei Cloud starts renting its flagship GPU clusters to the world](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+A few Ascend 950s get out, Nvidia hardware can’t (officially) get in
+
+## [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
+
+via NVidia blog · 2026-12-02
+
+The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually \[…\]
+
+## [Amazon is back in the LLM race with open-weights Ergo](https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855)
+
+via The Register (UK I.T. News) · 2026-12-02
+
+Cogito ergo zero sum game
+
+## [The Trainium4 choo-choo is still rolling down the track, with bigger promises than before](https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+AWS boss promises faster Trainium4, HBM-less accelerators to challenge Groq, Cerebras
+
+## [OpenAI's latest models compromised a network simulation without human help or a built-in flaw](https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Security safeguards were disabled for the test, but the models are evolving fast
+
+## [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/)
+
+via NVidia blog · 2026-12-01, updated 2026-12-02
+
+“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and \[…\]
+
+## [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)
+
+via NVidia blog · 2026-12-01, updated 2026-12-02
+
+Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” \[…\]
+
+## [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+
+via NVidia blog · 2026-12-01, updated 2026-12-02
+
+NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in \[…\]
+
+## [Nvidia signs on to Elon Musk’s space datacenter pipe dream](https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Getting GPUs into orbit may be the easy part
+
+## [Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested](https://www.smithsonianmag.com/smart-news/fourteen-french-runners-allegedly-filmed-a-promotional-video-on-a-hill-bearing-an-ancient-geoglyph-in-chile-five-days-later-they-were-arrested-180989967/)
+
+via Smithsonian Magazine · 2026-12-01
+
+Ahead of a 310-mile desert relay race, the athletes allegedly walked and waved a flag on Cerro Unita, the protected hillside in the Atacama Desert where Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located
+
+## [CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project](https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Why rely on dedicated GPU clusters when volunteers have a whole bunch of home computers?
+
+## [NASA Launches Foundation Model to Support Medical Research](https://science.nasa.gov/science-research/biological-foundation-model-open-source/)
+
+via NASA breaking news · 2026-12-01, updated 2026-12-02
+
+Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.
+
+## [England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples](https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/)
+
+via Smithsonian Magazine · 2026-12-01
+
+The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated
+
+## [CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems](https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Uncle Sam's alert follows similar disclosures from the UK and Canada
+
+## [In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next](https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/)
+
+via Smithsonian Magazine · 2026-12-01
+
+Colin Nicholson recorded his travels between 1880 and 1885 in a leatherbound journal. A London bookseller is offering the newly transcribed manuscript for £1,750
+
+## [Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'](https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/)
+
+via Smithsonian Magazine · 2026-12-01
+
+At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous
+
+## [Faced with AI agent quack-up, AWS embraces Duck](https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Cloud biz picks DuckDB as its universal analytics SQL engine
+
+## [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
+
+via NVidia blog · 2026-12-01, updated 2026-12-02
+
+Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and \[…\]
+
+## [A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?](https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953/)
+
+via Smithsonian Magazine · 2026-12-01
+
+A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but others worry about unknown effects
+
+## [Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers](https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems
+
+## [What’s Up: December 2026 Skywatching Tips from NASA](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/)
+
+via NASA breaking news · 2026-12-01, updated 2026-12-02
+
+A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes \[…\]
+
+## [AWS presents a new way to rein in rogue agents](https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules
+
+## [Hubble Spots Sea of Stars](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/)
+
+via NASA breaking news · 2026-12-01, updated 2026-12-02
+
+An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations \[…\]
+
+## [HPE gives private AI agents tighter reins and a spending limit](https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution
+
+## [BT payments site still offline after days-long down time](https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669)
+
+via The Register (UK I.T. News) · 2026-12-01
+
+Business customers unable to pay online while telecom giant's payment portal is unavailable for unspecified reasons
+
+## [Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife](https://www.smithsonianmag.com/smart-news/eavesdropping-seabirds-are-helping-scientists-spot-hidden-ships-which-could-further-reveal-how-vessels-are-affecting-wildlife-180989954/)
+
+via Smithsonian Magazine · 2026-12-01
+
+Scientists outfitted avians with lightweight GPS devices and audio recorders. When they approach the water to feed, the tech can pick up the hum of boats, some of which have their tracking systems turned off
 
 ## [Iran-linked crew takes aim at US waterworks, Britain's energy sector](https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622)
 
@@ -60,55 +296,55 @@ What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lo
 
 ## [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets \[…\]
 
 ## [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](https://blogs.nvidia.com/blog/geonemo-open-toolkit/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and \[…\]
 
 ## [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed \[…\]
 
 ## [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone \[…\]
 
 ## [From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor \[…\]
 
 ## [America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers](https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, \[…\]
 
 ## [NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks](https://blogs.nvidia.com/blog/open-model-risk-management-framework/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared \[…\]
 
 ## [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers.  Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has \[…\]
 
 ## [NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/)
 
-via NVidia blog · 2026-12-01
+via NVidia blog · 2026-12-01, updated 2026-12-02
 
 As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, \[…\]
 
@@ -120,7 +356,7 @@ Free firmware update adds aircraft tracking, while airport listings and larger r
 
 ## [Are mushroom supplements legit?](https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science)
 
-via NPR Short Wave · 2026-12-01
+via NPR Short Wave · 2026-12-01, updated 2026-12-02
 
 Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
 
@@ -146,13 +382,13 @@ Cloud giant admits you need help to get apps running so turns up the volume for 
 
 ## [APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact](https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/)
 
-via NASA breaking news · 2026-12-01
+via NASA breaking news · 2026-12-01, updated 2026-12-02
 
 APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos \[…\]
 
 ## [Nor’easter Churns Atlantic Waters](https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/)
 
-via NASA breaking news · 2026-12-01
+via NASA breaking news · 2026-12-01, updated 2026-12-02
 
 Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.
 
@@ -266,7 +502,7 @@ The schooner served the colonial government of New South Wales during the Crimea
 
 ## [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/)
 
-via NASA breaking news · 2026-11-30, updated 2026-12-01
+via NASA breaking news · 2026-11-30, updated 2026-12-02
 
 A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able \[…\]
 
@@ -284,7 +520,7 @@ Generative apps' share grew fivefold on one network over 18 months, with uploads
 
 ## [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 
-via Quanta Magazine · 2026-11-30
+via Quanta Magazine · 2026-11-30, updated 2026-12-01
 
 The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
 
@@ -352,7 +588,7 @@ Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some u
 
 ## [Use your dreams to get unstuck \| Your Turn](https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious)
 
-via NPR Short Wave · 2026-11-30, updated 2026-12-01
+via NPR Short Wave · 2026-11-30, updated 2026-12-02
 
 Recently, we’ve been listening to NPR’s newest podcast, [Your Turn](https://www.npr.org/podcasts/g-s1-143389/your-turn-with-allison-aubrey). Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.
 
@@ -380,13 +616,13 @@ Cisco also losing enthusiasm for internet legend Jon Postel’s unencrypted remo
 
 ## [APOD: 2026 November 30 – Supermoon Before Star Cluster](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/)
 
-via NASA breaking news · 2026-11-30, updated 2026-12-01
+via NASA breaking news · 2026-11-30, updated 2026-12-02
 
 APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star \[…\]
 
 ## [Alpenglow Bathes Himalayas in Gold](https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/)
 
-via NASA breaking news · 2026-11-30, updated 2026-12-01
+via NASA breaking news · 2026-11-30, updated 2026-12-02
 
 Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.
 
@@ -524,7 +760,7 @@ Huntington Ingalls Industries lands deal despite MoD pledge to buy British where
 
 ## [Feeling more anxious? Researchers may know what’s driving it](https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz)
 
-via NPR Short Wave · 2026-11-27, updated 2026-12-01
+via NPR Short Wave · 2026-11-27, updated 2026-12-02
 
 Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
 
@@ -618,7 +854,7 @@ Peninsula Energy says plant and wellfield control systems were affected, with no
 
 ## [Come for the Games, Stay for the Community With GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/)
 
-via NVidia blog · 2026-11-26, updated 2026-12-01
+via NVidia blog · 2026-11-26, updated 2026-12-02
 
 Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own \[…\]
 
@@ -806,7 +1042,7 @@ AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides 
 
 ## [Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter](https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/)
 
-via Quanta Magazine · 2026-11-25, updated 2026-11-30
+via Quanta Magazine · 2026-11-25, updated 2026-12-01
 
 Scientists are inventing new ways to search for the missing mass of the universe.
 
@@ -868,7 +1104,7 @@ Controversial move could save the BBC by bringing in more than a billion in extr
 
 ## [Want a better winter workout? Train your muscle clocks](https://www.npr.org/2026/11/25/nx-s1-6034942/winter-exercise-circadian-rhythm-arc)
 
-via NPR Short Wave · 2026-11-25, updated 2026-12-01
+via NPR Short Wave · 2026-11-25, updated 2026-12-02
 
 TikTok has another trend: the winter arc. It’s a self-improvement challenge where people try to be their best self in the 3 months leading up to New Year – often, through exercise. We at _Short Wave_ wanted to know if the science really holds up: Is ramping up your exercise routine when your circadian rhythm may be struggling with less light really a good idea? So we called up NPR health correspondent, [Will Stone](https://www.npr.org/people/919093243/will-stone). He’s done a deep dive on what scientists do and don’t know about exercise and our circadian rhythms.
 
@@ -1124,7 +1360,7 @@ Have I Been Pwned puts a number on September's attack on Bromcom
 
 ## [Wild turkeys are in peril again — can researchers save them?](https://www.npr.org/2026/11/24/nx-s1-6042518/thanksgiving-american-wild-turkey-science)
 
-via NPR Short Wave · 2026-11-24, updated 2026-12-01
+via NPR Short Wave · 2026-11-24, updated 2026-12-02
 
 As a teen, [Mike Chamberlain](https://wildturkeylab.com/about/) spent all his free time hunting turkeys. Now, his job is researching everything about them – the birds’ behavior, their genetics and more. And for the past decade, he’s focused on their concerning decline in the American southeast. Today on the show, Emily chats with Mike about what could be driving the loss of turkey territory – and what conservationists – including hunters – are doing about it.
 
@@ -1248,7 +1484,7 @@ The post [Why We Need a Revolutionary Phone Now: The Librem 5 v2](https://puri.s
 
 ## [Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season](https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/)
 
-via NVidia blog · 2026-11-23, updated 2026-12-01
+via NVidia blog · 2026-11-23, updated 2026-12-02
 
 The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. \[…\]
 
@@ -1278,7 +1514,7 @@ Windows Server 2028 is going to make more drastic changes than just hardening it
 
 ## [The Incredible, Elegant DNA Repair System Makes Gene Editing Work](https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/)
 
-via Quanta Magazine · 2026-11-23, updated 2026-11-30
+via Quanta Magazine · 2026-11-23, updated 2026-12-01
 
 Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies.
 
@@ -1376,7 +1612,7 @@ Outage after outage after outage is a syndrome that needs radical treatment
 
 ## [Your favorite apple is a cloned ovary – and other apple facts](https://www.npr.org/2026/11/23/nx-s1-6050315/apple-orchard-harvest-ovary-clone)
 
-via NPR Short Wave · 2026-11-23, updated 2026-12-01
+via NPR Short Wave · 2026-11-23, updated 2026-12-02
 
 What’s your favorite apple? Whether it’s classic Gala, tart Granny Smith, the crowd-pleasing Honeycrisp or the infamous Red Delicious – before your favorite apple made it to your local orchard or your neighborhood grocery store, it had to be invented – by a _scientist_. So in this _Short Wave_ episode, we’re going straight to the source. Host Emily Kwong and producer Hannah Chinn dive into how apples are selected, bred and grown, and discuss the discoveries that could change that process. Plus: What’s a spitter?
 
@@ -1424,7 +1660,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-01
+via Public AI blog · 2026-11-22, updated 2026-12-02
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -1620,7 +1856,7 @@ In northeastern Chad, researchers found evidence of Verreaux's eagles attacking 
 
 ## [Network Researchers Nail Down Theory of ‘Perfect Resilience’](https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/)
 
-via Quanta Magazine · 2026-11-20, updated 2026-11-30
+via Quanta Magazine · 2026-11-20, updated 2026-12-01
 
 When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame.
 
@@ -1688,7 +1924,7 @@ Canonical's stretch goal is to make the immutable OS standard in 30.04 – witho
 
 ## [This gas station drug acts like opioids. It’s getting harder to buy](https://www.npr.org/2026/11/20/nx-s1-6045648/kratom-opioid-addiction-7-oh)
 
-via NPR Short Wave · 2026-11-20, updated 2026-12-01
+via NPR Short Wave · 2026-11-20, updated 2026-12-02
 
 Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
 
@@ -1766,7 +2002,7 @@ The agency had previously determined that the animals were too old or ill for th
 
 ## [NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs](https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/)
 
-via NVidia blog · 2026-11-19, updated 2026-12-01
+via NVidia blog · 2026-11-19, updated 2026-12-02
 
 NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by NVIDIA Vera Rubin NVL72 systems, as well as adding customer availability to \[…\]
 
@@ -1784,7 +2020,7 @@ Centuries ago, the Parthenon's east pediment was reduced to rubble. German resea
 
 ## [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)
 
-via NVidia blog · 2026-11-19, updated 2026-12-01
+via NVidia blog · 2026-11-19, updated 2026-12-02
 
 Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through \[…\]
 
@@ -1964,7 +2200,7 @@ Researchers recently identified a first of its kind: A star slightly less massiv
 
 ## [How M.C. Escher’s Art Creates Bizarre Mathematical Worlds](https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/)
 
-via Quanta Magazine · 2026-11-18, updated 2026-11-30
+via Quanta Magazine · 2026-11-18, updated 2026-12-01
 
 The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians.
 
@@ -1990,7 +2226,7 @@ A new analysis of the Rødhals Man suggests he witnessed the Neolithic Revolutio
 
 ## [How a viral video gave a huge boost to new gene therapy](https://www.npr.org/2026/11/18/nx-s1-6034426/sanfilippo-syndrome-gene-therapy)
 
-via NPR Short Wave · 2026-11-18, updated 2026-12-01
+via NPR Short Wave · 2026-11-18, updated 2026-12-02
 
 Sanfilippo syndrome is a rare and degenerative disease that can be fatal by the time someone reaches their teens. So the O’Neill family knew they didn’t have much time after learning their 4-year old daughter, Eliza, had it. At the time no treatment existed, and the world of drug development had its eyes on more common illnesses. So the family took an all hands on deck, unusual approach to directly raise money and boost medical research. NPR pharmaceutical correspondent Sydney Lupkin shares what happened next, and what she learned from the O’Neills story about the [promises](https://www.npr.org/2026/11/01/nx-s1-6014739/sanfilippo-gene-therapy-fayuvi) and [challenges](https://www.npr.org/2026/02/24/nx-s1-5723768/gene-therapy-access) of drug development.
 
@@ -2128,7 +2364,7 @@ A new study suggests people hunted and processed game near a large, lush freshwa
 
 ## [How bird poop and manta rays sustain a pristine coral reef](https://www.npr.org/2026/11/17/nx-s1-5988269/coral-reefs-pacific-island-conservation)
 
-via NPR Short Wave · 2026-11-17, updated 2026-12-01
+via NPR Short Wave · 2026-11-17, updated 2026-12-02
 
 Coral reefs [are at risk around the world](https://apps.npr.org/troubled-waters/). So how do they stay so healthy on the remote Pacific islands of Palmyra Atoll? The answer might be in bird poop, manta rays and tree saws. NPR’s Lauren Sommer recently visited the islands and takes Short Wave on a tour of its conservation secrets and lessons for the rest of the world.
 
@@ -2304,7 +2540,7 @@ A new residential complex with a load-bearing exoskeleton made from 1,000 tons o
 
 ## [Are your body clocks off? Meet ‘circadian depression’](https://www.npr.org/2026/11/16/nx-s1-6035777/depression-daylight-sleep-circadian-rhythm)
 
-via NPR Short Wave · 2026-11-16, updated 2026-12-01
+via NPR Short Wave · 2026-11-16, updated 2026-12-02
 
 What if depression is sometimes linked to your body’s internal sense of time? That’s what researchers from the University of Sydney’s Brain and Mind Centre wanted to know. In a new study, they surveyed patients with depression whose symptoms may reflect problems with their circadian rhythms – like their sleep schedule, how tired they feel in the morning and whether they’re a night owl. They found that about 1 in 4 qualified for what might be termed a circadian subtype of depression. And while there’s still a lot of research to be done, this could open up new pathways for mental health treatment. NPR health correspondent [Will Stone](https://www.npr.org/people/919093243/will-stone) walks us through the study and its implications.
 
@@ -2432,7 +2668,7 @@ From pediatric research to smart hospitals, AI is helping care teams spend less 
 
 ## [AI could help hospitals diagnose PTSD in real time](https://www.npr.org/2026/11/13/nx-s1-6031981/ai-ptsd-trauma-prediction-er)
 
-via NPR Short Wave · 2026-11-13, updated 2026-12-01
+via NPR Short Wave · 2026-11-13, updated 2026-12-02
 
 Every year, millions of people in the United States develop PTSD from a traumatic event—like a car crash, an assault or freak accident. A lot of those people end up in the ER answering the same question: “What brought you to the emergency department today?” Now, a research team in New York has an AI model that can use patients’ answers and demographics to spit out one number that tells medical staff how likely a patient is to develop PTSD a month later _._
 
@@ -2630,7 +2866,7 @@ Recently obtained by the Library of Congress, the 1760 letter offers positive ne
 
 ## [Can scientists reverse your age?](https://www.npr.org/2026/11/11/nx-s1-5971828/age-reverse-longevity-disease-eye)
 
-via NPR Short Wave · 2026-11-11, updated 2026-12-01
+via NPR Short Wave · 2026-11-11, updated 2026-12-02
 
 Reversing aging may sound like science fiction, but scientists have already found a way to do it—at least, theoretically. Based on a 2012 Nobel-prize winning discovery, researchers are testing whether they can revert diseased cells in the eye back to young and healthy ones. They gave people a drug this year. If it works, it’ll open the door to curing and possibly preventing other age-related diseases. And that led producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) to wonder: Could all this research eventually extend our human lifespans?
 
@@ -2661,124 +2897,4 @@ Rounds of heavy rain in the U.S. Southwest flooded rivers and rapidly raised New
 via NVidia blog · 2026-11-11, updated 2026-11-23
 
 Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.
-
-## [The Handwritten Final Draft of Martin Luther King Jr.'s 'I Have a Dream' Speech Was Considered Lost. It Turned Out to Be Sitting in a Desk Drawer for Decades](https://www.smithsonianmag.com/smart-news/the-handwritten-final-draft-of-martin-luther-king-jrs-i-have-a-dream-speech-was-considered-lost-it-turned-out-to-be-sitting-in-a-desk-drawer-for-decades-180989856/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-Across seven yellow notepad pages, King is seen wrestling with word choice and revising his remarks the night before the March on Washington. The manuscript will head to auction in January and is expected to pull in more than $10 million
-
-## [Octopuses Are the Ultimate Escape Artists. Now Scientists Know How the Creatures Contort Themselves to Squeeze Through Tiny Holes](https://www.smithsonianmag.com/smart-news/octopuses-are-the-ultimate-escape-artists-now-scientists-know-how-the-creatures-contort-themselves-to-squeeze-through-tiny-holes-180989846/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-A new study reveals the step-by-step process some octopuses use to cram themselves into tight openings. The findings could inspire new designs for soft robots used during search-and-rescue missions
-
-## [NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities](https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-12
-
-Launched nearly 50 years ago in 1977, NASA’s Voyager 1 on Wednesday, Nov. 18 will have traveled one light-day from Earth, which is more than 16 billion miles (25.9 billion kilometers). Voyager 1 is the most distant human-made object, and any light from Earth would take 24 hours to reach the spacecraft. NASA will highlight \[…\]
-
-## [NASA to Welcome Expedition 74 Astronauts Home at Space Center Houston](https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-12
-
-NASA will welcome home the Expedition 74 crew during a public event at Space Center Houston following their return from a long-duration mission aboard the International Space Station. NASA astronauts Jessica Meir, Jack Hathaway, and Chris Williams; ESA (European Space Agency) astronaut Sophie Adenot; and Roscosmos cosmonauts Sergey Kud‑Sverchkov and Sergei Mikaev will share mission \[…\]
-
-## [Dismantled to Survive the Nazi Blitz, Coventry Cathedral's Stained Glass Is 'a Medieval Jigsaw Puzzle.' Its 12,000 Fragments Are Now Digitized for Public View](https://www.smithsonianmag.com/smart-news/dismantled-to-survive-the-nazi-blitz-coventry-cathedrals-stained-glass-is-a-medieval-jigsaw-puzzle-its-12000-fragments-have-been-digitized-for-the-public-180989853/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-First shattered during the Reformation, the 15th-century stained glass is rife with religious imagery, comical animal scenes and even portraits of the original donors who funded its construction
-
-## [NASA Scientists Show How Gravitational Waves Can Reveal New Worlds](https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-12
-
-The LISA (Laser Interferometer Space Antenna) observatory, now in development, will detect gravitational waves, the tiny ripples in space-time caused by orbiting masses. Now two studies led by NASA astrophysicists show in new detail how LISA could reveal a new and unique population of exoplanets — worlds beyond our solar system — throughout our galaxy.  \[…\]
-
-## [NVIDIA Expands Open Source Commitment With OpenShell Contribution and New AI Infrastructure](https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/)
-
-via NVidia blog · 2026-11-10, updated 2026-11-20
-
-Kubernetes, the open source system that manages how applications run across thousands of AI factories, has become the foundation for AI, and the demands on it are only growing. To help meet them, NVIDIA is deepening its commitment to open source at KubeCon + CloudNativeCon, the flagship conference for the Kubernetes and cloud-native communities. NVIDIA \[…\]
-
-## [This Adorable, Orphaned Baby Walrus Was Rescued by Two Researchers in Alaska. Now, He's Found a New Home in Florida](https://www.smithsonianmag.com/smart-news/this-adorable-orphaned-baby-walrus-was-rescued-by-two-researchers-in-alaska-now-hes-found-a-new-home-in-florida-180989847/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-The scientists were conducting fieldwork on a remote beach in northwestern Alaska when they spotted the roughly 5-month-old calf. The little one, named Annautaq, will not be able to return to the wild because he requires constant human care and will become too habituated to people
-
-## [From Research to Prototype: Testing the New Desktop Settings](https://blog.thunderbird.net/2026/11/from-research-to-prototype-testing-the-new-desktop-settings/)
-
-via Thunderbird Pro · 2026-11-10, updated 2026-11-25
-
-In the last update, the team shared ongoing work around removing technical jargon and adopting plain language so everyone can navigate settings with ease. Those initial content refinements have rolled out into Thunderbird already (v160). Following those copy updates, the team ran research to evaluate how settings information is structured. Below is a breakdown of \[…\]
-
-The post [From Research to Prototype: Testing the New Desktop Settings](https://blog.thunderbird.net/2026/11/from-research-to-prototype-testing-the-new-desktop-settings/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
-
-## [The Case for a Bubble at Life’s Start](https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110/)
-
-via Quanta Magazine · 2026-11-10, updated 2026-11-13
-
-Is self-enclosure life’s greatest trick? According to the lipid-first theory, a cell membrane enabled life by giving chemistry a place to gather.
-
-The post [The Case for a Bubble at Life’s Start](https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [CHAPEA Crew Leaves a Mark](https://www.nasa.gov/image-article/chapea-crew-leaves-a-mark/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-11
-
-The Crew Health and Performance Exploration Analog (CHAPEA) Mission 2 crew arranged photos around a boot print in the simulated Martian sand outside their habitat on Aug. 31, 2026. The crew recently exited their habitat on Saturday, Oct. 31, after 378 days of isolation in a facility at the agency’s Johnson Space Center in Houston. Health \[…\]
-
-## [Voyager 1 Is the Farthest Human-Made Object in the Universe—and the Spacecraft Is About to Reach One Light-Day From Earth](https://www.smithsonianmag.com/smart-news/voyager-1-is-the-farthest-human-made-object-in-the-universe-and-the-spacecraft-is-about-to-reach-one-light-day-from-earth-180989845/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-The probe and its twin, Voyager 2, have been hurtling through space for almost 50 years, stretching humanity's reach into interstellar space. The upcoming milestone is a testament to scientific endeavor and ingenuity
-
-## [The Maya Loved Using Mercury-Rich Red Paint to Decorate Pottery, Temple Walls and Even Burials. They May Have Accidentally Poisoned Their Own Water and Food Supply in the Process](https://www.smithsonianmag.com/smart-news/the-maya-loved-to-use-mercury-rich-red-paint-to-decorate-pottery-temple-walls-and-even-burials-they-may-have-accidentally-poisoned-their-own-water-and-food-supply-in-the-process-180989851/)
-
-via Smithsonian Magazine · 2026-11-10, updated 2026-12-01
-
-Testing of ancient sediment from two lakes in Mexico's Yucatán Peninsula has revealed "crazy" high concentrations of mercury, as one researcher puts it, confirming findings from other regions of the Mesoamerican civilization
-
-## [How this year's record El Niño could hit your wallet](https://www.npr.org/2026/11/10/nx-s1-6011189/super-el-nino-2026-fish-market)
-
-via NPR Short Wave · 2026-11-10, updated 2026-12-01
-
-Peru’s anchovy industry, the largest single-species fishery in the world, is being rocked by the ongoing El Niño . It’s not the first time the fishery has been impacted by the natural weather phenomenon — El Niño gets its name from Peruvian fishermen. And it’s a stark reminder of the reverberating economic consequences of El Niño events, which can cost the global economy [trillions of dollars](https://www.science.org/doi/10.1126/science.adf2983).
-
-_Interested in more_ _news and weather-related science?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [APOD: 2026 November 10 – Saturn Behind the Moon](https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-11
-
-APOD Science APOD APOD: 2026 November 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Saturn Behind the \[…\]
-
-## [Autumn Mornings Bring Valley Fog](https://science.nasa.gov/earth/earth-observatory/autumn-mornings-bring-valley-fog/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-11
-
-Low clouds trace the branching valleys of the Appalachian Plateau and the Cumberland River, then burn off by afternoon.
-
-## [Curiosity Blog, Sols 5056-5062: Charging Back Up!](https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-11
-
-By Remington Free, Operations Systems Engineer, NASA-JPL Earth planning date: Friday, Oct. 30, 2026 Today’s plan covered 3 sols, 5060, 5061, and 5062, as we take a few recharging sols before getting back to our normal drilling activities. As you may know if you have been following the blog closely, we are in the middle \[…\]
-
-## [Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole](https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/)
-
-via NASA breaking news · 2026-11-10, updated 2026-11-11
-
-Written by Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open University, UK Earth planning date: Friday, Oct. 23, 2026 As regular readers of this blog will know, we returned to the area where we found disc shaped inclusions in the rocks, which we interpreted as potential crystals. If they are indeed crystals, and \[…\]
 

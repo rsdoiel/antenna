@@ -5,10 +5,29 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>01 Dec 26 06:55 -0800</lastBuildDate>
+    <lastBuildDate>02 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>The Italian</title>
+      <link>https://standardebooks.org/ebooks/ann-radcliffe/the-italian</link>
+      <description>
+        <![CDATA[The union of two young lovers is threatened by a scheming monk.]]>
+      </description>
+      <source:markdown>The union of two young lovers is threatened by a scheming monk.</source:markdown>
+      <dc:creator>Ann Radcliffe</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=feed" length="800675" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian_advanced.epub?source=feed" length="900089" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.kepub.epub?source=feed" length="787729" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.azw3?source=feed" length="1058896" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/text/single-page" length="1148815" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/ann-radcliffe/the-italian</guid>
+      <category>Inquisition</category>
+      <category>Kidnapping</category>
+      <category>Monks</category>
+      <category>Fiction</category>
+      <pubDate>Tue, 01 Dec 2026 22:15:35 +0000</pubDate>
+    </item>    <item>
       <title>An Enquiry Concerning the Principles of Morals</title>
       <link>https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals</link>
       <description>
@@ -61,10 +80,10 @@
       </description>
       <source:markdown>After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.</source:markdown>
       <dc:creator>Henry Wade</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.epub?source=feed" length="851837" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps_advanced.epub?source=feed" length="1720959" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.kepub.epub?source=feed" length="789056" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.azw3?source=feed" length="922440" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.epub?source=feed" length="851843" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps_advanced.epub?source=feed" length="1720967" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.kepub.epub?source=feed" length="789067" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.azw3?source=feed" length="922446" type="application/x-mobipocket-ebook" />
       <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/text/single-page" length="591889" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps</guid>
       <category>Detective and mystery stories</category>
@@ -492,115 +511,6 @@
       </description>
       <source:markdown>Language: English</source:markdown>
       <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Stories from the Faerie Queene by Mary Macleod and Edmund Spenser</title>
-      <link>https://www.gutenberg.org/ebooks/79406</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>Utopia by Saint Thomas More</title>
-      <link>https://www.gutenberg.org/ebooks/2130</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>...Divided we fall by Raymond F. Jones</title>
-      <link>https://www.gutenberg.org/ebooks/79961</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>The girl in scarlet; or, the loves of Silvère and Miette. (La fortune des Rougon.) by Émile Zola</title>
-      <link>https://www.gutenberg.org/ebooks/79959</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>The Complete Story of the Galveston Horror</title>
-      <link>https://www.gutenberg.org/ebooks/34304</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>The mysterious Miss Morrisot by Valentine Williams</title>
-      <link>https://www.gutenberg.org/ebooks/79960</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Tue, 10 Nov 2026 10:51:20 +0000</pubDate>
-    </item>    <item>
-      <title>Sir Nigel</title>
-      <link>https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel</link>
-      <description>
-        <![CDATA[A young English squire seeks honor by doing knightly deeds in the Hundred Years’ War.]]>
-      </description>
-      <source:markdown>A young English squire seeks honor by doing knightly deeds in the Hundred Years’ War.</source:markdown>
-      <dc:creator>Arthur Conan Doyle</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/arthur-conan-doyle_sir-nigel.epub?source=feed" length="871216" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/arthur-conan-doyle_sir-nigel_advanced.epub?source=feed" length="1361947" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/arthur-conan-doyle_sir-nigel.kepub.epub?source=feed" length="836593" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/arthur-conan-doyle_sir-nigel.azw3?source=feed" length="1004772" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/text/single-page" length="823571" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel</guid>
-      <category>Historical fiction</category>
-      <category>Hundred Years&#39; War, 1339-1453--Fiction</category>
-      <category>Knights and knighthood--Fiction</category>
-      <category>Great Britain--History--Edward III, 1327-1377--Fiction</category>
-      <category>Fiction</category>
-      <pubDate>Tue, 10 Nov 2026 04:14:54 +0000</pubDate>
-    </item>    <item>
-      <title>The Cave Girl</title>
-      <link>https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl</link>
-      <description>
-        <![CDATA[An American castaway finds himself in an island inhabited by stone-age people.]]>
-      </description>
-      <source:markdown>An American castaway finds himself in an island inhabited by stone-age people.</source:markdown>
-      <dc:creator>Edgar Rice Burroughs</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/edgar-rice-burroughs_the-cave-girl.epub?source=feed" length="561686" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/edgar-rice-burroughs_the-cave-girl_advanced.epub?source=feed" length="756419" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/edgar-rice-burroughs_the-cave-girl.kepub.epub?source=feed" length="495054" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/edgar-rice-burroughs_the-cave-girl.azw3?source=feed" length="615133" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/text/single-page" length="496880" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl</guid>
-      <category>Science fiction</category>
-      <category>Islands--Fiction</category>
-      <category>Survival--Fiction</category>
-      <category>Adventure stories</category>
-      <category>Oceania--Fiction</category>
-      <category>Cave dwellers--Fiction</category>
-      <category>Adventure</category>
-      <category>Fiction</category>
-      <pubDate>Tue, 10 Nov 2026 03:35:05 +0000</pubDate>
-    </item>    <item>
-      <title>With Edged Tools</title>
-      <link>https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools</link>
-      <description>
-        <![CDATA[Two English gentlemen journey to West Africa, staking their lives for a chance at a fortune which will change their futures.]]>
-      </description>
-      <source:markdown>Two English gentlemen journey to West Africa, staking their lives for a chance at a fortune which will change their futures.</source:markdown>
-      <dc:creator>Henry Seton Merriman</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.epub?source=feed" length="892273" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools_advanced.epub?source=feed" length="1756321" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.kepub.epub?source=feed" length="836055" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/henry-seton-merriman_with-edged-tools.azw3?source=feed" length="996370" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/text/single-page" length="743907" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools</guid>
-      <category>London (England)--Fiction</category>
-      <category>Africa, West--Fiction</category>
-      <category>Fiction</category>
-      <pubDate>Tue, 10 Nov 2026 03:14:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
