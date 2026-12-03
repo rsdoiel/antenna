@@ -1,18 +1,142 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Wed, 02 Dec 2026 13:30:00 GMT
+pubDate: Thu, 03 Dec 2026 13:00:20 GMT
 aggregateOf: "small_papers.md"
-dateModified: Wed, 02 Dec 2026 14:49:30 GMT
-itemCount: 92
+dateModified: Thu, 03 Dec 2026 14:50:08 GMT
+itemCount: 104
 generator: antenna/0.2.1
 ---
 
 # Small Papers
 
+## [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges)
+
+via Long Beach Post · 2026-12-03
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02135140/ap26335777409337-501059-jyehq19n-040747-LVTfUKK0-1024x682.jpg)
+
+It’s the first big case for the state’s gas-market watchdog, created in 2023. Pilot, a Berkshire Hathaway company, denies wrongdoing.
+
+The post [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26335603596393-1-scaled-e1796274211689.jpg?fit=1024%2C683&ssl=1)
+
+Una tormenta cargada de El Niño entró en el sur de California a finales del lunes y golpeó con fuerza toda la región durante gran parte del martes. Las lluvias \[…\]
+
+The post [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Soorya-Foundation-scaled-e1796273550910.jpg?fit=1024%2C454&ssl=1)
+
+Noviembre fue un mes importante para la comunidad de artes del valle de San Fernando, ya que dos teatros en lados opuestos del valle celebraron su centenario: el Teatro Madrid, \[…\]
+
+The post [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+Aries (21 de mar – 19 de abr) Tu energía es contagiosa esta semana, Aries. Prepárate para estallidos de creatividad y diversión espontánea. ¿Quizá aparezca una aventura inesperada? Toma la \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+Viernes, 4 de diciembre Encendido del Arbol Navideño de Sherman Oaks Galleria Sherman Oaks Galleria 15301 Ventura Blvd. Sherman Oaks 6 p.m. – 8 p.m. Acompáñenos en Sherman Oaks Galleria \[…\]
+
+The post [EVENTOS Locales – Semana de  3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/RV-Removal-01-1-e1796272322125.jpg?fit=1024%2C614&ssl=1)
+
+Se han retirado docenas de vehículos recreativos (RV) de San Fernando Road en Pacoima, y más de 100 personas que vivían en el campamento han sido canalizadas a vivienda, anunció \[…\]
+
+The post [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Ph.-Alex-Bolcsak-141-e1796272134685.jpg?fit=753%2C1024&ssl=1)
+
+Imagina una mesa de fiestas con tres generaciones alrededor. Un nieto está encorvado sobre el teléfono. Un padre o una madre se frota el cuello rígido después de una larga \[…\]
+
+The post [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26307639493814-1-scaled-e1796271774107.jpg?fit=1024%2C768&ssl=1)
+
+Ahora que el polvo se ha asentado sobre los resultados de las elecciones de medio término, las conversaciones han girado a la pregunta: “¿Qué sigue?” “La historia no trata de \[…\]
+
+The post [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_7526.jpg?fit=1024%2C755&ssl=1)
+
+En su último partido de la temporada, el equipo de fútbol del Valley Oaks Center for Enriched Studies (VOCES) Magnet alzó el trofeo que los declaró campeones del torneo de \[…\]
+
+The post [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Kesean-Leslie-2nd-quarter-e1796271448196.png?fit=500%2C374&ssl=1)
+
+Por Matthew RobinsonEscritor contribuyente para el Sol   LAKE BALBOA—Tres jugadas de equipos especiales el viernes en el juego por el campeonato de la División II entre los San Fernando \[…\]
+
+The post [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+SACRAMENTO – La temporada 2026–2027 de influenza (gripe) comenzó temprano este año, y la actividad de gripe ya ha alcanzado niveles muy altos en todo California. Esta actividad temprana sirve \[…\]
+
+The post [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach)
+
+via Long Beach Post · 2026-12-03
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02163735/ap26262098703382-833877-jyorocni-027359-qApuX4ba-1024x683.jpg)
+
+The company aims to open a research and development campus in Long Beach in 2027 and staff thousands more people in the region.
+
+The post [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain)
+
+via Long Beach Post · 2026-12-02, updated 2026-12-03
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02113553/02dec26-flood-9096-600063-fiapux5i-851692-kQJeJ2Yj-1024x663.jpg)
+
+With the LA River so full, Caltrans workers struggled to pump floodwater out of lanes.
+
+The post [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone)
 
-via Long Beach Post · 2026-12-02
+via Long Beach Post · 2026-12-02, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01131354/05-del-amo-boulevard-and-orange-avenue-intersection-october-2026-256359-z2xwbqba-481097-sJgw91mU-1024x676.jpg)
 
@@ -28,19 +152,19 @@ ARIES (March 21-April 19) Your energy is contagious this week, Aries. Expect bur
 
 The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 
-## [Long Beach gets over 2.8 inches of rain and counting as storm floods 710 Freeway, douses SoCal](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
+## [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
 
-via Long Beach Post · 2026-12-02
+via Long Beach Post · 2026-12-02, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01161830/35773d3f-6b6d-4bea-8a57-6852dd182449-550771-hvy8pue2-210863-NhknYoVv-1024x625.jpg)
 
-The most dire warnings didn't materialize in Long Beach, but there was heavy rain, thunder and flooding.
+The strong, compact storm brought especially intense downpours. At times, it dumped more than an inch of rain per hour.
 
-The post [Long Beach gets over 2.8 inches of rain and counting as storm floods 710 Freeway, douses SoCal](https://lbpost.com/news/rainfall-totals-flooding-710-freeway) appeared first on [Long Beach Post News](https://lbpost.com/news).
+The post [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-02
+via Long Beach Post · 2026-12-01, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/07122147/07oct26-speed-639-437045-hujhf5ws-599983-DRiUQNDJ-1024x600.jpg)
 
@@ -50,7 +174,7 @@ The post [If two cars blow past a speed camera, who gets the ticket? You asked; 
 
 ## [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-02
+via Long Beach Post · 2026-12-01, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/06210901/06oct26-voice-7176-354199-ykdqzpxb-191227-VfEDbuNf-1024x663.jpg)
 
@@ -60,7 +184,7 @@ The post [Long Beach lays groundwork to kick more people out of rowdy City Counc
 
 ## [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-02
+via Long Beach Post · 2026-12-01, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01093403/flooding-feb-1-2024-952209-7d58wcmx-379370-VhbzvHfn-1024x636.jpg)
 
@@ -70,7 +194,7 @@ The post [What you should do if you end up driving in a flooded area](https://lb
 
 ## [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare)
 
-via Long Beach Post · 2026-11-30, updated 2026-12-02
+via Long Beach Post · 2026-11-30, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/01080248/ea147b7f-8a78-49bc-a7f4-244eb0d5f4ef-308506-evu2hngt-764046-lAJUncqq-1024x610.jpg)
 
@@ -80,7 +204,7 @@ The post [Long Beach braces for a fast, fierce storm that could bring a month’
 
 ## [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do)
 
-via Long Beach Post · 2026-11-30, updated 2026-12-02
+via Long Beach Post · 2026-11-30, updated 2026-12-03
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/30122255/hydrant-theftjpg-275852-ccpd81wz-271274-nb8aqq4q-scaled-e1796070232849-1024x641.jpg)
 
@@ -897,14 +1021,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12
 Durante más de 150 años, líderes de la Banda Fernandeño Tataviam de Indios Misioneros (FTBMI) han solicitado el reconocimiento federal para proteger los derechos de su pueblo, que vio cómo \[…\]
 
 The post [Fernandeño Tataviam Completa la Primera Fase para Lograr el Reconocimiento Federal](https://sanfernandosun.com/2026/11/11/fernandeno-tataviam-completa-la-primera-fase-para-lograr-el-reconocimiento-federal/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Your Voice, Your Community, Your Future: Help Shape How LA County Invests in Our Communities](https://sanfernandosun.com/2026/11/11/your-voice-your-community-your-future-help-shape-how-la-county-invests-in-our-communities/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-11
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JCOD_Communitysocial_ENG_takeasurvey-scaled.jpg?fit=819%2C1024&ssl=1)
-
-LA County invites residents to community listening sessions to help guide future investments in housing, health, youth development, and community-based services. What does your community need to thrive? More affordable \[…\]
-
-The post [Your Voice, Your Community, Your Future: Help Shape How LA County Invests in Our Communities](https://sanfernandosun.com/2026/11/11/your-voice-your-community-your-future-help-shape-how-la-county-invests-in-our-communities/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Tue, 01 Dec 2026 22:15:35 GMT
 aggregateOf: "ebooks.md"
-dateModified: Wed, 02 Dec 2026 14:49:24 GMT
-itemCount: 55
+dateModified: Thu, 03 Dec 2026 14:50:02 GMT
+itemCount: 47
 generator: antenna/0.2.1
 ---
 
@@ -12,7 +12,7 @@ generator: antenna/0.2.1
 
 ## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
 
-via Standard Books · 2026-12-01
+via Standard Books · 2026-12-01, updated 2026-12-02
 
 The union of two young lovers is threatened by a scheming monk.
 
@@ -291,52 +291,4 @@ Language: English
 via Project Gutenberg (New Books) · 2026-11-12
 
 Language: German
-
-## [The hallway : by Helen R. Hull](https://www.gutenberg.org/ebooks/79962)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [Ein gefährlicher Ausflug : by Arthur Conan Doyle](https://www.gutenberg.org/ebooks/79966)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: German
-
-## [The Wreck of the Titan by Morgan Robertson](https://www.gutenberg.org/ebooks/24880)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [Mothers still by Helen R. Hull](https://www.gutenberg.org/ebooks/79964)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [Eugene Aram — Volume 04 by Baron Edward Bulwer Lytton Lytton](https://www.gutenberg.org/ebooks/7612)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [An English Grammar by William Malone Baskervill and James Witt Sewell](https://www.gutenberg.org/ebooks/14006)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [A Pennsylvania bison hunt :](https://www.gutenberg.org/ebooks/79963)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
-
-## [Blue law ballads : by Sinners Club](https://www.gutenberg.org/ebooks/79965)
-
-via Project Gutenberg (New Books) · 2026-11-11
-
-Language: English
 

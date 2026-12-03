@@ -3,7 +3,7 @@ title: "Writing"
 description: "Writing and writing tools."
 pubDate: Tue, 01 Dec 2026 20:28:07 GMT
 aggregateOf: "writing.md"
-dateModified: Wed, 02 Dec 2026 14:50:13 GMT
+dateModified: Thu, 03 Dec 2026 14:50:50 GMT
 itemCount: 9
 generator: antenna/0.2.1
 ---
@@ -24,15 +24,15 @@ IFDB has a new "cover art description" field. You can edit any game page (not ju
 
 ## [Mailbag](https://johnaugust.com/2026/mailbag)
 
-via John August blog · 2026-12-01
+via John August blog · 2026-12-01, updated 2026-12-02
 
-John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit.
+John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
 
 The post [Mailbag](https://johnaugust.com/2026/mailbag) first appeared on [John August](https://johnaugust.com).
 
 ## [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/2026/nuclear-storytelling-with-outrider-foundation)
 
-via John August blog · 2026-11-24, updated 2026-12-01
+via John August blog · 2026-11-24, updated 2026-12-02
 
 John is joined by national security strategist Laura Holgate and writer-director Nicholas Meyer (The Day After) for a candid discussion about nuclear disasters as depicted on screen. In a world where geopolitical tensions are very much a reality, how can we tell effective and honest stories about nuclear weapons? This episode was recorded live at \[…\]
 
@@ -58,7 +58,7 @@ Recently, we filed an amicus brief in In re OpenAI Copyright Infringement Litiga
 
 ## [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-other-deadly-sins)
 
-via John August blog · 2026-11-17, updated 2026-12-01
+via John August blog · 2026-11-17, updated 2026-12-02
 
 John and Craig confront the Seven Deadly Sins, particularly envy. How does envy work both as a driver of character action and a reality that writers face in their careers? We also answer some listener questions about unpaid labor, adapting material from a tweet or instagram post, and equating writing to time at the gym. \[…\]
 

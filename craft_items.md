@@ -1,18 +1,42 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Tue, 01 Dec 2026 16:21:23 GMT
+pubDate: Thu, 03 Dec 2026 13:04:18 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 02 Dec 2026 14:49:58 GMT
-itemCount: 31
+dateModified: Thu, 03 Dec 2026 14:50:37 GMT
+itemCount: 32
 generator: antenna/0.2.1
 ---
 
 # Craft
 
+## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
+
+via Popular Woodworking · 2026-12-03, updated 2026-12-02
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
+
+[Source](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
+
+## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
+
+via Popular Woodworking · 2026-12-02
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
+
+[Source](https://www.popularwoodworking.com/projects/bread-board/)
+
+## [DIY Belt Sander/Grinder Combo](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
+
+via Popular Woodworking · 2026-12-02
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02102036/2jun00-belt-sander-grinder-copy-1024x1024.jpg)Getting one tool to do the work of two is a great space saver. I’ve discovered that my belt sander and a 120-grit belt make an excellent substitute for a...
+
+[Source](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
+
 ## [Judging Gravity](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
 
-via Popular Woodworking · 2026-12-01
+via Popular Woodworking · 2026-12-01, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102406/d726b4f1-50cb-4fc0-af40-61e373671ffe_2856x2142-768x1024.jpg)Establishing a baseline for Ailanthus moisture content. Recently I pulled a board sample from the Ailanthus for some testing. Being a disregarded species one issue is it does not appear...
 
@@ -20,7 +44,7 @@ via Popular Woodworking · 2026-12-01
 
 ## [Woodpeckers Joint Bridge Review](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
 
-via Popular Woodworking · 2026-12-01
+via Popular Woodworking · 2026-12-01, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/01101245/woodpeckers-copy-819x1024.jpg)Tool: Joint Bridges Shop Now Manufacturer: Woodpeckers MSRP: $49.99+ Sometimes, the handiest tool in the shop isn’t one you use every day. Take these Joint Bridges from Woodpeckers. They’re simple enough—a...
 
@@ -28,7 +52,7 @@ via Popular Woodworking · 2026-12-01
 
 ## [December to Remember 2026](https://www.popularwoodworking.com/article/december-to-remember-2026/)
 
-via Popular Woodworking · 2026-12-01
+via Popular Woodworking · 2026-12-01, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/01102455/december-to-remember-1024x768.png)
 
@@ -36,7 +60,7 @@ via Popular Woodworking · 2026-12-01
 
 ## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
 
-via Popular Woodworking · 2026-11-30, updated 2026-12-01
+via Popular Woodworking · 2026-11-30, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
 
@@ -54,7 +78,7 @@ Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://ww
 
 ## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-12-01
+via Popular Woodworking · 2026-11-27, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25133747/splinter-report-11-27-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at historically accurate furniture, what I’m...
 
@@ -62,7 +86,7 @@ via Popular Woodworking · 2026-11-27, updated 2026-12-01
 
 ## [Power Play](https://www.popularwoodworking.com/tools/power-play/)
 
-via Popular Woodworking · 2026-11-27, updated 2026-12-01
+via Popular Woodworking · 2026-11-27, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25093032/ajblog-1277-image-copy-1024x768.jpg)Cordless technology keeps getting better, more powerful, and closer to the promise of replacing corded tools The first time I held a cordless tool, other than a drill, was around...
 
@@ -82,7 +106,7 @@ The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by
 
 ## [Giving Thanks at the Sawhorse: An 89th Birthday, a First Shaving, and the Rig That Started It All](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
 
-via Popular Woodworking · 2026-11-25, updated 2026-12-01
+via Popular Woodworking · 2026-11-25, updated 2026-12-02
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23114115/img_20261123_141814_hdr-1024x771.jpeg)Every woodworker remembers the shop that shaped them, though for most of us, that first workspace looked nothing like the studios we dream about today. This Thanksgiving finds me in...
 
@@ -233,20 +257,4 @@ via Popular Woodworking · 2026-11-12, updated 2026-11-19
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/11095937/img_20260807_110403_hdr-771x1024.jpeg)When a craft school invites me to teach a woodworking class, the inevitable question always comes up: What skill level is this intended for? Beginners, intermediate, advanced, or somewhere in...
 
 [Source](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-3-mother-son-collaboration-and-practical-joinery/)
-
-## [Nordic Birdhouse Ornament](https://www.popularwoodworking.com/projects/nordic-birdhouse-ornament/)
-
-via Popular Woodworking · 2026-11-11, updated 2026-11-19
-
-![](https://media.popularwoodworking.com/app/uploads/2022/10/11123813/holiday_ornaments-lead-copy2-1-1024x767.jpg)The holidays are busy for most everyone, but there’s always enough time to knock out a project like this on your scroll saw. I sped up the process even more...
-
-[Source](https://www.popularwoodworking.com/projects/nordic-birdhouse-ornament/)
-
-## [Arbortech Ball Gouge](https://www.popularwoodworking.com/toolreviews/tool-test-arbortech-ball-gouge/)
-
-via Popular Woodworking · 2026-11-11, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/07/pinnailerballgouge-6-1024x683.jpg)Tool: Ball Gouge Buy Now Manufacturer: Arbortech MSRP: $129 The Arbortech ball gouge is one of the most fun tools I’ve used in recent memory. It turns an angle grinder – a...
-
-[Source](https://www.popularwoodworking.com/toolreviews/tool-test-arbortech-ball-gouge/)
 

@@ -1,24 +1,60 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Wed, 02 Dec 2026 13:00:00 GMT
+pubDate: Thu, 03 Dec 2026 09:36:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Wed, 02 Dec 2026 14:47:28 GMT
-itemCount: 52
+dateModified: Thu, 03 Dec 2026 14:48:09 GMT
+itemCount: 53
 generator: antenna/0.2.1
 ---
 
 # Retro
 
+## [WROCC December 2026 meeting - Andrew Youll](http://www.iconbar.com/comments/rss/news2438.html)
+
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-21
+
+WROCC's December speaker was Andrew Youll making his debut.
+
+## [RISC OS 'Advent' Calendar 2026 - Michael Grunditz goes 64bit](http://www.iconbar.com/comments/rss/news2430.html)
+
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-21
+
+Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
+
+## [Messenger Pro updated again](https://www.riscository.com/2026/messenger-pro-10-1/)
+
+via RiscOS Story · 2026-12-02
+
+A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…
+
+## [RISCOSbits engages in some festive counting](https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/)
+
+via RiscOS Story · 2026-12-02
+
+It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…
+
+## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
+
+via Linux Magazine · 2026-12-02, updated 2026-12-03
+
+If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
+
+## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
+
+via Linux Magazine · 2026-12-02, updated 2026-12-03
+
+KaOS Linux has dropped KDE Plasma, but the name remains the same.
+
 ## [RISC OS 'Advent' Calendar 2026 - Techwriter goes 64 bit](http://www.iconbar.com/comments/rss/news2435.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-21
 
 What you're seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.
 
 ## [WROCC Newsletter Volume 43:08 reviewed](http://www.iconbar.com/comments/rss/news2434.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-21
 
 If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).
 
@@ -30,7 +66,7 @@ Another bug splattered on the wall.
 
 ## [RISC OS 'Advent' Calendar 2026 - Mark Stephens vibe codes !Claude](http://www.iconbar.com/comments/rss/news2433.html)
 
-via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-21
 
 I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....
 
@@ -42,7 +78,7 @@ For "DOScember," I want to celebrate _real people_ writing programs for DOS! Thi
 
 ## [WROCC December 2026 talk on Wednesday with Andrew Youll](http://www.iconbar.com/comments/rss/news2423.html)
 
-via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-21
 
 The December 2026 WROCC talk is on Wednesday 2nd December and starts at 7.45pm on Zoom. This month the speaker is Andrew Youll.
 
@@ -1073,13 +1109,13 @@ Fixing and extending TeaBASIC (v0.07), Other stuff.
 
 ## [Andrew Youll talks porting and AI assistance to WROCC – 2nd December](https://www.riscository.com/2026/andrew-youll-ai-and-ports-wrocc-2nd-december/)
 
-via RiscOS Story · 2026-11-29
+via RiscOS Story · 2026-11-29, updated 2026-12-02
 
 The next meeting of the Wakefield RISC OS Computer Club (WROCC) will take place on Wednesday, 2nd December, and the guest speaker will be Andrew Youll, talking to the group about his use of AI and his ports, his original software, and RISC OS on Linux. The meeting will kick off at 7:45pm, and like all WROCC meetings, it will be held online using the Zoom video conferencing system, allowing you to join from the comfort of your own home. The only things you’ll need in order to do so…
 
 ## [Meetings and events in December 2026](https://www.riscository.com/2026/meetings-and-events-december-2026/)
 
-via RiscOS Story · 2026-11-29
+via RiscOS Story · 2026-11-29, updated 2026-12-02
 
 It’s the final weekend of November, which means it’s time to take a quick look at the user group meetings coming up in December. Wakefield RISC OS Computer Club (WROCC) meeting – 2nd December, 7:45pm WROCC usually meets up online, using Zoom, on the first Wednesday of each month, and Andrew Youll will be taking the virtual podium for the group’s December meeting to talk about his use of AI in both porting software to RISC OS an developing original applications. Wessex ARM User Group (WAUG) meeting – 12th December,…
 
@@ -1091,7 +1127,7 @@ Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
 ## [RISC OS open source developments weekly update (28th November 2026)](http://www.iconbar.com/comments/rss/news2431.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-21
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
@@ -1103,7 +1139,7 @@ via FreeDOS News · 2026-11-28, updated 2026-12-01
 
 ## [November 2026 News Summary](http://www.iconbar.com/comments/rss/news2417.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-21
 
 Some things we noticed this month. What did you see?
 
@@ -1121,7 +1157,7 @@ The Rhythm of Life
 
 ## [Desk updated and rehomed](https://www.riscository.com/2026/desk-updated-rehomed/)
 
-via RiscOS Story · 2026-11-27, updated 2026-11-29
+via RiscOS Story · 2026-11-27, updated 2026-12-02
 
 RISC OS developers who use Desk for their projects can now update their bookmarks to find the library in its new home – and along with the move, there have been some updates, bringing Desk up to version 3.3.0. A library is a set of (often pre-compiled) functions, definitions, and other resources that is designed not just for use in a single piece of software, but for repeated use in different projects. This allows a programmer to save a certain amount of unnecessary effort when writing functions that may be…
 
@@ -1153,7 +1189,7 @@ Windy and rainy, Tea v0.04.
 
 ## [Announcing the TIB 2026 Advent Calendar](http://www.iconbar.com/comments/rss/news2429.html)
 
-via Icon Bar, RISC OS News · 2026-11-22, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-11-22, updated 2026-11-21
 
 For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...
 
@@ -1171,7 +1207,7 @@ Not working, TeaBASIC v0.03, A Time War doesn't make sense.
 
 ## [RISC OS open source developments weekly update (21st November 2026)](http://www.iconbar.com/comments/rss/news2428.html)
 
-via Icon Bar, RISC OS News · 2026-11-21, updated 2026-11-17
+via Icon Bar, RISC OS News · 2026-11-21
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
@@ -1207,13 +1243,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-02
+via Linux Magazine · 2026-11-19, updated 2026-12-03
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-02
+via Linux Magazine · 2026-11-18, updated 2026-12-03
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -1255,7 +1291,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [A 64-bit RISC OS is coming – take a deep dive into it with ROUGOL](https://www.riscository.com/2026/64-bit-risc-os-at-rougol/)
 
-via RiscOS Story · 2026-11-14, updated 2026-11-29
+via RiscOS Story · 2026-11-14, updated 2026-12-02
 
 The RISC OS London Show took place only a few weeks ago, and the big news that came from it was that not only had work been started on a 64-bit version of RISC OS, but that it was already at a point where it could be demonstrated. Indeed, it was the key subject of the talk given in the show theatre by Andrew Rawnsley on behalf of RISC OS Developments. Andrew’s demonstration in the theatre could only be fairly limited due to time constraints, as well as the status…
 
@@ -1279,7 +1315,7 @@ Jitters.
 
 ## [New KORA Linux Distro to Harness the Power of Local AI](http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI)
 
-via Linux Magazine · 2026-11-12, updated 2026-12-02
+via Linux Magazine · 2026-11-12, updated 2026-12-03
 
 The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.
 
@@ -1306,34 +1342,4 @@ With the aid of the source of Microchess and some detective work, started severa
 via Icon Bar, RISC OS News · 2026-11-12, updated 2026-11-07
 
 If you were inspired by the recent London Show (or looking to catch-up on what you missed), the next developer fireside chat is saturday night (14th November). It is aimed at anyone interested in a very informal event online aimed at RISC OS developers of all levels.
-
-## [Epic Games Targets Linux for New Launcher](http://www.linux-magazine.com/Online/News/Epic-Games-Targets-Linux-for-New-Launcher)
-
-via Linux Magazine · 2026-11-11, updated 2026-12-02
-
-The Epic Games new launcher is still in preview, but it looks to land on several Linux distributions.
-
-## [b.log 2026/11/11 - Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.](https://heyrick.eu/blog/entry/20261111)
-
-via Richard Murray's blog · 2026-11-11, updated 2026-12-01
-
-Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.
-
-## [Jemm v5.87](https://sourceforge.net/p/freedos/news/2026/11/jemm-v587/)
-
-via FreeDOS News · 2026-11-11, updated 2026-12-01
-
-Jemm is an "Expanded Memory Manager" (EMM), based on the source of FreeDOS EMM386. Jemm is split into two versions: Jemm386 is the standard version which also needs an external extended memory manager like HIMEM to be loaded, and JemmEx is the extended version that already has an extended memory manager in it. Japheth recently released a new version of Jemm with several fixes, such as + fixed regression in v5.86: exceptions in PL0 were displayed incorrectly + AHCICD: driver now supports long reads in "raw mode" + Int 15h, ah=87h: returns error 02 instead of 80h if limit out of range. See the [Jemm 5.87 release](https://github.com/Baron-von-Riedesel/Jemm/releases/tag/v5.87) page for the full list of changes, and to download the latest version. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/dos/emm386/jemm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/emm386/jemm/5.87/)
-
-## [JWasm 2.21](https://sourceforge.net/p/freedos/news/2026/11/jwasm-221/)
-
-via FreeDOS News · 2026-11-11, updated 2026-12-01
-
-JWasm is a MASM-compatible assembler that runs under DOS and other operating systems. Japheth has released a new version of JWasm with a bunch of fixes and changes, including: + macro arguments: curly braces now handled Masm-compatible + operator MOD returned wrong results for negative operands + model TINY, predefined symbol `@code`: changed from `_TEXT` to `DGROUP` \+ fixed GPF in jwasm: assembling MOV instruction with destination of type prototype, but without pointer type definition. Check out the full change log and download the latest version on the [JWasm 2.21 release](https://github.com/Baron-von-Riedesel/JWasm/releases/tag/v2.21) page. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/devel/asm/jwasm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/asm/jwasm/2.21/)
-
-## [Microchess for VT100](http://retro.hansotten.nl/microchess-for-vt100/)
-
-via Hans Otten's Retro blog · 2026-11-11, updated 2026-11-20
-
-Microchess for the KIM-1 was one of the first commercial computer games. Sold as listing and later on on cassette. The program runs on a standard KIM-1, using the hex keyboard and seven segment displays. Peter Jennings did a great job! I (Hans Otten) have added a VT100 compatible display routine to the original. A \[…\]
 

@@ -5,10 +5,543 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>02 Dec 26 06:46 -0800</lastBuildDate>
+    <lastBuildDate>03 Dec 26 06:47 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>UK tells public services to stop paying the ransomware racket</title>
+      <link>https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266</link>
+      <description>
+        <![CDATA[Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses]]>
+      </description>
+      <source:markdown>Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=248400&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314266</guid>
+      <category>security</category>
+      <pubDate>Thu, 03 Dec 2026 14:44:00 +0000</pubDate>
+    </item>    <item>
+      <title>Foxconn confirms cyberattack as extortion crew demands $15M</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238</link>
+      <description>
+        <![CDATA[Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data]]>
+      </description>
+      <source:markdown>Apple supplier insists it&#39;s business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=230744&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314238</guid>
+      <category>cyber-crime</category>
+      <pubDate>Thu, 03 Dec 2026 14:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>Windows 11 counts past 9999 and catches Intune policies short</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/03/windows-11-counts-past-9999-and-catches-intune-policies-short/5314232</link>
+      <description>
+        <![CDATA[Four-digit revision caps could flag updated PCs as noncompliant]]>
+      </description>
+      <source:markdown>Four-digit revision caps could flag updated PCs as noncompliant</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1682838&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314232</guid>
+      <category>os platforms</category>
+      <pubDate>Thu, 03 Dec 2026 13:16:00 +0000</pubDate>
+    </item>    <item>
+      <title>Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can</title>
+      <link>https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/</link>
+      <description>
+        <![CDATA[John F. Kennedy Airport's brand-new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums]]>
+      </description>
+      <source:markdown>John F. Kennedy Airport&#39;s brand-new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/sjVUwZig2NtIDWRbFLC9BCIHySY=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/37/b437e9d5-6cc7-4b93-871c-612708917da8/05-haegueyang-0475-2048x1365.jpg" length="281288" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:10:00 +0000</pubDate>
+    </item>    <item>
+      <title>Old disc-burning driver sends Windows 11 PCs into a spin</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197</link>
+      <description>
+        <![CDATA[October's preview update exposes VBS incompatibility, leaving affected systems stuck at boot or repeatedly restarting]]>
+      </description>
+      <source:markdown>October&#39;s preview update exposes VBS incompatibility, leaving affected systems stuck at boot or repeatedly restarting</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252316&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314197</guid>
+      <category>os platforms</category>
+      <pubDate>Thu, 03 Dec 2026 12:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>&#60;span data-lab-text_size_desktop=&#34;44&#34; class=&#34;t44&#34;&#62;UK social security system&#60;/span&#62; restores Universal Credit, but cyberattack recovery drags on</title>
+      <link>https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203</link>
+      <description>
+        <![CDATA[Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack]]>
+      </description>
+      <source:markdown>Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314211&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314203</guid>
+      <category>public sector</category>
+      <pubDate>Thu, 03 Dec 2026 11:46:00 +0000</pubDate>
+    </item>    <item>
+      <title>Tiny Hat puts old PCs back in the game</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940</link>
+      <description>
+        <![CDATA[Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions]]>
+      </description>
+      <source:markdown>Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313947&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313940</guid>
+      <category>os platforms</category>
+      <pubDate>Thu, 03 Dec 2026 11:07:00 +0000</pubDate>
+    </item>    <item>
+      <title>IT guy emailed passwords to his wife, who promptly lost them in a phishing attack</title>
+      <link>https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101</link>
+      <description>
+        <![CDATA[The company lost millions of dollars]]>
+      </description>
+      <source:markdown>The company lost millions of dollars</source:markdown>
+      <dc:creator>Avram Piltch</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314106&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314101</guid>
+      <category>security</category>
+      <pubDate>Thu, 03 Dec 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK government promises British suppliers a bigger slice of cloud spending</title>
+      <link>https://www.theregister.com/public-sector/2026/12/03/uk-government-promises-british-suppliers-a-bigger-slice-of-cloud-spending/5314016</link>
+      <description>
+        <![CDATA[Centralized purchasing returns for another outing, with US giants still dominating]]>
+      </description>
+      <source:markdown>Centralized purchasing returns for another outing, with US giants still dominating</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1683045&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314016</guid>
+      <category>public sector</category>
+      <pubDate>Thu, 03 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>XNU Linux: macOS running under Arm64 Linux</title>
+      <link>https://www.theregister.com/applications/2026/12/03/xnu-linux-macos-running-under-arm64-linux/5313707</link>
+      <description>
+        <![CDATA[Another day, another bot-assisted project breaking boundaries]]>
+      </description>
+      <source:markdown>Another day, another bot-assisted project breaking boundaries</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252245&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313707</guid>
+      <category>applications</category>
+      <pubDate>Thu, 03 Dec 2026 09:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>HPE’s X10000 context graph gives AI agents a place to look</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">PARTNER CONTENT:</span>  HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone]]>
+      </description>
+      <source:markdown>PARTNER CONTENT: HPE says its storage-based index helped agents answer more questions on financial filings while using up to 88 per cent fewer tokens than vector search alone</source:markdown>
+      <dc:creator>Brooke Anderson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5312623&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312621</guid>
+      <category>ai and ml</category>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science</title>
+      <link>https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/</link>
+      <description>
+        <![CDATA[Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]]]>
+      </description>
+      <source:markdown>Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/</guid>
+      <category>Blogs</category>
+      <pubDate>Thu, 03 Dec 2026 07:56:43 +0000</pubDate>
+    </item>    <item>
+      <title>Curiosity Blog, Sols 5077-5083: Investigating the Layers</title>
+      <link>https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/</link>
+      <description>
+        <![CDATA[Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]]]>
+      </description>
+      <source:markdown>Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/</guid>
+      <category>Blogs</category>
+      <pubDate>Thu, 03 Dec 2026 07:12:31 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 3 – The Dragon’s Egg</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon&#8217;s [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/</guid>
+      <category>APOD</category>
+      <pubDate>Thu, 03 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>America’s First Homestead Claim</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</link>
+      <description>
+        <![CDATA[The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.]]>
+      </description>
+      <source:markdown>The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/</guid>
+      <category>Earth Observatory</category>
+      <category>Landsat 9</category>
+      <pubDate>Thu, 03 Dec 2026 05:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>Tech CEO pulls ‘disrespectful and hurtful’ post about mass sackings</title>
+      <link>https://www.theregister.com/on-prem/2026/12/03/tech-ceo-pulls-disrespectful-and-hurtful-post-about-mass-sackings/5314179</link>
+      <description>
+        <![CDATA[Did the usual ‘We’re sorry, the biz needs to change’ but also got a bit dark]]>
+      </description>
+      <source:markdown>Did the usual ‘We’re sorry, the biz needs to change’ but also got a bit dark</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5254719&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314179</guid>
+      <category>on-prem</category>
+      <pubDate>Thu, 03 Dec 2026 04:41:42 +0000</pubDate>
+    </item>    <item>
+      <title>Zoho stops training developers because it doesn’t think they’ll get jobs</title>
+      <link>https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169</link>
+      <description>
+        <![CDATA[Company’s private training college to focus on medical instruments and chips instead]]>
+      </description>
+      <source:markdown>Company’s private training college to focus on medical instruments and chips instead</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314176&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314169</guid>
+      <category>software</category>
+      <pubDate>Thu, 03 Dec 2026 03:15:30 +0000</pubDate>
+    </item>    <item>
+      <title>Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144</link>
+      <description>
+        <![CDATA[Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too]]>
+      </description>
+      <source:markdown>Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5307429&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314144</guid>
+      <category>ai and ml</category>
+      <pubDate>Thu, 03 Dec 2026 00:35:26 +0000</pubDate>
+    </item>    <item>
+      <title>Waymo promises extra Zen ride with AMD tie-up</title>
+      <link>https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119</link>
+      <description>
+        <![CDATA[Google-backed robotaxi service to deploy embedded x86 processors in its vehicles]]>
+      </description>
+      <source:markdown>Google-backed robotaxi service to deploy embedded x86 processors in its vehicles</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=4094168&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314119</guid>
+      <category>systems</category>
+      <pubDate>Wed, 02 Dec 2026 23:14:18 +0000</pubDate>
+    </item>    <item>
+      <title>FreeBSD gets funding to work on secure boot, pkgbase and ports improvements, and more</title>
+      <link>https://www.osnews.com/story/146500/freebsd-gets-funding-to-work-on-secure-boot-pkgbase-and-ports-improvements-and-more/</link>
+      <description>
+        <![CDATA[The FreeBSD Foundation has announced it&#8217;s getting another massive round of funding from the Sovereign Tech Fund, totalling almost half a million euros. There&#8217;s a long list of &#8220;work packages&#8221; the money will be invested in, and many of them are indeed quite welcome. A big focus will be securing the boot process and improving recovery, with FreeBSD working towards proper secure boot support and a better recovery tools for remote systems. Especially secure boot has become the norm now, especially in enterprise environments, so it&#8217;s great to see FreeBSD address this. FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance. There&#8217;s more in the list, so be sure to take a peek to see if your pet issue with FreeBSD is part of this massive funding project. I&#8217;m quite pleased to see FreeBSD getting so much love lately, as alongside Fish Linux and Flag Linux, Demon Linux offers a great alternative to the Linux monoculture.]]>
+      </description>
+      <source:markdown>The FreeBSD Foundation has announced it’s getting another massive round of funding from the Sovereign Tech Fund, totalling almost half a million euros. There’s a long list of “work packages” the money will be invested in, and many of them are indeed quite welcome. A big focus will be securing the boot process and improving recovery, with FreeBSD working towards proper secure boot support and a better recovery tools for remote systems. Especially secure boot has become the norm now, especially in enterprise environments, so it’s great to see FreeBSD address this. FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance. There’s more in the list, so be sure to take a peek to see if your pet issue with FreeBSD is part of this massive funding project. I’m quite pleased to see FreeBSD getting so much love lately, as alongside Fish Linux and Flag Linux, Demon Linux offers a great alternative to the Linux monoculture.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146500</guid>
+      <category>FreeBSD</category>
+      <pubDate>Wed, 02 Dec 2026 23:00:29 +0000</pubDate>
+    </item>    <item>
+      <title>Holding down the power button for 10 seconds to force a shutdown seems to be a Microsoft Surface thing</title>
+      <link>https://www.osnews.com/story/146498/holding-down-the-power-button-for-10-seconds-to-force-a-shutdown-seems-to-be-a-microsoft-surface-thing/</link>
+      <description>
+        <![CDATA[Remember the story of Raymond Chen stating you needed to hold down the power button for 10 seconds or more to force a power-off of a Windows machine? Many of us were confused, since it usually takes only 4-5 seconds of holding down the power button to force a computer to power off. Well, there&#8217;s a new and interesting failure mode making the rounds, and it&#8217;s related to this story: a message from Windows pleading users to, uh, stop holding down the power button. The message reads: &#8220;Please release the power button. We just need a few more seconds to shut down.&#8221; Another variant states &#8220;Please release the power button. We need a few more seconds to shut down. xx% complete.&#8221; This is how I understand it: Windows now gets a signal whenever the user holds the power button. It knows that after 10 or however many seconds, the power will be cut off, no negotiation. So if it knows it won’t finish its jobs by ten seconds, it pleads with the user to stop pressing the button. ↫ Marcin Wichary This is kind of wild, but from the various examples linked to by Wichary, it seems this only affects Microsoft Surface devices. My tentative conclusion, then, is that the idea that you need to hold down the power button for 10 or more seconds to force a shutdown is strictly a Microsoft Surface thing. It would make sense that Raymond Chen, a long-time Microsoft engineer, has probably been using Surface devices pretty much since they came out, and thus has become accustomed to holding down the power button for that long. He&#8217;s an engineer after all, so he probably runs unstable stuff all the time. I think we might have solved this positively excruciating mystery.]]>
+      </description>
+      <source:markdown>Remember the story of Raymond Chen stating you needed to hold down the power button for 10 seconds or more to force a power-off of a Windows machine? Many of us were confused, since it usually takes only 4-5 seconds of holding down the power button to force a computer to power off. Well, there’s a new and interesting failure mode making the rounds, and it’s related to this story: a message from Windows pleading users to, uh, stop holding down the power button. The message reads: “Please release the power button. We just need a few more seconds to shut down.” Another variant states “Please release the power button. We need a few more seconds to shut down. xx% complete.” This is how I understand it: Windows now gets a signal whenever the user holds the power button. It knows that after 10 or however many seconds, the power will be cut off, no negotiation. So if it knows it won’t finish its jobs by ten seconds, it pleads with the user to stop pressing the button. ↫ Marcin Wichary This is kind of wild, but from the various examples linked to by Wichary, it seems this only affects Microsoft Surface devices. My tentative conclusion, then, is that the idea that you need to hold down the power button for 10 or more seconds to force a shutdown is strictly a Microsoft Surface thing. It would make sense that Raymond Chen, a long-time Microsoft engineer, has probably been using Surface devices pretty much since they came out, and thus has become accustomed to holding down the power button for that long. He’s an engineer after all, so he probably runs unstable stuff all the time. I think we might have solved this positively excruciating mystery.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146498</guid>
+      <category>Windows</category>
+      <pubDate>Wed, 02 Dec 2026 22:45:14 +0000</pubDate>
+    </item>    <item>
+      <title>Terminus: 3DO gets impressive brand new first-person shooter</title>
+      <link>https://www.osnews.com/story/146495/terminus-3do-gets-impressive-brand-new-first-person-shooter/</link>
+      <description>
+        <![CDATA[The &#8217;90s were a venerable coming and going of attempts to dethrone Nintendo and Sega, with one of the more intriguing one being the 3DO. This disc-based console, built around an ARM processors and custom graphics chip, was intended to be sold in multiple variants by different companies, but due to a whole variety of factors I&#8217;m not going to dive into today, it became an abject failure. It still had a few fun games, though, and as with every console, failed or no, it has garnered a dedicated community of retro console enthusiasts. So much so, in fact, that a few days ago, a brand new 3DO game was released &#8211; boxed copies and all. Terminus is a First Person Shooter sci-fi horror and was created from the ground up without AI assistance. It was not crowd funded, but created as a self-motivated project. ↫ Terminus&#8217; web page It uses its own completely custom 3D game engine powering a fully 3D environment with a real 3D camera. It has dynamic lightning and shading, non-Euclidean geometry, and enemies that use line-of-sight, react to sound, and more. There&#8217;s one seamless map without loading screens, and both PAL and NTSC are supported. The game runs at a steady 30 frames per second, which is quite impressive. This labour of love really shows what the 3DO could have been capable of had it been given more solid footing in the market, and I am incredibly impressed by what the developers have been able to create here. Sadly, I don&#8217;t have a 3DO, but this game is really making me want to get one.]]>
+      </description>
+      <source:markdown>The ’90s were a venerable coming and going of attempts to dethrone Nintendo and Sega, with one of the more intriguing one being the 3DO. This disc-based console, built around an ARM processors and custom graphics chip, was intended to be sold in multiple variants by different companies, but due to a whole variety of factors I’m not going to dive into today, it became an abject failure. It still had a few fun games, though, and as with every console, failed or no, it has garnered a dedicated community of retro console enthusiasts. So much so, in fact, that a few days ago, a brand new 3DO game was released – boxed copies and all. Terminus is a First Person Shooter sci-fi horror and was created from the ground up without AI assistance. It was not crowd funded, but created as a self-motivated project. ↫ Terminus’ web page It uses its own completely custom 3D game engine powering a fully 3D environment with a real 3D camera. It has dynamic lightning and shading, non-Euclidean geometry, and enemies that use line-of-sight, react to sound, and more. There’s one seamless map without loading screens, and both PAL and NTSC are supported. The game runs at a steady 30 frames per second, which is quite impressive. This labour of love really shows what the 3DO could have been capable of had it been given more solid footing in the market, and I am incredibly impressed by what the developers have been able to create here. Sadly, I don’t have a 3DO, but this game is really making me want to get one.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146495</guid>
+      <category>Games</category>
+      <pubDate>Wed, 02 Dec 2026 22:29:22 +0000</pubDate>
+    </item>    <item>
+      <title>NSA pushes post-quantum cryptography, but quantum computers not the cause</title>
+      <link>https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095</link>
+      <description>
+        <![CDATA[AI-assisted cryptanalysis adds another reason to worry]]>
+      </description>
+      <source:markdown>AI-assisted cryptanalysis adds another reason to worry</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=226933&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314095</guid>
+      <category>security</category>
+      <pubDate>Wed, 02 Dec 2026 21:59:00 +0000</pubDate>
+    </item>    <item>
+      <title>‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year</title>
+      <link>https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</link>
+      <description>
+        <![CDATA[In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [&#8230;]]]>
+      </description>
+      <source:markdown>In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis \[…\]</source:markdown>
+      <dc:creator>Brian Caulfield</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100397</guid>
+      <category>Research</category>
+      <category>Supercomputing</category>
+      <category>Agentic AI</category>
+      <category>Events</category>
+      <category>GTC 2026</category>
+      <category>Open Source</category>
+      <category>Quantum Computing</category>
+      <pubDate>Wed, 02 Dec 2026 21:58:18 +0000</pubDate>
+    </item>    <item>
+      <title>It only took 13 minutes for miscreants with AI agents to compromise an ISP&#39;s servers</title>
+      <link>https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087</link>
+      <description>
+        <![CDATA[And seven other orgs likely fell victim to similar attacks, too]]>
+      </description>
+      <source:markdown>And seven other orgs likely fell victim to similar attacks, too</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5298454&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314087</guid>
+      <category>security</category>
+      <pubDate>Wed, 02 Dec 2026 21:28:00 +0000</pubDate>
+    </item>    <item>
+      <title>Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines</title>
+      <link>https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080</link>
+      <description>
+        <![CDATA[Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters]]>
+      </description>
+      <source:markdown>Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=120305&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314080</guid>
+      <category>networks</category>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>A Ten-Foot-Tall &#39;Vampire&#39; Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests</title>
+      <link>https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/</link>
+      <description>
+        <![CDATA[Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates]]>
+      </description>
+      <source:markdown>Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/ftBc4OMyXcRBGb4Kgu2vSxLZwbM=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/92/9a/929ad920-96da-4012-a49a-d84e04b3eea5/smithsonian_feature_images_34.png" length="681677" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:26:09 +0000</pubDate>
+    </item>    <item>
+      <title>Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms</title>
+      <link>https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012</link>
+      <description>
+        <![CDATA[Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected]]>
+      </description>
+      <source:markdown>Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=261212&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314012</guid>
+      <category>security</category>
+      <pubDate>Wed, 02 Dec 2026 20:23:33 +0000</pubDate>
+    </item>    <item>
+      <title>Expedition 74 Crew Reflects on Mission, Honors Teams on Earth</title>
+      <link>https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/</link>
+      <description>
+        <![CDATA[On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from [&#8230;]]]>
+      </description>
+      <source:markdown>On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from \[…\]</source:markdown>
+      <dc:creator>Sumer Loggins</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1069584</guid>
+      <category>Johnson Space Center</category>
+      <category>Astronauts</category>
+      <category>General</category>
+      <category>International Space Station (ISS)</category>
+      <pubDate>Wed, 02 Dec 2026 20:22:56 +0000</pubDate>
+    </item>    <item>
+      <title>Italy fines security firm €2M for watching the watchmen</title>
+      <link>https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041</link>
+      <description>
+        <![CDATA[Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches]]>
+      </description>
+      <source:markdown>Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn&#39;t undo past breaches</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=253340&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314041</guid>
+      <category>security</category>
+      <pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Pantone&#39;s 2027 Color of the Year Is &#39;Aqua Splash,&#39; a Blue-Green Blast From the Past</title>
+      <link>https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/</link>
+      <description>
+        <![CDATA[The selection, which comes after last year's controversial choice of a white hue called "Blank Canvas," is just one single chroma digit different from the 2003 selection, "Aqua Sky"]]>
+      </description>
+      <source:markdown>The selection, which comes after last year&#39;s controversial choice of a white hue called &#34;Blank Canvas,&#34; is just one single chroma digit different from the 2003 selection, &#34;Aqua Sky&#34;</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/AbFiVgLPPq7Lt7nyO95ykztjbXI=/420x240/filters:focal(600x314:601x315)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d3/79/d3795292-184d-486b-8401-20049ad00687/pantone_aqua_splash_hero_1200x628.jpg" length="1255881" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:44:12 +0000</pubDate>
+    </item>    <item>
+      <title>AWS will let you run Claude on-prem so you don&#39;t have to trust Anthropic with your data</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063</link>
+      <description>
+        <![CDATA[Kibitizing with Claude doesn't mean you have to surrender your crown jewels]]>
+      </description>
+      <source:markdown>Kibitizing with Claude doesn&#39;t mean you have to surrender your crown jewels</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314069&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314063</guid>
+      <category>ai and ml</category>
+      <pubDate>Wed, 02 Dec 2026 18:41:14 +0000</pubDate>
+    </item>    <item>
+      <title>A Historically Black Women&#39;s College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/</link>
+      <description>
+        <![CDATA[The six-foot-long "Harriet Tubman" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork's loss]]>
+      </description>
+      <source:markdown>The six-foot-long &#34;Harriet Tubman&#34; painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork&#39;s loss</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/brdtoWFYV4b78Tcx5Kyb2koHVJw=/420x240/filters:focal(1578x1067:1579x1068)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/99/7499a79d-275a-4ab9-b0a7-7157826d4947/ht.jpg" length="3072000" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:25:39 +0000</pubDate>
+    </item>    <item>
+      <title>Approach Above Africa</title>
+      <link>https://www.nasa.gov/image-article/approach-above-africa/</link>
+      <description>
+        <![CDATA[In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria&#8217;s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including [&#8230;]]]>
+      </description>
+      <source:markdown>In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1069279</guid>
+      <category>Earth</category>
+      <category>International Space Station (ISS)</category>
+      <pubDate>Wed, 02 Dec 2026 18:18:09 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Data Captures El Niño’s Kelvin Waves Off California Coastline</title>
+      <link>https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/</link>
+      <description>
+        <![CDATA[El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in [&#8230;]]]>
+      </description>
+      <source:markdown>El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in \[…\]</source:markdown>
+      <dc:creator>Stephen Carney</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1067782</guid>
+      <category>SWOT (Surface Water and Ocean Topography)</category>
+      <category>Jet Propulsion Laboratory</category>
+      <pubDate>Wed, 02 Dec 2026 17:55:37 +0000</pubDate>
+    </item>    <item>
+      <title>Scientists enlisted gamers to help uncover gut disease links in poop data</title>
+      <link>https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038</link>
+      <description>
+        <![CDATA[Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences]]>
+      </description>
+      <source:markdown>Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314047&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314038</guid>
+      <category>science</category>
+      <pubDate>Wed, 02 Dec 2026 17:34:45 +0000</pubDate>
+    </item>    <item>
+      <title>New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks</title>
+      <link>https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/</link>
+      <description>
+        <![CDATA[Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical]]>
+      </description>
+      <source:markdown>Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/C6yQ5_FrZB2rvlUMPJdaFCf291w=/420x240/filters:focal(1632x1228:1633x1229)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9f/53/9f53d6d7-b66b-434b-8792-d36d0a093bf9/for_weeding_choose_glyphosate.jpg" length="3813899" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:07:28 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Town Hall Schedule at AGU Fall Meeting</title>
+      <link>https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/</link>
+      <description>
+        <![CDATA[American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]]]>
+      </description>
+      <source:markdown>American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#38; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman \[NASA HQ\]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan \[NASAS HQ\] Christopher Neigh \[GSFC\]2007 – West MC6:00 PMNASA Space Weather \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/</guid>
+      <category>Earth</category>
+      <pubDate>Wed, 02 Dec 2026 17:04:56 +0000</pubDate>
+    </item>    <item>
+      <title>Starlink raises the safety bar, sending 1,000 satellites back to Earth</title>
+      <link>https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032</link>
+      <description>
+        <![CDATA[SpaceX promises an oceanward exit, away from 'populated islands']]>
+      </description>
+      <source:markdown>SpaceX promises an oceanward exit, away from &#39;populated islands&#39;</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=257630&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314032</guid>
+      <category>offbeat</category>
+      <pubDate>Wed, 02 Dec 2026 16:46:31 +0000</pubDate>
+    </item>    <item>
+      <title>You&#39;re welcome to Copilot, whether your administrator likes it or not</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006</link>
+      <description>
+        <![CDATA[Welcome email option dropped from Copilot license assignment]]>
+      </description>
+      <source:markdown>Welcome email option dropped from Copilot license assignment</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=261518&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314006</guid>
+      <category>ai and ml</category>
+      <pubDate>Wed, 02 Dec 2026 16:03:00 +0000</pubDate>
+    </item>    <item>
+      <title>You&#39;re scaling content. But can you scale trust?</title>
+      <link>https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> Your logo is now available to anyone with a prompt box]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: Your logo is now available to anyone with a prompt box</source:markdown>
+      <dc:creator>Robin Birtstone</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5312134&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312132</guid>
+      <category>security</category>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>HPE breathes new life into DDR4 memory in servers built for DDR5</title>
+      <link>https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930</link>
+      <description>
+        <![CDATA[CXL expansion cards arrive next July alongside revamped refurbished hardware program and financing offers]]>
+      </description>
+      <source:markdown>CXL expansion cards arrive next July alongside revamped refurbished hardware program and financing offers</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5259665&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313930</guid>
+      <category>systems</category>
+      <pubDate>Wed, 02 Dec 2026 15:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It&#39;s Finally Open to the Public</title>
+      <link>https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/</link>
+      <description>
+        <![CDATA[The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored]]>
+      </description>
+      <source:markdown>The library was part of Trajan&#39;s Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/L8EFVQqY7F8Cm_xENCGT36kLgBM=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3c/13/3c13397d-d06a-49da-a502-acdc8526798e/library.jpg" length="199486" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:19:41 +0000</pubDate>
+    </item>    <item>
+      <title>Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution</title>
+      <link>https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/</link>
+      <description>
+        <![CDATA[A Dutch-born art historian argues that "The Love Letter" and "The Glass of Wine" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre]]>
+      </description>
+      <source:markdown>A Dutch-born art historian argues that &#34;The Love Letter&#34; and &#34;The Glass of Wine&#34; diverge from Vermeer&#39;s distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master&#39;s already tiny oeuvre</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/NzLNhBeqRuf2kRbddNw07I2rVHs=/420x240/filters:focal(1878x1628:1879x1629)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/90/32/9032a0bb-3f16-4812-9bb7-fba03a916fe1/5210525912c_1-2-2.jpg" length="1561873" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:12:22 +0000</pubDate>
+    </item>    <item>
+      <title>Human-Caused Climate Change Made This Year&#39;s Record-Breaking &#39;Super&#39; El Niño Six Times More Likely, Computer Simulations Suggest</title>
+      <link>https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/</link>
+      <description>
+        <![CDATA[The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what happens in the real world]]>
+      </description>
+      <source:markdown>The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what happens in the real world</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/iOa9JAdVIIv9J7s8Txy29lk_yiQ=/420x240/filters:focal(4000x3010:4001x3011)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d4/78/d47833a9-fe1e-48fd-b379-4cdcb67cc57e/md-hasanuzzaman-himel-mz278sna2ek-unsplash.jpg" length="12580452" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>With a Counterexample, Mathematicians Show That It’s an Unfair World</title>
+      <link>https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/</link>
+      <description>
+        <![CDATA[A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.            <p>The post <a href="https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/" target="_blank">With a Counterexample, Mathematicians Show That It’s an Unfair World</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
+      </description>
+      <source:markdown>A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.
+
+The post [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
+      <dc:creator>Erica Klarreich</dc:creator>
+      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169720</guid>
+      <category>Computer Science</category>
+      <category>Mathematics</category>
+      <pubDate>Wed, 02 Dec 2026 14:55:39 +0000</pubDate>
+    </item>    <item>
       <title>NHS shops around for its next data platform while keeping Palantir on board</title>
       <link>https://www.theregister.com/public-sector/2026/12/02/nhs-shops-around-for-its-next-data-platform-while-keeping-palantir-on-board/5313981</link>
       <description>
@@ -111,7 +644,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
     </item>    <item>
-      <title>The Best Heretical Ideas in Networking (so far)</title>
+      <title>The best heretical ideas in networking (so far)</title>
       <link>https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909</link>
       <description>
         <![CDATA[Gigabit networks seemed impractical, and buffer sizing debates raged for ages]]>
@@ -3936,9 +4469,9 @@ The post [Purism Differentiator Series, Part 19: PureOS Store](https://puri.sm/p
       <title>Have Archaeologists Finally Pieced Together the &#39;Parthenon Puzzle,&#39; One of Ancient Greece&#39;s Greatest Mysteries?</title>
       <link>https://www.smithsonianmag.com/smart-news/have-archaeologists-finally-pieced-together-the-parthenon-puzzle-one-of-ancient-greece-greatest-mysteries-180989903/</link>
       <description>
-        <![CDATA[Centuries ago, the Parthenon's east pediment was reduced to rubble. German researchers now believe they have recreated the 39-figure scene depicting the birth of Athena with the help of Roman sarcophagi and 3D printers]]>
+        <![CDATA[Centuries ago, the Parthenon's east pediment was reduced to rubble. With the help of Roman sarcophagi and 3D printers, German researchers now believe they have recreated the 39-figure scene depicting the birth of Athena]]>
       </description>
-      <source:markdown>Centuries ago, the Parthenon&#39;s east pediment was reduced to rubble. German researchers now believe they have recreated the 39-figure scene depicting the birth of Athena with the help of Roman sarcophagi and 3D printers</source:markdown>
+      <source:markdown>Centuries ago, the Parthenon&#39;s east pediment was reduced to rubble. With the help of Roman sarcophagi and 3D printers, German researchers now believe they have recreated the 39-figure scene depicting the birth of Athena</source:markdown>
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/tiVLgsBxPTtlvMOhzpl1DHn56T0=/420x240/filters:focal(1750x867:1751x868)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/22/af/22afdeb0-21f6-4f47-b4bd-ff9cd12a99dd/lh_presse_rekonstruktion_der_figuren_im_ostgiebel_des_parthenon-detail.jpg" length="477993" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/have-archaeologists-finally-pieced-together-the-parthenon-puzzle-one-of-ancient-greece-greatest-mysteries-180989903/</guid>
       <pubDate>Thu, 19 Nov 2026 19:06:45 +0000</pubDate>
@@ -5542,124 +6075,6 @@ The post [The Evolving Story of How Chemistry Became Biology](https://www.quanta
       <guid isPermaLink="false">cid://https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/</guid>
       <category>Blogs</category>
       <pubDate>Thu, 12 Nov 2026 00:41:35 +0000</pubDate>
-    </item>    <item>
-      <title>Haiku gets multifinger touchpad taps</title>
-      <link>https://www.osnews.com/story/146350/haiku-gets-multifinger-touchpad-taps/</link>
-      <description>
-        <![CDATA[We&#8217;re almost halfway through November, but we hadn&#8217;t seen Haiku&#8217;s monthly activity report for October yet. It&#8217;s here now, and there&#8217;s quite a few good things in here, like support for two and three-finger tap gestures on touchpads for right and middle-click, a new driver that adds Universal Flash Storage support, and even some build fixes for Haiku&#8217;s SPARC port as well as some fixes on the RISC-V side. Of course, that&#8217;s just a selection, as there&#8217;s the usual long list of smaller changes, bugfixes, and improvements as well.]]>
-      </description>
-      <source:markdown>We’re almost halfway through November, but we hadn’t seen Haiku’s monthly activity report for October yet. It’s here now, and there’s quite a few good things in here, like support for two and three-finger tap gestures on touchpads for right and middle-click, a new driver that adds Universal Flash Storage support, and even some build fixes for Haiku’s SPARC port as well as some fixes on the RISC-V side. Of course, that’s just a selection, as there’s the usual long list of smaller changes, bugfixes, and improvements as well.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146350</guid>
-      <category>Haiku</category>
-      <pubDate>Wed, 11 Nov 2026 15:22:35 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft releases .NET 11</title>
-      <link>https://www.osnews.com/story/146348/microsoft-releases-net-11/</link>
-      <description>
-        <![CDATA[Today, we’re excited to announce the release of .NET 11! This year’s release makes building modern applications faster, more productive, and has improvements across C# 15, ASP.NET Core, .NET MAUI, and Windows development. With hundreds of runtime optimizations, more responsive SDK tooling, and less overhead in everyday commands, you can spend less time waiting and more time creating. Build richer web and cross-platform applications, take advantage of new C# language features, and explore AI-powered development with improved tools and agentic capabilities. ↫ .NET Team I&#8217;m not going to pretend to care about .NET, but I know many of you have to care on a professional level, because .NET is remarkably popular in places where the spotlights don&#8217;t often shine.]]>
-      </description>
-      <source:markdown>Today, we’re excited to announce the release of .NET 11! This year’s release makes building modern applications faster, more productive, and has improvements across C# 15, ASP.NET Core, .NET MAUI, and Windows development. With hundreds of runtime optimizations, more responsive SDK tooling, and less overhead in everyday commands, you can spend less time waiting and more time creating. Build richer web and cross-platform applications, take advantage of new C# language features, and explore AI-powered development with improved tools and agentic capabilities. ↫ .NET Team I’m not going to pretend to care about .NET, but I know many of you have to care on a professional level, because .NET is remarkably popular in places where the spotlights don’t often shine.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146348</guid>
-      <category>.NET</category>
-      <pubDate>Wed, 11 Nov 2026 15:13:05 +0000</pubDate>
-    </item>    <item>
-      <title>How a Metabolic Spark Could Have Jump-Started Life</title>
-      <link>https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/</link>
-      <description>
-        <![CDATA[Energetic pathways that make and break complex molecules are critical to all life. It’s even possible that these self-sustaining cycles could have been key at life’s beginning.            <p>The post <a href="https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/" target="_blank">How a Metabolic Spark Could Have Jump-Started Life</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
-      </description>
-      <source:markdown>Energetic pathways that make and break complex molecules are critical to all life. It’s even possible that these self-sustaining cycles could have been key at life’s beginning.
-
-The post [How a Metabolic Spark Could Have Jump-Started Life](https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
-      <dc:creator>Jake Buehler</dc:creator>
-      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=168766</guid>
-      <category>Biology</category>
-      <pubDate>Wed, 11 Nov 2026 15:10:30 +0000</pubDate>
-    </item>    <item>
-      <title>What if any process could handle SIGKILL?</title>
-      <link>https://www.osnews.com/story/146346/what-if-any-process-could-handle-sigkill/</link>
-      <description>
-        <![CDATA[An interesting question, and a detailed technical rundown of how to make this happen, which involved building a custom Linux kernel, of course. I really, really enjoy the conclusion. And you know? It turned out fine. Nothing exploded on my system. As I could predict, because this was otherwise impossible, nobody did it. The signal system was setup in such a way that you would most likely realize something you were doing was wrong, and not try it. To pull back further, it is interesting to notice how the rules we all take for granted are just set somewhere in code. They were written by someone, at some point. If there is code restricting you from doing something, someone wrote it. Either they did not think anyone would want to do that thing, or they specifically prevented you from doing it. Those rules are written somewhere, and you can take it in your paws to go sniff around the code, pull out the relevant parts, and hack around the things that bother you. For fun, learning, or convenience. Snoop around. Sniff code. Put your paws in it. Hack shit. ↫ lux at VulpineCitrus Even if there&#8217;s no real reason to do, even if it&#8217;s just to satiate an odd and possibly slightly morbid sense of curiosity, fuck with code.]]>
-      </description>
-      <source:markdown>An interesting question, and a detailed technical rundown of how to make this happen, which involved building a custom Linux kernel, of course. I really, really enjoy the conclusion. And you know? It turned out fine. Nothing exploded on my system. As I could predict, because this was otherwise impossible, nobody did it. The signal system was setup in such a way that you would most likely realize something you were doing was wrong, and not try it. To pull back further, it is interesting to notice how the rules we all take for granted are just set somewhere in code. They were written by someone, at some point. If there is code restricting you from doing something, someone wrote it. Either they did not think anyone would want to do that thing, or they specifically prevented you from doing it. Those rules are written somewhere, and you can take it in your paws to go sniff around the code, pull out the relevant parts, and hack around the things that bother you. For fun, learning, or convenience. Snoop around. Sniff code. Put your paws in it. Hack shit. ↫ lux at VulpineCitrus Even if there’s no real reason to do, even if it’s just to satiate an odd and possibly slightly morbid sense of curiosity, fuck with code.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146346</guid>
-      <category>Linux</category>
-      <pubDate>Wed, 11 Nov 2026 15:10:17 +0000</pubDate>
-    </item>    <item>
-      <title>A Rare Surviving Letter From Martha Washington Sheds Light on Her Young Daughter&#39;s Struggle With Epilepsy</title>
-      <link>https://www.smithsonianmag.com/smart-news/a-rare-surviving-letter-from-martha-washington-sheds-light-on-her-young-daughters-struggle-with-epilepsy-180989858/</link>
-      <description>
-        <![CDATA[Recently obtained by the Library of Congress, the 1760 letter offers positive news about the health of four-year-old Martha Parke Custis, known as Patsy, the stepdaughter of George Washington]]>
-      </description>
-      <source:markdown>Recently obtained by the Library of Congress, the 1760 letter offers positive news about the health of four-year-old Martha Parke Custis, known as Patsy, the stepdaughter of George Washington</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Qgbb2TSvQu_q3tqdJWpd-l89iow=/420x240/filters:focal(3000x2014:3001x2015)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c9/be/c9be560e-8f7c-46d4-b785-e1f955bc43b3/734314.jpg" length="1926776" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-rare-surviving-letter-from-martha-washington-sheds-light-on-her-young-daughters-struggle-with-epilepsy-180989858/</guid>
-      <pubDate>Wed, 11 Nov 2026 13:10:00 +0000</pubDate>
-    </item>    <item>
-      <title>Can scientists reverse your age?</title>
-      <link>https://www.npr.org/2026/11/11/nx-s1-5971828/age-reverse-longevity-disease-eye</link>
-      <description>
-        <![CDATA[Reversing aging may sound like science fiction, but scientists have already found a way to do it—at least, theoretically. Based on a 2012 Nobel-prize winning discovery, researchers are testing whether they can revert diseased cells in the eye back to young and healthy ones. They gave people a drug this year. If it works, it’ll open the door to curing and possibly preventing other age-related diseases. And that led producer <a href="https://www.npr.org/people/985775371/berly-mccoy"target="_blank"   >Berly McCoy</a> to wonder: Could all this research eventually extend our human lifespans? <br/><br/><strong>If you like this episode, check out our episodes on </strong><a href="http://lnk.to/zuBuCU"target="_blank"   ><strong>zombie cells</strong></a><strong>, </strong><a href="http://lnk.to/0ps3t8"target="_blank"   ><strong>why our hair turns gray</strong></a><strong> and </strong><a href="http://lnk.to/oosyhs"target="_blank"   ><strong>why we die</strong></a><strong>.</strong><br/><br/><em>Interested in more science on aging? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>.</em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>Reversing aging may sound like science fiction, but scientists have already found a way to do it—at least, theoretically. Based on a 2012 Nobel-prize winning discovery, researchers are testing whether they can revert diseased cells in the eye back to young and healthy ones. They gave people a drug this year. If it works, it’ll open the door to curing and possibly preventing other age-related diseases. And that led producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) to wonder: Could all this research eventually extend our human lifespans?
-
-**If you like this episode, check out our episodes on** [**zombie cells**](http://lnk.to/zuBuCU) **,** [**why our hair turns gray**](http://lnk.to/0ps3t8) **and** [**why we die**](http://lnk.to/oosyhs) **.**
-
-_Interested in more science on aging? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/c11a4fcd-bae3-4e66-ae53-c01e33212a58/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=c11a4fcd-bae3-4e66-ae53-c01e33212a58&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-5971828&#38;p=510351&#38;d=864&#38;size=13838673" length="13838673" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://7e6299d2-8a48-4cf8-9e4f-d244880a840c</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 11 – NGC 4449: Small Galaxy, Big Impact</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 11 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 4449: [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 11 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 4449: \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/</guid>
-      <category>APOD</category>
-      <pubDate>Wed, 11 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Water Surges Into Navajo Reservoir</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/</link>
-      <description>
-        <![CDATA[Rounds of heavy rain in the U.S. Southwest flooded rivers and rapidly raised New Mexico’s second-largest reservoir.]]>
-      </description>
-      <source:markdown>Rounds of heavy rain in the U.S. Southwest flooded rivers and rapidly raised New Mexico’s second-largest reservoir.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/</guid>
-      <category>Earth Observatory</category>
-      <category>Floods</category>
-      <category>Landsat 9</category>
-      <category>Surface Water</category>
-      <pubDate>Wed, 11 Nov 2026 05:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>AI Helps Recyclers Turn Mixed Waste Into Reusable Material</title>
-      <link>https://blogs.nvidia.com/blog/ai-recycling-startups/</link>
-      <description>
-        <![CDATA[Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.]]>
-      </description>
-      <source:markdown>Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.</source:markdown>
-      <dc:creator>Katie Michel</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99833</guid>
-      <category>AI</category>
-      <category>Robotics</category>
-      <category>AI for Good</category>
-      <category>Computer Vision</category>
-      <category>Healthcare and Life Sciences</category>
-      <category>Inception</category>
-      <category>Jetson</category>
-      <category>Sustainability</category>
-      <category>TensorRT</category>
-      <pubDate>Wed, 11 Nov 2026 03:00:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>02 Dec 26 06:49 -0800</lastBuildDate>
+    <lastBuildDate>03 Dec 26 06:50 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -16,9 +16,9 @@
       </description>
       <source:markdown>The union of two young lovers is threatened by a scheming monk.</source:markdown>
       <dc:creator>Ann Radcliffe</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=feed" length="800675" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian_advanced.epub?source=feed" length="900089" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.kepub.epub?source=feed" length="787729" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=feed" length="800704" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian_advanced.epub?source=feed" length="900116" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.kepub.epub?source=feed" length="787756" type="application/kepub+zip" />
       <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.azw3?source=feed" length="1058896" type="application/x-mobipocket-ebook" />
       <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/text/single-page" length="1148815" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/ann-radcliffe/the-italian</guid>
@@ -447,70 +447,6 @@
       </description>
       <source:markdown>Language: German</source:markdown>
       <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>The hallway : by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79962</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Ein gefährlicher Ausflug : by Arthur Conan Doyle</title>
-      <link>https://www.gutenberg.org/ebooks/79966</link>
-      <description>
-        <![CDATA[Language: German]]>
-      </description>
-      <source:markdown>Language: German</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>The Wreck of the Titan by Morgan Robertson</title>
-      <link>https://www.gutenberg.org/ebooks/24880</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Mothers still by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79964</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Eugene Aram — Volume 04 by Baron Edward Bulwer Lytton Lytton</title>
-      <link>https://www.gutenberg.org/ebooks/7612</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>An English Grammar by William Malone Baskervill and James Witt Sewell</title>
-      <link>https://www.gutenberg.org/ebooks/14006</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>A Pennsylvania bison hunt :</title>
-      <link>https://www.gutenberg.org/ebooks/79963</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Blue law ballads : by Sinners Club</title>
-      <link>https://www.gutenberg.org/ebooks/79965</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Wed, 11 Nov 2026 10:51:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

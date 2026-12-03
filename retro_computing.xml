@@ -5,10 +5,75 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>02 Dec 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>03 Dec 26 06:48 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>WROCC December 2026 meeting - Andrew Youll</title>
+      <link>http://www.iconbar.com/comments/rss/news2438.html</link>
+      <description>
+        <![CDATA[WROCC's December speaker was Andrew Youll making his debut.]]>
+      </description>
+      <source:markdown>WROCC&#39;s December speaker was Andrew Youll making his debut.</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2438.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:36:00 +0000</pubDate>
+    </item>    <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Michael Grunditz goes 64bit</title>
+      <link>http://www.iconbar.com/comments/rss/news2430.html</link>
+      <description>
+        <![CDATA[Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2430.html</guid>
+      <pubDate>Thu, 03 Dec 2026 07:38:00 +0000</pubDate>
+    </item>    <item>
+      <title>Messenger Pro updated again</title>
+      <link>https://www.riscository.com/2026/messenger-pro-10-1/</link>
+      <description>
+        <![CDATA[A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp &#8211; and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better&#8230;]]>
+      </description>
+      <source:markdown>A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11158</guid>
+      <category>Software</category>
+      <category>email</category>
+      <category>Messenger Pro</category>
+      <category>R-Comp</category>
+      <pubDate>Wed, 02 Dec 2026 19:10:18 +0000</pubDate>
+    </item>    <item>
+      <title>RISCOSbits engages in some festive counting</title>
+      <link>https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/</link>
+      <description>
+        <![CDATA[It&#8217;s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the &#8216;Twelve Days of Christmas&#8217;. The offers &#8211; which don&#8217;t include an unnecessarily large collection of birds for you to find a home for &#8211; will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, &#8220;RISCOSbits will&#8230;]]>
+      </description>
+      <source:markdown>It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11154</guid>
+      <category>Announcements</category>
+      <category>Christmas</category>
+      <category>RISCOSbits</category>
+      <pubDate>Wed, 02 Dec 2026 19:07:04 +0000</pubDate>
+    </item>    <item>
+      <title>CachyOS Solves the Anti-Cheat Problem</title>
+      <link>http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem</link>
+      <description>
+        <![CDATA[<p>If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.</p>]]>
+      </description>
+      <source:markdown>If you&#39;re a fan of CachyOS and a gamer, you&#39;ve got more to be thankful for this year.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://f86fbf7361f4e6ce1e647c85d7db5915</guid>
+      <pubDate>Wed, 02 Dec 2026 17:06:27 +0000</pubDate>
+    </item>    <item>
+      <title>What Does the &#34;K&#34; Stand for in KaOS Linux Now?</title>
+      <link>http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now</link>
+      <description>
+        <![CDATA[<p>KaOS Linux has dropped KDE Plasma, but the name remains the same.</p>]]>
+      </description>
+      <source:markdown>KaOS Linux has dropped KDE Plasma, but the name remains the same.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://aca6a1925094a220ec035ffed2b7919e</guid>
+      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
+    </item>    <item>
       <title>RISC OS &#39;Advent&#39; Calendar 2026 - Techwriter goes 64 bit</title>
       <link>http://www.iconbar.com/comments/rss/news2435.html</link>
       <description>
@@ -2514,56 +2579,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <source:markdown>If you were inspired by the recent London Show (or looking to catch-up on what you missed), the next developer fireside chat is saturday night (14th November). It is aimed at anyone interested in a very informal event online aimed at RISC OS developers of all levels.</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2386.html</guid>
       <pubDate>Thu, 12 Nov 2026 05:46:00 +0000</pubDate>
-    </item>    <item>
-      <title>Epic Games Targets Linux for New Launcher</title>
-      <link>http://www.linux-magazine.com/Online/News/Epic-Games-Targets-Linux-for-New-Launcher</link>
-      <description>
-        <![CDATA[<p>The Epic Games new launcher is still in preview, but it looks to land on several Linux distributions.</p>]]>
-      </description>
-      <source:markdown>The Epic Games new launcher is still in preview, but it looks to land on several Linux distributions.</source:markdown>
-      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
-      <guid isPermaLink="false">cid://f0437972b8782201d265c92a103d8ac7</guid>
-      <pubDate>Wed, 11 Nov 2026 22:28:14 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/11/11 - Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.</title>
-      <link>https://heyrick.eu/blog/entry/20261111</link>
-      <description>
-        <![CDATA[Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.]]>
-      </description>
-      <source:markdown>Stupid, What is this?, gcd.bas fails on actual BASIC, TeaBASIC progresses.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261111</guid>
-      <pubDate>Wed, 11 Nov 2026 19:15:15 +0000</pubDate>
-    </item>    <item>
-      <title>Jemm v5.87</title>
-      <link>https://sourceforge.net/p/freedos/news/2026/11/jemm-v587/</link>
-      <description>
-        <![CDATA[<div class="markdown_content"><p>Jemm is an "Expanded Memory Manager" (EMM), based on the source of FreeDOS EMM386. Jemm is split into two versions: Jemm386 is the standard version which also needs an external extended memory manager like HIMEM to be loaded, and JemmEx is the extended version that already has an extended memory manager in it. Japheth recently released a new version of Jemm with several fixes, such as + fixed regression in v5.86: exceptions in PL0 were displayed incorrectly + AHCICD: driver now supports long reads in "raw mode" + Int 15h, ah=87h: returns error 02 instead of 80h if limit out of range. See the <a href="https://github.com/Baron-von-Riedesel/Jemm/releases/tag/v5.87" rel="nofollow">Jemm 5.87 release</a> page for the full list of changes, and to download the latest version. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under <a href="https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/emm386/jemm/5.87/" rel="nofollow">/dos/emm386/jemm</a></p></div>]]>
-      </description>
-      <source:markdown>Jemm is an &#34;Expanded Memory Manager&#34; (EMM), based on the source of FreeDOS EMM386. Jemm is split into two versions: Jemm386 is the standard version which also needs an external extended memory manager like HIMEM to be loaded, and JemmEx is the extended version that already has an extended memory manager in it. Japheth recently released a new version of Jemm with several fixes, such as + fixed regression in v5.86: exceptions in PL0 were displayed incorrectly + AHCICD: driver now supports long reads in &#34;raw mode&#34; + Int 15h, ah=87h: returns error 02 instead of 80h if limit out of range. See the [Jemm 5.87 release](https://github.com/Baron-von-Riedesel/Jemm/releases/tag/v5.87) page for the full list of changes, and to download the latest version. We&#39;ve also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/dos/emm386/jemm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/dos/emm386/jemm/5.87/)</source:markdown>
-      <dc:creator>Jim Hall</dc:creator>
-      <guid isPermaLink="false">cid://https://sourceforge.net1ddba90805eaa056655f42083c788dc7a41b6298</guid>
-      <pubDate>Wed, 11 Nov 2026 15:10:08 +0000</pubDate>
-    </item>    <item>
-      <title>JWasm 2.21</title>
-      <link>https://sourceforge.net/p/freedos/news/2026/11/jwasm-221/</link>
-      <description>
-        <![CDATA[<div class="markdown_content"><p>JWasm is a MASM-compatible assembler that runs under DOS and other operating systems. Japheth has released a new version of JWasm with a bunch of fixes and changes, including: + macro arguments: curly braces now handled Masm-compatible + operator MOD returned wrong results for negative operands + model TINY, predefined symbol <code>@code</code>: changed from <code>_TEXT</code> to <code>DGROUP</code> + fixed GPF in jwasm: assembling MOV instruction with destination of type prototype, but without pointer type definition. Check out the full change log and download the latest version on the <a href="https://github.com/Baron-von-Riedesel/JWasm/releases/tag/v2.21" rel="nofollow">JWasm 2.21 release</a> page. We've also mirrored this version in the FreeDOS Files Archive at Ibiblio, under <a href="https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/asm/jwasm/2.21/" rel="nofollow">/devel/asm/jwasm</a></p></div>]]>
-      </description>
-      <source:markdown>JWasm is a MASM-compatible assembler that runs under DOS and other operating systems. Japheth has released a new version of JWasm with a bunch of fixes and changes, including: + macro arguments: curly braces now handled Masm-compatible + operator MOD returned wrong results for negative operands + model TINY, predefined symbol `@code`: changed from `_TEXT` to `DGROUP` \+ fixed GPF in jwasm: assembling MOV instruction with destination of type prototype, but without pointer type definition. Check out the full change log and download the latest version on the [JWasm 2.21 release](https://github.com/Baron-von-Riedesel/JWasm/releases/tag/v2.21) page. We&#39;ve also mirrored this version in the FreeDOS Files Archive at Ibiblio, under [/devel/asm/jwasm](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/devel/asm/jwasm/2.21/)</source:markdown>
-      <dc:creator>Jim Hall</dc:creator>
-      <guid isPermaLink="false">cid://https://sourceforge.net96ba436e0a06da05b9e64b455c68bf8f89860fb4</guid>
-      <pubDate>Wed, 11 Nov 2026 15:04:46 +0000</pubDate>
-    </item>    <item>
-      <title>Microchess for VT100</title>
-      <link>http://retro.hansotten.nl/microchess-for-vt100/</link>
-      <description>
-        <![CDATA[Microchess for the KIM-1 was one of the first commercial computer games. Sold as listing and later on on cassette. The program runs on a standard KIM-1, using the hex keyboard and seven segment displays. Peter Jennings did a great job! I (Hans Otten) have added a VT100 compatible display routine to the original. A [&#8230;]]]>
-      </description>
-      <source:markdown>Microchess for the KIM-1 was one of the first commercial computer games. Sold as listing and later on on cassette. The program runs on a standard KIM-1, using the hex keyboard and seven segment displays. Peter Jennings did a great job! I (Hans Otten) have added a VT100 compatible display routine to the original. A \[…\]</source:markdown>
-      <dc:creator>hanso</dc:creator>
-      <guid isPermaLink="false">cid://http://retro.hansotten.nl/?p=22718</guid>
-      <category>6502</category>
-      <pubDate>Wed, 11 Nov 2026 14:36:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
