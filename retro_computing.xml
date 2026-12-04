@@ -5,10 +5,29 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>03 Dec 26 06:48 -0800</lastBuildDate>
+    <lastBuildDate>04 Dec 26 06:47 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - 12 days of Christmas from RISCOSbits</title>
+      <link>http://www.iconbar.com/comments/rss/news2437.html</link>
+      <description>
+        <![CDATA[Christmas starts early for RISCOSbits customers with 12 days of special festive offers.]]>
+      </description>
+      <source:markdown>Christmas starts early for RISCOSbits customers with 12 days of special festive offers.</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2437.html</guid>
+      <pubDate>Fri, 04 Dec 2026 05:52:00 +0000</pubDate>
+    </item>    <item>
+      <title>Linux Mint 27 Beta Available for Testing</title>
+      <link>http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing</link>
+      <description>
+        <![CDATA[<p>The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.</p>]]>
+      </description>
+      <source:markdown>The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who&#39;d prefer an alternative desktop.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://6eceb717424cc8f3bd6e7291b3fca2e8</guid>
+      <pubDate>Thu, 03 Dec 2026 17:07:23 +0000</pubDate>
+    </item>    <item>
       <title>WROCC December 2026 meeting - Andrew Youll</title>
       <link>http://www.iconbar.com/comments/rss/news2438.html</link>
       <description>
@@ -2224,9 +2243,9 @@ McKenna&#39;s singular brief was to restore positive cashflow at any cost. The c
       <title>4VIEW text viewer for DOS</title>
       <link>https://sourceforge.net/p/freedos/news/2026/11/4view-text-viewer-for-dos/</link>
       <description>
-        <![CDATA[<div class="markdown_content"><p>4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from <a href="https://github.com/javiergutierrezchamorro/4VIEW" rel="nofollow">4VIEW on GitHub</a>.</p></div>]]>
+        <![CDATA[<div class="markdown_content"><p>4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from <a href="https://github.com/javiergutierrezchamorro/4VIEW" rel="nofollow">4VIEW on GitHub</a>. <em>Updated: Keep an eye on the 4VIEW GitHub for updates. Javier has been providing regular updates with bug fixes!</em></p></div>]]>
       </description>
-      <source:markdown>4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan &#34;Turbo Vision&#34;-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW).</source:markdown>
+      <source:markdown>4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan &#34;Turbo Vision&#34;-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW). _Updated: Keep an eye on the 4VIEW GitHub for updates. Javier has been providing regular updates with bug fixes!_</source:markdown>
       <dc:creator>Jim Hall</dc:creator>
       <guid isPermaLink="false">cid://https://sourceforge.net3e463877163c6c1314e1b72e953a4b4a7aa1b62e</guid>
       <pubDate>Sat, 28 Nov 2026 15:29:27 +0000</pubDate>
@@ -2520,65 +2539,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <source:markdown>The November 2026 Rougol meeting is on Monday.</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2416.html</guid>
       <pubDate>Fri, 13 Nov 2026 06:18:00 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/11/12 - Jitters.</title>
-      <link>https://heyrick.eu/blog/entry/20261112</link>
-      <description>
-        <![CDATA[Jitters.]]>
-      </description>
-      <source:markdown>Jitters.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261112</guid>
-      <pubDate>Thu, 12 Nov 2026 18:51:35 +0000</pubDate>
-    </item>    <item>
-      <title>New KORA Linux Distro to Harness the Power of Local AI</title>
-      <link>http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI</link>
-      <description>
-        <![CDATA[<p>The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.</p>]]>
-      </description>
-      <source:markdown>The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.</source:markdown>
-      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
-      <guid isPermaLink="false">cid://850f25b1b391b96d6c6a7ef0481954b7</guid>
-      <pubDate>Thu, 12 Nov 2026 17:47:22 +0000</pubDate>
-    </item>    <item>
-      <title>Chris Hall will be talking ARM 64 at tonights Bristol RISC OS User Group</title>
-      <link>http://www.iconbar.com/comments/rss/news2422.html</link>
-      <description>
-        <![CDATA[If you are Bristol based and free tonight, Chris Hall is the featured speaker at the Bristol RISC OS User Group November meeting.]]>
-      </description>
-      <source:markdown>If you are Bristol based and free tonight, Chris Hall is the featured speaker at the Bristol RISC OS User Group November meeting.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2422.html</guid>
-      <pubDate>Thu, 12 Nov 2026 13:43:00 +0000</pubDate>
-    </item>    <item>
-      <title>Chessmate for the KIM-1</title>
-      <link>http://retro.hansotten.nl/chessmate-for-the-kim-1/</link>
-      <description>
-        <![CDATA[Since I have a well documented source of the Chessmate ROMs and made a VT100 version of Microchess I made a VT100 version of the VT100. You can download source and papertape version here. ; The Chessmate engine from CHESSMATE.ASM (reconstructed source of ; the 4K ROM, Hans Otten) with the opening book of OPENBOOK.ASM [&#8230;]]]>
-      </description>
-      <source:markdown>Since I have a well documented source of the Chessmate ROMs and made a VT100 version of Microchess I made a VT100 version of the VT100. You can download source and papertape version here. ; The Chessmate engine from CHESSMATE.ASM (reconstructed source of ; the 4K ROM, Hans Otten) with the opening book of OPENBOOK.ASM \[…\]</source:markdown>
-      <dc:creator>hanso</dc:creator>
-      <guid isPermaLink="false">cid://http://retro.hansotten.nl/?p=22729</guid>
-      <category>6502</category>
-      <pubDate>Thu, 12 Nov 2026 13:07:36 +0000</pubDate>
-    </item>    <item>
-      <title>Chessmate ROM reverse engineered</title>
-      <link>http://retro.hansotten.nl/chessmate-rom-reverse-engineered/</link>
-      <description>
-        <![CDATA[With the aid of the source of Microchess and some detective work, started several years ago, I now have a more thorough commnted source of the Chessmate ROMs. You can download here the source of the main ROM and the openings in the 6530-024 RRIOT ROM. ; ; CHESSMATE.ASM &#8211; Commodore Chessmate main ROM ($F000-$FFFF) [&#8230;]]]>
-      </description>
-      <source:markdown>With the aid of the source of Microchess and some detective work, started several years ago, I now have a more thorough commnted source of the Chessmate ROMs. You can download here the source of the main ROM and the openings in the 6530-024 RRIOT ROM. ; ; CHESSMATE.ASM – Commodore Chessmate main ROM ($F000-$FFFF) \[…\]</source:markdown>
-      <dc:creator>hanso</dc:creator>
-      <guid isPermaLink="false">cid://http://retro.hansotten.nl/?p=22730</guid>
-      <category>6502</category>
-      <pubDate>Thu, 12 Nov 2026 12:57:38 +0000</pubDate>
-    </item>    <item>
-      <title>Fireside developer chat on saturday night</title>
-      <link>http://www.iconbar.com/comments/rss/news2386.html</link>
-      <description>
-        <![CDATA[If you were inspired by the recent London Show (or looking to catch-up on what you missed), the next developer fireside chat is saturday night (14th November). It is aimed at anyone interested in a very informal event online aimed at RISC OS developers of all levels.]]>
-      </description>
-      <source:markdown>If you were inspired by the recent London Show (or looking to catch-up on what you missed), the next developer fireside chat is saturday night (14th November). It is aimed at anyone interested in a very informal event online aimed at RISC OS developers of all levels.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2386.html</guid>
-      <pubDate>Thu, 12 Nov 2026 05:46:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

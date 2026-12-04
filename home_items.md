@@ -1,30 +1,214 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Thu, 03 Dec 2026 03:00:17 GMT
+pubDate: Fri, 04 Dec 2026 01:11:45 GMT
 aggregateOf: "home.md"
-dateModified: Thu, 03 Dec 2026 14:48:38 GMT
+dateModified: Fri, 04 Dec 2026 14:48:01 GMT
 itemCount: 381
 generator: antenna/0.2.1
 ---
 
 # Urban Farm
 
+## [What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
+
+via Yard Life blog · 2026-12-04
+
+In North Carolina, lifting an old flowerpot, moving a piece of firewood, or switching on a basement light can reveal ...
+
+[Read more](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70728 "What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes")
+
+The post [What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
+
+via Yard Life blog · 2026-12-04
+
+When temperatures begin dropping across New York, many homeowners spend more time noticing what happens inside their houses. A basement ...
+
+[Read more](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70723 "What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes")
+
+The post [What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Missouri Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-04
+
+A small, reddish insect moving across a Missouri lawn may seem easy to dismiss as an unusually large ant. But ...
+
+[Read more](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/#more-70718 "What Most Missouri Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Missouri Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Illinois Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-04
+
+Southern Illinois has landscapes where a patch of loose sand, a sunny trail, or a strip of bare ground can ...
+
+[Read more](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/#more-70712 "What Most Illinois Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Illinois Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-04
+
+Among the velvet ants recorded in Tennessee, the four-spotted velvet ant, Dasymutilla quadriguttata, offers an interesting example of how much ...
+
+[Read more](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/#more-70704 "What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Kansas Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-04
+
+Kansas has several velvet ant species, and not all of them look exactly alike. A field identification booklet prepared for ...
+
+[Read more](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/#more-70699 "What Most Kansas Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Kansas Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Michigan Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-04
+
+In Michigan, a small black-and-red insect moving across a sandy path, a garden border, or an open patch of lawn ...
+
+[Read more](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/#more-70693 "What Most Michigan Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Michigan Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/)
+
+via Yard Life blog · 2026-12-03, updated 2026-12-04
+
+Velvet ants belong to the family Mutillidae, a group of solitary wasps found in many parts of the world. Their ...
+
+[Read more](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/#more-70685 "What Most Virginia Homeowners Don’t Know About Velvet Ant Venom")
+
+The post [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The 27 Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
+
+## [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/)
+
+via The Gardener's Path · 2026-12-03
+
+Forget shade- and sun-loving plants – are you looking for houseplants that do best in medium light? Discover 23 of the best plants to grow in moderate light exposure indoors, from striking African violets and orchids to elegant weeping figs and satin pothos. We’ll also explain exactly what “medium light” means!
+
+The post [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [What Are Those Grooves in the Road Actually For?](https://www.familyhandyman.com/article/roads-grooves-cut-into-them/)
+
+via Family Handyman Blog · 2026-12-03
+
+Grooves cut into roads and highways serve several purposes, from improving tire traction in wet weather to helping prevent certain accidents.
+
+The post [What Are Those Grooves in the Road Actually For?](https://www.familyhandyman.com/article/roads-grooves-cut-into-them/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [The Real Reason Some Airplane Wings Curl Up at the End](https://www.familyhandyman.com/article/airplanes-winglets-tips-wings/)
+
+via Family Handyman Blog · 2026-12-03
+
+Ever wonder why some airplanes have curved tips on their wings? Learn how winglets reduce drag, save fuel, and improve aircraft performance.
+
+The post [The Real Reason Some Airplane Wings Curl Up at the End](https://www.familyhandyman.com/article/airplanes-winglets-tips-wings/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027](https://www.familyhandyman.com/list/auto-trends-2027/)
+
+via Family Handyman Blog · 2026-12-03
+
+Adiós subscription fees and frivolous modifications. In 2027, it’s all about downsizing and maintenance — plus the return of dashboard control buttons!
+
+The post [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027](https://www.familyhandyman.com/list/auto-trends-2027/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [6 Holiday Card Tips You Should Know Before Mailing Yours Out](https://sunset.com/lifestyle/holiday-card-etiquette-tips)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+There are a few holiday card etiquette tips to keep in mind to make the mailing process a lot easier. An expert tells us the dos and don'ts.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Home & Garden, Decorating & Design, Food & Drink, Gifts & Shopping The Home Coffee Bar Checklist for Better Lattes, Cold Brews, and More From freshly roasted beans to a milk… [Read More](https://sunset.com/)
+
+## [Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2025)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Congratulations to the Gold honorees of the 2025 Sunset International Spirits Competition, decided by a panel of expert judges.
+
+## [Double Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2025)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+The Double Gold winners of the 2025 Sunset International Spirits Competition include exceptional tequilas, whiskeys, gin, and more.
+
+## [Congratulations to the Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2025)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+The winners of the 2025 Sunset International Spirits Competition represent the remarkable range and creativity of today’s spirits industry.
+
+## [Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2024)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+The judges have decided. These are the Gold winners of the 2024 Sunset International Spirits Competition.
+
+## [Double Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2024)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Cheers to the Double Gold winners of the 2024 Sunset International Spirits Competition.
+
+## [These Are the Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2024)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Congratulations to this year’s winners of the 2024 Sunset International Spirits Competition.
+
+## [This Winter, Plan out Your Spring Garden. Here’s What to Tackle.](https://sunset.com/home-garden/garden-basics/winter-garden-prep-for-spring)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Use the cold season to prep your garden for spring. Here are the winter garden tasks you can complete in December and beyond.
+
+## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
+
+## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
+
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
+
+Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
+
 ## [The Ultimate Kid-Friendly Carlsbad Guide for Your Next Legoland Visit](https://sunset.com/travel/travel-tips/kid-friendly-guide-to-san-diego-legoland)
 
-via Sunset Magazine - Living in the West · 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
 
 Tips for a stress-free visit to Legoland plus best places to see and stay when you want to venture outside of the park.
 
 ## [These Holiday Appetizers Will Make Any Gathering Feel Extra Special](https://sunset.com/food-wine/entertaining/christmas-appetizers)
 
-via Sunset Magazine - Living in the West · 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-04
 
 Holiday gatherings are always special. Pull out all the stops and let guests know they’re in for a treat by serving these holiday appetizers.
 
 ## [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/)
 
-via Yard Life blog · 2026-12-03
+via Yard Life blog · 2026-12-03, updated 2026-12-04
 
 Wyoming’s rugged landscape creates plenty of places where wild predators and household pets can cross paths without their owners realizing ...
 
@@ -34,7 +218,7 @@ The post [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://o
 
 ## [What Happens When Bobcats and Domestic Cats Meet in Montana](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-montana/)
 
-via Yard Life blog · 2026-12-03
+via Yard Life blog · 2026-12-03, updated 2026-12-04
 
 Montana’s wildlife does not always stay in the mountains or far beyond the boundaries of rural communities. Along the Yellowstone ...
 
@@ -122,15 +306,9 @@ In Florida, a quiet backyard can become an unexpected meeting place for two clos
 
 The post [What Happens When Coyotes Encounter Your Dog in Florida](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-florida/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
-## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
-
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
-
-Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
-
 ## [You Can Buy Meat Online Direct From These California Farmers](https://californiagrown.org/blog/buy-meat-online/)
 
-via California Grown · 2026-12-02
+via California Grown · 2026-12-02, updated 2026-12-03
 
 California is famous for fresh farm-to-table produce…but what about ranch-to-table? California’s small meat producers are encouraging shoppers to buy meat online, with direct-to-consumer businesses that revolve around relationships and transparency. Here in California, origin matters. Supporting California farmers and producers not only strengthens the local economy. It also helps ensure you’re choosing the highest-quality produce \[…\]
 
@@ -138,25 +316,25 @@ The post [You Can Buy Meat Online Direct From These California Farmers](https://
 
 ## [These Holiday Candles Are the Quickest Way to Make Your House Feel Festive](https://sunset.com/lifestyle/shopping/these-holiday-candles-are-the-quickest-way-to-make-your-house-feel-festive)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 The easiest, quickest way to set the scene at home is by lighting a candle. Set the scene this Christmas season with these holiday candles.
 
 ## [Designers Share Their Biggest Holiday Decorating Pet Peeves](https://sunset.com/home-garden/design/holiday-decorating-pet-peeves)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 Designers share their holiday decorating pet peeves and what they'd suggest people do instead to make their homes festive this season.
 
 ## [The Common Holiday Decorating Mistakes Designers Want You to Avoid](https://sunset.com/home-garden/design/holiday-decorating-mistakes)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 Designers share the common holiday decorating mistakes to avoid when getting your house ready for the festive season.
 
 ## [10 Designer-Approved Tips for Decorating Your Christmas Tree](https://sunset.com/home-garden/design/christmas-tree-decorating-ideas)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 Designers shared their best tips and tricks for decorating Christmas trees, from how to choose the right size to ideas for faux trees.
 
@@ -170,7 +348,7 @@ The post [What Every Driver Should Know About Sharing the Road With Oversized Lo
 
 ## [How to Grow Kale in Containers](https://gardenerspath.com/plants/vegetables/grow-kale-containers/)
 
-via The Gardener's Path · 2026-12-02
+via The Gardener's Path · 2026-12-02, updated 2026-12-03
 
 Will kale grow in containers? Yes, it’s easy to grow in pots and you can enjoy its sweet, green flavor right into winter. With fantastic colors and spectacular leaves, this robust veggie adds beauty and health benefits to your container kitchen garden. Learn how to plant and grow kale in pots and planters in this guide.
 
@@ -178,13 +356,13 @@ The post [How to Grow Kale in Containers](https://gardenerspath.com/plants/veget
 
 ## [How to Plant a Holiday Cutting Garden for Seasonal Decor](https://sunset.com/home-garden/flowers-plants/holiday-cutting-garden-for-seasonal-decor)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 Five ways to grow a cutting garden that helps deck the halls, with fresh greenery, winter color, fragrant foliage, and natural holiday decor.
 
 ## [These 13 Hanukkah Recipes Are a Festival of Latkes, Brisket, and Jelly Doughnuts](https://sunset.com/food-wine/holidays-occasions/hanukkah-recipes-ideas)
 
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
+via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-04
 
 Hanukkah is an opportunity to indulge in oil and starch, and we've got 13 recipes for your favorites: latkes, brisket, sufganiyot, and more.
 
@@ -205,12 +383,6 @@ It's always fun to decorate for the holidays. If you're in need of some inspirat
 via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
 
 What's a Christmas tree without ornaments? Naked, of course. But in all seriousness, these ornaments can give a tree personality.
-
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-02, updated 2026-12-03
-
-Home Tours, Decorating & Design This Los Angeles Designer’s Home Is the Blueprint for How to Do Southwestern Style Right The vision was classic, yet modern nod to the Southwest aesthetic. Read… [Read More](https://sunset.com/)
 
 ## [The Mystery Behind the Painful Velvet Ant Sting in Your New Mexico Backyard](https://ownyardlife.com/the-mystery-behind-the-painful-velvet-ant-sting-in-your-new-mexico-backyard/)
 
@@ -352,7 +524,7 @@ The post [I Thought DIY Would Save Me Money. Sometimes It Absolutely Didn’t](h
 
 ## [How to Plant and Grow Broccolini](https://gardenerspath.com/plants/vegetables/grow-broccolini/)
 
-via The Gardener's Path · 2026-12-01, updated 2026-12-02
+via The Gardener's Path · 2026-12-01, updated 2026-12-03
 
 Tender, crunchy, and sweet with a mildly peppery flavor, broccolini is a hybrid broccoli that is praised for its thin edible flowering shoots which can be harvested multiple times a season. Learn how to grow broccolini in your garden, the best varieties to choose, and enjoy this tasty vegetable all season long.
 
@@ -480,7 +652,7 @@ The post [What Happens When Bobcats and Domestic Cats Meet in Kentucky](https://
 
 ## [Tips for Growing Mint Indoors](https://gardenerspath.com/plants/herbs/grow-mint-indoors/)
 
-via The Gardener's Path · 2026-11-30, updated 2026-12-02
+via The Gardener's Path · 2026-11-30, updated 2026-12-03
 
 Aromatic and zesty, refreshing mint is used to flavor a variety of beverages and foods from mojitos to ice cream. Plants are easily cultivated in the garden and go dormant in cold weather – but you can still enjoy this tasty herb year-round by growing plants inside. Learn the easy steps to grow mint indoors now.
 
@@ -724,7 +896,7 @@ From birria soup dumplings to cinnamon roll focaccia, familiar dishes are gettin
 
 ## [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/)
 
-via The Gardener's Path · 2026-11-28, updated 2026-12-02
+via The Gardener's Path · 2026-11-28, updated 2026-12-03
 
 Did you know that you can grow ginger indoors all year long? In fact, growing ginger in containers alongside your other houseplants is surprisingly easy, and will reward you with a consistent supply of fresh juicy roots. Learn tips and tricks for growing this tropical herb in containers indoors in any climate.
 
@@ -838,7 +1010,7 @@ From brighter bulbs to better evening routines, sleep experts share simple ways 
 
 ## [How to Manage Winter Damage in Yews](https://gardenerspath.com/plants/ornamentals/yew-winter-damage/)
 
-via The Gardener's Path · 2026-11-27, updated 2026-12-02
+via The Gardener's Path · 2026-11-27, updated 2026-12-03
 
 Winter damage can really put a dent in a yew’s evergreen status, often causing the foliage to die and turn brown. In this guide, we’ll cover the various forms winter damage can take in these plants, and provide prevention and treatment strategies for dealing with this unwanted condition. Read more now.
 
@@ -946,7 +1118,7 @@ The post [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Act
 
 ## [How to Grow and Care for Key Lime Pie Plants](https://gardenerspath.com/plants/succulents/grow-key-lime-pie-plant/)
 
-via The Gardener's Path · 2026-11-26, updated 2026-12-02
+via The Gardener's Path · 2026-11-26, updated 2026-12-03
 
 Key lime pie aka crinkle leaf plants are distinctive succulents with attractive foliage and plenty of ornamental flexibility. Whether grown as houseplants or outdoors, they make eye-catching specimens wherever you choose to put them. Learn how to grow and care for key lime pie plants in this guide. Read more now.
 
@@ -1066,7 +1238,7 @@ Our editors are sharing the best deals to shop this Black Friday and Cyber Monda
 
 ## [How to Create a Naturalized Daffodil Planting](https://gardenerspath.com/plants/flowers/naturalizing-daffodils/)
 
-via The Gardener's Path · 2026-11-25, updated 2026-12-02
+via The Gardener's Path · 2026-11-25, updated 2026-12-03
 
 Naturalized daffodils are great for hard-to-landscape areas and can last for decades, providing springtime color year after year. To make these drifts of flowers look like they were designed by nature’s hand rather than your own, you’ll want to plan your layout before you plant in the fall. Keep reading to learn more.
 
@@ -1336,7 +1508,7 @@ The post [Is Heat Escaping Your House? A RISION Thermal Imaging Camera Can Help]
 
 ## [How to Overwinter Garden Geraniums](https://gardenerspath.com/plants/flowers/geranium-winter-care/)
 
-via The Gardener's Path · 2026-11-24, updated 2026-12-02
+via The Gardener's Path · 2026-11-24, updated 2026-12-03
 
 Garden, or zonal geraniums are popular herbaceous perennials in Zones 10 and 11 that grow as annuals in colder regions. Instead of letting them die at season’s end, you can overwinter your plants indoors for planting out the following spring. Learn all you need to know to winter over garden geraniums in this guide.
 
@@ -1476,7 +1648,7 @@ For your next island vacation, book a stay at one of these best hotels in Hawaii
 
 ## [Howard Hatch: A Sacramento History Museum Viral Sensation](https://californiagrown.org/blog/howard-hatch-sacramento-history-museums-viral-sensation/)
 
-via California Grown · 2026-11-23, updated 2026-12-02
+via California Grown · 2026-11-23, updated 2026-12-03
 
 With a printing press, a quick wit, and his signature CA GROWN button, this beloved Sacramento History Museum volunteer proves that some things never go out of style. Meet the man who might be California Grown’s most recognizable fan. At the Sacramento History Museum, history isn’t just something you read about. It’s something you can \[…\]
 
@@ -1584,7 +1756,7 @@ The post [What Most Michigan Homeowners Don’t Know About Stink Bugs in Winter]
 
 ## [How to Grow Butterfly Pea (Blue Tea Flower)](https://gardenerspath.com/plants/flowers/grow-butterfly-pea/)
 
-via The Gardener's Path · 2026-11-22, updated 2026-12-02
+via The Gardener's Path · 2026-11-22, updated 2026-12-03
 
 Butterfly peas have bright, bold blue flowers and can be used as fodder. They also give back to the garden by fixing nitrogen in the soil. The blossoms are edible and they even change color from vibrant blue to brilliant purple when you put them in water and add lemon juice. Learn how to grow butterfly pea in this guide.
 
@@ -2266,7 +2438,7 @@ The post [Coast With the Most](https://www.cnps.org/flora-magazine/hadley-garden
 
 ## [Farm to School – How California Connects Farms and Schools](https://californiagrown.org/blog/what-is-farm-to-school-california/)
 
-via California Grown · 2026-11-18, updated 2026-12-02
+via California Grown · 2026-11-18, updated 2026-12-03
 
 From taste tests to school gardens, here’s how Farm to School puts California-grown food on lunch trays and gives California farmers a market they can count on. Farm to School puts California-grown food on school lunch trays and sparks curiosity about where it’s grown. In practice, that can mean a California-grown persimmon in the cafeteria, \[…\]
 
@@ -2274,7 +2446,7 @@ The post [Farm to School – How California Connects Farms and Schools](https://
 
 ## [What Is California Grown? What the CA GROWN Logo Means](https://californiagrown.org/blog/what-is-california-grown/)
 
-via California Grown · 2026-11-18, updated 2026-12-02
+via California Grown · 2026-11-18, updated 2026-12-03
 
 For 25 years, the blue-and-gold CA GROWN license plate has connected shoppers with California agriculture. But what is California Grown? Here’s what the logo means, what grows in the Golden State, and how to find California-grown products year-round. California Grown turns 25 this year, but you’ve likely seen the logo longer than you’ve known what \[…\]
 
@@ -2282,7 +2454,7 @@ The post [What Is California Grown? What the CA GROWN Logo Means](https://califo
 
 ## [Spork Food Hub Links California Farms to Big Buyers](https://californiagrown.org/blog/spork-food-hub/)
 
-via California Grown · 2026-11-18, updated 2026-12-02
+via California Grown · 2026-11-18, updated 2026-12-03
 
 Meet Spork Food Hub, the farmer-owned Davis food hub that pools produce from California family farms so schools, hospitals, and other large kitchens can buy local. Spork Food Hub helps small California farms sell to customers far bigger than any one of them could serve alone. The farmer-owned food hub in Davis gathers produce from \[…\]
 
@@ -2484,7 +2656,7 @@ The post [Electrical Tape Color Meanings: What Each Color Tells Electricians](ht
 
 ## [The Best Sweet Potato Recipes You’ll Ever Make](https://californiagrown.org/blog/sweet-potato-recipes/)
 
-via California Grown · 2026-11-17, updated 2026-12-02
+via California Grown · 2026-11-17, updated 2026-12-03
 
 Sweet potatoes are perfectly capable of becoming dinner, dessert, fries, or even a cake you would proudly serve to company. California farmers plant roughly 22,000 acres of them every year, and only a small percantge of that crop is destined to be mini marshmallow-topped casserole for the holidays. What follows are insanely delicious sweet potato \[…\]
 
@@ -3115,198 +3287,4 @@ In Missouri, a dark, heavy-bodied snake resting beside a quiet stream or slippin
 [Read more](https://ownyardlife.com/10-water-moccasin-secrets-most-missouri-residents-never-knew/#more-69212 "10 Water Moccasin Secrets Most Missouri Residents Never Knew")
 
 The post [10 Water Moccasin Secrets Most Missouri Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-missouri-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Virginia](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-virginia/)
-
-via Yard Life blog · 2026-11-12, updated 2026-11-13
-
-In Virginia, a dark snake moving through a marsh or disappearing beneath vegetation along a quiet creek can quickly attract ...
-
-[Read more](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-virginia/#more-69205 "10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Virginia")
-
-The post [10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Virginia](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Enjoy Old-Fashioned Farm Fun at Sunflower Pumpkin Patch](https://californiagrown.org/blog/sunflower-pumpkin-patch/)
-
-via California Grown · 2026-11-12, updated 2026-12-02
-
-During the month of October, Sunflower Pumpkin Patch at Cornerstone Farm is Siskiyou County’s hottest ticket. Over 1000 school aged children visit the adorable pumpkin patch for some farm fun, finding the most gorgeous – or ghoulish – gourd, navigating the hay maze, and having some good, old-fashioned fun.  Kirsten Olson, the owner of the \[…\]
-
-The post [Enjoy Old-Fashioned Farm Fun at Sunflower Pumpkin Patch](https://californiagrown.org/blog/sunflower-pumpkin-patch/) appeared first on [California Grown](https://californiagrown.org).
-
-## [The Different Police Sirens You Hear Aren’t Totally Random — Here’s What They Mean](https://www.familyhandyman.com/article/police-siren-sounds/)
-
-via Family Handyman Blog · 2026-11-12, updated 2026-12-03
-
-Police cars use wails, yelps, and other siren tones to alert drivers. Learn what the sounds mean, when officers use them, and how to respond.
-
-The post [The Different Police Sirens You Hear Aren’t Totally Random — Here’s What They Mean](https://www.familyhandyman.com/article/police-siren-sounds/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [A Colorful Legacy: How Babe Farms Changed the Way We Eat Vegetables](https://californiagrown.org/blog/a-colorful-legacy-how-babe-farms-changed-the-way-we-eat-vegetables/)
-
-via California Grown · 2026-11-12, updated 2026-12-02
-
-From colorful baby beets to specialty lettuces and radishes, the Babe Farms has spent four decades cultivating creativity, innovation, and a love of California Grown produce in the Santa Maria Valley. At Babe Farms, vegetables aren’t just something you eat. They’re a canvas for creativity. From jewel-toned beets and colorful radishes to delicate baby lettuces, \[…\]
-
-The post [A Colorful Legacy: How Babe Farms Changed the Way We Eat Vegetables](https://californiagrown.org/blog/a-colorful-legacy-how-babe-farms-changed-the-way-we-eat-vegetables/) appeared first on [California Grown](https://californiagrown.org).
-
-## [6 Ways to Make the Most of Rain in Your Native Plant Garden](https://www.cnps.org/gardening/6-ways-to-make-the-most-of-rain-in-your-native-plant-garden/)
-
-via California Native Plants Society · 2026-11-12, updated 2026-11-25
-
-Rainwater is a precious resource that nourishes native plants and the soil. Find out how to make the most of rain with these six practical tips.
-
-The post [6 Ways to Make the Most of Rain in Your Native Plant Garden](https://www.cnps.org/gardening/6-ways-to-make-the-most-of-rain-in-your-native-plant-garden/) appeared first on [California Native Plant Society](https://www.cnps.org).
-
-## [BAAJA – Another Wolf in Sheep’s Clothing](https://www.cnps.org/conservation/baaja-bill-environmental-protections/)
-
-via California Native Plants Society · 2026-11-12, updated 2026-11-25
-
-What to know about Prop 45's federal look-alike
-
-The post [BAAJA – Another Wolf in Sheep’s Clothing](https://www.cnps.org/conservation/baaja-bill-environmental-protections/) appeared first on [California Native Plant Society](https://www.cnps.org).
-
-## [Learn How to Grow and Care for Cedar Trees](https://gardenerspath.com/plants/landscape-trees/grow-cedars/)
-
-via The Gardener's Path · 2026-11-12, updated 2026-11-23
-
-Cedar trees (Cedrus spp.) add beautiful texture and shape to the garden. As evergreen conifers, they hold that appeal year-round, so it’s easy to see why they’re so popular as a focal point in the landscape. Learn how to grow and care for these majestic conifers in this comprehensive guide. Read more now.
-
-The post [Learn How to Grow and Care for Cedar Trees](https://gardenerspath.com/plants/landscape-trees/grow-cedars/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [Can You Really Turn Your Riding Lawnmower Into a Snow Plow?](https://www.familyhandyman.com/article/riding-lawnmower-snow-plow/)
-
-via Family Handyman Blog · 2026-11-12, updated 2026-12-03
-
-Your riding lawnmower can do double duty this winter by adding a snow plow. Here’s what you need to know before adding a plow to your riding mower.
-
-The post [Can You Really Turn Your Riding Lawnmower Into a Snow Plow?](https://www.familyhandyman.com/article/riding-lawnmower-snow-plow/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Yard Eyesores That Ruin Your Curb Appeal](https://www.familyhandyman.com/article/eyesores-in-yards/)
-
-via Family Handyman Blog · 2026-11-12, updated 2026-12-03
-
-Realtors weigh in on these common yard eyesores that can hurt curb appeal and make a home look less than its best.
-
-The post [Yard Eyesores That Ruin Your Curb Appeal](https://www.familyhandyman.com/article/eyesores-in-yards/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [What Should You Do With Pumpkins After Halloween?](https://www.familyhandyman.com/article/pumpkins-after-halloween/)
-
-via Family Handyman Blog · 2026-11-12, updated 2026-12-03
-
-Should you compost pumpkins after Halloween, toss them in the trash or leave them out for wildlife? Experts explain the options.
-
-The post [What Should You Do With Pumpkins After Halloween?](https://www.familyhandyman.com/article/pumpkins-after-halloween/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [The Garden Was the Starting Point for This S.F. Victorian’s Remodel](https://sunset.com/home-garden/home-tours/windhill-san-francisco-victorian)
-
-via Sunset Magazine - Living in the West · 2026-11-12, updated 2026-11-16
-
-For most renovations, the backyard or garden is the last to get a makeover, but not for this 1908 Victorian in San Francisco.
-
-## [The Gifts Even the Most Discerning Design Enthusiast Will Appreciate](https://sunset.com/lifestyle/shopping/design-gifts)
-
-via Sunset Magazine - Living in the West · 2026-11-12, updated 2026-11-16
-
-Get the design enthusiast in your life these stylish and useful design gifts, from kitchen goods to accessories.
-
-## [10 Hidden Secrets of Wild Rabbits That Missouri Homeowners Rarely Notice](https://ownyardlife.com/10-hidden-secrets-of-wild-rabbits-that-missouri-homeowners-rarely-notice/)
-
-via Yard Life blog · 2026-11-12
-
-In Missouri, a wild rabbit nibbling clover beside a driveway can seem like one of the most ordinary sights in ...
-
-[Read more](https://ownyardlife.com/10-hidden-secrets-of-wild-rabbits-that-missouri-homeowners-rarely-notice/#more-69197 "10 Hidden Secrets of Wild Rabbits That Missouri Homeowners Rarely Notice")
-
-The post [10 Hidden Secrets of Wild Rabbits That Missouri Homeowners Rarely Notice](https://ownyardlife.com/10-hidden-secrets-of-wild-rabbits-that-missouri-homeowners-rarely-notice/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Strange Black Squirrel Behaviors That Surprise Ohio Residents](https://ownyardlife.com/10-strange-black-squirrel-behaviors-that-surprise-ohio-residents/)
-
-via Yard Life blog · 2026-11-12
-
-A black squirrel suddenly racing across an Ohio backyard can make even familiar wildlife look unusual. Its dark coat stands ...
-
-[Read more](https://ownyardlife.com/10-strange-black-squirrel-behaviors-that-surprise-ohio-residents/#more-69190 "10 Strange Black Squirrel Behaviors That Surprise Ohio Residents")
-
-The post [10 Strange Black Squirrel Behaviors That Surprise Ohio Residents](https://ownyardlife.com/10-strange-black-squirrel-behaviors-that-surprise-ohio-residents/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Wild Rabbit Secrets Most Michigan Residents Never Knew](https://ownyardlife.com/10-wild-rabbit-secrets-most-michigan-residents-never-knew/)
-
-via Yard Life blog · 2026-11-12
-
-A rabbit suddenly darting across a Michigan lawn can disappear into the grass almost as quickly as it appeared. One ...
-
-[Read more](https://ownyardlife.com/10-wild-rabbit-secrets-most-michigan-residents-never-knew/#more-69183 "10 Wild Rabbit Secrets Most Michigan Residents Never Knew")
-
-The post [10 Wild Rabbit Secrets Most Michigan Residents Never Knew](https://ownyardlife.com/10-wild-rabbit-secrets-most-michigan-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Black Squirrel Secrets Most Indiana Residents Never Knew](https://ownyardlife.com/10-black-squirrel-secrets-most-indiana-residents-never-knew/)
-
-via Yard Life blog · 2026-11-12
-
-Indiana residents are accustomed to seeing gray squirrels dart across lawns, climb oak trees, and disappear into backyard bird feeders. ...
-
-[Read more](https://ownyardlife.com/10-black-squirrel-secrets-most-indiana-residents-never-knew/#more-69176 "10 Black Squirrel Secrets Most Indiana Residents Never Knew")
-
-The post [10 Black Squirrel Secrets Most Indiana Residents Never Knew](https://ownyardlife.com/10-black-squirrel-secrets-most-indiana-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Strange Water Moccasin Behaviors That Surprise Kentucky Residents](https://ownyardlife.com/10-strange-water-moccasin-behaviors-that-surprise-kentucky-residents/)
-
-via Yard Life blog · 2026-11-12
-
-Kentucky’s rivers, ponds, marshes, and wooded wetlands support a surprising variety of wildlife. Along quiet shorelines, where fallen branches collect ...
-
-[Read more](https://ownyardlife.com/10-strange-water-moccasin-behaviors-that-surprise-kentucky-residents/#more-69169 "10 Strange Water Moccasin Behaviors That Surprise Kentucky Residents")
-
-The post [10 Strange Water Moccasin Behaviors That Surprise Kentucky Residents](https://ownyardlife.com/10-strange-water-moccasin-behaviors-that-surprise-kentucky-residents/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Water Moccasin Secrets Most Oklahoma Residents Never Discovered](https://ownyardlife.com/10-water-moccasin-secrets-most-oklahoma-residents-never-discovered/)
-
-via Yard Life blog · 2026-11-12
-
-Oklahoma is home to an impressive variety of wildlife, from white-tailed deer and wild turkeys to coyotes, bobcats, and numerous ...
-
-[Read more](https://ownyardlife.com/10-water-moccasin-secrets-most-oklahoma-residents-never-discovered/#more-69162 "10 Water Moccasin Secrets Most Oklahoma Residents Never Discovered")
-
-The post [10 Water Moccasin Secrets Most Oklahoma Residents Never Discovered](https://ownyardlife.com/10-water-moccasin-secrets-most-oklahoma-residents-never-discovered/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Little-Known Water Moccasin Facts That Surprise Southern Illinois Residents](https://ownyardlife.com/10-little-known-water-moccasin-facts-that-surprise-southern-illinois-residents/)
-
-via Yard Life blog · 2026-11-12
-
-Southern Illinois has more wetland habitat than many residents realize. Cypress swamps, flooded bottomlands, quiet sloughs, creek edges, and the ...
-
-[Read more](https://ownyardlife.com/10-little-known-water-moccasin-facts-that-surprise-southern-illinois-residents/#more-69155 "10 Little-Known Water Moccasin Facts That Surprise Southern Illinois Residents")
-
-The post [10 Little-Known Water Moccasin Facts That Surprise Southern Illinois Residents](https://ownyardlife.com/10-little-known-water-moccasin-facts-that-surprise-southern-illinois-residents/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Water Moccasin Secrets Most North Carolina Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-north-carolina-residents-never-knew/)
-
-via Yard Life blog · 2026-11-12
-
-Along the edges of North Carolina’s swamps, slow-moving rivers, and quiet coastal wetlands, a dark snake may appear almost motionless ...
-
-[Read more](https://ownyardlife.com/10-water-moccasin-secrets-most-north-carolina-residents-never-knew/#more-69148 "10 Water Moccasin Secrets Most North Carolina Residents Never Knew")
-
-The post [10 Water Moccasin Secrets Most North Carolina Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-north-carolina-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Texas](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-texas/)
-
-via Yard Life blog · 2026-11-12
-
-Along the muddy edges of Texas ponds, wooded creeks, and quiet wetlands, a dark snake may remain almost perfectly still ...
-
-[Read more](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-texas/#more-69141 "10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Texas")
-
-The post [10 Hidden Water Moccasin Facts That Reveal Their Secret Lives in Texas](https://ownyardlife.com/10-hidden-water-moccasin-facts-that-reveal-their-secret-lives-in-texas/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Water Moccasin Secrets Most Tennessee Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-tennessee-residents-never-knew/)
-
-via Yard Life blog · 2026-11-12
-
-Water moccasins have a way of surprising people who spend time around Tennessee’s lakes, rivers, ponds, and wooded wetlands. A ...
-
-[Read more](https://ownyardlife.com/10-water-moccasin-secrets-most-tennessee-residents-never-knew/#more-69135 "10 Water Moccasin Secrets Most Tennessee Residents Never Knew")
-
-The post [10 Water Moccasin Secrets Most Tennessee Residents Never Knew](https://ownyardlife.com/10-water-moccasin-secrets-most-tennessee-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

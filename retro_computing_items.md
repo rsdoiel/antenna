@@ -1,24 +1,36 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Thu, 03 Dec 2026 09:36:00 GMT
+pubDate: Fri, 04 Dec 2026 05:52:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Thu, 03 Dec 2026 14:48:09 GMT
-itemCount: 53
+dateModified: Fri, 04 Dec 2026 14:47:32 GMT
+itemCount: 49
 generator: antenna/0.2.1
 ---
 
 # Retro
 
+## [RISC OS 'Advent' Calendar 2026 - 12 days of Christmas from RISCOSbits](http://www.iconbar.com/comments/rss/news2437.html)
+
+via Icon Bar, RISC OS News · 2026-12-04, updated 2026-11-22
+
+Christmas starts early for RISCOSbits customers with 12 days of special festive offers.
+
+## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
+
+via Linux Magazine · 2026-12-03, updated 2026-12-04
+
+The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
+
 ## [WROCC December 2026 meeting - Andrew Youll](http://www.iconbar.com/comments/rss/news2438.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-22
 
 WROCC's December speaker was Andrew Youll making his debut.
 
 ## [RISC OS 'Advent' Calendar 2026 - Michael Grunditz goes 64bit](http://www.iconbar.com/comments/rss/news2430.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-22
 
 Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -36,25 +48,25 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-03
+via Linux Magazine · 2026-12-02, updated 2026-12-04
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-03
+via Linux Magazine · 2026-12-02, updated 2026-12-04
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
 ## [RISC OS 'Advent' Calendar 2026 - Techwriter goes 64 bit](http://www.iconbar.com/comments/rss/news2435.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-22
 
 What you're seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.
 
 ## [WROCC Newsletter Volume 43:08 reviewed](http://www.iconbar.com/comments/rss/news2434.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-22
 
 If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).
 
@@ -66,7 +78,7 @@ Another bug splattered on the wall.
 
 ## [RISC OS 'Advent' Calendar 2026 - Mark Stephens vibe codes !Claude](http://www.iconbar.com/comments/rss/news2433.html)
 
-via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-22
 
 I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....
 
@@ -78,7 +90,7 @@ For "DOScember," I want to celebrate _real people_ writing programs for DOS! Thi
 
 ## [WROCC December 2026 talk on Wednesday with Andrew Youll](http://www.iconbar.com/comments/rss/news2423.html)
 
-via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-11-30, updated 2026-11-22
 
 The December 2026 WROCC talk is on Wednesday 2nd December and starts at 7.45pm on Zoom. This month the speaker is Andrew Youll.
 
@@ -1127,7 +1139,7 @@ Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
 ## [RISC OS open source developments weekly update (28th November 2026)](http://www.iconbar.com/comments/rss/news2431.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-22
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
@@ -1135,11 +1147,11 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 via FreeDOS News · 2026-11-28, updated 2026-12-01
 
-4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW).
+4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW). _Updated: Keep an eye on the 4VIEW GitHub for updates. Javier has been providing regular updates with bug fixes!_
 
 ## [November 2026 News Summary](http://www.iconbar.com/comments/rss/news2417.html)
 
-via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-11-28, updated 2026-11-22
 
 Some things we noticed this month. What did you see?
 
@@ -1189,7 +1201,7 @@ Windy and rainy, Tea v0.04.
 
 ## [Announcing the TIB 2026 Advent Calendar](http://www.iconbar.com/comments/rss/news2429.html)
 
-via Icon Bar, RISC OS News · 2026-11-22, updated 2026-11-21
+via Icon Bar, RISC OS News · 2026-11-22
 
 For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...
 
@@ -1243,13 +1255,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-03
+via Linux Magazine · 2026-11-19, updated 2026-12-04
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-03
+via Linux Magazine · 2026-11-18, updated 2026-12-04
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -1306,40 +1318,4 @@ AI can be useful.
 via Icon Bar, RISC OS News · 2026-11-13
 
 The November 2026 Rougol meeting is on Monday.
-
-## [b.log 2026/11/12 - Jitters.](https://heyrick.eu/blog/entry/20261112)
-
-via Richard Murray's blog · 2026-11-12, updated 2026-12-01
-
-Jitters.
-
-## [New KORA Linux Distro to Harness the Power of Local AI](http://www.linux-magazine.com/Online/News/New-KORA-Linux-Distro-to-Harness-the-Power-of-Local-AI)
-
-via Linux Magazine · 2026-11-12, updated 2026-12-03
-
-The development team behind CyanogenMod, Android, and Playtron unveils KORA, a Linux distribution built specifically for AI nerds.
-
-## [Chris Hall will be talking ARM 64 at tonights Bristol RISC OS User Group](http://www.iconbar.com/comments/rss/news2422.html)
-
-via Icon Bar, RISC OS News · 2026-11-12
-
-If you are Bristol based and free tonight, Chris Hall is the featured speaker at the Bristol RISC OS User Group November meeting.
-
-## [Chessmate for the KIM-1](http://retro.hansotten.nl/chessmate-for-the-kim-1/)
-
-via Hans Otten's Retro blog · 2026-11-12, updated 2026-11-20
-
-Since I have a well documented source of the Chessmate ROMs and made a VT100 version of Microchess I made a VT100 version of the VT100. You can download source and papertape version here. ; The Chessmate engine from CHESSMATE.ASM (reconstructed source of ; the 4K ROM, Hans Otten) with the opening book of OPENBOOK.ASM \[…\]
-
-## [Chessmate ROM reverse engineered](http://retro.hansotten.nl/chessmate-rom-reverse-engineered/)
-
-via Hans Otten's Retro blog · 2026-11-12, updated 2026-11-20
-
-With the aid of the source of Microchess and some detective work, started several years ago, I now have a more thorough commnted source of the Chessmate ROMs. You can download here the source of the main ROM and the openings in the 6530-024 RRIOT ROM. ; ; CHESSMATE.ASM – Commodore Chessmate main ROM ($F000-$FFFF) \[…\]
-
-## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2386.html)
-
-via Icon Bar, RISC OS News · 2026-11-12, updated 2026-11-07
-
-If you were inspired by the recent London Show (or looking to catch-up on what you missed), the next developer fireside chat is saturday night (14th November). It is aimed at anyone interested in a very informal event online aimed at RISC OS developers of all levels.
 

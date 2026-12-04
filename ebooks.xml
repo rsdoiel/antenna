@@ -5,7 +5,7 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>03 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>04 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -335,118 +335,6 @@
       </description>
       <source:markdown>Language: French</source:markdown>
       <pubDate>Fri, 13 Nov 2026 10:51:19 +0000</pubDate>
-    </item>    <item>
-      <title>Home and garden : by Gertrude Jekyll</title>
-      <link>https://www.gutenberg.org/ebooks/79967</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Arts and crafts in the Middle Ages : by Julia de Wolf Addison</title>
-      <link>https://www.gutenberg.org/ebooks/18212</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Glasshead by Stanley Mullen</title>
-      <link>https://www.gutenberg.org/ebooks/79975</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Inside the shell by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/79969</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>This world is condemned by Ward Botsford</title>
-      <link>https://www.gutenberg.org/ebooks/79980</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>The poems of Ossian by James Macpherson</title>
-      <link>https://www.gutenberg.org/ebooks/79976</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>A gentleman from France : by Clarence Hawkes</title>
-      <link>https://www.gutenberg.org/ebooks/79979</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Historia da origem e do estabelecimento da Inquisição em Portugal : by Alexandre Herculano</title>
-      <link>https://www.gutenberg.org/ebooks/79973</link>
-      <description>
-        <![CDATA[Language: Portuguese]]>
-      </description>
-      <source:markdown>Language: Portuguese</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>The well-fed birds by Richard Rein Smith</title>
-      <link>https://www.gutenberg.org/ebooks/79977</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Scenes in the lives of Saint Philip, Saint Bartholomew, and Saint Thomas, in easy verse.</title>
-      <link>https://www.gutenberg.org/ebooks/79968</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>The Bible and Islam : by Henry Preserved Smith</title>
-      <link>https://www.gutenberg.org/ebooks/79978</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Estudios militares y politicos by José Ibáñez Marín</title>
-      <link>https://www.gutenberg.org/ebooks/79970</link>
-      <description>
-        <![CDATA[Language: Spanish]]>
-      </description>
-      <source:markdown>Language: Spanish</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Sir William : by David Stacton</title>
-      <link>https://www.gutenberg.org/ebooks/79974</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
-    </item>    <item>
-      <title>Die Springprozession und die Wallfahrt zum Grabe des heiligen Willibrord in Echternach by Krier</title>
-      <link>https://www.gutenberg.org/ebooks/79972</link>
-      <description>
-        <![CDATA[Language: German]]>
-      </description>
-      <source:markdown>Language: German</source:markdown>
-      <pubDate>Thu, 12 Nov 2026 10:51:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

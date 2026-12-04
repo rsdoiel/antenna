@@ -1,20 +1,124 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Thu, 03 Dec 2026 13:00:00 GMT
+pubDate: Fri, 04 Dec 2026 10:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Thu, 03 Dec 2026 14:32:12 GMT
-itemCount: 306
+dateModified: Fri, 04 Dec 2026 14:30:25 GMT
+itemCount: 289
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [A 30-foot wall of trash looms in the Mojave Desert. Why won’t anyone clean it up?](https://laist.com/news/climate-environment/adobe-mountain-dumping-desert-antelope-valley)
+
+via The LAist · 2026-12-04
+
+Unsanctioned dumpsites have fouled the Antelope Valley for decades. Officials have been slow to intervene, saying they have limited tools to stop dumpers.
+
+## [Go Metro to Botas y Rave in the Park and the best December events in Los Angeles: December 4-6](https://thesource.metro.net/go-metro-to-botas-y-rave-in-the-park-and-the-best-december-events-in-los-angeles-december-4-6/)
+
+via The Source MTA blog · 2026-12-04
+
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/IMG_4352-scaled.jpg?fit=1200%2C900&ssl=1)Deorro turns Gloria Molina Grand Park into a dance floor, Latino Comics Expo fills MOLAA in Long Beach and Metro Art hosts an artist talk and a poster signing. Hanukkah celebrations and Kings hockey round out the weekend. Metro can get you to all of it. Here’s what’s happening. All Weekend Deorro mixes EDM and \[…\]
+
+## [Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe](https://laist.com/news/politics/justice-department-withdraws-subpoenas-for-los-angeles-county-election-officials-in-criminal-probe)
+
+via The LAist · 2026-12-03
+
+Los Angeles elections officials no longer have to testify as part of a federal criminal investigation the U.S. Department of Justice launched on the eve of the midterms.
+
+## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://laist.com/news/climate-environment/senate-votes-to-revoke-california-law-port-ship-pollution)
+
+via The LAist · 2026-12-03
+
+It's the latest Trump administration attack on the state's clean air rules.
+
+## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
+
+via San Fernando Sun · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
+
+LOS ANGELES (CNS) – President Donald Trump will make a rare visit to Southern California on Friday, to deliver the keynote speech at the 2026 Reagan National Defense Forum at \[…\]
+
+The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [The secret ingredient at LA's best bars? A bottle you can't buy](https://laist.com/news/food/night-on-earth-bar-secret-ingredient)
+
+via The LAist · 2026-12-03
+
+Mike Capoferri works with distillers from New York to Oaxaca to make spirits that exist only at his bars.
+
+## [The El Niño storms battering California's coast are a window into its climate future](https://laist.com/news/climate-environment/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future)
+
+via The LAist · 2026-12-03
+
+Climate scientists say the unusually strong El Niño-driven storms battering California offer a glimpse into the future reality on a warming planet.
+
+## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
+
+via Vandenberg Base News · 2026-12-03, updated 2026-12-04
+
+Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
+
+![A group of people stand and some hold a banner](https://media.defense.gov/2026/Dec/03/2004040365/300/300/0/261130-X-DW038-1014.JPG)
+
+## [A quake with a 4.0 magnitude struck near Manhattan Beach days after larger earthquake](https://laist.com/news/climate-environment/earthquake-manhattan-beach-4-0)
+
+via The LAist · 2026-12-03
+
+We have the details on the shaking you just felt.
+
+## [New deal on LAX People Mover dodges key deadline. Opening for long-delayed train still unclear](https://laist.com/news/transportation/lax-people-mover-deadline)
+
+via The LAist · 2026-12-03, updated 2026-12-04
+
+The agreement pushes back a Dec. 8 deadline that could have led to the contractor being fired.
+
+## [Trump suit is latest in California’s long fight over in-state tuition for undocumented students](https://laist.com/news/education/trump-lawsuit-california-fight-in-state-tuition-undocumented-students)
+
+via The LAist · 2026-12-03
+
+The Trump administration is suing California over a law that allows undocumented students to pay in-state college tuition.
+
+## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://laist.com/news/politics/california-attorney-general-rob-bonta-death-penalty-unconstitutional)
+
+via The LAist · 2026-12-03
+
+Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
+
+## [Immigration advocates are turning to an obscure law to try to sue the Trump administration](https://laist.com/news/politics/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration)
+
+via The LAist · 2026-12-03
+
+People who say they were harmed by President Trump's immigration crackdown are turning to an obscure law from the 1940s in hopes of eventually suing the federal government.
+
+## [Trump administration proposes new school lunch rules and a definition of ultraprocessed food](https://laist.com/news/health/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food)
+
+via The LAist · 2026-12-03
+
+The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.
+
+## [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen)
+
+via L. A. Taco · 2026-12-03
+
+We think storms. They think tuna.
+
+The post [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen) appeared first on [L.A. TACO](https://lataco.com).
 
 ## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring)
 
 via The LAist · 2026-12-03
 
 A California panel on Wednesday approved a $50 million tax credit for Anduril Industries, the fast-growing maker of artificial intelligence-powered weapons.
+
+## [Boba Bear in Koreatown is opening the door to your favorite geek franchises](https://laist.com/news/los-angeles-activities/boba-bear-in-koreatown-is-opening-the-door-to-your-favorite-geek-franchises)
+
+via The LAist · 2026-12-03
+
+Boba Bear and its sister business Bearology host immersive buildouts from popular franchises such as Critical Role, Attack on Titan, Godzilla and K/DA
 
 ## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
 
@@ -146,6 +250,12 @@ via The LAist · 2026-12-02
 
 President Trump has sought to restrict a policy that allows millions of people with incomes slightly above the federal eligibility limit to gain access to food benefits.
 
+## [Can a steakhouse work without the steak? This Venice restaurant thinks so](https://laist.com/news/food/steakhouse-without-steak-venice-restaurant)
+
+via The LAist · 2026-12-02
+
+A meatless steakhouse in Venice and West Hollywood: The Butcher's Daughter's Vegetable Slaughterhouse serves lion's mane steaks and tomato tartare.
+
 ## [President Trump says he is '100%' against decision to rename John Wayne Airport](https://laist.com/news/politics/president-trump-vows-to-block-john-wayne-airport-name-change)
 
 via The LAist · 2026-12-02, updated 2026-12-03
@@ -168,7 +278,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-03
+via Vandenberg Base News · 2026-12-02, updated 2026-12-04
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -176,7 +286,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-03
+via Vandenberg Base News · 2026-12-02, updated 2026-12-04
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -190,7 +300,7 @@ CASTAIC, CA – Rep. George Whitesides (CA-27) issued the following statement in
 
 ## [Metro announces changes to Sepulveda Transit Corridor maintenance facility site selection process following community feedback](https://thesource.metro.net/metro-announces-changes-to-sepulveda-transit-corridor-maintenance-facility-site-selection-process-following-community-feedback/)
 
-via The Source MTA blog · 2026-12-02
+via The Source MTA blog · 2026-12-02, updated 2026-12-04
 
 On October 20, Metro initiated a scoping process for the Sepulveda Transit Corridor Project, which included identification of potential sites for a rail Maintenance and Storage Facility (MSF). The public comment period concluded November 23. Building on the work completed and in response to the more than 6,000 public comments received to date, Metro is changing \[…\]
 
@@ -318,7 +428,7 @@ In the most L.A. fashion, there’s a drive to gather wet weather gear because a
 
 ## [How to ride the Metro in the rain this El Niño season](https://thesource.metro.net/how-to-ride-the-metro-in-the-rain-this-el-nino-season/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-02
+via The Source MTA blog · 2026-11-30, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/pexels-veeterzy-304875-scaled.jpg?fit=1200%2C801&ssl=1)Buses and trains keep rolling when it rains. And let’s be honest: Angelenos don’t exactly drive well in the rain. So, skip the stressful drive and let Metro take you there, dry and cozy. Before I share my Metro-Ologist rainy-day tips, let’s talk about El Niño and what it could mean for our winter. What \[…\]
 
@@ -375,7 +485,7 @@ The SAT administrator said hackers likely used AI tools to get into systems stud
 
 ## [New schedules for some Metro bus and rail lines begin Sunday, December 13](https://thesource.metro.net/new-schedules-for-some-metro-bus-and-rail-lines-begin-sunday-december-13/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-02
+via The Source MTA blog · 2026-11-30, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/service-change-image-scaled.jpg?fit=1200%2C799&ssl=1)As part of our usual twice-yearly service updates, Metro is making changes to some bus and rail schedules beginning Sunday, Dec. 13, to improve reliability, better match service to ridership and make connections easier for riders.  The changes include more frequent early-morning B Line trains, revised bus routes to better connect to the K and \[…\]
 
@@ -479,7 +589,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-03
+via Vandenberg Base News · 2026-11-28, updated 2026-12-04
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -519,7 +629,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-03
+via Vandenberg Base News · 2026-11-27, updated 2026-12-04
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -877,7 +987,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-03
+via Vandenberg Base News · 2026-11-24, updated 2026-12-04
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1035,7 +1145,7 @@ Willie Herrón III’s iconic Centro Joaquin Murieta de Aztlan mural has returne
 
 ## [Metro Board to consider Locally Preferred Alternative for LA River Path project](https://thesource.metro.net/metro-board-to-consider-locally-preferred-alternative-for-la-river-path-project/)
 
-via The Source MTA blog · 2026-11-23, updated 2026-12-02
+via The Source MTA blog · 2026-11-23, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Proposed-Top-of-Bank-Path-with-access-point.png?fit=936%2C648&ssl=1)Metro is recommending Modified Option 2 as the Locally Preferred Alternative (LPA) for the LA River Path Project that would close the eight-mile gap in the walking and bicycle trail between the Elysian Valley and Vernon. Here’s a map of the LPA: Staff are also recommending building two initial segments simultaneously. The northern segment would be \[…\]
 
@@ -1077,7 +1187,7 @@ Here’s how you can help hold our elected officials accountable.
 
 ## [What Metro is studying for a potential rail maintenance facility in Sherman Oaks](https://thesource.metro.net/what-metro-is-studying-for-a-potential-rail-maintenance-facility-in-sherman-oaks/)
 
-via The Source MTA blog · 2026-11-23, updated 2026-12-02
+via The Source MTA blog · 2026-11-23, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/24-1299_Alternative5_mod_IOS-scaled-1.jpg?fit=1124%2C1200&ssl=1)If you’ve been on your socials or following the news this week, you’ve probably heard that Metro is looking at a site that partly includes the parking lots by Westfield Fashion Square mall in Sherman Oaks as a possible location for a rail maintenance facility. Many of you have told us clearly that you oppose \[…\]
 
@@ -1251,7 +1361,7 @@ The post [ICE Watch: Remembering the Summer ICE Took the Parents of Two San Dieg
 
 ## [Go Metro to the LA Auto Show and the best fall events in Los Angeles: November 20-22](https://thesource.metro.net/go-metro-to-the-la-auto-show-and-the-best-fall-events-in-los-angeles-november-20-22/)
 
-via The Source MTA blog · 2026-11-20, updated 2026-12-02
+via The Source MTA blog · 2026-11-20, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/2G3A3068-copy-scaled.jpg?fit=1200%2C800&ssl=1)The LA Auto Show rolls into the Convention Center, USC hosts Maryland at the Coliseum, and women’s college hoops makes its Intuit Dome debut. The Lakers and Chargers are home too, and Long Beach keeps its monthly party going on The Promenade. Skip the parking hunt and let Metro drive. Here’s what’s happening. All Weekend \[…\]
 
@@ -1453,7 +1563,7 @@ One of LA’s oldest restaurants reopens with a new menu, new owners and the sam
 
 ## [You’re Invited to the 11th Annual Union Station Tree Lighting](https://thesource.metro.net/youre-invited-to-the-11th-annual-union-station-tree-lighting/)
 
-via The Source MTA blog · 2026-11-18, updated 2026-12-02
+via The Source MTA blog · 2026-11-18, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/image-1.png?fit=936%2C624&ssl=1)The 11th Annual Tree Lighting Ceremony will take place on Thursday, November 19, from 6 p.m. to 8 p.m. in Union Station’s historic Ticket Concourse, kicking off the holiday season.   Hosted by Charles Phoenix, the event will feature live musical performances from Mariachi Ausente and Lizzy & the Triggermen presented by Metro Art. Santa and \[…\]
 
@@ -1593,7 +1703,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-03
+via Vandenberg Base News · 2026-11-17, updated 2026-12-04
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1659,7 +1769,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-12-03
+via Vandenberg Base News · 2026-11-16, updated 2026-12-04
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1689,7 +1799,7 @@ The post [Gather Around the Table for Santa Clarita’s Thanksgiving Community D
 
 ## [Draft Environmental Document now available for I-405 Sepulveda Pass ExpressLanes project](https://thesource.metro.net/draft-environmental-document-now-available-for-i-405-sepulveda-pass-expresslanes-project/)
 
-via The Source MTA blog · 2026-11-16, updated 2026-12-02
+via The Source MTA blog · 2026-11-16, updated 2026-12-04
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Sepulveda-ExpressLanes-edited.jpg?fit=1082%2C1131&ssl=1)Update: the public comment period has been extended and is through Feb. 2, 2027. Weary of gridlock and soul-sucking traffic on the 405 through the Sepulveda Pass? We’re studying ways to move people more efficiently on the 405 as part of our I-405 Sepulveda Pass ExpressLanes Project. The slides below show the project options under \[…\]
 
@@ -1763,7 +1873,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-12-03
+via Vandenberg Base News · 2026-11-14, updated 2026-12-04
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1920,250 +2030,4 @@ The post [ICE WATCH: The Emotional Toll of Interviewing Detainees As an Immigrat
 via The LAist · 2026-11-13
 
 El Niño is making the California coast much warmer than usual, and scientists are concerned about coastal flooding.
-
-## [These part-time professors make big money teaching dozens of classes online. Are students learning?](https://laist.com/news/education/these-part-time-professors-make-big-money-teaching-dozens-of-classes-online-are-students-learning)
-
-via The LAist · 2026-11-12
-
-As online classes proliferate, community college professors have found a hack — repackaging similar courses for hundreds of students at a time.
-
-## [Go Metro to Camp Flog Gnaw and the best fall events in Los Angeles: November 13-15](https://thesource.metro.net/go-metro-to-camp-flog-gnaw-and-the-best-fall-events-in-los-angeles-november-13-15/)
-
-via The Source MTA blog · 2026-11-12, updated 2026-12-02
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/799308283_1630785628403621_4173385629581106395_n.jpg?fit=1200%2C800&ssl=1)Space Shuttle Endeavour gets its permanent home, Tyler, the Creator throws his carnival at Dodger Stadium and Pasadena closes its streets to cars for CicLAvia. It’s a big weekend, and Metro can get you to all of it without a parking headache. Here’s what’s happening. All Weekend Camp Flog Gnaw takes over the Dodger Stadium \[…\]
-
-## [Our 20 Favorite Diners in Los Angeles](https://lataco.com/best-diners-la)
-
-via L. A. Taco · 2026-11-12, updated 2026-11-18
-
-Where your plates are piled high with hash browns and eggs, and your coffee mugs are always full. These diners have something for everyone while emanating a deep sense of comfort.
-
-The post [Our 20 Favorite Diners in Los Angeles](https://lataco.com/best-diners-la) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Santa Maria-style BBQ: How the Central Coast tradition began](https://laist.com/news/food/santa-maria-style-bbq-how-the-central-coast-tradition-began)
-
-via The LAist · 2026-11-12, updated 2026-11-14
-
-Expect a dry rub, no sauce and a signature grill.
-
-## [Trump administration will fund new research on controversial psychedelic drug ibogaine](https://laist.com/news/politics/trump-administration-will-fund-new-research-on-controversial-psychedelic-drug-ibogaine)
-
-via The LAist · 2026-11-12
-
-Federal officials on Thursday announced new funding to explore the medical potential of ibogaine.
-
-## [Commuters Remember Street Vendors Tragically Killed in NoHo Metro Crash](https://sanfernandosun.com/2026/11/12/commuters-remember-street-vendors-tragically-killed-in-noho-metro-crash/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/20261112_092009-scaled.jpg?fit=1024%2C768&ssl=1)
-
-At the corner of Lankershim and Chandler North boulevards in North Hollywood, outside the NoHo Metro station, a growing memorial with flowers, candles, photos and condolence notes pays tribute to \[…\]
-
-The post [Commuters Remember Street Vendors Tragically Killed in NoHo Metro Crash](https://sanfernandosun.com/2026/11/12/commuters-remember-street-vendors-tragically-killed-in-noho-metro-crash/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Palisades Fire survivors are finding friends and community in new places](https://laist.com/news/climate-environment/palisades-fire-survivors-finding-friends-and-community)
-
-via The LAist · 2026-11-12
-
-Rebuilding homes and rebuilding communities are going hand in hand for survivors of the Palisades Fire. Here’s what a few of them shared with LAist.
-
-## [Jailhouse informant probe warrants more scrutiny of Long Beach case and others, attorney argues](https://laist.com/news/criminal-justice/jailhouse-informants-long-beach-la)
-
-via The LAist · 2026-11-12
-
-An internal affairs investigation of a Long Beach homicide detective revealed gaps in the oversight of the informants.
-
-## [Agency overseeing Amtrak Pacific Surfliner to get $1 million from state to study improvements](https://laist.com/news/transportation/agency-overseeing-amtrak-pacific-surfliner-to-get-1-million-from-state-to-study-improvements)
-
-via The LAist · 2026-11-12
-
-The money will be used to update a 2022 study to reflect changes since then to things like service schedules and needed infrastructure improvements.
-
-## [Shop vintage, grab mariscos at Smorgasburg’s East LA marketplace](https://laist.com/news/los-angeles-activities/shop-vintage-grab-mariscos-at-smorgasburgs-east-la-marketplace)
-
-via The LAist · 2026-11-12
-
-The Eastside Living marketplace at Eugene A. Obregon Park is part of a collaboration between Smorgasburg LA and the county to highlight local vendors.
-
-## [Trump proposed a 'secret weapon' to police colleges. It will soon become reality](https://laist.com/news/education/trump-proposed-a-secret-weapon-to-police-colleges-it-will-soon-become-reality)
-
-via The LAist · 2026-11-12
-
-In a 2023 campaign speech, Trump pledged to reclaim universities from what he called the radical left. His Education Department just finalized a rule to help him do it.
-
-## [Thank You, Santa Clarita](https://santaclarita.gov/blog/2026/11/12/thank-you-santa-clarita/)
-
-via City of Santa Clarita · 2026-11-12, updated 2026-11-25
-
-By Councilwoman Marsha McLean Long before I ever sat on the Santa Clarita City Council, I learned something important about this community: when residents care about an issue, they show up, speak out and work together to make a difference. I know because I was one of them. Before I was elected to the City \[…\]
-
-The post [Thank You, Santa Clarita](https://santaclarita.gov/blog/2026/11/12/thank-you-santa-clarita/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Famed Altadena artist John Outterbridge’s archive burned down. His daughter is asking for help](https://laist.com/news/arts-and-entertainment/la-county-altadena-artist-john-outterbridge-digging-bridge-black-art)
-
-via The LAist · 2026-11-12
-
-John Outterbridge was a pivotal figure in L.A.’s Black arts movement. His daughter Tami is recreating his lost collection for her project “Digging Bridge.”
-
-## [Several local races are still too close to call. Could we see recounts?](https://laist.com/news/politics/la-county-general-election-recount-local-races-too-close-to-call)
-
-via The LAist · 2026-11-12
-
-Unlike other states, there’s no automatic recount threshold in California.
-
-## [Democratic Socialists of America candidates are winning big in Southern California](https://laist.com/news/politics/democratic-socialists-of-america-candidates-are-winning-big-in-southern-california)
-
-via The LAist · 2026-11-12
-
-A majority of the candidates backed by local chapters are topping their races, including in L.A., Burbank and Santa Ana.
-
-## [Nithya Raman’s big Olympics promise: Reduce street homelessness by 50%](https://laist.com/news/housing-homelessness/nithya-ramans-big-olympics-promise-reduce-street-homelessness-by-50)
-
-via The LAist · 2026-11-12
-
-The mayor-elect has pledged to cut the number of tents and encampments in half by the summer of 2028.
-
-## [10 food-related gifts that exude LA this holiday season](https://laist.com/news/los-angeles-activities/gift-guide-2026-10-food-related-gifts-that-exude-la-this-holiday-season)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-Got a food obsessive in your life? Gab Chabrán hand-picked 10 gifts that celebrate our dynamic food scene.
-
-## [Books for young readers from preschool to high school](https://laist.com/news/los-angeles-activities/2026-kids-book-gift-guide-southern-california-authors-illustrators)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-Our 2026 favorites for young readers include picture books, graphic novels and young adult titles.
-
-## [Purrfect picks for pets and those who love them](https://laist.com/news/los-angeles-activities/gift-guide-2026-pets-cats-dogs)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-How do you convey gratitude for warm snuggles, boundless enthusiasm, undying loyalty, surreptitious side-eye and unconditional love? We’ve got a few ideas …
-
-## [Smart picks for those anticipating a wet and rainy El Niño](https://laist.com/news/los-angeles-activities/gift-guide-2026-smart-picks-wet-rainy-weather-el-nino)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-Winter is coming — and this year, it's bringing an uninvited guest. The El Niño climate pattern could bring rain, rain and more rain to SoCal this season.
-
-## [Explore LA — mementos, accessories and an app inspired by SoCal](https://laist.com/news/los-angeles-activities/gift-guide-2026-explore-la-mementos-accessories-apps)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-Cool gift ideas based on our Explore LA stories.
-
-## [AirTalk host Larry Mantle's book recommendations](https://laist.com/news/los-angeles-activities/gift-guide-2026-airtalk-host-larry-mantle-book-recommendations)
-
-via The LAist · 2026-11-12, updated 2026-11-21
-
-Mantle is back again with his annual book recommendations, many with deep Southern California ties.
-
-## [Higher-Income Parents More Likely to Use AI, Encourage Teens to Do the Same](https://www.rand.org/news/press/2026/11/higher-income-parents-more-likely-to-use-ai-encourage.html)
-
-via RAND press releases · 2026-11-12
-
-The share of parents using artificial intelligence for work or personal reasons rose from 54% in 2025 to 72% in 2026. But that number jumped to 84% in families earning $150,000 or more. Those parents were also more likely than lower-income parents to encourage AI use for schoolwork.
-
-## [El Desfile Anual del Día de los Veteranos Pone el Focoen los Veteranos judíos](https://sanfernandosun.com/2026/11/11/el-desfile-anual-del-dia-de-los-veteranos-pone-el-focoen-los-veteranos-judios/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/PXL_20261111_195418670-1-scaled.jpg?fit=1024%2C771&ssl=1)
-
-Entre los muchos vehículos que recorrieron Laurel Canyon Boulevard en el 23.º Desfile Anual de Veteranos del Valle de San Fernando, ante las olas de aplausos y los gritos de \[…\]
-
-The post [El Desfile Anual del Día de los Veteranos Pone el Focoen los Veteranos judíos](https://sanfernandosun.com/2026/11/11/el-desfile-anual-del-dia-de-los-veteranos-pone-el-focoen-los-veteranos-judios/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Día de los Veteranos: Apoyar a Quienes Enfrentan las Heridas Invisibles del TEPT](https://sanfernandosun.com/2026/11/11/dia-de-los-veteranos-apoyar-a-quienes-enfrentan-las-heridas-invisibles-del-tept/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/PTSD-1.jpg?fit=1000%2C730&ssl=1)
-
-El Valle de San Fernando conmemoró el Día de los Veteranos el miércoles 11 de noviembre para honrar a los hombres y mujeres que han servido en las Fuerzas Armadas \[…\]
-
-The post [Día de los Veteranos: Apoyar a Quienes Enfrentan las Heridas Invisibles del TEPT](https://sanfernandosun.com/2026/11/11/dia-de-los-veteranos-apoyar-a-quienes-enfrentan-las-heridas-invisibles-del-tept/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/11/11/horoscopo-293/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-ARIES (21 de mar – 19 de abr) Intenta sacar la emoción de tu toma de decisiones esta semana, Aries. Lidera con la cabeza en lugar del corazón, especialmente cuando \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/11/11/horoscopo-293/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 12 de noviembre, 2026](https://sanfernandosun.com/2026/11/11/eventos-locales-semana-de-12-de-noviembre-2026/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-Viernes, 13 de noviembre Noche de Trivia de Amigos Bodevi Wine and Espresso Bar 909 San Fernando Rd. San Fernando 7 p.m. – 9 p.m. ¡Trae a tus amigos y \[…\]
-
-The post [EVENTOS Locales – Semana de  12 de noviembre, 2026](https://sanfernandosun.com/2026/11/11/eventos-locales-semana-de-12-de-noviembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La Familia de Gabriel Fernández Desafía la Decisión de Newsom de Conmutar Sentencias de Muerte en California](https://sanfernandosun.com/2026/11/11/la-familia-de-gabriel-fernandez-desafia-la-decision-de-newsom-de-conmutar-sentencias-de-muerte-en-california/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/1000029165-e1794462801992.jpg?fit=1024%2C940&ssl=1)
-
-La Criminal Justice Legal Foundation (CJLF) tiene actualmente una petición de desafío que podría anteceder una demanda en nombre de familiares de la víctima del asesinato del niño de 8 \[…\]
-
-The post [La Familia de Gabriel Fernández Desafía la Decisión de Newsom de Conmutar Sentencias de Muerte en California](https://sanfernandosun.com/2026/11/11/la-familia-de-gabriel-fernandez-desafia-la-decision-de-newsom-de-conmutar-sentencias-de-muerte-en-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dos de los Principales Legisladores del Noreste del Valle de San Fernando Emiten Comunicados Sobre Stephen Miller Como Jefe De Gabinete de la Casa Blanca](https://sanfernandosun.com/2026/11/11/dos-de-los-principales-legisladores-del-noreste-del-valle-de-san-fernando-emiten-comunicados-sobre-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-El senador estatal Alex Padilla y la congresista Luz Rivas crecieron en Pacoima y se graduaron de la Escuela Preparatoria San Fernando. Ambos asistieron al Instituto Tecnológico de Massachusetts (MIT), \[…\]
-
-The post [Dos de los Principales Legisladores del Noreste del Valle de San Fernando Emiten Comunicados Sobre Stephen Miller Como Jefe De Gabinete de la Casa Blanca](https://sanfernandosun.com/2026/11/11/dos-de-los-principales-legisladores-del-noreste-del-valle-de-san-fernando-emiten-comunicados-sobre-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Miembros de la Comunidad Expresan Preocupaciones al Contratar al Próximo Jefe de la SFPD](https://sanfernandosun.com/2026/11/11/miembros-de-la-comunidad-expresan-preocupaciones-al-contratar-al-proximo-jefe-de-la-sfpd/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Meeting-03-e1794462527312.jpg?fit=1024%2C768&ssl=1)
-
-Durante una reunión comunitaria en la Ciudad de San Fernando la semana pasada, residentes dieron su opinión sobre sus preocupaciones respecto a la contratación del próximo jefe permanente del Departamento \[…\]
-
-The post [Miembros de la Comunidad Expresan Preocupaciones al Contratar al Próximo Jefe de la SFPD](https://sanfernandosun.com/2026/11/11/miembros-de-la-comunidad-expresan-preocupaciones-al-contratar-al-proximo-jefe-de-la-sfpd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Miembro del Consejo Blumenfield, Líderes Comunitarios Abren el Primer Parque Autosuficiente de LA](https://sanfernandosun.com/2026/11/11/miembro-del-consejo-blumenfield-lideres-comunitarios-abren-el-primer-parque-autosuficiente-de-la/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-15
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Caballero-Wetlands-1-e1794462387201.jpeg?fit=1024%2C625&ssl=1)
-
-El recién inaugurado parque Caballero Creek en Reseda es “el primer parque autosuficiente en Los Ángeles”, que utiliza energía solar para captar y limpiar agua para el riego, anunciaron funcionarios \[…\]
-
-The post [Miembro del Consejo Blumenfield, Líderes Comunitarios Abren el Primer Parque Autosuficiente de LA](https://sanfernandosun.com/2026/11/11/miembro-del-consejo-blumenfield-lideres-comunitarios-abren-el-primer-parque-autosuficiente-de-la/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La Temporada Navideña Llega Justo Después de las Celebraciones del Día de los Muertos](https://sanfernandosun.com/2026/11/11/la-temporada-navidena-llega-justo-despues-de-las-celebraciones-del-dia-de-los-muertos/)
-
-via San Fernando Sun · 2026-11-12, updated 2026-11-13
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Calaca-02-Credit-Courtesy-of-Lalo-Garcia.jpg?fit=768%2C1024&ssl=1)
-
-La temporada de festividades ha llegado y Acción de Gracias y Navidad están por llegar, después de muchas celebraciones del Día de los Muertos, que se extienden cada año más \[…\]
-
-The post [La Temporada Navideña Llega Justo Después de las Celebraciones del Día de los Muertos](https://sanfernandosun.com/2026/11/11/la-temporada-navidena-llega-justo-despues-de-las-celebraciones-del-dia-de-los-muertos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Fernandeño Tataviam Completa la Primera Fase para Lograr el Reconocimiento Federal](https://sanfernandosun.com/2026/11/11/fernandeno-tataviam-completa-la-primera-fase-para-lograr-el-reconocimiento-federal/)
-
-via San Fernando Sun · 2026-11-12
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/20261023_185305-scaled-e1794462046716.jpg?fit=1024%2C798&ssl=1)
-
-Durante más de 150 años, líderes de la Banda Fernandeño Tataviam de Indios Misioneros (FTBMI) han solicitado el reconocimiento federal para proteger los derechos de su pueblo, que vio cómo \[…\]
-
-The post [Fernandeño Tataviam Completa la Primera Fase para Lograr el Reconocimiento Federal](https://sanfernandosun.com/2026/11/11/fernandeno-tataviam-completa-la-primera-fase-para-lograr-el-reconocimiento-federal/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [The Original Pantry Cafe returns with a new menu and mission](https://laist.com/news/food/the-original-pantry-cafe-returns-with-a-new-menu-and-mission)
-
-via The LAist · 2026-11-12
-
-The century-old diner brings back its pancakes and coleslaw, plus new dishes like a fried chicken sandwich. Profits support unhoused Angelenos.
 

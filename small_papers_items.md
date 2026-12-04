@@ -1,18 +1,48 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 03 Dec 2026 13:00:20 GMT
+pubDate: Fri, 04 Dec 2026 13:00:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Thu, 03 Dec 2026 14:50:08 GMT
-itemCount: 104
+dateModified: Fri, 04 Dec 2026 14:49:27 GMT
+itemCount: 93
 generator: antenna/0.2.1
 ---
 
 # Small Papers
 
+## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
+
+via Long Beach Post · 2026-12-04
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03135238/020425-rob-bonta-presser-fg-cm-03-150067-yhsuihyp-250722-2O9pVRHI-1024x683.webp)
+
+Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
+
+The post [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
+
+LOS ANGELES (CNS) – President Donald Trump will make a rare visit to Southern California on Friday, to deliver the keynote speech at the 2026 Reagan National Defense Forum at \[…\]
+
+The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting)
+
+via Long Beach Post · 2026-12-03, updated 2026-12-04
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03131442/4ee18ea0-4b37-47cd-9a72-6fee6117df9b-931981-dogbxjf5-305177-8tZdmViF-1024x625.jpg)
+
+The suspect refused to come out but came to the window to give officers the finger.
+
+The post [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges)
 
-via Long Beach Post · 2026-12-03
+via Long Beach Post · 2026-12-03, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02135140/ap26335777409337-501059-jyehq19n-040747-LVTfUKK0-1024x682.jpg)
 
@@ -116,7 +146,7 @@ The post [Temporada de influenza empezó antes, pero aún hay tiempo para proteg
 
 ## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach)
 
-via Long Beach Post · 2026-12-03
+via Long Beach Post · 2026-12-03, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02163735/ap26262098703382-833877-jyorocni-027359-qApuX4ba-1024x683.jpg)
 
@@ -126,7 +156,7 @@ The post [AI weapons maker Anduril gets $50 million tax break to finish Long Bea
 
 ## [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-03
+via Long Beach Post · 2026-12-02, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02113553/02dec26-flood-9096-600063-fiapux5i-851692-kQJeJ2Yj-1024x663.jpg)
 
@@ -136,7 +166,7 @@ The post [Stubborn flooding keeps 710 Freeway closed even after record-breaking 
 
 ## [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-03
+via Long Beach Post · 2026-12-02, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01131354/05-del-amo-boulevard-and-orange-avenue-intersection-october-2026-256359-z2xwbqba-481097-sJgw91mU-1024x676.jpg)
 
@@ -154,7 +184,7 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appea
 
 ## [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-03
+via Long Beach Post · 2026-12-02, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01161830/35773d3f-6b6d-4bea-8a57-6852dd182449-550771-hvy8pue2-210863-NhknYoVv-1024x625.jpg)
 
@@ -164,7 +194,7 @@ The post [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Free
 
 ## [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-03
+via Long Beach Post · 2026-12-01, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/07122147/07oct26-speed-639-437045-hujhf5ws-599983-DRiUQNDJ-1024x600.jpg)
 
@@ -174,7 +204,7 @@ The post [If two cars blow past a speed camera, who gets the ticket? You asked; 
 
 ## [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-03
+via Long Beach Post · 2026-12-01, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/06210901/06oct26-voice-7176-354199-ykdqzpxb-191227-VfEDbuNf-1024x663.jpg)
 
@@ -184,7 +214,7 @@ The post [Long Beach lays groundwork to kick more people out of rowdy City Counc
 
 ## [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area)
 
-via Long Beach Post · 2026-12-01, updated 2026-12-03
+via Long Beach Post · 2026-12-01, updated 2026-12-04
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01093403/flooding-feb-1-2024-952209-7d58wcmx-379370-VhbzvHfn-1024x636.jpg)
 
@@ -887,138 +917,4 @@ via Long Beach Post · 2026-11-13, updated 2026-11-17
 Gov. Gavin Newsom’s commutations of death sentences marked how far California has changed on criminal justice over three decades. Yet the death penalty remains part of a contradictory status quo.
 
 The post [What’s the future of the death penalty in California after Newsom’s clemency?](https://lbpost.com/news/whats-next-death-penalty-california-newsom) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Commuters Remember Street Vendors Tragically Killed in NoHo Metro Crash](https://sanfernandosun.com/2026/11/12/commuters-remember-street-vendors-tragically-killed-in-noho-metro-crash/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/20261112_092009-scaled.jpg?fit=1024%2C768&ssl=1)
-
-At the corner of Lankershim and Chandler North boulevards in North Hollywood, outside the NoHo Metro station, a growing memorial with flowers, candles, photos and condolence notes pays tribute to \[…\]
-
-The post [Commuters Remember Street Vendors Tragically Killed in NoHo Metro Crash](https://sanfernandosun.com/2026/11/12/commuters-remember-street-vendors-tragically-killed-in-noho-metro-crash/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Residents want a crackdown on trucks cutting through neighborhoods during bridge closure](https://lbpost.com/news/health/trucks-neighborhoods-vincent-thomas-bridge-closure-crackdown)
-
-via Long Beach Post · 2026-11-12, updated 2026-11-17
-
-![](https://img.lbpost.com/wp-content/uploads/2020/08/03100646/Trucks_5847-scaled.jpg)
-
-West Long Beach is already burdened with pollution. Locals say drivers taking illegal detours will make it worse.
-
-The post [Residents want a crackdown on trucks cutting through neighborhoods during bridge closure](https://lbpost.com/news/health/trucks-neighborhoods-vincent-thomas-bridge-closure-crackdown) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [White House confronts Long Beach congressman over planned probes, claiming possible ‘criminality’](https://lbpost.com/news/politics/white-house-confronts-long-beach-congressman-over-planned-probes-claiming-possible-criminality)
-
-via Long Beach Post · 2026-11-12, updated 2026-11-17
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/12075528/ap26315676897061-586351-ftoemtwz-235195-x9MJoGbA-1024x683.jpg)
-
-In response to the warning, Rep. Robert Garcia has doubled down, saying the White House was “thin-skinned” and couldn't “take any sort of heat.”
-
-The post [White House confronts Long Beach congressman over planned probes, claiming possible ‘criminality’](https://lbpost.com/news/politics/white-house-confronts-long-beach-congressman-over-planned-probes-claiming-possible-criminality) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [These part-time professors make big money teaching dozens of classes online. Are their students learning?](https://lbpost.com/news/education/these-part-time-professors-make-big-money-teaching-dozens-of-classes-online-are-their-students-learning)
-
-via Long Beach Post · 2026-11-12, updated 2026-11-17
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/12073341/adjunct-extremes-ah-cm-03-994278-9ibmvygv-324246-ywdDkmuD-1024x682.webp)
-
-There are no rules governing how many classes community college professors can teach. Some are cashing in.
-
-The post [These part-time professors make big money teaching dozens of classes online. Are their students learning?](https://lbpost.com/news/education/these-part-time-professors-make-big-money-teaching-dozens-of-classes-online-are-their-students-learning) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [El Desfile Anual del Día de los Veteranos Pone el Focoen los Veteranos judíos](https://sanfernandosun.com/2026/11/11/el-desfile-anual-del-dia-de-los-veteranos-pone-el-focoen-los-veteranos-judios/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/PXL_20261111_195418670-1-scaled.jpg?fit=1024%2C771&ssl=1)
-
-Entre los muchos vehículos que recorrieron Laurel Canyon Boulevard en el 23.º Desfile Anual de Veteranos del Valle de San Fernando, ante las olas de aplausos y los gritos de \[…\]
-
-The post [El Desfile Anual del Día de los Veteranos Pone el Focoen los Veteranos judíos](https://sanfernandosun.com/2026/11/11/el-desfile-anual-del-dia-de-los-veteranos-pone-el-focoen-los-veteranos-judios/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Día de los Veteranos: Apoyar a Quienes Enfrentan las Heridas Invisibles del TEPT](https://sanfernandosun.com/2026/11/11/dia-de-los-veteranos-apoyar-a-quienes-enfrentan-las-heridas-invisibles-del-tept/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/PTSD-1.jpg?fit=1000%2C730&ssl=1)
-
-El Valle de San Fernando conmemoró el Día de los Veteranos el miércoles 11 de noviembre para honrar a los hombres y mujeres que han servido en las Fuerzas Armadas \[…\]
-
-The post [Día de los Veteranos: Apoyar a Quienes Enfrentan las Heridas Invisibles del TEPT](https://sanfernandosun.com/2026/11/11/dia-de-los-veteranos-apoyar-a-quienes-enfrentan-las-heridas-invisibles-del-tept/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/11/11/horoscopo-293/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-ARIES (21 de mar – 19 de abr) Intenta sacar la emoción de tu toma de decisiones esta semana, Aries. Lidera con la cabeza en lugar del corazón, especialmente cuando \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/11/11/horoscopo-293/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 12 de noviembre, 2026](https://sanfernandosun.com/2026/11/11/eventos-locales-semana-de-12-de-noviembre-2026/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-Viernes, 13 de noviembre Noche de Trivia de Amigos Bodevi Wine and Espresso Bar 909 San Fernando Rd. San Fernando 7 p.m. – 9 p.m. ¡Trae a tus amigos y \[…\]
-
-The post [EVENTOS Locales – Semana de  12 de noviembre, 2026](https://sanfernandosun.com/2026/11/11/eventos-locales-semana-de-12-de-noviembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La Familia de Gabriel Fernández Desafía la Decisión de Newsom de Conmutar Sentencias de Muerte en California](https://sanfernandosun.com/2026/11/11/la-familia-de-gabriel-fernandez-desafia-la-decision-de-newsom-de-conmutar-sentencias-de-muerte-en-california/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/1000029165-e1794462801992.jpg?fit=1024%2C940&ssl=1)
-
-La Criminal Justice Legal Foundation (CJLF) tiene actualmente una petición de desafío que podría anteceder una demanda en nombre de familiares de la víctima del asesinato del niño de 8 \[…\]
-
-The post [La Familia de Gabriel Fernández Desafía la Decisión de Newsom de Conmutar Sentencias de Muerte en California](https://sanfernandosun.com/2026/11/11/la-familia-de-gabriel-fernandez-desafia-la-decision-de-newsom-de-conmutar-sentencias-de-muerte-en-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dos de los Principales Legisladores del Noreste del Valle de San Fernando Emiten Comunicados Sobre Stephen Miller Como Jefe De Gabinete de la Casa Blanca](https://sanfernandosun.com/2026/11/11/dos-de-los-principales-legisladores-del-noreste-del-valle-de-san-fernando-emiten-comunicados-sobre-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-El senador estatal Alex Padilla y la congresista Luz Rivas crecieron en Pacoima y se graduaron de la Escuela Preparatoria San Fernando. Ambos asistieron al Instituto Tecnológico de Massachusetts (MIT), \[…\]
-
-The post [Dos de los Principales Legisladores del Noreste del Valle de San Fernando Emiten Comunicados Sobre Stephen Miller Como Jefe De Gabinete de la Casa Blanca](https://sanfernandosun.com/2026/11/11/dos-de-los-principales-legisladores-del-noreste-del-valle-de-san-fernando-emiten-comunicados-sobre-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Miembros de la Comunidad Expresan Preocupaciones al Contratar al Próximo Jefe de la SFPD](https://sanfernandosun.com/2026/11/11/miembros-de-la-comunidad-expresan-preocupaciones-al-contratar-al-proximo-jefe-de-la-sfpd/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Meeting-03-e1794462527312.jpg?fit=1024%2C768&ssl=1)
-
-Durante una reunión comunitaria en la Ciudad de San Fernando la semana pasada, residentes dieron su opinión sobre sus preocupaciones respecto a la contratación del próximo jefe permanente del Departamento \[…\]
-
-The post [Miembros de la Comunidad Expresan Preocupaciones al Contratar al Próximo Jefe de la SFPD](https://sanfernandosun.com/2026/11/11/miembros-de-la-comunidad-expresan-preocupaciones-al-contratar-al-proximo-jefe-de-la-sfpd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Miembro del Consejo Blumenfield, Líderes Comunitarios Abren el Primer Parque Autosuficiente de LA](https://sanfernandosun.com/2026/11/11/miembro-del-consejo-blumenfield-lideres-comunitarios-abren-el-primer-parque-autosuficiente-de-la/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-15
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Caballero-Wetlands-1-e1794462387201.jpeg?fit=1024%2C625&ssl=1)
-
-El recién inaugurado parque Caballero Creek en Reseda es “el primer parque autosuficiente en Los Ángeles”, que utiliza energía solar para captar y limpiar agua para el riego, anunciaron funcionarios \[…\]
-
-The post [Miembro del Consejo Blumenfield, Líderes Comunitarios Abren el Primer Parque Autosuficiente de LA](https://sanfernandosun.com/2026/11/11/miembro-del-consejo-blumenfield-lideres-comunitarios-abren-el-primer-parque-autosuficiente-de-la/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La Temporada Navideña Llega Justo Después de las Celebraciones del Día de los Muertos](https://sanfernandosun.com/2026/11/11/la-temporada-navidena-llega-justo-despues-de-las-celebraciones-del-dia-de-los-muertos/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12, updated 2026-11-13
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Calaca-02-Credit-Courtesy-of-Lalo-Garcia.jpg?fit=768%2C1024&ssl=1)
-
-La temporada de festividades ha llegado y Acción de Gracias y Navidad están por llegar, después de muchas celebraciones del Día de los Muertos, que se extienden cada año más \[…\]
-
-The post [La Temporada Navideña Llega Justo Después de las Celebraciones del Día de los Muertos](https://sanfernandosun.com/2026/11/11/la-temporada-navidena-llega-justo-despues-de-las-celebraciones-del-dia-de-los-muertos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Fernandeño Tataviam Completa la Primera Fase para Lograr el Reconocimiento Federal](https://sanfernandosun.com/2026/11/11/fernandeno-tataviam-completa-la-primera-fase-para-lograr-el-reconocimiento-federal/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-12
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/20261023_185305-scaled-e1794462046716.jpg?fit=1024%2C798&ssl=1)
-
-Durante más de 150 años, líderes de la Banda Fernandeño Tataviam de Indios Misioneros (FTBMI) han solicitado el reconocimiento federal para proteger los derechos de su pueblo, que vio cómo \[…\]
-
-The post [Fernandeño Tataviam Completa la Primera Fase para Lograr el Reconocimiento Federal](https://sanfernandosun.com/2026/11/11/fernandeno-tataviam-completa-la-primera-fase-para-lograr-el-reconocimiento-federal/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

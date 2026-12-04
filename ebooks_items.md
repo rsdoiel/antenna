@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Tue, 01 Dec 2026 22:15:35 GMT
 aggregateOf: "ebooks.md"
-dateModified: Thu, 03 Dec 2026 14:50:02 GMT
-itemCount: 47
+dateModified: Fri, 04 Dec 2026 14:49:22 GMT
+itemCount: 33
 generator: antenna/0.2.1
 ---
 
@@ -207,88 +207,4 @@ Language: English
 via Project Gutenberg (New Books) · 2026-11-13
 
 Language: French
-
-## [Home and garden : by Gertrude Jekyll](https://www.gutenberg.org/ebooks/79967)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Arts and crafts in the Middle Ages : by Julia de Wolf Addison](https://www.gutenberg.org/ebooks/18212)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Glasshead by Stanley Mullen](https://www.gutenberg.org/ebooks/79975)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Inside the shell by Helen R. Hull](https://www.gutenberg.org/ebooks/79969)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [This world is condemned by Ward Botsford](https://www.gutenberg.org/ebooks/79980)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [The poems of Ossian by James Macpherson](https://www.gutenberg.org/ebooks/79976)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [A gentleman from France : by Clarence Hawkes](https://www.gutenberg.org/ebooks/79979)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Historia da origem e do estabelecimento da Inquisição em Portugal : by Alexandre Herculano](https://www.gutenberg.org/ebooks/79973)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: Portuguese
-
-## [The well-fed birds by Richard Rein Smith](https://www.gutenberg.org/ebooks/79977)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Scenes in the lives of Saint Philip, Saint Bartholomew, and Saint Thomas, in easy verse.](https://www.gutenberg.org/ebooks/79968)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [The Bible and Islam : by Henry Preserved Smith](https://www.gutenberg.org/ebooks/79978)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Estudios militares y politicos by José Ibáñez Marín](https://www.gutenberg.org/ebooks/79970)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: Spanish
-
-## [Sir William : by David Stacton](https://www.gutenberg.org/ebooks/79974)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: English
-
-## [Die Springprozession und die Wallfahrt zum Grabe des heiligen Willibrord in Echternach by Krier](https://www.gutenberg.org/ebooks/79972)
-
-via Project Gutenberg (New Books) · 2026-11-12
-
-Language: German
 
