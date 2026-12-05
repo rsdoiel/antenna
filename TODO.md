@@ -22,3 +22,9 @@ title: Getting Things Done
 - [ ] 3 column output on wide screens
 - [ ] Render the Antenna content as a Gopher/Gemini site.
 
+## GitHub
+
+- [ ] issue #? Better support the Markdown-Web
+      the page themes for the website need to include the link with a rel="alternative" pointing at the 
+      Markdown version of the HTML pages.
+
