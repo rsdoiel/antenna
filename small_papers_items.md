@@ -1,14 +1,34 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Fri, 04 Dec 2026 13:00:00 GMT
+pubDate: Fri, 04 Dec 2026 20:56:09 GMT
 aggregateOf: "small_papers.md"
-dateModified: Fri, 04 Dec 2026 14:49:27 GMT
-itemCount: 93
+dateModified: Sat, 05 Dec 2026 14:48:40 GMT
+itemCount: 91
 generator: antenna/0.2.1
 ---
 
 # Small Papers
+
+## [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract)
+
+via Long Beach Post · 2026-12-04
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/04125208/cfa-strike-scprbrightspotcdn-802398-6enfygw9-188181-KuhErrFo-1024x683.webp)
+
+Around 97% of the union voted to authorize a strike.
+
+The post [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports)
+
+via Long Beach Post · 2026-12-04
+
+![](https://img.lbpost.com/wp-content/uploads/2020/10/14120903/0929-Helicopter-488.jpg)
+
+It's the latest Trump administration attack on the state's clean air rules.
+
+The post [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
 
@@ -877,44 +897,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-15, upda
 LAKE BALBOA – One of the most underrated elements of football is the energy a team brings to pre-game warmups. The King-Drew Magnet High School Eagles (from the Willowbrook section \[…\]
 
 The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Long Beach will escape the worst of next week’s rainstorms, forecasters say](https://lbpost.com/news/el-nino/rain-forecast-long-beach-tides-el-nino)
-
-via Long Beach Post · 2026-11-13, updated 2026-11-18
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/10/21113659/10-14-25-rainbow-4-734818-oepu6hv7-225386-8hXOBsAX-1024x693.jpg)
-
-Forecasts originally had Long Beach included in the string of Pacific storms that experts warned would bring heavy rain, high surf and potential flooding to the region from Thursday to next Saturday.
-
-The post [Long Beach will escape the worst of next week’s rainstorms, forecasters say](https://lbpost.com/news/el-nino/rain-forecast-long-beach-tides-el-nino) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Political newcomer wins LBCC board seat against opponent with major establishment backing](https://lbpost.com/news/politics/elections/political-newcomer-wins-lbcc-board-seat-against-opponent-with-major-establishment-backing)
-
-via Long Beach Post · 2026-11-13, updated 2026-11-18
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/13105755/cropped-lbcccandidate-249-nguyen-514225-nqwecdzw-895758-loe406vr-scaled-608263-yq4x5ucx-912700-NZQqWmaE-1024x710.jpg)
-
-Huy “Henry” Nguyen got crucial support from the faculty union, helping him defeat a candidate endorsed by most of Long Beach’s politicians.
-
-The post [Political newcomer wins LBCC board seat against opponent with major establishment backing](https://lbpost.com/news/politics/elections/political-newcomer-wins-lbcc-board-seat-against-opponent-with-major-establishment-backing) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [California’s ‘record-shattering’ marine heat wave means threat of coastal flooding will stick around](https://lbpost.com/news/el-nino/tides-christmas-thanksgiving-marine-heat-wave)
-
-via Long Beach Post · 2026-11-13, updated 2026-11-18
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/29124134/27oct26-john-063-103494-bkaacapz-744172-8AOUauGD-1024x568.jpg)
-
-King tides are expected during Thanksgiving week and around Christmas. We've got resources to help you prepare at LBPost.com/elnino.
-
-The post [California’s ‘record-shattering’ marine heat wave means threat of coastal flooding will stick around](https://lbpost.com/news/el-nino/tides-christmas-thanksgiving-marine-heat-wave) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [What’s the future of the death penalty in California after Newsom’s clemency?](https://lbpost.com/news/whats-next-death-penalty-california-newsom)
-
-via Long Beach Post · 2026-11-13, updated 2026-11-17
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/13064808/ap-sanquentin-2016-01-447226-wokoopus-083547-eJAmbCp1-1024x682.webp)
-
-Gov. Gavin Newsom’s commutations of death sentences marked how far California has changed on criminal justice over three decades. Yet the death penalty remains part of a contradictory status quo.
-
-The post [What’s the future of the death penalty in California after Newsom’s clemency?](https://lbpost.com/news/whats-next-death-penalty-california-newsom) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

@@ -3,8 +3,8 @@ title: "Writing"
 description: "Writing and writing tools."
 pubDate: Tue, 01 Dec 2026 20:28:07 GMT
 aggregateOf: "writing.md"
-dateModified: Thu, 03 Dec 2026 14:50:50 GMT
-itemCount: 9
+dateModified: Sat, 05 Dec 2026 14:49:23 GMT
+itemCount: 8
 generator: antenna/0.2.1
 ---
 
@@ -63,10 +63,4 @@ via John August blog · 2026-11-17, updated 2026-12-02
 John and Craig confront the Seven Deadly Sins, particularly envy. How does envy work both as a driver of character action and a reality that writers face in their careers? We also answer some listener questions about unpaid labor, adapting material from a tweet or instagram post, and equating writing to time at the gym. \[…\]
 
 The post [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-other-deadly-sins) first appeared on [John August](https://johnaugust.com).
-
-## [Are Westlaw Headnotes Like Banana Costumes?](https://www.authorsalliance.org/2026/11/13/are-westlaw-headnotes-like-banana-costumes/)
-
-via Author's Union blog · 2026-11-13, updated 2026-11-20
-
-No decision has a stronger claim to being this year’s worst copyright decision than the Third Circuit’s precedential opinion in Thomson Reuters v. ROSS. Though the case ostensibly involves two legal research companies, the court’s ruling could broadly impact authors’ ability to use facts and ideas that first appeared in existing works.
 

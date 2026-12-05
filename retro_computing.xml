@@ -5,10 +5,37 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>04 Dec 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>05 Dec 26 06:46 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>LaunchBox Launches for Linux</title>
+      <link>http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux</link>
+      <description>
+        <![CDATA[<p>The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.</p>]]>
+      </description>
+      <source:markdown>The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://dfc1a36d4fa851ce2db03fe36468dc0d</guid>
+      <pubDate>Fri, 04 Dec 2026 20:33:51 +0000</pubDate>
+    </item>    <item>
+      <title>Icewind Dale</title>
+      <link>https://www.filfre.net/2026/12/icewind-dale/</link>
+      <description>
+        <![CDATA[This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur&#8217;s Gate II, I went, &#8220;Oh, my gosh.&#8221; There was so much to choose from right out of the chute. Perhaps because I&#8217;m involved in so many different things, my attention [&#8230;]]]>
+      </description>
+      <source:markdown>This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur’s Gate II, I went, “Oh, my gosh.” There was so much to choose from right out of the chute. Perhaps because I’m involved in so many different things, my attention \[…\]</source:markdown>
+      <dc:creator>Jimmy Maher</dc:creator>
+      <enclosure url="https://www.filfre.net/wp-content/uploads/2026/11/INTRO.mp4" length="33359522" type="video/mp4" />
+      <guid isPermaLink="false">cid://https://www.filfre.net/?p=6989</guid>
+      <category>Digital Antiquaria</category>
+      <category>Interactive Fiction</category>
+      <category>dungeons and dragons</category>
+      <category>icewind dale</category>
+      <category>infinity engine</category>
+      <category>interplay</category>
+      <pubDate>Fri, 04 Dec 2026 16:54:37 +0000</pubDate>
+    </item>    <item>
       <title>RISC OS &#39;Advent&#39; Calendar 2026 - 12 days of Christmas from RISCOSbits</title>
       <link>http://www.iconbar.com/comments/rss/news2437.html</link>
       <description>
@@ -2521,24 +2548,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <category>RISC OS Developments</category>
       <category>ROUGOL</category>
       <pubDate>Sat, 14 Nov 2026 17:47:47 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/11/13 - AI can be useful.</title>
-      <link>https://heyrick.eu/blog/entry/20261113</link>
-      <description>
-        <![CDATA[AI can be useful.]]>
-      </description>
-      <source:markdown>AI can be useful.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261113</guid>
-      <pubDate>Fri, 13 Nov 2026 18:06:23 +0000</pubDate>
-    </item>    <item>
-      <title>Rougol November 2026 meeting on monday - RISC OS 10 deep dive</title>
-      <link>http://www.iconbar.com/comments/rss/news2416.html</link>
-      <description>
-        <![CDATA[The November 2026 Rougol meeting is on Monday.]]>
-      </description>
-      <source:markdown>The November 2026 Rougol meeting is on Monday.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2416.html</guid>
-      <pubDate>Fri, 13 Nov 2026 06:18:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Fri, 04 Dec 2026 05:52:00 GMT
+pubDate: Fri, 04 Dec 2026 20:33:51 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Fri, 04 Dec 2026 14:47:32 GMT
+dateModified: Sat, 05 Dec 2026 14:46:42 GMT
 itemCount: 49
 generator: antenna/0.2.1
 ---
 
 # Retro
+
+## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
+
+via Linux Magazine · 2026-12-04, updated 2026-12-05
+
+The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
+
+## [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
+
+via Digital Antiquarian · 2026-12-04, updated 2026-12-05
+
+This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur’s Gate II, I went, “Oh, my gosh.” There was so much to choose from right out of the chute. Perhaps because I’m involved in so many different things, my attention \[…\]
 
 ## [RISC OS 'Advent' Calendar 2026 - 12 days of Christmas from RISCOSbits](http://www.iconbar.com/comments/rss/news2437.html)
 
@@ -18,7 +30,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-04
+via Linux Magazine · 2026-12-03, updated 2026-12-05
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -48,13 +60,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-04
+via Linux Magazine · 2026-12-02, updated 2026-12-05
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-04
+via Linux Magazine · 2026-12-02, updated 2026-12-05
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -1163,7 +1175,7 @@ Expression evaluation, Cheeseburger, Mars madness.
 
 ## [This Week on The Analog Antiquarian](https://www.filfre.net/2026/11/this-week-on-the-analog-antiquarian/)
 
-via Digital Antiquarian · 2026-11-27
+via Digital Antiquarian · 2026-11-27, updated 2026-12-05
 
 The Rhythm of Life
 
@@ -1231,7 +1243,7 @@ A bigger better Arduino.
 
 ## [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
 
-via Digital Antiquarian · 2026-11-20, updated 2026-11-27
+via Digital Antiquarian · 2026-11-20, updated 2026-12-05
 
 This article tells part of the story of the Diablo series.  \[Diablo II\] is a progression with a character where you go and defeat enemies and get rewarded. There’s overriding goals as well as lots of sub-goals. There’s many things to do, yet it’s very simple. It’s very straightforward. There’s no, “What am I supposed \[…\]
 
@@ -1255,13 +1267,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-04
+via Linux Magazine · 2026-11-19, updated 2026-12-05
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-04
+via Linux Magazine · 2026-11-18, updated 2026-12-05
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -1306,16 +1318,4 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 via RiscOS Story · 2026-11-14, updated 2026-12-02
 
 The RISC OS London Show took place only a few weeks ago, and the big news that came from it was that not only had work been started on a 64-bit version of RISC OS, but that it was already at a point where it could be demonstrated. Indeed, it was the key subject of the talk given in the show theatre by Andrew Rawnsley on behalf of RISC OS Developments. Andrew’s demonstration in the theatre could only be fairly limited due to time constraints, as well as the status…
-
-## [b.log 2026/11/13 - AI can be useful.](https://heyrick.eu/blog/entry/20261113)
-
-via Richard Murray's blog · 2026-11-13, updated 2026-12-01
-
-AI can be useful.
-
-## [Rougol November 2026 meeting on monday - RISC OS 10 deep dive](http://www.iconbar.com/comments/rss/news2416.html)
-
-via Icon Bar, RISC OS News · 2026-11-13
-
-The November 2026 Rougol meeting is on Monday.
 

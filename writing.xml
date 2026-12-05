@@ -5,7 +5,7 @@
     <title><![CDATA[Writing]]></title>
     <description><![CDATA[Writing and writing tools.]]></description>
     <link>https://rsdoiel.github.io/antenna/writing.xml</link>
-    <lastBuildDate>03 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>05 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -117,31 +117,6 @@ The post [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-oth
       <guid isPermaLink="false">cid://https://johnaugust.com/?p=27307</guid>
       <category>Scriptnotes</category>
       <pubDate>Tue, 17 Nov 2026 16:15:38 +0000</pubDate>
-    </item>    <item>
-      <title>Are Westlaw Headnotes Like Banana Costumes?</title>
-      <link>https://www.authorsalliance.org/2026/11/13/are-westlaw-headnotes-like-banana-costumes/</link>
-      <description>
-        <![CDATA[No decision has a stronger claim to being this year’s worst copyright decision than the Third Circuit’s precedential opinion in Thomson Reuters v. ROSS. Though the case ostensibly involves two legal research companies, the court’s ruling could broadly impact authors’ ability to use facts and ideas that first appeared in existing works.]]>
-      </description>
-      <source:markdown>No decision has a stronger claim to being this year’s worst copyright decision than the Third Circuit’s precedential opinion in Thomson Reuters v. ROSS. Though the case ostensibly involves two legal research companies, the court’s ruling could broadly impact authors’ ability to use facts and ideas that first appeared in existing works.</source:markdown>
-      <dc:creator>Yuanxiao Xu</dc:creator>
-      <guid isPermaLink="false">cid://https://www.authorsalliance.org/?p=13164</guid>
-      <category>Blog</category>
-      <category>Cases</category>
-      <category>Fair Use</category>
-      <category>Law and Policy</category>
-      <category>Public Domain</category>
-      <category>advocacy</category>
-      <category>Amicus briefs</category>
-      <category>Andy Warhol Foundation v Goldsmith</category>
-      <category>Artificial Intelligence</category>
-      <category>Authors Alliance</category>
-      <category>Copyrightability</category>
-      <category>First Factor</category>
-      <category>Necessity</category>
-      <category>Third Circuit</category>
-      <category>Thomson-Reuters v West</category>
-      <pubDate>Fri, 13 Nov 2026 19:37:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

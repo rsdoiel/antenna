@@ -1,14 +1,112 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Fri, 04 Dec 2026 10:00:00 GMT
+pubDate: Sat, 05 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Fri, 04 Dec 2026 14:30:25 GMT
-itemCount: 289
+dateModified: Sat, 05 Dec 2026 14:30:29 GMT
+itemCount: 288
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
+
+via The LAist · 2026-12-05
+
+Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.
+
+## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
+
+via The LAist · 2026-12-05
+
+The statue has been months in the making and is being covered in bronze to complete the piece.
+
+## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
+
+via The LAist · 2026-12-05
+
+Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
+
+## [Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary](https://laist.com/news/politics/trump-picks-mike-waltz-who-added-journalist-signal-chat-as-press-secretary)
+
+via The LAist · 2026-12-05
+
+Mike Waltz, who left a top national security post last year after he added a journalist to a sensitive chat on Signal, will be the next White House press secretary.
+
+## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
+
+via Vandenberg Base News · 2026-12-05
+
+U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
+
+![People walk on a road](https://media.defense.gov/2026/Dec/04/2004040901/300/300/0/261204-X-DW038-1011.JPG)
+
+## [Judge strikes down Trump administration policy that allows detention of refugees in country legally](https://laist.com/news/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally)
+
+via The LAist · 2026-12-05
+
+A federal judge on Friday struck down a Trump administration policy that could have led to the detention of tens of thousands of refugees who are lawfully in the U.S.
+
+## [Hospice fraud: OC nurse gets 15 months in federal prison, LA-area doctor faces up to 10 years](https://laist.com/news/criminal-justice/hospice-fraud-oc-nurse-sentenced-la-doctor-plea)
+
+via The LAist · 2026-12-05
+
+The high-profile cases underscore persistent fraud in an industry that’s supposed to ease the pain and suffering of dying patients.
+
+## [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/)
+
+via City of Santa Clarita · 2026-12-05
+
+City of Santa Clarita Processing Nine Applications The City of Santa Clarita received nine applications for the Bouquet Canyon Business Assistance Grant Program. The program was implemented to provide temporary, prospective financial assistance to eligible businesses operating within the designated Bouquet Canyon commercial corridor that experienced a measurable decline in revenue during the Bouquet Canyon \[…\]
+
+The post [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [Disneyland hotel workers authorize strike](https://laist.com/news/disneyland-hotel-workers-authorize-strike)
+
+via The LAist · 2026-12-05
+
+Workers could strike any time as negotiations continue.
+
+## [Meet 5 of the new city leaders transforming Orange County politics](https://laist.com/news/politics/meet-5-of-the-new-city-leaders-transforming-orange-county-politics)
+
+via The LAist · 2026-12-04
+
+And here's what to watch for in their new terms.
+
+## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
+
+via L. A. Taco · 2026-12-04, updated 2026-12-05
+
+For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
+
+The post [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Cal State faculty say strike begins February 1 if there’s no new contract](https://laist.com/news/education/cal-state-faculty-say-strike-begins-february-1)
+
+via The LAist · 2026-12-04, updated 2026-12-05
+
+Around 97% of the union voted to authorize a strike.
+
+## [Back Again – Build your FY28 Metro Budget!](https://thesource.metro.net/back-again-build-your-fy28-metro-budget/)
+
+via The Source MTA blog · 2026-12-04
+
+As an LA County resident, you should have a say in where transit dollars are spent. The  FY28 My Metro Budget Activity is back, giving you the opportunity to share your priorities for the upcoming fiscal year.   Safety and security?  Service?  Cleaning?  These spending priorities and more are on the Activity for you to decide. \[…\]
+
+## [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza)
+
+via L. A. Taco · 2026-12-04, updated 2026-12-05
+
+Plus fish and chips with a nori twist, Armenian shawarma in the Valley, and a new European-Californian restaurant by a Guatemalan, Grammy-winning sound-man.
+
+The post [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm](https://laist.com/news/housing-homelessness/unhoused-callers-211-la-shelter-hotline-wait-times-winter-storm)
+
+via The LAist · 2026-12-04, updated 2026-12-05
+
+211LA received around 5,000 calls on Monday and Tuesday as a dangerous storm hit Los Angeles.
 
 ## [A 30-foot wall of trash looms in the Mojave Desert. Why won’t anyone clean it up?](https://laist.com/news/climate-environment/adobe-mountain-dumping-desert-antelope-valley)
 
@@ -58,7 +156,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-04
+via Vandenberg Base News · 2026-12-03, updated 2026-12-05
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -102,7 +200,7 @@ The Trump administration proposal calls for cutting sugar levels and boosting pr
 
 ## [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen)
 
-via L. A. Taco · 2026-12-03
+via L. A. Taco · 2026-12-03, updated 2026-12-05
 
 We think storms. They think tuna.
 
@@ -264,7 +362,7 @@ The president's post on Truth Social comes one day after the decision to revert 
 
 ## [How Much Does It Cost to Work in Sex? Experts Break Down the Expenses](https://lataco.com/sex-work-expenses)
 
-via L. A. Taco · 2026-12-02, updated 2026-12-03
+via L. A. Taco · 2026-12-02, updated 2026-12-05
 
 A rare look at the economics and other hidden costs of running what amounts to a one-person media company.
 
@@ -278,7 +376,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-04
+via Vandenberg Base News · 2026-12-02, updated 2026-12-05
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -286,7 +384,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-04
+via Vandenberg Base News · 2026-12-02, updated 2026-12-05
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -390,7 +488,7 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Pat Harrigan (R-N
 
 ## [The 69 Tacos You Need to Try in Los Angeles](https://lataco.com/69-best-tacos-in-la)
 
-via L. A. Taco · 2026-12-01, updated 2026-12-03
+via L. A. Taco · 2026-12-01, updated 2026-12-05
 
 The city's taco scene exploded this year, bringing us asada tacos cooked in coals, buttery brain tacos, and an outstanding fish taco from one of the most legendary restaurants in L.A. Welcome to this year's 69.
 
@@ -434,7 +532,7 @@ via The Source MTA blog · 2026-11-30, updated 2026-12-04
 
 ## [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lighting Ceremony](https://santaclarita.gov/blog/2026/11/30/the-cube-kicks-off-the-holidays-with-its-sixth-annual-holiday-tree-lighting-ceremony/)
 
-via City of Santa Clarita · 2026-11-30
+via City of Santa Clarita · 2026-11-30, updated 2026-12-05
 
 Plus, a Special Preview of This Year’s Holiday Skate Show – A Christmas Carol!             Celebrate the season at the City of Santa Clarita’s sixth annual Holiday Tree Lighting Ceremony on Friday, December 4 at 7:00 p.m. at The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint (27745 Smyth Drive). The Santa \[…\]
 
@@ -442,7 +540,7 @@ The post [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lig
 
 ## [Become a Lifeguard at the City of Santa Clarita for Summer 2027!](https://santaclarita.gov/blog/2026/11/30/become-a-lifeguard-at-the-city-of-santa-clarita-for-summer-2027/)
 
-via City of Santa Clarita · 2026-11-30
+via City of Santa Clarita · 2026-11-30, updated 2026-12-05
 
 Applications Are Now Open for the Summer 2027 Lifeguard Season The City of Santa Clarita is seeking enthusiastic individuals with strong customer service skills and a commitment to community engagement to join our lifeguard team. This is a great opportunity to make a difference, promote water safety and gain valuable experience while making a positive \[…\]
 
@@ -497,7 +595,7 @@ President Donald Trump has signed into law a bill that aims to help Social Secur
 
 ## [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking)
 
-via L. A. Taco · 2026-11-30, updated 2026-12-03
+via L. A. Taco · 2026-11-30, updated 2026-12-05
 
 As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting.
 
@@ -523,7 +621,7 @@ Some parents, fed up with screens, have found an analog oasis in the role-playin
 
 ## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
 
-via L. A. Taco · 2026-11-29, updated 2026-12-03
+via L. A. Taco · 2026-11-29, updated 2026-12-05
 
 Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
 
@@ -583,13 +681,13 @@ Vinyl rules in Long Beach, and shops like Fingerprints Music and Dizzy on Vinyl,
 
 ## [Tang’s Donut in Silver Lake closed 13 years ago. Its sign just found a new home](https://laist.com/news/los-angeles-activities/tangs-donuts-silver-lake-sign-new-home)
 
-via The LAist · 2026-11-28
+via The LAist · 2026-11-28, updated 2026-12-04
 
 The vacant shop was once a late-night chess hangout and the starting line for Wolfpack Hustle. Now one of its signs hangs in a Los Feliz T-shirt store.
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-04
+via Vandenberg Base News · 2026-11-28, updated 2026-12-05
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -603,7 +701,7 @@ Most of the tenants at the Westlake apartment are elderly and worry about the lo
 
 ## [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026)
 
-via L. A. Taco · 2026-11-27, updated 2026-12-03
+via L. A. Taco · 2026-11-27, updated 2026-12-05
 
 Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and gifts benefiting the causes we care about.
 
@@ -629,7 +727,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-04
+via Vandenberg Base News · 2026-11-27, updated 2026-12-05
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -643,7 +741,7 @@ Tides are dropping after a record high, but a strong storm is all but certain to
 
 ## [A Federal Agent Shot This Independent Journalist. Now He’s Been Released After A Year in ICE Detention](https://lataco.com/richard-la-release)
 
-via L. A. Taco · 2026-11-26, updated 2026-12-03
+via L. A. Taco · 2026-11-26, updated 2026-12-05
 
 Carlitos Ricardo Parias Ramales, aka Richard LA, was shot and arrested by federal agents in October 2025. He had been detained inside the Adelanto ICE Processing Center since November 2025.
 
@@ -675,7 +773,7 @@ In just 30 days, Long Beach’s new speed cameras sent roughly 130,000 warnings 
 
 ## [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish)
 
-via L. A. Taco · 2026-11-25, updated 2026-12-03
+via L. A. Taco · 2026-11-25, updated 2026-12-05
 
 A Copenhagen-style cardamom bun, almond flour lemon loaf, and currant-laced London bun are just a few of the handmade goods from this DIY bakery.
 
@@ -707,7 +805,7 @@ Tucked into Hollywood’s Sycamore District, in a former prop warehouse, Sightgl
 
 ## [Step Into a World of Fantasy at the 19th Annual Family Literacy Festival](https://santaclarita.gov/blog/2026/11/25/step-into-a-world-of-fantasy-at-the-19th-annual-family-literacy-festival/)
 
-via City of Santa Clarita · 2026-11-25, updated 2026-11-30
+via City of Santa Clarita · 2026-11-25, updated 2026-12-05
 
 Knights, Fairies and Magical Adventures Come to Life at the Old Town Newhall Branch! Hear ye, hear ye! Calling all knights, princes, princesses and curious adventurers! Get ready to step into a world where fairy tales come to life and imagination knows no bounds! The Santa Clarita Public Library invites families to the 19th Annual \[…\]
 
@@ -721,7 +819,7 @@ If a deal for Black Friday or Cyber Monday sounds too good to be true, it probab
 
 ## [Applications Now Being Accepted for Several Santa Clarita Local Appointment Vacancies](https://santaclarita.gov/blog/2026/11/25/applications-now-being-accepted-for-several-santa-clarita-local-appointment-vacancies-3/)
 
-via City of Santa Clarita · 2026-11-25, updated 2026-11-30
+via City of Santa Clarita · 2026-11-25, updated 2026-12-05
 
 The City of Santa Clarita encourages interested and qualified residents to apply for several positions serving on the Arts Commission; the Parks, Recreation and Community Services Commission; the Planning Commission; the Open Space Preservation District Financial Accountability and Audit Panel (FAAP); and the Greater Los Angeles County Vector Control Board of Trustees as the City \[…\]
 
@@ -941,7 +1039,7 @@ The post [From Every Walk of Life, They Came to Celebrate the Life of Dolores Hu
 
 ## [City to Celebrate Ribbon Cutting of New SCVTV Studio](https://santaclarita.gov/blog/2026/11/24/city-to-celebrate-ribbon-cutting-of-new-scvtv-studio/)
 
-via City of Santa Clarita · 2026-11-25, updated 2026-11-30
+via City of Santa Clarita · 2026-11-25, updated 2026-12-05
 
 New 5,100-Square-Foot Facility Gives Santa Clarita Stories a Bigger Home The City of Santa Clarita will celebrate the ribbon cutting of SCVTV, the Santa Clarita Valley’s community and public access television station, new studio on Monday, November 30, at 11:00 a.m. at 26330 Citrus Street. Through programs such as Community Corner and Finding Art, SCVTV \[…\]
 
@@ -987,7 +1085,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-04
+via Vandenberg Base News · 2026-11-24, updated 2026-12-05
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1373,7 +1471,7 @@ Thinking of going turkey-free this Thanksgiving? You’re not alone.
 
 ## [City Hall’s First Floor Gallery Welcomes “CalArts Showcase”](https://santaclarita.gov/blog/2026/11/19/city-halls-first-floor-gallery-welcomes-calarts-showcase/)
 
-via City of Santa Clarita · 2026-11-19, updated 2026-11-30
+via City of Santa Clarita · 2026-11-19, updated 2026-12-05
 
 The City of Santa Clarita is pleased to present “CalArts Showcase,” on display in the First Floor Gallery at City Hall (23920 Valencia Boulevard) now through February 10, 2027. This juried exhibition celebrates the creativity and talents of current students and alumni of California Institute of the Arts (CalArts). Featuring a diverse collection of artworks \[…\]
 
@@ -1407,7 +1505,7 @@ The post [These Rare Blue Corn Tamales Sell Out Every Saturday in Sherman Oaks](
 
 ## [Federal Disaster Loans Now Available for Businesses Impacted by Old Town Newhall Fire](https://santaclarita.gov/blog/2026/11/19/federal-disaster-loans-now-available-for-businesses-impacted-by-old-town-newhall-fire/)
 
-via City of Santa Clarita · 2026-11-19, updated 2026-11-30
+via City of Santa Clarita · 2026-11-19, updated 2026-12-05
 
 Small Business Administration to Provide In-Person Application Assistance Beginning November 18 The City of Santa Clarita is announcing that the U.S. Small Business Administration (SBA) has issued a disaster declaration in response to the devastating August 24, 2026, fire in Old Town Newhall. The declaration makes low-interest Economic Injury Disaster Loans (EIDL) available to eligible \[…\]
 
@@ -1703,7 +1801,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-04
+via Vandenberg Base News · 2026-11-17, updated 2026-12-05
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1769,7 +1867,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-12-04
+via Vandenberg Base News · 2026-11-16, updated 2026-12-05
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1873,7 +1971,7 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
 
 ## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-14, updated 2026-12-04
+via Vandenberg Base News · 2026-11-14, updated 2026-12-05
 
 An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
 
@@ -1928,106 +2026,4 @@ The nationwide ground stop that paralyzed the U.S. aviation system on Friday has
 via The LAist · 2026-11-14
 
 A federal judge says he plans to approve a settlement that lays out a timeline. It would mark the biggest change in control of federal homeless dollars in L.A. in decades.
-
-## [Voters reject conservative California school board candidates in several local races](https://laist.com/news/education/voters-reject-conservative-california-school-board-candidates-in-several-local-races)
-
-via The LAist · 2026-11-13
-
-Left-leaning candidates running in three school board contests flagged by EdSource as races to watch are each leading comfortably in unofficial election results more.
-
-## [What’s the future of the death penalty in California after Newsom’s clemency?](https://laist.com/news/criminal-justice/future-of-death-penalty-in-california-after-newsom-clemency)
-
-via The LAist · 2026-11-13
-
-By the time Gov. Gavin Newsom spared the lives of over 500 prisoners who were sentenced to death, capital punishment had long become an afterthought in California.
-
-## [Air taxi operator to start demoing flights above LA. Will full service be ready by 2028?](https://laist.com/news/transportation/air-taxi-archer-aviation-los-angeles-olympics)
-
-via The LAist · 2026-11-13
-
-Archer Aviation is the “official air taxi” for LA’s Olympic Games. It still needs certification by the Federal Aviation Administration.
-
-## [Air quality officials wind down Lineage fire air testing, certify company followed cleanup order](https://laist.com/news/climate-environment/air-quality-officials-aqmd-end-lineage-fire-air-testing-cleanup-order)
-
-via The LAist · 2026-11-13
-
-Air quality officials certified Friday that Lineage has completed all requirements to comply with its order of abatement linked to its burned-out Boyle Heights warehouse.
-
-## [LAPD’s plan to install license plate readers on Western Avenue hits roadblock](https://laist.com/news/politics/lapds-plan-to-install-license-plate-readers-on-western-avenue-hits-roadblock)
-
-via The LAist · 2026-11-13
-
-Council District 13 declined a donation of automated license plate readers and is now considering cameras that would not use the technology.
-
-## [Try Mexico City’s El Tigre Silencioso Before One of Mexico’s Best Chefs Opens His Arts District Restaurant Next Week](https://lataco.com/hussong-tigre-silencioso-seco-saade)
-
-via L. A. Taco · 2026-11-13, updated 2026-11-20
-
-El Tigre chef and owner David Hussong is preparing to debut his own Baja seafood concept in the Arts District next week. But you can try his chiles gueros tacos before everyone else.
-
-The post [Try Mexico City’s El Tigre Silencioso Before One of Mexico’s Best Chefs Opens His Arts District Restaurant Next Week](https://lataco.com/hussong-tigre-silencioso-seco-saade) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Space shuttle Endeavour launches its final chapter at the CA Science Center. How to explore its home](https://laist.com/news/los-angeles-activities/space-shuttle-endeavour-launches-its-final-chapter-at-the-ca-science-center-how-to-explore-its-home)
-
-via The LAist · 2026-11-13
-
-The Samuel Oschin Air and Space Center is a major expansion to the museum. General admission is free.
-
-## [Lynwood Community Wants Answers After Photo Shows LASD Deputy and ICE Agent Shaking Hands](https://lataco.com/lynwood-photos-lasd-ice)
-
-via L. A. Taco · 2026-11-13, updated 2026-11-19
-
-The city of Lynwood says the L.A. Sheriff's Department denied that any ICE activity took place, but photos show otherwise.
-
-The post [Lynwood Community Wants Answers After Photo Shows LASD Deputy and ICE Agent Shaking Hands](https://lataco.com/lynwood-photos-lasd-ice) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Why is Google cutting off search from AI-free schools? Here are some theories](https://laist.com/news/education/why-is-google-cutting-off-search-from-ai-free-schools-here-are-some-theories)
-
-via The LAist · 2026-11-13
-
-The forthcoming move has left some parents and educators frustrated and wondering about the company's motivations.
-
-## [Why even a fraction of a degree can escalate climate change impacts](https://laist.com/news/climate-environment/why-even-a-fraction-of-a-degree-can-escalate-climate-change-impacts)
-
-via The LAist · 2026-11-13
-
-Countries are not meeting their goal of limiting climate change to 1.5 degrees Celsius.
-
-## [USMNT head coach Mauricio Pochettino is leaving for Manchester United](https://laist.com/news/manchester-united-names-usmnt-coach-mauricio-pochettino-as-its-manager)
-
-via The LAist · 2026-11-13
-
-Mauricio Pochettino is out as head coach of the U.S. men's national soccer team. Pochettino led the U.S. to the round of 16 at last year's World Cup.
-
-## [Van Hollen to challenge Schumer for Senate Democratic leader, saying voters ‘called for change’](https://laist.com/news/politics/van-hollen-to-challenge-schumer-for-senate-democratic-leader-saying-voters-called-for-change)
-
-via The LAist · 2026-11-13
-
-Democratic Sen. Chris Van Hollen of Maryland said Thursday that he will run for Senate Majority Leader.
-
-## [LA needs more childcare options for babies. LAUSD could soon help](https://laist.com/news/education/early-childhood-education-pre-k/lausd-expand-childcare-options-babies-infants-lease)
-
-via The LAist · 2026-11-13
-
-The district says it’ll plan to request proposals next year from childcare providers who want to run programs on district property.
-
-## [Embroiled LA County judge is removed from the bench for ‘severe misconduct’](https://laist.com/news/politics/robert-draper-removed-from-los-angeles-superior-court-misconduct)
-
-via The LAist · 2026-11-13
-
-Judge Robert Draper had an unblemished 14-year tenure as a judge before the state’s judicial watchdog found he committed willful misconduct while in office.
-
-## [ICE WATCH: The Emotional Toll of Interviewing Detainees As an Immigration Reporter](https://lataco.com/detentions-miller-chief-of-staff)
-
-via L. A. Taco · 2026-11-13, updated 2026-11-19
-
-There is no clocking off as an immigration reporter under this presidential administration.
-
-The post [ICE WATCH: The Emotional Toll of Interviewing Detainees As an Immigration Reporter](https://lataco.com/detentions-miller-chief-of-staff) appeared first on [L.A. TACO](https://lataco.com).
-
-## [California’s 'record-shattering' marine heat wave means threat of coastal flooding will stick around](https://laist.com/news/climate-environment/california-el-nino-marine-heat-wave-king-tides-coastal-flooding)
-
-via The LAist · 2026-11-13
-
-El Niño is making the California coast much warmer than usual, and scientists are concerned about coastal flooding.
 

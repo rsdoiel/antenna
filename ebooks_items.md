@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Tue, 01 Dec 2026 22:15:35 GMT
 aggregateOf: "ebooks.md"
-dateModified: Fri, 04 Dec 2026 14:49:22 GMT
-itemCount: 33
+dateModified: Sat, 05 Dec 2026 14:48:34 GMT
+itemCount: 25
 generator: antenna/0.2.1
 ---
 
@@ -159,52 +159,4 @@ Language: English
 via Project Gutenberg (New Books) · 2026-11-14
 
 Language: English
-
-## [Yellow hair by Helen R. Hull](https://www.gutenberg.org/ebooks/79981)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: English
-
-## [L'étreinte du passé by Henri Ardel](https://www.gutenberg.org/ebooks/79986)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: French
-
-## [With the Russians in Manchuria by Maurice Baring](https://www.gutenberg.org/ebooks/79985)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: English
-
-## [Joug d'amour by Brada](https://www.gutenberg.org/ebooks/79987)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: French
-
-## [The haters by Joseph Samachson](https://www.gutenberg.org/ebooks/79982)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: English
-
-## [Unclaimed by Helen R. Hull](https://www.gutenberg.org/ebooks/79984)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: English
-
-## [A gun for grandfather by F. M. Busby](https://www.gutenberg.org/ebooks/79983)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: English
-
-## [Yvonne et Pijallet : by Léon Werth](https://www.gutenberg.org/ebooks/79988)
-
-via Project Gutenberg (New Books) · 2026-11-13
-
-Language: French
 

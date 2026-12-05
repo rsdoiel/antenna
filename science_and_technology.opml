@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>STEM</title>
-        <dateCreated>23 Nov 26 23:42 -0800</dateCreated>
+        <dateCreated>05 Dec 26 06:46 -0800</dateCreated>
     </head>
     <body>
         <outline text="Caltech Magazine" type="rss" xmlUrl="https://magazine.caltech.edu/index?format=rss" htmlUrl="https://magazine.caltech.edu/"></outline>
@@ -18,7 +18,7 @@
         <outline text="OS News" type="rss" xmlUrl="https://www.osnews.com/feed/" htmlUrl="https://www.osnews.com,https://www.osnews.com/feed/" description="Exploring the Future of Computing" url="https://www.osnews.com/feed/"></outline>
         <outline text="Proceedings of Machine Learning Research" type="rss" xmlUrl="https://proceedings.mlr.press//v80/assets/rss/feed.xml" htmlUrl="https://proceedings.mlr.press/v80/,https://proceedings.mlr.press/v80/feed.xml" description="Proceedings of the 35th International Conference on Machine Learning&#xA;  Held in Stockholmsm\&#34;assan, Stockholm Sweden on 10-15 July 2018&#xA;&#xA;Published as Volume 80 by the Proceedings of Machine Learning Research on 03 July 2018.&#xA;&#xA;Volume Edited by:&#xA;  Jennifer Dy&#xA;  Andreas Krause&#xA;&#xA;Series Editors:&#xA;  Neil D. Lawrence&#xA;  Mark Reid" url="https://proceedings.mlr.press/v80/feed.xml"></outline>
         <outline text="Public AI blog" type="rss" xmlUrl="https://publicai.substack.com/feed" htmlUrl="https://publicai.substack.com,https://publicai.substack.com/feed" description="News from across the movement for public AI" url="https://publicai.substack.com/feed"></outline>
-        <outline text="Purism News" type="rss" xmlUrl="https://puri.sm/feed/" htmlUrl="https://puri.sm/,https://puri.sm/feed/" description="High-quality computers that protect your freedom and privacy" url="https://puri.sm/feed/"></outline>
+        <outline text="Purism News" type="rss" xmlUrl="https://puri.sm/feed/" htmlUrl="https://puri.sm/,https://puri.sm/feed/index.xml" description="High-quality computers that protect your freedom and privacy" url="https://puri.sm/feed/index.xml"></outline>
         <outline text="Quanta Magazine" type="rss" xmlUrl="https://www.quantamagazine.org/feed/" htmlUrl="https://www.quantamagazine.org,https://www.quantamagazine.org/feed/" description="Illuminating science" url="https://www.quantamagazine.org/feed/"></outline>
         <outline text="Servo blog" type="atom" xmlUrl="https://servo.org/blog/feed.xml" htmlUrl="https://servo.org/blog/feed.xml,https://servo.org" description="All the entries in the Servo blog." url="https://servo.org/blog/feed.xml"></outline>
         <outline text="Smithsonian Magazine" type="rss" xmlUrl="https://www.smithsonianmag.com/rss/smart-news/" htmlUrl="https://www.smithsonianmag.com/rss/smart-news/,https://www.smithsonianmag.com/rss/smart-news/" description="RSS feed for Smart News" url="https://www.smithsonianmag.com/rss/smart-news/"></outline>
