@@ -1,18 +1,128 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 25 Nov 2026 14:27:03 GMT
+pubDate: Thu, 03 Dec 2026 19:05:06 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 25 Nov 2026 14:48:56 GMT
-itemCount: 36
-generator: antenna/0.2.0
+dateModified: Fri, 04 Dec 2026 14:49:57 GMT
+itemCount: 32
+generator: antenna/0.2.1
 ---
 
 # Craft
 
+## [Rules for Sanding Wood](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
+
+via Popular Woodworking · 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2020/01/0710-ff-3-6_block_sanding-1-1024x768.jpg)Material and finish choice help dictate grit progression. The objective of sanding wood is to remove mill marks, which are caused by woodworking machines, and to remove other flaws such...
+
+[Source](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
+
+## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
+
+via Popular Woodworking · 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
+
+[Source](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
+
+## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
+
+via Popular Woodworking · 2026-12-02, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
+
+[Source](https://www.popularwoodworking.com/projects/bread-board/)
+
+## [DIY Belt Sander/Grinder Combo](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
+
+via Popular Woodworking · 2026-12-02, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/02102036/2jun00-belt-sander-grinder-copy-1024x1024.jpg)Getting one tool to do the work of two is a great space saver. I’ve discovered that my belt sander and a 120-grit belt make an excellent substitute for a...
+
+[Source](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
+
+## [Judging Gravity](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
+
+via Popular Woodworking · 2026-12-01, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/17102406/d726b4f1-50cb-4fc0-af40-61e373671ffe_2856x2142-768x1024.jpg)Establishing a baseline for Ailanthus moisture content. Recently I pulled a board sample from the Ailanthus for some testing. Being a disregarded species one issue is it does not appear...
+
+[Source](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
+
+## [Woodpeckers Joint Bridge Review](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
+
+via Popular Woodworking · 2026-12-01, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/01101245/woodpeckers-copy-819x1024.jpg)Tool: Joint Bridges Shop Now Manufacturer: Woodpeckers MSRP: $49.99+ Sometimes, the handiest tool in the shop isn’t one you use every day. Take these Joint Bridges from Woodpeckers. They’re simple enough—a...
+
+[Source](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
+
+## [December to Remember 2026](https://www.popularwoodworking.com/article/december-to-remember-2026/)
+
+via Popular Woodworking · 2026-12-01, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/01102455/december-to-remember-1024x768.png)
+
+[Source](https://www.popularwoodworking.com/article/december-to-remember-2026/)
+
+## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
+
+via Popular Woodworking · 2026-11-30, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
+
+[Source](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
+
+## [120. Kris Barnett](https://luthieronluthier.libsyn.com/120-kris-barnett)
+
+via Luthier on Luthier with Michael Bashkin · 2026-11-29
+
+Kris Barnett is an inventive American classical guitar builder who has been living and working in Germany for the past 15 years. For episode 120 of the podcast, Kris discusses his numerous side projects, including guitar supports, removable arm bevels, tuning machines and guitar cases. Kris also shares with us his path into guitar making and how he manages to keep his diverse projects afloat.
+
+[https://www.krisbarnettguitars.com/](https://www.krisbarnettguitars.com/)
+
+Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://www.bashkinguitars.com) and brought to you by the [Fretboard Journal](https://shop.fretboardjournal.com/products/fretboard-journal-annual-subscription). This episode is sponsored by [the Looth Group](https://loothgroup.com), [Dream Guitars](https://www.dreamguitars.com/) and [StewMac](https://www.stewmac.com/?irclickid=VA-TmuXZ%3AxyPUn0Ut-05ZTupUkHUPAzGE2bmy00&utm_source=3755630&utm_medium=Impact&utm_campaign=3755630&utm_content=Online%20Tracking%20Link_1303370&irgwc=1&partner=Fretboard%20Journal&mpid=3755630&group=).
+
+## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
+
+via Popular Woodworking · 2026-11-27, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/25133747/splinter-report-11-27-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at historically accurate furniture, what I’m...
+
+[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
+
+## [Power Play](https://www.popularwoodworking.com/tools/power-play/)
+
+via Popular Woodworking · 2026-11-27, updated 2026-12-03
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/25093032/ajblog-1277-image-copy-1024x768.jpg)Cordless technology keeps getting better, more powerful, and closer to the promise of replacing corded tools The first time I held a cordless tool, other than a drill, was around...
+
+[Source](https://www.popularwoodworking.com/tools/power-play/)
+
+## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
+
+via Lost Arg Press blog · 2026-11-27, updated 2026-11-24
+
+Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
+
+## [‘Thanksgiving Day and a Day to Celebrate’](https://blog.lostartpress.com/2026/11/26/thanksgiving-day-and-a-day-to-celebrate/)
+
+via Lost Arg Press blog · 2026-11-26, updated 2026-11-24
+
+The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
+
+## [Giving Thanks at the Sawhorse: An 89th Birthday, a First Shaving, and the Rig That Started It All](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
+
+via Popular Woodworking · 2026-11-25, updated 2026-12-02
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/23114115/img_20261123_141814_hdr-1024x771.jpeg)Every woodworker remembers the shop that shaped them, though for most of us, that first workspace looked nothing like the studios we dream about today. This Thanksgiving finds me in...
+
+[Source](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
+
 ## [Nano Truer by Nano Hone Review](https://www.popularwoodworking.com/toolreviews/nano-truer-by-nano-hone-review/)
 
-via Popular Woodworking · 2026-11-25
+via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/25092557/nanotrue-1024x768.jpg)Tool: Nano Truer Shop Now Manufacturer: Nano Hone MSRP: $48 Ask a dozen woodworkers how to sharpen a tool and you’ll get twenty different answers—and it’s probably 50/50 whether any of...
 
@@ -26,7 +136,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Ch
 
 ## [Why Ailanthus?](https://www.popularwoodworking.com/editors-blog/why-ailanthus/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-25
+via Popular Woodworking · 2026-11-24, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17101731/4d47abed-e110-46b9-a4c2-fe27c7a6b247_2856x2142-768x1024.jpg)Challenging our perspective. The forests in the United States have suffered irreparable harm since their colonization a few hundred years ago. We (non-indigenous Americans) have altered entire landscapes and caused...
 
@@ -34,7 +144,7 @@ via Popular Woodworking · 2026-11-24, updated 2026-11-25
 
 ## [Set-Up Gauges Save Time](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
 
-via Popular Woodworking · 2026-11-24, updated 2026-11-25
+via Popular Woodworking · 2026-11-24, updated 2026-12-01
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/24102325/feb01-set-up-gauges-save-time-photo-copy-1024x768.jpg)Setting the bit on a router table by trial and error requires a lot of time-consuming futzing around. Simplify your life by making gauges for the setups you use most...
 
@@ -42,7 +152,7 @@ via Popular Woodworking · 2026-11-24, updated 2026-11-25
 
 ## [Turned Christmas Tree](https://www.popularwoodworking.com/projects/turned-christmas-tree/)
 
-via Popular Woodworking · 2026-11-23, updated 2026-11-25
+via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/23095158/aw_16317_-013-1024x768.jpg)Create controlled, curled shavings with a modified skew chisel. These trees come all the way from the Erzgebirge (’erts-gә-bir-gә). Actually, I made them in Wisconsin, but the unique curl-turning technique...
 
@@ -50,7 +160,7 @@ via Popular Woodworking · 2026-11-23, updated 2026-11-25
 
 ## [ShopNotes Podcast Episode 293 — Personality: ACTIVATED](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-293-personality-activated/)
 
-via Popular Woodworking · 2026-11-23, updated 2026-11-25
+via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23093202/screenshot-2026-11-23-at-8.22.17am-1024x1024.png)What’s the secret to finding great vintage woodworking tools at antique stores? In ShopNotes Podcast Episode 293, Phil Huber, Logan Wittmer, and John Doyle talk about hunting for old hand...
 
@@ -147,138 +257,4 @@ via Popular Woodworking · 2026-11-13, updated 2026-11-20
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/13143111/splinter-report-11-13-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at some bling, footwear, and tables....
 
 [Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-13th/)
-
-## [Teaching Live Edge (Part 3): Mother-Son Collaboration and Practical Joinery](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-3-mother-son-collaboration-and-practical-joinery/)
-
-via Popular Woodworking · 2026-11-12, updated 2026-11-19
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/11095937/img_20260807_110403_hdr-771x1024.jpeg)When a craft school invites me to teach a woodworking class, the inevitable question always comes up: What skill level is this intended for? Beginners, intermediate, advanced, or somewhere in...
-
-[Source](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-3-mother-son-collaboration-and-practical-joinery/)
-
-## [Nordic Birdhouse Ornament](https://www.popularwoodworking.com/projects/nordic-birdhouse-ornament/)
-
-via Popular Woodworking · 2026-11-11, updated 2026-11-19
-
-![](https://media.popularwoodworking.com/app/uploads/2022/10/11123813/holiday_ornaments-lead-copy2-1-1024x767.jpg)The holidays are busy for most everyone, but there’s always enough time to knock out a project like this on your scroll saw. I sped up the process even more...
-
-[Source](https://www.popularwoodworking.com/projects/nordic-birdhouse-ornament/)
-
-## [Arbortech Ball Gouge](https://www.popularwoodworking.com/toolreviews/tool-test-arbortech-ball-gouge/)
-
-via Popular Woodworking · 2026-11-11, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/07/pinnailerballgouge-6-1024x683.jpg)Tool: Ball Gouge Buy Now Manufacturer: Arbortech MSRP: $129 The Arbortech ball gouge is one of the most fun tools I’ve used in recent memory. It turns an angle grinder – a...
-
-[Source](https://www.popularwoodworking.com/toolreviews/tool-test-arbortech-ball-gouge/)
-
-## [Wooden Router Plane](https://www.popularwoodworking.com/projects/wooden-router-plane/)
-
-via Popular Woodworking · 2026-11-10, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/02/10152512/aw_16933_-012-1024x767.jpg)Make this classic hand tool in an afternoon for less than ten bucks! The modern router didn’t arrive on the scene fully evolved; it descended from a hand-powered tool called...
-
-[Source](https://www.popularwoodworking.com/projects/wooden-router-plane/)
-
-## [Accurate Paring Requires A Flat Back](https://www.popularwoodworking.com/tricks/accurate-paring-requires-a-flat-back/)
-
-via Popular Woodworking · 2026-11-10, updated 2026-11-18
-
-![](https://media.popularwoodworking.com/app/uploads/2020/11/awnov06_125_18_013-1024x667.jpg)Is the back of your chisel really flat? For accurate paring, it has to be as flat as flat can be, for at least 2 to 3“. Even though your...
-
-[Source](https://www.popularwoodworking.com/tricks/accurate-paring-requires-a-flat-back/)
-
-## [The Dovetail Decade](https://www.popularwoodworking.com/editors-blog/the-dovetail-decade/)
-
-via Popular Woodworking · 2026-11-09, updated 2026-11-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/09120118/magspread-copy-1024x768.jpg)How history, habit, and retirement created the modern hobbyist.  I was recently doing some research for an article when I had the sudden realization that almost every major woodworking publication...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-dovetail-decade/)
-
-## [Holiday (& Other) Store Hours](https://blog.lostartpress.com/2026/11/09/holiday-other-store-hours/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-The Lost Art Press bricks-and-mortar store will be closed this Friday (Nov. 13), because we have collective paraskevidekatriaphobia. Or because we are short-staffed due to vacations, out-of-town classed, teaching obligations and the like. One of those two. Apologies for the short notice. (But we are open 10 a.m.-2 p.m. today, Tuesday and Wednesday). And upcoming...
-
-## [ShopNotes Podcast Episode 291 — I Mean… Okay.](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-291-i-mean-okay/)
-
-via Popular Woodworking · 2026-11-09, updated 2026-11-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/09110247/screenshot-2026-11-09-at-10.00.55am-1024x1024.png)What’s the best Christmas gift you’ve ever made in your workshop? This week on the ShopNotes Podcast, Phil Huber, Logan Wittmer, and John Doyle share some of their favorite handmade...
-
-[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-291-i-mean-okay/)
-
-## [My Favorite (but Least Successful) Book: ‘Ingenious Mechanicks’](https://blog.lostartpress.com/2026/11/08/my-favorite-but-least-successful-book-ingenious-mechanicks/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-If I could write 10 more books like “Ingenious Mechanicks,” I would be a happy guy. The book is exactly what I thought I would be doing as a writer and woodworker: That is the script for “Ingenious Mechanicks.” But there’s more. We flushed thousands of dollars away trying to translate a 1505 Germanic codex...
-
-## [12 Years of Living With ‘Campaign Furniture’](https://blog.lostartpress.com/2026/11/08/12-years-of-living-with-campaign-furniture/)
-
-via Lost Arg Press blog · 2026-11-09, updated 2026-11-24
-
-I grew up with campaign furniture. My grandparents collected it. And my dad was fond of building it. We had stacking campaign chests (and, weirdly, side tables) in our house in Arkansas. I didn’t think anything was odd about it. It was simple and rugged stuff. Nothing fancy. But when I started working at Popular...
-
-## [Get ‘The Essential Woodworker’ at the 2010 Price](https://blog.lostartpress.com/2026/11/06/get-the-essential-woodworker-at-the-2010-price/)
-
-via Lost Arg Press blog · 2026-11-06, updated 2026-11-24
-
-Special offer: We are reducing the price of “The Essential Woodworker” by Robert Wearing to $23 – that’s the price we charged in 2010 when we released our version of this important hand-tool book. This special offer lasts until Christmas Day. After that, the book will return to its normal price of $33 (still a...
-
-## [The Splinter Report: November 6th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-6th/)
-
-via Popular Woodworking · 2026-11-06, updated 2026-11-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/05140341/splinter-report-11-6-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at big dreams and a burnt...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-6th/)
-
-## [From The Inside Out](https://www.popularwoodworking.com/editors-blog/from-the-inside-out/)
-
-via Popular Woodworking · 2026-11-06, updated 2026-11-13
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/04121031/ajblog-1274-copy-1024x729.jpg)Wouldn’t it be great to tour the inside of a great piece of woodworking, like the joinery of a Maloof rocker or the interior of a Krenov cabinet? I’m talking literally...
-
-[Source](https://www.popularwoodworking.com/editors-blog/from-the-inside-out/)
-
-## [Teaching Live Edge (Part 2): Alternative Flattening, Design Options, and Deb’s Build](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-2-alternative-flattening-design-options-and-debs-build/)
-
-via Popular Woodworking · 2026-11-05, updated 2026-11-12
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/02164851/img_0880-1024x768.jpeg)Mornings at Snow Farm begin not with the roar of machinery, but in the dining hall. Immersive craft schools run on creativity, but they are fueled by calories, and the...
-
-[Source](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-2-alternative-flattening-design-options-and-debs-build/)
-
-## [Tooley Park Marking Gauge Review](https://www.popularwoodworking.com/toolreviews/tooley-park-marking-gauge-review/)
-
-via Popular Woodworking · 2026-11-05, updated 2026-11-11
-
-![](https://media.popularwoodworking.com/app/uploads/2026/10/14100136/tooley-copy-1024x768.jpg)Tool: 3 in 1 Marking Gauge Shop Now Manufacturer: Tooley Park Tools MSRP:£135.00 It’s rare to find a modern tool that captures the elegance and simplicity of those made decades ago,...
-
-[Source](https://www.popularwoodworking.com/toolreviews/tooley-park-marking-gauge-review/)
-
-## [Ulster Folk Museum (Yes, There are Chairs)](https://blog.lostartpress.com/2026/11/04/ulster-folk-museum-yes-there-are-chairs/)
-
-via Lost Arg Press blog · 2026-11-04, updated 2026-11-24
-
-With a trip to London planned, I decided to fly to the U.K. a few days early last month to visit Belfast in Northern Ireland to meet Heritage Carpenter Peter Sloan and Curator of History Fiona Byrne at the Ulster Folk Museum. They are working together to document and photograph all the many chairs and...
-
-## [Build a Traditional Japanese Writer’s Box](https://www.popularwoodworking.com/projects/build-a-traditional-japanese-writers-box/)
-
-via Popular Woodworking · 2026-11-04, updated 2026-11-10
-
-![](https://media.popularwoodworking.com/app/uploads/2020/01/03144705/beauty6a-1-1024x768.jpg)Build a traditional Japanese writing box (called a suzuribako) for your writing supplies or other treasures.
-
-[Source](https://www.popularwoodworking.com/projects/build-a-traditional-japanese-writers-box/)
-
-## [Varnishing Hang Up](https://www.popularwoodworking.com/tricks/varnishing-hang-up/)
-
-via Popular Woodworking · 2026-11-04, updated 2026-11-10
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/04103643/apr01-varnishing-hang-up-copy-1010x1024.jpg)I always felt the need for a second pair of hands when it came to varnishing shelves or doors. A good solution is to hang them up. A series of...
-
-[Source](https://www.popularwoodworking.com/tricks/varnishing-hang-up/)
 

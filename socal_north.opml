@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>SoCal North</title>
-        <dateCreated>20 Nov 26 06:30 -0800</dateCreated>
+        <dateCreated>03 Dec 26 06:32 -0800</dateCreated>
     </head>
     <body>
         <outline text="CalVolunteers" type="rss" xmlUrl="https://www.californiavolunteers.ca.gov/feed/" htmlUrl="https://www.californiavolunteers.ca.gov,https://www.californiavolunteers.ca.gov/feed/" description="California Volunteers" url="https://www.californiavolunteers.ca.gov/feed/"></outline>
@@ -27,6 +27,6 @@
         <outline text="The LAist" type="atom" xmlUrl="https://laist.com/index.atom" htmlUrl="https://laist.com/,https://laist.com/index.atom" description="Local and national news, NPR, things to do, food recommendations and guides to Los Angeles, Orange County and the Inland Empire" url="https://laist.com/index.atom"></outline>
         <outline text="The Source MTA blog" type="rss" xmlUrl="https://thesource.metro.net/feed/" htmlUrl="https://thesource.metro.net,https://thesource.metro.net/feed/" description="Metro Transportation News and Reviews" url="https://thesource.metro.net/feed/"></outline>
         <outline text="Transiting Los Angeles" type="rss" xmlUrl="https://transitinglosangeles.com/feed/" htmlUrl="https://transitinglosangeles.com,https://transitinglosangeles.com/feed/" url="https://transitinglosangeles.com/feed/"></outline>
-        <outline text="Vandenberg Base News" type="rss" xmlUrl="https://www.vandenberg.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&amp;Site=120&amp;isdashboardselected=0&amp;max=20&amp;Category=5303" htmlUrl="https://www.vandenberg.spaceforce.mil,www.vandenberg.spaceforce.mil?ContentType=1&amp;Site=120&amp;Category=5303&amp;isdashboardselected=0&amp;max=20" description="Vandenberg Space Force Base News RSS Feed" url="www.vandenberg.spaceforce.mil?ContentType=1&amp;Site=120&amp;Category=5303&amp;isdashboardselected=0&amp;max=20"></outline>
+        <outline text="Vandenberg Base News" type="rss" xmlUrl="https://www.vandenberg.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&amp;Site=120&amp;isdashboardselected=0&amp;max=20&amp;Category=5303" htmlUrl="https://www.vandenberg.spaceforce.mil,http://www.vandenberg.spaceforce.mil/desktopmodules/articlecs/rss.ashx?contenttype=1&amp;site=120&amp;category=5303&amp;isdashboardselected=0&amp;max=20" description="Vandenberg Space Force Base News RSS Feed" url="http://www.vandenberg.spaceforce.mil/desktopmodules/articlecs/rss.ashx?contenttype=1&amp;site=120&amp;category=5303&amp;isdashboardselected=0&amp;max=20"></outline>
     </body>
 </opml>

@@ -5,6 +5,8 @@ description: Blogs, columns and snapshots from around the web.
 
 # Blogs and Columns
 
+- [Scott Jensen](https://jenson.org/feed/)
+- [Ralph Koster](https://www.raphkoster.com/feed/)
 - [Dan Rather's Steady](https://steady.substack.com/feed)
 - [John Naughton's online diary](https://memex.naughtons.org/feed/)
 - [Niel Stephenson's blog](https://nealstephenson.substack.com/feed)
@@ -441,3 +443,7 @@ description: Blogs, columns and snapshots from around the web.
 - [Nokia Bell Labs blog](https://www.nokia.com/blog/)
 - [Joseph Fieber blog](https://josephfieber.com/blog)
 - [Chatham House News Releases](https://www.chathamhouse.org/path/news-releases.xml)
+- [Jeff Jarvis Blog](https://medium.com/feed/@jeffjarvis)
+- [Intellegent Machine](https://feeds.twit.tv/twig.xml)
+- [The Deep View](https://www.thedeepview.com/feed.xml)
+

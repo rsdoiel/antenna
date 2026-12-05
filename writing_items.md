@@ -1,18 +1,38 @@
 ---
 title: "Writing"
 description: "Writing and writing tools."
-pubDate: Tue, 24 Nov 2026 16:15:31 GMT
+pubDate: Tue, 01 Dec 2026 20:28:07 GMT
 aggregateOf: "writing.md"
-dateModified: Wed, 25 Nov 2026 14:49:09 GMT
-itemCount: 7
-generator: antenna/0.2.0
+dateModified: Thu, 03 Dec 2026 14:50:50 GMT
+itemCount: 9
+generator: antenna/0.2.1
 ---
 
 # Writing
 
+## [Markdown works in more places](https://ifdb.org/news?item=172)
+
+via IF Database News · 2026-12-01
+
+You can now use [Markdown](https://ifdb.org/help-formatting) in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.
+
+## [Cover art descriptions for screen readers](https://ifdb.org/news?item=171)
+
+via IF Database News · 2026-12-01
+
+IFDB has a new "cover art description" field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can't view the image.
+
+## [Mailbag](https://johnaugust.com/2026/mailbag)
+
+via John August blog · 2026-12-01, updated 2026-12-02
+
+John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
+
+The post [Mailbag](https://johnaugust.com/2026/mailbag) first appeared on [John August](https://johnaugust.com).
+
 ## [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/2026/nuclear-storytelling-with-outrider-foundation)
 
-via John August blog · 2026-11-24, updated 2026-11-25
+via John August blog · 2026-11-24, updated 2026-12-02
 
 John is joined by national security strategist Laura Holgate and writer-director Nicholas Meyer (The Day After) for a candid discussion about nuclear disasters as depicted on screen. In a world where geopolitical tensions are very much a reality, how can we tell effective and honest stories about nuclear weapons? This episode was recorded live at \[…\]
 
@@ -22,7 +42,7 @@ The post [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/
 
 via IF Database News · 2026-11-21
 
-You can now set a game filter on your [profile](/editprofile) to hide games you don't want to see, using IFDB's [search prefixes](/search). For example, **-tag:horror language:en** hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.
+You can now set a game filter on your [profile](https://ifdb.org/editprofile) to hide games you don't want to see, using IFDB's [search prefixes](https://ifdb.org/search). For example, **-tag:horror language:en** hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.
 
 ## [Are changes coming to Section 121?](https://www.authorsalliance.org/2026/11/20/are-changes-coming-to-section-121/)
 
@@ -38,7 +58,7 @@ Recently, we filed an amicus brief in In re OpenAI Copyright Infringement Litiga
 
 ## [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-other-deadly-sins)
 
-via John August blog · 2026-11-17, updated 2026-11-25
+via John August blog · 2026-11-17, updated 2026-12-02
 
 John and Craig confront the Seven Deadly Sins, particularly envy. How does envy work both as a driver of character action and a reality that writers face in their careers? We also answer some listener questions about unpaid labor, adapting material from a tweet or instagram post, and equating writing to time at the gym. \[…\]
 
@@ -49,12 +69,4 @@ The post [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-oth
 via Author's Union blog · 2026-11-13, updated 2026-11-20
 
 No decision has a stronger claim to being this year’s worst copyright decision than the Third Circuit’s precedential opinion in Thomson Reuters v. ROSS. Though the case ostensibly involves two legal research companies, the court’s ruling could broadly impact authors’ ability to use facts and ideas that first appeared in existing works.
-
-## [The Lost Art of the Bit Part](https://johnaugust.com/2026/the-lost-art-of-the-bit-part)
-
-via John August blog · 2026-11-10, updated 2026-11-25
-
-Whatever happened to bit parts — the roles in which a character shows up only for one memorable scene? John and Craig discuss why these roles seem to have vanished, particularly in live action, and make a case for bringing them back. They also cover listener questions, such as when to name your minor character, \[…\]
-
-The post [The Lost Art of the Bit Part](https://johnaugust.com/2026/the-lost-art-of-the-bit-part) first appeared on [John August](https://johnaugust.com).
 

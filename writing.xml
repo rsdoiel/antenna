@@ -5,10 +5,42 @@
     <title><![CDATA[Writing]]></title>
     <description><![CDATA[Writing and writing tools.]]></description>
     <link>https://rsdoiel.github.io/antenna/writing.xml</link>
-    <lastBuildDate>25 Nov 26 06:49 -0800</lastBuildDate>
-    <generator>antenna/0.2.0</generator>
+    <lastBuildDate>03 Dec 26 06:50 -0800</lastBuildDate>
+    <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Markdown works in more places</title>
+      <link>https://ifdb.org/news?item=172</link>
+      <description>
+        <![CDATA[You can now use <a href="https://ifdb.org/help-formatting">Markdown</a> in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.]]>
+      </description>
+      <source:markdown>You can now use [Markdown](https://ifdb.org/help-formatting) in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.</source:markdown>
+      <guid isPermaLink="false">cid://https://ifdb.org/news?item=172</guid>
+      <pubDate>Tue, 01 Dec 2026 20:28:07 +0000</pubDate>
+    </item>    <item>
+      <title>Cover art descriptions for screen readers</title>
+      <link>https://ifdb.org/news?item=171</link>
+      <description>
+        <![CDATA[IFDB has a new &quot;cover art description&quot; field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can&#039;t view the image.]]>
+      </description>
+      <source:markdown>IFDB has a new &#34;cover art description&#34; field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can&#39;t view the image.</source:markdown>
+      <guid isPermaLink="false">cid://https://ifdb.org/news?item=171</guid>
+      <pubDate>Tue, 01 Dec 2026 20:14:14 +0000</pubDate>
+    </item>    <item>
+      <title>Mailbag</title>
+      <link>https://johnaugust.com/2026/mailbag</link>
+      <description>
+        <![CDATA[<p>John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. [&#8230;]</p>
+        The post <a href="https://johnaugust.com/2026/mailbag">Mailbag</a> first appeared on <a href="https://johnaugust.com">John August</a>.]]>
+      </description>
+      <source:markdown>John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
+
+The post [Mailbag](https://johnaugust.com/2026/mailbag) first appeared on [John August](https://johnaugust.com).</source:markdown>
+      <dc:creator>JA Producer</dc:creator>
+      <guid isPermaLink="false">cid://https://johnaugust.com/?p=27824</guid>
+      <category>Scriptnotes</category>
+      <pubDate>Tue, 01 Dec 2026 16:15:30 +0000</pubDate>
+    </item>    <item>
       <title>Nuclear Storytelling with Outrider Foundation</title>
       <link>https://johnaugust.com/2026/nuclear-storytelling-with-outrider-foundation</link>
       <description>
@@ -26,9 +58,9 @@ The post [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/
       <title>Hide games with a game filter</title>
       <link>https://ifdb.org/news?item=170</link>
       <description>
-        <![CDATA[<p>You can now set a game filter on your <a href="/editprofile">profile</a> to hide games you don't want to see, using IFDB's <a href="/search">search prefixes</a>. For example, <b>-tag:horror language:en</b> hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.</p>]]>
+        <![CDATA[<p>You can now set a game filter on your <a href="https://ifdb.org/editprofile">profile</a> to hide games you don't want to see, using IFDB's <a href="https://ifdb.org/search">search prefixes</a>. For example, <b>-tag:horror language:en</b> hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.</p>]]>
       </description>
-      <source:markdown>You can now set a game filter on your [profile](/editprofile) to hide games you don&#39;t want to see, using IFDB&#39;s [search prefixes](/search). For example, **-tag:horror language:en** hides games tagged &#34;horror&#34; and shows only games in English. While you&#39;re logged in, the filter applies to the home page, the &#34;New on IFDB&#34; lists, and search results, and each of those pages links to the same results without it.</source:markdown>
+      <source:markdown>You can now set a game filter on your [profile](https://ifdb.org/editprofile) to hide games you don&#39;t want to see, using IFDB&#39;s [search prefixes](https://ifdb.org/search). For example, **-tag:horror language:en** hides games tagged &#34;horror&#34; and shows only games in English. While you&#39;re logged in, the filter applies to the home page, the &#34;New on IFDB&#34; lists, and search results, and each of those pages links to the same results without it.</source:markdown>
       <guid isPermaLink="false">cid://https://ifdb.org/news?item=170</guid>
       <pubDate>Sat, 21 Nov 2026 19:58:29 +0000</pubDate>
     </item>    <item>
@@ -110,20 +142,6 @@ The post [Envy (And Other Deadly Sins)](https://johnaugust.com/2026/envy-and-oth
       <category>Third Circuit</category>
       <category>Thomson-Reuters v West</category>
       <pubDate>Fri, 13 Nov 2026 19:37:03 +0000</pubDate>
-    </item>    <item>
-      <title>The Lost Art of the Bit Part</title>
-      <link>https://johnaugust.com/2026/the-lost-art-of-the-bit-part</link>
-      <description>
-        <![CDATA[<p>Whatever happened to bit parts &#8212; the roles in which a character shows up only for one memorable scene? John and Craig discuss why these roles seem to have vanished, particularly in live action, and make a case for bringing them back. They also cover listener questions, such as when to name your minor character, [&#8230;]</p>
-        The post <a href="https://johnaugust.com/2026/the-lost-art-of-the-bit-part">The Lost Art of the Bit Part</a> first appeared on <a href="https://johnaugust.com">John August</a>.]]>
-      </description>
-      <source:markdown>Whatever happened to bit parts — the roles in which a character shows up only for one memorable scene? John and Craig discuss why these roles seem to have vanished, particularly in live action, and make a case for bringing them back. They also cover listener questions, such as when to name your minor character, \[…\]
-
-The post [The Lost Art of the Bit Part](https://johnaugust.com/2026/the-lost-art-of-the-bit-part) first appeared on [John August](https://johnaugust.com).</source:markdown>
-      <dc:creator>JA Producer</dc:creator>
-      <guid isPermaLink="false">cid://https://johnaugust.com/?p=27297</guid>
-      <category>Scriptnotes</category>
-      <pubDate>Tue, 10 Nov 2026 18:23:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

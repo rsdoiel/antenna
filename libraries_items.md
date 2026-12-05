@@ -1,18 +1,493 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Wed, 25 Nov 2026 15:34:38 GMT
+pubDate: Fri, 04 Dec 2026 13:39:15 GMT
 aggregateOf: "libraries.md"
-dateModified: Wed, 25 Nov 2026 16:33:29 GMT
-itemCount: 67
-generator: antenna/0.2.0
+dateModified: Fri, 04 Dec 2026 14:49:16 GMT
+itemCount: 71
+generator: antenna/0.2.1
 ---
 
 # GLAM
 
+## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
+
+via Library Jounral · 2026-12-04
+
+From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
+
+The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
+
+via Scholarly Kitchen · 2026-12-04
+
+Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
+
+The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/)
+
+via Library Jounral · 2026-12-03, updated 2026-12-04
+
+Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote \[…\]
+
+The post [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/)
+
+via Library Jounral · 2026-12-03, updated 2026-12-04
+
+From Rutgers University: More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support. The researchers, who examined how people use artificial intelligence (AI) in their daily lives, also found people rarely challenge the generative AI chatbot’s answers to questions involving politics, government and law. In an analysis \[…\]
+
+The post [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/)
+
+via Library Jounral · 2026-12-03, updated 2026-12-04
+
+From Agence France Presse (AFP): Sketches and other documents used during the creation of global video game phenomenon “GTA VI” are set to join original manuscripts from France’s best-known authors and other literary treasures in the French National Library, the institution announced Thursday. The developer of Grand Theft Auto VI, Rockstar Games, has agreed to \[…\]
+
+The post [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/)
+
+via Library Jounral · 2026-12-03, updated 2026-12-04
+
+From STM: New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid \[…\]
+
+The post [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
+
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-04
+
+Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
+
+The post [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/)
+
+via Library Jounral · 2026-12-03, updated 2026-12-04
+
+From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid \[…\]
+
+The post [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Better grants metadata: what's new in our 0.3.0 schema](https://www.crossref.org/blog/better-grants-metadata-whats-new-in-our-0.3.0-schema/)
+
+via Crossref Blog · 2026-12-03
+
+We’re ending 2026 with our second schema release of the year: version 0.3.0 of our community-designed grants schema. It adds some new metadata elements, and the biggest change is to how we record the people and organizations that receive a grant.
+
+### Grant recipients
+
+Earlier versions of our grants schema recorded ‘investigators’ in the project metadata. We’ve reworked this section to capture more about grant recipients and to answer a few questions clearly.
+
+### Who is awarded a grant?
+
+Grants are often awarded to investigators, but they can also go to organizations as beneficiaries of a project. Some funders also need to keep recipients anonymous, for data privacy or other reasons.
+
+### What is the recipient’s relationship to the project?
+
+Recipients can hold several roles: `investigator`, `lead investigator` and `co-lead investigator`. Version 0.3.0 adds `beneficiary`, for organizations and individuals who receive a grant but aren’t investigators on the project. We previously allowed one role per person; as with our [5.5 input schema update](https://doi.org/10.64000/6xx3c-nmp80), each recipient can now have multiple roles, and each role can have an optional date range. Together, these capture a recipient’s relationship to a project in much more detail.
+
+The new model also makes it easy to add roles as they emerge through community consultation and engagement.
+
+### What about names?
+
+We’ve retired our long-standing given name and surname structure in favor of a more flexible one. It aims to strike a balance between what’s needed to identify a person or organization and the full complexity of how names are made up.
+
+Marking up a name in metadata forces members to decide which part goes in which field, and sometimes which name or script to use. The new recipient section allows more flexible names, as well as multiple alternative names. The model is described in our [support documentation](https://www.crossref.org/documentation/schema-library/markup-guide-record-types/grants/), and we’ll apply it to future input schema updates so that publications and other records can follow the same approach.
+
+### What about confidentiality?
+
+We’ve added support for anonymous recipients. Many funders are prohibited from sharing recipient names for privacy or legal reasons, and for older grants, reliable recipient metadata may simply not exist. Each anonymous recipient carries a type that gives the reason no name is provided: `unknown`, `confidential` or `other`.
+
+### Project IDs
+
+Grant records include metadata about the project or projects a grant funds, so we’ve added support for project identifiers such as the [Research Activity Identifier (RAiD)](https://www.raid.org/). Including a RAiD helps identify and disambiguate a project, and connects it to the wider Research Nexus of open metadata and relationships.
+
+### Grant statements
+
+We’ve added an optional narrative section for acknowledgement, funding and conflict of interest statements. Statements are repeatable, so they can be provided in multiple languages. Funder members can use this section for any statements they want to include with their grants metadata, and it’s something downstream users of our open metadata, such as discovery, assessment and analytics tools, have asked for often.
+
+### Other changes
+
+We’ve also added a new funding type, `sponsorship`, requested by our grant-giving members. These include not just foundations and government agencies but also [universities, who support research too](https://www.researchagenda.news/articles/universities-need-to-claim-their-place-in-the-research-fundi.html).
+
+### Getting started
+
+If you’re ready to move to the new schema version, see our [migration guide](https://docs.google.com/document/d/1is_SlzwSubVpLAIE2WGnGbTvRHyTTS9Rc65eIqtF-h8/view).
+
+The 0.3.0 release is the biggest revision to our grants schema since it [launched in 2019](https://doi.org/10.64000/5aqjf-h7351). More flexible recipient roles and names, RAiDs for projects, and grant statements let funders describe their grants more completely and accurately, and connect them more reliably to other research objects, all available for reuse through our open APIs.
+
+Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funders/) and [Metadata Advisory](https://www.crossref.org/working-groups/metadata-advisory) groups for shaping this release. Questions or feedback? Join the conversation by commenting below or contributing on our [community forum](https://community.crossref.org).
+
+## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
+
+via Front Matter Blog · 2026-12-02, updated 2026-12-04
+
+The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ%C2%A0)).
+
+The preliminary agenda is as follows:
+
+Times (CET)
+
+Topic
+
+## [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/)
+
+via Library Jounral · 2026-12-02, updated 2026-12-04
+
+From ULC: The Urban Libraries Council’s 2026 Library Insights Report draws on 2025 data from a record 126 member libraries, which together logged nearly 248 million visits, 388 million physical checkouts, and 415 million e-resources accessed. It analyzes data on budgets, staffing, operations, visitors, and programs, with snapshots on Al, summer reading, and library space \[…\]
+
+The post [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
+
+via Open Citation blog at Hypotheses.org · 2026-12-02
+
+OpenCitations is pleased to announce that Javier Arias has been elected by the OpenCitations Council as a new member of its International Advisory Board. Javier brings extensive expertise in open-source infrastructure, scholarly metadata, and open-access publishing. He is CTO and Lead Software Engineer at Thoth Open Metadata, the open-source metadata management and dissemination platform for open-access books, which originated in the COPIM project. At Thoth, he leads the platform’s technical development, overseeing its APIs and integrations with libraries, aggregators, and discovery services. He also … [Continue reading OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
+
+## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
+
+via Invest In Open · 2026-12-02, updated 2026-12-03
+
+Status
+Active
+Partners
+Curtin Open Knowledge Initiative
+Team members
+Sarah Lippincott, Katherine Skinner, Jennifer Kemp, Karl Huang, Cameron Neylon
+
+Overview
+
+At Invest in Open Infrastructure, our work relies on a deep understanding of how infrastructure is funded, and by whom.
+
+This 2026 grant funding dashboard provides a snapshot of the
+
+## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
+
+via Invest In Open · 2026-12-02, updated 2026-12-03
+
+Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
+
+## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
+
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-04
+
+Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
+
+The post [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Public Domain Film Contest](https://archive.org/details/future-knowledge-episode-47)
+
+via Future Knowledge Podcast · 2026-12-02
+
+What happens when filmmakers take works from the public domain and transform them into something entirely new? The Internet Archive’s annual Public Domain Film Contest brings together creators who find unexpected inspiration in classic films, music, and art.
+
+In this episode, Internet Archive researcher Sterling Dudley talks with the creative teams behind two winning films from the 2026 contest and one of its judges. They explore what draws artists to the public domain, how archival materials spark new creative possibilities, and what judges look for in a winning submission.
+
+Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
+
+## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
+
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-03
+
+Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
+
+The post [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/)
+
+via Library Jounral · 2026-12-01, updated 2026-12-04
+
+New from Ithaka S+R. From the Introduction to the Report: Academic libraries build collections in the context of their parent institutions, primarily to support their research, teaching, and learning missions. They also serve a broader societal role by documenting and preserving cultural and scientific heritage to ensure that collections reflect a wide range of perspectives, \[…\]
+
+The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
+
+via Internet Archive Blog · 2026-12-01
+
+Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
+
+The post [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern](https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/)
+
+via Library of Congress · 2026-12-01
+
+In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.
+
+## [CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
+
+via CORE blog · 2026-12-01
+
+From 14 to 16 October 2026, CORE’s Founder & CEO, Professor Petr Knoth, joined around 500 members of the European Open Science Cloud community at the EOSC Symposium 2026 in Florence, Italy. Organised by the EOSC Association with support from the EOSC Gravity project, the symposium brought together policymakers, funders, researchers, infrastructure leaders and data … [Continue reading CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
+
+## [The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science)](https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/)
+
+via Library Jounral · 2026-12-01, updated 2026-12-04
+
+From a Joint Release: A new report analyzing more than 44,000 articles published in Nature Communications shows researchers are more than twice as likely to share data where communities have made sharing an established part of research practice.\[1\] The State of Open Data 2026: Turning Progress into Community Practice has been published today, produced in \[…\]
+
+The post [The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science)](https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
+
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-04
+
+A new and more restrictive vision of open access is now competing with the original one. Which will win?
+
+The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
+
+via Internet Archive Blog · 2026-12-01
+
+The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
+
+The post [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [A Federated Network of Lending Libraries](https://blog.openlibrary.org/2026/12/01/a-federated-network-of-lending-libraries/)
+
+via Open Library (blog) · 2026-12-01
+
+For twenty years, the Open Library’s mission has remained constant: to be the Internet’s open catalog of every book published. For more than a decade the Open Library has increased the public value of this catalog by linking to readable and borrowable books from the Internet Archive’s lending library. This library consists of millions of \[…\]
+
+## [The web deposit form is planning its retirement](https://www.crossref.org/blog/the-web-deposit-form-is-planning-its-retirement/)
+
+via Crossref Blog · 2026-12-01
+
+After decades of loyal service, the [web deposit form](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/) will retire at the end of 2027. Members who are still using it are encouraged to revisit their workflows over the coming months and to switch to an alternative content registration method, such as our new Metadata Manager tool, which will replace the key functionalities of the web deposit form.
+
+### Consolidating our helper tools
+
+In the past few years, we have been [developing a modern content registration helper tool](https://doi.org/10.64000/30vzx-r5x16) with the aim of creating a single interface where members can create and update various types of DOI metadata records, rather than having to rely on multiple disparate tools to fulfil this key [obligation of Crossref membership](https://www.crossref.org/membership/terms/). The new [Metadata Manager](https://www.crossref.org/documentation/register-maintain-records/metadata-manager/) allows members to register [all the content types supported by the web deposit form, and then some](https://doi.org/10.64000/8pqqa-kg818).
+
+As part of our [system redesign](https://doi.org/10.64000/enn8e-31771) effort, we are looking to deprecate outdated services, so that we can focus our time and resources on the ones that really add value to our members and community.
+
+### Switching to Metadata Manager makes registering richer metadata and maintaining records over time more straightforward
+
+![Comparison of the Web Deposit Form and Metadata Manager.](https://www.crossref.org/images/blog/2026/wdf-vs-mm-v6.png)
+
+Comparison of the Web Deposit Form and Metadata Manager.
+
+It does not take a professional designer’s eye to see that the web deposit form is not a child of this decade. But the effects of its advancing age are more than skin-deep: the technologies that the form is built on are outdated, it’s difficult to update or extend, and it is inextricably linked with parts of our legacy system that need to be replaced as part of our system redesign.
+
+While the trusty web deposit form has generally had good uptime and not too many bugs, its technical limitations and dated user experience have been the cause of some metadata quality issues. By far the biggest shortcoming of the form is that it does not allow members to register [references](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/references/), unlike the new Metadata Manager.
+
+Another major drawback of the web deposit form is the fact that it does not support the editing of existing records: if the metadata associated with an existing DOI has changed, a web deposit form user has to re-enter all the metadata from scratch to overwrite the record, rather than just updating the fields that have changed. The same applies when a submission from the web deposit form fails: as it submits metadata deposits asynchronously, users have to start over from scratch whenever our deposit system returns an error, e.g. due to a [typo in a journal title](https://community.crossref.org/t/ticket-of-the-month-may-2024-journal-title-management-and-best-practices/5936).
+
+By contrast, members using the new Metadata Manager can load in the latest metadata for any of their journal article, book, chapter, proceeding, conference paper, report/working paper, dissertation, or grant records—including those that were originally registered in the web deposit form.
+
+![The Edit Record feature in Crossref's Metadata Manager](https://www.crossref.org/images/documentation/record-form-edit.png)
+
+The Edit Record feature in Crossref’s Metadata Manager.
+
+As of November 2026, the web deposit form is still being used by members to register about 1100 records per day. The new Metadata Manager tool already took it over and supports roughly 1200 submissions per day. When a new member joins Crossref and tells us that they’re going to need a manual content registration helper tool, we routinely point them at the Metadata Manager now. So the transition is already well underway, but there is more to be done.
+
+### What happens next
+
+We are announcing the plan to retire the web deposit form early so that members have enough time to revisit their workflows. If your organisation still uses the web deposit form to register metadata records, we recommend that you start this process sooner rather than later: consider registering your next record in [Metadata Manager](https://manage.crossref.org/records), use the tool to [update an existing record](https://manage.crossref.org/records/edit), or have a look at the [alternative content registration methods](https://www.crossref.org/documentation/register-maintain-records/choose-content-registration-method/) available to you.
+
+You can already [register to join our upcoming webinar](https://crossref.zoom.us/webinar/register/WN_FJYmwip-Tu6zcIi9NR4HJQ) about switching from the web deposit form to Metadata Manager on 27 January 2027, 12:00 PM (UTC) (which will be recorded for those who miss it).
+
+Meanwhile, we will work throughout 2027 to add more functionality to Metadata Manager to ensure it offers a suitable replacement for all the key workflows supported by the web deposit form, such as registering journal content without an ISSN or uploading .csv files for [supplemental metadata deposits](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/#00318).
+
+The web deposit form will no longer be accessible from January 2028. We will be sending reminders about the form’s retirement and updates about alternative registration methods through the coming months.
+
+Have you made the move to Metadata Manager already and would like to share your feedback? Or are you still using the web deposit form and want to tell us what you value about it? Join the discussion in our [community forum](https://community.crossref.org/t/feedback-on-new-helper-tool/1721).
+
+### References
+
+1. Bowman, S. (2021). Next steps for Content Registration. Crossref. [https://doi.org/10.64000/30vzx-r5x16](https://doi.org/10.64000/30vzx-r5x16)
+2. Stoll, L. (2026). Registering rich metadata for books, chapters, reports, dissertations, and updates just got easier. Crossref. [https://doi.org/10.64000/8pqqa-kg818](https://doi.org/10.64000/8pqqa-kg818)
+3. Cousijn, H., Hendricks, G., Ofiesh, L., Tkaczyk, D. (2026). Investing $4.9 million of our surplus in rebuilding the Crossref system. Crossref. [https://doi.org/10.64000/enn8e-31771](https://doi.org/10.64000/enn8e-31771)
+
+## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
+
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-03
+
+Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+
+The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
+
+via SciELO in Perspective · 2026-11-30
+
+Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
+
+The post [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
+
+## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
+
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-04
+
+STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
+
+The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
+
+via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
+
+“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
+
+## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
+
+via Library of Congress · 2026-11-27, updated 2026-12-01
+
+In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
+
+## [Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets](https://www.infodocket.com/2026/11/26/public-libraries-and-information-2025-factsheets-now-available-for-22-european-nations/)
+
+via Library Jounral · 2026-11-26, updated 2026-12-04
+
+From PL2030: The new edition of the PL2030 Factsheets, built on 2025 data, is out. Each country’s factsheet has two parts: the first presents key data on public libraries, while the second draws on the European Parliament’s Flash Eurobarometer Social Media Survey 2025 to show where people in Europe get their information on social and \[…\]
+
+The post [Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets](https://www.infodocket.com/2026/11/26/public-libraries-and-information-2025-factsheets-now-available-for-22-european-nations/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
+
+via Front Matter Blog · 2026-11-26, updated 2026-12-04
+
+[InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
+
+## [POSI 2.0 Crossref self-assessment 2026](https://www.crossref.org/blog/posi-2.0-crossref-self-assessment-2026/)
+
+via Crossref Blog · 2026-11-26
+
+In 2020, Crossref’s board [voted](https://doi.org/10.64000/hzemx-j7n79) to adopt the Principles of Open Scholarly Infrastructure, and we completed our first self-assessment. We published our next reviews in [March 2022](https://doi.org/10.64000/1a8fc-3jq97) and [December 2024](https://doi.org/10.64000/7ybx5-m7924). We are happy to present our latest self-assessment showing there are improvements in a number of areas representing steady progress but there are a few areas to work on and improve.
+
+### Overview
+
+### Previous Crossref self assessments
+
+- [December 2024 self assessment](https://doi.org/10.64000/7ybx5-m7924)
+- [March 2022 self assessment](https://doi.org/10.64000/1a8fc-3jq97)
+- [December 2020 adoption and first self assessment](https://doi.org/10.64000/hzemx-j7n79)
+
+### Background
+
+The [Principles of Open Scholarly Infrastructure (POSI)](https://doi.org/10.24343/C34W2H) provides a set of guidelines for operating open infrastructure that the scholarly community can use to assess the openness and sustainability of organizations, initiatives, and services that undertake periodic self-assessments against the principles. POSI is not an organization or a certification process - each POSI adopter (there are now 30) regularly reviews progress, conducts periodic assessments, and self-reports how they’re working towards each of the principles.
+
+Enabling the community to evaluate organizations and initiatives against the principles is valuable but it is also valuable for the governance and staff of  the organizations and initiatives to have a set of principles to identify where they have to adopt new practices, procedures, or policies to make improvements to how they are governed and operated. All the adopters have found the process of doing their self-assessments to be positive.
+
+The POSI adopters have continued to review the principles, [reflecting](https://doi.org/10.54900/n6az7-4xb07) on the impact and lessons learned from their self-assessments. There were some minor [revisions to the principles in late 2023](https://openscholarlyinfrastructure.org/posi-v1.1-revisions.pdf) and most importantly, a major update to the principles in October 2025 referred to as [POSI 2.0](https://openscholarlyinfrastructure.org). Crossref has done its latest self-assessment against the revised principles.
+
+### Self assessment against principles
+
+We use a traffic light system to indicate where we believe we stand against each of the principles. If the principle was green before and there has been no change we haven’t included an update. Take a look at our 2026 POSI self-assessment at a glance:
+
+![Crossref POSI assessment 2026 at a glance](https://www.crossref.org/images/blog/2026/posi-assessment2026.png)
+
+### Governance
+
+**Coverage across the scholarly enterprise** – _research transcends disciplines, geography, institutions, and stakeholders. Organisations and the infrastructure they run need to reflect this_.
+
+**Stakeholder governed** – _a board-governed organisation drawn from the stakeholder community builds confidence that the organisation will make decisions driven by community consensus and a balance of interests_.
+
+There are two aspects to this principle to consider. Crossref has a diverse, global membership and with only 16 board seats it’s difficult to have every type of member organization represented. However, over the last few years the board has added members beyond ‘traditional’ publishers. There is currently a funder, two universities, a couple of smaller researcher-led publications, and a number of non-profit societies and associations, based in 11 different countries. Improving representation of members on our Board is the key concern of the [Nominating Committee](https://www.crossref.org/committees/nominating/) when they set out the representation priorities each year, and then encourage and review nominations in light of these priorities. The [slate for the 2026 election](https://www.crossref.org/board-and-governance/elections/) had publishers, a society, a funder, a government agency, and a research institution.
+
+The other aspect to consider is that Crossref stakeholders aren’t just the members but include the broader scholarly ecosystem that contributes to, uses, and benefits from Crossref services. Important parts of the Crossref community aren’t eligible to be members such as metadata users, services providers, sponsors, and individuals. However, unless Crossref changes its bylaws about who is eligible to be on the board, these non-member stakeholders won’t be formally represented in governance.
+
+The board periodically reviews the governance structure, and did so this year, considering structural changes to the board. The review didn’t result in any changes at this time, but the board will continue to conduct these reviews periodically.
+
+Our board structure does allow for evolution of the board seats over time. We designate half of the board seats to “large” members and half to “small” members, but how a member is categorized has changed over time. We have [16 membership tiers](https://www.crossref.org/fees/), and we look at how much annual revenue members in each tier generate. We then categorize members based on which membership tiers generated as nearly as possible 50% of our revenue. This year, members in tiers $600 and above were considered “large” members, and members in tiers $550 and below were considered “small” members. This categorization has changed over time as more revenue is generated from the lower membership fee tiers.
+
+**Non-discriminatory participation or membership** – _we see the best option to be an “opt-in” approach with principles of non-discrimination and inclusivity, where any relevant group may express an interest and should be welcome. Representation in governance must reflect the character of the community or membership_.
+
+**Transparent governance** – _to foster trust, the processes and policies for governing the organisation and selecting representatives to governance groups should be transparent (within the constraints of privacy laws)_.
+
+Crossref has [an area on its website with information about its governance](https://www.crossref.org/board-and-governance/) including the current board, board election policies and processes, the Certificate of Incorporation, the bylaws, and a listing of motions from all board meetings. Each year there is an open call for expressions of interest from any member to stand for the board and in the election it’s one member, one vote. Starting at the beginning of this year we now post [summaries of board meeting discussions and decisions](https://www.crossref.org/categories/board-summary) on our blog.
+
+**Cannot lobby** – _infrastructure organisations should not lobby for regulatory change to cement their own positions or narrow self-interest. However, an infrastructure organisation’s role is to support its community, and this can include advocating for policy changes_.
+
+**Living will** – _to build trust, organisations should establish and communicate clear commitments regarding their long-term stewardship responsibilities, including the principles by which assets, data, resources, services, and staff would be responsibly transferred to a successor or the organisation or service wound down. The commitments should address future governance, with defined criteria for acceptable successor organisations. This should include continued alignment with POSI and any legal or structural constraints_.
+
+Crossref has strong foundations for long-term stewardship, including transparent governance, a board-restricted Capital Reserve Fund, and openly available metadata and code. However, we don’t yet have explicit, published commitments about how our assets, data, services, and staff would be transferred to a successor, or how we would wind down. As a New York State not-for-profit organization and a US tax-exempt entity, there are legal requirements for any transfer of assets or dissolution. For example, members would need to vote to approve major changes and any transfers would need to go to another non-profit with a similar mission.
+
+Crossref is in the process of forming a not-for-profit, international association legal entity in Belgium - an Association internationale sans but lucratif (AISBL). This will be an independent entity with overlapping governance with the US entity and will act as a backstop for it.
+
+What needs to change: the Crossref board will consider adopting a Living Will policy that is consistent with New York State law and POSI 2.0, including criteria for an acceptable successor (not-for-profit status, community governance, aligned mission, and continued alignment with POSI). The board will also consider issues with how assets, metadata, services, code, and staff would be transferred.
+
+**Regular review of purpose and community value** – _organisations and services should regularly review their relevance, effectiveness, and the level of community support to determine whether their continued operation is necessary. If no longer needed, they should take responsible steps to transition or wind down operations in consultation with the community and in alignment with their living will_.
+
+This is a new principle that Crossref meets. Our membership and use of our main services are continuing to grow. In particular, content registration, API queries, and Crossref DOI resolutions all continue to see rapid growth thereby demonstrating value.  We do look at all our services and interfaces and deprecate ones that are no longer used or valuable for members. We regularly survey members and the wider community about services and other issues.
+
+### Sustainability
+
+**Transparent operations** \- _to enable organisational accountability and openness, the operating policies and procedures, detailed financials, sustainability models, fees, strategic and product roadmaps, organisational charts, and other appropriate operational information should be made openly available (within the constraints of privacy laws). Information should be available for investigation and reuse by the community_.
+
+This is a new principle that Crossref meets. Crossref provides an [operations and sustainability section](https://www.crossref.org/operations-and-sustainability/) on its website with financial information, employment and other policies, and membership operations including membership terms, the member application process, fees and billing, and sanctions information. We have a [people page with an org chart](https://www.crossref.org/people/) and a [strategy and roadmap page](https://www.crossref.org/strategy/). We also publish our [employee manual](https://www.crossref.org/operations-and-sustainability/working-at-crossref) and [organisational policies and procedures](https://www.crossref.org/operations-and-sustainability/working-at-crossref/policies/). These are available for inspection and reuse.
+
+**Time-limited funds are used only for time-limited activities** – _operations should be supported by sustainable revenue sources, whereas time-limited funds are used only for time-limited activities. Depending on grants to fund ongoing and/or long-term operations fully makes organisations fragile and distracts from maintaining core infrastructure_.
+
+**Goal to generate surplus** – _it is not enough to merely survive; organisations and services have to be able to adapt and change. Organisations and services that define long-term sustainability based only on recovering costs risk becoming brittle and stagnant. To weather economic, social and technological volatility, organisations and services need financial resources beyond immediate operating costs_.
+
+Crossref has generated surpluses since 2003. Our 2027 budget has a net operating income surplus but has a planned net income deficit because we are spending some of the accumulated surpluses from previous years [to invest in our system modernisation](https://doi.org/10.64000/enn8e-31771).
+
+**Establish and maintain financial reserves guided by policy** – _organisations and services should have a clear policy on maintaining financial reserves, including the purpose, minimum and maximum level, and governance of these funds. The actual level of reserves should be determined and periodically reviewed by the governing body, ensuring that resources are available to support Living Will implementation, including an orderly wind-down, transition to a successor, or response to major unforeseen events. A financial reserve policy might include how funds will be held, under what circumstances they will be used, and how much would be necessary for an adequate wind-down or transfer of assets, given the complexity of the organisation’s infrastructure_.
+
+Crossref has a board policy to have 12 months expenses in its Capital Reserve Fund - these are board restricted funds listed separately on the balance sheet. The purpose of the fund is to maintain adequate funds to support a significant change in business or manage a wind down or transfer of operations, should Crossref cease to exist. The Capital Reserve Fund has maintained 12 months of expenses since 2023. Investment returns have grown the fund to keep pace with Crossref’s expense growth. These funds are **not** being used for the system modernisation project.
+
+**Mission-consistent revenue generation** – _revenue sources should be evaluated against the infrastructure’s mission and not run counter to the aims of the organisation or service_.
+
+**Revenue generated from services, not data** – _data related to the running of the scholarly infrastructure should be community property. Appropriate revenue sources might include value-added services, consulting, API Service Level Agreements, or membership fees_.
+
+**Volunteer labour** \- _organisations that rely on volunteers and their labour should recognise this as a valuable resource for the organisation’s long-term viability, and factor it into sustainability planning and risk management_.
+
+This is a new principle that doesn’t apply. Crossref does not rely on volunteers for any of its operations. We have excellent [volunteer Ambassadors](https://www.crossref.org/community/ambassadors/) who support the scholarly community in their locales with ongoing communication, interactive workshops and training from Crossref.
+
+**Transition planning** \- _organisations that are heavily dependent on a limited number of individuals should take steps to reduce their dependence on these individuals, including via transition and succession planning, so that the organisation is not at risk of collapse in the event of their departure_.
+
+This is a new principle. Back in 2024 [Crossref made structural changes](https://doi.org/10.64000/bm6g0-gvy36) to broaden its leadership team to include an Executive team, an extended Director team, and a Senior Management Team, as well as increasing overall staff headcount, to ensure that Crossref could deliver on its ambitious plans and not be overly reliant on any individual or single point of failure in processes. We have clear job descriptions and reporting lines as well as extensive documentation combined with collaborative working so there is knowledge sharing and staff who can cover for each other.
+
+What needs to change: Crossref doesn’t have a formal transition plan for the planned or unplanned departure of members of the leadership team, and the board doesn’t have a policy for an Executive Director transition. We will work on these in 2027.
+
+### Insurance
+
+**Open source** – _all software and non-physical assets required to run the infrastructure should be available under an open-source licence. This does not include other software that may be involved with running the organisation_.
+
+This was yellow and still is, but we’re making improvements. Anything new that Crossref develops is [Open Source in GitLab](https://gitlab.com/crossref) and there are repositories for [older and legacy systems in GitHub.](https://github.com/CrossRef) We are reviewing all our GitLab repositories, deprecating some, deleting some, and making any that are closed, open with an MIT license, provided that it is safe to do so. In 2024 we migrated our database off of a closed-source solution and onto [PostgreSQL](https://www.postgresql.org/) and in 2025 we moved everything to AWS and no longer have a physical data center. This was an important step and lays the groundwork for the [rebuilding of the Crossref System](https://doi.org/10.64000/enn8e-31771). We are investing about $5 million over the next 3 years in a complete redesign of the core Crossref system, which will be fully open source.
+
+What needs to change: the system redesign will ensure that all new code will be open source.
+
+**Ensure open and secure data accessibility within legal and ethical constraints** – _to support potential forking or replication, infrastructure should aim to make all relevant data openly available, following best practices such as applying a CC0 waiver where appropriate. This must be balanced with compliance with privacy, data protection, and security requirements. Organisations should have a clear policy outlining how private or sensitive data will be handled—particularly in the event of a transfer to another organisation—to ensure continuity, legal compliance, and responsible stewardship_.
+
+Crossref metadata is made openly available without restrictions. Crossref releases an [annual public data file](https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/) which is available on a 3rd party hosting platform. The Crossref system is hosted in the AWS East Coast US instance and we are also building a staging environment in AWS Germany and a backup in Google Cloud.
+
+**Available and preserved** – _it is not enough that content, data, and software be “open” if there is no practical way to obtain them. These resources should be made easily available with clear public documentation about where they are and how to access them, as well as an open licence where possible. It is not enough that “open” resources are available. In line with the Living Will, it is essential to deposit content, data, and software with at least one trusted third-party digital archive_.
+
+Crossref releases an [annual public data file](https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/) which is available on a 3rd party hosting platform and we have archiving arrangements to backup the Crossref metadata with Portico and CLOCKSS.
+
+What needs to change: Crossref’s main system software is hosted in multiple locations for redundancy but there needs to be a more formal escrow arrangement set up - Crossref will investigate this in 2027.
+
+**Patent non-assertion** – _the organisation should commit to a patent non-assertion policy or covenant. The organisation may obtain patents to protect its own operations, but not use them to prevent the community from replicating the infrastructure_.
+
+Crossref has a [Patent non-assertion policy](https://www.crossref.org/operations-and-sustainability/patent-policy/). Crossref doesn’t hold any patents, hasn’t applied for any, and doesn’t have any plans to file any patent applications.
+
+**Prioritise interoperability and open standards to ensure continuity and resilience** \- _infrastructures should adopt and support widely accepted open standards—both formal and de facto—to ensure that systems, data, and services can be replicated, migrated, or integrated with minimal disruption without the use of proprietary extensions or software. Where relevant, organisations should document dependencies on standards_.
+
+This is a complicated question and touches on different aspects of the Crossref system and operations. The DOI System is an [ISO standard](https://www.iso.org/standard/88862.html) and Crossref metadata is stored and made available in multiple formats including XML and JSON. We have a REST API using standard web technology and standards. Our website is hosted on GitLab and is stored in Markdown and exported to HTML using Hugo - an open source static site generator. Crossref metadata is stored in a PostgresSQL, an open source database. Our system is hosted with Amazon Web Services (AWS) and uses open standards like Docker but we depend on Amazon specific features that would make it hard to move cloud providers.
+
+What needs to change: In the first half of 2027 Crossref will document in more detail its technical infrastructure and dependencies in the [Operations & sustainability section](https://www.crossref.org/operations-and-sustainability/) of its website.
+
+### Conclusion
+
+The Crossref leadership team, staff, and board of directors contributed to this self-assessment and it has been a useful process leading to practical changes and important action items for areas to address. Since our last self-assessment in 2024 we have improved governance transparency by posting summaries of board meetings along with all approved motions and have a greater diversity of candidates for board seats. We have very transparent operations and are maintaining 12 months of cash reserves while investing in major updates to your systems.
+
+Areas where we are working on include developing a formal Living Will policy, improving our transition plans for staff, increasing the level of open source software we use as part of our system redesign project, and publicly documenting our technical infrastructure in more detail.
+
+Please let us have any comments or questions; by emailing or discuss on our community forum.
+
 ## [New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure”](https://www.infodocket.com/2026/11/25/new-report-from-open-knowledge-foundation-safeguarding-the-digital-future-recognizing-open-knowledge-systems-as-critical-digital-infrastructure/)
 
-via Library Jounral · 2026-11-25
+via Library Jounral · 2026-11-25, updated 2026-12-03
 
 From the OKFN and Wikimedia Foundation: This resource was produced by the Open Knowledge Foundation (OKFN) and the Global Advocacy team from the Wikimedia Foundation (WMF) with the aim of influencing public policies around the globe. The policy report calls for governments to formally recognise, and protect eligible OKSs with CDI status.This resource was produced \[…\]
 
@@ -20,25 +495,25 @@ The post [New Report From Open Knowledge Foundation and Wikimedia Foundation: �
 
 ## [CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 
-via CORE blog · 2026-11-25
+via CORE blog · 2026-11-25, updated 2026-12-01
 
 CORE is one of 12 partners in EOSC AIssistant (Agentic GenAI Open Research Assistant), a three-year Horizon Europe project coordinated by TIB, the Leibniz Information Centre for Science and Technology. TIB is also a CORE Sustaining Member. The project officially launched on 1 September 2026. EOSC AIssistant will develop AI research agents for the European … [Continue reading CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 
 ## [A Journey from Librarian to Author](https://blog.openlibrary.org/2026/11/24/a-journey-from-librarian-to-author/)
 
-via Open Library (blog) · 2026-11-24
+via Open Library (blog) · 2026-11-24, updated 2026-12-01
 
 For years, I carefully placed books in the right locations on library shelves — physically and digitally. This month, I get to add my own. Jordyn Frederick, Librarian & Author When I finally got that call I’ve been waiting to hear for at least 10 years (“We’re interested in publishing your book”), I couldn’t wait \[…\]
 
 ## [“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian](https://blogs.loc.gov/thesignal/2026/11/barak-stussman/)
 
-via Library of Congress · 2026-11-24
+via Library of Congress · 2026-11-24, updated 2026-12-01
 
 Today’s guest post is from Barak Stussman, an IT Specialist at the Library of Congress. Barak has worked at the Library of Congress for the past 28 years, supporting both information technology colleagues and librarians. As Barak nears his retirement, he reflects on his background, his unique path at the Library, and on what belonging means to him.
 
 ## [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/)
 
-via Internet Archive Blog · 2026-11-24, updated 2026-11-23
+via Internet Archive Blog · 2026-11-24, updated 2026-12-01
 
 Simon Close says The Public Song Project invites people to think of the public domain as a free archive. It’s a place where creative works from the past can be \[…\]
 
@@ -46,7 +521,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-03
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -54,7 +529,7 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-23, updated 2026-12-04
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
@@ -62,7 +537,7 @@ The post [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org
 
 ## [Now Available Online: Proceedings of the Association for Library and Information Science Education (ALISE) Annual Conference, 2026](https://www.infodocket.com/2026/11/22/proceedings-of-the-association-for-library-and-information-science-education-alise-annual-conference-2026-now-available-online/)
 
-via Library Jounral · 2026-11-22, updated 2026-11-25
+via Library Jounral · 2026-11-22, updated 2026-12-03
 
 The Proceedings of the ALISE Annual Conference, 2026 are now available online. Juried Papers (41) A Survey of North American Librarians’ Perceptions of and Experience with Artificial IntelligenceWilhelm Peekhaus (University of Wisconsin-Milwaukee)PDF Dwelling in the Threshold: Productive Liminality in the Design of Inquiry in Libraries and ArchivesDr. Laurie Bonnici (University of Alabama); Rebekah Cowell (University \[…\]
 
@@ -70,7 +545,7 @@ The post [Now Available Online: Proceedings of the Association for Library and I
 
 ## [Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research](https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/)
 
-via Library Jounral · 2026-11-21, updated 2026-11-25
+via Library Jounral · 2026-11-21, updated 2026-12-03
 
 From the University of Richmond: University of Richmond’s Distant Viewing Lab has released DataReel, a new open access, AI-powered tool that helps researchers analyze films. DataReel uses AI models to automatically capture data from over 2,000 films, presenting it in an interactive, visual format. It measures descriptions of scenes, the characters onscreen, shot length, framing \[…\]
 
@@ -78,21 +553,21 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
 
 ## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
 
-via Invest In Open · 2026-11-20, updated 2026-11-25
+via Invest In Open · 2026-11-20, updated 2026-12-03
 
 A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-20, updated 2026-12-03
 
-Last Updated on November 20, 2026, 11:07 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
+Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
 The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
 ## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
 
-via Scholarly Kitchen · 2026-11-20, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-20, updated 2026-12-04
 
 \[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
 
@@ -279,19 +754,19 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-11-25
+via The Meta Archivist blog · 2026-11-19, updated 2026-12-04
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
 ## [WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
-via Open Citation blog at Hypotheses.org · 2026-11-19
+via Open Citation blog at Hypotheses.org · 2026-11-19, updated 2026-12-02
 
 Workshop on Open Citations and Open Scholarly Metadata 2027 (WOOC 2027) 27–28 May 2027 \| University of Bologna, Bologna, Italy OpenCitations and the University of Bologna are pleased to announce the 6th Workshop on Open Citations and Open Scholarly Metadata (WOOC 2027), which will take place on 27–28 May 2027 in Bologna, Italy. This year’s workshop will focus on “Interoperability of Scholarly Infrastructures in a Federated Environment”, bringing together researchers, infrastructure providers, scholarly publishers, libraries, and other stakeholders interested in open scholarly metadata and … [Continue reading WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
 
 ## [Dr. Carla Hayden: “The Future of Libraries is About More Than Books”](https://www.infodocket.com/2026/11/19/dr-carla-hayden-the-future-of-libraries-is-about-more-than-books/)
 
-via Library Jounral · 2026-11-19, updated 2026-11-25
+via Library Jounral · 2026-11-19, updated 2026-12-03
 
 From a New Op/Ed by Dr. Carla Hayden on Time Magazine/Time.com: Historically, libraries have served as a crucial part of the cultural and civic infrastructure of the nation, responding to local needs and bringing the world to people of all ages. However, in many places today, libraries and library workers are under attack. These attacks \[…\]
 
@@ -299,7 +774,7 @@ The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books�
 
 ## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
 
-via Scholarly Kitchen · 2026-11-19, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-19, updated 2026-12-04
 
 To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
 
@@ -379,7 +854,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-11-25
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-04
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -393,7 +868,7 @@ The post [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to
 
 ## [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/)
 
-via Scholarly Kitchen · 2026-11-18, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-18, updated 2026-12-04
 
 Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies.
 
@@ -401,7 +876,7 @@ The post [Guest Post — African Knowledge Production in the Global North: The A
 
 ## [The Future of the Library of Congress](https://archive.org/details/future-knowledge-episode-46)
 
-via Future Knowledge Podcast · 2026-11-18
+via Future Knowledge Podcast · 2026-11-18, updated 2026-12-02
 
 The Library of Congress is more than the nation’s library: it is a vital part of the infrastructure supporting research, creativity, and the circulation of knowledge. But recent leadership changes and proposals to restructure the Library and its relationship with the Copyright Office have raised important questions about its independence, mission, and future.
 
@@ -413,13 +888,13 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-11-25
+via The Meta Archivist blog · 2026-11-17, updated 2026-12-04
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
 ## [How a Town’s Forgotten History Helped Protect Its Drinking Water](https://blog.archive.org/2026/11/17/the-falmouth-story/)
 
-via Internet Archive Blog · 2026-11-17, updated 2026-11-23
+via Internet Archive Blog · 2026-11-17, updated 2026-12-01
 
 When word started to circulate in Falmouth, Massachusetts, that the town had proposed housing development near Long Pond, the town’s main water source, Eric Hryniewicz said he was confused. “It \[…\]
 
@@ -427,7 +902,7 @@ The post [How a Town’s Forgotten History Helped Protect Its Drinking Water](ht
 
 ## [AI is Reshaping the Role of Academic Librarians; Elsevier Releases Librarian of the Future Report](https://www.infodocket.com/2026/11/17/ai-is-reshaping-the-role-of-academic-librarians-elsevier-releases-librarian-of-the-future-report/)
 
-via Library Jounral · 2026-11-17, updated 2026-11-25
+via Library Jounral · 2026-11-17, updated 2026-12-01
 
 From an Elsevier News Release: Today, Elsevier shares findings from its global Librarian of the Future research, revealing how artificial intelligence (AI) and changing research needs are reshaping the role of academic librarians. Drawing on insights from 1,100 academic librarians across 88 countries, alongside interviews with researchers and academic leaders, the report reveals a profession \[…\]
 
@@ -435,7 +910,7 @@ The post [AI is Reshaping the Role of Academic Librarians; Elsevier Releases Lib
 
 ## [Just-in-Time Synthesis: A New Approach to an Old Genre](https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/)
 
-via Scholarly Kitchen · 2026-11-17, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-17, updated 2026-12-04
 
 A commissioned review article and a just-in-time generated overview answer the same reader need; what differs is how each is made and whether a reader can tell enough about it to trust it.​​​​
 
@@ -443,7 +918,7 @@ The post [Just-in-Time Synthesis: A New Approach to an Old Genre](https://schola
 
 ## [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-16-19/)
 
-via Association of Research Libraries News · 2026-11-16, updated 2026-11-24
+via Association of Research Libraries News · 2026-11-16, updated 2026-12-03
 
 Last Updated on November 20, 2026, 2:59 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -451,7 +926,7 @@ The post [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-i
 
 ## [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digital Lending”](https://www.infodocket.com/2026/11/16/report-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/)
 
-via Library Jounral · 2026-11-16, updated 2026-11-25
+via Library Jounral · 2026-11-16, updated 2026-12-01
 
 From TechCrunch: Here’s a big promise: A new Kickstarter campaign aims to usher in the “return of the human internet.” That’s the tagline of a crowdfunding campaign for The Phoenix Project, an initiative from the online culture and commentary magazine Flaming Hydra. If you back The Phoenix Project, you’re supporting three things — a one-off \[…\]
 
@@ -459,7 +934,7 @@ The post [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digi
 
 ## [Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/)
 
-via Scholarly Kitchen · 2026-11-16, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-16, updated 2026-12-04
 
 New usage metrics are needed to represent AI assistants intermediating researchers and content. What should count, and what can those numbers tell us about the value of research?
 
@@ -467,7 +942,7 @@ The post [Guest Post — Beyond the Download: What Counts as Scholarly Content U
 
 ## [Defter helps manage your Zotero references](https://blog.front-matter.de/posts/defter-helps-manage-your-zotero-references/)
 
-via Front Matter Blog · 2026-11-16, updated 2026-11-24
+via Front Matter Blog · 2026-11-16, updated 2026-12-04
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
 
@@ -475,13 +950,13 @@ Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sy
 
 ## [Appraising Permanence, Sustaining the Promise](https://metaarchivist.substack.com/p/appraising-permanence-sustaining)
 
-via The Meta Archivist blog · 2026-11-15, updated 2026-11-25
+via The Meta Archivist blog · 2026-11-15, updated 2026-12-04
 
 What NARA’s appraisal process reveals about the distance between deciding that federal records should survive and ensuring that they can.
 
 ## [Report From Utah: Voters Just Ousted The Republican Representative Behind The State’s Sweeping School Book Ban Law](https://www.infodocket.com/2026/11/15/report-from-utah-voters-just-ousted-the-republican-representative-behind-the-states-sweeping-school-book-ban-law/)
 
-via Library Jounral · 2026-11-15, updated 2026-11-25
+via Library Jounral · 2026-11-15, updated 2026-12-01
 
 From The Salt Lake Tribune: The Republican representative behind Utah’s statewide school book ban law was ousted last week. Rep. Ken Ivory, R-West Jordan, lost his race against Democrat Drew Howells, who secured 58.11% of the vote as of Friday morning. Ivory received about 41.89%. He acknowledged the defeat in a recent Facebook post. Two \[…\]
 
@@ -489,7 +964,7 @@ The post [Report From Utah: Voters Just Ousted The Republican Representative Beh
 
 ## [Johns Hopkins University: Sheridan Libraries Launches New Digital Collections Site](https://www.infodocket.com/2026/11/14/johns-hopkins-university-sheridan-libraries-launches-new-digital-collections-site/)
 
-via Library Jounral · 2026-11-14, updated 2026-11-25
+via Library Jounral · 2026-11-14, updated 2026-12-01
 
 From JHSL: Now available at the click of a mouse: rare maps of Maryland dating as far back as the sixteenth century, the oral history of the Hopkins surgeon who implanted the first automatic defibrillator, records associated with Chinese indentured laborers in Cuba from 1855 to 1895, and much more. Johns Hopkins Sheridan Libraries is \[…\]
 
@@ -497,7 +972,7 @@ The post [Johns Hopkins University: Sheridan Libraries Launches New Digital Coll
 
 ## [Supporting Ukraine’s open repositories: CORE at OSICU 2026](https://blog.core.ac.uk/2026/11/13/supporting-ukraines-open-repositories-core-at-osicu-2026/)
 
-via CORE blog · 2026-11-13, updated 2026-11-25
+via CORE blog · 2026-11-13, updated 2026-12-01
 
 CORE took part in the fifth International Conference “Open Science and Innovations in Ukraine 2026” (#OSICU\_2026), held online on 21 and 22 October as part of International Open Access Week. The conference was organised by the State Scientific and Technical Library of Ukraine, TIB (Leibniz Information Centre for Science and Technology and University Library), the … [Continue reading Supporting Ukraine’s open repositories: CORE at OSICU 2026](https://blog.core.ac.uk/2026/11/13/supporting-ukraines-open-repositories-core-at-osicu-2026/)
 
@@ -511,7 +986,7 @@ The post [Not About the Library](https://sr.ithaka.org/blog/not-about-the-librar
 
 ## [Schools, Health & Libraries Broadband (SHLB) Coalition Files Reply Comments Highlighting Overwhelming Support for E-Rate in FCC Record](https://www.infodocket.com/2026/11/13/schools-health-libraries-broadband-shlb-coalition-files-reply-comments-highlighting-overwhelming-support-for-e-rate-in-fcc-record/)
 
-via Library Jounral · 2026-11-13, updated 2026-11-25
+via Library Jounral · 2026-11-13, updated 2026-11-26
 
 Here’s the Full Text of a SHLB Statement Releases Today: The Schools, Health & Libraries Broadband (SHLB) Coalition filed reply comments with the Federal Communications Commission (FCC) in its review of the E-Rate program, pointing to the overwhelming support for E-Rate in the public record. SHLB’s filing notes that thousands of stakeholders submitted comments in \[…\]
 
@@ -519,237 +994,9 @@ The post [Schools, Health & Libraries Broadband (SHLB) Coalition Files Reply Com
 
 ## [The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright](https://scholarlykitchen.sspnet.org/2026/11/13/the-anatomy-of-harm-an-interview-with-ifrro-ceo-anita-huss-ekerhult-on-ai-and-copyright/)
 
-via Scholarly Kitchen · 2026-11-13, updated 2026-11-22
+via Scholarly Kitchen · 2026-11-13, updated 2026-12-04
 
 Across different creative sectors, existing studies point to measurable and, in some cases, already quantified economic and commercial harm. At the same time, a market for AI licensing is already an established and growing commercial reality and this is continually undermined by unauthorized use.
 
 The post [The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright](https://scholarlykitchen.sspnet.org/2026/11/13/the-anatomy-of-harm-an-interview-with-ifrro-ceo-anita-huss-ekerhult-on-ai-and-copyright/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Annual Celebration 2026: Internet Archive Staff and Friends Showcase Latest Developments](https://blog.archive.org/2026/11/12/annual-celebration-2026-internet-archive-staff-and-friends-showcase-latest-developments/)
-
-via Internet Archive Blog · 2026-11-12, updated 2026-11-23
-
-The theme for this year’s annual celebration was “Democracy’s Library: Tools for Participation”: putting a spotlight on the ways people can use Internet Archive’s tools to participate—from saving and contributing \[…\]
-
-The post [Annual Celebration 2026: Internet Archive Staff and Friends Showcase Latest Developments](https://blog.archive.org/2026/11/12/annual-celebration-2026-internet-archive-staff-and-friends-showcase-latest-developments/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Preserving 30 Years of Salon Journalism](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/)
-
-via Internet Archive Blog · 2026-11-12, updated 2026-11-23
-
-When Salon launched in 1995, the web was still finding its voice. One of the first major publications born on the internet, Salon helped define a new kind of digital \[…\]
-
-The post [Preserving 30 Years of Salon Journalism](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Transfer Explorer Comes to Ohio](https://sr.ithaka.org/blog/transfer-explorer-comes-to-ohio/)
-
-via Ithaka S+R · 2026-11-12, updated 2026-11-18
-
-A nonprofit tool will give more than 400,000 Ohio students an authoritative, public view of how their prior learning will apply to a degree, so they can plan their educational journey and save time and money. More than one third of first-time college students transfer at least once during their academic journey. In fact, today’s \[…\]
-
-The post [Transfer Explorer Comes to Ohio](https://sr.ithaka.org/blog/transfer-explorer-comes-to-ohio/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Who Will Keep the Archive?](https://metaarchivist.substack.com/p/who-will-keep-the-archive)
-
-via The Meta Archivist blog · 2026-11-12, updated 2026-11-25
-
-From Copenhagen to the DPC's workforce research, a question about the human infrastructure of preservation.
-
-## [Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray](https://scholarlykitchen.sspnet.org/2026/11/12/digital-humanities-research-infrastructures-an-interview-with-barbara-mcgillivray/)
-
-via Scholarly Kitchen · 2026-11-12, updated 2026-11-22
-
-An interview with Barbara McGillivray about the Journal of Open Humanities Data, which “features peer reviewed publications describing humanities data or techniques with high potential for reuse.”
-
-The post [Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray](https://scholarlykitchen.sspnet.org/2026/11/12/digital-humanities-research-infrastructures-an-interview-with-barbara-mcgillivray/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [University Presses Unite as AI and Financial Pressures Threaten Scholarly Publishing (Launch of University Press Charter)](https://www.infodocket.com/2026/11/11/university-presses-unite-as-ai-and-financial-pressures-threaten-scholarly-publishing-launch-of-university-press-charter/)
-
-via Library Jounral · 2026-11-12, updated 2026-11-25
-
-From a Joint Statement (Full Text): The University Press Charter unites university presses for the first time behind a commitment to shape a better future for scholarly publishing, at a time when trust, quality and public value-for-money are under threat. Launched during University Press Week (9-13 November), the Charter has been founded by seven university \[…\]
-
-The post [University Presses Unite as AI and Financial Pressures Threaten Scholarly Publishing (Launch of University Press Charter)](https://www.infodocket.com/2026/11/11/university-presses-unite-as-ai-and-financial-pressures-threaten-scholarly-publishing-launch-of-university-press-charter/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Supporting Veterans as Adult Learners](https://sr.ithaka.org/blog/supporting-veterans-as-adult-learners/)
-
-via Ithaka S+R · 2026-11-11, updated 2026-11-18
-
-Millions of veterans entered military service with the hope of completing a college education, but have been unable to realize that goal. This disconnect is exacerbated by a range of challenges, including the fact that student veterans disproportionately attend institutions where they are less likely to graduate and, if they do graduate, are likely to see fewer economic benefits. Notably, many veterans receive the GI Bill, which helps pay for education. But it cannot ensure they choose a high-quality program that leads to a credential employers recognize or a career that meets their goals. Supporting veterans requires more than making education affordable.
-
-The post [Supporting Veterans as Adult Learners](https://sr.ithaka.org/blog/supporting-veterans-as-adult-learners/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Guest Post — The Hidden Work of Integrating Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/11/guest-post-the-hidden-work-of-integrating-scholarly-publishing/)
-
-via Scholarly Kitchen · 2026-11-11, updated 2026-11-22
-
-As scholarly publishing becomes increasingly interconnected, are we paying enough attention to its operational sustainability?
-
-The post [Guest Post — The Hidden Work of Integrating Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/11/guest-post-the-hidden-work-of-integrating-scholarly-publishing/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Who Decides What the AI Sees?​](https://aarontay.substack.com/p/who-decides-what-the-ai-sees)
-
-via Aaron Tay's Musings about Librarianship · 2026-11-11, updated 2026-11-25
-
-The Third Discovery War: From Federated Search and Central Indexes to MCP and Agentic AI​
-
-## [Keystone Comeback Launches, Helping Adult Learners Return to College Across Southwestern Pennsylvania](https://sr.ithaka.org/blog/keystone-comeback-launches-helping-adult-learners-return-to-college-across-southwestern-pennsylvania/)
-
-via Ithaka S+R · 2026-11-10, updated 2026-11-18
-
-Thousands of adults across Southwestern Pennsylvania leave college before earning a credential. While many learners want to return, they face financial challenges, competing work and family responsibilities, and difficulty navigating institutional processes. Some also carry an outstanding balance at a school they previously attended, creating another barrier. The Keystone Comeback, a newly launched regional collaboration, will provide such students with the support they need to return to college and finish what they started.
-
-The post [Keystone Comeback Launches, Helping Adult Learners Return to College Across Southwestern Pennsylvania](https://sr.ithaka.org/blog/keystone-comeback-launches-helping-adult-learners-return-to-college-across-southwestern-pennsylvania/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [2026 AI100 Report Released: (AI Goes Mainstream: The Scaling Era and the Rise of Generative AI; New From Stanford )](https://www.infodocket.com/2026/11/10/2026-ai100-report-released-ai-goes-mainstream-the-scaling-era-and-the-rise-of-generative-ai-new-from-stanford/)
-
-via Library Jounral · 2026-11-10, updated 2026-11-22
-
-From a Stanford University Human-Centered Artificial Intelligence (HAI) Post/Summary: The One Hundred Year Study on Artificial Intelligence, known as AI100, released its third report, painting a striking picture of a technology transforming nearly every corner of human society faster than anyone anticipated. Launched in 2014 with an endowment from Eric and Mary Horvitz, AI100 is \[…\]
-
-The post [2026 AI100 Report Released: (AI Goes Mainstream: The Scaling Era and the Rise of Generative AI; New From Stanford )](https://www.infodocket.com/2026/11/10/2026-ai100-report-released-ai-goes-mainstream-the-scaling-era-and-the-rise-of-generative-ai-new-from-stanford/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [2027 Public Domain Film Contest: The Internet Archive is Looking For Creative Short Films Made By You!](https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/)
-
-via Internet Archive Blog · 2026-11-10, updated 2026-11-23
-
-We invite filmmakers, artists, and creatives of all skill levels and backgrounds to celebrate Public Domain Day, by creating and uploading a short film not exceeding 4 minutes to the \[…\]
-
-The post [2027 Public Domain Film Contest: The Internet Archive is Looking For Creative Short Films Made By You!](https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Libraries, Publishers, and the Users We Both Serve](https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/)
-
-via Scholarly Kitchen · 2026-11-10, updated 2026-11-22
-
-Libraries and publishers can claim agency in the AI age by once again investigating and deeply understanding how our users work.
-
-The post [Libraries, Publishers, and the Users We Both Serve](https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Report: The Free Library of Philadelphia’s Online Catalog Was Taken Down For Security. A New One is Coming This Week](https://www.infodocket.com/2026/11/09/report-the-free-library-of-philadelphias-online-catalog-was-taken-down-for-security-a-new-one-is-coming-this-week/)
-
-via Library Jounral · 2026-11-09, updated 2026-11-21
-
-From The Philadelphia Inquirer: Library staff removed the catalog on Oct. 23 as a precaution after vulnerabilities were found in an open-source programming language, PHP, which is used on roughly 70% of websites across the world. \[Clip\] The Free Library did not see signs of any security breaches on its own servers, but decided to \[…\]
-
-The post [Report: The Free Library of Philadelphia’s Online Catalog Was Taken Down For Security. A New One is Coming This Week](https://www.infodocket.com/2026/11/09/report-the-free-library-of-philadelphias-online-catalog-was-taken-down-for-security-a-new-one-is-coming-this-week/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [ARL Daily Intelligence (November 9–12)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-9-12/)
-
-via Association of Research Libraries News · 2026-11-09, updated 2026-11-24
-
-Last Updated on November 12, 2026, 3:08 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (November 9–12)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-9-12/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Exploring the World’s Languages with Language Explorer (New Research Tool From Google Research)](https://www.infodocket.com/2026/11/09/exploring-the-worlds-languages-with-language-explorer-new-research-tool-from-google-research/)
-
-via Library Jounral · 2026-11-09, updated 2026-11-19
-
-From a Google Research Blog Post: Building products that reflect the world’s linguistic diversity takes far more than software engineering; it requires close collaboration with the communities we aim to serve, building in a way that’s deeply aligned and respectful of local communities, heritage, history, values and context. \[Clip\] But gathering this data is only \[…\]
-
-The post [Exploring the World’s Languages with Language Explorer (New Research Tool From Google Research)](https://www.infodocket.com/2026/11/09/exploring-the-worlds-languages-with-language-explorer-new-research-tool-from-google-research/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Lessons on Financing the Implementation and Expansion of Comprehensive Student Success Initiatives](https://sr.ithaka.org/blog/lessons-on-financing-the-implementation-and-expansion-of-comprehensive-student-success-initiatives/)
-
-via Ithaka S+R · 2026-11-09, updated 2026-11-18
-
-Over the past few decades, postsecondary institutions have increasingly adopted comprehensive student success interventions designed to address academic, financial, and personal barriers to student persistence and completion. The City University of New York’s Accelerated Study in Academic Programs (CUNY ASAP) is a prominent student success model, replicated across several states, with a substantial body of evidence demonstrating positive outcomes on increasing retention, credit accumulation, graduation rates, and return on investment.
-
-The post [Lessons on Financing the Implementation and Expansion of Comprehensive Student Success Initiatives](https://sr.ithaka.org/blog/lessons-on-financing-the-implementation-and-expansion-of-comprehensive-student-success-initiatives/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [CORE becomes a legal entity](https://blog.core.ac.uk/2026/11/09/core-becomes-a-legal-entity/)
-
-via CORE blog · 2026-11-09, updated 2026-11-25
-
-CORE has become a not-for-profit legal entity dedicated to CORE’s mission. We remain committed to the Principles of Open Scholarly Infrastructure (POSI 2.0) and to delivering on CORE’s Distinctive Characteristics. Starting from September 2026 as a spin-out from The Open University, CORE: COnnecting REpositories holds responsibility for the operation, development and long-term sustainability of the … [Continue reading CORE becomes a legal entity](https://blog.core.ac.uk/2026/11/09/core-becomes-a-legal-entity/)
-
-## [Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA](https://scholarlykitchen.sspnet.org/2026/11/09/guest-post-we-have-enough-declarations-now-what-a-critique-from-inside-diamond-oa/)
-
-via Scholarly Kitchen · 2026-11-09, updated 2026-11-22
-
-The Diamond OA community has built a declaration machine that runs in parallel with the under-resourced publishing machine it claims to serve, and the gap between them grows wider with every new communiqué.
-
-The post [Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA](https://scholarlykitchen.sspnet.org/2026/11/09/guest-post-we-have-enough-declarations-now-what-a-critique-from-inside-diamond-oa/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [The Context We Carry Forward](https://metaarchivist.substack.com/p/the-context-we-carry-forward)
-
-via The Meta Archivist blog · 2026-11-08, updated 2026-11-25
-
-Remembering Stephen Clarke, one year on, and the unfinished possibilities of epidata
-
-## [New Journal Article: Large Language Model Developments](https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/)
-
-via Library Jounral · 2026-11-08, updated 2026-11-17
-
-The full text article linked below was recently published by Royal Society Open Science. Title Large Language Model Developments Authors Philip Treleaven University College London Edward Sharkey University College London Sara Craciun University College London Source Royal Society Open Science (2026) 13 (11): 252099 DOI: 10.1098/rsos.252099 Abstract Large language models (LLMs) are generative artificial intelligence \[…\]
-
-The post [New Journal Article: Large Language Model Developments](https://www.infodocket.com/2026/11/08/new-journal-article-large-language-model-developments/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Ask the Technology Providers: Our Charleston Conversation](https://scholarlykitchen.sspnet.org/2026/11/06/ask-the-technology-providers-our-charleston-conversation/)
-
-via Scholarly Kitchen · 2026-11-06, updated 2026-11-22
-
-Did you miss us at Charleston this week? Never fear, here are some highlights from our TSK panel discussion with three of our esteemed guest bloggers.
-
-The post [Ask the Technology Providers: Our Charleston Conversation](https://scholarlykitchen.sspnet.org/2026/11/06/ask-the-technology-providers-our-charleston-conversation/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [On the Road with RADS: Building One Front Door for Data Management and Sharing Support at the University of Nebraska–Lincoln](https://www.arl.org/blog/on-the-road-with-rads-building-one-front-door-for-data-management-and-sharing-support-at-the-university-of-nebraska-lincoln/)
-
-via Association of Research Libraries News · 2026-11-05, updated 2026-11-24
-
-Last Updated on November 5, 2026, 2:05 pm ET Leslie Delserone is research data services and science librarian, University of Nebraska–Lincoln. Alicia Hofelich Mohr, PhD, is data management research associate,...
-
-The post [On the Road with RADS: Building One Front Door for Data Management and Sharing Support at the University of Nebraska–Lincoln](https://www.arl.org/blog/on-the-road-with-rads-building-one-front-door-for-data-management-and-sharing-support-at-the-university-of-nebraska-lincoln/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Rogue Scholar no longer registers concept DOIs for each post](https://blog.front-matter.de/posts/rogue-scholar-no-longer-registers-concept-dois-for-each-post/)
-
-via Front Matter Blog · 2026-11-05, updated 2026-11-24
-
-Starting this Monday November 3rd the Rogue Scholar science blog archive stopped registering concept DOIs for new blog posts, i.e. two DOIs for each post.
-
-## [CBC Report: University Libraries are Being Swarmed by AI Bots, Putting Public Access at Risk](https://www.infodocket.com/2026/11/05/cbc-report-libraries-are-being-swarmed-by-ai-bots-putting-public-access-at-risk/)
-
-via Library Jounral · 2026-11-05, updated 2026-11-16
-
-From the CBC: University libraries say entire collections are being knocked offline by persistent streams of unruly bots trying to access their archives, which include academic, historical and government documents. “They’re just out there on the internet, just bombarding us with trying to grab up as much material as possible,” Jill Strykowski, cataloguing and government documents \[…\]
-
-The post [CBC Report: University Libraries are Being Swarmed by AI Bots, Putting Public Access at Risk](https://www.infodocket.com/2026/11/05/cbc-report-libraries-are-being-swarmed-by-ai-bots-putting-public-access-at-risk/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Guest Post — What AI Can’t Learn About Peer Review… Because Nobody Can Explain It](https://scholarlykitchen.sspnet.org/2026/11/05/guest-post-what-ai-cant-learn-about-peer-review-because-nobody-can-explain-it/)
-
-via Scholarly Kitchen · 2026-11-05, updated 2026-11-22
-
-What might be lost if we automate a task without first fully understanding the expertise behind it?
-
-The post [Guest Post — What AI Can’t Learn About Peer Review… Because Nobody Can Explain It](https://scholarlykitchen.sspnet.org/2026/11/05/guest-post-what-ai-cant-learn-about-peer-review-because-nobody-can-explain-it/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [How the University of Glasgow uses CORE FreshFinds to streamline repository workflows](https://blog.core.ac.uk/2026/11/04/how-the-university-of-glasgow-uses-core-freshfinds-to-streamline-repository-workflows/)
-
-via CORE blog · 2026-11-04, updated 2026-11-25
-
-George Macgregor, Assistant Director – Digital Library, University of Glasgow A core objective of CORE FreshFinds is to make it easier for institutional repositories to capture newly published research and maintain a comprehensive record of their academics’ research outputs. It also helps to ensure institutions are optimising research discovery while simultaneously mitigating deposit pressures that might … [Continue reading How the University of Glasgow uses CORE FreshFinds to streamline repository workflows](https://blog.core.ac.uk/2026/11/04/how-the-university-of-glasgow-uses-core-freshfinds-to-streamline-repository-workflows/)
-
-## [Shaping FreshFinds together: thank you to everyone at the Oxford community workshop](https://blog.core.ac.uk/2026/11/04/shaping-freshfinds-together-thank-you-to-everyone-at-the-oxford-community-workshop/)
-
-via CORE blog · 2026-11-04, updated 2026-11-25
-
-On 27 October, the Bodleian Libraries hosted a community workshop at the University of Oxford focused on CORE FreshFinds and the future development of shared repository infrastructure. Repository and library colleagues from across the UK joined the workshop both in person and online. We would like to thank Ruth Mallalieu, Jason Partridge and their colleagues … [Continue reading Shaping FreshFinds together: thank you to everyone at the Oxford community workshop](https://blog.core.ac.uk/2026/11/04/shaping-freshfinds-together-thank-you-to-everyone-at-the-oxford-community-workshop/)
-
-## [From AI Adoption to AI Practice: Building Governed AI in Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/04/from-ai-adoption-to-ai-practice-building-governed-ai-in-scholarly-publishing/)
-
-via Scholarly Kitchen · 2026-11-04, updated 2026-11-22
-
-How can a publisher make AI useful across the organization while keeping control of confidential information, editorial decisions, and accountability?
-
-The post [From AI Adoption to AI Practice: Building Governed AI in Scholarly Publishing](https://scholarlykitchen.sspnet.org/2026/11/04/from-ai-adoption-to-ai-practice-building-governed-ai-in-scholarly-publishing/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Will State Law Solve the Library eBook Crisis?](https://archive.org/details/future-knowledge-episode-45)
-
-via Future Knowledge Podcast · 2026-11-04, updated 2026-11-18
-
-Libraries are increasingly facing restrictive eBook licensing terms that can make digital books more expensive, less durable, and harder to preserve than print. In this live discussion, we explore a growing state-by-state movement to establish fairer terms for library eBook contracts—and what these laws could mean for libraries, publishers, authors, and readers. Joining the conversation are **Kyle K. Courtney** and **Juliya Ziskina** of the eBook Study Group, and **Deborah Schander**, State Librarian of Connecticut.
-
-This conversation was recorded on 9/29/2026. Watch the full video recording at: [https://archive.org/details/will-state-law-solve-the-library-e-book-crisis](https://archive.org/details/will-state-law-solve-the-library-e-book-crisis)
-
-Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
 
