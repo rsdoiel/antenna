@@ -3,8 +3,8 @@ title: "STEM"
 description: "Science and technology news and blogs."
 pubDate: Sat, 05 Dec 2026 14:00:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 05 Dec 2026 14:45:59 GMT
-itemCount: 533
+dateModified: Sat, 05 Dec 2026 16:28:58 GMT
+itemCount: 534
 generator: antenna/0.2.1
 ---
 
@@ -27,6 +27,24 @@ Seatback game has merely 'stopped,' which sounds much better than crashing at 38
 via The Register (UK I.T. News) · 2026-12-05
 
 Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities
+
+## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
+
+via NPR Short Wave · 2026-12-05
+
+_Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
+
+Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi.
+
+For more _Machine Gods_, follow the show on [Apple](https://podcasts.apple.com/podcast/6812430636), [Spotify](https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu), [YouTube](https://www.youtube.com/@machinegodspod), or wherever you watch or listen to podcasts.
+
+_Short Wave_ returns with a new episode on Monday.
+
+Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
 
 ## [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/)
 

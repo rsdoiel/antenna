@@ -1,14 +1,22 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sat, 05 Dec 2026 01:11:18 GMT
+pubDate: Sat, 05 Dec 2026 15:50:21 GMT
 aggregateOf: "home.md"
-dateModified: Sat, 05 Dec 2026 14:47:10 GMT
-itemCount: 382
+dateModified: Sat, 05 Dec 2026 16:30:06 GMT
+itemCount: 383
 generator: antenna/0.2.1
 ---
 
 # Urban Farm
+
+## [The Yard Posts food gardening calendar for 2027](https://gregalder.com/yardposts/the-yard-posts-food-gardening-calendar-for-2027/)
+
+via Greg Alder's blog, Yard Post · 2026-12-05
+
+Some years back, I created a calendar. Its function was to remind me of what to do when. I wanted an at-a-glance reminder of what to sow, what to plant, what to prune, what I could be harvesting, how I should be watering, if I should be grafting, and so on — for each month. \[…\]
+
+The post [The Yard Posts food gardening calendar for 2027](https://gregalder.com/yardposts/the-yard-posts-food-gardening-calendar-for-2027/) appeared first on [Greg Alder's Yard Posts: Southern California food gardening](https://gregalder.com/yardposts).
 
 ## [What Those Strange Mantis-Like Insects Around Your Texas Garden Actually Are](https://ownyardlife.com/what-those-strange-mantis-like-insects-around-your-texas-garden-actually-are/)
 
@@ -2162,7 +2170,7 @@ The post [California at COP 31: Advancing Climate-Smart Agriculture Through Part
 
 ## [Desirable qualities in a mango tree for Southern California (and how to get them)](https://gregalder.com/yardposts/desirable-qualities-in-a-mango-tree-for-southern-california/)
 
-via Greg Alder's blog, Yard Post · 2026-11-20, updated 2026-11-22
+via Greg Alder's blog, Yard Post · 2026-11-20, updated 2026-12-05
 
 Around ten years ago, my friend Brad started planting mangos, some from seed, some as purchased seedlings, some as purchased grafted trees, some from California and some from Florida. In the span of a couple years, he’d covered about a half acre of his San Diego County property with around 55 mango trees. Variety names \[…\]
 
@@ -3182,7 +3190,7 @@ The post [How to Protect Rosemary Plants in Winter](https://gardenerspath.com/pl
 
 ## [Two failures and two successes in my garden today](https://gregalder.com/yardposts/two-failures-and-two-successes-in-my-garden-today/)
 
-via Greg Alder's blog, Yard Post · 2026-11-14, updated 2026-11-22
+via Greg Alder's blog, Yard Post · 2026-11-14, updated 2026-12-05
 
 Failure one: Sowing old onion seed In late October, I sowed about 150 onion seeds. Only eight germinated. I suspected that I might get reduced germination because the seeds were from last year. I knew that onion seeds didn’t have long viability, but I thought I would get at least half of them to sprout, \[…\]
 

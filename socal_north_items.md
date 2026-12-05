@@ -3,12 +3,18 @@ title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
 pubDate: Sat, 05 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 05 Dec 2026 14:30:29 GMT
+dateModified: Sat, 05 Dec 2026 16:14:58 GMT
 itemCount: 288
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
+
+via The LAist · 2026-12-05
+
+Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
 
 ## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
 
@@ -21,12 +27,6 @@ Dozens of woven and knitted blankets on display at LAX terminals, through early 
 via The LAist · 2026-12-05
 
 The statue has been months in the making and is being covered in bronze to complete the piece.
-
-## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
-
-via The LAist · 2026-12-05
-
-Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
 
 ## [Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary](https://laist.com/news/politics/trump-picks-mike-waltz-who-added-journalist-signal-chat-as-press-secretary)
 

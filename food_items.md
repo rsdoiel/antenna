@@ -1,14 +1,26 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sat, 05 Dec 2026 14:18:14 GMT
+pubDate: Sat, 05 Dec 2026 15:45:05 GMT
 aggregateOf: "food.md"
-dateModified: Sat, 05 Dec 2026 14:47:22 GMT
-itemCount: 330
+dateModified: Sat, 05 Dec 2026 16:30:19 GMT
+itemCount: 332
 generator: antenna/0.2.1
 ---
 
 # Healthy Eats
+
+## [The Cubanelle Pepper Planting Guide](https://pepperscale.com/cubanelle-pepper-planting/)
+
+via Pepper Scale · 2026-12-05
+
+How to grow cubanelle peppers: when to start seeds, when to plant out where you live, spacing and staking, containers, watering and when to pick.
+
+## [The Hungarian Wax Pepper Planting Guide](https://pepperscale.com/hungarian-wax-pepper-planting/)
+
+via Pepper Scale · 2026-12-05
+
+How to grow Hungarian wax peppers: when to start seeds, when to plant out where you live, spacing, containers, watering and when to pick, yellow or red.
 
 ## [The Thai Pepper Planting Guide](https://pepperscale.com/thai-pepper-planting/)
 
@@ -760,7 +772,7 @@ The post [Homemade Turkey Soup (From the Carcass)](https://www.chilipeppermadnes
 
 ## [Join Our 2026 Virtual Cookie Exchange](https://www.tasteofhome.com/article/join-our-2026-virtual-cookie-exchange/)
 
-via Taste of Home · 2026-11-30, updated 2026-12-04
+via Taste of Home · 2026-11-30, updated 2026-12-05
 
 We're creating a keepsake filled with our community’s favorite treat recipes.
 
@@ -950,7 +962,7 @@ For anyone who grew up in Taiwan, sacha is a very nostalgic flavor. It's extreme
 
 ## [Fluffernutter Cookies](https://www.tasteofhome.com/recipes/fluffernutter-cookies/)
 
-via Taste of Home · 2026-11-28, updated 2026-12-04
+via Taste of Home · 2026-11-28, updated 2026-12-05
 
 These fluffernutter cookies taste just like the classic lunchbox sandwich. Soft peanut butter cookies are swirled with gooey marshmallow fluff for a fun-for-all-ages treat.
 

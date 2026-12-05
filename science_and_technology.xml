@@ -5,7 +5,7 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>05 Dec 26 06:46 -0800</lastBuildDate>
+    <lastBuildDate>05 Dec 26 08:29 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -44,6 +44,28 @@
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5314647</guid>
       <category>on-prem</category>
       <pubDate>Sat, 05 Dec 2026 09:24:00 +0000</pubDate>
+    </item>    <item>
+      <title>Superintelligence predictions + test-driving personal AI agents  | Machine Gods</title>
+      <link>https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods</link>
+      <description>
+        <![CDATA[<em>Machine Gods</em> is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. <br/><br/>Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi. <br/><br/>For more <em>Machine Gods</em>, follow the show on <a href="https://podcasts.apple.com/podcast/6812430636"target="_blank"   >Apple</a>, <a href="https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu"target="_blank"   >Spotify</a>, <a href="https://www.youtube.com/@machinegodspod"target="_blank"   >YouTube</a>, or wherever you watch or listen to podcasts. <br/><br/><em>Short Wave</em> returns with a new episode on Monday. <br/><br/>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>_Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we&#39;re sharing one their recent episodes.
+
+Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner&#39;s AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they&#39;ve been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin&#39;s money on Kalshi.
+
+For more _Machine Gods_, follow the show on [Apple](https://podcasts.apple.com/podcast/6812430636), [Spotify](https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu), [YouTube](https://www.youtube.com/@machinegodspod), or wherever you watch or listen to podcasts.
+
+_Short Wave_ returns with a new episode on Monday.
+
+Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6060490&#38;p=510351&#38;d=2793&#38;size=44703704" length="44703704" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://3d62dcf0-0391-4b60-a601-a8c7bf01a11a</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
     </item>    <item>
       <title>APOD: 2026 December 5 – MESSENGER’s First Day</title>
       <link>https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</link>

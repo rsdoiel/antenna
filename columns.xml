@@ -5,7 +5,7 @@
     <title><![CDATA[Columns]]></title>
     <description><![CDATA[Blogs, columns and snapshots from around the web.]]></description>
     <link>https://rsdoiel.github.io/antenna/columns.xml</link>
-    <lastBuildDate>05 Dec 26 06:45 -0800</lastBuildDate>
+    <lastBuildDate>05 Dec 26 08:28 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -47,7 +47,7 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <category>General</category>
       <pubDate>Wed, 09 Dec 2026 10:30:00 +0000</pubDate>
     </item>    <item>
-      <title>Interesting links December 04 -</title>
+      <title>Interesting links December 04 - Ich bin sauce</title>
       <link>https://christianheilmann.com/2026/12/04/interesting-links-december-4/</link>
       <description>
         <![CDATA[Automated translation going wrong, the web without JavaScript, the world before AI got awkward.]]>
@@ -56,6 +56,54 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <dc:creator>Chris Heilmann</dc:creator>
       <category>General</category>
       <pubDate>Wed, 09 Dec 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Sleep and Neptune</title>
+      <link>https://thebrowser.com/free/sleep-and-neptune/</link>
+      <description>
+        <![CDATA[Today, enjoy our audio and video picks]]>
+      </description>
+      <source:markdown>Today, enjoy our audio and video picks</source:markdown>
+      <dc:creator>Kaamya Sharma</dc:creator>
+      <guid isPermaLink="false">cid://6b12f14e128bea00018b292e</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Man Has This Been A Bad Week For Trump And The Oligarchs</title>
+      <link>https://www.hopiumchronicles.com/p/man-has-this-been-a-bad-week-for</link>
+      <description>
+        <![CDATA[Happy Saturday Everyone!]]>
+      </description>
+      <source:markdown>Happy Saturday Everyone!</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/4d784203-7942-42f5-85e0-41a21b8670ce_194x259.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/man-has-this-been-a-bad-week-for</guid>
+      <pubDate>Sat, 05 Dec 2026 15:55:33 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/05.html#a154443</link>
+      <description>
+        <![CDATA[Saying we're working on the <i>writer's web</i> means that when we have to make a design decision, we ask first how would a writer want this to work? And second, how would a reader want this to work, knowing that almost all writers are also readers. After those two things, any other consideration is not the reason we're doing this work. I want the web to become the writing environment it always had the potential to be.]]>
+      </description>
+      <source:markdown>Saying we&#39;re working on the _writer&#39;s web_ means that when we have to make a design decision, we ask first how would a writer want this to work? And second, how would a reader want this to work, knowing that almost all writers are also readers. After those two things, any other consideration is not the reason we&#39;re doing this work. I want the web to become the writing environment it always had the potential to be.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/05.html#a154443</guid>
+      <pubDate>Sat, 05 Dec 2026 15:44:43 +0000</pubDate>
+    </item>    <item>
+      <title>BREAKING: Jensen Huang Just Lost His Top Secret Nuclear Clearance and Nobody in Washington Wants to Say Why</title>
+      <link>https://deanblundell.substack.com/p/breaking-jensen-huang-just-lost-his</link>
+      <description>
+        <![CDATA[Fit to run a $4 trillion chip empire, unfit for a lab badge. Welcome to national security in Trump&#8217;s America.]]>
+      </description>
+      <source:markdown>Fit to run a $4 trillion chip empire, unfit for a lab badge. Welcome to national security in Trump’s America.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/aa8f42f0-b648-4c5a-bfd5-a8f4927d10c0_2644x1554.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/breaking-jensen-huang-just-lost-his</guid>
+      <pubDate>Sat, 05 Dec 2026 15:29:05 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/05.html#a151329</link>
+      <description>
+        <![CDATA[I was asked what the <i>writer's web</i> is. There's some <a href="https://daytona.scripting.com/search?q=%22writer%27s%20web%22">good stuff</a> in the archive of Scripting News, but it's probably time to revise, given all that's transpired in the last couple of years.]]>
+      </description>
+      <source:markdown>I was asked what the _writer&#39;s web_ is. There&#39;s some [good stuff](https://daytona.scripting.com/search?q=%22writer%27s%20web%22) in the archive of Scripting News, but it&#39;s probably time to revise, given all that&#39;s transpired in the last couple of years.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/05.html#a151329</guid>
+      <pubDate>Sat, 05 Dec 2026 15:13:29 +0000</pubDate>
     </item>    <item>
       <title>Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</title>
       <link>https://pluralistic.net/2026/12/05/thank-you-come-again/</link>
@@ -152,6 +200,16 @@ The post [Is This the Beginning of the End of the AI Bubble?](https://economicsf
       <enclosure url="https://substackcdn.com/image/fetch/$s_!90CW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26eb971b-0516-4a47-8d53-69b77a7027f8_3184x2128.jpeg" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.publicnotice.co/p/trump-impeachment</guid>
       <pubDate>Sat, 05 Dec 2026 11:17:26 +0000</pubDate>
+    </item>    <item>
+      <title>Interesting links December 05 - Reading vs. Understanding</title>
+      <link>https://christianheilmann.com/2026/12/05/interesting-links-december-5/</link>
+      <description>
+        <![CDATA[Reading dystopian books and not implementing the findings, how to write for screenreaders, Wordpress down by 9%]]>
+      </description>
+      <source:markdown>Reading dystopian books and not implementing the findings, how to write for screenreaders, Wordpress down by 9%</source:markdown>
+      <dc:creator>Chris Heilmann</dc:creator>
+      <category>General</category>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 +0000</pubDate>
     </item>    <item>
       <link>https://tilde.zone/@tomasino/117732935761016334</link>
       <description>
@@ -655,6 +713,7 @@ You want the idea? It&#39;s yours. You can put ads on it and make a buck. Please
       <category>Technology</category>
       <category>Acrobat</category>
       <category>Adobe</category>
+      <category>Business</category>
       <category>Mac</category>
       <category>Mac App</category>
       <category>macOS 27 Golden Gate</category>
@@ -5134,6 +5193,15 @@ On Wednesday, the US National Secu...</source:markdown>
       <category>Feeds</category>
       <category>Micro.Blog</category>
       <pubDate>Fri, 04 Dec 2026 00:02:10 +0000</pubDate>
+    </item>    <item>
+      <title>Qwen4’s 35B is really about 55B</title>
+      <link>https://timkellogg.me/blog/2026/12/04/qwen4-ngram-memory</link>
+      <description>
+        <![CDATA[How Qwen4 puts 20.5 billion parameters in an n-gram lookup table, what attention gets from it, and why it matters for smaller cognitive cores.]]>
+      </description>
+      <source:markdown>How Qwen4 puts 20.5 billion parameters in an n-gram lookup table, what attention gets from it, and why it matters for smaller cognitive cores.</source:markdown>
+      <guid isPermaLink="false">cid://https://timkellogg.me/blog/2026/12/04/qwen4-ngram-memory</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>    <item>
       <title>It&#39;s time to rethink how you self-edit</title>
       <link>https://buttondown.com/blog/self-editing-tips</link>
@@ -30521,11 +30589,11 @@ So we&#39;ll be back to double-digit megabytes RAM and megaHertz class CPUs, if 
 
 ![comment count unavailable](https://www.dreamwidth.org/tools/commentcount?user=liam_on_linux&#38;ditemid=100119) comments</source:markdown>
       <guid isPermaLink="false">cid://https://liam-on-linux.dreamwidth.org/100119.html</guid>
-      <category>tcpip</category>
       <category>climate change</category>
       <category>llms</category>
-      <category>tech</category>
       <category>geopolitics</category>
+      <category>tcpip</category>
+      <category>tech</category>
       <category>networking</category>
       <pubDate>Sun, 15 Nov 2026 13:50:10 +0000</pubDate>
     </item>    <item>
@@ -31348,11 +31416,11 @@ Well that&#39;s no fun.
 
 ![comment count unavailable](https://www.dreamwidth.org/tools/commentcount?user=liam_on_linux&#38;ditemid=99912) comments</source:markdown>
       <guid isPermaLink="false">cid://https://liam-on-linux.dreamwidth.org/99912.html</guid>
+      <category>freebsd</category>
       <category>freecore</category>
       <category>hp microserver</category>
-      <category>nas</category>
       <category>truenas</category>
-      <category>freebsd</category>
+      <category>nas</category>
       <pubDate>Sat, 14 Nov 2026 20:26:10 +0000</pubDate>
     </item>    <item>
       <title>2026-11-14 Taxes must go up</title>

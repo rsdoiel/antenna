@@ -1,14 +1,58 @@
 ---
 title: "Planet"
 description: "News from Europe, the Americas and the rest of the world beyond the Pacific Rim."
-pubDate: Sat, 05 Dec 2026 14:32:03 GMT
+pubDate: Sat, 05 Dec 2026 16:12:02 GMT
 aggregateOf: "planet.md"
-dateModified: Sat, 05 Dec 2026 14:32:55 GMT
-itemCount: 3087
+dateModified: Sat, 05 Dec 2026 16:17:01 GMT
+itemCount: 3094
 generator: antenna/0.2.1
 ---
 
 # Planet
+
+## [Escape winter chill in Danyang's caves, where it's spring underground](https://www.koreatimes.co.kr/southkorea/20261206/escape-winter-chill-in-danyangs-caves-where-its-spring-underground?utm_source=rss)
+
+via Korea Times · 2026-12-05
+
+Danyang’s natural caves in North Chungcheong Province are emerging as unusual healing destinations for travelers seeking refuge from the winter cold. According to Danyang County, Monday, inquiries about visits to the region’s major natural caves have surged since mid-November, when temperatures began dropping sharply. The appeal lies in their mild, year-round temperatures. The caves maintain an interior temperature of around 14 to 15 degrees Celsius, making them ideal winter escapes. Danyang is home to more than 200 natural caves scattered throughout the region. Formed over countless years as rainwater and groundwater dissolved and eroded limestone, they are masterpieces of nature. Each cave has its own shapes, colors and geological formations, revealing new subterranean wonders at every turn. The highlights of a cave tour in Danyang are Gosu Cave, designated Natural Monument No. 256, and Ondal Cave, Natural Monument No. 261. Gosu Cave resembles a vast underground art gallery. Its spectacular formations include stalactites, stalagmites, columns, rare cave corals and cave pearls. Rock
+
+## [Recreating AI-assisted cheating: Reporter with zero coding skills finds it alarmingly easy](https://www.koreatimes.co.kr/southkorea/20261206/recreating-ai-assisted-cheating-reporter-with-zero-coding-skills-finds-it-alarmingly-easy?utm_source=rss)
+
+via Korea Times · 2026-12-05
+
+A top scorer's admission of cheating in the national certified tax accountant exam using artificial intelligence (AI) and a miniature camera has been followed by a series of cheating cases uncovered during the College Scholastic Ability Test (CSAT) and university essay-based entrance exams. The revelations have intensified suspicions that AI-assisted cheating may have been widespread among test-takers. According to the Seoul Metropolitan Police Agency's Public Crime Investigation Unit on Tuesday, Han Won-seok, 34, allegedly used a miniature camera attached to correction tape to photograph exam questions and transmit them to a laptop outside the examination room. An AI program running on the laptop solved the questions, and Han received the answers via KakaoTalk. A graduate of a specialized robotics high school, Han reportedly developed the program using Python, a programming language. However, he may also have refined the program using "vibe coding," a method of creating and improving software by giving AI instructions in everyday language. Police are also investigating whether he used
+
+## [Tusla urges more families to consider foster care](https://www.rte.ie/news/2026/1205/1601822-foster-care-tusla/)
+
+via RTÉ News · 2026-12-05
+
+Tusla is offering more mentoring supports and counselling for foster carers to try to ensure that the right people take up the challenge of caring for vulnerable children.
+
+## [Five killed and foreign hostages seized in militant attack on Pakistan mine](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-05
+
+Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.
+
+## [Carney to be awarded prestigious European prize for advancing continental unity](https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss)
+
+via CBC, World News · 2026-12-05
+
+![Prime Minister Mark Carney participates in a trilateral meeting during the EU-Canada summit in Montreal on Friday, Oct. 30, 2026.](https://i.cbc.ca/ais/dc657ac9-847c-44b1-8489-62eee29c2a4b,1796481471890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C5978%2C3362%29%3B)
+
+Prime Minister Mark Carney has been announced as the 2027 Charlemagne Prize winner — a prestigious award meant to honour people who have made significant contributions to European unity — as he pushes for deeper Canada-EU ties.
+
+## [Hostages taken in deadly Pakistan mine attack](https://www.rte.ie/news/world/2026/1205/1601817-hostages-taken-in-deadly-pakistan-mine-attack/)
+
+via RTÉ News · 2026-12-05
+
+Separatist militants launched a deadly attack on the major Reko Diq mining site in southwestern Pakistan, killing five and taking multiple hostages, authorities have said.
+
+## [CUH dispute not a resigning matter, says FF minister](https://www.rte.ie/news/2026/1205/1601815-cork-university-hospital-hse/)
+
+via RTÉ News · 2026-12-05
+
+The dispute between the Cork University Hospital's chief executive and the Minister for Health is not a resignation matter, Minister of State Charlie McConalogue has said.
 
 ## [N. Korea marks 80th founding anniversary of KCNA](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261205/n-korea-marks-80th-founding-anniversary-of-kcna?utm_source=rss)
 
@@ -302,6 +346,14 @@ via CBC, World News · 2026-12-05
 
 A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.
 
+## [Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved](https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss)
+
+via CBC, Top Stories · 2026-12-05
+
+![Western Premiers Conference in Kananaskis, Alberta - Day 2. May 26, 2026  The premiers donned Team Canada soccer jerseys. Wab Kinew remarked that Danielle Smith looked good in a Team Canada jersey. Afterwards he presented her with a hoodie and hat fr](https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3B)
+
+Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from Pollara suggests.
+
 ## [MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-05
@@ -333,12 +385,6 @@ Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted f
 via RTÉ News · 2026-12-05
 
 An explosion reported to police in Derry was caused by a "viable pipe bomb-type device", the PSNI has said.
-
-## [Five killed and foreign hostages seized in militant attack on Pakistan mine](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-12-05
-
-Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.
 
 ## [Joanne McNally dedicates 3Arena show to PJ Gallagher](https://www.rte.ie/entertainment/2026/1205/1601802-joanne-mcnally-dedicates-3arena-show-to-pj-gallagher/)
 
@@ -396,6 +442,14 @@ via CBC, Top Stories · 2026-12-05
 
 Thunderheart Tshakapesh's death prompted a promise for a public inquiry in 2017. Nearly a decade later, his family hopes the release of the inquiry report will lead to life-saving changes for other families involved in the child protection system.
 
+## [Lord's Day Reflection: Prepare a way for the Lord!](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
+
+via Vatican News · 2026-12-05
+
+As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: "Prepare a way for the Lord!”
+
+[Read all](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
+
 ## [Is C-39 a test of the trust Canadians have placed in Mark Carney?](https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss)
 
 via CBC, Top Stories · 2026-12-05
@@ -403,14 +457,6 @@ via CBC, Top Stories · 2026-12-05
 ![The face of a man wearing a suit is framed against a blurry background.](https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B)
 
 A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway.
-
-## [Canada woos state politicians with Disneyland diplomacy](https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss)
-
-via CBC, World News · 2026-12-05
-
-![A small Canadian flag and small U.S. flag sit in the foreground on a table while people are out of focus in the background.](https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B)
-
-A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front in Ottawa’s charm offensive south of the border.
 
 ## [Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights](https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss)
 
@@ -436,13 +482,21 @@ via CBC, Top Stories · 2026-12-05
 
 As turning to AI for companionship becomes more common, a recent study out of the University of Michigan suggests that people in relationships with chatbots can feel just as connected to their digital partners as those in human relationships, yet are more likely to feel lonely.
 
-## [Lord's Day Reflection: Prepare a way for the Lord!](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
+## [Hallmark holiday movie report card: Rating 2026's festive rom-coms](https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss)
 
-via Vatican News · 2026-12-05
+via CBC, Top Stories · 2026-12-05
 
-As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: "Prepare a way for the Lord!”
+![A composite of images showing a quartet of romantic couples in holiday themed indoor and outdoor settings.](https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B)
 
-[Read all](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
+Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.
+
+## [Canada woos state politicians with Disneyland diplomacy](https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss)
+
+via CBC, World News · 2026-12-05
+
+![A small Canadian flag and small U.S. flag sit in the foreground on a table while people are out of focus in the background.](https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B)
+
+A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front in Ottawa’s charm offensive south of the border.
 
 ## ['There's no way to prepare': The Americans who have witnessed firing squad executions](https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss)
 
@@ -460,7 +514,7 @@ Karen Booth carried out operations she was not skilled enough to perform, an inv
 
 via RTÉ News · 2026-12-05
 
-The defeat of Pedro Sánchez in Spain's snap election last Sunday by a right-wing coalition is a watershed moment, writes Europe Editor Tony Connelly.
+The defeat of Pedro Sánchez in Spain's snap election last Sunday by an expected right-wing coalition is a watershed moment, writes Europe Editor Tony Connelly.
 
 ## [Future is now for Girls in Green after years of growth](https://www.rte.ie/news/2026/1205/1601765-ireland-poland-world-cup/)
 
@@ -606,11 +660,19 @@ At least four people were killed in a "massive attack" involving dozens of drone
 
 ## [Alberta man sentenced after accidentally shooting 6-year-old son while hunting](https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221?cmp=rss)
 
-via CBC, Top Stories · 2026-12-05
+via CBC, Canada News · 2026-12-05
 
 ![Four decorative gold doors stand in front of a large building.](https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B)
 
 Nearly three years after Brandon Darling accidentally shot his son in the head while hunting coyotes, a judge has granted him a conditional discharge and two years of probation. The boy is now in a wheelchair dealing with severe brain injuries.
+
+## [Trapped whales seem to be 'longing to connect with their family,' researcher says](https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474?cmp=rss)
+
+via CBC, Top Stories · 2026-12-05
+
+![An orca.](https://i.cbc.ca/ais/edcf10dd-65c2-449f-b5f3-b4b242105a61,1796424970437/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C1414%2C795%29%3B)
+
+Extensive rescue efforts for two northern resident killer whales trapped in shallow water near Prince Rupert, B.C., have proven unsuccessful, as officials once again pull back to re-evaluate next steps.
 
 ## [Pilot rescued as US F-16 fighter jet downed near Hormuz](https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/)
 
@@ -4591,6 +4653,12 @@ via BBC, US & Canada · 2026-12-02
 
 The broadcaster dropped its programme two hours before it was due to be broadcast after "unprecedented levels of concern" from victims' groups.
 
+## [World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
+
+via United Nations, Economic Development · 2026-12-02, updated 2026-12-05
+
+Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
+
 ## [Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action](https://news.un.org/feed/view/en/story/2026/12/1168919)
 
 via United Nations, Top Stories · 2026-12-02, updated 2026-12-05
@@ -4620,12 +4688,6 @@ More than a dozen children have been killed in recent airstrikes in Myanmar, the
 via United Nations, Climate Change · 2026-12-02, updated 2026-12-05
 
 In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.
-
-## [World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
-
-via United Nations, Economic Development · 2026-12-02, updated 2026-12-05
-
-Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
 
 ## [Brazen daytime missile and drone strikes across Ukraine leave 21 dead, damage German Embassy and opera house](https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss)
 
@@ -6193,6 +6255,12 @@ via RTÉ News · 2026-12-01, updated 2026-12-02
 
 Young Dublin actor Flynn Gray makes his Star Wars debut opposite Ryan Gosling in the just-released trailer for next year's Star Wars: Starfighter.
 
+## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
+
+via United Nations, Economic Development · 2026-12-01, updated 2026-12-05
+
+It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.
+
 ## [World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis](https://news.un.org/feed/view/en/story/2026/12/1168914)
 
 via United Nations, Top Stories · 2026-12-01, updated 2026-12-05
@@ -6222,12 +6290,6 @@ UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to
 via United Nations, Culture and Education · 2026-12-01, updated 2026-12-05
 
 Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.
-
-## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
-
-via United Nations, Economic Development · 2026-12-01, updated 2026-12-05
-
-It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.
 
 ## [Tired of waiting for a home, this Rankin Inlet man decided to build his own](https://www.cbc.ca/news/canada/north/tired-of-waiting-for-a-home-this-rankin-inlet-man-decided-to-build-his-own-9.7442191?cmp=rss)
 
@@ -7300,18 +7362,6 @@ WASHINGTON — President Donald Trump’s top economic adviser downplayed the ri
 via Korea Times · 2026-11-30
 
 The Bank of Korea (BOK) said Monday that it will assume the vice-chair position at a global network of central banks and financial supervisors working to promote green finance starting next year. BOK Deputy Gov. Lee Ji-ho will begin a two-year term as vice chair of the Central Banks and Supervisors Network for Greening the Financial System (NGFS) on Jan. 1, according to the BOK. The vice chair assists the NGFS chair and, when delegated by the chair, presides over meetings of the NGFS Plenary and Steering Committee, coordinates key agenda items and carries out other duties, including external cooperation. The NGFS is currently chaired by Olaf Sleijpen, governor of the Central Bank of the Netherlands. The BOK said the appointment reflects international recognition of its role in addressing climate-related financial risks and is expected to enable South Korea to take a more proactive leadership role in setting key agendas and shaping policy discussions within the NGFS.
-
-## [Foreign currency deposits up for 7th month to new record high in October](https://www.koreatimes.co.kr/economy/20261130/foreign-currency-deposits-up-for-7th-month-to-new-record-high-in-october?utm_source=rss)
-
-via Korea Times · 2026-11-30
-
-Foreign currency deposits in Korea increased for the seventh consecutive month to a new record high in October on an increase in dollar savings, central bank data showed Monday. Outstanding foreign currency-denominated deposits held by residents stood at $157.03 billion at the end of October, up $2.32 billion from a month earlier, according to findings by the Bank of Korea (BOK). It marked the highest level since the BOK began compiling the data in June 2012. The reading has increased every month since April and renewed monthly records since July. Residents include Korean citizens, foreigners who have lived in the country for more than six months and foreign companies. The data excludes interbank deposits. By currency, U.S. dollar-denominated reserves increased by $2.8 billion to a record $135.7 billion. Japanese yen deposits increased $340 million to $9.83 billion, while euro-denominated savings fell $850 million to $8.68 billion. Corporate foreign currency deposits rose $1.81 billion to $138.4 billion, while individual holdings increased $520 million to $18.62 billion.
-
-## [Bourse operator activates buy-side sidecar for KOSPI on sharp rise](https://www.koreatimes.co.kr/economy/20261130/bourse-operator-activates-buy-side-sidecar-for-kospi-on-sharp-rise?utm_source=rss)
-
-via Korea Times · 2026-11-30
-
-Korea's bourse operator on Monday activated a buy-side sidecar for the benchmark Korea Composite Stock Price Index (KOSPI) as stocks surged on expectations that a stock market stabilization fund would soon be put into operation. Program trading for the KOSPI-listed shares was suspended for five minutes from 12:16 p.m., according to the Korea Exchange (KRX). After opening 1.98 percent higher, the KOSPI added 212.88 points, or 4.33 percent, to xx as of 12:21 p.m. The measure came as a rebound in U.S. technology shares and expectations for government-led market stabilization efforts lifted investor sentiment. A buy-side sidecar is triggered when the KOSPI 200 Futures Index increases 5 percent or more for at least one minute.
 
 ## [Two men plead guilty to burglary at Prince and Princess of Wales's country home](https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss)
 
@@ -13893,17 +13943,17 @@ via RTÉ News · 2026-11-22, updated 2026-11-24
 
 Chris Bryant has said he will not "make any apologies for cracking a few jokes" as he discussed combining "levity and seriousness" in his role as Northern Ireland Secretary.
 
-## [COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’](https://news.un.org/feed/view/en/story/2026/11/1168855)
-
-via United Nations, Climate Change · 2026-11-22, updated 2026-12-05
-
-COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.
-
 ## [Guterres laments COP31 outcome, urges climate justice from Barbados](https://news.un.org/feed/view/en/story/2026/11/1168856)
 
 via United Nations, Economic Development · 2026-11-22, updated 2026-12-05
 
 Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.
+
+## [COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’](https://news.un.org/feed/view/en/story/2026/11/1168855)
+
+via United Nations, Climate Change · 2026-11-22, updated 2026-12-05
+
+COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.
 
 ## [‘I had a better life in Iran’: Afghan women forced home struggle to rebuild](https://news.un.org/feed/view/en/story/2026/11/1168852)
 
@@ -15211,12 +15261,6 @@ Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, highlights the i
 
 [Read all](https://www.vaticannews.va/en/vatican-city/news/2026-11/holy-land-pizzaballa-gugerotti-visit-interview.html)
 
-## [COP31: Countries demand stronger climate deal amid deadlock in Antalya](https://news.un.org/feed/view/en/story/2026/11/1168845)
-
-via United Nations, Climate Change · 2026-11-20, updated 2026-12-05
-
-A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activists warn the talks are headed for failure, and negotiators search for a deal that nearly 200 governments can accept.
-
 ## [Bridgetown AI summit to tackle safety as risks outpace capacity to respond](https://news.un.org/feed/view/en/story/2026/11/1168854)
 
 via United Nations, Economic Development · 2026-11-20, updated 2026-12-05
@@ -15228,6 +15272,12 @@ UN Secretary-General António Guterres is heading to Barbados to co-host a spec
 via United Nations, Economic Development · 2026-11-20, updated 2026-12-05
 
 Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.
+
+## [COP31: Countries demand stronger climate deal amid deadlock in Antalya](https://news.un.org/feed/view/en/story/2026/11/1168845)
+
+via United Nations, Climate Change · 2026-11-20, updated 2026-12-05
+
+A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activists warn the talks are headed for failure, and negotiators search for a deal that nearly 200 governments can accept.
 
 ## [‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling](https://news.un.org/feed/view/en/story/2026/11/1168853)
 
@@ -19004,17 +19054,17 @@ via BBC, US & Canada · 2026-11-16
 
 A number of tech figures want the board of the AI chip giant to give Jensen Huang his job back.
 
-## [AI gets climate science right – until users push back](https://news.un.org/feed/view/en/story/2026/11/1168817)
-
-via United Nations, Climate Change · 2026-11-16, updated 2026-12-05
-
-The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.
-
 ## [COP31 enters decisive week as climate talks face political test and AI initiatives gather pace](https://news.un.org/feed/view/en/story/2026/11/1168812)
 
 via United Nations, Economic Development · 2026-11-16, updated 2026-12-05
 
 New international initiatives on artificial intelligence and green industrialization showcased technology’s growing role in climate action, even as negotiators remained deadlocked on finance, fossil fuels and adaptation ahead of the final stretch of the UN talks.
+
+## [AI gets climate science right – until users push back](https://news.un.org/feed/view/en/story/2026/11/1168817)
+
+via United Nations, Climate Change · 2026-11-16, updated 2026-12-05
+
+The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.
 
 ## [‘Peace begins in our hearts’: Children close Muscat forum with a message to the world](https://news.un.org/feed/view/en/story/2026/11/1168820)
 

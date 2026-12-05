@@ -3,8 +3,8 @@ title: "Columns"
 description: "Blogs, columns and snapshots from around the web."
 pubDate: Sat, 01 Jun 2030 13:00:00 GMT
 aggregateOf: "columns.md"
-dateModified: Sat, 05 Dec 2026 14:44:59 GMT
-itemCount: 1305
+dateModified: Sat, 05 Dec 2026 16:28:00 GMT
+itemCount: 1312
 generator: antenna/0.2.1
 ---
 
@@ -26,15 +26,49 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
 
 ## [Interesting links December 03 - Paddington Marginton](https://christianheilmann.com/2026/12/03/interesting-links-december-3/)
 
-via Chris Heilmann's blog · 2026-12-09, updated 2026-12-04
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-05
 
 Some interesting links for today - Skydream making of and a file viewer in the browser.
 
-## [Interesting links December 04 -](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
+## [Interesting links December 04 - Ich bin sauce](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
 
-via Chris Heilmann's blog · 2026-12-09, updated 2026-12-04
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-05
 
 Automated translation going wrong, the web without JavaScript, the world before AI got awkward.
+
+## [Sleep and Neptune](https://thebrowser.com/free/sleep-and-neptune/)
+
+via The Browser · 2026-12-05
+
+Today, enjoy our audio and video picks
+
+## [Man Has This Been A Bad Week For Trump And The Oligarchs](https://www.hopiumchronicles.com/p/man-has-this-been-a-bad-week-for)
+
+via Hopium Chronicles blog · 2026-12-05
+
+Happy Saturday Everyone!
+
+---
+
+via Dave Winer's Scripting News · 2026-12-05
+
+Saying we're working on the _writer's web_ means that when we have to make a design decision, we ask first how would a writer want this to work? And second, how would a reader want this to work, knowing that almost all writers are also readers. After those two things, any other consideration is not the reason we're doing this work. I want the web to become the writing environment it always had the potential to be.
+
+[Continue reading](http://scripting.com/2026/12/05.html#a154443)
+
+## [BREAKING: Jensen Huang Just Lost His Top Secret Nuclear Clearance and Nobody in Washington Wants to Say Why](https://deanblundell.substack.com/p/breaking-jensen-huang-just-lost-his)
+
+via Dean Blundell Substack · 2026-12-05
+
+Fit to run a $4 trillion chip empire, unfit for a lab badge. Welcome to national security in Trump’s America.
+
+---
+
+via Dave Winer's Scripting News · 2026-12-05
+
+I was asked what the _writer's web_ is. There's some [good stuff](https://daytona.scripting.com/search?q=%22writer%27s%20web%22) in the archive of Scripting News, but it's probably time to revise, given all that's transpired in the last couple of years.
+
+[Continue reading](http://scripting.com/2026/12/05.html#a151329)
 
 ## [Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)](https://pluralistic.net/2026/12/05/thank-you-come-again/)
 
@@ -79,6 +113,12 @@ Why the American jobs machine is sputtering
 via Public Notice blog · 2026-12-05
 
 The Nvidia scandal shows we can’t just hang tight until 2029.
+
+## [Interesting links December 05 - Reading vs. Understanding](https://christianheilmann.com/2026/12/05/interesting-links-december-5/)
+
+via Chris Heilmann's blog · 2026-12-05
+
+Reading dystopian books and not implementing the findings, how to write for screenreaders, Wordpress down by 9%
 
 ---
 
@@ -546,7 +586,7 @@ After Elon Musk’s Department of Government Efficiency (DOGE) dismantled the U.
 
 ## [About the name BonBon](http://scripting.com/2026/12/04/153111.html?title=aboutTheNameBonbon)
 
-via Dave Winer's Scripting News · 2026-12-04
+via Dave Winer's Scripting News · 2026-12-04, updated 2026-12-05
 
 I asked ChatGPT what the term "bon bon" conjures. "A bonbon suggests a small, beautifully wrapped piece of candy, with twisted ends, in bright, cheerful colors." Then these bullet points.
 
@@ -568,7 +608,7 @@ Yesterday I announced FeedDemon Mode, a nostalgic way to browse this blog. I sha
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-04
+via Dave Winer's Scripting News · 2026-12-04, updated 2026-12-05
 
 Next on my list is a hosting service for BonBon-compatible sites. The software is ready to go, I just have to decide on the domain name. This is an important choice, as [editthispage.com](https://daytona.scripting.com/search?q=%22editthispage.com%22) or [weblogs.com](https://daytona.scripting.com/search?q=%22weblogs.com%22) were to the early blogosphere. It should be a really simple yet powerful name, short and memorable. That's a big slot to fill, but I think I have the name, I just have to let it settle in my mind for a few more days to make sure I still feel that way before moving.
 
@@ -592,7 +632,7 @@ Net change: 68 fewer issues, including 37 fewer wrong Zotero references and 19 f
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-04
+via Dave Winer's Scripting News · 2026-12-04, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/12/04/bonbonrightmarginimage.png)I love the way people are rallying behind [BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F18%2F140257.md). I think it signals that as the app-based-web recedes, people are open to the idea of a fresh bootstrap for a written web. A web that lets writers write, and lets readers control how the presentation -- spacing, font size, colors, etc. I got an email from Leo after the podcast saying he had modified BonBon to allow cmd-plus and cmd-minus to make the text bigger and smaller. We are booting up a web built on that idea. The look and feel belongs to the reader, and what it says is the owned by the writer. And with as few business models involved in getting one to the other.
 
@@ -2606,6 +2646,12 @@ A friend has launched a new RSS reader called SocialWeb, currently available for
 
 [Continue reading](https://andysylvester.com/2026/12/03/4848/)
 
+## [Qwen4’s 35B is really about 55B](https://timkellogg.me/blog/2026/12/04/qwen4-ngram-memory)
+
+via Tom Kellog blog · 2026-12-04
+
+How Qwen4 puts 20.5 billion parameters in an n-gram lookup table, what attention gets from it, and why it matters for smaller cognitive cores.
+
 ## [It's time to rethink how you self-edit](https://buttondown.com/blog/self-editing-tips)
 
 via Buttondown Blog · 2026-12-04
@@ -2644,7 +2690,7 @@ Friends,
 
 ## [An ad Substack made for me](http://scripting.com/2026/12/03/215903.html?title=anAdSubstackMadeForMe)
 
-via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/12/03/substackPromo.png)
 
@@ -3121,7 +3167,7 @@ The post [The Best PQC Solution Available Now: A Practical Step for Government A
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/03/26/reallySimpleKetchup.png)I did a [podcast episode](https://x.com/jeffjarvis/status/2128248571480752529) with [Leo Laporte](https://en.wikipedia.org/wiki/Leo_Laporte) and [Jeff Jarvis](https://en.wikipedia.org/wiki/Jeff_Jarvis) last night. Two longtime friends. I first knew Leo when he was the computer guy on KGO radio in San Franciso in the 80s and 90s, starting long before the web. KGO was and maybe still is one of the strongest radio signals in the Bay Area. I met [Jeff](https://en.wikipedia.org/wiki/Jeff_Jarvis) at the first BloggerCon in 2003 and invited him to be a discussion leader at the second instance in 2004. He became a passionate advocate for the [unconference format](http://bloggercon.scripting.com/iv/format.html) we used, where there are no speakers, panelists or audience. The discussion leader is like a journalist and the people in the room are the sources. We talked in the podcast about my various ideas that led us to BonBon, and while I was talking Leo was figuring it out. And then _he_ did the demo. He reminds me of [Jerry Pournelle](https://www.nytimes.com/2017/09/15/obituaries/jerry-pournelle-science-fiction-novelist-and-computer-guide-dies-at-84.html?smid=url-share), one of the best advocates for software, because he actually uses it, same as Leo.
 
@@ -3129,7 +3175,7 @@ via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-04
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-03, updated 2026-12-05
 
 I [posted](https://x.com/davewiner/status/2128486917410852956) an ad on Twitter for my re-inaugurated Substack.
 
@@ -4058,7 +4104,7 @@ Writing of lasting value
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-02, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-02, updated 2026-12-05
 
 I finally [realized](https://drummernews.substack.com/p/maybe-this-substack-has-a-purpose) what I should be using Substack for.
 
@@ -4146,7 +4192,7 @@ Chips in China, a spy with his phone, wiped Trump texts and a $25 million ballro
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-02, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-02, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/05/19/reallySimpleNet.png)This is what Google [says](https://imgs.scripting.com/2026/12/02/secureConnections.png) when you try to visit a site that was current in 2000. Unlike software, _blog posts do not go out of date._ In 2000 when that piece was written Google was just two years old, and we loved them and they loved us because we gave them stuff to index and we all believed in the web as something that connects us to each other, not to be dominated by one giant old tech company getting in the middle. Back then the giant old tech company seeking domination was Microsoft with MSIE, and Google was the young upstart. Chrome wouldn't even exist for another eight years, in 2008. So of course we used HTTP that's what the web was and still is. Only now Google deceives the reader about the danger of clicking on that link. What they say is strictly true, but they leave out the part that the site itself is secure, and they don't have a right to judge us. They're providing a supposedly standard utility, and the most basic standard of the web is HTTP. It's like a president that ignores Congress. But at least we can vote a president out of office, eventually. Google is persistent. And thus must be subject to more oversight, and must be reminded when they cross the line, and here they have most definitely crossed the line. Anyway, I think I have a plan on how to make this a win-win, to send the error message back to Google, and hope they accept it and conform. I don't care how big a company you are, the web is _ours,_ not yours.
 
@@ -4314,7 +4360,7 @@ Why did campaigns to defund the police largely fail? While many blame the unpopu
 
 ## [Interesting links December 02 - Pull request denied](https://christianheilmann.com/2026/12/02/interesting-links-december-2/)
 
-via Chris Heilmann's blog · 2026-12-02, updated 2026-12-04
+via Chris Heilmann's blog · 2026-12-02, updated 2026-12-05
 
 Some interesting links for today - Ferry, Good Dog Contest and satellites above you
 
@@ -5229,7 +5275,7 @@ The arms export permit system was breached, and the same AI tools could come for
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-05
 
 November [OPML archive](https://github.com/scripting/Scripting-News/blob/master/blog/opml/2026/11.opml) for Scripting News.
 
@@ -5249,7 +5295,7 @@ When we talk about the software factory we talk about “validation”, and how 
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-05
 
 To be clear there is no endorsement of the Markdown web or our development work, from Automattic, or Matt, the foundation or WordPress.org. But it is literally true that WordPress now can emit feeds that contain Markdown. There's a lot of sensitivity to the use of the WordPress trademark, and I want to be clear that we are saying something factual. Only Automattic can speak for itself, and a disclaimer, also true -- I am not a lawyer. ;-)
 
@@ -5257,7 +5303,7 @@ To be clear there is no endorsement of the Markdown web or our development work,
 
 ---
 
-via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-12-01, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/12/01/bigsanta.png)**WordPress and the Markdown web**. My friend [Jonathan Desrosiers](https://jonathandesrosiers.com/), a core member of the WordPress open source team, got inspired and built [Praline](https://github.com/desrosj/praline/), a WordPress plug-in that connects WordPress systems to [BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F18%2F140257.md) and compatible browsers. He [wrote](https://jonathandesrosiers.com/2026/11/praline-the-web-of-markdown-and-wordpress/): "I still have many questions and a few unproven concerns. However, I believe that this strongly aligns with WordPress’s mission to democratize not just publishing, but also consuming information by providing users with another way to escape the complicated web that is commonplace today." We're still figuring this out too. But I think the one thing I'd say in response to his questions is this -- the _Markdown web_ is not a replacement for the HTML web, it's meant to make writing work, where it has been imho abandoned by Google and other HTML browser makers. Lots more to say about this. In any web for writers WordPress has a big role today, and thanks to Jonathan for his work to help unite our worlds.
 
@@ -5339,7 +5385,7 @@ _01 Dec 11:42_
 
 ## [Interesting links December 01 - Cat Butts](https://christianheilmann.com/2026/12/01/interesting-links-december-1/)
 
-via Chris Heilmann's blog · 2026-12-01, updated 2026-12-04
+via Chris Heilmann's blog · 2026-12-01, updated 2026-12-05
 
 Some interesting links for today - slopaganda, rotating sandwiches and CSS mixins
 
@@ -5825,7 +5871,7 @@ As I continue to explore being a retirement foodie, I had been noticing some oni
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 Manton, the API master of the blogging world, meanwhile is making it so that [micro.blog works](https://www.manton.org/2026/11/30/ive-improved-the-markdown-everywhere.html) even better in the Markdown web. This is what it was like when RSS was catching on originally. Every couple of hours something else would come online that changed everything.
 
@@ -5839,7 +5885,7 @@ Some links and thoughts around rss.chat, markdown and Dave Winer's BonBon projec
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 Meanwhile, [RSS.chat works with BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fdemo.rss.chat%2Fusers%2Fdave%2Frss.xml). Nothing special about it, the [first post](https://demo.rss.chat/?id=809) reveals how it came to be. If you have an account on demo.rss.chat, just replace _dave_ in that url with your username. If you have a question you can ask it on demo.rss.chat. [Screen shot](https://imgs.scripting.com/2026/11/30/screenshotrsschatonbonbon.png).
 
@@ -5940,7 +5986,7 @@ Reply via:
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 I decided no one gives a shit, so I took this post down. ;-)
 
@@ -5948,7 +5994,7 @@ I decided no one gives a shit, so I took this post down. ;-)
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/11/06/bonbon.png)Based on [feedback](https://github.com/scripting/BonBon/issues/28) from Obsidian and Google we [changed](https://github.com/scripting/BonBon/issues/31) how BonBon uses front notes in the Markdown we generate for Scripting News and other sites so that _image_ is consistent with other implementations. We also cleaned up some remaining problems with other front matter values that were't being used anywhere that we could see. It's still very early and I think it makes sense to fix problems now when they come up rather than carry them forward into the future. The goal here is to build a reference implementation of how a Markdown web client works.
 
@@ -6077,7 +6123,7 @@ If you enjoy using CoMaps, also consider [donating](https://www.comaps.app/donat
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 New docs: [BonBon web reference](https://github.com/scripting/BonBon/blob/main/docs/readme.md). We've had this since we started the project in October, but there was no repo at the time, and it has remained hidden, out of view. Now you can find out the theory of BonBon. This should answer a bunch of questions that have been coming up. Things rush by so quickly in this way of developing. We're going to be more systematic this as we go forward. More people care about how to be compatible with us, and that's a _good_ thing! I want to have a fantastic reference implementation for what a client app does in the Markdown web. And at the end there's a pointer to the [skill document](https://github.com/scripting/BonBon/blob/main/docs/bonbonSkillFromClaude.md) for BonBon, something you can give to your AI software so you can ask questions that we may not have directly answered in the docs. Even better if you download the [code](https://github.com/scripting/BonBon/tree/main/code) alongside the skill doc.
 
@@ -6253,7 +6299,7 @@ The post [Five Good News Stories About Climate Change in 2026](https://www.clf.o
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-30, updated 2026-12-05
 
 If you want to catch up on what's going on here with BonBon and the Markdown web, [yesterday's podcast](https://shownotes.scripting.com/scripting/2026/11/29/theMarkdownWorldIsHuge.html) should give you a better idea. There is a big picture that can be hard to grasp one post at a time.
 
@@ -6802,7 +6848,7 @@ What are we thankful for this Thanksgiving weekend?
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/11/29/reallySimpleSampler.png)[Podcast](https://shownotes.scripting.com/scripting/2026/11/29/theMarkdownWorldIsHuge.html): There already is a Markdown world, there's just never been a web to tie it together. This is how the picture is shaping up for me, and this podcast episodes outlines my thinking now, and why I think this has a chance to be locked-open like podcasting is. If so having a medium for rational writing and reading would change online discourse as fundamentally as politics is changing. One goes with the other, imho.
 
@@ -6810,7 +6856,7 @@ via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-05
 
 Something new today. A bridge between BonBon and Obsidian. For example, this is the [Obsidian docs vault](https://vaultread.bonbonweb.org/?url=https%3A%2F%2Fgithub.com%2Fobsidianmd%2Fobsidian-help%2Fblob%2Fmaster%2Fen%2FHome.md), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md) in the BonBon demo app. This is what I meant [yesterday](http://scripting.com/2026/11/28.html#a162517) with "We noticed that a lot of great writing was already flowing through Markdown." Bridges like this can be built _very_ quickly these days with Claude Code. We have a pattern we're repeating. If you're a web developer type, have a look at the [code](https://github.com/scripting/BonBon/tree/main/utils/mdVaultRead). Review from Obsidian experts [welcome](https://github.com/scripting/BonBon/issues/28).
 
@@ -6954,7 +7000,7 @@ The Washington Post says Iran ran attack drones on Starlink the killed US servic
 
 ## [Pieces Joined: Obsidian and BonBon](http://scripting.com/2026/11/29/150516.html?title=piecesJoinedObsidianAndBonbon)
 
-via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-05
 
 Ooops, published by mistake. Go [here](https://github.com/scripting/BonBon/issues/28) instead.
 
@@ -6962,7 +7008,7 @@ Still diggin! ;-)
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-05
 
 The [BonBon repo](https://github.com/scripting/BonBon) on GitHub is fleshing out nicely.
 
@@ -6970,7 +7016,7 @@ The [BonBon repo](https://github.com/scripting/BonBon) on GitHub is fleshing out
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-29, updated 2026-12-05
 
 Please don't send emails written by a chatbot.
 
@@ -7281,7 +7327,7 @@ Democrats have done big things over the past 80+ years. Let’s be inspired by o
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-05
 
 [Teaser](https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md) -- what's coming next. ;-)
 
@@ -7289,7 +7335,7 @@ via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
 
 ## [Re-inventing Netscape, not Google Reader](http://scripting.com/2026/11/28/164659.html?title=reinventingNetscapeNotGoogleReader)
 
-via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-05
 
 On Bluesky I was accused of re-inventing Google Reader.
 
@@ -7299,7 +7345,7 @@ On Bluesky I was accused of re-inventing Google Reader.
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-05
 
 We noticed that a lot of great writing was already flowing through Markdown. So we are creating a web just for that kind of writing. It will be locked open, like podcasting.
 
@@ -7313,7 +7359,7 @@ Today, enjoy our audio and video picks
 
 ## [RSS 2.0 ==\> Markdown](http://scripting.com/2026/11/28/155455.html?title=rss20Markdown)
 
-via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-05
 
 I've been wringing my hands for weeks about how we're going to get beautiful new ideas flowing into BonBon.
 
@@ -7329,7 +7375,7 @@ I started a [discussion thread](https://github.com/scripting/bonBon/issues/26) o
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-28, updated 2026-12-05
 
 New [version](https://github.com/scripting/bonBon/tree/main/download) of BonBon. [Download](https://github.com/scripting/bonBon/blob/main/download/readme.md). [Features/fixes](https://github.com/scripting/bonBon/blob/main/worknotes.md#112826-100731-am-by-dw----v0658).
 
@@ -7598,7 +7644,7 @@ Being Thankful is something we say once a year. Being Grateful is a daily practi
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-27, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-27, updated 2026-12-05
 
 Watched a segment on MSNOW about how dangerous AI is, but they don’t know how incredibly forgetful it is. Loses ideas. Can’t trust it. The “frontier” devs are concerned about bots designing bots recursively, but this is also marketing. They should keep working on making it less forgetful, and easier to teach.
 
@@ -7606,7 +7652,7 @@ Watched a segment on MSNOW about how dangerous AI is, but they don’t know how 
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-27, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-27, updated 2026-12-05
 
 We need a simple, wizzy [Markdown editor](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Feditor.md) for publishing.
 
@@ -7886,7 +7932,7 @@ The Nerd Reich Came for Amber Mac This Week over the NVIDIA Scandal. She's Still
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-05
 
 I haven't had much time to think of thanks this year, but I wanted to call out one person in particular, Manton Reece of [micro.blog](https://en.wikipedia.org/wiki/Micro.blog). The champion of API adoption. He eats new APIs for breakfast, lunch and dinner too. The man is a machine. In the next part of the BonBon system we will be using a feature he added earlier this year, which of course he did. As a proponent of a new simple API, I want to say in public, clearly, that his participation and support has made a big difference here. Hopefully our products will grow together so we can do more of this kind of work. Thanks Manton! :-)
 
@@ -7894,7 +7940,7 @@ I haven't had much time to think of thanks this year, but I wanted to call out o
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/11/26/reallySimpleTurkey.png)
 
@@ -7930,7 +7976,7 @@ It is carnitas time
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-26, updated 2026-12-05
 
 Good morning turkeys! :-)
 
@@ -8765,7 +8811,7 @@ dcf484ad - updated pleiades wikidata
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-05
 
 In July we shipped a product called [RSS.chat](https://this.how/rsschat/). You can try it [here](https://demo.rss.chat/). It's a chat system that has highly developed support for outbound RSS. It's the obvious choice to bootstrap a chat-like web interface for the Markdown web. The two were designed to work with each other. If you want to set up your own RSS.chat server, for whatever reason, the [instructions](https://github.com/scripting/rss.chat/blob/main/server/docs/install.md) are available and have been tested.
 
@@ -8773,7 +8819,7 @@ In July we shipped a product called [RSS.chat](https://this.how/rsschat/). You c
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-05
 
 When I heard about Anthropic's new ability to distribute apps you write in Claude to other users. They are full featured desktop apps, much the way BonBon is. They come with identity and storage, but not the kind of storage we would need to provide a dead-simple Markdown editor for someone to quickly start publishing on the [Markdown web](https://github.com/scripting/markdownWeb). I tried explaining what we need, to [Felix Rieseberg](https://x.com/felixrieseberg/status/2125341947179290938), the Anthropic rep on Twitter, in the form of an [open letter](https://imgs.scripting.com/2026/11/25/openLetterToAnthropicFromClaude.png) from my Claude agent, who I had walked through on the idea. Their ability to share is between two people who are logged onto Claude. We need it to be possible for any document to have an address that can be accessed over the web, ie to be published. For now we're going to have to pursue different approaches, but the Anthropic approach was tantalizing.
 
@@ -8781,7 +8827,7 @@ When I heard about Anthropic's new ability to distribute apps you write in Claud
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-05
 
 BTW, one of the reasons blogs were so important in the early years was that they gave people a way to announce their developments and interests about the web itself. "Watching them watch us watch them watching us, etc." That was a frequent motto here. And it worked. Note that Joseph used his blog to announce his feature. Spread the word, you will probably want to have a blog to work this way.
 
@@ -8789,7 +8835,7 @@ BTW, one of the reasons blogs were so important in the early years was that they
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-25, updated 2026-12-05
 
 [Yesterday](http://scripting.com/2026/11/24.html#a184559) we published docs for how to add [stylesheets](https://github.com/scripting/bonBon/blob/main/docs/stylesheets.md) and custom [page handlers](https://github.com/scripting/bonBon/blob/main/docs/handlers.md) in BonBon. This morning, Joseph Fieber [published a stylesheet](https://josephfieber.com/blog/2026/11/25/a-dark-theme-for-bonbon) that makes BonBon work better in dark mode. This is a sign of things working. The goal is to boot up a self-sufficient community of writers and developers who help each other build the kind of network they want. The web, in its first years, before it was taken over by big companies, used to work this way. We're determined to see it work that way again.
 
@@ -9120,7 +9166,7 @@ Apple (MacRumors): We recently introduced HomeView, which can recognize up to si
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 In the end developer investment in one-off APIs will, as it always has been, wasted time. Instead be compatible with existing web standards. They never stop working.
 
@@ -9128,7 +9174,7 @@ In the end developer investment in one-off APIs will, as it always has been, was
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 Today's song: [Age of Aquarius](https://www.youtube.com/watch?v=kjxSCAalsBE).
 
@@ -9172,7 +9218,7 @@ For my third and fourth eyes Fact: When I can’t find my sunglasses, they are u
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/11/06/bonbon.png)We now have docs for [stylesheets](https://github.com/scripting/bonBon/blob/main/docs/stylesheets.md) and [page handlers](https://github.com/scripting/bonBon/blob/main/docs/handlers.md). We've been saying all along that the reader has control over appearance and code, and this is how that works. Stylesheets are CSS. You can choose a stylesheet from the [popup](https://imgs.scripting.com/2026/11/24/popup.png) dialog. The change is reflected immediately in the document you're reading. You can download and install stylesheets by copying them into the _stylesheets_ folder. The _handlers_ folder contains JavaScript functions that handle how various file types are rendered in BonBon. We include handlers for .js and .json. They run in a sandbox, so they can't read or change files on your local system, or access the network. All of this is fully explained in docs in the BonBon repo.
 
@@ -9186,7 +9232,7 @@ Ken Harbaugh on the most treasonous week yet, and why Ukraine keeps winning with
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 New Windows and Raspberry versions on the [Download page](https://github.com/scripting/bonBon/tree/main/download). Neither version has been tested, please [let us know](https://github.com/scripting/bonBon/issues/21) how they work.
 
@@ -9232,7 +9278,7 @@ A history lesson in American betrayal, and why the Nvidia scandal makes the coun
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 The [history of the web](https://raw.githubusercontent.com/scripting/bonBon/refs/heads/main/docs/webhistory.md) as it relates to BonBon, [viewed in BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fscripting%2FbonBon%2Frefs%2Fheads%2Fmain%2Fdocs%2Fwebhistory.md). A document I wrote with ChatGPT last week.
 
@@ -9246,7 +9292,7 @@ And it’s not about stock prices
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 I'm interested in working with [developers](https://github.com/scripting/bonBon/issues/19) who have Markdown editors, who want to adapt them for writing websites. For example, I'd love to see a website written in Obsidian, Roam, LogSeq, Org-mode, viewed via BonBon. They all work with Markdown natively, so there probably isn't much work to do? Would love to [hear from](https://github.com/scripting/bonBon/issues/19) people who are trying it.
 
@@ -9284,7 +9330,7 @@ Writing of lasting value
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 The [charter for BonBon](https://github.com/scripting/bonBon/blob/main/docs/charter.md), a serious document I developed with Claude as we worked on the product over the last couple of months.
 
@@ -9586,7 +9632,7 @@ This summer I have decided (with no actual reason) to buy a new battery for my o
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-24, updated 2026-12-05
 
 _Indie web_ is a redundant term, like wet water. At the core of the web everything is independent. Small pieces loosely joined.
 
@@ -9906,7 +9952,7 @@ In lieu of writing about the stunning news, here’s a 5 minute guest appearance
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-05
 
 [Matt Webb](https://x.com/genmon/status/2124894306523828432) has his blog [working in BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Finterconnected.org%2Fhome). _Bing!_
 
@@ -9952,7 +9998,7 @@ This was a delightful read, Tim O'Reilly on "What happened to Silicon Valley"
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-05
 
 When [KAT](https://en.wikipedia.org/wiki/Karl-Anthony_Towns) makes a great play at the Garden, the announcer could say his name like they used to say Carmelllllllooooo Anthonnnnnnny, only like this: Karrrrrllllll Anthonnnnnnny. Everyone would shriek then laugh and feel nostalgic, knowing KAT is the real thing and Melo was a star but not _the_ star. And what would be really cool if the fans in the Garden would answer it with TOWNS!
 
@@ -9970,7 +10016,7 @@ User 0x0A is here with a lovely screenshot!
 
 ---
 
-via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-05
 
 ![](https://imgs.scripting.com/2026/05/19/reallySimpleNet.png)Next focus in bonbon-land is writing. We have a good start on reading with the [demo site](https://demo.bonbonweb.org/) and the [full app](https://github.com/scripting/bonBon/blob/main/readme.md) for Mac and Linux desktops. Initially writing is going to come from at least two places: 1. WordPress and 2. RSS.chat. But most important are the myriad possible ways people like to write. This is where having open formats and protocols will really pay off. Writing tools can depend on interop, they won't have to blaze their own trail so much. People creating brilliant writing tools like to focus on that, not a dozen different incompatible APIs and limits. How the hell do you get writing to fit into 500 chars on one network, 300 on another, 280 on yet another. And character limits are just the beginning.
 
@@ -10016,7 +10062,7 @@ A list of all new and changed resources complete with titles, descriptions, byli
 
 ## [lobste.rs discussion re BonBon](http://scripting.com/2026/11/23/150103.html?title=lobstersDiscussionReBonbon)
 
-via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-04
+via Dave Winer's Scripting News · 2026-11-23, updated 2026-12-05
 
 A few quick responses to a [discussion thread](https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_ixfjpb) about BonBon.
 

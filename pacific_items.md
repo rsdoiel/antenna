@@ -3,7 +3,7 @@ title: "Pacific"
 description: "News from Hawaiʻi, Micronesia, Oceania and the Pacific Rim."
 pubDate: Sat, 05 Dec 2026 13:49:26 GMT
 aggregateOf: "pacific.md"
-dateModified: Sat, 05 Dec 2026 14:32:10 GMT
+dateModified: Sat, 05 Dec 2026 16:16:22 GMT
 itemCount: 2708
 generator: antenna/0.2.1
 ---
@@ -36,7 +36,7 @@ PALIKIR, Pohnpei — December 5, 2026 — Families and community members gathere
 
 ## [Taipei could hit record December high of 32°C Sunday](https://focustaiwan.tw/society/202612050015)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) Taipei could reach 32 degrees Celsius on Sunday, potentially setting a December temperature record as warm southeasterly to southerly winds persist, the Central Weather Administration (CWA) said Saturday.
 
@@ -48,25 +48,25 @@ Pacific island countries already grappling with drought and water shortages coul
 
 ## [Expo organizers highlight Taiwan's strengths in global toy gun industry](https://focustaiwan.tw/politics/202612050014)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) Organizers of an international outdoor and toy gun exhibition in Taipei highlighted Taiwan's competitive edge in the global toy gun industry, citing its well-developed engineering, machining and mold-making capabilities, as well as relatively low labor costs.
 
 ## [Taiwan to send 24 deity statues to Japan for cultural exchange](https://focustaiwan.tw/culture/202612050013)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taoyuan, Dec. 5 (CNA) Twenty-four statues of deities from 23 temples across Taiwan will travel to Japan next week for a five-day religious and cultural exchange aimed at promoting Taiwan's temple traditions and strengthening ties with Japan.
 
 ## [Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui](https://focustaiwan.tw/society/202612050012)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) Taiwan's Ministry of Transportation and Communications (MOTC) is planning a 32-kilometer autonomous bus trial between Taoyuan International Airport and New Taipei's Tamsui District, with a detailed construction proposal expected in 2027.
 
 ## [Hon Hai posts record November sales on strong cloud demand](https://focustaiwan.tw/business/202612050011)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) Taiwan-based manufacturing giant Hon Hai Precision Industry Co. reported record sales for November Saturday, citing strong demand for cloud-related products and smart consumer electronics.
 
@@ -174,7 +174,7 @@ Sa pagbabalik-tanaw sa kanyang musika, balikan ang 20 awiting nagsisilbing salam
 
 ## [Man turns himself in after fatal shooting of temple chairman](https://focustaiwan.tw/society/202612050010)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) A 69-year-old man turned himself into police after allegedly shooting the chairman of Fuhai Temple in Taoyuan to death following a meeting at the temple Saturday, a source familiar with the case told CNA.
 
@@ -192,19 +192,19 @@ Ternary Energy says its ethanol-based system can deliver power without combustio
 
 ## [Boosting defense budget a responsibility, not provocation against China: Lai](https://focustaiwan.tw/politics/202612050009)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 New Taipei, Dec. 5 (CNA) President Lai Ching-te (賴清德) said Saturday that strengthening Taiwan's self-defense capabilities by increasing the defense budget was a responsibility shared by all Taiwanese citizens and should not be seen as a provocation against China.
 
 ## [Taiwan expresses condolences over Fujian tunnel fire that killed 26](https://focustaiwan.tw/politics/202612050008)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) The Mainland Affairs Council (MAC), Taiwan's top China policy agency, on Saturday extended its condolences to China over the deaths of 26 people in a truck fire inside a tunnel in Ningde, Fujian province around midnight on Friday.
 
 ## [Central bank intervention sends Taiwan's forex reserves down for 3rd straight month](https://focustaiwan.tw/business/202612050007)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) A massive fund outflow amid stock market volatility in November prompted the central bank to intervene to support the Taiwan dollar, sending the country's foreign exchange reserves down for a third consecutive month, with the decline totaling nearly US$7 billion, according to the bank.
 
@@ -216,7 +216,7 @@ Following a dog hit-and-run at UP and a disturbing pet crematorium controversy, 
 
 ## [Taiwan has opportunity to lead in physical AI: Researcher](https://focustaiwan.tw/sci-tech/202612050006)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 San Francisco, Dec. 4 (CNA) As countries race to develop robots, U.S.-based Taiwanese entrepreneur Sun Fan-yun (孫凡耘), a longtime researcher in robotics and artificial intelligence (AI), sees an opportunity for Taiwan to help shape the industry's future, saying that Taiwan and the United States could work together more closely as competition between Washington and Beijing intensifies.
 
@@ -234,7 +234,7 @@ Vice President Sara Duterte's long-awaited impeachment testimony reveals a patte
 
 ## [Taiwan ranked 10th safest country to visit in 2027 by international magazine](https://focustaiwan.tw/society/202612050005)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) Taiwan joined Singapore and Japan as the only three Asian countries to make CEOWORLD magazine's top 10 list of safest countries to visit in 2027, according to a report released by the publication last month.
 
@@ -276,7 +276,7 @@ Akira Muto has expressed regret over the lack of progress in peace treaty negoti
 
 ## [Trump says decision will be made on US$14 billion Taiwan arms sale](https://focustaiwan.tw/politics/202612050004)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Washington, Dec. 4 (CNA) U.S. President Donald Trump said Friday that his administration would decide on a pending US$14 billion arms sale to Taiwan, short of specifying when.
 
@@ -324,13 +324,13 @@ The admission could expose Huang to legal jeopardy given the high-level security
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612050003)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Taipei, Dec. 5 (CNA) The lead stories in major Taiwan dailies on Saturday are as follows:
 
 ## [TSMC clarifies U.S. investment remains at US$265 billion](https://focustaiwan.tw/business/202612050002)
 
-via CNA · 2026-12-05
+via CNA · 2026-12-05, updated 2026-12-06
 
 Phoenix, Arizona, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) clarified Friday that its planned U.S. investment remained at US$265 billion after President Donald Trump put the figure at US$365 billion at an expansion ceremony attended by TSMC's major customers.
 
@@ -408,7 +408,7 @@ via Japan Times · 2026-12-05
 
 The Japanese currency fell as much as 0.2% to ¥161.17 per dollar on Friday, slipping further after a call by the U.S. and Japanese finance chiefs.
 
-## [Rakuten securities eyes compensation for data breach victims](https://www.japantimes.co.jp/news/2026/12/05/japan/crime-legal/rakuten-securities-compensation-data-breach/)
+## [Rakuten Securities eyes compensation for data breach victims](https://www.japantimes.co.jp/news/2026/12/05/japan/crime-legal/rakuten-securities-compensation-data-breach/)
 
 via Japan Times · 2026-12-05
 
@@ -596,13 +596,13 @@ One prosecutor says her confirmation of her ties to Gencorp is proof she violate
 
 ## [Italian film museum screens 4 Taiwanese films on authoritarian era](https://focustaiwan.tw/culture/202612040023)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Four Taiwanese movies depicting the authoritarian era in Taiwan's history are being screened at Cinema Massimo, a movie theater in Turin, Italy, as part of a film festival organized by Taiwan's representative office in Italy and the Museo Nazionale del Cinema (National Cinema Museum) which operates the cinema.
 
 ## [NHI drug price cuts may affect supply of stroke-prevention drug: Pharmacists](https://focustaiwan.tw/society/202612040022)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Upcoming cuts to National Health Insurance (NHI) reimbursement prices for certain medicines, including a stroke-prevention drug, could prompt pharmacies to scale back orders or stop stocking them, a pharmacists' group warned Friday.
 
@@ -614,7 +614,7 @@ From prestige dramas to reality dating shows, Japanese entertainment pushed the 
 
 ## [TSMC obtains approval to invest US$1.88 billion in Sony joint venture](https://focustaiwan.tw/business/202612040021)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) obtained approval from the Ministry of Economic Affairs (MOEA) Friday to invest 282 billion Japanese yen (US$1.88 billion) in the establishment of a joint venture with Sony Semiconductor Solutions Corp. in Japan, according to the ministry.
 
@@ -626,7 +626,7 @@ Under the current system, people who run businesses in Japan but live abroad are
 
 ## [Taiwan to see warm weekend before front brings showers](https://focustaiwan.tw/society/202612040020)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Taiwan will see mostly sunny to cloudy skies through Monday, with daytime highs of up to 33 degrees Celsius, before an approaching front brings showers to parts of the country Tuesday, the Central Weather Administration (CWA) said Friday.
 
@@ -644,7 +644,7 @@ Radiation levels are normal and there is no threat to the public, according to R
 
 ## [Cabinet open to expanding stabilization fund's scale to NT$2 trillion](https://focustaiwan.tw/business/202612040019)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that the Cabinet is open to a legislative proposal to raise the National Financial Stabilization Fund's operating scale fourfold to NT$2 trillion (US$60.64 billion).
 
@@ -656,7 +656,7 @@ UP Baguio cites regulatory requirements, pledges just compensation, and creates 
 
 ## [Taiwanese opera legend Yang Li-hua awarded Order of Brilliant Star](https://focustaiwan.tw/culture/202612040018)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) President Lai Ching-te (賴清德) on Friday awarded Taiwanese opera legend Yang Li-hua (楊麗花) the Order of Brilliant Star, praising her as a national treasure whose contributions have helped preserve and promote Taiwan's traditional performing arts.
 
@@ -833,7 +833,7 @@ Because the social media noise might have muddled the picture for you
 
 ## [Taiwan's sovereign AI training corpus grows over tenfold: Ministry](https://focustaiwan.tw/sci-tech/202612040017)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Taiwan's sovereign artificial intelligence (AI) training corpus has grown from 600 million to 6.5 billion tokens in less than a year, with major companies including Foxconn and Google among those granted access to the data, the Ministry of Digital Affairs (MODA) said Friday.
 
@@ -857,19 +857,19 @@ Delivery service is believed to have asked restaurants to refrain from offering 
 
 ## [3 in intensive care after New Taipei gas explosion](https://focustaiwan.tw/society/202612040016)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 New Taipei, Dec. 4 (CNA) Three patients remained in intensive care following a gas explosion in New Taipei's Yonghe District on Wednesday, while four others have been discharged from hospitals, Yonghe District chief Chou Ching-chen (周慶珍) said Friday.
 
 ## [Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant](https://focustaiwan.tw/society/202612040015)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) A man who returned from Indonesia in mid-November has tested positive for the newly identified PJ.2.1 COVID-19 variant, the first case detected in Taiwan, a Centers for Disease Control (CDC) official said Friday.
 
 ## [Taiwan filmmaker chronicles democracy through mentors' photos](https://focustaiwan.tw/culture/202612040014)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Time passes. Front-page photographs give way to new images, and the stories behind them gradually fade from public memory.
 
@@ -913,7 +913,7 @@ A remake of a 1998 classic might be the year's best game, but the most consequen
 
 ## [Taiex plunges over 1,000 points amid fears of tighter U.S. export controls](https://focustaiwan.tw/business/202612040013)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Shares in Taiwan tumbled more than 1,000 points Friday, led by tech stocks, with the sell-off sparked by growing fears of tighter U.S. scrutiny of chip exports after Nvidia Corp. CEO Jensen Huang (黃仁勳) was grilled in a Senate hearing amid growing national security concerns, dealers said.
 
@@ -947,7 +947,7 @@ The post [100 Bowls, One ‘Tokubetsu’ Friendship](https://islandtimes.org/100
 
 ## [U.S. dollar closes higher on Taipei forex market](https://focustaiwan.tw/business/202612040012)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) The U.S. dollar rose against the Taiwan dollar Friday, gaining NT$0.035 to close at NT$32.981.
 
@@ -1025,7 +1025,7 @@ The post [Baseball Tournament Aims to Inspire Palauan Youth, Steer Them Away Fro
 
 ## [TSMC to continue site search after Cabinet approves Longtan expansion](https://focustaiwan.tw/business/202612040011)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) said Friday it would continue working with authorities to evaluate potential sites for new facilities after the Cabinet approved a plan to expand Longtan Science Park in Taoyuan on Wednesday.
 
@@ -1135,7 +1135,7 @@ Friday, December 04, 2026 /// DYCA PIO Yap FM - The Yap Sports Council Office ho
 
 ## [Man's life sentence for killing co-worker who rejected his advances upheld](https://focustaiwan.tw/society/202612040010)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) A New Taipei man who stabbed a female co-worker to death after she rejected his romantic advances was given a final life sentence by the Supreme Court on Friday.
 
@@ -1165,7 +1165,7 @@ The forecast comes as consumers grow more cautious about spending amid rising pr
 
 ## [Taiwan shares close down 2.57%](https://focustaiwan.tw/business/202612040008)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Taiwan shares ended down 1,079.63 points, or 2.57 percent, at 40,963.46 Friday on turnover of NT$850.77 billion (US$25.83 billion).
 
@@ -1177,7 +1177,7 @@ A significant increase in aggressive customer behaviour has made the move necess
 
 ## [DPP's local election gains could give Lai more room on defense: Scholar](https://focustaiwan.tw/politics/202612040007)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) The ruling Democratic Progressive Party's (DPP) gains in Taiwan's local elections could give President Lai Ching-te's (賴清德) administration more room to strengthen national defense, a political scientist said Friday.
 
@@ -1261,7 +1261,7 @@ Lorraine Hoete, 59, was found dead at a Kawerau property over Labour weekend.
 
 ## [Premier says he will not countersign NT$20,000 cash handout bill](https://focustaiwan.tw/politics/202612040006)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that he would not countersign an opposition Kuomintang (KMT)-backed bill authorizing a NT$20,000 (US$607) cash handout.
 
@@ -1337,13 +1337,13 @@ The company's shares have seen foreign ownership drop to around 68%, the lowest 
 
 ## [U.S. dollar down in Taipei trading](https://focustaiwan.tw/business/202612040003)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) The U.S. dollar was traded at NT$32.943 at 10 a.m. Friday on the Taipei Foreign Exchange, down NT$0.003 from the previous close.
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612040002)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) The lead stories in major Taiwan dailies on Friday are as follows:
 
@@ -1403,7 +1403,7 @@ Sam Roberts has written hundreds of obituaries for the New York Times. His new b
 
 ## [Taiwan shares open higher](https://focustaiwan.tw/business/202612040001)
 
-via CNA · 2026-12-04, updated 2026-12-05
+via CNA · 2026-12-04, updated 2026-12-06
 
 Taipei, Dec. 4 (CNA) The Taiwan Stock Exchange's main index opened up 305.55 points at 42,348.64 Friday on turnover of NT$15.76 billion (US$478.53 million).
 

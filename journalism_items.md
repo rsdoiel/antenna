@@ -1,14 +1,20 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Sat, 05 Dec 2026 05:59:29 GMT
+pubDate: Sat, 05 Dec 2026 15:15:21 GMT
 aggregateOf: "journalism.md"
-dateModified: Sat, 05 Dec 2026 14:48:58 GMT
-itemCount: 443
+dateModified: Sat, 05 Dec 2026 16:32:10 GMT
+itemCount: 444
 generator: antenna/0.2.1
 ---
 
 # Student Paper
+
+## [Bruin to Bruin: Neha Anushka on dancing her way into Netflix’s ‘Best of the Best’](https://dailybruin.com/2026/12/05/bruin-to-bruin-neha-anushka-on-dancing-her-way-into-netflixs-best-of-the-best/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05
+
+Listen to Podcasts contributor Anya Modi sit down with UCLA senior Neha Anushka to discuss her journey from dancer to actress, her film debut in Netflix’s “Best of the Best” and what it means to represent both her community and her school on screen.
 
 ## [After 2 losses, UCLA football heads to Indiana for historic Big Ten championship](https://dailybruin.com/2026/12/04/after-2-losses-ucla-football-heads-to-indiana-for-historic-big-ten-championship/)
 
@@ -28,8 +34,6 @@ Life is about breaking the rules until you learn how to follow them; art is abou
 via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05
 
 The David Geffen School of Medicine’s faculty government formally condemned Executive Vice Chancellor and Provost Darnell Hunt on Wednesday for his refusal to answer questions about the closures of UCLA’s childcare centers.
-The Faculty Executive Committee of the School of Medicine – a branch of UCLA’s Academic Senate – sent a letter to Hunt on Wednesday alleging that he failed to communicate with faculty and respond to questions after the announcement of the closure of the Early Care and Education program and the University Parents Nursery School.
-“The FEC does not take this step lightly,” said the committee, which works with university administrators to set medical educational policy and ensures representation of medical faculty voices.
 
 ## [UCLA men’s soccer looks to clinch College Cup appearance against Cornell](https://dailybruin.com/2026/12/04/ucla-mens-soccer-looks-to-clinch-college-cup-appearance-against-cornell/)
 
@@ -58,11 +62,7 @@ UCLA and Westwood organizations said they want Los Angeles Mayor-elect Nithya Ra
 
 via The Daily Bruin (UCLA Student Newspaper) · 2026-12-04, updated 2026-12-05
 
-_This post was updated Dec. 4 at 6:06 p.m._
-The federal government named UCLA’s Afrikan Diaspora, American Indian & Pacific Islander and Chicanx/Latinx Living Learning Communities as potentially unlawful and discriminatory, according to a letter sent to Chancellor Julio Frenk on Thursday.
-The Department of Housing and Urban Development launched an investigation into UCLA and 27 other universities Thursday to determine if their housing policies violate the Fair Housing Act, which prohibits housing providers from denying housing, setting different rental terms or advertising to a preferred tenant on the basis of race or ethnicity.
-Craig Trainor, HUD’s assistant secretary for fair housing and equal opportunity, said in the letter that the LLCs – which allow students to live on the same dorm building floors as people with a shared identity or interest – “may segregate students based on race or national origin.” Trainor added that the marketing for the LLCs appear to be designed for students of certain races or ethnicities.
-HUD did not name any of the other 11 LLCs as potentially in violation of federal law.
+The federal government named UCLA’s Afrikan Diaspora, American Indian & Pacific Islander and Chicanx/Latinx Living Learning Communities as potentially unlawful and discriminatory, according to a letter sent to Chancellor Julio Frenk on Thursday. The Department of Housing and Urban Development launched an investigation into UCLA and 27 other universities Thursday to determine if their housing policies violate the Fair Housing Act, which prohibits housing providers from denying housing, setting different rental terms or advertising to a preferred tenant on the basis of race or ethnicity.
 
 ## [Slayyyter turns her darkest days into pop perfection on ‘wor$t man in america’](https://dailybruin.com/2026/12/04/slayyyter-turns-her-darkest-days-into-pop-perfection-on-wort-man-in-america/)
 
