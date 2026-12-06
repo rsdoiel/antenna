@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Tue, 01 Dec 2026 22:15:35 GMT
+pubDate: Sat, 05 Dec 2026 22:32:22 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sat, 05 Dec 2026 14:48:34 GMT
-itemCount: 25
+dateModified: Sun, 06 Dec 2026 14:49:05 GMT
+itemCount: 16
 generator: antenna/0.2.1
 ---
 
 # eBooks
+
+## [When We Were Very Young](https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young)
+
+via Standard Books · 2026-12-05
+
+A collection of children’s poems dedicated to and prominently featuring the author’s son.
 
 ## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
 
@@ -99,64 +105,4 @@ Language: English
 via Project Gutenberg (New Books) · 2026-11-15
 
 Language: German
-
-## [Papeis Avulsos by Machado de Assis](https://www.gutenberg.org/ebooks/57001)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: Portuguese
-
-## [Geoff the djinn by Steve Frazee](https://www.gutenberg.org/ebooks/79971)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Mrs. Fitzherbert and George IV; vol. 1 of 2 by W. H. Wilkins](https://www.gutenberg.org/ebooks/79993)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Mrs. Fitzherbert and George IV; vol. 2 of 2 by W. H. Wilkins](https://www.gutenberg.org/ebooks/79994)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Documents scientifiques de la mission Tilho (1906-1909), Tome 2 by Mission Tilho](https://www.gutenberg.org/ebooks/79992)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: French
-
-## [The death of Ivan Ilyitch, and other stories by graf Leo Tolstoy](https://www.gutenberg.org/ebooks/79990)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Hot countries by Alec Waugh](https://www.gutenberg.org/ebooks/79991)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Parodieën by Cornelis Veth](https://www.gutenberg.org/ebooks/47442)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: Dutch
-
-## [Usury by Helen R. Hull](https://www.gutenberg.org/ebooks/79989)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
-
-## [Essentials of happiness : by Dr. F. F. Tanaka](https://www.gutenberg.org/ebooks/79995)
-
-via Project Gutenberg (New Books) · 2026-11-14
-
-Language: English
 

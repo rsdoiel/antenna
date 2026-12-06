@@ -1,14 +1,38 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sat, 05 Dec 2026 13:00:00 GMT
+pubDate: Sun, 06 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 05 Dec 2026 16:14:58 GMT
-itemCount: 288
+dateModified: Sun, 06 Dec 2026 14:30:26 GMT
+itemCount: 283
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall)
+
+via The LAist · 2026-12-06
+
+Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.
+
+## [How to Take Transit to Any Sports Event in L.A.](https://transitinglosangeles.com/2026/12/05/sports/)
+
+via Transiting Los Angeles · 2026-12-06
+
+L.A. has a lot of sports teams, and transit can be a good way to beat the traffic and expensive parking. Learn how to get to your favorite sports game in our guide!
+
+## [Roscoe's Chicken and Waffles abruptly shuts down all its locations](https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations)
+
+via The LAist · 2026-12-06
+
+The chicken and waffles joint was founded in Long Beach in 1975.
+
+## [UCLA, Cal State LA under federal investigation for alleged housing discrimination](https://laist.com/news/education/ucla-cal-state-la-under-federal-investigation-for-alleged-housing-discrimination)
+
+via The LAist · 2026-12-05
+
+In letters to UCLA and Cal State LA, HUD flagged the university’s “living learning communities” as allegedly violating the Fair Housing Act.
 
 ## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
 
@@ -16,17 +40,17 @@ via The LAist · 2026-12-05
 
 Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
 
-## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
-
-via The LAist · 2026-12-05
-
-Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.
-
 ## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
 
 via The LAist · 2026-12-05
 
 The statue has been months in the making and is being covered in bronze to complete the piece.
+
+## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
+
+via The LAist · 2026-12-05
+
+Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.
 
 ## [Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary](https://laist.com/news/politics/trump-picks-mike-waltz-who-added-journalist-signal-chat-as-press-secretary)
 
@@ -36,7 +60,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05
+via Vandenberg Base News · 2026-12-05, updated 2026-12-06
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -156,7 +180,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-05
+via Vandenberg Base News · 2026-12-03, updated 2026-12-06
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -376,7 +400,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-05
+via Vandenberg Base News · 2026-12-02, updated 2026-12-06
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -384,7 +408,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-05
+via Vandenberg Base News · 2026-12-02, updated 2026-12-06
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -687,7 +711,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-05
+via Vandenberg Base News · 2026-11-28, updated 2026-12-06
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -727,7 +751,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-05
+via Vandenberg Base News · 2026-11-27, updated 2026-12-06
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1085,7 +1109,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-05
+via Vandenberg Base News · 2026-11-24, updated 2026-12-06
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1801,7 +1825,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-05
+via Vandenberg Base News · 2026-11-17, updated 2026-12-06
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1867,7 +1891,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-12-05
+via Vandenberg Base News · 2026-11-16, updated 2026-12-06
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1968,62 +1992,4 @@ via San Fernando Sun · 2026-11-15, updated 2026-11-18
 LAKE BALBOA – One of the most underrated elements of football is the energy a team brings to pre-game warmups. The King-Drew Magnet High School Eagles (from the Willowbrook section \[…\]
 
 The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/)
-
-via Vandenberg Base News · 2026-11-14, updated 2026-12-05
-
-An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.
-
-## [FAA blames Friday's ground stop on 'equipment issue' during telecoms network upgrade](https://laist.com/news/faa-blames-fridays-ground-stop-on-equipment-issue-during-telecoms-network-upgrade)
-
-via The LAist · 2026-11-14
-
-Transportation Secretary Sean Duffy said initial investigations pointed to an issue with contractor L3Harris updating old tech at a remote location.
-
-## [We’ve got baby turtles! First sea turtle eggs laid on SoCal beaches have hatched](https://laist.com/news/climate-environment/weve-got-baby-turtles-rare-sea-turtle-eggs-laid-on-socal-beaches-have-hatched)
-
-via The LAist · 2026-11-14, updated 2026-11-15
-
-Some 200 Olive Ridley Sea Turtle eggs were laid on Seal Beach and Huntington Beach in September.
-
-## [Muscoy’s Stacked Street Food Scene Is Proof that the Inland Empire Deserves More Love](https://lataco.com/muscoy-ie-food-guide)
-
-via L. A. Taco · 2026-11-14, updated 2026-11-20
-
-Nestled between the 210 and 215 freeways, one of the I.E.’s smallest unincorporated towns serves up big taste and big portions in equal measure.
-
-The post [Muscoy’s Stacked Street Food Scene Is Proof that the Inland Empire Deserves More Love](https://lataco.com/muscoy-ie-food-guide) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Community Meeting on Proposed Courthouse](https://santaclarita.gov/blog/2026/11/14/community-meeting-on-proposed-courthouse/)
-
-via City of Santa Clarita · 2026-11-14, updated 2026-11-25
-
-By City Manager Ken Striplin For 40 years, the City of Santa Clarita has worked diligently to uphold and maintain the exceptional quality of life that residents, businesses and our entire community have come to appreciate. Every decision made by the City Council is approached with careful consideration, transparency and a commitment to listening to \[…\]
-
-The post [Community Meeting on Proposed Courthouse](https://santaclarita.gov/blog/2026/11/14/community-meeting-on-proposed-courthouse/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [600 strangers, 16 miles, just because — LA’s mellowest walking party hits Route 66 on Saturday](https://laist.com/news/los-angeles-activities/great-los-angeles-walk-2026-route-66)
-
-via The LAist · 2026-11-14, updated 2026-11-16
-
-The Great Los Angeles Walk has covered Wilshire, Pico and Sunset on foot since 2006. It’s free and you can just show up.
-
-## [How I tamed my demons and got on stage at The Moth](https://laist.com/news/los-angeles-activities/how-i-tamed-my-demons-and-got-on-stage-at-the-moth)
-
-via The LAist · 2026-11-14
-
-It had been a dream deferred for decades. And then there I was.
-
-## [Old tech blamed for the ground stop that caused flight chaos: 'It got overloaded'](https://laist.com/news/old-tech-blamed-for-the-ground-stop-that-caused-flight-chaos-it-got-overloaded)
-
-via The LAist · 2026-11-14
-
-The nationwide ground stop that paralyzed the U.S. aviation system on Friday has ended, according to Federal Aviation Administration.
-
-## [Control of LA’s federal homeless money is about to change. Here’s what happens next](https://laist.com/news/housing-homelessness/federal-homeless-money-lahsa-hud-carter)
-
-via The LAist · 2026-11-14
-
-A federal judge says he plans to approve a settlement that lays out a timeline. It would mark the biggest change in control of federal homeless dollars in L.A. in decades.
 

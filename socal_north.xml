@@ -5,10 +5,54 @@
     <title><![CDATA[SoCal North]]></title>
     <description><![CDATA[News and posts related to the greater North Los Angeles and adjacent counties.]]></description>
     <link>https://rsdoiel.github.io/antenna/socal_north.xml</link>
-    <lastBuildDate>05 Dec 26 08:14 -0800</lastBuildDate>
+    <lastBuildDate>06 Dec 26 06:30 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb</title>
+      <link>https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall</link>
+      <description>
+        <![CDATA[Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.]]>
+      </description>
+      <source:markdown>Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.</source:markdown>
+      <guid isPermaLink="false">cid://urn:uuid:000001a2-3976-d146-a7a6-fff736c80001</guid>
+      <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>How to Take Transit to Any Sports Event in L.A.</title>
+      <link>https://transitinglosangeles.com/2026/12/05/sports/</link>
+      <description>
+        <![CDATA[L.A. has a lot of sports teams, and transit can be a good way to beat the traffic and expensive parking. Learn how to get to your favorite sports game in our guide!]]>
+      </description>
+      <source:markdown>L.A. has a lot of sports teams, and transit can be a good way to beat the traffic and expensive parking. Learn how to get to your favorite sports game in our guide!</source:markdown>
+      <dc:creator>John Perry</dc:creator>
+      <guid isPermaLink="false">cid://http://transitinglosangeles.com/?p=10770</guid>
+      <category>Transit Tips</category>
+      <category>la metro</category>
+      <category>la transit</category>
+      <category>los angeles</category>
+      <category>transit</category>
+      <category>travel</category>
+      <category>travel guide</category>
+      <pubDate>Sun, 06 Dec 2026 06:54:13 +0000</pubDate>
+    </item>    <item>
+      <title>Roscoe&#39;s Chicken and Waffles abruptly shuts down all its locations</title>
+      <link>https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations</link>
+      <description>
+        <![CDATA[The chicken and waffles joint was founded in Long Beach in 1975.]]>
+      </description>
+      <source:markdown>The chicken and waffles joint was founded in Long Beach in 1975.</source:markdown>
+      <guid isPermaLink="false">cid://urn:uuid:000001a2-489a-deda-affe-7cfaaac50001</guid>
+      <pubDate>Sun, 06 Dec 2026 00:07:29 +0000</pubDate>
+    </item>    <item>
+      <title>UCLA, Cal State LA under federal investigation for alleged housing discrimination</title>
+      <link>https://laist.com/news/education/ucla-cal-state-la-under-federal-investigation-for-alleged-housing-discrimination</link>
+      <description>
+        <![CDATA[In letters to UCLA and Cal State LA, HUD flagged the university’s “living learning communities” as allegedly violating the Fair Housing Act.]]>
+      </description>
+      <source:markdown>In letters to UCLA and Cal State LA, HUD flagged the university’s “living learning communities” as allegedly violating the Fair Housing Act.</source:markdown>
+      <guid isPermaLink="false">cid://urn:uuid:000001a2-43cf-d705-afbb-fbcfe72d0001</guid>
+      <pubDate>Sat, 05 Dec 2026 16:23:42 +0000</pubDate>
+    </item>    <item>
       <title>Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday</title>
       <link>https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday</link>
       <description>
@@ -18,15 +62,6 @@
       <guid isPermaLink="false">cid://urn:uuid:000001a2-424e-d9a5-a1e2-c26fce3d0002</guid>
       <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
     </item>    <item>
-      <title>For refugees, a blanket with a message: You are welcome here</title>
-      <link>https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket</link>
-      <description>
-        <![CDATA[Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.]]>
-      </description>
-      <source:markdown>Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a2-39b1-d146-a7a6-fff32eb30001</guid>
-      <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
-    </item>    <item>
       <title>A P-22 statue is coming to Griffith Park. We take you inside the artist&#39;s studio</title>
       <link>https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio</link>
       <description>
@@ -34,6 +69,15 @@
       </description>
       <source:markdown>The statue has been months in the making and is being covered in bronze to complete the piece.</source:markdown>
       <guid isPermaLink="false">cid://urn:uuid:000001a1-f0f7-d29b-a3bd-ffffc6600001</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>For refugees, a blanket with a message: You are welcome here</title>
+      <link>https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket</link>
+      <description>
+        <![CDATA[Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.]]>
+      </description>
+      <source:markdown>Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.</source:markdown>
+      <guid isPermaLink="false">cid://urn:uuid:000001a2-39b1-d146-a7a6-fff32eb30001</guid>
       <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
     </item>    <item>
       <title>Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary</title>
@@ -3401,105 +3445,6 @@ The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-
       <category>news/local</category>
       <category>b stories</category>
       <pubDate>Sun, 15 Nov 2026 04:50:05 +0000</pubDate>
-    </item>    <item>
-      <title>UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE</title>
-      <link>https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/</link>
-      <description>
-        <![CDATA[An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.<br/>]]>
-      </description>
-      <source:markdown>An operational test launch of an Air Force Global Strike Command unarmed Minuteman III intercontinental ballistic missile is scheduled between 11:01 p.m. Pacific Time, Nov. 17, and 5:01 a.m. Pacific Time, Nov.18, from the northern portion of the installation.</source:markdown>
-      <dc:creator>Space Launch Delta 30 Public Affairs</dc:creator>
-      <guid isPermaLink="false">cid://https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4648574/unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenberg-space-force-base/</guid>
-      <category>News</category>
-      <pubDate>Sat, 14 Nov 2026 22:25:00 +0000</pubDate>
-    </item>    <item>
-      <title>FAA blames Friday&#39;s ground stop on &#39;equipment issue&#39; during telecoms network upgrade</title>
-      <link>https://laist.com/news/faa-blames-fridays-ground-stop-on-equipment-issue-during-telecoms-network-upgrade</link>
-      <description>
-        <![CDATA[Transportation Secretary Sean Duffy said initial investigations pointed to an issue with contractor L3Harris updating old tech at a remote location.]]>
-      </description>
-      <source:markdown>Transportation Secretary Sean Duffy said initial investigations pointed to an issue with contractor L3Harris updating old tech at a remote location.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-db95-d113-a9b7-dbfdd7a10000</guid>
-      <pubDate>Sat, 14 Nov 2026 19:49:11 +0000</pubDate>
-    </item>    <item>
-      <title>We’ve got baby turtles! First sea turtle eggs laid on SoCal beaches have hatched</title>
-      <link>https://laist.com/news/climate-environment/weve-got-baby-turtles-rare-sea-turtle-eggs-laid-on-socal-beaches-have-hatched</link>
-      <description>
-        <![CDATA[Some 200 Olive Ridley Sea Turtle eggs were laid on Seal Beach and Huntington Beach in September.]]>
-      </description>
-      <source:markdown>Some 200 Olive Ridley Sea Turtle eggs were laid on Seal Beach and Huntington Beach in September.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-daf3-dc92-a5b1-daf7feba0001</guid>
-      <pubDate>Sat, 14 Nov 2026 17:24:00 +0000</pubDate>
-    </item>    <item>
-      <title>Muscoy’s Stacked Street Food Scene Is Proof that the Inland Empire Deserves More Love</title>
-      <link>https://lataco.com/muscoy-ie-food-guide</link>
-      <description>
-        <![CDATA[<p>Nestled between the 210 and 215 freeways, one of the I.E.’s smallest unincorporated towns serves up big taste and big portions in equal measure. </p>
-        <p>The post <a href="https://lataco.com/muscoy-ie-food-guide">Muscoy&#8217;s Stacked Street Food Scene Is Proof that the Inland Empire Deserves More Love</a> appeared first on <a href="https://lataco.com">L.A. TACO</a>.</p>]]>
-      </description>
-      <source:markdown>Nestled between the 210 and 215 freeways, one of the I.E.’s smallest unincorporated towns serves up big taste and big portions in equal measure.
-
-The post [Muscoy’s Stacked Street Food Scene Is Proof that the Inland Empire Deserves More Love](https://lataco.com/muscoy-ie-food-guide) appeared first on [L.A. TACO](https://lataco.com).</source:markdown>
-      <dc:creator>Ivan Fernandez</dc:creator>
-      <guid isPermaLink="false">cid://https://lataco.com/?p=184942</guid>
-      <category>Food</category>
-      <category>Inland Empire</category>
-      <category>L.A. Taco Guides</category>
-      <category>Taco Members Only</category>
-      <category>Tacos</category>
-      <category>Guides</category>
-      <category>i.e. taco</category>
-      <pubDate>Sat, 14 Nov 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Community Meeting on Proposed Courthouse</title>
-      <link>https://santaclarita.gov/blog/2026/11/14/community-meeting-on-proposed-courthouse/</link>
-      <description>
-        <![CDATA[<p>By City Manager Ken Striplin For 40 years, the City of Santa Clarita has worked diligently to uphold and maintain the exceptional quality of life that residents, businesses and our entire community have come to appreciate. Every decision made by the City Council is approached with careful consideration, transparency and a commitment to listening to [&#8230;]</p>
-        <p>The post <a href="https://santaclarita.gov/blog/2026/11/14/community-meeting-on-proposed-courthouse/">Community Meeting on Proposed Courthouse</a> appeared first on <a href="https://santaclarita.gov">City of Santa Clarita</a>.</p>]]>
-      </description>
-      <source:markdown>By City Manager Ken Striplin For 40 years, the City of Santa Clarita has worked diligently to uphold and maintain the exceptional quality of life that residents, businesses and our entire community have come to appreciate. Every decision made by the City Council is approached with careful consideration, transparency and a commitment to listening to \[…\]
-
-The post [Community Meeting on Proposed Courthouse](https://santaclarita.gov/blog/2026/11/14/community-meeting-on-proposed-courthouse/) appeared first on [City of Santa Clarita](https://santaclarita.gov).</source:markdown>
-      <dc:creator>drodriguez2</dc:creator>
-      <guid isPermaLink="false">cid://https://santaclarita.gov/?p=9062</guid>
-      <category>From the City Manager</category>
-      <pubDate>Sat, 14 Nov 2026 15:47:07 +0000</pubDate>
-    </item>    <item>
-      <title>600 strangers, 16 miles, just because — LA’s mellowest walking party hits Route 66 on Saturday</title>
-      <link>https://laist.com/news/los-angeles-activities/great-los-angeles-walk-2026-route-66</link>
-      <description>
-        <![CDATA[The Great Los Angeles Walk has covered Wilshire, Pico and Sunset on foot since 2006. It’s free and you can just show up.]]>
-      </description>
-      <source:markdown>The Great Los Angeles Walk has covered Wilshire, Pico and Sunset on foot since 2006. It’s free and you can just show up.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-d137-dc49-a5bd-dbbfbf9c0000</guid>
-      <pubDate>Sat, 14 Nov 2026 13:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>How I tamed my demons and got on stage at The Moth</title>
-      <link>https://laist.com/news/los-angeles-activities/how-i-tamed-my-demons-and-got-on-stage-at-the-moth</link>
-      <description>
-        <![CDATA[It had been a dream deferred for decades. And then there I was.]]>
-      </description>
-      <source:markdown>It had been a dream deferred for decades. And then there I was.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-c25b-d471-a7f9-c7db06a90000</guid>
-      <pubDate>Sat, 14 Nov 2026 13:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Old tech blamed for the ground stop that caused flight chaos: &#39;It got overloaded&#39;</title>
-      <link>https://laist.com/news/old-tech-blamed-for-the-ground-stop-that-caused-flight-chaos-it-got-overloaded</link>
-      <description>
-        <![CDATA[The nationwide ground stop that paralyzed the U.S. aviation system on Friday has ended, according to Federal Aviation Administration.]]>
-      </description>
-      <source:markdown>The nationwide ground stop that paralyzed the U.S. aviation system on Friday has ended, according to Federal Aviation Administration.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-d83a-d471-a7f9-dfba10f50004</guid>
-      <pubDate>Sat, 14 Nov 2026 04:05:34 +0000</pubDate>
-    </item>    <item>
-      <title>Control of LA’s federal homeless money is about to change. Here’s what happens next</title>
-      <link>https://laist.com/news/housing-homelessness/federal-homeless-money-lahsa-hud-carter</link>
-      <description>
-        <![CDATA[A federal judge says he plans to approve a settlement that lays out a timeline. It would mark the biggest change in control of federal homeless dollars in L.A. in decades.]]>
-      </description>
-      <source:markdown>A federal judge says he plans to approve a settlement that lays out a timeline. It would mark the biggest change in control of federal homeless dollars in L.A. in decades.</source:markdown>
-      <guid isPermaLink="false">cid://urn:uuid:000001a1-d74b-d471-a7f9-d7db63d70001</guid>
-      <pubDate>Sat, 14 Nov 2026 01:19:49 +0000</pubDate>
     </item>
   </channel>
 </rss>

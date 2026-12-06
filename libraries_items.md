@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Fri, 04 Dec 2026 17:42:50 GMT
 aggregateOf: "libraries.md"
-dateModified: Sat, 05 Dec 2026 14:48:28 GMT
-itemCount: 68
+dateModified: Sun, 06 Dec 2026 14:48:59 GMT
+itemCount: 67
 generator: antenna/0.2.1
 ---
 
@@ -762,7 +762,7 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-12-05
+via The Meta Archivist blog · 2026-11-19, updated 2026-12-06
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
@@ -862,7 +862,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-05
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-06
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -896,7 +896,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-12-05
+via The Meta Archivist blog · 2026-11-17, updated 2026-12-06
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
@@ -958,7 +958,7 @@ Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sy
 
 ## [Appraising Permanence, Sustaining the Promise](https://metaarchivist.substack.com/p/appraising-permanence-sustaining)
 
-via The Meta Archivist blog · 2026-11-15, updated 2026-12-05
+via The Meta Archivist blog · 2026-11-15, updated 2026-12-06
 
 What NARA’s appraisal process reveals about the distance between deciding that federal records should survive and ensuring that they can.
 
@@ -969,12 +969,4 @@ via Library Jounral · 2026-11-15, updated 2026-12-01
 From The Salt Lake Tribune: The Republican representative behind Utah’s statewide school book ban law was ousted last week. Rep. Ken Ivory, R-West Jordan, lost his race against Democrat Drew Howells, who secured 58.11% of the vote as of Friday morning. Ivory received about 41.89%. He acknowledged the defeat in a recent Facebook post. Two \[…\]
 
 The post [Report From Utah: Voters Just Ousted The Republican Representative Behind The State’s Sweeping School Book Ban Law](https://www.infodocket.com/2026/11/15/report-from-utah-voters-just-ousted-the-republican-representative-behind-the-states-sweeping-school-book-ban-law/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Johns Hopkins University: Sheridan Libraries Launches New Digital Collections Site](https://www.infodocket.com/2026/11/14/johns-hopkins-university-sheridan-libraries-launches-new-digital-collections-site/)
-
-via Library Jounral · 2026-11-14, updated 2026-12-01
-
-From JHSL: Now available at the click of a mouse: rare maps of Maryland dating as far back as the sixteenth century, the oral history of the Hopkins surgeon who implanted the first automatic defibrillator, records associated with Chinese indentured laborers in Cuba from 1855 to 1895, and much more. Johns Hopkins Sheridan Libraries is \[…\]
-
-The post [Johns Hopkins University: Sheridan Libraries Launches New Digital Collections Site](https://www.infodocket.com/2026/11/14/johns-hopkins-university-sheridan-libraries-launches-new-digital-collections-site/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
