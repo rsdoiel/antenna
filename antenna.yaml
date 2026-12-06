@@ -1,6 +1,8 @@
 port: 8010
 htdocs: .
 base_url: https://rsdoiel.github.io/antenna
+userAgent: "antenna/0.2.3 (+https://rsdoiel.github.io/antenna)"
+author: R. S. Doiel
 generator: home_page.yaml
 max_items_per_feed: 5000
 feed_limits:
@@ -163,3 +165,5 @@ defaultfreq: ""
 defaultpri: ""
 freqrules: {}
 prirules: {}
+sequences:
+    - path: index.md

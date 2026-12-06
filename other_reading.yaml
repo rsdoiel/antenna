@@ -24,14 +24,14 @@ header: |
 
 nav: |
   <ul>
-    <li><a href="./" "A personal news aggregation, finding signal in the noise">The Antenna</a></li>
-    <li><a href="README.html" "How to implement your own Antennna">Implementation</a></li>
-    <li><a href="about.html" "About the Antenna Project">About</a></li>
+    <li><a href="./" title="A personal news aggregation, finding signal in the noise">The Antenna</a></li>
+    <li><a href="README.html" title="How to implement your own Antenna">Implementation</a></li>
+    <li><a href="about.html" title="About the Antenna Project">About</a></li>
   </ul>
   <hr>
   <ul>
     <li><a href="ebooks_items.html">eBooks</a></li>
-    <li><a href="science_and_technology_items.html" "Science and Technology News">STEM</a></li>
+    <li><a href="science_and_technology_items.html" title="Science and Technology News">STEM</a></li>
     <li><a href="retro_computing_items.html">Retro</a></li>
     <li><a href="home_items.html">Urban Farm</a></li>
     <li><a href="food_items.html">Healthy Eats</a></li>
