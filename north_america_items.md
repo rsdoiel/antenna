@@ -1,14 +1,44 @@
 ---
 title: "North America"
 description: "News from across North America."
-pubDate: Sun, 06 Dec 2026 11:15:29 GMT
+pubDate: Sun, 06 Dec 2026 19:20:05 GMT
 aggregateOf: "north_america.md"
-dateModified: Sun, 06 Dec 2026 14:31:18 GMT
-itemCount: 733
+dateModified: Sun, 06 Dec 2026 19:48:03 GMT
+itemCount: 736
 generator: antenna/0.2.1
 ---
 
 # North America
+
+## [Schumer Says ‘I’m Not Going to Be a Lifer’ in Emotional Retirement Speech](https://www.washingtonsun.com/congress/schumer-senate-retirement-2028-majority-leader-new-york-trump)
+
+via Washington Sun · 2026-12-06
+
+The New Yorker said he didn’t want speculation about his future distracting from Democrats’ agenda and “pushing MAGA out for good.”
+
+## [Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal](https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/)
+
+via Electrek Feed · 2026-12-06
+
+![](https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-starlink-mini-model-y.jpg?quality=82&strip=all&w=1200)
+
+Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31.
+
+The timing is awkward. Tesla’s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say.
+
+ [more…](https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/#more-499031)
+
+## [Why I’d rather have a 45 lb e-bike than a 100-mile e-bike](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/)
+
+via Electrek Feed · 2026-12-06
+
+![](https://electrek.co/wp-content/uploads/sites/3/2024/10/ride1up-roadster-V3-header-e-bike.jpg?quality=82&strip=all&w=1600)
+
+If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything.
+
+And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by [enormous batteries](https://electrek.co/2026/11/05/aniioki-a9-pro-max-review-basically-an-electric-motorcycle-that-you-can-pedal/) capable of taking riders farther than most will ever need to go.
+
+ [more…](https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/#more-499016)
 
 ## [Chuck Schumer Won’t Seek Reelection in 2028](https://www.washingtonsun.com/congress/chuck-schumer-retirement-announcement-2028)
 
@@ -40,7 +70,7 @@ Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan a
 
 via Electrek Feed · 2026-12-05, updated 2026-12-06
 
-![](https://electrek.co/wp-content/uploads/sites/3/2025/07/NYC-bike-street-header.jpg?quality=82&strip=all&w=1600)
+![](https://electrek.co/wp-content/uploads/sites/3/2026/12/nyc-new-york-delivery-e-bike-header-1.jpg?quality=82&strip=all&w=1600)
 
 New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal.
 
@@ -370,7 +400,7 @@ Read the stories from this podcast:
 
 ## [The Meaning of Mexican Politeness](https://www.latinousa.org/2026/12/04/the-meaning-of-mexican-politeness/)
 
-via Latino USA · 2026-12-04
+via Latino USA · 2026-12-04, updated 2026-12-06
 
 There’s one thing Mexicans are famous for: their politeness. Many love it, some  think it may be too much, and...
 
@@ -378,7 +408,7 @@ The post [The Meaning of Mexican Politeness](https://www.latinousa.org/2026/12/0
 
 ## [The Star of “La Bola Negra” Talks Queer Love, Fascism and Oscar Buzz](https://www.latinousa.org/2026/12/04/the-star-of-la-bola-negra-talks-queer-love-fascism-and-oscar-buzz/)
 
-via Latino USA · 2026-12-04
+via Latino USA · 2026-12-04, updated 2026-12-06
 
 After a village in Spain is bombed during the Spanish Civil War, a young queer man is forced to join...
 
@@ -1772,7 +1802,7 @@ via Electrek Feed · 2026-11-29, updated 2026-12-06
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/trieye-glasses-header.jpg?quality=82&strip=all&w=1600)
 
-I’ve tested a lot of [weird and wonderful cycling accessories over the years](https://electrek.co/2026/11/21/i-ride-e-bikes-for-a-living-this-is-the-real-gear-i-actually-use/). Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about TriEye sunglasses, which feature tiny integrated rearview mirrors that let cyclists see what’s happening behind them, I figured they were probably going to fall into that second category.
+I’ve tested a lot of [weird and wonderful cycling accessories over the years](https://electrek.co/2026/11/21/i-ride-e-bikes-for-a-living-this-is-the-real-gear-i-actually-use/). Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about [TriEye sunglasses](https://trieye.com/toll12570801), which feature tiny integrated rearview mirrors that let cyclists see what’s happening behind them, I figured they were probably going to fall into that second category.
 
 I mean, come on. Rearview mirrors built into sunglasses? That sounds like something you’d find in the back pages of a 1990s cycling magazine, right next to the X-ray glasses and the mail-order hovercraft. It just seemed like a gimmick.
 
@@ -2064,7 +2094,7 @@ _Marketplace Morning Report is more than a radio show. Check out our original re
 
 ## [Listen Again: Frank’s “Revolutionary” Queer Quince at 30](https://www.latinousa.org/2026/11/27/listen-again-franks-revolutionary-queer-quince-at-30/)
 
-via Latino USA · 2026-11-27, updated 2026-12-04
+via Latino USA · 2026-11-27, updated 2026-12-06
 
 As a young boy, Frank Rojas watched his older sister shine at her quinceañera party when she turned 15. He...
 
@@ -2082,7 +2112,7 @@ via Electrek Feed · 2026-11-27, updated 2026-12-06
 
 ## [Listen Again. Girlhood and Grit: A Stockton Teen Fights In and Out of the Ring](https://www.latinousa.org/2026/11/27/listen-again-girlhood-and-grit-a-stockton-teen-fights-in-and-out-of-the-ring/)
 
-via Latino USA · 2026-11-27, updated 2026-12-04
+via Latino USA · 2026-11-27, updated 2026-12-06
 
 A collage of girlhood and grit. Born and raised in Stockton, California, 15-year-old Faith Gomez is starting to make a...
 
@@ -4014,7 +4044,7 @@ A number of California counties have homes for sale for under $400,000.
 
 ## [Reaching Out: Connor Wants to Meet Your Father, You’re Not Sure What You Want](https://www.latinousa.org/2026/11/20/reaching-out-connor-wants-to-meet-your-father-youre-not-sure-what-you-want/)
 
-via Latino USA · 2026-11-20, updated 2026-12-04
+via Latino USA · 2026-11-20, updated 2026-12-06
 
 After discovering their biological father’s whereabouts, the Quevedo twins set out to get in contact with him. In the process...
 
@@ -4037,7 +4067,7 @@ Read the stories from this episode:
 
 ## [Reaching Out: Sayre Quevedo and his Twin Brother Search for their Biological Father](https://www.latinousa.org/2026/11/20/reaching-out-sayre-quevedo-and-his-twin-brother-search-for-their-biological-father/)
 
-via Latino USA · 2026-11-20, updated 2026-12-04
+via Latino USA · 2026-11-20, updated 2026-12-06
 
 Sayre Quevedo’s twin brother, Connor, asks if he wants to look for their birth father who they’ve never met –...
 
@@ -6585,7 +6615,7 @@ Weekend storms dumped more than 2 inches of rain in parts of the capital region.
 
 ## [The Stories That Shaped Us in 2026](https://www.latinousa.org/2026/11/16/stories-shaped-us/)
 
-via Latino USA · 2026-11-16, updated 2026-12-04
+via Latino USA · 2026-11-16, updated 2026-12-06
 
 2026 was quite a year for Futuro’s breaking news reporting, investigative journalism, and storytelling. Communities coming together. Music and dance....
 

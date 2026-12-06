@@ -1,14 +1,20 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Fri, 04 Dec 2026 18:58:02 GMT
+pubDate: Sun, 06 Dec 2026 16:04:13 GMT
 aggregateOf: "craft.md"
-dateModified: Sat, 05 Dec 2026 14:49:09 GMT
-itemCount: 32
+dateModified: Sun, 06 Dec 2026 20:05:19 GMT
+itemCount: 33
 generator: antenna/0.2.1
 ---
 
 # Craft
+
+## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
+
+via Lost Arg Press blog · 2026-12-06
+
+This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 
 ## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 
@@ -110,13 +116,13 @@ via Popular Woodworking · 2026-11-27, updated 2026-12-03
 
 ## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
 
-via Lost Arg Press blog · 2026-11-27, updated 2026-11-24
+via Lost Arg Press blog · 2026-11-27, updated 2026-12-06
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
 ## [‘Thanksgiving Day and a Day to Celebrate’](https://blog.lostartpress.com/2026/11/26/thanksgiving-day-and-a-day-to-celebrate/)
 
-via Lost Arg Press blog · 2026-11-26, updated 2026-11-24
+via Lost Arg Press blog · 2026-11-26, updated 2026-12-06
 
 The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
 
@@ -138,7 +144,7 @@ via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ## [Mind Upon Mind: Wedge Setter](https://blog.lostartpress.com/2026/11/25/mind-upon-mind-wedge-setter/)
 
-via Lost Arg Press blog · 2026-11-25, updated 2026-11-24
+via Lost Arg Press blog · 2026-11-25, updated 2026-12-06
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
@@ -176,7 +182,7 @@ via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ## [Holiday Shipping Deadlines](https://blog.lostartpress.com/2026/11/20/holiday-shipping-deadlines/)
 
-via Lost Arg Press blog · 2026-11-20, updated 2026-11-24
+via Lost Arg Press blog · 2026-11-20, updated 2026-12-06
 
 We have plenty to choose from when it comes to picking out a woodworking tool or book for your loved ones this holiday season. To get it in time for Christmas, the last day to order online is December 15th.  We’re a small business with only two employees working full time in the fulfillment center...
 
@@ -222,7 +228,7 @@ via Popular Woodworking · 2026-11-18, updated 2026-11-25
 
 ## [The Wild Origin Story of ‘The Joiner & Cabinet Maker’](https://blog.lostartpress.com/2026/11/18/the-wild-origin-story-of-the-joiner-cabinet-maker/)
 
-via Lost Arg Press blog · 2026-11-18, updated 2026-11-24
+via Lost Arg Press blog · 2026-11-18, updated 2026-12-06
 
 The story behind “The Joiner & Cabinet Maker” is what keeps me digging through archives, bookstores and libraries for old books and manuscripts about woodworking. Despite all of our technology and vast resources, there are still important books out there that have been completely forgotten. And “The Joiner & Cabinet Maker” was one of them....
 

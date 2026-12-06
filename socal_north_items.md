@@ -1,14 +1,20 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sun, 06 Dec 2026 13:00:00 GMT
+pubDate: Sun, 06 Dec 2026 16:25:30 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sun, 06 Dec 2026 14:30:26 GMT
-itemCount: 283
+dateModified: Sun, 06 Dec 2026 19:47:23 GMT
+itemCount: 284
 generator: antenna/0.2.1
 ---
 
 # SoCal North
+
+## [African American Firefighter Museum is still a target by vandals since its closing, officials say](https://laist.com/news/african-american-firefighter-museum-is-still-a-target-by-vandals-since-its-closing-officials-say)
+
+via The LAist · 2026-12-06
+
+There have been multiple break-ins and a hate symbol was carved into the front of the South L.A. building, said one of the museum’s co-founders.
 
 ## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall)
 

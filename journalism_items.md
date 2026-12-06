@@ -1,14 +1,21 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Sun, 06 Dec 2026 08:24:37 GMT
+pubDate: Sun, 06 Dec 2026 15:10:50 GMT
 aggregateOf: "journalism.md"
-dateModified: Sun, 06 Dec 2026 14:49:28 GMT
-itemCount: 449
+dateModified: Sun, 06 Dec 2026 20:05:08 GMT
+itemCount: 450
 generator: antenna/0.2.1
 ---
 
 # Student Paper
+
+## [‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message](https://dailybruin.com/2026/12/06/ray-gunn-skillfully-combines-futurism-and-retro-noir-but-mixes-up-its-message/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+
+While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
+Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.
 
 ## [UCLA men’s basketball bests Gonzaga in 89-81 nail-biter](https://dailybruin.com/2026/12/06/ucla-mens-basketball-bests-gonzaga-in-89-81-nail-biter/)
 

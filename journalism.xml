@@ -5,10 +5,26 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>06 Dec 26 06:49 -0800</lastBuildDate>
+    <lastBuildDate>06 Dec 26 12:05 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message</title>
+      <link>https://dailybruin.com/2026/12/06/ray-gunn-skillfully-combines-futurism-and-retro-noir-but-mixes-up-its-message/</link>
+      <description>
+        <![CDATA[While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
+        Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.]]>
+      </description>
+      <source:markdown>While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
+Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.</source:markdown>
+      <dc:creator>Helen Juwon Park</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521738</guid>
+      <category>Arts</category>
+      <category>Arts Columns</category>
+      <category>Film &#38; TV</category>
+      <category>db-story-h</category>
+      <pubDate>Sun, 06 Dec 2026 15:10:50 +0000</pubDate>
+    </item>    <item>
       <title>UCLA men’s basketball bests Gonzaga in 89-81 nail-biter</title>
       <link>https://dailybruin.com/2026/12/06/ucla-mens-basketball-bests-gonzaga-in-89-81-nail-biter/</link>
       <description>
@@ -23,7 +39,7 @@ Up one with less than 10 seconds in regulation, junior guard Trent Perry pulled 
       <category>Sports</category>
       <category>Uncategorized</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-a</category>
       <pubDate>Sun, 06 Dec 2026 08:24:37 +0000</pubDate>
     </item>    <item>
       <title>Take your pick between thrilling, sporty and fantastical this winter film season</title>
@@ -41,6 +57,7 @@ This winter will deliver everything from the revival of beloved canine franchise
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Film &#38; TV</category>
+      <category>db-story-d2</category>
       <pubDate>Sun, 06 Dec 2026 06:27:19 +0000</pubDate>
     </item>    <item>
       <title>UCLA football overcome by Indiana, loses out on College Football Playoff auto bid</title>
@@ -72,7 +89,7 @@ No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.</source:markd
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-g</category>
       <pubDate>Sun, 06 Dec 2026 04:50:07 +0000</pubDate>
     </item>    <item>
       <title>President Trump greeted by supporters and protesters in Simi Valley</title>
@@ -133,6 +150,7 @@ Students looking to spend a night out are confronted with the same decision agai
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=521678</guid>
       <category>Opinion</category>
       <category>Opinion Columns</category>
+      <category>db-story-d1</category>
       <category>db-story-op</category>
       <pubDate>Sun, 06 Dec 2026 02:22:53 +0000</pubDate>
     </item>    <item>
@@ -241,7 +259,7 @@ But over the course of history, those who are most remembered in a gold rush are
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Music</category>
-      <category>db-story-d1</category>
+      <category>db-story-j</category>
       <pubDate>Sat, 05 Dec 2026 05:10:19 +0000</pubDate>
     </item>    <item>
       <title>UCLA School of Medicine faculty government condemns Darnell Hunt over handling of childcare center closures</title>
@@ -255,7 +273,7 @@ But over the course of history, those who are most remembered in a gold rush are
       <category>Campus</category>
       <category>News</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-f2</category>
       <pubDate>Sat, 05 Dec 2026 04:18:20 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s soccer looks to clinch College Cup appearance against Cornell</title>
@@ -292,7 +310,7 @@ No.</source:markdown>
       <category>Sports</category>
       <category>Women&#39;s Volleyball</category>
       <category>breaking</category>
-      <category>db-story-c2</category>
+      <category>db-story-f1</category>
       <pubDate>Sat, 05 Dec 2026 03:12:42 +0000</pubDate>
     </item>    <item>
       <title>Westwood organizations urge Raman to improve public safety, assistance programs</title>
@@ -306,7 +324,7 @@ No.</source:markdown>
       <category>Los Angeles</category>
       <category>News</category>
       <category>Westwood</category>
-      <category>db-story-f1</category>
+      <category>db-story-g</category>
       <pubDate>Sat, 05 Dec 2026 01:10:04 +0000</pubDate>
     </item>    <item>
       <title>Trump administration calls 3 UCLA Living Learning Communities potentially unlawful</title>
@@ -322,7 +340,7 @@ No.</source:markdown>
       <category>National</category>
       <category>News</category>
       <category>breaking</category>
-      <category>db-story-b</category>
+      <category>db-story-i</category>
       <pubDate>Fri, 04 Dec 2026 23:56:10 +0000</pubDate>
     </item>    <item>
       <title>Slayyyter turns her darkest days into pop perfection on ‘wor$t man in america’</title>

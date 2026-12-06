@@ -1,18 +1,24 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sat, 05 Dec 2026 19:45:08 GMT
+pubDate: Sun, 06 Dec 2026 15:30:15 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sun, 06 Dec 2026 14:47:09 GMT
-itemCount: 50
+dateModified: Sun, 06 Dec 2026 20:02:56 GMT
+itemCount: 51
 generator: antenna/0.2.1
 ---
 
 # Retro
 
+## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
+
+via Richard Murray's blog · 2026-12-06
+
+TeaBASIC v0.10, Winter cold.
+
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05
+via Richard Murray's blog · 2026-12-05, updated 2026-12-06
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -96,7 +102,7 @@ If you are a WROCC subscriber, you should have received the December edition of 
 
 ## [b.log 2026/12/01 - Another bug splattered on the wall.](https://heyrick.eu/blog/entry/20261201)
 
-via Richard Murray's blog · 2026-12-01, updated 2026-12-05
+via Richard Murray's blog · 2026-12-01, updated 2026-12-06
 
 Another bug splattered on the wall.
 
@@ -1139,7 +1145,7 @@ McKenna's singular brief was to restore positive cashflow at any cost. The compa
 
 ## [b.log 2026/11/29 - Fixing and extending TeaBASIC (v0.07), Other stuff.](https://heyrick.eu/blog/entry/20261129)
 
-via Richard Murray's blog · 2026-11-29, updated 2026-12-05
+via Richard Murray's blog · 2026-11-29, updated 2026-12-06
 
 Fixing and extending TeaBASIC (v0.07), Other stuff.
 
@@ -1157,7 +1163,7 @@ It’s the final weekend of November, which means it’s time to take a quick lo
 
 ## [b.log 2026/11/28 - Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.](https://heyrick.eu/blog/entry/20261128)
 
-via Richard Murray's blog · 2026-11-28, updated 2026-12-05
+via Richard Murray's blog · 2026-11-28, updated 2026-12-06
 
 Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
@@ -1181,7 +1187,7 @@ Some things we noticed this month. What did you see?
 
 ## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
 
-via Richard Murray's blog · 2026-11-27, updated 2026-12-05
+via Richard Murray's blog · 2026-11-27, updated 2026-12-06
 
 Expression evaluation, Cheeseburger, Mars madness.
 
@@ -1199,7 +1205,7 @@ RISC OS developers who use Desk for their projects can now update their bookmark
 
 ## [b.log 2026/11/26 - Dear oh dear...](https://heyrick.eu/blog/entry/20261126)
 
-via Richard Murray's blog · 2026-11-26, updated 2026-12-05
+via Richard Murray's blog · 2026-11-26, updated 2026-12-06
 
 Dear oh dear...
 
@@ -1219,7 +1225,7 @@ via C64 OS Blog · 2026-11-24
 
 ## [b.log 2026/11/22 - Windy and rainy, Tea v0.04.](https://heyrick.eu/blog/entry/20261122)
 
-via Richard Murray's blog · 2026-11-22, updated 2026-12-05
+via Richard Murray's blog · 2026-11-22, updated 2026-12-06
 
 Windy and rainy, Tea v0.04.
 
@@ -1237,7 +1243,7 @@ NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it
 
 ## [b.log 2026/11/21 - Not working, TeaBASIC v0.03, A Time War doesn't make sense.](https://heyrick.eu/blog/entry/20261121)
 
-via Richard Murray's blog · 2026-11-21, updated 2026-12-05
+via Richard Murray's blog · 2026-11-21, updated 2026-12-06
 
 Not working, TeaBASIC v0.03, A Time War doesn't make sense.
 
@@ -1249,7 +1255,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [b.log 2026/11/20 - A bigger better Arduino.](https://heyrick.eu/blog/entry/20261120)
 
-via Richard Murray's blog · 2026-11-20, updated 2026-12-05
+via Richard Murray's blog · 2026-11-20, updated 2026-12-06
 
 A bigger better Arduino.
 
@@ -1267,7 +1273,7 @@ I have been using TASM32 for a very long time. A simple DOS based assembler, cal
 
 ## [b.log 2026/11/19 - I am SO done with this shit. \[NSFW\]](https://heyrick.eu/blog/entry/20261119)
 
-via Richard Murray's blog · 2026-11-19, updated 2026-12-05
+via Richard Murray's blog · 2026-11-19, updated 2026-12-06
 
 I am SO done with this shit. \[NSFW\]
 
@@ -1303,7 +1309,7 @@ Rougols's November talk (appropriately enough for 42 people) was a double bill f
 
 ## [b.log 2026/11/16 - TeaBASIC v0.02](https://heyrick.eu/blog/entry/20261116)
 
-via Richard Murray's blog · 2026-11-16, updated 2026-12-05
+via Richard Murray's blog · 2026-11-16, updated 2026-12-06
 
 TeaBASIC v0.02
 
@@ -1315,7 +1321,7 @@ I acquired a VIDEO PLUS card. A video card for AIM 65 KIM or SYM-1. This is one 
 
 ## [b.log 2026/11/15 - TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!](https://heyrick.eu/blog/entry/20261115)
 
-via Richard Murray's blog · 2026-11-15, updated 2026-12-05
+via Richard Murray's blog · 2026-11-15, updated 2026-12-06
 
 TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!
 

@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Columns</title>
-        <dateCreated>06 Dec 26 06:45 -0800</dateCreated>
+        <dateCreated>06 Dec 26 12:01 -0800</dateCreated>
     </head>
     <body>
         <outline text="404 Media Group" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/,https://www.404media.co/rss/" description="404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox." url="https://www.404media.co/rss/"></outline>
@@ -380,7 +380,7 @@
         <outline text="Tamás K. Papp blog" type="atom" xmlUrl="https://www.tamaspapp.eu/post/index.xml" htmlUrl="https://tamaspapp.eu/index.xml,https://tamaspapp.eu/post/" url="https://tamaspapp.eu/index.xml"></outline>
         <outline text="Tangled Blog" type="atom" xmlUrl="https://blog.tangled.org/blog/feed.xml" htmlUrl="https://blog.tangled.org/"></outline>
         <outline text="Tantek Çelik&#39;s blog" type="atom" xmlUrl="https://tantek.com/updates.atom" htmlUrl="https://tantek.com/,https://tantek.com/updates.atom" url="https://tantek.com/updates.atom"></outline>
-        <outline text="Tedium site" type="atom" xmlUrl="https://feed.tedium.co/" htmlUrl="https://tedium.co,https://feed.tedium.co/,https://tedium.co/" description="A twice-weekly newsletter that takes a deep-dive into the depths of the long tail. Our goal with Tedium? We&#39;re trying to reach the bottom." url="https://feed.tedium.co/"></outline>
+        <outline text="Tedium site" type="rss" xmlUrl="https://feed.tedium.co/" htmlUrl="https://tedium.co,https://tedium.co,https://feed.tedium.co/" description="A twice-weekly newsletter that takes a deep-dive into the depths of the long tail. Our goal with Tedium? We&#39;re trying to reach the bottom." url="https://feed.tedium.co/"></outline>
         <outline text="Telos News" type="rss" xmlUrl="https://www.telos.news/feed" htmlUrl="https://www.telos.news,https://www.telos.news/feed" description="Telos is a new publication by veteran journalist Ryan Lizza about the crisis in Washington." url="https://www.telos.news/feed"></outline>
         <outline text="Tess R blog" type="rss" xmlUrl="https://medium.com/feed/@tessr" htmlUrl="https://medium.com/@tessr?source=rss-c16152863954------2,https://medium.com/@tessr/feed" description="Stories by Tess Rinearson on Medium" url="https://medium.com/@tessr/feed"></outline>
         <outline text="The Art of PostgreSQL blog" type="rss" xmlUrl="https://tapoueh.org/index.xml" htmlUrl="https://tapoueh.org/,https://tapoueh.org/index.xml" description="Recent content on Dimitri Fontaine" url="https://tapoueh.org/index.xml"></outline>

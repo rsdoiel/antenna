@@ -1,14 +1,86 @@
 ---
 title: "Pacific"
 description: "News from Hawaiʻi, Micronesia, Oceania and the Pacific Rim."
-pubDate: Sun, 06 Dec 2026 13:35:10 GMT
+pubDate: Sun, 06 Dec 2026 18:59:45 GMT
 aggregateOf: "pacific.md"
-dateModified: Sun, 06 Dec 2026 14:32:28 GMT
-itemCount: 2728
+dateModified: Sun, 06 Dec 2026 19:49:08 GMT
+itemCount: 2739
 generator: antenna/0.2.1
 ---
 
 # Pacific
+
+## [‘Vaping crisis 2.0’ fears as nicotine pouches appear to be sold illegally](https://www.rnz.co.nz/news/health/3055874/vaping-crisis-2-point-0-fears-as-nicotine-pouches-appear-to-be-sold-illegally)
+
+via RNZ National News · 2026-12-06
+
+An RNZ investigation finds controversial pouches appear to be distributed from an Auckland office, which authorities suggest is "not lawful".
+
+## ['A dream come true': Fully automated homes a 'game changer' in accessible living](https://www.rnz.co.nz/news/community/3058283/a-dream-come-true-fully-automated-homes-a-game-changer-in-accessible-living)
+
+via RNZ National News · 2026-12-06
+
+One of the homes is on display in Auckland for disabled people to visit and give feedback on, as a charity creates a new blueprint for accessible community housing.
+
+## [Weather: Gales and heavy rain to lash South Island as front sweeps in](https://www.rnz.co.nz/news/weather/3057061/weather-gales-and-heavy-rain-to-lash-south-island-as-front-sweeps-in)
+
+via RNZ National News · 2026-12-06
+
+MetService has issued orange wind and rain warnings, with damaging gusts expected in Canterbury.
+
+## [Arrest ends four-day coal rail blockade on West Coast](https://www.rnz.co.nz/news/environment/3058171/arrest-ends-four-day-coal-rail-blockade-on-west-coast)
+
+via RNZ National News · 2026-12-06
+
+Climate Liberation said it would continue to disrupt Bathurst's plans, after one of its members was arrested at Stockton mine.
+
+## [Woman’s Auckland ex-lover sentenced for online death threats, impersonating police officer](https://www.rnz.co.nz/news/crime-and-justice/3056847/woman-s-auckland-ex-lover-sentenced-for-online-death-threats-impersonating-police-officer)
+
+via RNZ National News · 2026-12-06
+
+He created 45 "burner phone" numbers and used them to call her and her new partner around 1700 times.
+
+## [WHO warns against mandatory HIV testing for Pacific travellers](https://www.rnz.co.nz/news/pacific/3057993/who-warns-against-mandatory-hiv-testing-for-pacific-travellers)
+
+via RNZ National News · 2026-12-06
+
+The UN agency's warning comes after Naoero, formerly Nauru, introduced a public health order requiring mandatory HIV testing for anyone arriving from Fiji, which took effect on 1 December.
+
+## [Death toll from Papua unrest reaches 62, amid 'pattern of suppression'](https://www.rnz.co.nz/news/pacific/3025466/death-toll-from-papua-unrest-reaches-62-amid-pattern-of-suppression)
+
+via RNZ National News · 2026-12-06
+
+The death toll from unrest that broke out in Indonesia's Papua region last week has reached 62.
+
+## [Former CNMI governor returns to office after runoff victory](https://www.rnz.co.nz/news/pacific/3057994/former-cnmi-governor-returns-to-office-after-runoff-victory)
+
+via RNZ National News · 2026-12-06
+
+Ralph Torres is returning to office after winning the gubernatorial race at a time when the United States territory is struggling to revive its economy following several typhoons this year.
+
+## [Her boyfriend is addicted to AI, and it’s ruining their relationship](https://www.rnz.co.nz/life/relationships/love-and-sex/her-boyfriend-is-addicted-to-ai-and-it-s-ruining-their-relationship)
+
+via RNZ National News · 2026-12-06
+
+What happens when romantic "emotional labour" is outsourced to AI?
+
+## ['Profoundly isolating': Why are young New Zealanders lonely?](https://www.rnz.co.nz/life/wellbeing/profoundly-isolating-why-are-young-new-zealanders-lonely)
+
+via RNZ National News · 2026-12-06
+
+A new report shows young New Zealanders are feeling lonely - especially queer and disabled youth.
+
+## [How to stop your dream home becoming your worst nightmare](https://www.rnz.co.nz/news/environment_climate/3055884/how-to-stop-your-dream-home-becoming-your-worst-nightmare)
+
+via RNZ National News · 2026-12-06
+
+Climate change is fast changing the property landscape, so Kiwis need to know how to best protect their homes.
+
+## [How much does it cost to put your rubbish out?](https://www.rnz.co.nz/news/personal-finance/3055873/how-much-does-it-cost-to-put-your-rubbish-out)
+
+via RNZ National News · 2026-12-06
+
+Some households in the Far North are paying almost $800 a year for a wheelie bin collection carried out by private operators.
 
 ## [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/)
 
@@ -24,13 +96,13 @@ Schumer has faced questions about whether he could win another term in New York,
 
 ## [Prosecutors seek detention of suspect in fatal Taoyuan temple shooting](https://focustaiwan.tw/society/202612060013)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taoyuan, Dec. 6 (CNA) Prosecutors on Sunday sought the detention of a 69-year-old man accused of shooting a temple chief to death in Taoyuan the previous day, citing suspected murder and firearms offenses.
 
 ## [U.S. extended stock trading: What it means for Taiwan](https://focustaiwan.tw/business/202612060012)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) Nasdaq and NYSE Arca, the New York Stock Exchange's all-electronic exchange, will begin offering overnight stock trading Monday morning (Taipei time), giving investors in Taiwan more access to U.S. equities during local daytime hours.
 
@@ -54,13 +126,13 @@ For Jobert Gray Landeza, the playwright of Bicol musical ‘Inang Mapag-ampon,�
 
 ## [Yushan visitors warned about aggressive Formosan macaques](https://focustaiwan.tw/society/202612060010)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) Authorities in Yushan National Park warned visitors Sunday to beware of Formosan macaques that inhabit the mountainous area, saying small groups of the primates had been stealing food and bags of trash from visitors.
 
 ## [Taipei mayor welcomes mountain bongo, vows closer U.S. city ties](https://focustaiwan.tw/society/202612060009)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) A male mountain bongo from the Houston Zoo made his public debut at Taipei Zoo on Sunday as Taipei marked the 65th anniversary of its sister-city relationship with Houston, Texas.
 
@@ -190,7 +262,7 @@ The post [Volcano Watch: What does volcano awareness mean? Find out in January 2
 
 ## [TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar](https://focustaiwan.tw/politics/202612060008)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Washington/Taipei, Dec. 5 (CNA) Taiwan Semiconductor Manufacturing Co.'s (TSMC) expansion in Arizona will not reduce U.S. reliance on Taiwan chips before President Donald Trump leaves office, a U.S. scholar said Saturday.
 
@@ -232,13 +304,13 @@ The project at a Nippon Steel plant faces questions over cost, environmental imp
 
 ## [MND to train more reservists in 2027, keep 14-day program](https://focustaiwan.tw/politics/202612060007)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) Taiwan's Ministry of National Defense (MND) said Saturday it plans to train more reservists in 2027 and has no plans to extend its 14-day intensive training program to 20 days.
 
 ## [Body found in New Taipei mountains may be missing Japanese tourist](https://focustaiwan.tw/society/202612060006)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) A body found on Jilong Mountain in New Taipei's Ruifang District on Sunday morning may be that of a Japanese tourist missing since late October, police said.
 
@@ -262,7 +334,7 @@ The Dec. 14, 2025, attack on Bondi beach was Australia's deadliest mass shooting
 
 ## [TPP still waiting to hear from KMT on 2028 cooperation: Huang Kuo-chang](https://focustaiwan.tw/politics/202612060005)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) The Taiwan People's Party (TPP) has yet to hear from the Kuomintang (KMT) on how it wants to collaborate in the 2028 national elections, and has not had any contact with the KMT about upcoming legislative by-elections, TPP Chairman Huang Kuo-chang (黃國昌) said Sunday.
 
@@ -292,7 +364,7 @@ Diversification, both within AI and beyond it, is the playbook for next year, ac
 
 ## [Taiwan names new representatives to Greece, Turkey](https://focustaiwan.tw/politics/202612060004)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) Taiwan's government has appointed new representatives to Greece and Turkey and a new head of the Ministry of Foreign Affairs' (MOFA) Bureau of Consular Affairs.
 
@@ -328,7 +400,7 @@ Drawing from the experiences of young women from four indigenous communities in 
 
 ## [Cooler, rainy weather forecast for northern Taiwan from Wednesday](https://focustaiwan.tw/society/202612060003)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) Taiwan will see mostly warm and sunny weather through Monday, before a weather front and strengthening northeasterly winds bring cooler temperatures and scattered showers to northern and eastern Taiwan from Wednesday, the Central Weather Administration (CWA) said Sunday.
 
@@ -394,7 +466,7 @@ Two helicopters were sent to the scene to winch the patients out from the heavy 
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612060002)
 
-via CNA · 2026-12-06
+via CNA · 2026-12-06, updated 2026-12-07
 
 Taipei, Dec. 6 (CNA) The lead stories in major Taiwan dailies on Sunday are as follows:
 
@@ -574,7 +646,7 @@ PALIKIR, Pohnpei — December 5, 2026 — Families and community members gathere
 
 ## [Taipei could hit record December high of 32°C Sunday](https://focustaiwan.tw/society/202612050015)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) Taipei could reach 32 degrees Celsius on Sunday, potentially setting a December temperature record as warm southeasterly to southerly winds persist, the Central Weather Administration (CWA) said Saturday.
 
@@ -586,25 +658,25 @@ Pacific island countries already grappling with drought and water shortages coul
 
 ## [Expo organizers highlight Taiwan's strengths in global toy gun industry](https://focustaiwan.tw/politics/202612050014)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) Organizers of an international outdoor and toy gun exhibition in Taipei highlighted Taiwan's competitive edge in the global toy gun industry, citing its well-developed engineering, machining and mold-making capabilities, as well as relatively low labor costs.
 
 ## [Taiwan to send 24 deity statues to Japan for cultural exchange](https://focustaiwan.tw/culture/202612050013)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taoyuan, Dec. 5 (CNA) Twenty-four statues of deities from 23 temples across Taiwan will travel to Japan next week for a five-day religious and cultural exchange aimed at promoting Taiwan's temple traditions and strengthening ties with Japan.
 
 ## [Taiwan plans autonomous bus trial between Taoyuan airport, Tamsui](https://focustaiwan.tw/society/202612050012)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) Taiwan's Ministry of Transportation and Communications (MOTC) is planning a 32-kilometer autonomous bus trial between Taoyuan International Airport and New Taipei's Tamsui District, with a detailed construction proposal expected in 2027.
 
 ## [Hon Hai posts record November sales on strong cloud demand](https://focustaiwan.tw/business/202612050011)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) Taiwan-based manufacturing giant Hon Hai Precision Industry Co. reported record sales for November Saturday, citing strong demand for cloud-related products and smart consumer electronics.
 
@@ -736,7 +808,7 @@ Sa pagbabalik-tanaw sa kanyang musika, balikan ang 20 awiting nagsisilbing salam
 
 ## [Man turns himself in after fatal shooting of temple chairman](https://focustaiwan.tw/society/202612050010)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) A 69-year-old man turned himself into police after allegedly shooting the chairman of Fuhai Temple in Taoyuan to death following a meeting at the temple Saturday, a source familiar with the case told CNA.
 
@@ -754,19 +826,19 @@ Ternary Energy says its ethanol-based system can deliver power without combustio
 
 ## [Boosting defense budget a responsibility, not provocation against China: Lai](https://focustaiwan.tw/politics/202612050009)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 New Taipei, Dec. 5 (CNA) President Lai Ching-te (賴清德) said Saturday that strengthening Taiwan's self-defense capabilities by increasing the defense budget was a responsibility shared by all Taiwanese citizens and should not be seen as a provocation against China.
 
 ## [Taiwan expresses condolences over Fujian tunnel fire that killed 26](https://focustaiwan.tw/politics/202612050008)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) The Mainland Affairs Council (MAC), Taiwan's top China policy agency, on Saturday extended its condolences to China over the deaths of 26 people in a truck fire inside a tunnel in Ningde, Fujian province around midnight on Friday.
 
 ## [Central bank intervention sends Taiwan's forex reserves down for 3rd straight month](https://focustaiwan.tw/business/202612050007)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) A massive fund outflow amid stock market volatility in November prompted the central bank to intervene to support the Taiwan dollar, sending the country's foreign exchange reserves down for a third consecutive month, with the decline totaling nearly US$7 billion, according to the bank.
 
@@ -778,7 +850,7 @@ Following a dog hit-and-run at UP and a disturbing pet crematorium controversy, 
 
 ## [Taiwan has opportunity to lead in physical AI: Researcher](https://focustaiwan.tw/sci-tech/202612050006)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 San Francisco, Dec. 4 (CNA) As countries race to develop robots, U.S.-based Taiwanese entrepreneur Sun Fan-yun (孫凡耘), a longtime researcher in robotics and artificial intelligence (AI), sees an opportunity for Taiwan to help shape the industry's future, saying that Taiwan and the United States could work together more closely as competition between Washington and Beijing intensifies.
 
@@ -790,7 +862,7 @@ Vice President Sara Duterte's long-awaited impeachment testimony reveals a patte
 
 ## [Taiwan ranked 10th safest country to visit in 2027 by international magazine](https://focustaiwan.tw/society/202612050005)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) Taiwan joined Singapore and Japan as the only three Asian countries to make CEOWORLD magazine's top 10 list of safest countries to visit in 2027, according to a report released by the publication last month.
 
@@ -832,7 +904,7 @@ Akira Muto has expressed regret over the lack of progress in peace treaty negoti
 
 ## [Trump says decision will be made on US$14 billion Taiwan arms sale](https://focustaiwan.tw/politics/202612050004)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Washington, Dec. 4 (CNA) U.S. President Donald Trump said Friday that his administration would decide on a pending US$14 billion arms sale to Taiwan, short of specifying when.
 
@@ -880,13 +952,13 @@ The admission could expose Huang to legal jeopardy given the high-level security
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612050003)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Taipei, Dec. 5 (CNA) The lead stories in major Taiwan dailies on Saturday are as follows:
 
 ## [TSMC clarifies U.S. investment remains at US$265 billion](https://focustaiwan.tw/business/202612050002)
 
-via CNA · 2026-12-05, updated 2026-12-06
+via CNA · 2026-12-05, updated 2026-12-07
 
 Phoenix, Arizona, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) clarified Friday that its planned U.S. investment remained at US$265 billion after President Donald Trump put the figure at US$365 billion at an expansion ceremony attended by TSMC's major customers.
 
@@ -1075,12 +1147,6 @@ The first anniversary of the landslide at Mount Maunganui is approaching. Reopen
 via RNZ National News · 2026-12-04
 
 MetService advises that another, more significant, weather event is expected to affect the country on Monday.
-
-## [Death toll from Papua unrest reaches 62, amid 'pattern of suppression'](https://www.rnz.co.nz/news/pacific/3025466/death-toll-from-papua-unrest-reaches-62-amid-pattern-of-suppression)
-
-via RNZ Pacific News · 2026-12-04
-
-The death toll from unrest that broke out in Indonesia's Papua region this week has reached 62.
 
 ## [Country Life: Grounded - from aviation to a Bay of Plenty orchard](https://www.rnz.co.nz/news/country/3023126/country-life-grounded-from-aviation-to-a-bay-of-plenty-orchard)
 

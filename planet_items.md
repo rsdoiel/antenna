@@ -1,14 +1,176 @@
 ---
 title: "Planet"
 description: "News from Europe, the Americas and the rest of the world beyond the Pacific Rim."
-pubDate: Sun, 06 Dec 2026 14:32:03 GMT
+pubDate: Sun, 06 Dec 2026 19:27:16 GMT
 aggregateOf: "planet.md"
-dateModified: Sun, 06 Dec 2026 14:33:13 GMT
-itemCount: 3068
+dateModified: Sun, 06 Dec 2026 19:49:50 GMT
+itemCount: 3096
 generator: antenna/0.2.1
 ---
 
 # Planet
+
+## [Israel opposition leader Eisenkot says he has formed new government for parliamentary approval](https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss)
+
+via CBC, World News · 2026-12-06
+
+![A person is seen walking inside a parliament.](https://i.cbc.ca/ais/ecef7cc3-d316-4e57-9c9f-ba1c944f44e4,1796585320726/full/max/0/default.jpg?im=Crop%2Crect%3D%281343%2C1098%2C7103%2C3995%29%3B)
+
+Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval.
+
+## [Interac says AI-assisted 'data security incident' detected, contained](https://www.cbc.ca/news/canada/interac-data-security-9.7450260?cmp=rss)
+
+via CBC, Top Stories · 2026-12-06
+
+![The logo for a company is seen pictured.](https://i.cbc.ca/ais/d62289bb-bd59-422c-b10e-569399c61d33,1796584344401/full/max/0/default.jpg?im=Crop%2Crect%3D%28380%2C398%2C1978%2C1112%29%3B)
+
+Interac said Saturday it detected an AI-assisted "data security incident," but notes it was contained and customer services like debit, e-transfer and verification were not affected.
+
+## [Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre](https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161?cmp=rss)
+
+via CBC, Top Stories · 2026-12-06
+
+![Three women lay down bouquets of flowers outside a school.](https://i.cbc.ca/ais/a4adacab-7e60-42b9-859b-ad657c436804,1796583036415/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B)
+
+## [Gambian president wins third term in tight election](https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+
+## [Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
+
+## [Body of missing child found in water, say police](https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+The child's death is being treated as unexplained but not suspicious, says Surrey Police.
+
+## [Pope to children: All of us must learn to work for peace](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html)
+
+via Vatican News · 2026-12-06
+
+As part of his Church visits across the Diocese of Rome during Advent, Pope Leo XIV goes to the Parish of Sant’Eligio in the east of the city and meets with the children, the elderly, and more, and celebrates Mass with the community.
+
+[Read all](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html)
+
+## [French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival](https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.
+
+## [Dozens killed in attacks in Nigerian plateau, local group says](https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.
+
+## [Pope Leo at Rome Parish: Walking together to make the deserts of the city bloom](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html)
+
+via Vatican News · 2026-12-06
+
+During his third pastoral visit to a parish in the Diocese of Rome this Advent, Pope Leo XIV meets the community of Sant’Eligio, in the east of the city, and urges the community to care for the most vulnerable and transform places of desolation into places of justice, solidarity, and fraternity.
+
+[Read all](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html)
+
+## [Le Pen in Italy to rebuild ties with Meloni](https://www.rte.ie/news/world/2026/1206/1601883-le-pen-meloni/)
+
+via RTÉ News · 2026-12-06
+
+French far-right leader Marine Le Pen and Italian Prime Minister Giorgia Meloni have ⁠met in Rome after years of strained relations, as both look ahead to elections next year that could reshape Europe's political balance.
+
+## [Iran says women can ride motorcycles - but only if they wear a hijab](https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.
+
+## [New Yorkers march to honour immigrant chef killed in subway attack](https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.
+
+## [Misogynistic views growing amid rise in Quebec femicides, advocates say](https://www.cbc.ca/news/canada/montreal/quebec-femicides-misogyny-9.7450140?cmp=rss)
+
+via CBC, Canada News · 2026-12-06
+
+![People march in unison with signs denouncing violence against women.](https://i.cbc.ca/ais/3f5d13f5-d3fa-4258-a5aa-51c304e71797,1789862371999/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C574%2C4032%2C2268%29%3B)
+
+Many people have grown bolder in expressing misogynistic views in a landscape where Quebec is recording a rise in the number of femicides, say advocates working with women affected by domestic violence.
+
+## [Scientists test response to Atlantic current collapse](https://www.rte.ie/news/ireland/2026/1206/1601879-current-collapse-test/)
+
+via RTÉ News · 2026-12-06
+
+Experts across Europe took part in a "resilience gaming" exercise aimed at challenging them to respond to the collapse of a vital system of currents in the Atlantic Ocean.
+
+## [Heavy rains lead to flooding in Gaza Strip](https://www.vaticannews.va/en/world/news/2026-12/heavy-rains-lead-to-flooding-in-gaza-strip.html)
+
+via Vatican News · 2026-12-06
+
+Over a million displaced Palestinians in Gaza are affected by heavy rains and flooding that have struck the area in recent weeks.
+
+[Read all](https://www.vaticannews.va/en/world/news/2026-12/heavy-rains-lead-to-flooding-in-gaza-strip.html)
+
+## [Canada's Armed Forces heading to Rankin Inlet to help with power issues](https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117?cmp=rss)
+
+via CBC, Top Stories · 2026-12-06
+
+![Inuksuk on rocks over village.](https://i.cbc.ca/ais/c5df1707-f524-4ff0-9258-c2b0710c64db,1761240063240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B)
+
+Power has been restored in Rankin Inlet, but worries remain. Meanwhile, Chesterfield Inlet has been asked to conserve electricity amid rolling brownouts.
+
+## ['No reason' why Govt can't address 180-day redress rule](https://www.rte.ie/news/2026/1206/1601878-180-day-rule-redress-scheme/)
+
+via RTÉ News · 2026-12-06
+
+There is "no compelling reason" why the Government cannot address the controversial 180-day rule in the Mother and Baby Home Redress Scheme, according to the Irish Human Rights and Equality Commission.
+
+## [Russian strikes hit Ukraine as freezing weather deepens hardship](https://www.vaticannews.va/en/world/news/2026-12/ukraine-russia-winter-zaporizhzhia-strikes-war-conflict-peace.html)
+
+via Vatican News · 2026-12-06
+
+Russian air raids wounded many in Zaporizhzhia as Ukraine faces freezing temperatures and rolling power cuts, authorities say. In Russia’s Tver region, a Ukrainian drone attack reportedly sparked a fire at a factory.
+
+[Read all](https://www.vaticannews.va/en/world/news/2026-12/ukraine-russia-winter-zaporizhzhia-strikes-war-conflict-peace.html)
+
+## [Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+
+## [They helped build B.C. over a century ago — but who cared for them when they grew old?](https://www.cbc.ca/news/canada/british-columbia/old-men-home-provincial-british-columbia-9.7447660?cmp=rss)
+
+via CBC, Canada News · 2026-12-06
+
+![A black and white group photo that shows a group of young and old men standing in front of a house.](https://i.cbc.ca/ais/891f936d-787c-448d-bca1-f7c4aaff08d5,1796407944397/full/max/0/default.jpg?im=Crop%2Crect%3D%2816%2C189%2C1221%2C686%29%3B)
+
+More than a century ago, people came to B.C. seeking a better life, and helped build the province through hard work in mines, forests, ranches and on its railways and roads. A new book explores the history of a Kamloops facility that provided shelter for aging pioneers who could no longer support themselves.
+
+## [Zelensky visits UK for talks on Ukraine support](https://www.rte.ie/news/world/2026/1206/1601876-zelensky-uk-support/)
+
+via RTÉ News · 2026-12-06
+
+Ukrainian President Volodymyr Zelensky has arrived in Britain for a visit aimed at "strengthening" cooperation with London that will include a Downing Street meeting with UK Prime Minister Andy Burnham.
+
+## [Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
+
+## [Consultant 'burst into tears' after meeting with Minister](https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/)
+
+via RTÉ News · 2026-12-06
+
+The CEO of the Irish Hospital Consultants Association has described how a colleague "burst into tears" following an "incredibly difficult" meeting with Minister for Health Jennifer Carroll MacNeill.
 
 ## [Escape winter chill in Danyang's caves, where it's spring underground](https://www.koreatimes.co.kr/southkorea/20261206/escape-winter-chill-in-danyangs-caves-where-its-spring-underground?utm_source=rss)
 
@@ -256,17 +418,31 @@ via Korea Times · 2026-12-06
 
 What did Europeans know about Korea in the 16th, 17th and 18th centuries? At first, they thought Korea was an island. Second, most maps show the body of water to the east as the “Korean Sea.” Antiquarian map dealer T. J. Kim, president of Tmecca Korea in western Seoul’s Yeonhui-dong, possesses the proof: several European maps of Asia made before the 19th century that call the body of water the “Sea of Korea” or “Korean Sea.” They sometimes spelled it with a “C” (reflecting the French spelling). Today, Korea calls it the East Sea, while it is usually known in other countries as the Sea of Japan. Kim, who has been in the antiquarian map and book business for almost 30 years, says that in those early centuries, European maps were mainly for seafarers. Voyagers needed to know the bodies of water and coastlines rather than inland geography, which was useful for governance issues like tax collection and the military, so those features were secondary in European mapmaking of the region. One of the oldest European maps showing Korea is a sea chart from 1568. The Portuguese cart
 
+## [Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+The Director-General of the World Health Organization has said armed conflict is "derailing" the Ebola response in the outbreak's epicentre.
+
+## [Man assaulted, six hospitalised after Cork crash](https://www.rte.ie/news/regional/2026/1206/1601872-assault-collision-cork/)
+
+via RTÉ News · 2026-12-06
+
+Gardaí are investigating after a man was assaulted and six people were hospitalised following a two-vehicle collision in Co Cork this morning.
+
 ## [Police probe part of Lucy Letby investigation](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-06
 
 The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
 
-## [Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
+## [Surprise marmot colony discovered on Vancouver Island](https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407?cmp=rss)
 
-via BBC, US & Canada · 2026-12-06
+via CBC, Top Stories · 2026-12-06
 
-Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
+![Two marmots are pictured facing each other on a rock.](https://i.cbc.ca/ais/7b995e70-293f-4be7-b9dc-fa41cc45cb3a,1796430159142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C432%2C4608%2C2592%29%3B)
+
+Researchers were delighted to find an unexpected marmot colony, consisting of nine marmots, in the Strathcona region of Vancouver Island.
 
 ## [Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)
 
@@ -304,19 +480,13 @@ via CBC, World News · 2026-12-06
 
 Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had ‌killed six people in total, including two children.
 
-## [Chuck Schumer will not seek re-election in 2028 after bid to oust him as Senate Democratic leader](https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss)
+## [Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party](https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss)
 
 via CBC, World News · 2026-12-06
 
 ![A man wearing a suit speaks at a podium.](https://i.cbc.ca/ais/2d15113e-4b54-4253-95c3-fd96dc089dbb,1796555609435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C7114%2C4001%29%3B)
 
-New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek re-election in 2028.
-
-## [Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-12-06
-
-Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party.
 
 ## [One year on from Bondi Beach shooting, Australia remembers](https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss)
 
@@ -330,11 +500,19 @@ via BBC, US & Canada · 2026-12-06
 
 Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.
 
-## [Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)
+## [Eco-Friendly agriculture: How Zambia’s Holy Spirit Sisters are transforming local farmers](https://www.vaticannews.va/en/africa/news/2026-12/eco-friendly-agriculture-how-zambia-s-holy-spirit-sisters-are-t.html)
+
+via Vatican News · 2026-12-06
+
+The Religious Sisters of the Holy Spirit in Zambia’s Monze Diocese are empowering local farmers through Eco-Friendly and Sustainable Agriculture. They work with small-scale farming communities, particularly women, youth who have dropped out of formal education, and school-registered learners.
+
+[Read all](https://www.vaticannews.va/en/africa/news/2026-12/eco-friendly-agriculture-how-zambia-s-holy-spirit-sisters-are-t.html)
+
+## [Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-06
 
-Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.
+The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".
 
 ## [Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)
 
@@ -369,6 +547,14 @@ Pope Leo XIV reflects on new beginnings at the Angelus for the Second Sunday of 
 via BBC, US & Canada · 2026-12-06
 
 Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+
+## [More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites](https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302?cmp=rss)
+
+via CBC, Top Stories · 2026-12-06
+
+![The Alberta government announced it plans to close the supervised consumption site at the Sheldon M. Chumir Health Centre at the end of June, more than five years after it first announced plans to shutter the site.](https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3B)
+
+Researchers from multiple provinces are again raising concerns about the accuracy and integrity of a study published by the Canadian Centre of Recovery Excellence, which was used to justify closing supervised consumption sites in Alberta and Ontario.
 
 ## [The games that made 2026 and the ones you might have missed](https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss)
 
@@ -448,11 +634,17 @@ via RTÉ News · 2026-12-06
 
 Thousands gathered at world-famous Bondi Beach today to pay tribute to those killed almost a year ago when gunmen opened fire at a Hanukkah festival, Australia's worst mass shooting in decades.
 
+## [£70m spend on scrapped rail project should be investigated, says ex-Welsh Secretary](https://www.bbc.co.uk/news/articles/c3y0x9ely540o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-06
+
+It was claimed GCRE would create 1,000 jobs - but the rail project failed to secure required funds.
+
 ## [West Belfast laments lost Casement Park Euros opportunity](https://www.rte.ie/news/2026/1206/1601823-west-belfast-laments-lost-casement-park-euros-opportunity/)
 
 via RTÉ News · 2026-12-06
 
-The eyes of the football world are on Belfast today as the UEFA Euro 2028 qualifying draw takes place.
+The eyes of the football world are on Belfast today as the UEFA Euro 2028 qualifying draw takes place but none of the matches will be played in Northern Ireland due to delays in the planned redevelopment of Casement Park.
 
 ## [Another week of political turmoil awaits health minister](https://www.rte.ie/news/analysis-and-comment/2026/1206/1601836-analysis-caroll-macneill/)
 
@@ -478,11 +670,11 @@ via RTÉ News · 2026-12-06
 
 David Tryhorn is the co-director of Cantona: Flower of Evil, the definitive documentary about Éric Cantona's years at Manchester United and his bond with manager Alex Ferguson.
 
-## [Eisenkot faces deadline in bid to end Netanyahu era](https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/)
+## [Eisenkot says he has votes to form new Israeli government](https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/)
 
 via RTÉ News · 2026-12-06
 
-Gadi Eisenkot faces a deadline tonight to announce he has managed to form a new government and unseat Prime Minister Benjamin Netanyahu or request another two weeks to try to do so.
+Former military chief Gadi Eisenkot has told Israel's president he has enough votes to form a government for approval by parliament and unseat veteran leader Benjamin Netanyahu.
 
 ## [Brazil's Lula has surgery, Bolsonaro back to house arrest](https://www.rte.ie/news/world/2026/1206/1601846-lula-bolsonara/)
 
@@ -570,7 +762,7 @@ One arrest was made and two police officers were injured in "altercations" outsi
 
 ## [Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions](https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648?cmp=rss)
 
-via CBC, Top Stories · 2026-12-05, updated 2026-12-06
+via CBC, Canada News · 2026-12-05, updated 2026-12-06
 
 ![A man with his head bowed at a makeshift memorial with bouquets of flowers on the ground around a tree.](https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B)
 
@@ -1114,14 +1306,6 @@ via CBC, Top Stories · 2026-12-05, updated 2026-12-06
 
 A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.
 
-## [Hallmark holiday movie report card: Rating 2026's festive rom-coms](https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss)
-
-via CBC, Top Stories · 2026-12-05, updated 2026-12-06
-
-![A composite of images showing a quartet of romantic couples in holiday themed indoor and outdoor settings.](https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B)
-
-Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.
-
 ## [Lord's Day Reflection: Prepare a way for the Lord!](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
 
 via Vatican News · 2026-12-05, updated 2026-12-06
@@ -1129,6 +1313,14 @@ via Vatican News · 2026-12-05, updated 2026-12-06
 As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: "Prepare a way for the Lord!”
 
 [Read all](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html)
+
+## [Hallmark holiday movie report card: Rating 2026's festive rom-coms](https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss)
+
+via CBC, Top Stories · 2026-12-05, updated 2026-12-06
+
+![A composite of images showing a quartet of romantic couples in holiday themed indoor and outdoor settings.](https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B)
+
+Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.
 
 ## [Canada's big banks say they're boosting cyber defences as AI hacking risk rises](https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss)
 
@@ -1205,12 +1397,6 @@ An AI chatbot modelled on real a woman has gone viral - with some clips being vi
 via BBC, US & Canada · 2026-12-05
 
 Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.
-
-## [Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026](https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss)
-
-via CBC, Top Stories · 2026-12-05, updated 2026-12-06
-
-![A woman in what appears to be a coffee shop is blowing her nose on a napkin.](https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B)
 
 ## [Meet the new Elizabeth Bennet and Mr Darcy](https://www.rte.ie/entertainment/2026/1205/1601448-meet-the-new-elizabeth-bennet-and-mr-darcy/)
 
@@ -1297,6 +1483,14 @@ Taylor Swift, Wayne Rooney and Count Binface were among the other viral highligh
 via RTÉ News · 2026-12-05, updated 2026-12-06
 
 Viewers in Ireland and around the world have donated €4,859,892 so far to this year's Toy Show Appeal, following a night of festive entertainment, emotional moments and special surprises on The Late Late Toy Show.
+
+## [Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026](https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss)
+
+via CBC, Top Stories · 2026-12-05, updated 2026-12-06
+
+![A woman in what appears to be a coffee shop is blowing her nose on a napkin.](https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B)
+
+Accounts have been cropping up on social media of a "mystery illness" with flu-like symptoms that isn't the flu or COVID-19. But experts say the culprit isn't a new virus, but probably just existing viruses circulating right now.
 
 ## [Hack of Immigration Department's access card system compromises data of 18,000 workers](https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183?cmp=rss)
 
@@ -6935,6 +7129,12 @@ via RTÉ News · 2026-12-01, updated 2026-12-02
 
 Young Dublin actor Flynn Gray makes his Star Wars debut opposite Ryan Gosling in the just-released trailer for next year's Star Wars: Starfighter.
 
+## [World’s deepest lake sends telltale climate signals as UN Water Conference nears](https://news.un.org/feed/view/en/story/2026/12/1168913)
+
+via United Nations, Culture and Education · 2026-12-01, updated 2026-12-06
+
+Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.
+
 ## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
 
 via United Nations, Economic Development · 2026-12-01, updated 2026-12-06
@@ -6964,12 +7164,6 @@ Roughly 1.5 million people are internally displaced across Haiti, the highest nu
 via United Nations, Top Stories · 2026-12-01, updated 2026-12-06
 
 UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.
-
-## [World’s deepest lake sends telltale climate signals as UN Water Conference nears](https://news.un.org/feed/view/en/story/2026/12/1168913)
-
-via United Nations, Culture and Education · 2026-12-01, updated 2026-12-05
-
-Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.
 
 ## [Tired of waiting for a home, this Rankin Inlet man decided to build his own](https://www.cbc.ca/news/canada/north/tired-of-waiting-for-a-home-this-rankin-inlet-man-decided-to-build-his-own-9.7442191?cmp=rss)
 
@@ -20212,13 +20406,13 @@ Brian MacKinnon - who posed as a school boy in his 30s - targeted a former unive
 
 ## [Nadia Murad: ‘Day by day, I took my story back’](https://news.un.org/feed/view/en/story/2026/11/1168801)
 
-via United Nations, Culture and Education · 2026-11-15, updated 2026-12-05
+via United Nations, Culture and Education · 2026-11-15, updated 2026-12-06
 
 Nobel Peace Prize laureate Nadia Murad has spent years telling the world about the atrocities committed against her and the Yazidi community by militants from the terrorist group, ISIL.
 
 ## [Empowering faith and Indigenous leaders to combat hate](https://news.un.org/feed/view/en/story/2026/11/1168808)
 
-via United Nations, Culture and Education · 2026-11-15, updated 2026-12-05
+via United Nations, Culture and Education · 2026-11-15, updated 2026-12-06
 
 Religious, traditional and Indigenous leaders need to be empowered to act as full partners in preventing conflict, not just praised for their role, speakers said Sunday at the opening of the Muscat Plan of Action Forum in Oman.
 

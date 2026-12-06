@@ -5,7 +5,7 @@
     <title><![CDATA[Columns]]></title>
     <description><![CDATA[Blogs, columns and snapshots from around the web.]]></description>
     <link>https://rsdoiel.github.io/antenna/columns.xml</link>
-    <lastBuildDate>06 Dec 26 06:45 -0800</lastBuildDate>
+    <lastBuildDate>06 Dec 26 12:01 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -57,6 +57,171 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <category>General</category>
       <pubDate>Wed, 09 Dec 2026 10:30:00 +0000</pubDate>
     </item>    <item>
+      <link>https://mastodon.social/@Migueldeicaza/117741093591976960</link>
+      <description>
+        <![CDATA[<p>Tuning the numeric input for Xogot on Vision and just fixed foviation so we no longer render everything at high resolution when it is not needed.</p>]]>
+      </description>
+      <source:markdown>Tuning the numeric input for Xogot on Vision and just fixed foviation so we no longer render everything at high resolution when it is not needed.</source:markdown>
+      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117741093591976960</guid>
+      <pubDate>Sun, 06 Dec 2026 19:48:31 +0000</pubDate>
+    </item>    <item>
+      <title>&#34;THAT&#39;S NOT A CRIME&#34;: Blanche Goes Full Mob Lawyer for Lutnick And Trump as the NVIDIA Spy Scandal Swallows the White House</title>
+      <link>https://deanblundell.substack.com/p/thats-not-a-crime-blanche-goes-full</link>
+      <description>
+        <![CDATA[Trump says DOJ exonerated Huang. Blanche says DOJ never investigated him. One of them is lying to you. Todd Blanche&#8217;s Sunday news parade was a f****** DISASTER.]]>
+      </description>
+      <source:markdown>Trump says DOJ exonerated Huang. Blanche says DOJ never investigated him. One of them is lying to you. Todd Blanche’s Sunday news parade was a f\*\*\*\*\*\* DISASTER.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/50bb50da-0f41-4dbd-860a-f10685deb114_778x480.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/thats-not-a-crime-blanche-goes-full</guid>
+      <pubDate>Sun, 06 Dec 2026 19:12:40 +0000</pubDate>
+    </item>    <item>
+      <title>NetNewsWire Beta with Mark-Read-When-Scrolled-Past</title>
+      <link>https://netnewswire.blog/2026/12/06/netnewswire-beta-with-markreadwhenscrolledpast.html</link>
+      <description>
+        <![CDATA[<p>Thumbnails were the most common feature request for NetNewsWire, followed closely by a mark-read-when-scrolled-past setting. We did thumbnails in 7.3 (<a href="https://netnewswire.blog/2026/11/18/netnewswire-for-mac.html">last month</a>), and now we have mark-read-when-scrolled-past in the latest betas for NetNewsWire 7.4, both Mac and iOS.</p>
+        <p>Here’s <a href="https://netnewswire.com/help/beta-testing.html">how to get started beta testing</a> (if you’re not already running beta versions).</p>
+        <p>Here’s a new <a href="https://discourse.netnewswire.com/t/new-beta-new-feature-mark-read-when-scrolled-past/554">topic on the forum</a> for feedback on this new feature. You can also report bugs and make feature requests on the <a href="https://github.com/Ranchero-Software/NetNewsWire/issues">bug tracker</a> too.</p>]]>
+      </description>
+      <source:markdown>Thumbnails were the most common feature request for NetNewsWire, followed closely by a mark-read-when-scrolled-past setting. We did thumbnails in 7.3 ([last month](https://netnewswire.blog/2026/11/18/netnewswire-for-mac.html)), and now we have mark-read-when-scrolled-past in the latest betas for NetNewsWire 7.4, both Mac and iOS.
+
+Here’s [how to get started beta testing](https://netnewswire.com/help/beta-testing.html) (if you’re not already running beta versions).
+
+Here’s a new [topic on the forum](https://discourse.netnewswire.com/t/new-beta-new-feature-mark-read-when-scrolled-past/554) for feedback on this new feature. You can also report bugs and make feature requests on the [bug tracker](https://github.com/Ranchero-Software/NetNewsWire/issues) too.</source:markdown>
+      <guid isPermaLink="false">cid://http://NetNewsWire.micro.blog/2026/12/06/netnewswire-beta-with-markreadwhenscrolledpast.html</guid>
+      <pubDate>Sun, 06 Dec 2026 18:38:08 +0000</pubDate>
+    </item>    <item>
+      <title>Sunday session</title>
+      <link>https://adactio.com/notes/22869</link>
+      <description>
+        <![CDATA[<img src="https://adactio.com/images/uploaded/22869/small.jpg" srcset="https://adactio.com/images/uploaded/22869/medium.jpg 1.5x, https://adactio.com/images/uploaded/22869/large.jpg 2.5x" alt="Sunday session" />
+        <p>Sunday session</p>]]>
+      </description>
+      <source:markdown>![Sunday session](https://adactio.com/images/uploaded/22869/small.jpg)
+
+Sunday session</source:markdown>
+      <guid isPermaLink="false">cid://https://adactio.com/notes/22869</guid>
+      <pubDate>Sun, 06 Dec 2026 18:32:52 +0000</pubDate>
+    </item>    <item>
+      <title>Our Wins Of The Week</title>
+      <link>https://thinkbigpicture.substack.com/p/week-progressive-wins-december-6</link>
+      <description>
+        <![CDATA[It&#8217;s been over a month since the November 3rd midterm elections, and the Democratic wins just keep on coming.]]>
+      </description>
+      <source:markdown>It’s been over a month since the November 3rd midterm elections, and the Democratic wins just keep on coming.</source:markdown>
+      <dc:creator>The Big Picture</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/81704c8f-b6e3-41e3-88ea-014bcfa9d4a6_1086x610.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://thinkbigpicture.substack.com/p/week-progressive-wins-december-6</guid>
+      <pubDate>Sun, 06 Dec 2026 18:30:44 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/06.html#a175509</link>
+      <description>
+        <![CDATA[<a href="https://shownotes.scripting.com/scripting/2026/12/06/schumerStepDownNowAndTakeJeffriesWithYou.html">Podcast</a>. The Dems are self-destructing, again, taking us with. Schumer must go. First political podcast in a while.]]>
+      </description>
+      <source:markdown>[Podcast](https://shownotes.scripting.com/scripting/2026/12/06/schumerStepDownNowAndTakeJeffriesWithYou.html). The Dems are self-destructing, again, taking us with. Schumer must go. First political podcast in a while.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/06.html#a175509</guid>
+      <pubDate>Sun, 06 Dec 2026 17:55:09 +0000</pubDate>
+    </item>    <item>
+      <title>“Who Is the Boss, Trump or Putin?” Zelensky Torches the G20, Mocks Trump And Putin While His Army Guts Russia.</title>
+      <link>https://deanblundell.substack.com/p/who-is-the-boss-trump-or-putin-zelensky</link>
+      <description>
+        <![CDATA[68,104 Russian casualties in November, 37 villages liberated, and a president who no longer fears Mar-a-Lago. Trump has no cards.]]>
+      </description>
+      <source:markdown>68,104 Russian casualties in November, 37 villages liberated, and a president who no longer fears Mar-a-Lago. Trump has no cards.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/c500d32d-29f2-426a-af4e-49cc430cd459_902x550.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/who-is-the-boss-trump-or-putin-zelensky</guid>
+      <pubDate>Sun, 06 Dec 2026 17:49:59 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/06.html#a164338</link>
+      <description>
+        <![CDATA[Update about hosting for BonBon sites. I have got the domain name I'm going to use. I just have to get a session or two invested in BonBon and rss.chat now to get the new service up and running. It actually is up and running but with the wrong name. I'm stretched pretty thin here, but I have a giggling fit a couple of times a day when I see something I imagined a few weeks or even years ago working. That has been the power of Claude. People don't seem to factor this into their thinking. A guy like me, right now in 2026, can do the work of a big company. And it comes out better imho because there are a set of principles about what we do and don't do. Oddly Silicon Valley is giving us the tools to get around the domination of Silicon Valley.]]>
+      </description>
+      <source:markdown>Update about hosting for BonBon sites. I have got the domain name I&#39;m going to use. I just have to get a session or two invested in BonBon and rss.chat now to get the new service up and running. It actually is up and running but with the wrong name. I&#39;m stretched pretty thin here, but I have a giggling fit a couple of times a day when I see something I imagined a few weeks or even years ago working. That has been the power of Claude. People don&#39;t seem to factor this into their thinking. A guy like me, right now in 2026, can do the work of a big company. And it comes out better imho because there are a set of principles about what we do and don&#39;t do. Oddly Silicon Valley is giving us the tools to get around the domination of Silicon Valley.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/06.html#a164338</guid>
+      <pubDate>Sun, 06 Dec 2026 16:43:38 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/06.html#a164141</link>
+      <description>
+        <![CDATA[Another good thing about this release, Claude Code has done a complete review of the database code. Found a few bugs as you might imagine. That may be the biggest new feature in FeedLand, this version is developed with the new way of coding. What a relief for me, btw.]]>
+      </description>
+      <source:markdown>Another good thing about this release, Claude Code has done a complete review of the database code. Found a few bugs as you might imagine. That may be the biggest new feature in FeedLand, this version is developed with the new way of coding. What a relief for me, btw.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/06.html#a164141</guid>
+      <pubDate>Sun, 06 Dec 2026 16:41:41 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/06.html#a163659</link>
+      <description>
+        <![CDATA[<img class="imgRightMargin" src="https://imgs.scripting.com/2026/12/01/bigsanta.png" border="0" style="float: right; padding-left: 25px; padding-bottom: 10px; padding-top: 10px; padding-right: 15px;">We're working on FeedLand now. New version coming. So you might see me writing about it in the next few days. Example -- "Feedland is RSS as a social network. Given the way things are going, we need to get this update out. There's a concept of <a href="https://docs.feedland.com/newsproducts.md">News product</a> that we completely rewrote to simplify, and have SQLite support and there is an Electron version. It's needed to make the <a href="http://scripting.com/2026/12/05.html">writers web</a> churn. " Reading lists are a big feature that few feed-aware products support. So we will compete. The FeedLand user interface is replaceable, so it probably could be used as the back-end for a podcast client as well. I'm tired of the people who run those products ignoring my pleas to let's get a freaking network going here. The fear of innovating is incredible. Why did people get into software at all if they don't want to try out new paradigms? Looking at Google, destroyer of ecosystems, they are.]]>
+      </description>
+      <source:markdown>![](https://imgs.scripting.com/2026/12/01/bigsanta.png)We&#39;re working on FeedLand now. New version coming. So you might see me writing about it in the next few days. Example -- &#34;Feedland is RSS as a social network. Given the way things are going, we need to get this update out. There&#39;s a concept of [News product](https://docs.feedland.com/newsproducts.md) that we completely rewrote to simplify, and have SQLite support and there is an Electron version. It&#39;s needed to make the [writers web](http://scripting.com/2026/12/05.html) churn. &#34; Reading lists are a big feature that few feed-aware products support. So we will compete. The FeedLand user interface is replaceable, so it probably could be used as the back-end for a podcast client as well. I&#39;m tired of the people who run those products ignoring my pleas to let&#39;s get a freaking network going here. The fear of innovating is incredible. Why did people get into software at all if they don&#39;t want to try out new paradigms? Looking at Google, destroyer of ecosystems, they are.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/06.html#a163659</guid>
+      <pubDate>Sun, 06 Dec 2026 16:36:59 +0000</pubDate>
+    </item>    <item>
+      <title>Trump Media’s week-old loans from the president’s crypto allies are already under strain</title>
+      <link>https://www.citationneeded.news/trump-media-bitcoin-loans-margin-calls/</link>
+      <description>
+        <![CDATA[Coinbase and Blockchain.com have given millions to Trump and benefited from his policies. Now his company owes them $450 million, backed by bitcoin that’s been losing value fast.]]>
+      </description>
+      <source:markdown>Coinbase and Blockchain.com have given millions to Trump and benefited from his policies. Now his company owes them $450 million, backed by bitcoin that’s been losing value fast.</source:markdown>
+      <dc:creator>Molly White</dc:creator>
+      <guid isPermaLink="false">cid://6b1473f1bfe0f805d55bca45</guid>
+      <pubDate>Sun, 06 Dec 2026 16:30:53 +0000</pubDate>
+    </item>    <item>
+      <title>INTO EACH LIFE SOME RAIN MUST FALL</title>
+      <link>https://jacobsonh.substack.com/p/into-each-life-some-rain-must-fall</link>
+      <description>
+        <![CDATA[Something mysterious happened to me the other week when I came out of the cinema where I&#8217;d been watching the much-maligned movie &#8216;Digger&#8217;.]]>
+      </description>
+      <source:markdown>Something mysterious happened to me the other week when I came out of the cinema where I’d been watching the much-maligned movie ‘Digger’.</source:markdown>
+      <dc:creator>Howard Jacobson</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!Dvix!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5011028a-86a5-436a-943a-58894f726b90_445x449.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://jacobsonh.substack.com/p/into-each-life-some-rain-must-fall</guid>
+      <pubDate>Sun, 06 Dec 2026 16:19:54 +0000</pubDate>
+    </item>    <item>
+      <title>Guest Newsletter: Five Books - Women&#39;s Prize and Antarctica</title>
+      <link>https://thebrowser.com/free/guest-newsletter-five-books-womens-prize-and-antarctica/</link>
+      <description>
+        <![CDATA[Five Books features in-depth author interviews recommending five books on a theme]]>
+      </description>
+      <source:markdown>Five Books features in-depth author interviews recommending five books on a theme</source:markdown>
+      <dc:creator>Sylvia Bishop</dc:creator>
+      <guid isPermaLink="false">cid://6b12f214128bea00018b2a61</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <link>https://mastodon.social/@Migueldeicaza/117740173784174675</link>
+      <description>
+        <![CDATA[<p class="quote-inline">RE: <a href="https://infosec.exchange/@dma/117739739508158178" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">infosec.exchange/@dma/11773973</span><span class="invisible">9508158178</span></a></p><p>Another exception in the Tecoventory - but it is a request I need to honor.</p><p>Tecolot user T is here!</p>]]>
+      </description>
+      <source:markdown>RE: [https://infosec.exchange/@dma/117739739508158178](https://infosec.exchange/@dma/117739739508158178)
+
+Another exception in the Tecoventory - but it is a request I need to honor.
+
+Tecolot user T is here!</source:markdown>
+      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117740173784174675</guid>
+      <pubDate>Sun, 06 Dec 2026 15:54:35 +0000</pubDate>
+    </item>    <item>
+      <title>Jensen Huang, NVIDIA, Corporate cults, China, Brainwashing Live with Dr. Steven Hassan</title>
+      <link>https://stevenhassan.substack.com/p/jensen-huang-nvidia-corporate-cults</link>
+      <description>
+        <![CDATA[A recording from Dr. Steven Hassan's live video]]>
+      </description>
+      <source:markdown>A recording from Dr. Steven Hassan&#39;s live video</source:markdown>
+      <dc:creator>Dr. Steven Hassan</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/228095065/f12fe6eb0f93097517c65c80b94e7c9c.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://stevenhassan.substack.com/p/jensen-huang-nvidia-corporate-cults</guid>
+      <pubDate>Sun, 06 Dec 2026 15:21:45 +0000</pubDate>
+    </item>    <item>
+      <title>Senate Leader Chuck Schumer Starts Passing The Torch, Dems Get To 260 In The House, Even Russians Are Laughing At Witkoff And Kushner</title>
+      <link>https://www.hopiumchronicles.com/p/senate-leader-chuck-schumer-starts</link>
+      <description>
+        <![CDATA[Our Holiday Sale continues - take 20% off an annual Hopium subscription and help power this wonderful community in 2027!]]>
+      </description>
+      <source:markdown>Our Holiday Sale continues - take 20% off an annual Hopium subscription and help power this wonderful community in 2027!</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!d72R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43f142de-5f05-490e-a17d-3e83a711c2bb_1080x1350.webp" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/senate-leader-chuck-schumer-starts</guid>
+      <pubDate>Sun, 06 Dec 2026 15:10:40 +0000</pubDate>
+    </item>    <item>
       <title>“Someone to Watch Over Me”</title>
       <link>https://steady.substack.com/p/someone-to-watch-over-me</link>
       <description>
@@ -100,6 +265,15 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <enclosure url="https://substackcdn.com/image/fetch/$s_!sBUk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32717757-8b62-4f7e-8eb8-d02759566960_2048x1367.webp" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-thought-trumps-end</guid>
       <pubDate>Sun, 06 Dec 2026 09:01:52 +0000</pubDate>
+    </item>    <item>
+      <title>Apple Intelligence vs. Gemma 4 on the same lab sheet</title>
+      <link>https://memo.mx/posts/apple-intelligence-vs-gemma/</link>
+      <description>
+        <![CDATA[The glucose row below has two legible numbers. The specimen was collected on November 17, when the result was 108 mg/dL. The lab reissued the report on December 4 and printed 89 in a comparison column for December 1. Apple&rsquo;s on-device model read the specimen date as 2026-11-17. Then it pulled all six results on the page from the December 1 column, wrote 89 next to glucose, and turned the 70-109 reference range into 109-109.]]>
+      </description>
+      <source:markdown>The glucose row below has two legible numbers. The specimen was collected on November 17, when the result was 108 mg/dL. The lab reissued the report on December 4 and printed 89 in a comparison column for December 1. Apple’s on-device model read the specimen date as 2026-11-17. Then it pulled all six results on the page from the December 1 column, wrote 89 next to glucose, and turned the 70-109 reference range into 109-109.</source:markdown>
+      <guid isPermaLink="false">cid://https://memo.mx/posts/apple-intelligence-vs-gemma/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:39:00 +0000</pubDate>
     </item>    <item>
       <title>December 5, 2026</title>
       <link>https://heathercoxrichardson.substack.com/p/december-5-2026</link>
@@ -1239,6 +1413,56 @@ We could expand beyond sitemaps, toc.opml and RSS feeds to discovering Markdown 
       <category>writing</category>
       <pubDate>Sun, 06 Dec 2026 00:25:39 +0000</pubDate>
     </item>    <item>
+      <title>Under the hood, simple parts make the Markdown Web</title>
+      <link>https://rsdoiel.github.io/blog/2026/12/06/under_the_hood_markdown_web.html</link>
+      <description>
+        <![CDATA[A short article covering the four types of files that make the
+                Markdown Web work.]]>
+      </description>
+      <source:markdown>---
+author: R. S. Doiel
+dateCreated: 2026-12-06T00:00:00Z
+dateModified: &#34;2026-12-06&#34;
+datePublished: 2026-12-06T00:00:00Z
+description: |
+    A short article covering the four types of files that make the
+    Markdown Web work.
+keywords:
+    - markdown web
+    - file types
+postPath: blog/2026/12/06/under_the_hood_markdown_web.md
+title: Under the hood, simple parts make the Markdown Web
+
+---
+
+
+# Under the hood, simple parts make the Markdown Web
+
+By R. S. Doiel, 2026-12-06
+
+Dave Winer&#39;s [BonBon](https://github.com/scripting/bonBon/) shows us the Markdown Web. But how is it knitting the Markdown together beyond links in a Markdown document? What types of files enable it? Where do those files live? The Markdown Web is incredible simple but it&#39;s slightly more than just a bunch of Markdown files served out over HTTP. It relies on [four types of files](https://raw.githubusercontent.com/scripting/bonBon/refs/heads/main/docs/charter.md) which can be categorized as
+
+- content
+- presentation
+- navigation
+- services
+
+Content of course is the file type, Markdown. It&#39;s in the name, Markdown Web, which is the focal point of Dave&#39;s browser BonBon. You could also call it the BonBon web (which I like because it is shorter and the name of a confection). But BonBon and the Markdown Web are more than Markdown. It includes presentation, navigation and services.
+
+Presentation in BonBon is controlled by CSS, a presentation language. Unlike the HTML Web the CSS is browser side. It&#39;s under the control of the reader. We&#39;ve already seen community contributed CSS added to the Markdown Browser, example Dark Mode. It resides in BonBon&#39;s data folder under style sheets. Any clever reader, who knows CSS or can ask a language model, can change how the Markdown Web looks without asking permission. 
+
+What about navigation? Isn&#39;t that just embedded in the Markdown document? Early in the HTML Web people realized that what distinguishes a site from a page is in large part how you navigate through it. Two big organizations emerged, the Wiki and Blogs. Navigation is accomplished by hypertext links but links can play different roles. As an explain, if I write an information science paper I might link to my foot notes or end notes. I also will likely link out to other resources related to the topic. The relationship of those two types of links remain constant where I view the document locally or on one or more remote sites. There is a third type of link and that links with in a website itself. Think next article or post. A link back to a table of contents or index of terms. These are navigational links and embedding them in your content document makes maintaining your site and it&#39;s organization a nightmare. One of the reason you saw the rise of content managements systems (example WordPress, Drupal) was in large part because you want to automate the maintenance of navigational links.
+
+The Markdown Web provides a simple solution. Dave chose to include a table of contents in a well know location of Markdown websites, `/.well-known/toc.opml`. He realized that navigation is a relationship of links and chose OPML as the way to express that. OPML, like Markdown, has a long history and is an off the shelf technology. It&#39;s the file format used to exchange bookmarks and reading lists between systems. It&#39;s proven and not new. It is easy to generate (it&#39;s just and XML file) and consume by programs. What it enables is what I think of as a logical page turn. In an eBook I turn pages and have a table of contents I can use to navigate through a book. This is what the `toc.opml` provides. Rather than focus on a page inventory like a sitemap files does, it provides a means for the user to navigate through the site without requiring the writer to embed navigation elements in every Markdown file. Like a sitemap it doesn&#39;t have to be a single file, it can link to other OPML files that get included from the site level `toc.opml` file.
+
+There&#39;s one more file type in our list that describes services. Services is where we can integrate dynamic systems with the Markdown Web. Right not the main service we&#39;re missing is search. Dave&#39;s thought of that. Site services are described in a simple JSON files, `/./well-known/bonbon.json`. It can specify up to three things currently. It can tell BonBon where to find the search service using the `urlSearch` attribute. This simplifies what is provided in the Open Search Description document of an HTML Web site. It includes an optional `urlUpdateSocket` attribute which BonBon can use to monitor when to update a page. This will likely come in helpful with RSS services like RSS chat. It could also be used by other dynamic content sites like real-time weather monitoring. Finally there is `urlMirrorOf` which is used to point at a canonical site, example scripting.com, that is made viewable from the Markdown, example &#60;http://dave.writersweb.org/scripting/&#62;. 
+
+With these four file types we can construct the Markdown Web. It&#39;s simple. Each file type itself is a well known format with a long history now. Very little is new but it&#39;s the organization and distillation that gives us both power and flexibility as we make a simple web of our own.</source:markdown>
+      <dc:creator>R. S. Doiel</dc:creator>
+      <enclosure url="https://rsdoiel.github.io/blog/2026/12/06/under_the_hood_markdown_web.md" length="5199" type="text/markdown" />
+      <guid isPermaLink="false">cid://https://rsdoiel.github.io/blog/2026/12/06/under_the_hood_markdown_web.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Waterfox 6.7.10 - Wait, I was reading that</title>
       <link>https://www.waterfox.com/releases/6.7.10/</link>
       <description>
@@ -1925,9 +2149,9 @@ You want the idea? It&#39;s yours. You can put ads on it and make a buck. Please
       <title>Live with Guy Kawasaki</title>
       <link>https://guykawasaki.substack.com/p/live-with-guy-kawasaki-801</link>
       <description>
-        <![CDATA[A recording from Guy Kawasaki's live video]]>
+        <![CDATA[Ask me anything!]]>
       </description>
-      <source:markdown>A recording from Guy Kawasaki&#39;s live video</source:markdown>
+      <source:markdown>Ask me anything!</source:markdown>
       <dc:creator>Guy Kawasaki</dc:creator>
       <enclosure url="https://api.substack.com/feed/podcast/227938216/b94500c79ec61cd03acae1c4f7f1876a.mp3" length="0" type="audio/mpeg" />
       <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/live-with-guy-kawasaki-801</guid>
@@ -12301,16 +12525,6 @@ Here&#39;s an image of [Donsol](https://100r.ca/site/donsol.html) running on a [
       <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/november-30-2026</guid>
       <pubDate>Tue, 01 Dec 2026 05:57:10 +0000</pubDate>
     </item>    <item>
-      <title>The Great Unlock</title>
-      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
-      <description>
-        <![CDATA[Think modern tech business models are exploitative? Stuck with bills you hate? Games not available on your favorite platform? Good news: Big tech accidentally gave end users the tools to fight back.]]>
-      </description>
-      <source:markdown>Think modern tech business models are exploitative? Stuck with bills you hate? Games not available on your favorite platform? Good news: Big tech accidentally gave end users the tools to fight back.</source:markdown>
-      <dc:creator>Ernie Smith</dc:creator>
-      <guid isPermaLink="false">cid://https://tedium.co/2026/11/30/technology-business-models-consumer-pushback/</guid>
-      <pubDate>Tue, 01 Dec 2026 04:06:03 +0000</pubDate>
-    </item>    <item>
       <link>https://mastodon.social/@Migueldeicaza/117708843300772506</link>
       <description>
         <![CDATA[<p>I made Tagine again!</p>]]>
@@ -12899,7 +13113,7 @@ T...</source:markdown>
       <guid isPermaLink="false">cid://http://scripting.com/2026/11/30.html#a201419</guid>
       <pubDate>Mon, 30 Nov 2026 20:14:19 +0000</pubDate>
     </item>    <item>
-      <title>rss.chat, markdown &#38; BobBon</title>
+      <title>Life in Links – BobBon</title>
       <link>https://johnjohnston.info/blog/rss-chat-markdown-bobbon/</link>
       <description>
         <![CDATA[Some links and thoughts around rss.chat, markdown and Dave Winer's BonBon project. This is a browser for the Markdown web.]]>
@@ -14175,6 +14389,25 @@ I hope it calms you too.</source:markdown>
       <guid isPermaLink="false">cid://https://memex.naughtons.org/?p=43018</guid>
       <category>Online version</category>
       <pubDate>Mon, 30 Nov 2026 00:21:31 +0000</pubDate>
+    </item>    <item>
+      <title>The Great Unlock</title>
+      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
+      <description>
+        <![CDATA[Think modern tech business models are exploitative? Stuck with bills you hate? Games not available on your favorite platform? Good news: Big tech accidentally gave end users the tools to fight back.]]>
+      </description>
+      <source:markdown>Think modern tech business models are exploitative? Stuck with bills you hate? Games not available on your favorite platform? Good news: Big tech accidentally gave end users the tools to fight back.</source:markdown>
+      <dc:creator>Ernie Smith</dc:creator>
+      <enclosure url="https://proxy.tedium.co/XqGtnw19L_FSYoMcmzdaNda_ZHM=/uploads/tedium113026_compressed.gif" length="0" type="image/gif" />
+      <guid isPermaLink="false">cid://https://tedium.co/2026/11/30/technology-business-models-consumer-pushback/</guid>
+      <category>ai</category>
+      <category>data portability</category>
+      <category>big tech</category>
+      <category>digital markets act</category>
+      <category>reverse engineering</category>
+      <category>consumer rights</category>
+      <category>adobe</category>
+      <category>grand theft auto vi</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>    <item>
       <title>GSoC 2026: Merging Host and Device ClangIR for Cross-Boundary CUDA/HIP Optimization</title>
       <link>https://blog.llvm.org/posts/2026-gsoc-cir-offload-merge/</link>
@@ -16160,7 +16393,7 @@ As usual, you can also use this squid post to talk about the security stories in
         
         
           <div class="media media-teaser_landscape media-image aspect-ratio-16:9">
-                                <img loading="lazy" srcset="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_tiny/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=kuNOw3HX 400w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=2VCYmWzh 750w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_medium/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=gLvm3wcu 1000w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_large/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=79KMk3WF 1300w" sizes="(min-width:1280px) 33.3vw, 100vw" width="750" height="422" src="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=2VCYmWzh" alt>
+                                <img loading="lazy" srcset="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_tiny/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=kuNOw3HX 400w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=2VCYmWzh 750w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_medium/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=gLvm3wcu 1000w, https://www.chathamhouse.org/sites/default/files/styles/16_9_media_large/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=79KMk3WF 1300w" sizes="(min-width:1280px) 33.3vw, 100vw" width="750" height="422" src="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&amp;itok=2VCYmWzh" alt="A crowded, high-ceilinged historic library room filled with conference attendees networking. The room features dark wood paneling, multi-tier bookshelves along the walls, modern circular halo light fixtures, a prominent blue Chatham House vertical banner on the left, and a white &quot;Diageo&quot; sign in the background.">
         
           
         
@@ -16222,7 +16455,7 @@ He said:
 
 ‘This is the proof that many countries around the world consider that our values are relative. And this is certainly a political obstacle.’
 
-[![](https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&#38;itok=2VCYmWzh)\
+[![A crowded, high-ceilinged historic library room filled with conference attendees networking. The room features dark wood paneling, multi-tier bookshelves along the walls, modern circular halo light fixtures, a prominent blue Chatham House vertical banner on the left, and a white &#34;Diageo&#34; sign in the background.](https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-09/2026-17-09-london-conference-crowd.jpg?h=790be497&#38;itok=2VCYmWzh)\
 \
 **Become a corporate member**\
 \
@@ -23238,13 +23471,10 @@ As usual, you can also use this squid post to talk about the security stories in
       <link>https://netnewswire.blog/2026/11/20/new-theme-calm.html</link>
       <description>
         <![CDATA[<p>New NetNewsWire Theme <a href="https://raisul.xyz/projects/calm">Calm</a> is for “for long articles you want to enjoy, not rush. Everything you need, nothing you don’t.”</p>
-        
         <p>It even includes a map, which I think is a first for NetNewsWire themes and is a pretty cool idea.</p>
-        
         <blockquote>
         <p>In structured articles, the headings become destinations you can jump to. Simpler essays get five quiet depth markers instead.</p>
         </blockquote>
-        
         <p>Here’s the <a href="https://discourse.netnewswire.com/t/new-theme-calm/509">announcement on the forum</a> if you want to chat or ask questions about it.</p>]]>
       </description>
       <source:markdown>New NetNewsWire Theme [Calm](https://raisul.xyz/projects/calm) is for “for long articles you want to enjoy, not rush. Everything you need, nothing you don’t.”
@@ -24543,15 +24773,10 @@ Details: [https://blog.xogot.com/xogot-update-first-class-git-and-native-app-cli
       <link>https://netnewswire.blog/2026/11/19/netnewswire-for-ios.html</link>
       <description>
         <![CDATA[<p>Like the <a href="https://netnewswire.blog/2026/11/18/netnewswire-for-mac.html">Mac version</a>, NetNewsWire 7.3 for iOS adds the long anticipated thumbnails-in-the-timeline feature — you can choose between small, large, and none. (None being the default, since the feature unavoidably uses more memory, storage, and energy.)</p>
-        
         <p>The other big feature is support for enclosures and Media RSS, which means you’ll see more images, video, and audio than before in feeds that include them.</p>
-        
         <p>Check out the <a href="https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.3-7238">lengthy change notes</a> for the full scoop. Get the update the normal way, or, if you don’t have NetNewsWire, you can <a href="https://apps.apple.com/us/app/netnewswire-rss-reader/id1480640210">download it from the App Store</a>. (It’s free.)</p>
-        
         <p>Here are a couple screenshots of the timeline showing some of the different ways you can customize it. Large or small thumbnails. Large or small feed icons. Preview text or not. Etc.</p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-ios-large-thumbnails.png><img src=https://netnewswire.com/images/nnw7.3-ios-large-thumbnails.png height=1311 width=603></a></p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-ios-small-thumbnails.png><img src=https://netnewswire.com/images/nnw7.3-ios-small-thumbnails.png height=1311 width=603 style="border: 1px solid lightgray;"></a></p>]]>
       </description>
       <source:markdown>Like the [Mac version](https://netnewswire.blog/2026/11/18/netnewswire-for-mac.html), NetNewsWire 7.3 for iOS adds the long anticipated thumbnails-in-the-timeline feature — you can choose between small, large, and none. (None being the default, since the feature unavoidably uses more memory, storage, and energy.)
@@ -24567,16 +24792,6 @@ Here are a couple screenshots of the timeline showing some of the different ways
 &#60;a href=https://netnewswire.com/images/nnw7.3-ios-small-thumbnails.png&#62;&#60;img src=https://netnewswire.com/images/nnw7.3-ios-small-thumbnails.png height=1311 width=603 style=&#34;border: 1px solid lightgray;&#34;&#62;&#60;/a&#62;</source:markdown>
       <guid isPermaLink="false">cid://http://NetNewsWire.micro.blog/2026/11/19/netnewswire-for-ios.html</guid>
       <pubDate>Thu, 19 Nov 2026 18:55:54 +0000</pubDate>
-    </item>    <item>
-      <title>Closing The Sandwich Shop</title>
-      <link>https://feed.tedium.co/link/15204/17535724/salon-media-ownership-tech-destiny</link>
-      <description>
-        <![CDATA[As another media-industry stalwart shuts down, it remains essential for media outlets to control their own destinies.]]>
-      </description>
-      <source:markdown>As another media-industry stalwart shuts down, it remains essential for media outlets to control their own destinies.</source:markdown>
-      <dc:creator>Ernie Smith</dc:creator>
-      <guid isPermaLink="false">cid://https://tedium.co/2026/11/19/salon-media-ownership-tech-destiny/</guid>
-      <pubDate>Thu, 19 Nov 2026 18:38:35 +0000</pubDate>
     </item>    <item>
       <title>First thoughts on BonBon Markdown Browser</title>
       <link>https://andysylvester.com/2026/11/19/first-thoughts-on-bonbon-markdown-browser/</link>
@@ -27441,6 +27656,23 @@ If you want a complete app on top of SwiftTerm, check out my Tecolot shell: [htt
       <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117640268166138719</guid>
       <pubDate>Thu, 19 Nov 2026 00:27:17 +0000</pubDate>
     </item>    <item>
+      <title>Closing The Sandwich Shop</title>
+      <link>https://feed.tedium.co/link/15204/17535724/salon-media-ownership-tech-destiny</link>
+      <description>
+        <![CDATA[As another media-industry stalwart shuts down, it remains essential for media outlets to control their own destinies.]]>
+      </description>
+      <source:markdown>As another media-industry stalwart shuts down, it remains essential for media outlets to control their own destinies.</source:markdown>
+      <dc:creator>Ernie Smith</dc:creator>
+      <enclosure url="https://proxy.tedium.co/jzg-z7nWScXfhOtzjYC5A5Uv2fQ=/uploads/closed_sign.gif" length="0" type="image/gif" />
+      <guid isPermaLink="false">cid://https://tedium.co/2026/11/19/salon-media-ownership-tech-destiny/</guid>
+      <category>salon</category>
+      <category>digital media</category>
+      <category>journalism</category>
+      <category>media business</category>
+      <category>platform dependency</category>
+      <category>independent publishing</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Corporate AI Strategy, my ass</title>
       <link>https://deadsimpletech.com/blog/corporate-ai-strategy-my-ass</link>
       <description>
@@ -27759,31 +27991,18 @@ The post [Test WordPress and WooCommerce functionality with GitHub actions](http
       <link>https://netnewswire.blog/2026/11/18/netnewswire-for-mac.html</link>
       <description>
         <![CDATA[<p>NetNewsWire 7.3 for Mac brings our most commonly requested feature (by far!) to life: it now shows thumbnails in the timeline. (This is a feature that some later versions of NetNewsWire of Yore had, and we’re glad to finally bring it back.)</p>
-        
         <p>Thumbnails can be large or small — or none, which is the default, since it does take extra bandwidth, memory, and storage to download and store them.</p>
-        
         <p>Other new features include a status bar, restored from NetNewsWire of Yore pretty much exactly as it was; support for enclosures and Media RSS (which means more images, audio, and videos will appear as intended by the publishers); and a bunch of new settings for customizing the look of the app.</p>
-        
         <p><a href="https://github.com/Ranchero-Software/NetNewsWire/releases/tag/mac-7.3">See the change notes</a> for the full scoop.</p>
-        
         <p>Get the update the usual way: <code>NetNewsWire &gt; Check for Updates…</code> or <a href="https://netnewswire.com/NetNewsWire.zip">download the latest version of the app</a>.</p>
-        
         <p>Some screenshots…</p>
-        
         <p><strong>Large thumbnails</strong></p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-large-thumbnails.png><img src=https://netnewswire.com/images/nnw7.3-large-thumbnails.png height=100% width=100%></a></p>
-        
         <p><strong>Small thumbnails</strong></p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-small-thumbnails.png><img src=https://netnewswire.com/images/nnw7.3-small-thumbnails.png height=100% width=100%></a></p>
-        
         <p><strong>Appearance settings</strong></p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-appearance-settings.png><img src=https://netnewswire.com/images/nnw7.3-appearance-settings.png height=594 width=624></a></p>
-        
         <p><strong>Timeline settings</strong></p>
-        
         <p><a href=https://netnewswire.com/images/nnw7.3-timeline-settings.png><img src=https://netnewswire.com/images/nnw7.3-timeline-settings.png height=622 width=624></a></p>]]>
       </description>
       <source:markdown>NetNewsWire 7.3 for Mac brings our most commonly requested feature (by far!) to life: it now shows thumbnails in the timeline. (This is a feature that some later versions of NetNewsWire of Yore had, and we’re glad to finally bring it back.)
@@ -31945,12 +32164,12 @@ So we&#39;ll be back to double-digit megabytes RAM and megaHertz class CPUs, if 
 
 ![comment count unavailable](https://www.dreamwidth.org/tools/commentcount?user=liam_on_linux&#38;ditemid=100119) comments</source:markdown>
       <guid isPermaLink="false">cid://https://liam-on-linux.dreamwidth.org/100119.html</guid>
-      <category>climate change</category>
-      <category>tech</category>
-      <category>tcpip</category>
       <category>networking</category>
-      <category>geopolitics</category>
+      <category>tech</category>
       <category>llms</category>
+      <category>climate change</category>
+      <category>tcpip</category>
+      <category>geopolitics</category>
       <pubDate>Sun, 15 Nov 2026 13:50:10 +0000</pubDate>
     </item>    <item>
       <title>R-E-S-P-E-C-T</title>
