@@ -5,10 +5,32 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>05 Dec 26 08:29 -0800</lastBuildDate>
+    <lastBuildDate>06 Dec 26 06:46 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Lisp machines refuse to stay consigned to the parentheses of history</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</link>
+      <description>
+        <![CDATA[Genera development resumes while AI-assisted emulators give vintage Symbolics software another life]]>
+      </description>
+      <source:markdown>Genera development resumes while AI-assisted emulators give vintage Symbolics software another life</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314393&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314377</guid>
+      <category>os platforms</category>
+      <pubDate>Sun, 06 Dec 2026 11:45:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 6: Parker: Sounds of the Solar Wind</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</guid>
+      <category>APOD</category>
+      <pubDate>Sun, 06 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
       <title>Excel world title changes hands with less than a minute on the clock</title>
       <link>https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686</link>
       <description>

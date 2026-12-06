@@ -446,4 +446,5 @@ description: Blogs, columns and snapshots from around the web.
 - [Jeff Jarvis Blog](https://medium.com/feed/@jeffjarvis)
 - [Intellegent Machine](https://feeds.twit.tv/twig.xml)
 - [The Deep View](https://www.thedeepview.com/feed.xml)
+- [Dave Winer's Substack](https://drummernews.substack.com/feed/)
 

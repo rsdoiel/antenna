@@ -5,10 +5,28 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>05 Dec 26 06:46 -0800</lastBuildDate>
+    <lastBuildDate>06 Dec 26 06:47 -0800</lastBuildDate>
     <generator>antenna/0.2.1</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.</title>
+      <link>https://heyrick.eu/blog/entry/20261205</link>
+      <description>
+        <![CDATA[More bugs quashed, Church of England appointments, Big Town.]]>
+      </description>
+      <source:markdown>More bugs quashed, Church of England appointments, Big Town.</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 19:45:08 +0000</pubDate>
+    </item>    <item>
+      <title>RISC OS open source developments weekly update (5th December 2026)</title>
+      <link>http://www.iconbar.com/comments/rss/news2442.html</link>
+      <description>
+        <![CDATA[Here are some of the things that I spotted which happened in the RISC OS Open source world this week...]]>
+      </description>
+      <source:markdown>Here are some of the things that I spotted which happened in the RISC OS Open source world this week...</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2442.html</guid>
+      <pubDate>Sat, 05 Dec 2026 17:12:00 +0000</pubDate>
+    </item>    <item>
       <title>LaunchBox Launches for Linux</title>
       <link>http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux</link>
       <description>
@@ -2532,22 +2550,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <source:markdown>Here are some of the things that I spotted which happened in the RISC OS Open source world this week...</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2424.html</guid>
       <pubDate>Sun, 15 Nov 2026 01:34:00 +0000</pubDate>
-    </item>    <item>
-      <title>A 64-bit RISC OS is coming – take a deep dive into it with ROUGOL</title>
-      <link>https://www.riscository.com/2026/64-bit-risc-os-at-rougol/</link>
-      <description>
-        <![CDATA[The RISC OS London Show took place only a few weeks ago, and the big news that came from it was that not only had work been started on a 64-bit version of RISC OS, but that it was already at a point where it could be demonstrated. Indeed, it was the key subject of the talk given in the show theatre by Andrew Rawnsley on behalf of RISC OS Developments. Andrew&#8217;s demonstration in the theatre could only be fairly limited due to time constraints, as well as the status&#8230;]]>
-      </description>
-      <source:markdown>The RISC OS London Show took place only a few weeks ago, and the big news that came from it was that not only had work been started on a 64-bit version of RISC OS, but that it was already at a point where it could be demonstrated. Indeed, it was the key subject of the talk given in the show theatre by Andrew Rawnsley on behalf of RISC OS Developments. Andrew’s demonstration in the theatre could only be fairly limited due to time constraints, as well as the status…</source:markdown>
-      <dc:creator>VinceH</dc:creator>
-      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11143</guid>
-      <category>User groups</category>
-      <category>64-bit</category>
-      <category>Meeting</category>
-      <category>RISC OS 10</category>
-      <category>RISC OS Developments</category>
-      <category>ROUGOL</category>
-      <pubDate>Sat, 14 Nov 2026 17:47:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,14 +1,44 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sat, 05 Dec 2026 15:45:05 GMT
+pubDate: Sun, 06 Dec 2026 13:00:37 GMT
 aggregateOf: "food.md"
-dateModified: Sat, 05 Dec 2026 16:30:19 GMT
-itemCount: 332
+dateModified: Sun, 06 Dec 2026 14:47:49 GMT
+itemCount: 333
 generator: antenna/0.2.1
 ---
 
 # Healthy Eats
+
+## [I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum](https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html)
+
+via The Sprudge · 2026-12-06, updated 2026-12-04
+
+**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
+
+## [This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert](https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert)
+
+via Bon Appetet · 2026-12-06
+
+No double boiler needed—just a few pantry staples and a zap in the microwave.
+
+## [3-Ingredient Olive Oil Fudge](https://www.bonappetit.com/recipe/olive-oil-fudge)
+
+via Bon Appetet · 2026-12-06
+
+It’s fancy, fuss-free, and supremely chocolaty.
+
+## [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/)
+
+via Closet Cooking · 2026-12-06
+
+![](https://www.closetcooking.com/wp-content/uploads/2018/02/The-Best-Pasta-Recipes.jpg)
+
+A collection of the best pasta recipes! Quick and easy pasta meals from simple noodle dishes topped with sauce, to soups, salads, lasagnas using all sorts of pastas shapes like macaroni, linguine, penne and many more! Pasta has to be one of my favourite go to meals! It’s so easy just to toss a few...
+
+[Read On →](https://www.closetcooking.com/pasta-recipes/)
+
+The post [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/) appeared first on [Closet Cooking](https://www.closetcooking.com).
 
 ## [The Cubanelle Pepper Planting Guide](https://pepperscale.com/cubanelle-pepper-planting/)
 
@@ -48,7 +78,7 @@ How to grow scotch bonnet peppers: when to start seeds, when to plant out where 
 
 ## [41 Winter Recipes To Distract You From 4:30 Sunsets](https://www.bonappetit.com/recipes/slideshow/winter-recipes)
 
-via Bon Appetet · 2026-12-05
+via Bon Appetet · 2026-12-05, updated 2026-12-06
 
 Beef and barley stew, creamy polenta with roasted mushrooms, a really big chicken parm, and more recipes on our winter bucket list.
 
@@ -60,7 +90,7 @@ Time to break out your cookie press! These delectable spritz cookies are perfect
 
 ## [Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged](https://www.bonappetit.com/story/boarderie-review)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 We tried Boarderie's holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.
 
@@ -98,7 +128,7 @@ The post [Dunkin’ Is Giving Away a Free Holiday Tote Bag—Here’s How to Get
 
 ## [All the Recipes From the Holiday Issue of 'Bon Appétit'](https://www.bonappetit.com/gallery/bon-appetit-december-2026-issue)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 We’ve got a hot honey ham, sticky miso chicken, and cheesecake thumbprints.
 
@@ -116,13 +146,13 @@ via The Sprudge · 2026-12-04
 
 ## [The Uncrustables Shortage, Explained](https://www.bonappetit.com/story/the-uncrustables-shortage-explained)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 Plus, Brazilian beef overlords, a new forever chemical class action suit, and more.
 
 ## [The Best Wok Isn’t the Most Expensive One (2026)](https://www.bonappetit.com/story/best-wok-review)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 It's also a much more versatile piece of cookware than many might assume.
 
@@ -136,7 +166,7 @@ The post [The 12 Best Gingerbread House Kits for Under $20](https://www.tasteofh
 
 ## [The Best Carbon Steel Pans, the Pan of Choice for Pro Chefs (2026)](https://www.bonappetit.com/story/best-carbon-steel-pans)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 They’re all over professional kitchens for a reason.
 
@@ -198,37 +228,37 @@ The post [New Product: Monin’s TruFlavour Adds Pickle, Hibiscus, Oak Barrel, a
 
 ## [Hot Honey Ham](https://www.bonappetit.com/recipe/hot-honey-ham)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 Glossy, gorgeous, and ready to party.
 
 ## [Roast Duck With Crispy Potatoes (Canard Rôti)](https://www.bonappetit.com/recipe/roast-duck-crispy-potatoes-canard-roti)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 If you can roast a chicken, you can roast a duck.
 
 ## [Three Head-Turning Roasts to Anchor a Holiday Feast](https://www.bonappetit.com/story/holiday-roasts-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 We’ve got a glossy hot honey ham, zippy rib roast au poivre, and shining roast duck with the crispiest potatoes.
 
 ## [Rib Roast Au Poivre](https://www.bonappetit.com/recipe/rib-roast-au-poivre)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 The holiday dish that everyone will be talking about months later.
 
 ## [BA's Best Potato Latkes and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 Like sticky toffee pudding and coconut tempeh larb.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-05
+via Bon Appetet · 2026-12-04, updated 2026-12-06
 
 Like gingerbread swirls and curried lentil soup.
 
@@ -258,7 +288,7 @@ The post [Krispy Kreme Just Revealed Its Top Doughnuts of the Year—and It’s 
 
 ## [What Is a Spice Bag? Inside Ireland’s Viral Late-Night Chinese Takeaway Staple](https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 The inside scoop on the spicy post-pub Chinese take-out bag that defines Irish street food culture.
 
@@ -278,13 +308,13 @@ The post [These Gourmet Meat Delivery Boxes Make Great Last-Minute Gifts](https:
 
 ## [Granola Biscotti](https://www.bonappetit.com/recipe/granola-biscotti)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 A feel-good cookie you’ll want to snack on all day long.
 
 ## [You Don't Need to Feel Guilty for Eating Holiday Cookies](https://www.bonappetit.com/story/good-for-you-holiday-cookies)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 What if celebratory food was just something to celebrate?
 
@@ -298,7 +328,7 @@ Welcome to Design Details, an ongoing editorial feature in Daily Coffee News foc
 
 ## [Help! My Friend Suggested a Restaurant That's Too Expensive](https://www.bonappetit.com/story/dining-out-with-friends-too-expensive)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 When friends have wildly different incomes, dining out can get awkward. We asked experts how to navigate this tricky territory without draining your wallet—or damaging your relationships.
 
@@ -326,31 +356,31 @@ via The Sprudge · 2026-12-03, updated 2026-12-04
 
 ## [Tortellini in Green Brodo](https://www.bonappetit.com/recipe/tortellini-in-green-brodo)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 Store-bought tortellini makes this verdant soup a 20-minute affair.
 
 ## [Weeknight Panang Chicken Curry](https://www.bonappetit.com/recipe/weeknight-panang-chicken-curry)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 Doctor up red curry paste for a speedy version of the classic.
 
 ## [30-Minute Chorizo Chili](https://www.bonappetit.com/recipe/30-minute-chorizo-chili)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 A weeknight chili so flavorful you’ll think it was slow-cooked for hours.
 
 ## [Pumpkin Pasta e Fagioli](https://www.bonappetit.com/recipe/pumpkin-pasta-e-fagioli)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-05
+via Bon Appetet · 2026-12-03, updated 2026-12-06
 
 The classic cozy soup gets a squashy upgrade with canned pumpkin.
 
 ## [Marshmallow Crispy Cookies](https://www.closetcooking.com/marshmallow-crispy-cookies/)
 
-via Closet Cooking · 2026-12-03, updated 2026-11-29
+via Closet Cooking · 2026-12-03, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Marshmallow-Crispy-Cookies-1200-0467.jpg)
 
@@ -370,7 +400,7 @@ The post [The 10 Best Aldi Finds of December Include a Popcorn Maker Fit for Chr
 
 ## [BA’s Best Homemade Hot Chocolate](https://www.bonappetit.com/recipe/bas-best-hot-chocolate)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 Rich, creamy, and just a little bittersweet.
 
@@ -400,25 +430,25 @@ The post [I Never Liked Microwave Popcorn Until This New Brand Made Me Rethink E
 
 ## [The 21 Best Costco Appetizers for Holiday Entertaining](https://www.bonappetit.com/story/best-costco-appetizers-holiday)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 From honey-feta pastries to audibly crisp coconut shrimp, these crowd-pleasers make a compelling case for outsourcing the hors d’oeuvres.
 
 ## [The Best Gifts for the Baker in Your Life (2026)](https://www.bonappetit.com/story/best-baking-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 Play your cards right and you’ll be repaid in brownies.
 
 ## [21 Self-Care Gifts for Wellness-Focused Foodies (2026)](https://www.bonappetit.com/story/wellness-self-care-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 All the best gifts to help your friends enjoy little moments of calm all year long.
 
 ## [The Best Chocolate Gifts for a Sweet Little Treat (2026)](https://www.bonappetit.com/story/best-chocolate-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 Whether you’re looking for classic truffles, artisanal bonbons, or the gooiest chocolate chip cookies—we’ve got you covered.
 
@@ -436,7 +466,7 @@ via The Sprudge · 2026-12-02, updated 2026-12-04
 
 ## [What Is a French Taco? I Tracked Down the Fry-Stuffed Street Food in France and Quebec to Find Out](https://www.bonappetit.com/story/what-is-a-french-taco-review)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 Pretend that a Crunchwrap took a gap year to study abroad.
 
@@ -480,13 +510,13 @@ The post [Starting a Creator Marketing Program? Start With Your Baristas](https:
 
 ## [Almond-Croissant Crumb Cake](https://www.bonappetit.com/recipe/almond-croissant-crumb-cake)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 Croissants are the crumbs. We repeat: Croissants are the crumbs!
 
 ## [My Very Strange Visit to the Brandy Melville Café](https://www.bonappetit.com/story/brandy-melville-st-george-cafe-tanya-bush)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-05
+via Bon Appetet · 2026-12-02, updated 2026-12-06
 
 The decor is bad. The clothes, worse. But the croissants? Exceptional.
 
@@ -836,7 +866,7 @@ Discounts on brewers, espresso machines, grinders, and all the other caffeinated
 
 ## [Skillet Creamy Tuscan Chicken Sandwiches](https://www.closetcooking.com/skillet-creamy-tuscan-chicken-sandwiches/)
 
-via Closet Cooking · 2026-11-30, updated 2026-11-29
+via Closet Cooking · 2026-11-30, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Skillet-Creamy-Tuscan-Chicken-Sandwiches-1200-3905.jpg)
 
@@ -920,7 +950,7 @@ In the words of Chris Morocco, “It’s gingerbread you actually want to eat.�
 
 ## [Holiday Cookie Guide](https://www.closetcooking.com/21-cookies-for-holidays/)
 
-via Closet Cooking · 2026-11-29
+via Closet Cooking · 2026-11-29, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Cookie-Recipes.jpg)
 
@@ -1060,7 +1090,7 @@ These garden-­inspired scones are a hit year round, but extra special in the sp
 
 ## [Black Friday eCookbook Sale](https://www.closetcooking.com/black-friday-ecookbook-bundle-deal/)
 
-via Closet Cooking · 2026-11-27, updated 2026-11-29
+via Closet Cooking · 2026-11-27, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2022/11/Bundle-SALE.png)
 
@@ -1116,7 +1146,7 @@ Madeleines are small sponge cakes baked in molds shaped like seashells with the 
 
 ## [Thanksgiving Leftover Recipes](https://www.closetcooking.com/thanksgving-leftovers-ideas/)
 
-via Closet Cooking · 2026-11-26, updated 2026-11-29
+via Closet Cooking · 2026-11-26, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Leftovers-Recipes.jpg)
 
@@ -1422,7 +1452,7 @@ Never in your life have you had such an exemplary vegetable.
 
 ## [Thanksgiving Dessert Recipes](https://www.closetcooking.com/thanksgiving-desserts/)
 
-via Closet Cooking · 2026-11-24, updated 2026-11-29
+via Closet Cooking · 2026-11-24, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Dessert-Recipes.jpg)
 
@@ -1568,7 +1598,7 @@ The post [Coffee News Club: November 23rd](https://freshcup.com/coffee-news-club
 
 ## [Jalapeno and Cheddar Cornbread](https://www.closetcooking.com/jalapeno-and-cheddar-cornbread/)
 
-via Closet Cooking · 2026-11-23, updated 2026-11-29
+via Closet Cooking · 2026-11-23, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Jalapeno-and-Cheddar-Cornbread-1200-4784.jpg)
 
@@ -1592,7 +1622,7 @@ via The Sprudge · 2026-11-22, updated 2026-11-27
 
 ## [Thanksgiving Side Dish Recipes](https://www.closetcooking.com/thanksgiving-side-dishes/)
 
-via Closet Cooking · 2026-11-22, updated 2026-11-29
+via Closet Cooking · 2026-11-22, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Side-Dish-Recipes.jpg)
 
@@ -1614,7 +1644,7 @@ The post [Aji de Gallina (Creamy Peruvian Chicken Stew)](https://www.chilipepper
 
 ## [Thanksgiving Main Course Recipes](https://www.closetcooking.com/thanksgiving-mains-turkey/)
 
-via Closet Cooking · 2026-11-21, updated 2026-11-29
+via Closet Cooking · 2026-11-21, updated 2026-12-06
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Main-Course-Recipes.jpg)
 
@@ -2305,24 +2335,4 @@ The best appetizer recipes for Thanksgiving! While everyone is waiting for the b
 [Read On →](https://www.closetcooking.com/thanksgiving-appetizers/)
 
 The post [Thanksgiving Appetizer Recipes](https://www.closetcooking.com/thanksgiving-appetizers/) appeared first on [Closet Cooking](https://www.closetcooking.com).
-
-## [What a 43-Year-Old Server and Drag Queen Eats on $63K CAD in Toronto, Ontario](https://www.bonappetit.com/story/food-diary-server-toronto-ontario)
-
-via Bon Appetet · 2026-11-14, updated 2026-11-20
-
-Daily Americanos can't help with a stubborn cold, but take-out sushi and a Little Caesars Chicago Deep Dish Meat Treat pizza are good for the soul.
-
-## [Some Coffee Gear Ideas To Pique Your Holiday Shopping Interest](https://sprudge.com/some-coffee-gear-ideas-to-pique-your-holiday-shopping-interest-1605703.html)
-
-via The Sprudge · 2026-11-14, updated 2026-11-17
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. This week's selection of gear is...**
-
-## [I Tried to Get a McDonald’s Pokemon Happy Meal, and It Wasn’t Total Chaos](https://www.tasteofhome.com/article/mcdonalds-pokemon-happy-meal/)
-
-via Taste of Home · 2026-11-14, updated 2026-11-23
-
-Despite the rumors I had heard about long lines and purchase limits, the new Pokemon Happy Meal was easier to get (and more adorable) than I thought.
-
-The post [I Tried to Get a McDonald’s Pokemon Happy Meal, and It Wasn’t Total Chaos](https://www.tasteofhome.com/article/mcdonalds-pokemon-happy-meal/) appeared first on [Taste of Home](https://www.tasteofhome.com).
 

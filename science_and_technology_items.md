@@ -1,14 +1,26 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sat, 05 Dec 2026 14:00:00 GMT
+pubDate: Sun, 06 Dec 2026 11:45:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 05 Dec 2026 16:28:58 GMT
-itemCount: 534
+dateModified: Sun, 06 Dec 2026 14:46:22 GMT
+itemCount: 536
 generator: antenna/0.2.1
 ---
 
 # STEM
+
+## [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
+
+via The Register (UK I.T. News) · 2026-12-06
+
+Genera development resumes while AI-assisted emulators give vintage Symbolics software another life
+
+## [APOD: 2026 December 6: Parker: Sounds of the Solar Wind](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
+
+via NASA breaking news · 2026-12-06
+
+APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this \[…\]
 
 ## [Excel world title changes hands with less than a minute on the clock](https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686)
 
@@ -48,13 +60,13 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/)
 
-via NASA breaking news · 2026-12-05
+via NASA breaking news · 2026-12-05, updated 2026-12-06
 
 APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day \[…\]
 
 ## [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/)
 
-via NASA breaking news · 2026-12-05
+via NASA breaking news · 2026-12-05, updated 2026-12-06
 
 Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the \[…\]
 
@@ -114,7 +126,7 @@ Model gets it right 36% of the time from individual 10-second recordings
 
 ## [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/)
 
-via NASA breaking news · 2026-12-04, updated 2026-12-05
+via NASA breaking news · 2026-12-04, updated 2026-12-06
 
 In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests \[…\]
 
@@ -158,7 +170,7 @@ Commercial reality pushes for signed, sealed kernels and more
 
 ## [NASA, Italy to Provide Update on Moon Base Plans](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/)
 
-via NASA breaking news · 2026-12-04, updated 2026-12-05
+via NASA breaking news · 2026-12-04, updated 2026-12-06
 
 NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all \[…\]
 
@@ -172,7 +184,7 @@ The post [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](ht
 
 ## [NASA Volunteers Tracked Artemis II, Could Help Future Missions](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/)
 
-via NASA breaking news · 2026-12-04, updated 2026-12-05
+via NASA breaking news · 2026-12-04, updated 2026-12-06
 
 As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond \[…\]
 
@@ -290,13 +302,13 @@ Seeks injunction as ‘Prohibitions lack any rational connection to the facts’
 
 ## [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/)
 
-via NASA breaking news · 2026-12-04, updated 2026-12-05
+via NASA breaking news · 2026-12-04, updated 2026-12-06
 
 APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from \[…\]
 
 ## [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/)
 
-via NASA breaking news · 2026-12-04, updated 2026-12-05
+via NASA breaking news · 2026-12-04, updated 2026-12-06
 
 A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.
 
@@ -356,7 +368,7 @@ Ex-Block VP tells AWS re:Invent why she ditched résumés and conventional codin
 
 ## [NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years](https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/)
 
-via NASA breaking news · 2026-12-03, updated 2026-12-05
+via NASA breaking news · 2026-12-03, updated 2026-12-06
 
 Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment \[…\]
 
@@ -386,7 +398,7 @@ Proprietary chip-related software, Meta and other customer projects, and Vera Ru
 
 ## [Pixels & Parcels – Managing New Mexico’s Water with Landsat](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/)
 
-via NASA breaking news · 2026-12-03, updated 2026-12-05
+via NASA breaking news · 2026-12-03, updated 2026-12-06
 
 When water is scarce, knowing exactly how it’s been used can make all the difference.
 
@@ -2444,7 +2456,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-05
+via Public AI blog · 2026-11-22, updated 2026-12-06
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
