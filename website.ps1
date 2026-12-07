@@ -8,7 +8,7 @@ antenna generate
 
 # Find the CommonMark files and render them to HTML with Pandoc
 Write-Host "Generating Pandoc pages"
-$mdFiles = @("about.md", "forecasts.md", "index.md", "README.md", "search.md", "TODO.md")
+$mdFiles = @("about.md", "forecasts.md", "index.md", "README.md", "search.md")
 foreach ($mdFile in $mdFiles) {
     $htmlFile = [System.IO.Path]::ChangeExtension($mdFile, ".html")
     Write-Host "Generating $htmlFile from $mdFile"
