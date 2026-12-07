@@ -1,32 +1,61 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Sun, 06 Dec 2026 15:10:50 GMT
+pubDate: Mon, 07 Dec 2026 02:34:11 GMT
 aggregateOf: "journalism.md"
-dateModified: Sun, 06 Dec 2026 20:05:08 GMT
-itemCount: 450
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:46:19 GMT
+itemCount: 449
+generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Broxton Plaza could welcome outdoor drinking under proposed entertainment zone](https://dailybruin.com/2026/12/06/broxton-plaza-could-welcome-outdoor-drinking-under-proposed-entertainment-zone/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+
+The North Westwood Neighborhood Council is advocating to allow people to consume alcohol on the street of Broxton Plaza.
+Senate Bill 969, which was introduced by State Sen.
+
+## [UCLA men’s water polo takes third straight NCAA title in record-breaking win](https://dailybruin.com/2026/12/06/ucla-mens-water-polo-takes-third-straight-ncaa-title-in-record-breaking-win/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+
+With 40 seconds remaining in the third quarter, the Bruins suffered a greater loss than any scoreline could have conveyed.
+Junior attacker Ryder Dodd was pulled out of the pool by his teammates at Canyonview Aquatic Center in La Jolla.
+
+## [UCLA women’s basketball overcomes Oregon in Big Ten play opener](https://dailybruin.com/2026/12/06/ucla-womens-basketball-overcomes-oregon-in-big-ten-play-opener/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+
+Someone feeds Sienna Betts in the post, and the sophomore guard battles through a double team to lob up a shot.
+The ball hits off the glass and goes through the net.
+The sight would be a common one on an afternoon when Betts recorded a career-high 22 points, vaulting No.
+
+## [UCLA football to play in Sun Bowl after missing out on College Football Playoff](https://dailybruin.com/2026/12/06/ucla-football-to-play-in-sun-bowl-after-missing-out-on-college-football-playoff/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+
+No. 15 UCLA football will face Southern Methodist in the Sun Bowl on Dec. 31 in El Paso, Texas, the NCAA announced Sunday.
+UCLA – which lost out on an automatic bid to the national championship Saturday after falling to No.
+
 ## [‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message](https://dailybruin.com/2026/12/06/ray-gunn-skillfully-combines-futurism-and-retro-noir-but-mixes-up-its-message/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
 Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.
 
 ## [UCLA men’s basketball bests Gonzaga in 89-81 nail-biter](https://dailybruin.com/2026/12/06/ucla-mens-basketball-bests-gonzaga-in-89-81-nail-biter/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 _This post was updated Dec. 6 at 1:16 a.m._
 Up one with less than 10 seconds in regulation, junior guard Trent Perry pulled up and missed a contested mid-range jumper.
 
 ## [Take your pick between thrilling, sporty and fantastical this winter film season](https://dailybruin.com/2026/12/05/take-your-pick-between-thrilling-sporty-and-fantastical-this-winter-film-season/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 _This post was updated Dec. 6 at 1:14 a.m._
 Even as temperatures drop, the silver screen stays sizzling.
@@ -34,14 +63,14 @@ This winter will deliver everything from the revival of beloved canine franchise
 
 ## [UCLA football overcome by Indiana, loses out on College Football Playoff auto bid](https://dailybruin.com/2026/12/05/ucla-football-overcome-by-indiana-loses-out-on-college-football-playoff-auto-bid/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 _This post was updated Dec. 5 at 9:58 p.m._
 INDIANAPOLIS — Just under four minutes into the second half, senior defensive lineman Amier Washington pressured Hoosier quarterback Josh Hoover for a sack, forcing a third-and-long – until a facemask penalty negated it.
 
 ## [UCLA men’s soccer falls to Cornell, exits NCAA tournament](https://dailybruin.com/2026/12/05/ucla-mens-soccer-falls-to-cornell-exits-ncaa-tournament/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 Six yellow and two red cards later, the Big Red were able to escape Wallis Annenberg on top.
 No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.
@@ -54,7 +83,7 @@ Tensions began to build as President Donald Trump was scheduled to deliver a key
 
 ## [Bob Chesney has turned UCLA football around. Can he win a Big Ten championship?](https://dailybruin.com/2026/12/05/bob-chesney-has-turned-ucla-football-around-can-he-win-a-big-ten-championship/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 **Key Takeaways**
 
@@ -62,7 +91,7 @@ UCLA football coach Bob Chesney arrived in Westwood with a 132-52 career win-los
 
 ## [Julio Frenk discusses antisemitism, federal funding freeze at free speech panel](https://dailybruin.com/2026/12/05/julio-frenk-discusses-antisemitism-federal-funding-freeze-at-free-speech-panel/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 Chancellor Julio Frenk said at a Saturday panel that allowing speech people may find “horrific” is necessary on university campuses.
 He also defended his choices to issue a statement criticizing a School of Law symposium about the government’s response to the 9/11 attacks, enforce Time, Place and Manner policies and refrain from directly suing the Trump administration.
@@ -70,22 +99,22 @@ The livestreamed panel – called “What Is the Price of Free Speech on Campus?
 
 ## [Westwood’s nightlife needs a shot in the arm. It’s time for students to advocate for it](https://dailybruin.com/2026/12/05/westwoods-nightlife-needs-a-shot-in-the-arm-its-time-for-students-to-advocate-for-it/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 Despite being next to one of the most renowned universities in the country, Westwood isn’t a typical college neighborhood.
 Students looking to spend a night out are confronted with the same decision again and again: Rocco’s Tavern, Barney’s Beanery or venture outside Westwood.
 
 ## [Bruin Fringe Festival showcases student theater](https://dailybruin.com/2026/12/05/bruin-fringe-festival-showcases-student-theater/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 The Bruin Fringe Festival, an annual student theater festival, hosted three bills of student shows Thursday through Saturday from Nov. 5 to Nov. 21. The shows gave students the opportunity to act, write, direct and produce their own scripted plays and improve sketches.
 
 ## [UCLA men’s water polo set for national championship with victory over Princeton](https://dailybruin.com/2026/12/05/ucla-mens-water-polo-set-for-national-championship-with-victory-over-princeton/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
 
-_This post was updated Dec. 5 at 4:24 p.m._
+_This post was updated Dec. 6 at 3:03 p.m._
 The last time UCLA matched up against Princeton with a trip to the national title game on the line was in 2023, when UCLA came out on top and punched their ticket to the final round.
 
 ## [CSUN dancers on energy and collaboration for ‘Colaboratoria’](https://sundial.csun.edu/226940/arts-entertainment/csun-dancers-on-energy-and-collaboration-for-colaboratoria/)
@@ -102,32 +131,32 @@ The post [Bigger shows, entitled crowds and rising prices: The evolution of conc
 
 ## [Scouting Report: UCLA football vs. Indiana](https://dailybruin.com/2026/12/05/scouting-report-ucla-football-vs-indiana-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 No. 14 UCLA football (10-2, 7-2 Big Ten) will make its first conference championship appearance since 2012 against No. 11 Indiana (10-2, 7-2) on Saturday night at Lucas Oil Stadium in the Big Ten Football Championship Game.
 
 ## [Bruin to Bruin: Neha Anushka on dancing her way into Netflix’s ‘Best of the Best’](https://dailybruin.com/2026/12/05/bruin-to-bruin-neha-anushka-on-dancing-her-way-into-netflixs-best-of-the-best/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 Listen to Podcasts contributor Anya Modi sit down with UCLA senior Neha Anushka to discuss her journey from dancer to actress, her film debut in Netflix’s “Best of the Best” and what it means to represent both her community and her school on screen.
 
 ## [After 2 losses, UCLA football heads to Indiana for historic Big Ten championship](https://dailybruin.com/2026/12/04/after-2-losses-ucla-football-heads-to-indiana-for-historic-big-ten-championship/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 In a gold rush, the first shovel in the ground may get a resounding round of applause, especially when that shovel strikes pay dirt.
 But over the course of history, those who are most remembered in a gold rush are the ones who forge the biggest and brightest paths.
 
 ## [Despite clean production, Don Toliver’s ‘NITROUS’ has vaporous results](https://dailybruin.com/2026/12/04/despite-clean-production-don-tolivers-nitrous-has-vaporous-results/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 Life is about breaking the rules until you learn how to follow them; art is about following the rules until you learn how to break them.
 
 ## [UCLA School of Medicine faculty government condemns Darnell Hunt over handling of childcare center closures](https://dailybruin.com/2026/12/04/ucla-school-of-medicine-faculty-government-condemns-darnell-hunt-over-handling-of-childcare-center-closures/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 The David Geffen School of Medicine’s faculty government formally condemned Executive Vice Chancellor and Provost Darnell Hunt on Wednesday for his refusal to answer questions about the closures of UCLA’s childcare centers.
 
@@ -3141,38 +3170,4 @@ The Bruin Fringe Festival takes students from the periphery to the stage, spotli
 via The Sundail (CSUN Student Newspaper) · 2026-11-16, updated 2026-11-26
 
 On Monday, Nov. 9, the College Football Playoff Managing Committee announced that the College Football Playoff is being expanded to a 24-team bracket. According to the announcement, ESPN is set...
-
-## [Ready-to-Wear? Designers cut through convention with daring fall 2026 collections](https://dailybruin.com/2026/11/15/ready-to-wear-designers-cut-through-convention-with-daring-fall-2026-collections/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-15, updated 2026-11-17
-
-The fall 2026 ready-to-wear season brought a fresh influx of creativity to the runway with office-inspired tailoring, surrealist embellishments and flowing silhouettes.
-Some collections found inspiration in their familiar roots, while others ventured into the unknown and offered daring visions for the couture’s future.
-
-## [Bills, Bills, Bills: With little guidance on BruinBill holds, many UCLA students are left feeling lost](https://dailybruin.com/2026/11/15/bills-bills-bills-with-little-guidance-on-bruinbill-holds-many-ucla-students-are-left-feeling-lost/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-15, updated 2026-11-17
-
-“Bills, Bills, Bills” is a series created by Catherine Price, an Opinion columnist and a third-year classical civilization and political science student. In it, she writes about student finances at UCLA, what the BruinBill actually funds on campus and the struggles Bruins may face as they navigate paying fees and tuition.
-
-## [UCLA women’s basketball to unveil NCAA championship banner before facing Princeton](https://dailybruin.com/2026/11/15/ucla-womens-basketball-to-unveil-ncaa-championship-banner-before-facing-princeton/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-15, updated 2026-11-16
-
-_This post was updated Nov. 15 at 11:58 p.m._
-The last time Bruins saw a No. 10 UCLA women’s basketball championship banner lifted into the rafters was in 1978, when Ann Meyers Drysdale and Denise Curry led the program to the AIAW Championship.
-
-## [UCLA cross country stays the course, closes season with top-12 regional finishes](https://dailybruin.com/2026/11/14/ucla-cross-country-stays-the-course-closes-season-with-top-12-regional-finishes/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-15, updated 2026-11-16
-
-_This post was updated Nov. 15 at 10:20 p.m._
-Despite racing to a pair of top-12 finishes, the Bruins have crossed their final finish line of the season.
-
-## [What’s going on with ballot propositions?](https://dailybruin.com/2026/11/14/whats-going-on-with-ballot-propositions/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-15, updated 2026-11-16
-
-Californians are no stranger to long ballots with a sprawling list of propositions.
-The Nov. 3 election featured California’s longest proposition list in a decade, allowing voters to decide on several hot-button issues.
 

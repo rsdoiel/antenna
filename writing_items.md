@@ -3,9 +3,9 @@ title: "Writing"
 description: "Writing and writing tools."
 pubDate: Tue, 01 Dec 2026 20:28:07 GMT
 aggregateOf: "writing.md"
-dateModified: Sat, 05 Dec 2026 14:49:23 GMT
+dateModified: Mon, 07 Dec 2026 14:46:59 GMT
 itemCount: 8
-generator: antenna/0.2.1
+generator: antenna/0.2.3
 ---
 
 # Writing

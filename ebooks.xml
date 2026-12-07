@@ -5,8 +5,8 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>06 Dec 26 06:49 -0800</lastBuildDate>
-    <generator>antenna/0.2.1</generator>
+    <lastBuildDate>07 Dec 26 06:45 -0800</lastBuildDate>
+    <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
       <title>When We Were Very Young</title>
@@ -108,107 +108,6 @@
       <category>Police--Great Britain--Fiction</category>
       <category>Mystery</category>
       <pubDate>Wed, 18 Nov 2026 16:55:53 +0000</pubDate>
-    </item>    <item>
-      <title>A Fighting Man of Mars</title>
-      <link>https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars</link>
-      <description>
-        <![CDATA[A courageous warrior of Barsoom seeks to rescue the woman he loves from savage creatures and malevolent tyrants.]]>
-      </description>
-      <source:markdown>A courageous warrior of Barsoom seeks to rescue the woman he loves from savage creatures and malevolent tyrants.</source:markdown>
-      <dc:creator>Edgar Rice Burroughs</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/edgar-rice-burroughs_a-fighting-man-of-mars.epub?source=feed" length="776650" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/edgar-rice-burroughs_a-fighting-man-of-mars_advanced.epub?source=feed" length="1186287" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/edgar-rice-burroughs_a-fighting-man-of-mars.kepub.epub?source=feed" length="681272" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/edgar-rice-burroughs_a-fighting-man-of-mars.azw3?source=feed" length="839462" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/text/single-page" length="590920" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars</guid>
-      <category>Science fiction</category>
-      <category>Mars (Planet)--Fiction</category>
-      <category>Life on other planets--Fiction</category>
-      <category>Adventure</category>
-      <category>Fantasy</category>
-      <category>Science Fiction</category>
-      <pubDate>Sun, 15 Nov 2026 17:49:50 +0000</pubDate>
-    </item>    <item>
-      <title>The emancipation of women and its probable consequences by Adele Crepaz</title>
-      <link>https://www.gutenberg.org/ebooks/79996</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Sur un cargo by Jean-Richard Bloch</title>
-      <link>https://www.gutenberg.org/ebooks/79997</link>
-      <description>
-        <![CDATA[Language: French]]>
-      </description>
-      <source:markdown>Language: French</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Louis XIV by Louis Bertrand</title>
-      <link>https://www.gutenberg.org/ebooks/79999</link>
-      <description>
-        <![CDATA[Language: French]]>
-      </description>
-      <source:markdown>Language: French</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>The birds of America, from drawings made in the United States and their territories : by Audubon</title>
-      <link>https://www.gutenberg.org/ebooks/80000</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>&#34;Till death—&#34; by Helen R.  Hull</title>
-      <link>https://www.gutenberg.org/ebooks/80003</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>De l&#39;origine du langage by Ernest Renan</title>
-      <link>https://www.gutenberg.org/ebooks/79998</link>
-      <description>
-        <![CDATA[Language: French]]>
-      </description>
-      <source:markdown>Language: French</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>A bird in the hand by Randall Garrett</title>
-      <link>https://www.gutenberg.org/ebooks/80001</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Qu&#39;est-ce qu&#39;une banque by Raphaël-Georges Lévy</title>
-      <link>https://www.gutenberg.org/ebooks/80002</link>
-      <description>
-        <![CDATA[Language: French]]>
-      </description>
-      <source:markdown>Language: French</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>The works of Samuel Johnson, LL.D. in nine volumes, volume 09 : by Samuel Johnson</title>
-      <link>https://www.gutenberg.org/ebooks/80007</link>
-      <description>
-        <![CDATA[Language: English]]>
-      </description>
-      <source:markdown>Language: English</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
-    </item>    <item>
-      <title>Die Todtenhand : by F. le Prince</title>
-      <link>https://www.gutenberg.org/ebooks/80004</link>
-      <description>
-        <![CDATA[Language: German]]>
-      </description>
-      <source:markdown>Language: German</source:markdown>
-      <pubDate>Sun, 15 Nov 2026 10:51:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

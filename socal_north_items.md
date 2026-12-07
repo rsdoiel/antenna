@@ -1,14 +1,20 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sun, 06 Dec 2026 16:25:30 GMT
+pubDate: Mon, 07 Dec 2026 09:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sun, 06 Dec 2026 19:47:23 GMT
-itemCount: 284
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:30:25 GMT
+itemCount: 281
+generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Study Finds Problematic Media Use Patterns Common Among Young People](https://www.rand.org/news/press/2026/12/study-finds-problematic-media-use-patterns-common-among-young-people.html)
+
+via RAND press releases · 2026-12-07
+
+Nearly half of U.S. adolescents and young adults report binge use of media, and 40 percent meet researchers' criteria for “media misuse.” What might this mean for their health and well-being?
 
 ## [African American Firefighter Museum is still a target by vandals since its closing, officials say](https://laist.com/news/african-american-firefighter-museum-is-still-a-target-by-vandals-since-its-closing-officials-say)
 
@@ -66,7 +72,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-06
+via Vandenberg Base News · 2026-12-05, updated 2026-12-07
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -186,7 +192,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-06
+via Vandenberg Base News · 2026-12-03, updated 2026-12-07
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -406,7 +412,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-06
+via Vandenberg Base News · 2026-12-02, updated 2026-12-07
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -414,7 +420,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-06
+via Vandenberg Base News · 2026-12-02, updated 2026-12-07
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -717,7 +723,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-06
+via Vandenberg Base News · 2026-11-28, updated 2026-12-07
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -757,7 +763,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-06
+via Vandenberg Base News · 2026-11-27, updated 2026-12-07
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1115,7 +1121,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-06
+via Vandenberg Base News · 2026-11-24, updated 2026-12-07
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1831,7 +1837,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-06
+via Vandenberg Base News · 2026-11-17, updated 2026-12-07
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1897,7 +1903,7 @@ The U.S. Supreme Court denied the Trump administration’s appeal of lower court
 
 ## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
 
-via Vandenberg Base News · 2026-11-16, updated 2026-12-06
+via Vandenberg Base News · 2026-11-16, updated 2026-12-07
 
 The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
 
@@ -1968,34 +1974,4 @@ Prosecutors and advocates say recruiters for fraudulent hospice companies offer 
 via The LAist · 2026-11-16
 
 The L.A. City Council has a few options for filling the open seat.
-
-## [Sunday Taquitos #37: Super Shredder](https://lataco.com/sunday-taquitos-37-super-shredder)
-
-via L. A. Taco · 2026-11-15, updated 2026-11-20
-
-Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
-
-The post [Sunday Taquitos #37: Super Shredder](https://lataco.com/sunday-taquitos-37-super-shredder) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Hop in: We're taking a pop culture road trip on Route 66](https://laist.com/news/arts-and-entertainment/hop-in-were-taking-a-pop-culture-road-trip-on-route-66)
-
-via The LAist · 2026-11-15
-
-Route 66 is celebrating 100 years of being the country's most famous highway. This icon of American culture has shown up for decades in movies, books, music and art.
-
-## [Tax the rich — sometimes. California voters sent mixed signals with ballot measures](https://laist.com/news/politics/tax-the-rich-sometimes-california-voters-sent-mixed-signals-with-ballot-measures)
-
-via The LAist · 2026-11-15
-
-California voters shot down a tax on billionaires’ assets but said yes to a high-income tax. They were just two of the five tax questions on the ballot.
-
-## [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/)
-
-via San Fernando Sun · 2026-11-15, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Daniel-Kakooza-awaits-the-snap-in-4th-quarter.png?fit=1024%2C595&ssl=1)
-
-LAKE BALBOA – One of the most underrated elements of football is the energy a team brings to pre-game warmups. The King-Drew Magnet High School Eagles (from the Willowbrook section \[…\]
-
-The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

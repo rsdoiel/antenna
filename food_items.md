@@ -1,14 +1,62 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sun, 06 Dec 2026 13:00:37 GMT
+pubDate: Mon, 07 Dec 2026 13:33:50 GMT
 aggregateOf: "food.md"
-dateModified: Sun, 06 Dec 2026 14:47:49 GMT
-itemCount: 333
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:44:52 GMT
+itemCount: 336
+generator: antenna/0.2.3
 ---
 
 # Healthy Eats
+
+## [With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York](https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/)
+
+via Daily Coffee News · 2026-12-07
+
+![Earnest Pursuit Coffee tins front](https://dailycoffeenews.com/wp-content/uploads/2026/12/Earnest-Pursuit-Coffee-tins-front-2-620x453.jpg)
+
+A new specialty coffee company called Earnest Pursuit is proving its mettle with tin in New York City, selling freshly roasted coffees in fun, reusable containers. Each colorful, stackable tin holds...
+
+## [Coffee News Club: December 7](https://freshcup.com/coffee-news-club-december-7/)
+
+via The Fresh Cup · 2026-12-07
+
+Are big chains going “coffee optional”? Plus, climate change may hurt coffee quality, and Nestlé raises Mexican farmers’ pay after protests and federal talks.
+
+The post [Coffee News Club: December 7](https://freshcup.com/coffee-news-club-december-7/) appeared first on [Fresh Cup](https://freshcup.com).
+
+## [The New Popeyes Sandwich Is Made for Gravy Lovers](https://www.tasteofhome.com/article/popeyes-cajun-dip-sandwich-gravy-pint/)
+
+via Taste of Home · 2026-12-07, updated 2026-12-05
+
+Popeyes is celebrating gravy season with a new chicken sandwich made for dipping and a first-ever pint of its famous Cajun Gravy.
+
+The post [The New Popeyes Sandwich Is Made for Gravy Lovers](https://www.tasteofhome.com/article/popeyes-cajun-dip-sandwich-gravy-pint/) appeared first on [Taste of Home](https://www.tasteofhome.com).
+
+## [Hot Pot for One](https://www.bonappetit.com/recipe/hot-pot-for-one)
+
+via Bon Appetet · 2026-12-07
+
+Spicy broth, leafy greens, chewy noodles, all for you—in 15 minutes flat.
+
+## [Hot Pot Is the Fast Dinner That Helps Me Slow Down](https://www.bonappetit.com/story/me-myself-and-dinner-hot-pot)
+
+via Bon Appetet · 2026-12-07
+
+It turns a handful of freezer staples into a meal I actually want to linger over.
+
+## [Cajun Beef and Cabbage Soup](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/)
+
+via Closet Cooking · 2026-12-07, updated 2026-12-06
+
+![](https://www.closetcooking.com/wp-content/uploads/2026/12/Cajun-Beef-and-Cabbage-Soup-1200-1383.jpg)
+
+A light and tasty beef and cabbage soup with Cajun-style flavours! I am a fan of beef and cabbage soup (aka cabbage roll soup) and this, slightly different Cajun-themed take on it, is super tasty! It starts out with ground beef and then moves on to plenty of vegetables including: onions, bell peppers, celery, tomatoes,...
+
+[Read On →](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/)
+
+The post [Cajun Beef and Cabbage Soup](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/) appeared first on [Closet Cooking](https://www.closetcooking.com).
 
 ## [I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum](https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html)
 
@@ -18,13 +66,13 @@ via The Sprudge · 2026-12-06, updated 2026-12-04
 
 ## [This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert](https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert)
 
-via Bon Appetet · 2026-12-06
+via Bon Appetet · 2026-12-06, updated 2026-12-07
 
 No double boiler needed—just a few pantry staples and a zap in the microwave.
 
 ## [3-Ingredient Olive Oil Fudge](https://www.bonappetit.com/recipe/olive-oil-fudge)
 
-via Bon Appetet · 2026-12-06
+via Bon Appetet · 2026-12-06, updated 2026-12-07
 
 It’s fancy, fuss-free, and supremely chocolaty.
 
@@ -78,7 +126,7 @@ How to grow scotch bonnet peppers: when to start seeds, when to plant out where 
 
 ## [41 Winter Recipes To Distract You From 4:30 Sunsets](https://www.bonappetit.com/recipes/slideshow/winter-recipes)
 
-via Bon Appetet · 2026-12-05, updated 2026-12-06
+via Bon Appetet · 2026-12-05, updated 2026-12-07
 
 Beef and barley stew, creamy polenta with roasted mushrooms, a really big chicken parm, and more recipes on our winter bucket list.
 
@@ -90,7 +138,7 @@ Time to break out your cookie press! These delectable spritz cookies are perfect
 
 ## [Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged](https://www.bonappetit.com/story/boarderie-review)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 We tried Boarderie's holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.
 
@@ -128,7 +176,7 @@ The post [Dunkin’ Is Giving Away a Free Holiday Tote Bag—Here’s How to Get
 
 ## [All the Recipes From the Holiday Issue of 'Bon Appétit'](https://www.bonappetit.com/gallery/bon-appetit-december-2026-issue)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 We’ve got a hot honey ham, sticky miso chicken, and cheesecake thumbprints.
 
@@ -146,13 +194,13 @@ via The Sprudge · 2026-12-04
 
 ## [The Uncrustables Shortage, Explained](https://www.bonappetit.com/story/the-uncrustables-shortage-explained)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 Plus, Brazilian beef overlords, a new forever chemical class action suit, and more.
 
 ## [The Best Wok Isn’t the Most Expensive One (2026)](https://www.bonappetit.com/story/best-wok-review)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 It's also a much more versatile piece of cookware than many might assume.
 
@@ -166,7 +214,7 @@ The post [The 12 Best Gingerbread House Kits for Under $20](https://www.tasteofh
 
 ## [The Best Carbon Steel Pans, the Pan of Choice for Pro Chefs (2026)](https://www.bonappetit.com/story/best-carbon-steel-pans)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 They’re all over professional kitchens for a reason.
 
@@ -200,13 +248,15 @@ via The Sprudge · 2026-12-04
 
 ## [Researchers Explore Coffee Cherry Yeasts for Probiotic Applications](https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/)
 
-via Daily Coffee News · 2026-12-04
+via Daily Coffee News · 2026-12-04, updated 2026-12-07
+
+![coffee cherry](https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-cherry-620x412.jpg)
 
 Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...
 
 ## [Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures](https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/)
 
-via Daily Coffee News · 2026-12-04
+via Daily Coffee News · 2026-12-04, updated 2026-12-07
 
 ![Weber Ren matcha tool](https://dailycoffeenews.com/wp-content/uploads/2026/12/Weber-Ren-matcha-tool-620x413.jpg)
 
@@ -220,7 +270,7 @@ via The Sprudge · 2026-12-04
 
 ## [New Product: Monin’s TruFlavour Adds Pickle, Hibiscus, Oak Barrel, and Other Flavors to Cafe Menus](https://freshcup.com/new-product-monins-truflavour-adds-pickle-hibiscus-oak-barrel-and-other-flavors-to-cafe-menus/)
 
-via The Fresh Cup · 2026-12-04, updated 2026-12-03
+via The Fresh Cup · 2026-12-04, updated 2026-12-07
 
 Monin’s new TruFlavour range is unsweetened, shelf-stable, and created for craft coffee shops. Iced strawberry coconut latte, anyone?
 
@@ -228,37 +278,37 @@ The post [New Product: Monin’s TruFlavour Adds Pickle, Hibiscus, Oak Barrel, a
 
 ## [Hot Honey Ham](https://www.bonappetit.com/recipe/hot-honey-ham)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 Glossy, gorgeous, and ready to party.
 
 ## [Roast Duck With Crispy Potatoes (Canard Rôti)](https://www.bonappetit.com/recipe/roast-duck-crispy-potatoes-canard-roti)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 If you can roast a chicken, you can roast a duck.
 
 ## [Three Head-Turning Roasts to Anchor a Holiday Feast](https://www.bonappetit.com/story/holiday-roasts-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 We’ve got a glossy hot honey ham, zippy rib roast au poivre, and shining roast duck with the crispiest potatoes.
 
 ## [Rib Roast Au Poivre](https://www.bonappetit.com/recipe/rib-roast-au-poivre)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 The holiday dish that everyone will be talking about months later.
 
 ## [BA's Best Potato Latkes and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 Like sticky toffee pudding and coconut tempeh larb.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-04, updated 2026-12-06
+via Bon Appetet · 2026-12-04, updated 2026-12-07
 
 Like gingerbread swirls and curried lentil soup.
 
@@ -288,7 +338,7 @@ The post [Krispy Kreme Just Revealed Its Top Doughnuts of the Year—and It’s 
 
 ## [What Is a Spice Bag? Inside Ireland’s Viral Late-Night Chinese Takeaway Staple](https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 The inside scoop on the spicy post-pub Chinese take-out bag that defines Irish street food culture.
 
@@ -308,19 +358,19 @@ The post [These Gourmet Meat Delivery Boxes Make Great Last-Minute Gifts](https:
 
 ## [Granola Biscotti](https://www.bonappetit.com/recipe/granola-biscotti)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 A feel-good cookie you’ll want to snack on all day long.
 
 ## [You Don't Need to Feel Guilty for Eating Holiday Cookies](https://www.bonappetit.com/story/good-for-you-holiday-cookies)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 What if celebratory food was just something to celebrate?
 
 ## [Design Details: A New Look for an Old Home at Hibrew Coffee in Bandung, Indonesia](https://dailycoffeenews.com/2026/12/03/design-details-a-new-look-for-an-old-home-at-hibrew-coffee-in-bandung-indonesia/)
 
-via Daily Coffee News · 2026-12-03, updated 2026-12-04
+via Daily Coffee News · 2026-12-03, updated 2026-12-07
 
 ![Hi Brew Final-9](https://dailycoffeenews.com/wp-content/uploads/2026/10/Hi-Brew-Final-9-620x414.jpg)
 
@@ -328,13 +378,13 @@ Welcome to Design Details, an ongoing editorial feature in Daily Coffee News foc
 
 ## [Help! My Friend Suggested a Restaurant That's Too Expensive](https://www.bonappetit.com/story/dining-out-with-friends-too-expensive)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 When friends have wildly different incomes, dining out can get awkward. We asked experts how to navigate this tricky territory without draining your wallet—or damaging your relationships.
 
 ## [From Tbilisi to Roasting in D.C., Shavi Coffee Builds a U.S. Presence](https://dailycoffeenews.com/2026/12/03/from-tbilisi-to-roasting-in-d-c-shavi-coffee-builds-a-u-s-presence/)
 
-via Daily Coffee News · 2026-12-03, updated 2026-12-04
+via Daily Coffee News · 2026-12-03, updated 2026-12-07
 
 ![ShaviCoffee_Zandukeli_Tbilisi_Georgia_10](https://dailycoffeenews.com/wp-content/uploads/2026/11/ShaviCoffee_Zandukeli_Tbilisi_Georgia_10-620x414.jpg)
 
@@ -342,7 +392,7 @@ With numerous roasting accolades and an established retail network in its home c
 
 ## [Fair Trade USA Ends Its Gap With Fairtrade International on Coffee Minimums](https://freshcup.com/fair-trade-usa-ends-its-gap-with-fairtrade-international-on-coffee-minimums/)
 
-via The Fresh Cup · 2026-12-03
+via The Fresh Cup · 2026-12-03, updated 2026-12-07
 
 Fair Trade USA is raising its arabica and robusta minimums to match Fairtrade International’s, three years after it froze them.
 
@@ -356,25 +406,25 @@ via The Sprudge · 2026-12-03, updated 2026-12-04
 
 ## [Tortellini in Green Brodo](https://www.bonappetit.com/recipe/tortellini-in-green-brodo)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 Store-bought tortellini makes this verdant soup a 20-minute affair.
 
 ## [Weeknight Panang Chicken Curry](https://www.bonappetit.com/recipe/weeknight-panang-chicken-curry)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 Doctor up red curry paste for a speedy version of the classic.
 
 ## [30-Minute Chorizo Chili](https://www.bonappetit.com/recipe/30-minute-chorizo-chili)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 A weeknight chili so flavorful you’ll think it was slow-cooked for hours.
 
 ## [Pumpkin Pasta e Fagioli](https://www.bonappetit.com/recipe/pumpkin-pasta-e-fagioli)
 
-via Bon Appetet · 2026-12-03, updated 2026-12-06
+via Bon Appetet · 2026-12-03, updated 2026-12-07
 
 The classic cozy soup gets a squashy upgrade with canned pumpkin.
 
@@ -400,7 +450,7 @@ The post [The 10 Best Aldi Finds of December Include a Popcorn Maker Fit for Chr
 
 ## [BA’s Best Homemade Hot Chocolate](https://www.bonappetit.com/recipe/bas-best-hot-chocolate)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 Rich, creamy, and just a little bittersweet.
 
@@ -430,25 +480,25 @@ The post [I Never Liked Microwave Popcorn Until This New Brand Made Me Rethink E
 
 ## [The 21 Best Costco Appetizers for Holiday Entertaining](https://www.bonappetit.com/story/best-costco-appetizers-holiday)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 From honey-feta pastries to audibly crisp coconut shrimp, these crowd-pleasers make a compelling case for outsourcing the hors d’oeuvres.
 
 ## [The Best Gifts for the Baker in Your Life (2026)](https://www.bonappetit.com/story/best-baking-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 Play your cards right and you’ll be repaid in brownies.
 
 ## [21 Self-Care Gifts for Wellness-Focused Foodies (2026)](https://www.bonappetit.com/story/wellness-self-care-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 All the best gifts to help your friends enjoy little moments of calm all year long.
 
 ## [The Best Chocolate Gifts for a Sweet Little Treat (2026)](https://www.bonappetit.com/story/best-chocolate-gifts-2026)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 Whether you’re looking for classic truffles, artisanal bonbons, or the gooiest chocolate chip cookies—we’ve got you covered.
 
@@ -466,7 +516,7 @@ via The Sprudge · 2026-12-02, updated 2026-12-04
 
 ## [What Is a French Taco? I Tracked Down the Fry-Stuffed Street Food in France and Quebec to Find Out](https://www.bonappetit.com/story/what-is-a-french-taco-review)
 
-via Bon Appetet · 2026-12-02, updated 2026-12-06
+via Bon Appetet · 2026-12-02, updated 2026-12-07
 
 Pretend that a Crunchwrap took a gap year to study abroad.
 
@@ -478,7 +528,7 @@ via The Sprudge · 2026-12-02, updated 2026-12-04
 
 ## [Millions of Smallholders Lack Support as Historic El Niño Arrives](https://dailycoffeenews.com/2026/12/02/millions-of-smallholders-lack-support-as-historic-el-nino-arrives/)
 
-via Daily Coffee News · 2026-12-02, updated 2026-12-04
+via Daily Coffee News · 2026-12-02, updated 2026-12-07
 
 ![coffee picking Uganda](https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-picking-Uganda-620x413.jpg)
 
@@ -486,7 +536,7 @@ Smallholder farmers produce significant percentages of the world’s food supply
 
 ## [No Espresso Machine, No Problem: Inside Yardstick’s Iced Coffee Revolution](https://freshcup.com/no-espresso-machine-no-problem-inside-yardsticks-iced-coffee-revolution/)
 
-via The Fresh Cup · 2026-12-02, updated 2026-12-03
+via The Fresh Cup · 2026-12-02, updated 2026-12-07
 
 Yardstick Coffee’s Aguirre cafe skips the espresso machine and centers its menu on cocktail-inspired iced drinks. Co-founder Andre Chanco explains the setup.
 
@@ -494,7 +544,7 @@ The post [No Espresso Machine, No Problem: Inside Yardstick’s Iced Coffee Revo
 
 ## [Kaladi Brothers Opens Bigger Roastery and Tasting Bar in Anchorage](https://dailycoffeenews.com/2026/12/02/kaladi-brothers-opens-bigger-roastery-and-tasting-bar-in-anchorage/)
 
-via Daily Coffee News · 2026-12-02, updated 2026-12-04
+via Daily Coffee News · 2026-12-02, updated 2026-12-07
 
 ![Kaladi Brothers Coffee Anchorage tasting room](https://dailycoffeenews.com/wp-content/uploads/2026/11/Kaladi-Brothers-Coffee-Anchorage-tasting-room-620x496.jpg)
 
@@ -502,7 +552,7 @@ On a snowy mid-November day in Anchorage, Alaska, Kaladi Brothers Coffee opened 
 
 ## [Starting a Creator Marketing Program? Start With Your Baristas](https://freshcup.com/starting-a-creator-marketing-program-start-with-your-baristas/)
 
-via The Fresh Cup · 2026-12-02, updated 2026-12-03
+via The Fresh Cup · 2026-12-02, updated 2026-12-07
 
 The algorithms are creator-led. And you probably already have creators ripe to work with you.
 
@@ -628,7 +678,7 @@ via The Sprudge · 2026-12-01, updated 2026-12-04
 
 ## [Small Study Finds Mood Improves After Five Minutes of Coffee Aroma](https://dailycoffeenews.com/2026/12/01/small-study-finds-mood-improves-after-five-minutes-of-coffee-aroma/)
 
-via Daily Coffee News · 2026-12-01, updated 2026-12-04
+via Daily Coffee News · 2026-12-01, updated 2026-12-07
 
 ![coffee aroma](https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-aroma-1-620x451.jpg)
 
@@ -636,7 +686,7 @@ The life-affirming aroma of freshly brewed coffee was followed by reduced feelin
 
 ## [Design Details: The Essence of Gemstones at The Facets in Chiang Mai](https://dailycoffeenews.com/2026/12/01/design-details-the-essence-of-gemstones-at-the-facets-in-chiang-mai/)
 
-via Daily Coffee News · 2026-12-01, updated 2026-12-04
+via Daily Coffee News · 2026-12-01, updated 2026-12-07
 
 ![028_THE FACETS© Rungkit Charoenwat](https://dailycoffeenews.com/wp-content/uploads/2026/10/028_THE-FACETS©-Rungkit-Charoenwat-620x414.jpg)
 
@@ -650,7 +700,7 @@ Editor in chief Jamila Robinson reflects on a conversation with Meghan, Duchess 
 
 ## [Sparrow Coffee Spares No Details at Second Cafe Outside Chicago](https://dailycoffeenews.com/2026/12/01/sparrow-coffee-spares-no-details-at-second-cafe-outside-chicago/)
 
-via Daily Coffee News · 2026-12-01, updated 2026-12-04
+via Daily Coffee News · 2026-12-01, updated 2026-12-07
 
 ![Sparrow Coffee Clarendon Hills Chicago 1](https://dailycoffeenews.com/wp-content/uploads/2026/11/Sparrow-Coffee-Clarendon-Hills-Chicago-1-620x414.jpg)
 
@@ -664,7 +714,7 @@ via The Sprudge · 2026-12-01, updated 2026-12-03
 
 ## [‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds](https://freshcup.com/the-everyday-consumer-took-the-brunt-blueprint-coffee-returns-tariff-refunds/)
 
-via The Fresh Cup · 2026-12-01, updated 2026-12-03
+via The Fresh Cup · 2026-12-01, updated 2026-12-07
 
 Blueprint’s Nora Brady said the St. Louis roaster is passing importer refunds to customers, with bigger coupons for its top spenders.
 
@@ -846,7 +896,7 @@ Some of our favorite air fryers and air fryer ovens are up to 40% off right now.
 
 ## [News Club: Week of November 30](https://freshcup.com/news-club-week-of-november-30/)
 
-via The Fresh Cup · 2026-11-30, updated 2026-12-03
+via The Fresh Cup · 2026-11-30, updated 2026-12-07
 
 Coffee farmers protest Nestlé in Mexico. Plus, Chicago cafe workers walk out over the owner's alleged ICE ties, and research links coffee to lower stroke risk.
 
@@ -1070,7 +1120,7 @@ The post [These 3-Ingredient Salt Dough Ornaments Are a Christmas Tradition Wort
 
 ## [Fresh Cup’s 2026 Coffee Gift Guide](https://freshcup.com/fresh-cups-2026-coffee-gift-guide/)
 
-via The Fresh Cup · 2026-11-27, updated 2026-12-03
+via The Fresh Cup · 2026-11-27, updated 2026-12-07
 
 The Fresh Cup team and contributors share their favorite coffee gifts this year including a buy-it-for-life bottle, a rising star home coffee grinder, and an instant chai.
 
@@ -1126,7 +1176,7 @@ $500 off luxury pizza ovens, 20% off Vitamix blenders, 40% off Made In cookware,
 
 ## [What’s in a Name? How Coffee Businesses Shape Their Identity](https://freshcup.com/whats-in-a-name-how-coffee-businesses-shape-their-identity/)
 
-via The Fresh Cup · 2026-11-26, updated 2026-12-03
+via The Fresh Cup · 2026-11-26, updated 2026-12-07
 
 A pet parrot, a beloved town, a fresh start: four coffee business owners share how heritage and craft philosophy shaped the names that extend beyond borders.
 
@@ -1312,7 +1362,7 @@ via The Sprudge · 2026-11-25, updated 2026-12-01
 
 ## [From Cart to Counter: Using the Cart to Test Your Concept](https://freshcup.com/from-cart-to-counter-using-the-cart-to-test-your-concept/)
 
-via The Fresh Cup · 2026-11-25, updated 2026-12-03
+via The Fresh Cup · 2026-11-25, updated 2026-12-07
 
 “Go big or go home” sounds bold, but it’s a risky way to open a shop. A cart can show you if your concept works before you bet on a permanent space.
 
@@ -2311,28 +2361,4 @@ via Isebel Eats · 2026-11-16
 [![Sweet and chewy cocadas, aka Mexican coconut candy, on a plate ready to eat.](https://www.isabeleats.com/wp-content/uploads/2026/11/cocadas-small-7-400x600.jpg)](https://www.isabeleats.com/cocadas/)
 
  Cocadas are one of my favorite Mexican candies! Sweetened shredded coconut and condensed milk get baked until golden, rolled into…
-
-## [Your Coffee Is The Prettiest Coffee Of All The Coffee](https://sprudge.com/your-coffee-is-the-prettiest-coffee-of-all-the-coffee-1605714.html)
-
-via The Sprudge · 2026-11-15, updated 2026-11-19
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
-
-## [5 Cozy Meals Our Editors Make With Boxed Stuffing](https://www.bonappetit.com/story/cozy-meals-our-editors-make-with-boxed-stuffing)
-
-via Bon Appetet · 2026-11-15, updated 2026-11-20
-
-Like one-pan schmaltzy chicken and weeknight pasta with savory crumbs.
-
-## [Thanksgiving Appetizer Recipes](https://www.closetcooking.com/thanksgiving-appetizers/)
-
-via Closet Cooking · 2026-11-15, updated 2026-11-27
-
-![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Appetizer-Recipes.jpg)
-
-The best appetizer recipes for Thanksgiving! While everyone is waiting for the big dinner you cannot let them starve and this is where the snacks and appetizers come in. The appetizers or hors d oeuvres, are always one of my favourite parts of planning Thanksgiving and they are a great way to make your Thanksgiving...
-
-[Read On →](https://www.closetcooking.com/thanksgiving-appetizers/)
-
-The post [Thanksgiving Appetizer Recipes](https://www.closetcooking.com/thanksgiving-appetizers/) appeared first on [Closet Cooking](https://www.closetcooking.com).
 

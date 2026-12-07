@@ -1,14 +1,146 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sun, 06 Dec 2026 01:14:34 GMT
+pubDate: Mon, 07 Dec 2026 00:30:00 GMT
 aggregateOf: "home.md"
-dateModified: Sun, 06 Dec 2026 14:47:37 GMT
-itemCount: 379
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:44:38 GMT
+itemCount: 378
+generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/)
+
+via The Gardener's Path · 2026-12-07
+
+Properly watering houseplants is an essential skill to have for growing healthy specimens indoors – and it's easy to get it wrong. It can be a challenge to figure out, and overwatering is a common mistake even experienced people make. Learn how often to water, how much to add, and what type of water to use in this guide.
+
+The post [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [This Winter, Plan out Your Spring Garden. Here’s What to Tackle.](https://sunset.com/home-garden/garden-basics/winter-garden-prep-for-spring)
+
+via Sunset Magazine - Living in the West · 2026-12-07
+
+Use the cold season to prep your garden for spring. Here are the winter garden tasks you can complete in December and beyond.
+
+## [These Holiday Appetizers Will Make Any Gathering Feel Extra Special](https://sunset.com/food-wine/entertaining/christmas-appetizers)
+
+via Sunset Magazine - Living in the West · 2026-12-06, updated 2026-12-07
+
+Holiday gatherings are always special. Pull out all the stops and let guests know they’re in for a treat by serving these holiday appetizers.
+
+## [What Those Tiny Black Bugs Jumping on Indiana Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-indiana-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Late winter in Indiana can make an ordinary walk through the woods feel a little different. Snow that looked clean ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-indiana-snow-actually-are/#more-70908 "What Those Tiny Black Bugs Jumping on Indiana Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Indiana Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-indiana-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Colorado Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-colorado-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Colorado winters have a way of making small details stand out. After a fresh snowfall, a dark cluster of moving ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-colorado-snow-actually-are/#more-70901 "What Those Tiny Black Bugs Jumping on Colorado Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Colorado Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-colorado-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How to Cook the Perfect Chicken, According to the Best Chefs in the West](https://sunset.com/food-wine/how-to-cook-the-perfect-chicken)
+
+via Sunset Magazine - Living in the West · 2026-12-06, updated 2026-12-07
+
+Professional chefs share their best tips for cooking the perfect chicken, from getting the temperature right to the right timing.
+
+## [What Those Tiny Black Bugs Jumping on Connecticut Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-connecticut-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Small black specks inside a deer hoofprint can be easy to overlook during a winter walk in Connecticut. The surrounding ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-connecticut-snow-actually-are/#more-70894 "What Those Tiny Black Bugs Jumping on Connecticut Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Connecticut Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-connecticut-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Massachusetts Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-massachusetts-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Dark specks scattered across a snowy forest floor can look like soot left behind by a passing fire. In Massachusetts, ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-massachusetts-snow-actually-are/#more-70887 "What Those Tiny Black Bugs Jumping on Massachusetts Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Massachusetts Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-massachusetts-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Ohio Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-ohio-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Winter in northeastern Ohio does not always end with one clean transition into spring. Snow can linger along wooded trails ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-ohio-snow-actually-are/#more-70880 "What Those Tiny Black Bugs Jumping on Ohio Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Ohio Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-ohio-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on New Hampshire Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-new-hampshire-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Black specks collecting beside a melting snowbank can look like something spilled across the ground. In New Hampshire, the sight ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-new-hampshire-snow-actually-are/#more-70873 "What Those Tiny Black Bugs Jumping on New Hampshire Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on New Hampshire Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-new-hampshire-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Vermont Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-vermont-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+While checking the tubing in a Vermont sugarbush or clearing another layer of snow from a deck, homeowners sometimes notice ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-vermont-snow-actually-are/#more-70866 "What Those Tiny Black Bugs Jumping on Vermont Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Vermont Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-vermont-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Maine Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-maine-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+The first sign is easy to mistake for dirt. A patch of otherwise clean snow near a wooded trail suddenly ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-maine-snow-actually-are/#more-70859 "What Those Tiny Black Bugs Jumping on Maine Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Maine Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-maine-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Minnesota Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-minnesota-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Minnesota’s winter landscape can look almost completely still, especially after a fresh snowfall covers the trails, fields, and wooded properties. ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-minnesota-snow-actually-are/#more-70852 "What Those Tiny Black Bugs Jumping on Minnesota Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Minnesota Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-minnesota-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Bugs Jumping on Michigan Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-michigan-snow-actually-are/)
+
+via Yard Life blog · 2026-12-06
+
+Something unusual can happen on a Michigan winter afternoon when the snow has barely begun to melt. Near a tree ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-michigan-snow-actually-are/#more-70845 "What Those Tiny Black Bugs Jumping on Michigan Snow Actually Are")
+
+The post [What Those Tiny Black Bugs Jumping on Michigan Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-michigan-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-06, updated 2026-12-07
+
+Garden Basics, Flowers & Plants, Landscaping This Winter, Plan out Your Spring Garden. Here’s What to Tackle. A December to-do list for future success. Read more: This Winter,… [Read More](https://sunset.com/)
 
 ## [10 Hidden Secrets About Legless Lizards That Surprise South Carolina Homeowners](https://ownyardlife.com/10-hidden-secrets-about-legless-lizards-that-surprise-south-carolina-homeowners/)
 
@@ -160,7 +292,7 @@ The post [What Those Tiny Predator Pits Appearing in Your New Mexico Yard Actual
 
 ## [How to Set up the Ultimate Guest Room? Designers and an Airbnb Host Weigh In](https://sunset.com/home-garden/design/guest-room-design-decor-advice)
 
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-07
 
 If you have friends or family coming for the holidays (or anytime), use this design and decor advice to create a comfy guest room that'll blow them away.
 
@@ -176,19 +308,19 @@ The post [What Those Tiny Predator Pits Appearing in Your California Yard Actual
 
 ## [The Surprising Reason Why People Are Ditching Their Guest Rooms](https://sunset.com/home-garden/hobby-room-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-07
 
 People are prioritizing their hobbies and getting rid of their guest rooms in favor of hobby rooms or game rooms.
 
 ## [Here’s How to Make Overnight Visitors Feel Welcome Even If You Don’t Have a Guest Room](https://sunset.com/home-garden/design/host-guests-without-a-guest-room)
 
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-07
 
 Designers share simple ways to create a comfortable sleeping space, carve out privacy, and make room for visitors without a guest room.
 
 ## [How to Use a Light Meter for Houseplants](https://gardenerspath.com/gear/tools-and-supplies/light-meter-houseplants/)
 
-via The Gardener's Path · 2026-12-04
+via The Gardener's Path · 2026-12-04, updated 2026-12-07
 
 If your houseplant is failing to thrive, it could be that the two of you aren’t on the same page when it comes to light exposure. But with a quick wave of a magic wand – er, light meter – you’ll know whether your light is low, medium, or bright. Keep reading to learn more about using a light meter for houseplants.
 
@@ -210,11 +342,11 @@ Say goodbye to sterile grays and whites. This year is all about creating a healt
 
 The post [What Kitchen Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/kitchen-trends-2027/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
-## [Homepage 2025](https://sunset.com/)
+## [These Recipes Are New California Takes on Classic Comfort Dishes](https://sunset.com/food-wine/kitchen-assistant/la-copine-joshua-tree-recipes)
 
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
 
-Wine & Drinks, Culinary Travel, Food & Drink The 27 Best Places to Enjoy a Cocktail in the West From old-school saloons and glamorous hotel lounges to tropical cocktail temples, rooftop bars, and tequila… [Read More](https://sunset.com/)
+The ultimate road trip destination diner, La Copine, comes alive in a beautiful book full of new takes on comfort classics. Make these recipes this holiday season.
 
 ## [You’ve Chopped on a Cutting Board for Years, but Do You Know Why It Has Grooves?](https://www.familyhandyman.com/article/groove-edge-cutting-board/)
 
@@ -224,23 +356,35 @@ The groove around a cutting board catches juices from meat and produce. Here's w
 
 The post [You’ve Chopped on a Cutting Board for Years, but Do You Know Why It Has Grooves?](https://www.familyhandyman.com/article/groove-edge-cutting-board/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
+## [This 1920s Spanish-Style Brentwood House Was Completely Overhauled Without Changing Its Square Footage](https://sunset.com/home-garden/home-tours/spanish-style-brentwood-house-makeover)
+
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
+
+The homeowners of this Brentwood house wanted a comprehensive remodel, but didn’t want to add any square footage.
+
 ## [The Secret to a Functional Yard This Spring? Smart Grading.](https://sunset.com/home-garden/landscaping/yard-grading)
 
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
 
 From muddy to magical, try these practical and water-smart landscaping and grading tips from Brit Sastrawidjaya, founder of Blueprint Earth.
 
 ## [This Landscape Addition Is the Best Answer to a Smarter, Low-Water Garden](https://sunset.com/home-garden/landscaping/rain-garden-design)
 
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
 
 Want to a low-water garden? Design it so it saves water. Enter the rain garden, which is created to take advantage of every drop.
 
 ## [How to Design Your Garden to Handle Extreme Weather](https://sunset.com/home-garden/landscaping/how-to-create-monsoon-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
 
 Landscape designer Colin Cleland breaks down the key considerations when creating a monsoon garden rooted in resilience.
+
+## [Why Is Everyone Drinking Their Dessert Now?](https://sunset.com/food-wine/wine-pairings/sweet-cocktails-trend)
+
+via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-07
+
+Sweet cocktails are the latest drink trend. Bartenders share why they're crafting dessert-inspired drinks right now.
 
 ## [What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
 
@@ -324,13 +468,13 @@ The post [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](htt
 
 ## [The 27 Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
 
 ## [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/)
 
-via The Gardener's Path · 2026-12-03, updated 2026-12-04
+via The Gardener's Path · 2026-12-03, updated 2026-12-07
 
 Forget shade- and sun-loving plants – are you looking for houseplants that do best in medium light? Discover 23 of the best plants to grow in moderate light exposure indoors, from striking African violets and orchids to elegant weeping figs and satin pothos. We’ll also explain exactly what “medium light” means!
 
@@ -362,37 +506,37 @@ The post [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going i
 
 ## [6 Holiday Card Tips You Should Know Before Mailing Yours Out](https://sunset.com/lifestyle/holiday-card-etiquette-tips)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 There are a few holiday card etiquette tips to keep in mind to make the mailing process a lot easier. An expert tells us the dos and don'ts.
 
 ## [Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2025)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 Congratulations to the Gold honorees of the 2025 Sunset International Spirits Competition, decided by a panel of expert judges.
 
 ## [Double Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2025)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 The Double Gold winners of the 2025 Sunset International Spirits Competition include exceptional tequilas, whiskeys, gin, and more.
 
 ## [Congratulations to the Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2025)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 The winners of the 2025 Sunset International Spirits Competition represent the remarkable range and creativity of today’s spirits industry.
 
 ## [Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2024)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 The judges have decided. These are the Gold winners of the 2024 Sunset International Spirits Competition.
 
 ## [Double Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2024)
 
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
+via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
 
 Cheers to the Double Gold winners of the 2024 Sunset International Spirits Competition.
 
@@ -401,12 +545,6 @@ Cheers to the Double Gold winners of the 2024 Sunset International Spirits Compe
 via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
 
 Congratulations to this year’s winners of the 2024 Sunset International Spirits Competition.
-
-## [This Winter, Plan out Your Spring Garden. Here’s What to Tackle.](https://sunset.com/home-garden/garden-basics/winter-garden-prep-for-spring)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
-
-Use the cold season to prep your garden for spring. Here are the winter garden tasks you can complete in December and beyond.
 
 ## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
 
@@ -425,12 +563,6 @@ Don't show up empty-handed to your next holiday party. These hostess gift ideas 
 via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
 
 Tips for a stress-free visit to Legoland plus best places to see and stay when you want to venture outside of the park.
-
-## [These Holiday Appetizers Will Make Any Gathering Feel Extra Special](https://sunset.com/food-wine/entertaining/christmas-appetizers)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
-
-Holiday gatherings are always special. Pull out all the stops and let guests know they’re in for a treat by serving these holiday appetizers.
 
 ## [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/)
 
@@ -574,7 +706,7 @@ The post [What Every Driver Should Know About Sharing the Road With Oversized Lo
 
 ## [How to Grow Kale in Containers](https://gardenerspath.com/plants/vegetables/grow-kale-containers/)
 
-via The Gardener's Path · 2026-12-02, updated 2026-12-04
+via The Gardener's Path · 2026-12-02, updated 2026-12-07
 
 Will kale grow in containers? Yes, it’s easy to grow in pots and you can enjoy its sweet, green flavor right into winter. With fantastic colors and spectacular leaves, this robust veggie adds beauty and health benefits to your container kitchen garden. Learn how to plant and grow kale in pots and planters in this guide.
 
@@ -750,17 +882,11 @@ The post [I Thought DIY Would Save Me Money. Sometimes It Absolutely Didn’t](h
 
 ## [How to Plant and Grow Broccolini](https://gardenerspath.com/plants/vegetables/grow-broccolini/)
 
-via The Gardener's Path · 2026-12-01, updated 2026-12-04
+via The Gardener's Path · 2026-12-01, updated 2026-12-07
 
 Tender, crunchy, and sweet with a mildly peppery flavor, broccolini is a hybrid broccoli that is praised for its thin edible flowering shoots which can be harvested multiple times a season. Learn how to grow broccolini in your garden, the best varieties to choose, and enjoy this tasty vegetable all season long.
 
 The post [How to Plant and Grow Broccolini](https://gardenerspath.com/plants/vegetables/grow-broccolini/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [How to Cook the Perfect Chicken, According to the Best Chefs on the West](https://sunset.com/food-wine/how-to-cook-the-perfect-chicken)
-
-via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
-
-Professional chefs share their best tips for cooking the perfect chicken, from getting the temperature right to the right timing.
 
 ## [Pantone’s ‘Refreshing and Revitalizing’ Color of the Year Is Inspired by Ocean](https://sunset.com/home-garden/design/aqua-splash-pantone-color-of-the-year-2027)
 
@@ -878,7 +1004,7 @@ The post [What Happens When Bobcats and Domestic Cats Meet in Kentucky](https://
 
 ## [Tips for Growing Mint Indoors](https://gardenerspath.com/plants/herbs/grow-mint-indoors/)
 
-via The Gardener's Path · 2026-11-30, updated 2026-12-04
+via The Gardener's Path · 2026-11-30, updated 2026-12-07
 
 Aromatic and zesty, refreshing mint is used to flavor a variety of beverages and foods from mojitos to ice cream. Plants are easily cultivated in the garden and go dormant in cold weather – but you can still enjoy this tasty herb year-round by growing plants inside. Learn the easy steps to grow mint indoors now.
 
@@ -1122,7 +1248,7 @@ From birria soup dumplings to cinnamon roll focaccia, familiar dishes are gettin
 
 ## [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/)
 
-via The Gardener's Path · 2026-11-28, updated 2026-12-04
+via The Gardener's Path · 2026-11-28, updated 2026-12-07
 
 Did you know that you can grow ginger indoors all year long? In fact, growing ginger in containers alongside your other houseplants is surprisingly easy, and will reward you with a consistent supply of fresh juicy roots. Learn tips and tricks for growing this tropical herb in containers indoors in any climate.
 
@@ -1236,7 +1362,7 @@ From brighter bulbs to better evening routines, sleep experts share simple ways 
 
 ## [How to Manage Winter Damage in Yews](https://gardenerspath.com/plants/ornamentals/yew-winter-damage/)
 
-via The Gardener's Path · 2026-11-27, updated 2026-12-04
+via The Gardener's Path · 2026-11-27, updated 2026-12-07
 
 Winter damage can really put a dent in a yew’s evergreen status, often causing the foliage to die and turn brown. In this guide, we’ll cover the various forms winter damage can take in these plants, and provide prevention and treatment strategies for dealing with this unwanted condition. Read more now.
 
@@ -1344,7 +1470,7 @@ The post [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Act
 
 ## [How to Grow and Care for Key Lime Pie Plants](https://gardenerspath.com/plants/succulents/grow-key-lime-pie-plant/)
 
-via The Gardener's Path · 2026-11-26, updated 2026-12-04
+via The Gardener's Path · 2026-11-26, updated 2026-12-07
 
 Key lime pie aka crinkle leaf plants are distinctive succulents with attractive foliage and plenty of ornamental flexibility. Whether grown as houseplants or outdoors, they make eye-catching specimens wherever you choose to put them. Learn how to grow and care for key lime pie plants in this guide. Read more now.
 
@@ -1464,7 +1590,7 @@ Our editors are sharing the best deals to shop this Black Friday and Cyber Monda
 
 ## [How to Create a Naturalized Daffodil Planting](https://gardenerspath.com/plants/flowers/naturalizing-daffodils/)
 
-via The Gardener's Path · 2026-11-25, updated 2026-12-04
+via The Gardener's Path · 2026-11-25, updated 2026-12-07
 
 Naturalized daffodils are great for hard-to-landscape areas and can last for decades, providing springtime color year after year. To make these drifts of flowers look like they were designed by nature’s hand rather than your own, you’ll want to plan your layout before you plant in the fall. Keep reading to learn more.
 
@@ -3127,136 +3253,4 @@ Mourning doves often appear so comfortable around Arizona homes that homeowners 
 [Read more](https://ownyardlife.com/10-strange-mourning-dove-behaviors-that-surprise-arizona-homeowners/#more-69420 "10 Strange Mourning Dove Behaviors That Surprise Arizona Homeowners")
 
 The post [10 Strange Mourning Dove Behaviors That Surprise Arizona Homeowners](https://ownyardlife.com/10-strange-mourning-dove-behaviors-that-surprise-arizona-homeowners/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Mourning Dove Secrets Most North Carolina Residents Never Knew](https://ownyardlife.com/10-mourning-dove-secrets-most-north-carolina-residents-never-knew/)
-
-via Yard Life blog · 2026-11-15, updated 2026-11-16
-
-Mourning doves often announce their presence with soft, repeated cooing that drifts across North Carolina yards on quiet mornings. A ...
-
-[Read more](https://ownyardlife.com/10-mourning-dove-secrets-most-north-carolina-residents-never-knew/#more-69413 "10 Mourning Dove Secrets Most North Carolina Residents Never Knew")
-
-The post [10 Mourning Dove Secrets Most North Carolina Residents Never Knew](https://ownyardlife.com/10-mourning-dove-secrets-most-north-carolina-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [I’ve Been a Solo Traveler for 15 Years—These Are My Tips for Doing It Right](https://sunset.com/travel/travel-tips/best-solo-travel-tips)
-
-via Sunset Magazine - Living in the West · 2026-11-15, updated 2026-11-18
-
-There's something so special about traveling by yourself. Our travel editor shares her best solo travel tips for the greatest trip ever.
-
-## [California Beaches Get All the Summer Love, Check out These Dog-Friendly Lakes Instead](https://sunset.com/travel/outdoor-adventure/best-dog-friendly-lakes-california)
-
-via Sunset Magazine - Living in the West · 2026-11-15, updated 2026-11-18
-
-Beaches get all the love, but lakes are a great option, especially if you have a dog. Here are the best dog-friendly lakes in the West.
-
-## [7 Tips for Planting Hellebore Seeds](https://gardenerspath.com/plants/flowers/hellebore-seed-planting-tips/)
-
-via The Gardener's Path · 2026-11-15, updated 2026-11-26
-
-Are you longing for color in the late winter garden, when most plants are still dormant? Hardy flowering hellebores fit the bill. Easy to sow, they reward with an abundance of sweetly nodding blossoms in an array of colors. Chase the winter blues away with these 7 tips for planting hellebore seeds. Read more now.
-
-The post [7 Tips for Planting Hellebore Seeds](https://gardenerspath.com/plants/flowers/hellebore-seed-planting-tips/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [Seeing These Animal Migrations Is a Life-Changing Experience. Here’s How to Do It This Winter.](https://sunset.com/travel/wild-lands/how-to-see-wildlife-migrations-in-the-west)
-
-via Sunset Magazine - Living in the West · 2026-11-15, updated 2026-11-17
-
-Nature is awe-inspiring this time of year. Here's how to witness wildlife migrations in the West this winter.
-
-## [33 Classic Thanksgiving Side Dishes](https://sunset.com/food-wine/holidays-occasions/thanksgiving-side-dish-recipes)
-
-via Sunset Magazine - Living in the West · 2026-11-15, updated 2026-11-17
-
-Thanksgiving is not just about the turkey, it's about the sides, too. Our favorite mashed and sweet potatoes, stuffings, rolls, and sauces.
-
-## [What Is Building Strange Webs Around Your Texas Porch](https://ownyardlife.com/what-is-building-strange-webs-around-your-texas-porch/)
-
-via Yard Life blog · 2026-11-15
-
-A large, carefully woven web stretched between a porch railing, a light fixture, and the nearby shrubs can seem to ...
-
-[Read more](https://ownyardlife.com/what-is-building-strange-webs-around-your-texas-porch/#more-69406 "What Is Building Strange Webs Around Your Texas Porch")
-
-The post [What Is Building Strange Webs Around Your Texas Porch](https://ownyardlife.com/what-is-building-strange-webs-around-your-texas-porch/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Is Leaving Strange White Egg Masses Around Your Michigan Yard](https://ownyardlife.com/what-is-leaving-strange-white-egg-masses-around-your-michigan-yard/)
-
-via Yard Life blog · 2026-11-15
-
-Pale, fuzzy patches appearing on tree trunks, fence posts, outdoor furniture, or the sides of a shed can look like ...
-
-[Read more](https://ownyardlife.com/what-is-leaving-strange-white-egg-masses-around-your-michigan-yard/#more-69399 "What Is Leaving Strange White Egg Masses Around Your Michigan Yard")
-
-The post [What Is Leaving Strange White Egg Masses Around Your Michigan Yard](https://ownyardlife.com/what-is-leaving-strange-white-egg-masses-around-your-michigan-yard/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Is Making Tiny Tunnels Beneath Your New York Grass](https://ownyardlife.com/what-is-making-tiny-tunnels-beneath-your-new-york-grass/)
-
-via Yard Life blog · 2026-11-15
-
-A New York lawn can look perfectly normal from a distance, yet a closer look may reveal narrow trails pressed ...
-
-[Read more](https://ownyardlife.com/what-is-making-tiny-tunnels-beneath-your-new-york-grass/#more-69392 "What Is Making Tiny Tunnels Beneath Your New York Grass")
-
-The post [What Is Making Tiny Tunnels Beneath Your New York Grass](https://ownyardlife.com/what-is-making-tiny-tunnels-beneath-your-new-york-grass/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Are Those Strange Bags Hanging From Trees Around Your Virginia Home](https://ownyardlife.com/what-are-those-strange-bags-hanging-from-trees-around-your-virginia-home/)
-
-via Yard Life blog · 2026-11-15
-
-Small, unusual bags hanging from tree branches can be easy to overlook at first. They may look like clusters of ...
-
-[Read more](https://ownyardlife.com/what-are-those-strange-bags-hanging-from-trees-around-your-virginia-home/#more-69385 "What Are Those Strange Bags Hanging From Trees Around Your Virginia Home")
-
-The post [What Are Those Strange Bags Hanging From Trees Around Your Virginia Home](https://ownyardlife.com/what-are-those-strange-bags-hanging-from-trees-around-your-virginia-home/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Is Leaving Strange Chewed Leaves All Over Your Florida Garden](https://ownyardlife.com/what-is-leaving-strange-chewed-leaves-all-over-your-florida-garden/)
-
-via Yard Life blog · 2026-11-15
-
-You step into your Florida garden one morning and notice something unusual. Several leaves have disappeared from your favorite plants, ...
-
-[Read more](https://ownyardlife.com/what-is-leaving-strange-chewed-leaves-all-over-your-florida-garden/#more-69378 "What Is Leaving Strange Chewed Leaves All Over Your Florida Garden")
-
-The post [What Is Leaving Strange Chewed Leaves All Over Your Florida Garden](https://ownyardlife.com/what-is-leaving-strange-chewed-leaves-all-over-your-florida-garden/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Left Those Strange Tracks Across Your Ohio Yard](https://ownyardlife.com/what-left-those-strange-tracks-across-your-ohio-yard/)
-
-via Yard Life blog · 2026-11-15
-
-Strange tracks appearing across an Ohio lawn after a rainy night can make homeowners wonder what has been moving around ...
-
-[Read more](https://ownyardlife.com/what-left-those-strange-tracks-across-your-ohio-yard/#more-69371 "What Left Those Strange Tracks Across Your Ohio Yard")
-
-The post [What Left Those Strange Tracks Across Your Ohio Yard](https://ownyardlife.com/what-left-those-strange-tracks-across-your-ohio-yard/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Keeps Stealing Eggs From Your Pennsylvania Backyard](https://ownyardlife.com/what-keeps-stealing-eggs-from-your-pennsylvania-backyard/)
-
-via Yard Life blog · 2026-11-15
-
-Finding broken eggshells beneath a backyard tree or discovering that eggs have mysteriously disappeared from a nest box can leave ...
-
-[Read more](https://ownyardlife.com/what-keeps-stealing-eggs-from-your-pennsylvania-backyard/#more-69364 "What Keeps Stealing Eggs From Your Pennsylvania Backyard")
-
-The post [What Keeps Stealing Eggs From Your Pennsylvania Backyard](https://ownyardlife.com/what-keeps-stealing-eggs-from-your-pennsylvania-backyard/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Makes Hundreds of Crows Gather in Your Illinois Neighborhood](https://ownyardlife.com/what-makes-hundreds-of-crows-gather-in-your-illinois-neighborhood/)
-
-via Yard Life blog · 2026-11-15
-
-The first sign may be a few dark shapes gathering in the tallest trees near a shopping center, school, or ...
-
-[Read more](https://ownyardlife.com/what-makes-hundreds-of-crows-gather-in-your-illinois-neighborhood/#more-69356 "What Makes Hundreds of Crows Gather in Your Illinois Neighborhood")
-
-The post [What Makes Hundreds of Crows Gather in Your Illinois Neighborhood](https://ownyardlife.com/what-makes-hundreds-of-crows-gather-in-your-illinois-neighborhood/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Leaves Bloody Feathers Across Georgia Backyards](https://ownyardlife.com/what-leaves-bloody-feathers-across-georgia-backyards/)
-
-via Yard Life blog · 2026-11-15
-
-Finding a small pile of feathers scattered across a Georgia backyard can be an unsettling discovery. The feathers may be ...
-
-[Read more](https://ownyardlife.com/what-leaves-bloody-feathers-across-georgia-backyards/#more-69349 "What Leaves Bloody Feathers Across Georgia Backyards")
-
-The post [What Leaves Bloody Feathers Across Georgia Backyards](https://ownyardlife.com/what-leaves-bloody-feathers-across-georgia-backyards/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

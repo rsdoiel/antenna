@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sun, 06 Dec 2026 15:30:15 GMT
+pubDate: Mon, 07 Dec 2026 07:40:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sun, 06 Dec 2026 20:02:56 GMT
+dateModified: Mon, 07 Dec 2026 14:44:11 GMT
 itemCount: 51
-generator: antenna/0.2.1
+generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
+
+via Icon Bar, RISC OS News · 2026-12-07, updated 2026-11-28
+
+Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
+
+## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/12/mtcp-netcd/)
+
+via FreeDOS News · 2026-12-06
+
+Mike has released mTCP NetCD, which lets you mount ISO images over the Internet. Mike writes: "The CD-ROM code has been folded into the existing NetDrive device driver. One device driver handles both drive images (FAT) and ISO images (ISO 9660). Up to 8 CD-ROM units are supported. The memory footprint is still under 9KB with both device types active. Images larger than 4GB are supported." Mike also adds it's been "tested against FreeDOS, of course. (Except for the problem with SHUCDX which I'm working on ... sorry, you have to use MSCDEX until SHUCDX is fixed.)" Details and downloads at the [mTCP NetCD](http://www.brutman.com/mTCP/NetCD) website.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
@@ -30,13 +42,13 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-06
+via Linux Magazine · 2026-12-04, updated 2026-12-07
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
 ## [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
 
-via Digital Antiquarian · 2026-12-04, updated 2026-12-05
+via Digital Antiquarian · 2026-12-04, updated 2026-12-07
 
 This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur’s Gate II, I went, “Oh, my gosh.” There was so much to choose from right out of the chute. Perhaps because I’m involved in so many different things, my attention \[…\]
 
@@ -48,7 +60,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-06
+via Linux Magazine · 2026-12-03, updated 2026-12-07
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -78,13 +90,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-06
+via Linux Magazine · 2026-12-02, updated 2026-12-07
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-06
+via Linux Magazine · 2026-12-02, updated 2026-12-07
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -114,7 +126,7 @@ I wanted an experiment to explore the pros and cons of vibe coding and and I wan
 
 ## [FreeDOS development in "DOScember"](https://sourceforge.net/p/freedos/news/2026/12/freedos-development-in-doscember/)
 
-via FreeDOS News · 2026-12-01
+via FreeDOS News · 2026-12-01, updated 2026-12-06
 
 For "DOScember," I want to celebrate _real people_ writing programs for DOS! This month, share a DOS program you're working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but "classic" tools are also fine. I don't have a "prize" for this, but I'll make a new page on the FreeDOS website to highlight any "DOScember" entries. Maybe it's a small DOS tool (like this) or maybe it's a larger app or game. Big or small! Useful or just for fun! There are only few "rules" to get highlighted on the "DOScember" page: 1. Must run on FreeDOS (I'd be surprised if it doesn't) 2. Must be open source 3. Must be 100% written by a human (let's make this "DOScember" about real people writing for DOS, not bots writing code for you)
 
@@ -1175,7 +1187,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [4VIEW text viewer for DOS](https://sourceforge.net/p/freedos/news/2026/11/4view-text-viewer-for-dos/)
 
-via FreeDOS News · 2026-11-28, updated 2026-12-01
+via FreeDOS News · 2026-11-28, updated 2026-12-06
 
 4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW). _Updated: Keep an eye on the 4VIEW GitHub for updates. Javier has been providing regular updates with bug fixes!_
 
@@ -1193,7 +1205,7 @@ Expression evaluation, Cheeseburger, Mars madness.
 
 ## [This Week on The Analog Antiquarian](https://www.filfre.net/2026/11/this-week-on-the-analog-antiquarian/)
 
-via Digital Antiquarian · 2026-11-27, updated 2026-12-05
+via Digital Antiquarian · 2026-11-27, updated 2026-12-07
 
 The Rhythm of Life
 
@@ -1237,7 +1249,7 @@ For the last few years, TIB has run an advent calender over the festive season. 
 
 ## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/11/mtcp-netcd/)
 
-via FreeDOS News · 2026-11-21, updated 2026-12-01
+via FreeDOS News · 2026-11-21, updated 2026-12-06
 
 NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it possible to install software from CD-ROM on a machine that doesn't have a CD-ROM, by using the network. Mike Brutman writes: "Although I think the code is solid, I'd like to get some more varied testing on it. I've packaged up a test release - the details and download links can be found at [NetCD website](http://www.brutman.com/mTCP/NetCD)." Please have a look and test if you can. Mike will incorporate feedback and figure out the next steps.
 
@@ -1261,7 +1273,7 @@ A bigger better Arduino.
 
 ## [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
 
-via Digital Antiquarian · 2026-11-20, updated 2026-12-05
+via Digital Antiquarian · 2026-11-20, updated 2026-12-07
 
 This article tells part of the story of the Diablo series.  \[Diablo II\] is a progression with a character where you go and defeat enemies and get rewarded. There’s overriding goals as well as lots of sub-goals. There’s many things to do, yet it’s very simple. It’s very straightforward. There’s no, “What am I supposed \[…\]
 
@@ -1285,13 +1297,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-06
+via Linux Magazine · 2026-11-19, updated 2026-12-07
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-06
+via Linux Magazine · 2026-11-18, updated 2026-12-07
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -1318,16 +1330,4 @@ TeaBASIC v0.02
 via Hans Otten's Retro blog · 2026-11-16, updated 2026-11-20
 
 I acquired a VIDEO PLUS card. A video card for AIM 65 KIM or SYM-1. This is one of the cards produced by The Computerist (of MICRO journal fame!) in the PLUS range. A convenient moment to upgrade the pages on the The Computerist. Standard layout, all scans corrected and newly build to PDF’s.Also the \[…\]
-
-## [b.log 2026/11/15 - TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!](https://heyrick.eu/blog/entry/20261115)
-
-via Richard Murray's blog · 2026-11-15, updated 2026-12-06
-
-TeaBASIC and NTCs, The Frenchest thing ever, Storage prices, Interlude, I bought a sewing machine!
-
-## [RISC OS open source developments weekly update (14th November 2026)](http://www.iconbar.com/comments/rss/news2424.html)
-
-via Icon Bar, RISC OS News · 2026-11-15, updated 2026-11-13
-
-Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 

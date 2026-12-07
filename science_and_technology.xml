@@ -5,10 +5,234 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>06 Dec 26 06:46 -0800</lastBuildDate>
-    <generator>antenna/0.2.1</generator>
+    <lastBuildDate>07 Dec 26 06:43 -0800</lastBuildDate>
+    <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Tech workers say AI means more work, more stress</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817</link>
+      <description>
+        <![CDATA[TechEquity survey finds productivity pressures mounting without the promised efficiency gains]]>
+      </description>
+      <source:markdown>TechEquity survey finds productivity pressures mounting without the promised efficiency gains</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314821&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314817</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>LG battery biz pulls plug on factories worldwide after cyberattack</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932</link>
+      <description>
+        <![CDATA[Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion]]>
+      </description>
+      <source:markdown>Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314935&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314932</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 07 Dec 2026 13:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>This Elaborate Silver Soup Dish Depicts Incredibly Realistic Carrots, a Crab and a Duck. It Raked in Nearly $16 Million at Auction</title>
+      <link>https://www.smithsonianmag.com/smart-news/this-elaborate-silver-soup-dish-depicts-incredibly-realistic-carrots-a-crab-and-a-duck-it-raked-in-nearly-16-million-at-auction-180989990/</link>
+      <description>
+        <![CDATA[The 18th-century tureen is a masterpiece of Rococo design and weighs about 45 pounds. It was created by French goldsmith Juste-Aurèle Meissonnier and was later owned by American banker J.P. Morgan]]>
+      </description>
+      <source:markdown>The 18th-century tureen is a masterpiece of Rococo design and weighs about 45 pounds. It was created by French goldsmith Juste-Aurèle Meissonnier and was later owned by American banker J.P. Morgan</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/v9PiMlGcwSEuZ1VZwhPybbIAodM=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2c/18/2c18c381-2890-402e-9954-d293b6bd29e0/gettyimages-2305989211.jpg" length="130997" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/this-elaborate-silver-soup-dish-depicts-incredibly-realistic-carrots-a-crab-and-a-duck-it-raked-in-nearly-16-million-at-auction-180989990/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:10:00 +0000</pubDate>
+    </item>    <item>
+      <title>Most Brits are still unaware of January landline switch-off</title>
+      <link>https://www.theregister.com/networks/2026/12/07/most-brits-are-still-unaware-of-january-landline-switch-off/5314957</link>
+      <description>
+        <![CDATA[Industry needs to do more to warn users that the analog telephone service gets retired at the end of January, says Uswitch]]>
+      </description>
+      <source:markdown>Industry needs to do more to warn users that the analog telephone service gets retired at the end of January, says Uswitch</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=254075&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314957</guid>
+      <category>networks</category>
+      <pubDate>Mon, 07 Dec 2026 12:32:00 +0000</pubDate>
+    </item>    <item>
+      <title>Remember that week when the sky was falling because encryption was almost broken, only except it wasn&#39;t at all?</title>
+      <link>https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769</link>
+      <description>
+        <![CDATA[But, hey, it's never too early to start moving to better encryption]]>
+      </description>
+      <source:markdown>But, hey, it&#39;s never too early to start moving to better encryption</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314795&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314769</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 11:45:00 +0000</pubDate>
+    </item>    <item>
+      <title>Airbus builds a &#39;Plan B&#39; for the day AI stops being cheap</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655</link>
+      <description>
+        <![CDATA[Aerospace giant tells <span data-lab-italic_desktop="italic" class="italic m-italic">The Reg</span> it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback]]>
+      </description>
+      <source:markdown>Aerospace giant tells The Reg it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback</source:markdown>
+      <dc:creator>Paul Kunert</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314659&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314655</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Behold a Blue Screen of Bus Stop</title>
+      <link>https://www.theregister.com/offbeat/2026/12/07/behold-a-blue-screen-of-bus-stop/5314713</link>
+      <description>
+        <![CDATA[It wasn't me. I just drive the bus]]>
+      </description>
+      <source:markdown>It wasn&#39;t me. I just drive the bus</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314717&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314713</guid>
+      <category>offbeat</category>
+      <pubDate>Mon, 07 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Claude and chums&#39; math-mangling antics will change, not kill encryption and mathematics itself</title>
+      <link>https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563</link>
+      <description>
+        <![CDATA[It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex]]>
+      </description>
+      <source:markdown>It might sting a bit. Let&#39;s pray they nobble the blockchain, though. Worth a trillion of anyone&#39;s capex</source:markdown>
+      <dc:creator>Rupert Goodwins</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314566&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314563</guid>
+      <category>columnists</category>
+      <pubDate>Mon, 07 Dec 2026 09:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>Power isn&#39;t enough — the shift to AI inference means enterprises need to focus on maximum efficiency</title>
+      <link>https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> Fujitsu's new servers focus on custom Arm-based CPUs for efficient AI operation]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: Fujitsu&#39;s new servers focus on custom Arm-based CPUs for efficient AI operation</source:markdown>
+      <dc:creator>Robin Birtstone</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314592&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314579</guid>
+      <category>on-prem</category>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Fluffy stars, space rainbows, and the origin of carbon</title>
+      <link>https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa</link>
+      <description>
+        <![CDATA[Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/94d4c354-2596-49db-9ad6-da9be77e5ff0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=94d4c354-2596-49db-9ad6-da9be77e5ff0&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6050970&#38;p=510351&#38;d=926&#38;size=14818368" length="14818368" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://55ca847c-aa54-47bf-bb70-fc3a91b03289</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Techie read the manual and learned how to anonymously troll a horrible boss</title>
+      <link>https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550</link>
+      <description>
+        <![CDATA[Even other managers thought this was not unreasonable]]>
+      </description>
+      <source:markdown>Even other managers thought this was not unreasonable</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314571&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314550</guid>
+      <category>software</category>
+      <pubDate>Mon, 07 Dec 2026 07:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>Hardware shortages saw Docusign shift 300TB from on-prem to the cloud</title>
+      <link>https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896</link>
+      <description>
+        <![CDATA[Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope]]>
+      </description>
+      <source:markdown>Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=248518&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314896</guid>
+      <category>off-prem</category>
+      <pubDate>Mon, 07 Dec 2026 05:50:29 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 7 – Deep Andromeda</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/</guid>
+      <category>APOD</category>
+      <pubDate>Mon, 07 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>A Greener Anatahan</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</link>
+      <description>
+        <![CDATA[More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.]]>
+      </description>
+      <source:markdown>More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/</guid>
+      <category>Earth Observatory</category>
+      <category>Land Cover</category>
+      <category>Volcanoes</category>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887</link>
+      <description>
+        <![CDATA[Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it]]>
+      </description>
+      <source:markdown>Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=251981&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314887</guid>
+      <category>os platforms</category>
+      <pubDate>Mon, 07 Dec 2026 04:40:39 +0000</pubDate>
+    </item>    <item>
+      <title>VMware sues Rimini Street for alleged license breaches</title>
+      <link>https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878</link>
+      <description>
+        <![CDATA[With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla]]>
+      </description>
+      <source:markdown>With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314884&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314878</guid>
+      <category>virtualization</category>
+      <pubDate>Mon, 07 Dec 2026 03:04:15 +0000</pubDate>
+    </item>    <item>
+      <title>Infosys founder says not hiring entry-level staff due to AI is a business-killer</title>
+      <link>https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871</link>
+      <description>
+        <![CDATA[PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!]]>
+      </description>
+      <source:markdown>PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=241566&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314871</guid>
+      <category>channel</category>
+      <pubDate>Mon, 07 Dec 2026 00:32:33 +0000</pubDate>
+    </item>    <item>
+      <title>The cabinet of keyboard curiosities</title>
+      <link>https://www.osnews.com/story/146526/the-cabinet-of-keyboard-curiosities/</link>
+      <description>
+        <![CDATA[We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we&#8217;re all still using that more or less unchanged. This hasn&#8217;t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I&#8217;m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there&#8217;s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It&#8217;s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I&#8217;m messing around with my Sun Ultra 45 I quickly get used to having them &#8211; which then means I will miss them again when moving back to a modern computer.]]>
+      </description>
+      <source:markdown>We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we’re all still using that more or less unchanged. This hasn’t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I’m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there’s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It’s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I’m messing around with my Sun Ultra 45 I quickly get used to having them – which then means I will miss them again when moving back to a modern computer.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146526</guid>
+      <category>Hardware</category>
+      <pubDate>Sun, 06 Dec 2026 23:56:58 +0000</pubDate>
+    </item>    <item>
+      <title>“I can’t type Hindustani into my terminal emulator, and that makes me very sad”</title>
+      <link>https://www.osnews.com/story/146524/i-cant-type-hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad/</link>
+      <description>
+        <![CDATA[I&#8217;ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script &#8211; and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone&#8217;s native language and native script, it&#8217;s a broken tool.]]>
+      </description>
+      <source:markdown>I’ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script – and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone’s native language and native script, it’s a broken tool.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146524</guid>
+      <category>In the News</category>
+      <pubDate>Sun, 06 Dec 2026 22:12:31 +0000</pubDate>
+    </item>    <item>
       <title>Lisp machines refuse to stay consigned to the parentheses of history</title>
       <link>https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</link>
       <description>
@@ -1635,7 +1859,7 @@ _Support public media with NPR+ and enjoy perks for over 25 podcasts like this o
 See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
 
 [NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6036788&#38;p=510351&#38;d=700&#38;size=11203857" length="11203857" type="audio/mpeg" />
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6036788&#38;p=510351&#38;d=694&#38;size=11109399" length="11109399" type="audio/mpeg" />
       <guid isPermaLink="false">cid://8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
     </item>    <item>
@@ -6619,64 +6843,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <category>Events</category>
       <category>Inception</category>
       <pubDate>Mon, 16 Nov 2026 00:00:28 +0000</pubDate>
-    </item>    <item>
-      <title>KDE will now load XWayland on demand</title>
-      <link>https://www.osnews.com/story/146401/kde-will-now-load-xwayland-on-demand/</link>
-      <description>
-        <![CDATA[When running KDE, the X11 compatibility layer for Wayland, XWayland, always runs, even if there isn&#8217;t anything on the system still requiring the legacy X server to work. In the next step towards a Wayland-only world, the KDE people have reached a major milestone: XWayland now only runs when actually needed. This week a significant technical milestone was achieved: the XWayland compatibility layer is now loaded only when needed. Previously it had always been running even when no apps were using it, and fixing this required porting various system services away from legacy X11 code paths. This work was done by Vlad Zahorodnii, David Edmundson, and David Redondo, and will ship in Plasma 6.9. ↫ Nate Graham This frees up some system resources, which is always a welcome improvement. I do wonder how this might impact the load times of legacy X applications, but I have a feeling it&#8217;s close to immeasurable.]]>
-      </description>
-      <source:markdown>When running KDE, the X11 compatibility layer for Wayland, XWayland, always runs, even if there isn’t anything on the system still requiring the legacy X server to work. In the next step towards a Wayland-only world, the KDE people have reached a major milestone: XWayland now only runs when actually needed. This week a significant technical milestone was achieved: the XWayland compatibility layer is now loaded only when needed. Previously it had always been running even when no apps were using it, and fixing this required porting various system services away from legacy X11 code paths. This work was done by Vlad Zahorodnii, David Edmundson, and David Redondo, and will ship in Plasma 6.9. ↫ Nate Graham This frees up some system resources, which is always a welcome improvement. I do wonder how this might impact the load times of legacy X applications, but I have a feeling it’s close to immeasurable.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146401</guid>
-      <category>KDE</category>
-      <pubDate>Sun, 15 Nov 2026 23:41:01 +0000</pubDate>
-    </item>    <item>
-      <title>Redox gets Go, GIMP, and more</title>
-      <link>https://www.osnews.com/story/146399/redox-gets-go-gimp-and-more/</link>
-      <description>
-        <![CDATA[I love and admire the Redox project, but their insistence on fudging the publication dates of their monthly progress reports really bothers me, for some reason. No, I&#8217;m not 16 days late &#8211; the report covering October was published only yesterday evening, and not on 31 October as the website claims. None of this matters to anyone but weird people such as myself, but I still want to get it off my chest. Don&#8217;t bother any Redox people about this. Anyway, the big news for the month of October is the port of the official Go programming language compiler, allowing for cross-compilation and self-hosted compilation using relibc. Another major port also made its way to Redox in October: GIMP now runs on Redox, using the Orbital backend of the GTK port. The work to make Redox compatible with Cloud Hypervisor is also complete, with more information in its own dedicated article. Video playback in WebKitGTK3 has been fixed as well, and even YouTube works now which is quite neat. There&#8217;s a ton more in this report, like an updated Servo port, NUMA support has been tested on real hardware for the first time and seems to work, work on rootless package installation has begun, and much more.]]>
-      </description>
-      <source:markdown>I love and admire the Redox project, but their insistence on fudging the publication dates of their monthly progress reports really bothers me, for some reason. No, I’m not 16 days late – the report covering October was published only yesterday evening, and not on 31 October as the website claims. None of this matters to anyone but weird people such as myself, but I still want to get it off my chest. Don’t bother any Redox people about this. Anyway, the big news for the month of October is the port of the official Go programming language compiler, allowing for cross-compilation and self-hosted compilation using relibc. Another major port also made its way to Redox in October: GIMP now runs on Redox, using the Orbital backend of the GTK port. The work to make Redox compatible with Cloud Hypervisor is also complete, with more information in its own dedicated article. Video playback in WebKitGTK3 has been fixed as well, and even YouTube works now which is quite neat. There’s a ton more in this report, like an updated Servo port, NUMA support has been tested on real hardware for the first time and seems to work, work on rootless package installation has begun, and much more.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146399</guid>
-      <category>Redox OS</category>
-      <pubDate>Sun, 15 Nov 2026 23:31:55 +0000</pubDate>
-    </item>    <item>
-      <title>Disk encryption on NetBSD: achieving secrecy</title>
-      <link>https://www.osnews.com/story/146397/disk-encryption-on-netbsd-achieving-secrecy/</link>
-      <description>
-        <![CDATA[NetBSD developer Nia Alarie has written a guide on how to set up a NetBSD system with disk encryption that&#8217;s quite useful for those of us who deeply care about such a level of security. On top of that, the guide is also interesting if you just want to learn a bit more about how NetBSD works. The guide is written for sparc64, but should work on more mainstream architectures just as well. A guide written by a NetBSD developer is obviously going to employ some exotic or weird hardware. As is tradition.]]>
-      </description>
-      <source:markdown>NetBSD developer Nia Alarie has written a guide on how to set up a NetBSD system with disk encryption that’s quite useful for those of us who deeply care about such a level of security. On top of that, the guide is also interesting if you just want to learn a bit more about how NetBSD works. The guide is written for sparc64, but should work on more mainstream architectures just as well. A guide written by a NetBSD developer is obviously going to employ some exotic or weird hardware. As is tradition.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146397</guid>
-      <category>NetBSD</category>
-      <pubDate>Sun, 15 Nov 2026 23:21:39 +0000</pubDate>
-    </item>    <item>
-      <title>Purism Differentiator Series, Part 15: Individual Control</title>
-      <link>https://puri.sm/posts/purism-differentiator-series-part-15-individual-control/</link>
-      <description>
-        <![CDATA[<p>Technology should work for people. Yet many devices give their owners little say over the software, the services, or the data involved in everyday use.</p>
-        <p>The post <a href="https://puri.sm/posts/purism-differentiator-series-part-15-individual-control/">Purism Differentiator Series, Part 15: Individual Control</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
-      </description>
-      <source:markdown>Technology should work for people. Yet many devices give their owners little say over the software, the services, or the data involved in everyday use.
-
-The post [Purism Differentiator Series, Part 15: Individual Control](https://puri.sm/posts/purism-differentiator-series-part-15-individual-control/) appeared first on [Purism](https://puri.sm/).</source:markdown>
-      <dc:creator>Todd Weaver</dc:creator>
-      <guid isPermaLink="false">cid://https://puri.sm/?p=81197</guid>
-      <category>Differentiator Series</category>
-      <pubDate>Sun, 15 Nov 2026 22:39:00 +0000</pubDate>
-    </item>    <item>
-      <title>Creating a self-booting ZIP archive</title>
-      <link>https://www.osnews.com/story/146395/creating-a-self-booting-zip-archive/</link>
-      <description>
-        <![CDATA[Linux initramfs supports unpacking CPIO, a stupid, simple, standardized format. In the discussion on whether to support TAR instead, much emphasize has been put on the fact that CPIO is standardized and less fragmented. Luckily, Linux (the kernel) includes its own tool to produce the specific variant of the standard that it happens to implement. The standard CPIO tool is possibly the most cursed archiver under the SUN. In the old DOS/WinDOS world, ZIP was probably the most widespread and well-known archive format, being displaced to some extent by the rise of RAR during the 2000s. Because of the design of the format, ZIP lends itself to all kinds of polyglot trickery. Way back when, self extracting ZIP archives where a thing, EXE/ZIP polyglots that can be run and unpack themselves, which is useful if you don&#8217;t have an archiver installed. I don&#8217;t think I need to explain where I am going with this. ↫ David Oberhollenzer This is lovingly cursed.]]>
-      </description>
-      <source:markdown>Linux initramfs supports unpacking CPIO, a stupid, simple, standardized format. In the discussion on whether to support TAR instead, much emphasize has been put on the fact that CPIO is standardized and less fragmented. Luckily, Linux (the kernel) includes its own tool to produce the specific variant of the standard that it happens to implement. The standard CPIO tool is possibly the most cursed archiver under the SUN. In the old DOS/WinDOS world, ZIP was probably the most widespread and well-known archive format, being displaced to some extent by the rise of RAR during the 2000s. Because of the design of the format, ZIP lends itself to all kinds of polyglot trickery. Way back when, self extracting ZIP archives where a thing, EXE/ZIP polyglots that can be run and unpack themselves, which is useful if you don’t have an archiver installed. I don’t think I need to explain where I am going with this. ↫ David Oberhollenzer This is lovingly cursed.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146395</guid>
-      <category>General Development</category>
-      <pubDate>Sun, 15 Nov 2026 19:38:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -3,9 +3,9 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Sat, 05 Dec 2026 22:32:22 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sun, 06 Dec 2026 14:49:05 GMT
-itemCount: 16
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:45:51 GMT
+itemCount: 5
+generator: antenna/0.2.3
 ---
 
 # eBooks
@@ -39,70 +39,4 @@ To quit smoking, a man writes his memoirs.
 via Standard Books · 2026-11-18, updated 2026-12-01
 
 After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.
-
-## [A Fighting Man of Mars](https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars)
-
-via Standard Books · 2026-11-15
-
-A courageous warrior of Barsoom seeks to rescue the woman he loves from savage creatures and malevolent tyrants.
-
-## [The emancipation of women and its probable consequences by Adele Crepaz](https://www.gutenberg.org/ebooks/79996)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: English
-
-## [Sur un cargo by Jean-Richard Bloch](https://www.gutenberg.org/ebooks/79997)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: French
-
-## [Louis XIV by Louis Bertrand](https://www.gutenberg.org/ebooks/79999)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: French
-
-## [The birds of America, from drawings made in the United States and their territories : by Audubon](https://www.gutenberg.org/ebooks/80000)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: English
-
-## ["Till death—" by Helen R. Hull](https://www.gutenberg.org/ebooks/80003)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: English
-
-## [De l'origine du langage by Ernest Renan](https://www.gutenberg.org/ebooks/79998)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: French
-
-## [A bird in the hand by Randall Garrett](https://www.gutenberg.org/ebooks/80001)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: English
-
-## [Qu'est-ce qu'une banque by Raphaël-Georges Lévy](https://www.gutenberg.org/ebooks/80002)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: French
-
-## [The works of Samuel Johnson, LL.D. in nine volumes, volume 09 : by Samuel Johnson](https://www.gutenberg.org/ebooks/80007)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: English
-
-## [Die Todtenhand : by F. le Prince](https://www.gutenberg.org/ebooks/80004)
-
-via Project Gutenberg (New Books) · 2026-11-15
-
-Language: German
 

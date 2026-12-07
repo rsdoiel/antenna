@@ -1,14 +1,22 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Sun, 06 Dec 2026 16:04:13 GMT
+pubDate: Mon, 07 Dec 2026 13:14:58 GMT
 aggregateOf: "craft.md"
-dateModified: Sun, 06 Dec 2026 20:05:19 GMT
-itemCount: 33
-generator: antenna/0.2.1
+dateModified: Mon, 07 Dec 2026 14:46:29 GMT
+itemCount: 34
+generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
+
+via Popular Woodworking · 2026-12-07
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
+
+[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
@@ -18,7 +26,7 @@ This might be my favorite of the projects I made for our book “Smalls: 18 Well
 
 ## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 
-via Popular Woodworking · 2026-12-04
+via Popular Woodworking · 2026-12-04, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
 
@@ -26,7 +34,7 @@ via Popular Woodworking · 2026-12-04
 
 ## [Rules for Sanding Wood](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-04
+via Popular Woodworking · 2026-12-03, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/0710-ff-3-6_block_sanding-1-1024x768.jpg)Material and finish choice help dictate grit progression. The objective of sanding wood is to remove mill marks, which are caused by woodworking machines, and to remove other flaws such...
 
@@ -34,7 +42,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-04
 
 ## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-04
+via Popular Woodworking · 2026-12-03, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
 
@@ -42,7 +50,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-04
 
 ## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
 
-via Popular Woodworking · 2026-12-02, updated 2026-12-04
+via Popular Woodworking · 2026-12-02, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
 
@@ -50,7 +58,7 @@ via Popular Woodworking · 2026-12-02, updated 2026-12-04
 
 ## [DIY Belt Sander/Grinder Combo](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
 
-via Popular Woodworking · 2026-12-02, updated 2026-12-04
+via Popular Woodworking · 2026-12-02, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02102036/2jun00-belt-sander-grinder-copy-1024x1024.jpg)Getting one tool to do the work of two is a great space saver. I’ve discovered that my belt sander and a 120-grit belt make an excellent substitute for a...
 
@@ -58,7 +66,7 @@ via Popular Woodworking · 2026-12-02, updated 2026-12-04
 
 ## [Judging Gravity](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
 
-via Popular Woodworking · 2026-12-01, updated 2026-12-04
+via Popular Woodworking · 2026-12-01, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102406/d726b4f1-50cb-4fc0-af40-61e373671ffe_2856x2142-768x1024.jpg)Establishing a baseline for Ailanthus moisture content. Recently I pulled a board sample from the Ailanthus for some testing. Being a disregarded species one issue is it does not appear...
 
@@ -66,7 +74,7 @@ via Popular Woodworking · 2026-12-01, updated 2026-12-04
 
 ## [Woodpeckers Joint Bridge Review](https://www.popularwoodworking.com/toolreviews/woodpeckers-joint-bridge-review/)
 
-via Popular Woodworking · 2026-12-01, updated 2026-12-04
+via Popular Woodworking · 2026-12-01, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/01101245/woodpeckers-copy-819x1024.jpg)Tool: Joint Bridges Shop Now Manufacturer: Woodpeckers MSRP: $49.99+ Sometimes, the handiest tool in the shop isn’t one you use every day. Take these Joint Bridges from Woodpeckers. They’re simple enough—a...
 
@@ -74,7 +82,7 @@ via Popular Woodworking · 2026-12-01, updated 2026-12-04
 
 ## [December to Remember 2026](https://www.popularwoodworking.com/article/december-to-remember-2026/)
 
-via Popular Woodworking · 2026-12-01, updated 2026-12-04
+via Popular Woodworking · 2026-12-01, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/01102455/december-to-remember-1024x768.png)
 
@@ -82,7 +90,7 @@ via Popular Woodworking · 2026-12-01, updated 2026-12-04
 
 ## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
 
-via Popular Woodworking · 2026-11-30, updated 2026-12-04
+via Popular Woodworking · 2026-11-30, updated 2026-12-07
 
 ![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
 

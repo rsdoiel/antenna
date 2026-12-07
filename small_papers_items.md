@@ -1,18 +1,28 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Fri, 04 Dec 2026 20:56:09 GMT
+pubDate: Mon, 07 Dec 2026 13:31:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sat, 05 Dec 2026 14:48:40 GMT
+dateModified: Mon, 07 Dec 2026 14:45:57 GMT
 itemCount: 91
-generator: antenna/0.2.1
+generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75)
+
+via Long Beach Post · 2026-12-07
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/06163657/lakewood-mall-1scprbrightspotcdn-350851-ziu1frnp-095827-1isHmmZE-1024x754.webp)
+
+Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.
+
+The post [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract)
 
-via Long Beach Post · 2026-12-04
+via Long Beach Post · 2026-12-04, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/04125208/cfa-strike-scprbrightspotcdn-802398-6enfygw9-188181-KuhErrFo-1024x683.webp)
 
@@ -22,7 +32,7 @@ The post [Cal State faculty say strike begins February 1 if there’s no new con
 
 ## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports)
 
-via Long Beach Post · 2026-12-04
+via Long Beach Post · 2026-12-04, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/2020/10/14120903/0929-Helicopter-488.jpg)
 
@@ -32,7 +42,7 @@ The post [Senate votes to revoke California rule that cuts pollution from ships 
 
 ## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
 
-via Long Beach Post · 2026-12-04
+via Long Beach Post · 2026-12-04, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03135238/020425-rob-bonta-presser-fg-cm-03-150067-yhsuihyp-250722-2O9pVRHI-1024x683.webp)
 
@@ -52,7 +62,7 @@ The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://s
 
 ## [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-04
+via Long Beach Post · 2026-12-03, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03131442/4ee18ea0-4b37-47cd-9a72-6fee6117df9b-931981-dogbxjf5-305177-8tZdmViF-1024x625.jpg)
 
@@ -62,7 +72,7 @@ The post [SWAT officers arrest gunman after hours-long standoff, police say. No 
 
 ## [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-04
+via Long Beach Post · 2026-12-03, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02135140/ap26335777409337-501059-jyehq19n-040747-LVTfUKK0-1024x682.jpg)
 
@@ -166,7 +176,7 @@ The post [Temporada de influenza empezó antes, pero aún hay tiempo para proteg
 
 ## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-04
+via Long Beach Post · 2026-12-03, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02163735/ap26262098703382-833877-jyorocni-027359-qApuX4ba-1024x683.jpg)
 
@@ -176,7 +186,7 @@ The post [AI weapons maker Anduril gets $50 million tax break to finish Long Bea
 
 ## [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-04
+via Long Beach Post · 2026-12-02, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02113553/02dec26-flood-9096-600063-fiapux5i-851692-kQJeJ2Yj-1024x663.jpg)
 
@@ -186,7 +196,7 @@ The post [Stubborn flooding keeps 710 Freeway closed even after record-breaking 
 
 ## [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-04
+via Long Beach Post · 2026-12-02, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01131354/05-del-amo-boulevard-and-orange-avenue-intersection-october-2026-256359-z2xwbqba-481097-sJgw91mU-1024x676.jpg)
 
@@ -204,7 +214,7 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appea
 
 ## [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
 
-via Long Beach Post · 2026-12-02, updated 2026-12-04
+via Long Beach Post · 2026-12-02, updated 2026-12-07
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01161830/35773d3f-6b6d-4bea-8a57-6852dd182449-550771-hvy8pue2-210863-NhknYoVv-1024x625.jpg)
 
@@ -887,14 +897,4 @@ via Long Beach Post · 2026-11-16, updated 2026-11-19
 Court records show Rodney Rosenstein lived lavishly while allegedly scamming tenants, workers, government agencies and banks out of millions.
 
 The post [CEO of homeless housing charity tried to flee on his yacht before his arrest, prosecutors say](https://lbpost.com/news/ceo-flee-yacht-homeless-housing-charity-fraud-helpful-housing) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-15, updated 2026-11-18
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Daniel-Kakooza-awaits-the-snap-in-4th-quarter.png?fit=1024%2C595&ssl=1)
-
-LAKE BALBOA – One of the most underrated elements of football is the energy a team brings to pre-game warmups. The King-Drew Magnet High School Eagles (from the Willowbrook section \[…\]
-
-The post [Stalled Offensive Drives, Rain, Flat Defense, Plague Birmingham in 36-15 loss to King/Drew](https://sanfernandosun.com/2026/11/14/stalled-offensive-drives-rain-flat-defense-plague-birmingham-in-36-15-loss-to-king-drew/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 
