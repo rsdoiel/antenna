@@ -1,14 +1,56 @@
 ---
 title: "Planet"
 description: "News from Europe, the Americas and the rest of the world beyond the Pacific Rim."
-pubDate: Mon, 07 Dec 2026 14:32:03 GMT
+pubDate: Mon, 07 Dec 2026 15:37:03 GMT
 aggregateOf: "planet.md"
-dateModified: Mon, 07 Dec 2026 14:32:36 GMT
-itemCount: 3082
+dateModified: Mon, 07 Dec 2026 15:55:34 GMT
+itemCount: 3091
 generator: antenna/0.2.3
 ---
 
 # Planet
+
+## [Can Netflix's 'Tantara' keep viewers hooked for 22 episodes?](https://www.koreatimes.co.kr/entertainment/20261208/can-netflixs-tantara-keep-viewers-hooked-for-22-episodes?utm_source=rss)
+
+via Korea Times · 2026-12-07
+
+In 2026, Netflix continued to bring a diverse range of Korean content to audiences around the world. Set to close out the year is its original series “Tantara.” The distinctly Korean production boasts an impressive lineup, from the pairing of actors Song Hye-kyo and Gong Yoo to the collaboration between screenwriter Noh Hee-kyung and director Lee Yoon-jung. Long considered one of the year's most anticipated releases, the series will meet viewers with an unusually lengthy run of 22 episodes. Set in Korea's entertainment industry from the 1960s through the 1980s, when violence and brutality were rampant, “Tantara” tells the story of people who had little but threw themselves into pursuing their dreams of success. The production budget is reportedly as high as 80 billion won ($60.7 million). Spanning the decades from the 1960s, when people struggled with the scars of war and poverty, to the early 1980s, when violence coexisted with the glamour behind the scenes, the series offers a sweeping portrait of lives shaped by a turbulent era. The combination of its creative team and cast i
+
+## [Mr Price operator pleads guilty to breach of pricing laws](https://www.rte.ie/news/ireland/2026/1207/1602009-mr-price-breach/)
+
+via RTÉ News · 2026-12-07
+
+The operator of discount store chain Mr Price has pleaded guilty to six counts of failing to indicate unit pricing on products for sale in some of its stores in Kildare and Mayo.
+
+## [Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
+
+## [Rooney inquest told no explanation for car lock being cut](https://www.rte.ie/news/ireland/2026/1207/1602002-private-sean-rooney-inquest/)
+
+via RTÉ News · 2026-12-07
+
+A Detective Garda has told the inquest into the death of Private Seán Rooney that he cannot explain why the lock on the rear tailgate of the vehicle he was driving, was cut.
+
+## [UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.
+
+## [Elon Musk's Tesla and SpaceX call off talks over mega-merger](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+A combination of the two companies would have marked one of the largest mergers in history.
+
+## [Zelensky comes to UK with 'stark warning' on Russia](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
 
 ## [Rare 1950s home movies of Korea head to the screen in Busan](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261207/rare-1950s-home-movies-of-korea-head-to-the-screen-in-busan?utm_source=rss)
 
@@ -574,11 +616,11 @@ via Korea Times · 2026-12-07
 
 Incheon is campaigning on every front to host the 2028 Group of 20 (G20) Leaders’ Summit. Over the past few weeks, it has asked envoys from 36 countries for support, and 135 groups and the city council have backed the bid. The city is one of five regions competing for the opportunity, alongside Busan, Jeju Island, North Gyeongsang Province and the newly merged Jeonnam-Gwangju Special Metropolitan City. The central government has not yet opened the bidding, though it is expected soon. Incheon’s supporters point to its airport, convention facilities and event record. The challenge is political rather than logistical, however, as rivals are likely to repeat the regional-balance argument that sank its 2025 bid to host the Asia-Pacific Economic Cooperation (APEC) summit. 18 years after Seoul Korea will host the G20 meeting in November 2028, the first time since Seoul held the event in 2010. The Johannesburg leaders’ declaration, adopted Nov. 22, 2025, formalized the host nation and set the sequence for the United States this year, the United Kingdom in 2027 and Korea in 2028. President
 
-## [UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
+## [Two convicted murderers resentenced by Court of Appeal](https://www.rte.ie/news/courts/2026/1207/1601998-men-resentence-court-of-appeal/)
 
-via BBC, US & Canada · 2026-12-07
+via RTÉ News · 2026-12-07
 
-The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.
+Two men, who were convicted as teenagers for separate murders, have been resentenced after a significant guideline judgment by the Court of Appeal.
 
 ## [Two convicted murderers resentenced by Court of Appeal](https://www.rte.ie/news/2026/1207/1601998-men-resentence-court-of-appeal/)
 
@@ -591,6 +633,12 @@ Two men, who were convicted as teenagers for separate murders, have been resente
 via BBC, US & Canada · 2026-12-07
 
 Residents near the Didcot barracks, home to Army bomb disposal experts, were evacuated on Sunday.
+
+## [Rapper Nemzzz on holding on to his Mancunian roots on a global stage](https://www.bbc.co.uk/news/articles/c6p3e8nx32l2o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+The 22-year-old's in the middle of a world tour and his track with Travis Scott is in Grand Theft Auto 6.
 
 ## ['A dream come true' - from Cork to Everest by bike](https://www.rte.ie/news/2026/1207/1601990-a-dream-come-true-from-cork-to-everest-by-bike/)
 
@@ -624,23 +672,11 @@ via RTÉ News · 2026-12-07
 
 Torrential rain and strong winds have flooded or damaged more than 100,000 tents sheltering displaced Palestinians in Gaza in the past week, local authorities said, declaring over 1,000 displacement sites disaster areas.
 
-## [Elon Musk's Tesla and SpaceX call off talks over mega-merger](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-12-07
-
-A combination of the two companies would have marked one of the largest mergers in history.
-
 ## [Stonehenge to hold weddings inside stone circle from 2027](https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-07
 
 English Heritage will open bookings for weddings at Stonehenge from January.
-
-## [Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-12-07
-
-Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
 
 ## [Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order](https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/)
 
@@ -680,17 +716,35 @@ via BBC, US & Canada · 2026-12-07
 
 The Everton and England goalkeeper admitted driving his supercar without due care and attention.
 
-## [Guterres: International humanitarian law under serious attack worldwide](https://news.un.org/feed/view/en/story/2026/12/1168944)
-
-via United Nations, Top Stories · 2026-12-07
-
-The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.
-
 ## [Humanitarians seek $37 billion for aid operations in 2027](https://news.un.org/feed/view/en/story/2026/12/1168943)
 
 via United Nations, Top Stories · 2026-12-07
 
 The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.
+
+## [Security Council Live: Myanmar crisis in the spotlight](https://news.un.org/feed/view/en/story/2026/12/1168947)
+
+via United Nations, Top Stories · 2026-12-07
+
+Following a spate of recent deadly airstrikes and rising violence in Myanmar, the Security Council will hear briefings on the current situation on the ground on Monday.
+
+## [Lebanon: Two years after conflict, return is not recovery for displaced families](https://news.un.org/feed/view/en/story/2026/12/1168946)
+
+via United Nations, Top Stories · 2026-12-07
+
+Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.
+
+## [DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence](https://news.un.org/feed/view/en/story/2026/12/1168945)
+
+via United Nations, Top Stories · 2026-12-07
+
+Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.
+
+## [Guterres: International humanitarian law under serious attack worldwide](https://news.un.org/feed/view/en/story/2026/12/1168944)
+
+via United Nations, UN Affairs · 2026-12-07
+
+The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.
 
 ## [Pope: We must disarm hearts, words, hands so peace may spread](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html)
 
@@ -905,6 +959,12 @@ US stocks opened for their first 23-hour session in Asia, ushering in a new era 
 via RTÉ News · 2026-12-07
 
 Minister for Health Jennifer Carroll MacNeill has denied that she contacted a former HSE Chief Executive to have a person reinstated on a treatment list.
+
+## ['We're struggling to afford visiting our tiny baby in hospital'](https://www.bbc.co.uk/news/articles/cmewv8g2zvx7o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-07
+
+Elijah has spent more than 100 days in three hospitals after being born at 29 weeks.
 
 ## [Otters make 'remarkable' return to rivers in Wales after 50 years](https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss)
 
@@ -7459,12 +7519,6 @@ via Korea Times · 2026-12-01
 
 Kai and Sehun of K-pop boy band EXO had heard for years that the two of them would make a striking unit. When Sehun finally brought it up over a meal, it turned out Kai had been thinking the same thing. That conversation led to the formation of EXO-KASE, a duo SM Entertainment bills as a "visual performance unit." Its first EP, "Waking Up The City," arrives at 6 p.m. Tuesday along with the music video for the title track. "People around us often said it would look cool if Kai and I formed a unit, and I'd thought so for a long time too," Sehun said in a written Q&A provided by the agency. "We said, 'Should we really do it?' and pitched it to the company ourselves. They gladly took it on." Both born in 1994, Kai and Sehun debuted with EXO in 2012. Sehun previously released music with bandmate Chanyeol as EXO-SC, while Kai launched his solo career in 2020. The new unit follows EXO's eighth full album, "REVERXE," released in January, and a world tour that wrapped with encore shows in Seoul in November, where the two previewed part of their new choreography. Kai said the timing was part of the
 
-## [Lee's office releases photo of his hiking books to counter online allegations](https://www.koreatimes.co.kr/southkorea/20261201/lees-office-releases-photo-of-his-hiking-books-to-counter-online-allegations?utm_source=rss)
-
-via Korea Times · 2026-12-01
-
-The presidential office on Tuesday released a photo of hiking boots owned by President Lee Jae Myung, marking a rare departure from the long-held protocol of keeping the president's personal information, albeit how insignificant, a secret to counter online allegations that he had lied about their age. The khaki hiking boots came into focus when one of their soles nearly came detached while he was talking to reporters during a hiking trip on Sunday to Mount Bugak, which overlooks Cheong Wa Dae. Surprised by the incident, reporters asked how old the boots were, and Lee responded that they might be about 20 years old. Online accusations of Lee lying about the age of his boots emerged quickly, claiming the model he was seen wearing was only introduced to the market in 2018. Such apparently groundless, if not blind, criticism and accusations prompted the presidential office to break tradition and reveal, possibly for the first time, the exact details of the president's hiking shoes. Releasing an image of the label on the boots with their brand name, model number and size, the presidential offi
-
 ## [TD apologises during first plinth appearance in two years](https://www.rte.ie/news/2026/1201/1601313-eoin-hayes-politics/)
 
 via RTÉ News · 2026-12-01, updated 2026-12-02
@@ -7685,6 +7739,12 @@ via United Nations, Top Stories · 2026-12-01, updated 2026-12-07
 
 UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.
 
+## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
+
+via United Nations, Economic Development · 2026-12-01, updated 2026-12-07
+
+It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.
+
 ## [Search for Syria’s 250,000 missing crucial for peace and stability](https://news.un.org/feed/view/en/story/2026/12/1168908)
 
 via United Nations, Top Stories · 2026-12-01, updated 2026-12-07
@@ -7696,12 +7756,6 @@ Around 250,000 people are still missing in Syria and determining what happened t
 via United Nations, Top Stories · 2026-12-01, updated 2026-12-07
 
 Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.
-
-## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
-
-via United Nations, Economic Development · 2026-12-01, updated 2026-12-07
-
-It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.
 
 ## [World’s deepest lake sends telltale climate signals as UN Water Conference nears](https://news.un.org/feed/view/en/story/2026/12/1168913)
 

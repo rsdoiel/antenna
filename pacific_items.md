@@ -3,8 +3,8 @@ title: "Pacific"
 description: "News from Hawaiʻi, Micronesia, Oceania and the Pacific Rim."
 pubDate: Mon, 07 Dec 2026 14:19:56 GMT
 aggregateOf: "pacific.md"
-dateModified: Mon, 07 Dec 2026 14:31:52 GMT
-itemCount: 2751
+dateModified: Mon, 07 Dec 2026 15:55:15 GMT
+itemCount: 2753
 generator: antenna/0.2.3
 ---
 
@@ -15,6 +15,12 @@ generator: antenna/0.2.3
 via Rappler · 2026-12-07
 
 It took researchers nearly a decade to map the ecosystem, which could be even larger, potentially reaching 20,000 square kilometers, because its northern limits have yet to be fully mapped
+
+## [Family says UP student Basti Roque died from hazing \| The wRap](https://www.rappler.com/video/daily-wrap/december-7-2026/)
+
+via Rappler · 2026-12-07
+
+Today’s headlines: Basti Roque, Super El Niño, Fuel prices
 
 ## [Enra: The Marshall Islands’ experiment](https://www.pacificislandtimes.com/post/enra-the-marshall-islands-experiment)
 
@@ -27,6 +33,12 @@ The Marshall Islands recently embarked on an economic experiment that turns its 
 via Rappler · 2026-12-07
 
 PRESS RELEASE: The Professional Regulation Commission (PRC) announces that 356 out of 473 passed the Occupational Therapists Computer-Based Licensure Examination
+
+## [Amid group tour ban, MAC confirms self-organized China tours allowed](https://focustaiwan.tw/politics/202612070022)
+
+via CNA · 2026-12-07
+
+Taipei, Dec. 7 (CNA) Taiwan has banned group tours to China for nearly three years, but Taiwan's top China affairs official confirmed Monday that Taiwanese travelers can still have licensed domestic travel agencies arrange self-organized group trips there.
 
 ## [LIVE UPDATES: Rodrigo Duterte on trial at the ICC](https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/)
 
@@ -185,17 +197,17 @@ JERUSALEM — Gadi Eisenkot, the ex-military chief seeking to oust Prime Ministe
 
 The post [Israel’s Eisenkot announces new government, set to unseat Netanyahu](https://www.hawaiitribune-herald.com/2026/12/07/nation-world-news/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
 
-## [\[Rappler’s Best\] Davao’s infamous mayors](https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/)
-
-via Rappler · 2026-12-07
-
-The Dutertes are in the dock against the backdrop of a polarized nation that will be electing its new president in less than two years
-
 ## [Tech stocks dominate trading as Wall Street’s 23-hour day begins](https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/)
 
 via Japan Times · 2026-12-07
 
 Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.
+
+## [\[Rappler’s Best\] Davao’s infamous mayors](https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/)
+
+via Rappler · 2026-12-07
+
+The Dutertes are in the dock against the backdrop of a polarized nation that will be electing its new president in less than two years
 
 ## [Man indicted over theft of trade secrets shared with Chinese company](https://focustaiwan.tw/society/202612070016)
 
@@ -215,7 +227,7 @@ via CNA · 2026-12-07
 
 Taoyuan, Dec. 7 (CNA) Taoyuan Metro Corp. will upgrade its mobile payment system starting Tuesday in a move aimed at enabling contactless payments at every gate across the network by March 2027, it said Monday.
 
-## [Japan to revamp school curricula in response to AI, evolving labor market](https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/)
+## [Japan to revamp school curricula in response to AI and evolving labor market](https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/)
 
 via Japan Times · 2026-12-07
 
@@ -305,7 +317,7 @@ via FSM National Government · 2026-12-07
 
 PALIKIR, Pohnpei — December 7, 2026 — His Excellency Wesley W. Simina, President of the Federated States of Micronesia (FSM), alongside Vice President Aren B. Palik, received the members of the Committee to Wait following the Opening of the 5th Special Session of Congress to discuss pending legislative measures and key national priorities that needs \[…\]
 
-## [Osaka aquarium resumes public viewings of sea otters after 9 years](https://www.japantimes.co.jp/news/2026/12/07/japan/osaka-aquarium-sea-otters/)
+## [Osaka aquarium resumes public viewings of sea otters after nine years](https://www.japantimes.co.jp/news/2026/12/07/japan/osaka-aquarium-sea-otters/)
 
 via Japan Times · 2026-12-07
 

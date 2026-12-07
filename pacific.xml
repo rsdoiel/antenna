@@ -5,7 +5,7 @@
     <title><![CDATA[Pacific]]></title>
     <description><![CDATA[News from Hawaiʻi, Micronesia, Oceania and the Pacific Rim.]]></description>
     <link>https://rsdoiel.github.io/antenna/pacific.xml</link>
-    <lastBuildDate>07 Dec 26 06:31 -0800</lastBuildDate>
+    <lastBuildDate>07 Dec 26 07:55 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -26,6 +26,27 @@
       <category>marine science</category>
       <category>oceans</category>
       <pubDate>Mon, 07 Dec 2026 14:19:56 +0000</pubDate>
+    </item>    <item>
+      <title>Family says UP student Basti Roque died from hazing | The wRap</title>
+      <link>https://www.rappler.com/video/daily-wrap/december-7-2026/</link>
+      <description>
+        <![CDATA[Today’s headlines: Basti Roque, Super El Niño, Fuel prices]]>
+      </description>
+      <source:markdown>Today’s headlines: Basti Roque, Super El Niño, Fuel prices</source:markdown>
+      <dc:creator>Rappler.com</dc:creator>
+      <category>Editors&#39; Pick</category>
+      <category>National News</category>
+      <category>Philippine News</category>
+      <category>Top 5 News Today</category>
+      <category>Video</category>
+      <category>fraternity hazings</category>
+      <category>Israel</category>
+      <category>Meta Platforms</category>
+      <category>Middle East crisis impact</category>
+      <category>oil and gas industry</category>
+      <category>power and water</category>
+      <category>University of the Philippines</category>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
     </item>    <item>
       <title>Enra: The Marshall Islands’ experiment</title>
       <link>https://www.pacificislandtimes.com/post/enra-the-marshall-islands-experiment</link>
@@ -52,6 +73,15 @@
       <category>licensure examinations in PH</category>
       <category>Professional Regulation Commission</category>
       <pubDate>Mon, 07 Dec 2026 12:56:19 +0000</pubDate>
+    </item>    <item>
+      <title>Amid group tour ban, MAC confirms self-organized China tours allowed</title>
+      <link>https://focustaiwan.tw/politics/202612070022</link>
+      <description>
+        <![CDATA[Taipei, Dec. 7 (CNA) Taiwan has banned group tours to China for nearly three years, but Taiwan's top China affairs official confirmed Monday that Taiwanese travelers can still have licensed domestic travel agencies arrange self-organized group trips there.]]>
+      </description>
+      <source:markdown>Taipei, Dec. 7 (CNA) Taiwan has banned group tours to China for nearly three years, but Taiwan&#39;s top China affairs official confirmed Monday that Taiwanese travelers can still have licensed domestic travel agencies arrange self-organized group trips there.</source:markdown>
+      <guid isPermaLink="false">cid://CNA/20261207/202612070022</guid>
+      <pubDate>Mon, 07 Dec 2026 12:54:50 +0000</pubDate>
     </item>    <item>
       <title>LIVE UPDATES: Rodrigo Duterte on trial at the ICC</title>
       <link>https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/</link>
@@ -377,6 +407,16 @@ The post [Israel’s Eisenkot announces new government, set to unseat Netanyahu]
       <category>Nation and World News</category>
       <pubDate>Mon, 07 Dec 2026 10:05:00 +0000</pubDate>
     </item>    <item>
+      <title>Tech stocks dominate trading as Wall Street’s 23-hour day begins</title>
+      <link>https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/</link>
+      <description>
+        <![CDATA[Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.]]>
+      </description>
+      <source:markdown>Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.</source:markdown>
+      <guid isPermaLink="false">cid://https://www.japantimes.co.jp/article/650053/</guid>
+      <category>BUSINESS</category>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+    </item>    <item>
       <title>[Rappler’s Best] Davao’s infamous mayors</title>
       <link>https://www.rappler.com/voices/newsletters/best-davao-mayors-simultaneous-sara-duterte-impeachment-rodrigo-icc-trial/</link>
       <description>
@@ -394,16 +434,6 @@ The post [Israel’s Eisenkot announces new government, set to unseat Netanyahu]
       <category>Rodrigo Duterte</category>
       <category>Sara Duterte</category>
       <category>Sara Duterte impeachment</category>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Tech stocks dominate trading as Wall Street’s 23-hour day begins</title>
-      <link>https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/</link>
-      <description>
-        <![CDATA[Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.]]>
-      </description>
-      <source:markdown>Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.</source:markdown>
-      <guid isPermaLink="false">cid://https://www.japantimes.co.jp/article/650053/</guid>
-      <category>BUSINESS</category>
       <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
     </item>    <item>
       <title>Man indicted over theft of trade secrets shared with Chinese company</title>
@@ -445,7 +475,7 @@ The post [Israel’s Eisenkot announces new government, set to unseat Netanyahu]
       <guid isPermaLink="false">cid://CNA/20261207/202612070015</guid>
       <pubDate>Mon, 07 Dec 2026 09:47:31 +0000</pubDate>
     </item>    <item>
-      <title>Japan to revamp school curricula in response to AI, evolving labor market</title>
+      <title>Japan to revamp school curricula in response to AI and evolving labor market</title>
       <link>https://www.japantimes.co.jp/news/2026/12/07/japan/japan-school-curricula-revamp/</link>
       <description>
         <![CDATA[Changes to subjects such as Japanese, science and social studies are designed to equip students with solid knowledge to discern information accuracy.]]>
@@ -598,7 +628,7 @@ The post [Israel’s Eisenkot announces new government, set to unseat Netanyahu]
       <category>Gov News</category>
       <pubDate>Mon, 07 Dec 2026 07:40:45 +0000</pubDate>
     </item>    <item>
-      <title>Osaka aquarium resumes public viewings of sea otters after 9 years</title>
+      <title>Osaka aquarium resumes public viewings of sea otters after nine years</title>
       <link>https://www.japantimes.co.jp/news/2026/12/07/japan/osaka-aquarium-sea-otters/</link>
       <description>
         <![CDATA[Having received four otters from Alaska, Kaiyukan was able to restart its sea otter display after it had ended in 2017.]]>

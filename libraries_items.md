@@ -1,14 +1,22 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Mon, 07 Dec 2026 13:00:33 GMT
+pubDate: Mon, 07 Dec 2026 14:51:04 GMT
 aggregateOf: "libraries.md"
-dateModified: Mon, 07 Dec 2026 14:45:45 GMT
-itemCount: 67
+dateModified: Mon, 07 Dec 2026 15:54:43 GMT
+itemCount: 68
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
+
+via Library Jounral · 2026-12-07
+
+Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
+
+The post [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
 ## [Surfacing Memories of the Early Internet In Our Web Archives](https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/)
 
@@ -26,7 +34,7 @@ The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitc
 
 ## [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/)
 
-via Library Jounral · 2026-12-04
+via Library Jounral · 2026-12-04, updated 2026-12-07
 
 Direct to Primary Source: Sans AI Info Page (via RMIT) Media Reports From The Register Australia’s RMIT University has created a “machine resistant” font it claims AI scrapers can’t read. Launched in collaboration with ad agency TBWA and the Australian Writers’ Guild, SANS AI relies on a Chrome extension that swaps each on-screen character for \[…\]
 
@@ -34,7 +42,7 @@ The post [Report: ‘AI-Proof’ Font Launched by Australian University](https:/
 
 ## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
 
-via Library Jounral · 2026-12-04
+via Library Jounral · 2026-12-04, updated 2026-12-07
 
 From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
 
@@ -50,7 +58,7 @@ The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections 
 
 ## [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-04
+via Library Jounral · 2026-12-03, updated 2026-12-07
 
 Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote \[…\]
 
@@ -58,7 +66,7 @@ The post [NIH Director’s Statement on NIH Support of Preprints; Draft Policy C
 
 ## [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-04
+via Library Jounral · 2026-12-03, updated 2026-12-07
 
 From Rutgers University: More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support. The researchers, who examined how people use artificial intelligence (AI) in their daily lives, also found people rarely challenge the generative AI chatbot’s answers to questions involving politics, government and law. In an analysis \[…\]
 
@@ -66,7 +74,7 @@ The post [What Are People Asking ChatGPT? Researchers Examine Millions of Conver
 
 ## [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-04
+via Library Jounral · 2026-12-03, updated 2026-12-07
 
 From Agence France Presse (AFP): Sketches and other documents used during the creation of global video game phenomenon “GTA VI” are set to join original manuscripts from France’s best-known authors and other literary treasures in the French National Library, the institution announced Thursday. The developer of Grand Theft Auto VI, Rockstar Games, has agreed to \[…\]
 
@@ -74,7 +82,7 @@ The post [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](
 
 ## [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-04
+via Library Jounral · 2026-12-03, updated 2026-12-07
 
 From STM: New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid \[…\]
 
@@ -90,7 +98,7 @@ The post [The Questions That Defined Scholarly Communication in 2026, and The On
 
 ## [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-04
+via Library Jounral · 2026-12-03, updated 2026-12-07
 
 From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid \[…\]
 
@@ -160,7 +168,7 @@ Topic
 
 ## [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/)
 
-via Library Jounral · 2026-12-02, updated 2026-12-04
+via Library Jounral · 2026-12-02, updated 2026-12-07
 
 From ULC: The Urban Libraries Council’s 2026 Library Insights Report draws on 2025 data from a record 126 member libraries, which together logged nearly 248 million visits, 388 million physical checkouts, and 415 million e-resources accessed. It analyzes data on budgets, staffing, operations, visitors, and programs, with snapshots on Al, summer reading, and library space \[…\]
 
@@ -223,7 +231,7 @@ The post [ARL Libraries Celebrate Native American Heritage Month 2026](https://w
 
 ## [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-01, updated 2026-12-04
+via Library Jounral · 2026-12-01, updated 2026-12-07
 
 New from Ithaka S+R. From the Introduction to the Report: Academic libraries build collections in the context of their parent institutions, primarily to support their research, teaching, and learning missions. They also serve a broader societal role by documenting and preserving cultural and scientific heritage to ensure that collections reflect a wide range of perspectives, \[…\]
 

@@ -3,8 +3,8 @@ title: "North America"
 description: "News from across North America."
 pubDate: Mon, 07 Dec 2026 14:27:36 GMT
 aggregateOf: "north_america.md"
-dateModified: Mon, 07 Dec 2026 14:30:56 GMT
-itemCount: 738
+dateModified: Mon, 07 Dec 2026 15:54:52 GMT
+itemCount: 739
 generator: antenna/0.2.3
 ---
 
@@ -44,9 +44,9 @@ Lucid flew us out to Silicon Valley to brief us on some upcoming developments an
 
 ## [ITVS recruits social media creators as public media storytellers](https://current.org/2026/12/itvs-recruits-social-media-creators-as-public-media-storytellers/?utm_source=rss&utm_medium=rss&utm_campaign=itvs-recruits-social-media-creators-as-public-media-storytellers)
 
-via Current, News for Public Media Orgs · 2026-12-07, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-12-07
 
-Videos produced through its Creators Lab aims to attract younger audiences to “Independent Lens” and PBS.
+Videos produced through its Creators Lab aim to attract younger audiences to _Independent Lens_ and PBS.
 
 The post [ITVS recruits social media creators as public media storytellers](https://current.org/2026/12/itvs-recruits-social-media-creators-as-public-media-storytellers/) appeared first on [Current](https://current.org).
 
@@ -59,6 +59,12 @@ The city of Boston is one of several communities suing over the rising cost of f
 _Every story has an economic angle. Want some in your inbox?_ _[Subscribe to our daily or weekly newsletter](https://www.marketplace.org/newsletters)_ _._
 
 _Marketplace Morning Report is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
+
+## [Do You Even Lift, Bro? A wellness episode for every kind of fed](https://federalnewsnetwork.com/fed-thread/2026/12/do-you-even-lift-bro-a-wellness-episode-for-every-kind-of-fed/)
+
+via Federal News Network · 2026-12-07
+
+You’ve committed to being healthier, but will your wellness plan survive any given weekday?
 
 ## [Trump’s ‘roaring’ economy shed 6,000 jobs last month. Some roar](https://www.sdstandardnow.com/home/trumps-soaring-economy-shed-6000-jobs-last-month-continuing-trend-of-meager-job-growth)
 
@@ -283,7 +289,7 @@ This episode, host Amy Scott visits an ice cream shop and a farm store that use 
 
 ## [Hundreds of SSA employees facing permanent, forced reassignments](https://federalnewsnetwork.com/workforce/2026/12/hundreds-of-ssa-employees-facing-permanent-forced-reassignments/)
 
-via Federal News Network · 2026-12-05
+via Federal News Network · 2026-12-05, updated 2026-12-07
 
 SSA issued reassignments to improve services and workloads in its teleservice center. But affected employees raise concerns about beneficiaries and morale.
 
@@ -316,7 +322,7 @@ _Read the stories in today’s episode:_
 
 ## [DHS releases $653M RFP for network, cloud and cyber contract](https://federalnewsnetwork.com/cybersecurity/2026/12/dhs-releases-653m-rfp-for-network-cloud-and-cyber-contract/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 DHS is accepting bids on a major security and operations contract that should allow the department to further consolidate key services and upgrade its defenses.
 
@@ -338,7 +344,7 @@ Colorado’s largest solar farm is online. [Xcel Energy](https://co.my.xcelenerg
 
 ## [Federal Movers & Shakers \| December 4, 2026](https://federalnewsnetwork.com/leadership-connect/2026/12/federal-movers-shakers-december-4/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 Tracking leadership changes across the federal government
 
@@ -354,13 +360,13 @@ The $7,500 US tax credit is gone, but some electric vehicles are thousands of do
 
 ## [AHRQ, NWS, Treasury aim to scale AI while managing risks](https://federalnewsnetwork.com/artificial-intelligence/2026/12/ahrq-nws-treasury-aim-to-scale-ai-while-managing-risks/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 Federal leaders are looking to solve different challenges with artificial intelligence, but all face similar challenges managing risks and scaling AI tools.
 
 ## [Recent outages are testing how well agencies’ systems perform when something goes wrong](https://federalnewsnetwork.com/technology-main/2026/12/recent-outages-are-testing-how-well-agencies-systems-perform-when-something-goes-wrong/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 "We will see more global outages caused by operational issues than cyber attacks," said Chris Nyhuis.
 
@@ -376,7 +382,7 @@ In the [Electrek Podcast](https://electrek.co/guides/electrek-podcast/), we dis
 
 ## [A recent DHS leak shows how vulnerable federal workers’ personal information is](https://federalnewsnetwork.com/cybersecurity/2026/12/a-recent-dhs-leak-shows-how-vulnerable-federal-workers-personal-information-is/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 "Just to help everyone's stress level drop down, this was a series of unfortunate events. We are not in the middle of a global cyber attack," said Ron Zayas.
 
@@ -404,13 +410,13 @@ The [BMW i3](https://electrek.co/guides/bmw-i3/), Tesla Model 3, Mercedes-Benz C
 
 ## [A new lawsuit seeks answers about what happened after Social Security data was accessed](https://federalnewsnetwork.com/litigation/2026/12/a-new-lawsuit-seeks-answers-about-what-happened-after-social-security-data-was-accessed/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 "The most important question that still exists is what actually happened to our personal information?" said Chioma Chukwu.
 
 ## [AZPM CEO Jack Gibson will retire](https://current.org/2026/12/azpm-ceo-jack-gibson-will-retire/?utm_source=rss&utm_medium=rss&utm_campaign=azpm-ceo-jack-gibson-will-retire)
 
-via Current, News for Public Media Orgs · 2026-12-04
+via Current, News for Public Media Orgs · 2026-12-04, updated 2026-12-07
 
 Gibson has led the organization for more than 20 years.
 
@@ -418,13 +424,13 @@ The post [AZPM CEO Jack Gibson will retire](https://current.org/2026/12/azpm-ceo
 
 ## [Democrats ask Trump to rescind executive order on federal contractors they call a ‘mob-boss’ tactic](https://federalnewsnetwork.com/contracting/2026/12/democrats-ask-trump-to-rescind-executive-order-on-federal-contractors-they-call-a-mob-boss-tactic/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 Their letter was directed to the Republican president as well as Attorney General Todd Blanche and Commerce Secretary Howard Lutnick.
 
 ## [New documents show the full costs of VA’s electronic health record contract](https://federalnewsnetwork.com/federal-newscast/2026/12/new-documents-show-the-full-costs-of-vas-electronic-health-record-contract/)
 
-via Federal News Network · 2026-12-04, updated 2026-12-05
+via Federal News Network · 2026-12-04, updated 2026-12-07
 
 The release comes after VA’s EHRM Program Manager Paul Lawrence and Oracle CEO Mike Sicilia testified before the House Veterans Affairs Committee in November.
 
@@ -496,7 +502,7 @@ A China-based Tesla representative told Bloomberg the company has “partial app
 
 ## [Arkansas TV will court donors in state’s northeast, northwest regions](https://current.org/2026/12/arkansas-tv-will-court-donors-in-states-northeast-northwest-regions/?utm_source=rss&utm_medium=rss&utm_campaign=arkansas-tv-will-court-donors-in-states-northeast-northwest-regions)
 
-via Current, News for Public Media Orgs · 2026-12-04
+via Current, News for Public Media Orgs · 2026-12-04, updated 2026-12-07
 
 The network lost donations after the commission attempted to cut ties with PBS last year.
 
@@ -622,7 +628,7 @@ His other Cybercab answers didn’t help. Shareholders asked how to insure the v
 
 ## [Trans military ban lawsuit expands to thousands of troops](https://federalnewsnetwork.com/defense-main/2026/12/trans-military-ban-lawsuit-expands-to-thousands-of-troops/)
 
-via Federal News Network · 2026-12-03, updated 2026-12-05
+via Federal News Network · 2026-12-03, updated 2026-12-07
 
 The ruling comes as the Supreme Court on Friday will consider the government’s request that it step in to adjudicate the case.
 
@@ -656,7 +662,7 @@ Some Texas homeowners could get whole-home battery backup and earn $2,100 in ele
 
 ## [Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds](https://federalnewsnetwork.com/agency-oversight/2026/12/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/)
 
-via Federal News Network · 2026-12-03, updated 2026-12-05
+via Federal News Network · 2026-12-03, updated 2026-12-07
 
 The report said deportation officers hired between August 2025 and July 2026 “received up to 45 percent less in-person basic training before deploying."
 
@@ -672,7 +678,7 @@ Toyota is sweetening the deal on its bigger bZ Woodland this month with $1,000 o
 
 ## [NSA’s cryptography warning a ‘strategic call to arms’](https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/)
 
-via Federal News Network · 2026-12-03, updated 2026-12-05
+via Federal News Network · 2026-12-03, updated 2026-12-07
 
 While AI is unlikely to break encryption tomorrow, cyber leaders say organizations should prioritize upgrading to post-quantum standards.
 
@@ -836,7 +842,7 @@ Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean th
 
 ## [Diane Rehm reveals cancer diagnosis, will prepare for end of life](https://current.org/2026/12/diane-rehm-reveals-cancer-diagnosis-will-prepare-for-end-of-life/?utm_source=rss&utm_medium=rss&utm_campaign=diane-rehm-reveals-cancer-diagnosis-will-prepare-for-end-of-life)
 
-via Current, News for Public Media Orgs · 2026-12-03, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-12-03, updated 2026-12-07
 
 “I plan to do as much physically, emotionally and spiritually as I can,” she said in a video.
 
@@ -1087,7 +1093,7 @@ via Federal News Network · 2026-12-02, updated 2026-12-03
 
 ## [NFL long snapper to wear cleats with WBUR, NPR logos](https://current.org/2026/12/nfl-long-snapper-to-wear-cleats-with-wbur-npr-logos/?utm_source=rss&utm_medium=rss&utm_campaign=nfl-long-snapper-to-wear-cleats-with-wbur-npr-logos)
 
-via Current, News for Public Media Orgs · 2026-12-02, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-12-02, updated 2026-12-07
 
 “I take pride in being a sustaining listener to the member station that brought me to public radio,” said Joe Cardona of the Los Angeles Rams.
 
@@ -1718,7 +1724,7 @@ This episode of Fed Thread helps untangle the web of the human mind under pressu
 
 ## [Comings and goings: Texas Newsroom appoints managing editor, The Moth names editorial director …](https://current.org/2026/11/comings-and-goings-texas-newsroom-appoints-managing-editor-the-moth-names-editorial-director/?utm_source=rss&utm_medium=rss&utm_campaign=comings-and-goings-texas-newsroom-appoints-managing-editor-the-moth-names-editorial-director)
 
-via Current, News for Public Media Orgs · 2026-11-30, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-11-30, updated 2026-12-07
 
 Ana Campbell stepped up to managing editor for The Texas Newsroom.
 
@@ -3470,7 +3476,7 @@ GAO found ICE has spent more than $3 billion on facilities since 2025.
 
 ## [Arlene Engelhardt, WMNF producer who led Pacifica as executive director, dies at 87](https://current.org/2026/11/arlene-engelhardt-wmnf-producer-who-led-pacifica-as-executive-director-dies-at-87/?utm_source=rss&utm_medium=rss&utm_campaign=arlene-engelhardt-wmnf-producer-who-led-pacifica-as-executive-director-dies-at-87)
 
-via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-07
 
 Her attempts to cut spending at Pacifica’s five stations triggered protests and a labor dispute.
 
@@ -3556,7 +3562,7 @@ It’s time for the biggest shopping event of the year! With [Amazon’s full Bl
 
 ## [Bridge Fund commits $2 million, including grant expanding emergency alerts](https://current.org/2026/11/bridge-fund-commits-2-million-including-grant-expanding-emergency-alerts/?utm_source=rss&utm_medium=rss&utm_campaign=bridge-fund-commits-2-million-including-grant-expanding-emergency-alerts)
 
-via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-07
 
 FPREN will receive $1.2 million from the Public Media Bridge Fund to expand its public safety model.
 
@@ -3601,7 +3607,7 @@ via Electrek Feed · 2026-11-23, updated 2026-12-07
 
 ## [Comings and goings: WXXI VP to retire, former NYPR CEO takes new role …](https://current.org/2026/11/comings-and-goings-wxxi-vp-to-retire-former-nypr-ceo-takes-new-role/?utm_source=rss&utm_medium=rss&utm_campaign=comings-and-goings-wxxi-vp-to-retire-former-nypr-ceo-takes-new-role)
 
-via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-11-23, updated 2026-12-07
 
 Kathy Reed will retire as VP of development for WXXI.
 
@@ -4051,7 +4057,7 @@ GAO found the departments of Justice and Housing and Urban Development and NASA 
 
 ## [How stations are using ‘Crime and Punishment’ to spark local conversations](https://current.org/2026/11/how-stations-are-using-crime-and-punishment-to-spark-local-conversations/?utm_source=rss&utm_medium=rss&utm_campaign=how-stations-are-using-crime-and-punishment-to-spark-local-conversations)
 
-via Current, News for Public Media Orgs · 2026-11-20, updated 2026-12-04
+via Current, News for Public Media Orgs · 2026-11-20, updated 2026-12-07
 
 “We hope to give our viewers an opportunity for a different kind of conversation and maybe even some progress on issues that are difficult," says director Lynn Novick.
 

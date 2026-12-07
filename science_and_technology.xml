@@ -5,10 +5,73 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>07 Dec 26 06:43 -0800</lastBuildDate>
+    <lastBuildDate>07 Dec 26 07:55 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Google doubles API prices for Gemini coding models</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004</link>
+      <description>
+        <![CDATA[Carbon and Argon launch discounts expire, with Flash users facing the same jump in January]]>
+      </description>
+      <source:markdown>Carbon and Argon launch discounts expire, with Flash users facing the same jump in January</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=248218&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315004</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 15:31:00 +0000</pubDate>
+    </item>    <item>
+      <title>What Can We Learn From the Absurdity of Boltzmann Brains?</title>
+      <link>https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/</link>
+      <description>
+        <![CDATA[Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            <p>The post <a href="https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/" target="_blank">What Can We Learn From the Absurdity of Boltzmann Brains?</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
+      </description>
+      <source:markdown>Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.
+
+The post [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
+      <dc:creator>Stephen Ornes</dc:creator>
+      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169816</guid>
+      <category>Physics</category>
+      <pubDate>Mon, 07 Dec 2026 15:30:54 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Heliophysics Prize</title>
+      <link>https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/</link>
+      <description>
+        <![CDATA[The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information [&#8230;]]]>
+      </description>
+      <source:markdown>The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information \[…\]</source:markdown>
+      <dc:creator>Bailey Light</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1070726</guid>
+      <category>Prizes, Challenges, and Crowdsourcing Program</category>
+      <category>Center of Excellence for Collaborative Innovation (CoECI)</category>
+      <category>CoECI News</category>
+      <category>Get Involved</category>
+      <category>Opportunities to Contribute to NASA Missions &#38; Get Involved</category>
+      <category>Prizes, Challenges, &#38; Crowdsourcing News</category>
+      <pubDate>Mon, 07 Dec 2026 15:19:57 +0000</pubDate>
+    </item>    <item>
+      <title>How Are Bird Eggs Breakable From the Inside Yet Strong Enough to Protect Developing Chicks? Scientists Finally Crack the Paradox</title>
+      <link>https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987/</link>
+      <description>
+        <![CDATA[A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles]]>
+      </description>
+      <source:markdown>A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/aTWEVUmDtlCQ9DorZYG-j13QNk0=/420x240/filters:focal(1724x969:1725x970)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b8/85/b885f3f1-3433-4d84-b878-b3b33acb2d62/eggs.jpg" length="5120430" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>HashiCorp&#39;s keys to the kingdom allegedly nicked in GitHub raid</title>
+      <link>https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969</link>
+      <description>
+        <![CDATA[Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears]]>
+      </description>
+      <source:markdown>Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1681829&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314969</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 14:45:00 +0000</pubDate>
+    </item>    <item>
       <title>Tech workers say AI means more work, more stress</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817</link>
       <description>
@@ -118,9 +181,13 @@
       <title>Fluffy stars, space rainbows, and the origin of carbon</title>
       <link>https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa</link>
       <description>
-        <![CDATA[Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+        <![CDATA[Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist <a href="https://carnegiescience.edu/bio/madeleine-mckenzie"target="_blank"   >Madeleine McKenzie</a> takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.<br/><br/><em>Interested in more space science? Email us at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org/"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
       </description>
-      <source:markdown>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
+      <source:markdown>Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
+
+_Interested in more space science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org)
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org/) _._
 
 See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
 

@@ -5,7 +5,7 @@
     <title><![CDATA[Healthy Eats]]></title>
     <description><![CDATA[Healthy eats and good eats, with recipes, cooking and food news.]]></description>
     <link>https://rsdoiel.github.io/antenna/food.xml</link>
-    <lastBuildDate>07 Dec 26 06:44 -0800</lastBuildDate>
+    <lastBuildDate>07 Dec 26 07:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -251,7 +251,7 @@ The post [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/) 
       <category>Growing Peppers</category>
       <pubDate>Sat, 05 Dec 2026 12:56:28 +0000</pubDate>
     </item>    <item>
-      <title>41 Winter Recipes To Distract You From 4:30 Sunsets</title>
+      <title>41 Winter Recipes to Distract You From 4:30 Sunsets</title>
       <link>https://www.bonappetit.com/recipes/slideshow/winter-recipes</link>
       <description>
         <![CDATA[Beef and barley stew, creamy polenta with roasted mushrooms, a really big chicken parm, and more recipes on our winter bucket list.]]>
@@ -298,12 +298,12 @@ The post [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/) 
       <category>Tools</category>
       <pubDate>Sat, 05 Dec 2026 00:18:08 +0000</pubDate>
     </item>    <item>
-      <title>Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged</title>
+      <title>Boarderie Makes Holiday Hosting Easy for the Charcuterie Challenged</title>
       <link>https://www.bonappetit.com/story/boarderie-review</link>
       <description>
-        <![CDATA[We tried Boarderie's holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.]]>
+        <![CDATA[We tried Boarderie’s holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.]]>
       </description>
-      <source:markdown>We tried Boarderie&#39;s holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.</source:markdown>
+      <source:markdown>We tried Boarderie’s holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.</source:markdown>
       <dc:creator>Wilder Davies</dc:creator>
       <guid isPermaLink="false">cid://6b12eee29865c0aef7446a30</guid>
       <category>Shopping</category>

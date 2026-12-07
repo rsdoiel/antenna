@@ -3,8 +3,8 @@ title: "Columns"
 description: "Blogs, columns and snapshots from around the web."
 pubDate: Sat, 01 Jun 2030 13:00:00 GMT
 aggregateOf: "columns.md"
-dateModified: Mon, 07 Dec 2026 14:42:35 GMT
-itemCount: 1341
+dateModified: Mon, 07 Dec 2026 15:54:23 GMT
+itemCount: 1346
 generator: antenna/0.2.3
 ---
 
@@ -26,15 +26,45 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
 
 ## [Interesting links December 03 - Paddington Marginton](https://christianheilmann.com/2026/12/03/interesting-links-december-3/)
 
-via Chris Heilmann's blog · 2026-12-09, updated 2026-12-05
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-07
 
 Some interesting links for today - Skydream making of and a file viewer in the browser.
 
 ## [Interesting links December 04 - Ich bin sauce](https://christianheilmann.com/2026/12/04/interesting-links-december-4/)
 
-via Chris Heilmann's blog · 2026-12-09, updated 2026-12-05
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-07
 
 Automated translation going wrong, the web without JavaScript, the world before AI got awkward.
+
+## [Interesting links December 07 - Resistance is futile](https://christianheilmann.com/2026/12/07/interesting-links-december-7/)
+
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-07
+
+A game about clock complications, Public Domain Art, Licenses and AI agents and HTML insertion APIs.
+
+## [Interesting links December 06 - Skip the latte](https://christianheilmann.com/2026/12/06/interesting-links-december-6/)
+
+via Chris Heilmann's blog · 2026-12-09, updated 2026-12-07
+
+Slopstrap is a CSS framework that makes sites lok AI generated, the future of personal software and a plain language guide to encryption.
+
+## [A Very Big Week In DC, Eisenkot Takes A Important Step Forward, Trump Gets Caught Stealing Money To Pay For His Imperial Building Projects, The Great Unraveling Continues](https://www.hopiumchronicles.com/p/a-very-big-week-in-dc-eisenkot-takes)
+
+via Hopium Chronicles blog · 2026-12-07
+
+Today, 115pm ET - Historian Phillips O’Brien join us live to talk Russia, Ukraine, the upcoming G20 and more.....
+
+## [Dean's LIVE with Pete Dominick: Lutnick Killed 60 Nvidia Probes and Quadrupled His Fortune. Todd Blanche Says Investigating That Isn’t His Job.](https://deanblundell.substack.com/p/deans-live-with-pete-dominick-lutnick)
+
+via Dean Blundell Substack · 2026-12-07
+
+Pete Dominick and I on Lutnick’s $7 billion glow-up, Blanche’s Sunday meltdown, and a CIA director who sold everyone out.
+
+## [BREAKING: TikTok Paid $300 Million for Violating Kids’ Privacy. Trump Stole The Money To Build An Arch To Himself.](https://deanblundell.substack.com/p/breaking-tiktok-paid-300-million)
+
+via Dean Blundell Substack · 2026-12-07
+
+DOJ hid a TikTok payout in a parks donation jar while Treasury leaned on banks to wire oil money to firms with no boards. The smash and grab presidency has 27 days left to empty the register.
 
 ---
 
@@ -1252,7 +1282,7 @@ The Nvidia scandal shows we can’t just hang tight until 2029.
 
 ## [Interesting links December 05 - Reading vs. Understanding](https://christianheilmann.com/2026/12/05/interesting-links-december-5/)
 
-via Chris Heilmann's blog · 2026-12-05
+via Chris Heilmann's blog · 2026-12-05, updated 2026-12-07
 
 Reading dystopian books and not implementing the findings, how to write for screenreaders, Wordpress down by 9%
 

@@ -1,14 +1,46 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Mon, 07 Dec 2026 14:00:00 GMT
+pubDate: Mon, 07 Dec 2026 15:31:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Mon, 07 Dec 2026 14:43:28 GMT
-itemCount: 550
+dateModified: Mon, 07 Dec 2026 15:55:50 GMT
+itemCount: 555
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Google doubles API prices for Gemini coding models](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Carbon and Argon launch discounts expire, with Flash users facing the same jump in January
+
+## [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/)
+
+via Quanta Magazine · 2026-12-07
+
+Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.
+
+The post [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
+
+## [NASA Heliophysics Prize](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/)
+
+via NASA breaking news · 2026-12-07
+
+The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026 Submission Open Date: January 19, 2027 Submission Deadline: March 5, 2027 For more information \[…\]
+
+## [How Are Bird Eggs Breakable From the Inside Yet Strong Enough to Protect Developing Chicks? Scientists Finally Crack the Paradox](https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987/)
+
+via Smithsonian Magazine · 2026-12-07
+
+A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles
+
+## [HashiCorp's keys to the kingdom allegedly nicked in GitHub raid](https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears
 
 ## [Tech workers say AI means more work, more stress](https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817)
 
@@ -68,7 +100,11 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 via NPR Short Wave · 2026-12-07
 
-Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
+Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
+
+_Interested in more space science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org)
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org/) _._
 
 See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
 
@@ -294,7 +330,7 @@ NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Wa
 
 ## [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)
 
-via Quanta Magazine · 2026-12-04, updated 2026-12-05
+via Quanta Magazine · 2026-12-04, updated 2026-12-07
 
 Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.
 
@@ -910,7 +946,7 @@ The naturally occurring climate swing is extremely strong this season, and our w
 
 ## [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/)
 
-via Quanta Magazine · 2026-12-02, updated 2026-12-05
+via Quanta Magazine · 2026-12-02, updated 2026-12-07
 
 A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.
 
@@ -1434,7 +1470,7 @@ Generative apps' share grew fivefold on one network over 18 months, with uploads
 
 ## [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 
-via Quanta Magazine · 2026-11-30, updated 2026-12-05
+via Quanta Magazine · 2026-11-30, updated 2026-12-07
 
 The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
 
@@ -1956,7 +1992,7 @@ AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides 
 
 ## [Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter](https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/)
 
-via Quanta Magazine · 2026-11-25, updated 2026-12-05
+via Quanta Magazine · 2026-11-25, updated 2026-12-07
 
 Scientists are inventing new ways to search for the missing mass of the universe.
 

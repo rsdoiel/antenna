@@ -3,7 +3,7 @@ title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
 pubDate: Mon, 07 Dec 2026 13:33:50 GMT
 aggregateOf: "food.md"
-dateModified: Mon, 07 Dec 2026 14:44:52 GMT
+dateModified: Mon, 07 Dec 2026 15:54:33 GMT
 itemCount: 336
 generator: antenna/0.2.3
 ---
@@ -124,7 +124,7 @@ via Pepper Scale · 2026-12-05
 
 How to grow scotch bonnet peppers: when to start seeds, when to plant out where you live, spacing, containers, watering, feeding and when to pick the ripe pods.
 
-## [41 Winter Recipes To Distract You From 4:30 Sunsets](https://www.bonappetit.com/recipes/slideshow/winter-recipes)
+## [41 Winter Recipes to Distract You From 4:30 Sunsets](https://www.bonappetit.com/recipes/slideshow/winter-recipes)
 
 via Bon Appetet · 2026-12-05, updated 2026-12-07
 
@@ -136,11 +136,11 @@ via Taste of Home · 2026-12-05
 
 Time to break out your cookie press! These delectable spritz cookies are perfect for salted caramel lovers. I like to make them with Carnation caramel evaporated milk and [Whipzi salted caramel confectioners' sugar](https://www.tasteofhome.com/article/whipzi-flavored-powdered-sugar/) to amp up the caramel flavor, but you can use the regular varieties of both ingredients to make cookies that are just as delicious. —Sarah Farmer, Waukesha, Wisconsin
 
-## [Boarderie Makes Holiday Hosting Easy for the Charcuterarily Challenged](https://www.bonappetit.com/story/boarderie-review)
+## [Boarderie Makes Holiday Hosting Easy for the Charcuterie Challenged](https://www.bonappetit.com/story/boarderie-review)
 
 via Bon Appetet · 2026-12-04, updated 2026-12-07
 
-We tried Boarderie's holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.
+We tried Boarderie’s holiday charcuterie boards, which are delivered to your door fully built and ready for a crowd.
 
 ## [I Tried Every Holiday Creamer I Could Find, and These Are the 6 I’d Fill My Cart With](https://www.tasteofhome.com/collection/best-holiday-coffee-creamers/)
 

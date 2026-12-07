@@ -5,7 +5,7 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>07 Dec 26 06:46 -0800</lastBuildDate>
+    <lastBuildDate>07 Dec 26 07:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -21,6 +21,7 @@ Senate Bill 969, which was introduced by State Sen.</source:markdown>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=521782</guid>
       <category>News</category>
       <category>Westwood</category>
+      <category>db-story-a</category>
       <pubDate>Mon, 07 Dec 2026 02:34:11 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s water polo takes third straight NCAA title in record-breaking win</title>
@@ -70,7 +71,7 @@ UCLA – which lost out on an automatic bid to the national championship Saturda
       <category>Football</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-g</category>
       <pubDate>Sun, 06 Dec 2026 20:58:07 +0000</pubDate>
     </item>    <item>
       <title>‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message</title>
@@ -137,7 +138,7 @@ INDIANAPOLIS — Just under four minutes into the second half, senior defensive 
       <category>Football</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-c1</category>
+      <category>db-story-f1</category>
       <pubDate>Sun, 06 Dec 2026 05:54:52 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s soccer falls to Cornell, exits NCAA tournament</title>
@@ -153,7 +154,7 @@ No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.</source:markd
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-c2</category>
       <pubDate>Sun, 06 Dec 2026 04:50:07 +0000</pubDate>
     </item>    <item>
       <title>President Trump greeted by supporters and protesters in Simi Valley</title>
@@ -200,7 +201,7 @@ The livestreamed panel – called “What Is the Price of Free Speech on Campus?
       <category>Higher Education</category>
       <category>News</category>
       <category>breaking</category>
-      <category>db-story-b</category>
+      <category>db-story-h</category>
       <pubDate>Sun, 06 Dec 2026 03:01:15 +0000</pubDate>
     </item>    <item>
       <title>Westwood’s nightlife needs a shot in the arm. It’s time for students to advocate for it</title>
