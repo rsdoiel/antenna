@@ -47,6 +47,15 @@ fi
 PATH="${HOME}/bin:/usr/local/bin:/usr/bin"
 export PATH
 echo "$PATH"
+# Publishing commits and pushes the current branch, and only main is deployed.
+# Check before building so a wrong checkout is left untouched.
+if [ "$1" = "publish" ]; then
+	BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+	if [ "${BRANCH}" != "main" ]; then
+		echo "Refusing to publish from branch '${BRANCH}', switch to main" >&2
+		exit 1
+	fi
+fi
 build_site
 if [ "$1" = "publish" ]; then
 	make save
