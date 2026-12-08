@@ -1,14 +1,96 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Mon, 07 Dec 2026 09:00:00 GMT
+pubDate: Tue, 08 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Mon, 07 Dec 2026 14:30:25 GMT
-itemCount: 281
+dateModified: Tue, 08 Dec 2026 14:51:52 GMT
+itemCount: 279
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Supportive housing units were built to solve CA homelessness. Financial strain could wipe out many](https://laist.com/news/housing-homelessness/california-permanent-supportive-housing-homelessness-terner-center-study)
+
+via The LAist · 2026-12-08
+
+A new study finds that without new funding, about 10,500 units for chronically unhoused Californians could be lost.
+
+## [Investigations Newsletter: 11 Press Freedom Orgs Demand LAPD Drop Charges Against L.A. TACO Reporter](https://lataco.com/press-freedom-letter-charges)
+
+via L. A. Taco · 2026-12-08
+
+This isn’t the first time the LAPD has been put on notice. Or the second. Or the third. But hopefully this is the first time that they make things right.
+
+The post [Investigations Newsletter: 11 Press Freedom Orgs Demand LAPD Drop Charges Against L.A. TACO Reporter](https://lataco.com/press-freedom-letter-charges) appeared first on [L.A. TACO](https://lataco.com).
+
+## [LA County government reform stalls amid legal, political pressures](https://laist.com/news/politics/la-county-government-reform-stalls-amid-legal-political-pressures)
+
+via The LAist · 2026-12-08
+
+LA County government is undergoing its biggest changes ever, including creating an elected county executive position that would be tantamount to a mayor.
+
+## [California jury awards man $21.1M in disability discrimination case against In-N-Out](https://laist.com/news/california-jury-awards-man-21-1m-in-disability-discrimination-case-against-in-n-out)
+
+via The LAist · 2026-12-08
+
+Jonathan Williams got $1.1 million for emotional distress and $20 million in punitive damages on Friday. He was 15 when the company said it couldn't accommodate his crutch.
+
+## [California asks Congress for additional $3.5 billion for Olympics transport and security](https://laist.com/news/politics/california-asks-congress-for-additional-3-5-billion-for-olympics-transport-and-security)
+
+via The LAist · 2026-12-08
+
+The requests come as federal lawmakers face a Dec. 11 deadline to fund the government,
+
+## [SoCal's The Neighbourhood on the band's comeback and a Christmas song about grief](https://laist.com/news/arts-and-entertainment/socals-the-neighbourhood-comeback-christmas-song)
+
+via The LAist · 2026-12-08
+
+The Newbury Park-raised band's 'Sweater Weather' is the third song in Spotify history to reach 5 billion streams.
+
+## [Santa Clarita Transit’s Holiday Light Tour is Rolling in the Spirit of the Season](https://santaclarita.gov/blog/2026/12/07/santa-clarita-transits-holiday-light-tour-is-rolling-in-the-spirit-of-the-season/)
+
+via City of Santa Clarita · 2026-12-08
+
+Experience Holiday Light Displays, Décor and Fun Across the City All aboard! The Santa Clarita Transit annual Holiday Light Tour is ready to transport passengers into a world of holiday wonder! Join us December 18, 19 or 20 for this unique journey across town aboard one of our decorated City buses. This family-friendly tradition showcases \[…\]
+
+The post [Santa Clarita Transit’s Holiday Light Tour is Rolling in the Spirit of the Season](https://santaclarita.gov/blog/2026/12/07/santa-clarita-transits-holiday-light-tour-is-rolling-in-the-spirit-of-the-season/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [There’s a ‘hidden’ immigration court in an LA basement. Lawyers say it’s un-American](https://laist.com/news/politics/hidden-immigration-court-downtown-la-basement)
+
+via The LAist · 2026-12-07
+
+The judge appears only on screen in a tiny courtroom where no observers are allowed.
+
+## [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide)
+
+via L. A. Taco · 2026-12-07, updated 2026-12-08
+
+Our city's independent vino merchants dish on their favorite picks to bring to a party or pair with your holiday meals, including California's "ACAB"-stamped white, a spiced Spanish vermouth, and a bottle of sparkling blueberry wine from Maine.
+
+The post [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry](https://laist.com/news/health/trump-officials-issue-a-ban-on-synthetic-kratom-but-spare-plant-favored-by-supplement-industry)
+
+via The LAist · 2026-12-07
+
+Several chemicals derived from the opioid-like plant kratom will be banned under a new policy from President Donald Trump's administration.
+
+## [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santaclarita.gov/blog/2026/12/07/the-cube-brings-a-christmas-carol-to-life-on-ice/)
+
+via City of Santa Clarita · 2026-12-07, updated 2026-12-08
+
+Sixth Annual Holiday Ice Skating Show Returns December 11 and 12             Get ready to experience a beloved holiday classic like never before! The magic of “A Christmas Carol” is coming to The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint, for its Sixth Annual Holiday Skate Show. Watch as talented local \[…\]
+
+The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santaclarita.gov/blog/2026/12/07/the-cube-brings-a-christmas-carol-to-life-on-ice/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
+
+via Vandenberg Base News · 2026-12-07, updated 2026-12-08
+
+A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
+
+![A rocket launches](https://media.defense.gov/2026/Dec/07/2004041214/300/300/0/261205-F-XB588-3601.JPG)
 
 ## [Study Finds Problematic Media Use Patterns Common Among Young People](https://www.rand.org/news/press/2026/12/study-finds-problematic-media-use-patterns-common-among-young-people.html)
 
@@ -40,23 +122,31 @@ via The LAist · 2026-12-06
 
 The chicken and waffles joint was founded in Long Beach in 1975.
 
+## [Celebrating 39 Years of Santa Clarita](https://santaclarita.gov/blog/2026/12/05/celebrating-39-years-of-santa-clarita/)
+
+via City of Santa Clarita · 2026-12-05, updated 2026-12-08
+
+By City Manager Ken Striplin On December 15, 1987, Santa Clarita officially became a City, marking the beginning of a new chapter for our community. Our founders had a clear vision: local decisions should be made by the people who live here, with an emphasis on preserving our quality of life, protecting our neighborhoods and \[…\]
+
+The post [Celebrating 39 Years of Santa Clarita](https://santaclarita.gov/blog/2026/12/05/celebrating-39-years-of-santa-clarita/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
 ## [UCLA, Cal State LA under federal investigation for alleged housing discrimination](https://laist.com/news/education/ucla-cal-state-la-under-federal-investigation-for-alleged-housing-discrimination)
 
 via The LAist · 2026-12-05
 
 In letters to UCLA and Cal State LA, HUD flagged the university’s “living learning communities” as allegedly violating the Fair Housing Act.
 
+## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
+
+via The LAist · 2026-12-05, updated 2026-12-07
+
+The statue has been months in the making and is being covered in bronze to complete the piece.
+
 ## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
 
 via The LAist · 2026-12-05
 
 Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
-
-## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
-
-via The LAist · 2026-12-05
-
-The statue has been months in the making and is being covered in bronze to complete the piece.
 
 ## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
 
@@ -72,7 +162,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-07
+via Vandenberg Base News · 2026-12-05, updated 2026-12-08
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -92,7 +182,7 @@ The high-profile cases underscore persistent fraud in an industry that’s suppo
 
 ## [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/)
 
-via City of Santa Clarita · 2026-12-05
+via City of Santa Clarita · 2026-12-05, updated 2026-12-08
 
 City of Santa Clarita Processing Nine Applications The City of Santa Clarita received nine applications for the Bouquet Canyon Business Assistance Grant Program. The program was implemented to provide temporary, prospective financial assistance to eligible businesses operating within the designated Bouquet Canyon commercial corridor that experienced a measurable decline in revenue during the Bouquet Canyon \[…\]
 
@@ -112,7 +202,7 @@ And here's what to watch for in their new terms.
 
 ## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-05
+via L. A. Taco · 2026-12-04, updated 2026-12-08
 
 For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
 
@@ -132,7 +222,7 @@ As an LA County resident, you should have a say in where transit dollars are spe
 
 ## [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-05
+via L. A. Taco · 2026-12-04, updated 2026-12-08
 
 Plus fish and chips with a nori twist, Armenian shawarma in the Valley, and a new European-Californian restaurant by a Guatemalan, Grammy-winning sound-man.
 
@@ -192,7 +282,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-07
+via Vandenberg Base News · 2026-12-03, updated 2026-12-08
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -222,6 +312,14 @@ via The LAist · 2026-12-03
 
 Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
 
+## [Preserving a Passage Through History: Beale’s Cut](https://santaclarita.gov/blog/2026/12/03/preserving-a-passage-through-history-beales-cut/)
+
+via City of Santa Clarita · 2026-12-03, updated 2026-12-08
+
+By Mayor Laurene Weste There are places in Santa Clarita where history is not simply something we read about in books. It is something we can see, touch and experience firsthand. Tucked away in the rugged hills of Newhall Pass is one of our Valley’s most remarkable historical treasures, Beale’s Cut. This extraordinary passage through \[…\]
+
+The post [Preserving a Passage Through History: Beale’s Cut](https://santaclarita.gov/blog/2026/12/03/preserving-a-passage-through-history-beales-cut/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
 ## [Immigration advocates are turning to an obscure law to try to sue the Trump administration](https://laist.com/news/politics/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration)
 
 via The LAist · 2026-12-03
@@ -236,7 +334,7 @@ The Trump administration proposal calls for cutting sugar levels and boosting pr
 
 ## [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen)
 
-via L. A. Taco · 2026-12-03, updated 2026-12-05
+via L. A. Taco · 2026-12-03, updated 2026-12-08
 
 We think storms. They think tuna.
 
@@ -398,7 +496,7 @@ The president's post on Truth Social comes one day after the decision to revert 
 
 ## [How Much Does It Cost to Work in Sex? Experts Break Down the Expenses](https://lataco.com/sex-work-expenses)
 
-via L. A. Taco · 2026-12-02, updated 2026-12-05
+via L. A. Taco · 2026-12-02, updated 2026-12-08
 
 A rare look at the economics and other hidden costs of running what amounts to a one-person media company.
 
@@ -412,7 +510,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-07
+via Vandenberg Base News · 2026-12-02, updated 2026-12-08
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -420,7 +518,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-07
+via Vandenberg Base News · 2026-12-02, updated 2026-12-08
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -524,7 +622,7 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Pat Harrigan (R-N
 
 ## [The 69 Tacos You Need to Try in Los Angeles](https://lataco.com/69-best-tacos-in-la)
 
-via L. A. Taco · 2026-12-01, updated 2026-12-05
+via L. A. Taco · 2026-12-01, updated 2026-12-08
 
 The city's taco scene exploded this year, bringing us asada tacos cooked in coals, buttery brain tacos, and an outstanding fish taco from one of the most legendary restaurants in L.A. Welcome to this year's 69.
 
@@ -568,7 +666,7 @@ via The Source MTA blog · 2026-11-30, updated 2026-12-04
 
 ## [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lighting Ceremony](https://santaclarita.gov/blog/2026/11/30/the-cube-kicks-off-the-holidays-with-its-sixth-annual-holiday-tree-lighting-ceremony/)
 
-via City of Santa Clarita · 2026-11-30, updated 2026-12-05
+via City of Santa Clarita · 2026-11-30, updated 2026-12-08
 
 Plus, a Special Preview of This Year’s Holiday Skate Show – A Christmas Carol!             Celebrate the season at the City of Santa Clarita’s sixth annual Holiday Tree Lighting Ceremony on Friday, December 4 at 7:00 p.m. at The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint (27745 Smyth Drive). The Santa \[…\]
 
@@ -576,7 +674,7 @@ The post [The Cube Kicks off the Holidays with its Sixth Annual Holiday Tree Lig
 
 ## [Become a Lifeguard at the City of Santa Clarita for Summer 2027!](https://santaclarita.gov/blog/2026/11/30/become-a-lifeguard-at-the-city-of-santa-clarita-for-summer-2027/)
 
-via City of Santa Clarita · 2026-11-30, updated 2026-12-05
+via City of Santa Clarita · 2026-11-30, updated 2026-12-08
 
 Applications Are Now Open for the Summer 2027 Lifeguard Season The City of Santa Clarita is seeking enthusiastic individuals with strong customer service skills and a commitment to community engagement to join our lifeguard team. This is a great opportunity to make a difference, promote water safety and gain valuable experience while making a positive \[…\]
 
@@ -631,7 +729,7 @@ President Donald Trump has signed into law a bill that aims to help Social Secur
 
 ## [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking)
 
-via L. A. Taco · 2026-11-30, updated 2026-12-05
+via L. A. Taco · 2026-11-30, updated 2026-12-08
 
 As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting.
 
@@ -657,7 +755,7 @@ Some parents, fed up with screens, have found an analog oasis in the role-playin
 
 ## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
 
-via L. A. Taco · 2026-11-29, updated 2026-12-05
+via L. A. Taco · 2026-11-29, updated 2026-12-08
 
 Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
 
@@ -723,7 +821,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-07
+via Vandenberg Base News · 2026-11-28, updated 2026-12-08
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -737,7 +835,7 @@ Most of the tenants at the Westlake apartment are elderly and worry about the lo
 
 ## [L.A. TACO’s 2026 Holiday Gift Guide](https://lataco.com/holiday-gift-guide-2026)
 
-via L. A. Taco · 2026-11-27, updated 2026-12-05
+via L. A. Taco · 2026-11-27, updated 2026-12-08
 
 Santa Claus-buttplug chocolate sculptures, a 12-pack of assorted pre-rolls, and gifts benefiting the causes we care about.
 
@@ -763,7 +861,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-07
+via Vandenberg Base News · 2026-11-27, updated 2026-12-08
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -841,7 +939,7 @@ Tucked into Hollywood’s Sycamore District, in a former prop warehouse, Sightgl
 
 ## [Step Into a World of Fantasy at the 19th Annual Family Literacy Festival](https://santaclarita.gov/blog/2026/11/25/step-into-a-world-of-fantasy-at-the-19th-annual-family-literacy-festival/)
 
-via City of Santa Clarita · 2026-11-25, updated 2026-12-05
+via City of Santa Clarita · 2026-11-25, updated 2026-12-08
 
 Knights, Fairies and Magical Adventures Come to Life at the Old Town Newhall Branch! Hear ye, hear ye! Calling all knights, princes, princesses and curious adventurers! Get ready to step into a world where fairy tales come to life and imagination knows no bounds! The Santa Clarita Public Library invites families to the 19th Annual \[…\]
 
@@ -1121,7 +1219,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-07
+via Vandenberg Base News · 2026-11-24, updated 2026-12-08
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1837,7 +1935,7 @@ Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards
 
 ## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
 
-via Vandenberg Base News · 2026-11-17, updated 2026-12-07
+via Vandenberg Base News · 2026-11-17, updated 2026-12-08
 
 Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
 
@@ -1866,112 +1964,4 @@ The district will survey parents, students and staff, to help it decide how to u
 via The LAist · 2026-11-17
 
 The district attorneys of 30 counties argued in a lawsuit filed Monday morning that the state’s high court should halt Gov. Gavin Newsom’s commutations of people on death row.
-
-## [LA blocked housing on a suburban golf course, calling it mountain lion habitat. Now it’s being sued](https://laist.com/news/housing-homelessness/los-angeles-city-housing-woodland-hills-country-club-golf-course-mountain-lion-lawsuit-yimby)
-
-via The LAist · 2026-11-16
-
-Neighbors say nearly 400 new homes would also increase fire danger and eliminate valuable green space. Now, courts could decide the project’s fate.
-
-## [Free Drive-Thru Sandbag Distribution at Central Park](https://santaclarita.gov/blog/2026/11/16/free-drive-thru-sandbag-distribution-at-central-park/)
-
-via City of Santa Clarita · 2026-11-16, updated 2026-11-30
-
-The City of Santa Clarita, in partnership with the Los Angeles County Fire Department, invites the community to prepare for the upcoming rainy season with a FREE Drive-Thru Sandbag Distribution on Sunday, November 22, from 12:00 to 3:00 p.m., at Central Park (27150 Bouquet Canyon Road). With El Niño conditions continuing to develop and the \[…\]
-
-The post [Free Drive-Thru Sandbag Distribution at Central Park](https://santaclarita.gov/blog/2026/11/16/free-drive-thru-sandbag-distribution-at-central-park/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Our 28 Favorite Tacos Al Pastor, Adobada, and Árabes in Los Angeles](https://lataco.com/best-al-pastor-la)
-
-via L. A. Taco · 2026-11-16, updated 2026-11-22
-
-Whether they use lamb, octopus, pork, beef, or mushrooms, these are our favorite places to get what might be L.A.'s official taco.
-
-The post [Our 28 Favorite Tacos Al Pastor, Adobada, and Árabes in Los Angeles](https://lataco.com/best-al-pastor-la) appeared first on [L.A. TACO](https://lataco.com).
-
-## [OC workers reach new deal with county, ending weeks long strike](https://laist.com/news/politics/oc-workers-reach-new-deal-with-county-ending-weeks-long-strike)
-
-via The LAist · 2026-11-16
-
-The OC Board of Supervisors will vote on the contract at a future meeting, according to a county spokesperson.
-
-## [US Supreme Court rejects Trump’s effort to impose DEI policies on UC researchers](https://laist.com/news/education/us-supreme-court-rejects-trumps-effort-to-impose-dei-policies-on-uc-researchers)
-
-via The LAist · 2026-11-16
-
-The U.S. Supreme Court denied the Trump administration’s appeal of lower court decisions ordering it to restore roughly a billion dollars in UC research grants.
-
-## [Sentinel Stage Processing Facility Ribbon Cutting Ceremony at Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649455/sentinel-stage-processing-facility-ribbon-cutting-ceremony-at-vandenberg-space/)
-
-via Vandenberg Base News · 2026-11-16, updated 2026-12-07
-
-The recently completed facility will serve as a hub for processing and testing components for the next-generation Sentinel weapon system ribbon cutting ceremony held at Vandenberg Space Force Base, California, Nov. 5, 2026.
-
-![Three people hold scissors](https://media.defense.gov/2026/Nov/16/2004027688/300/300/0/261105-X-DY416-1031.JPG)
-
-## [Study estimates magnitude of US data center pollution as climate talks unveil clean AI pledge](https://laist.com/news/climate-environment/study-estimates-magnitude-of-us-data-center-pollution-as-climate-talks-unveil-clean-ai-pledge)
-
-via The LAist · 2026-11-16
-
-The 400 largest data centers in the United States put more heat-trapping gas in the air in one year than the entire nation of Denmark.
-
-## [Light Up Main Street Know Before You Go!](https://santaclarita.gov/blog/2026/11/16/light-up-main-street-know-before-you-go/)
-
-via City of Santa Clarita · 2026-11-16, updated 2026-11-25
-
-From Road Closures and Parking to Festivities and Fun! The holiday season officially begins in Santa Clarita as Old Town Newhall transforms into a sparkling winter wonderland for Light Up Main Street, presented by DrinkPAK, on Saturday, November 21, from 4:00 to 8:00 p.m. rain or shine! The official tree lighting will take place at \[…\]
-
-The post [Light Up Main Street Know Before You Go!](https://santaclarita.gov/blog/2026/11/16/light-up-main-street-know-before-you-go/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Gather Around the Table for Santa Clarita’s Thanksgiving Community Dinners!](https://santaclarita.gov/blog/2026/11/16/gather-around-the-table-for-santa-claritas-thanksgiving-community-dinners/)
-
-via City of Santa Clarita · 2026-11-16, updated 2026-11-25
-
-Enjoy a Free Thanksgiving Meal with Family, Friends and Neighbors Gather around the table, Santa Clarita! Celebrate the spirit of Thanksgiving with an evening of gratitude, connection and community at the City’s annual Thanksgiving Community Dinners. The free events will take place at the Newhall Community Center on Monday, November 23, and the Canyon Country \[…\]
-
-The post [Gather Around the Table for Santa Clarita’s Thanksgiving Community Dinners!](https://santaclarita.gov/blog/2026/11/16/gather-around-the-table-for-santa-claritas-thanksgiving-community-dinners/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Draft Environmental Document now available for I-405 Sepulveda Pass ExpressLanes project](https://thesource.metro.net/draft-environmental-document-now-available-for-i-405-sepulveda-pass-expresslanes-project/)
-
-via The Source MTA blog · 2026-11-16, updated 2026-12-04
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Sepulveda-ExpressLanes-edited.jpg?fit=1082%2C1131&ssl=1)Update: the public comment period has been extended and is through Feb. 2, 2027. Weary of gridlock and soul-sucking traffic on the 405 through the Sepulveda Pass? We’re studying ways to move people more efficiently on the 405 as part of our I-405 Sepulveda Pass ExpressLanes Project. The slides below show the project options under \[…\]
-
-## [In the Age of A.I. Slop, a Montebello Metalhead Still Proudly Draws Albums and Flyers By Hand](https://lataco.com/black-metal-punk-album-art)
-
-via L. A. Taco · 2026-11-16, updated 2026-11-22
-
-“I need to paint and draw my best to compete against this A.I. shit,” Guillermo Millán says. "There’s some people who use A.I. to write music, and it’s just wack."
-
-The post [In the Age of A.I. Slop, a Montebello Metalhead Still Proudly Draws Albums and Flyers By Hand](https://lataco.com/black-metal-punk-album-art) appeared first on [L.A. TACO](https://lataco.com).
-
-## [RAYE and Rosalía lead the 2027 Grammy nominations](https://laist.com/news/arts-and-entertainment/raye-and-rosalia-lead-the-2027-grammy-nominations)
-
-via The LAist · 2026-11-16
-
-The nominations for the 69th annual Grammy Awards were announced on Monday, and women artists across genres rule the major categories.
-
-## [What Eaton Fire survivors need to know as Edison payout and lawsuit deadlines approach](https://laist.com/news/climate-environment/eaton-fire-survivors-edison-payout-and-lawsuit-deadlines)
-
-via The LAist · 2026-11-16, updated 2026-11-23
-
-Here's what more than two dozen survivors told LAist about their offers and how they're thinking about the SoCal Edison Wildfire Recovery Compensation Program.
-
-## [In LA County, hospice fraud warning signs persist despite state and federal crackdowns, records show](https://laist.com/news/health/la-county-hospice-fraud-crackdown-warning-signs)
-
-via The LAist · 2026-11-16, updated 2026-11-23
-
-LAist analyzed thousands of public records and found potential fraud signs from high rates of patients leaving care alive to hospices clustered at buildings with no signage.
-
-## [For years, LA County has been plagued by hospice fraud. Here's how typical hospice schemes work](https://laist.com/news/criminal-justice/for-years-la-county-has-been-plagued-by-hospice-fraud-heres-how-typical-hospice-schemes-work)
-
-via The LAist · 2026-11-16
-
-Prosecutors and advocates say recruiters for fraudulent hospice companies offer older people cash, gift cards or free supplies to entice them to share Medicare ID numbers.
-
-## [What happens to Nithya Raman's LA City Council seat once she's sworn in as mayor?](https://laist.com/news/politics/what-happens-to-nithya-raman-la-city-council-seat-once-sworn-in-as-mayor)
-
-via The LAist · 2026-11-16
-
-The L.A. City Council has a few options for filling the open seat.
 

@@ -1,14 +1,298 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Mon, 07 Dec 2026 15:31:00 GMT
+pubDate: Tue, 08 Dec 2026 14:00:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Mon, 07 Dec 2026 15:55:50 GMT
-itemCount: 555
+dateModified: Tue, 08 Dec 2026 14:51:47 GMT
+itemCount: 573
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Brussels slaps AWS and Azure with cloud gatekeeper status](https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in
+
+## [Raspberry Pi can now enter suspended animation](https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Can we set a wake-up call for when RAM prices go down?
+
+## [Alpine Linux lets AI-assisted code climb aboard](https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban
+
+## [ECC you later: SAP users prepare to sail past 2027 support deadline](https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Paying a bit more for support beats botching a mammoth migration, says user group chief
+
+## [UK gives social media giants until May 26 to boot out under-16s](https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too
+
+## [UK hopes energy storage projects will knock billions off bills](https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+A mix of schemes will be filled with renewable power, then discharged as needed
+
+## [Doctor and open source advocate dumped from NHS project over critical social media posts](https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call
+
+## [APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope](https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/)
+
+via NASA breaking news · 2026-12-08
+
+APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex \[…\]
+
+## [Trouble hearing in a crowd? You might have ‘hidden’ hearing loss](https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise)
+
+via NPR Short Wave · 2026-12-08
+
+Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
+
+**If you liked this episode, check out our episode on** [**inner monologues**](http://lnk.to/7ntqvh) **.**
+
+_Interested in more health science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’](https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down
+
+## [NASA’s Nancy Grace Roman Space Telescope already works really, really, well](https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+First set of snaps come during calibration of L2 observatory
+
+## [Korea’s national AI datacenter cracked through an insecure Nvidia driver](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Hypervisor breached, and guest VMs started to do odd things at NHN Cloud
+
+## [Claude likes to silently change your contracts](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point
+
+## [DropQbsd: compartmentalization without virtualisation, for BSD](https://www.osnews.com/story/146535/dropqbsd-compartmentalization-without-virtualisation-for-bsd/)
+
+via OS News · 2026-12-07
+
+Qubes OS is a rather paranoid – in a good way – Linux distribution in which applications run inside xen virtual machines for strong isolation. However, what if you want to run BSD instead, but still get at least some of the benefits of the approach Qubes OS takes? Take the core insight of Qubes OS — security through compartmentalization — and strip away the hypervisor. dropQbsd uses native BSD user separation instead of heavy virtualization. Each domain — web, mail, documents — runs as a dedicated user. They share nothing except a single policed exchange directory. A handful of ksh scripts, a declarative firewall policy, and standard Unix permissions do the rest. ↫ dropQbsd git page It’s very important to note that dropQbsd does not offer the same level of protection as Qubes OS does, and the project is very clear and upfront about that. Most notably, it does not offer protection against kernel exploits or state-level adversaries, for which you’re going to need something even stricter, with more isolation. DropQbsd works on both OpenBSD 7.5 or newer and FreeBSD 14 and newer, and supports running an X11-based desktop (including the security issues inherent in running X11).
+
+## [NASA’s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in \[…\]
+
+## [µFork: a pure actor-based concurrent machine architecture](https://www.osnews.com/story/146533/%c2%b5fork-a-pure-actor-based-concurrent-machine-architecture/)
+
+via OS News · 2026-12-07
+
+uFork is a novel machine architecture based on the Actor Model of computation. Actors are stateful objects that react to message-events. Each actor has a unique address and manages its own private state. All computation occurs in the context of an actor’s message-handler. This tutorial assumes you are familiar with the conceptual foundations explained on the home page, so those details are not repeated here. uFork is a stack-machine. When an actor begins processing a message, it starts with an empty stack. Instructions generally remove arguments from the stack and leave results on the stack for subsequent instructions. Many instructions also have an immediate argument that influences the operation. Let’s take a look at the code for a simple actor (following the “service” pattern). You may find it useful to have the uFork Assembly Language manual open for reference. ↫ µFork Tutorial Look, I’m not going to pretend to understand any of this, but I’m fairly sure some of you will find this absolutely fascinating.
+
+## [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)
+
+via NVidia blog · 2026-12-07, updated 2026-12-08
+
+In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.  But \[…\]
+
+## [IceWM 4.2 released](https://www.osnews.com/story/146531/icewm-4-2-released/)
+
+via OS News · 2026-12-07
+
+IceWM, the venerable, no-nonsense window manager, has another release for us. IceWM 4.2 seems to be a bugfix release, and doesn’t bring a ton of changes or new features. A few icons have been updated, drag-and-drop has been added to the scrollbars in the window list, and that’s probably all of the changes you might actively notice. For the rest, it’s bugfixes, translation updates, and manpage updates.
+
+## [Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks](https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+AI agent helps intruder raid a logistics firm and two insurers in 5 days
+
+## [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/)
+
+via NVidia blog · 2026-12-07, updated 2026-12-08
+
+Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta \[…\]
+
+## [An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station](https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/)
+
+via Smithsonian Magazine · 2026-12-07
+
+NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet
+
+## [Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs](https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/)
+
+via Smithsonian Magazine · 2026-12-07
+
+Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world
+
+## [See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination](https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/)
+
+via Smithsonian Magazine · 2026-12-07
+
+Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy
+
+## [AI giants try to solve problem of too many agent standards by creating yet another standards group](https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Another competing standard? More like the IEEE of agentic AI
+
+## [Windows XP desktop photog passes on to greener pastures](https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Charles 'Chuck' O'Rear, whose photograph Bliss became the default wallpaper in 2001, has died at 84
+
+## [NASA Releases First Images From Nancy Grace Roman Space Telescope](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The \[…\]
+
+## [NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.
+
+## [NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.
+
+## [Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks](https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Plus a new LLM touting Gemma 4-like performance
+
+## [NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.
+
+## [In Single New Image, NASA’s Roman Captures Galaxy in Flux](https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.
+
+## [NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.
+
+## [NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.
+
+## [NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
+
+via NASA breaking news · 2026-12-07, updated 2026-12-08
+
+Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.
+
+## [Google pays $75K bounty for executing code in feedback forms](https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Better to cough up a hefty bounty than deal with the fallout from an exploited flaw
+
+## [The 2026 Words of the Year Are Here. From Doomscrolling to Maxxing, the Choices Highlight Angst in the Age of A.I.](https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/)
+
+via Smithsonian Magazine · 2026-12-07
+
+The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, "human," might point to a way out of our digital doom loop
+
+## [OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix](https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU
+
+## [Max-severity TeamViewer bug chain gives attackers RCE: patch now](https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Race to patch before attackers develop exploits is on
+
+## [Microsoft adds aging Windows connectivity drivers to the retirement queue](https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+FireWire joins legacy USB controller software on deprecated list, without disabling existing devices
+
+## [User feedback on the new Thunderbird Desktop Settings prototype](https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/)
+
+via Thunderbird Pro · 2026-12-07
+
+Over the past few months we’ve spoken with 400+ people from over 50 countries about Desktop Settings. We’ve heard what matters most to you and where Thunderbird could create the most impact. In our last round of research we tested an interactive prototype. The prototype was informed by community feedback on the new information architecture. \[…\]
+
+The post [User feedback on the new Thunderbird Desktop Settings prototype](https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
+
+## [DoorDash data haul tops 273M email addresses](https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances
+
+## [Exchange gets another emergency workaround as attackers exploit unpatched flaw](https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed
+
+## [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/)
+
+via Purism News · 2026-12-07
+
+Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.
+
+The post [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/) appeared first on [Purism](https://puri.sm/).
+
+## [Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals](https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected
+
+## [Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents](https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650)
+
+via The Register (UK I.T. News) · 2026-12-07
+
+SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve
 
 ## [Google doubles API prices for Gemini coding models](https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004)
 
@@ -18,7 +302,7 @@ Carbon and Argon launch discounts expire, with Flash users facing the same jump 
 
 ## [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/)
 
-via Quanta Magazine · 2026-12-07
+via Quanta Magazine · 2026-12-07, updated 2026-12-08
 
 Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.
 
@@ -98,7 +382,7 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 ## [Fluffy stars, space rainbows, and the origin of carbon](https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa)
 
-via NPR Short Wave · 2026-12-07
+via NPR Short Wave · 2026-12-07, updated 2026-12-08
 
 Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
 
@@ -154,13 +438,13 @@ PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake per
 
 ## [The cabinet of keyboard curiosities](https://www.osnews.com/story/146526/the-cabinet-of-keyboard-curiosities/)
 
-via OS News · 2026-12-06
+via OS News · 2026-12-06, updated 2026-12-07
 
 We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we’re all still using that more or less unchanged. This hasn’t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I’m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there’s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It’s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I’m messing around with my Sun Ultra 45 I quickly get used to having them – which then means I will miss them again when moving back to a modern computer.
 
 ## [“I can’t type Hindustani into my terminal emulator, and that makes me very sad”](https://www.osnews.com/story/146524/i-cant-type-hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad/)
 
-via OS News · 2026-12-06
+via OS News · 2026-12-06, updated 2026-12-07
 
 I’ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script – and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone’s native language and native script, it’s a broken tool.
 
@@ -196,7 +480,7 @@ Parliamentary committee wants to know what supersized bit barns will mean for en
 
 ## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
 
-via NPR Short Wave · 2026-12-05, updated 2026-12-07
+via NPR Short Wave · 2026-12-05, updated 2026-12-08
 
 _Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
 
@@ -298,7 +582,7 @@ Gaia retired in early 2025, but researchers have just released half the data it 
 
 ## [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
 
-via Thunderbird Pro · 2026-12-04
+via Thunderbird Pro · 2026-12-04, updated 2026-12-07
 
 Thunderbird’s story has always been shaped by the people who believe in it.  Several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project within the Mozilla Foundation. Millions relied on it, but its future was far from secure. So, \[…\]
 
@@ -330,7 +614,7 @@ NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Wa
 
 ## [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)
 
-via Quanta Magazine · 2026-12-04, updated 2026-12-07
+via Quanta Magazine · 2026-12-04, updated 2026-12-08
 
 Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.
 
@@ -422,7 +706,7 @@ The reinstated Nvidia CEO's amnesia over important details did not sit well with
 
 ## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
 
-via NPR Short Wave · 2026-12-04, updated 2026-12-07
+via NPR Short Wave · 2026-12-04, updated 2026-12-08
 
 The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
 
@@ -486,25 +770,25 @@ Needs a Chrome extension to replace characters with random codes while preservin
 
 ## [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/)
 
-via NVidia blog · 2026-12-03, updated 2026-12-05
+via NVidia blog · 2026-12-03, updated 2026-12-08
 
 When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, \[…\]
 
 ## [Windows XP had an experimental Candy theme that mimicked Mac OS X’s Aqua](https://www.osnews.com/story/146516/windows-xp-had-an-experimental-candy-theme-that-mimicked-mac-os-xs-aqua/)
 
-via OS News · 2026-12-03, updated 2026-12-06
+via OS News · 2026-12-03, updated 2026-12-07
 
 I completely missed this bit of news over six years ago, but it turns out that during development of Windows XP, Microsoft was working on an experimental theme that mimicked Mac OS X’s Aqua user interface quite closely. It was called “Candy”, and was intended to test out Windows XP’s new theme engine. Candy is an unfinished experimental visual style that aims to replicate the Aqua theme used by Mac OS X. It was found in the leaked Windows XP source code and is speculated to further test the visual style engine first seen in build 2223. The date of the theme suggests that it was made between build 2250 and build 2257. The unmodified theme can run on the latter build, albeit with bugs due to commented-out code and its unfinished state. ↫ BetaWiki.net From comments from people who claimed to have worked on the theme, it was never intended to be shipped, either as default or an alternative, and was merely intended to test the limits of the new theme engine in Windows XP. It seems to have been created shortly after Apple unveiled Mac OS X, but obviously never made its way into any official Windows XP builds or releases. Neat trivia.
 
 ## [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/)
 
-via NVidia blog · 2026-12-03, updated 2026-12-05
+via NVidia blog · 2026-12-03, updated 2026-12-08
 
 The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is \[…\]
 
 ## [Microsoft deprecates FireWire support in Windows](https://www.osnews.com/story/146514/microsoft-deprecates-firewire-support-in-windows/)
 
-via OS News · 2026-12-03, updated 2026-12-06
+via OS News · 2026-12-03, updated 2026-12-07
 
 Are you still using FireWire devices in a Windows environment? Well, it might finally be time to start thinking about alternatives, as Microsoft has added FireWire support to its list of deprecated features. The Windows IEEE 1394 driver stack is deprecated and is no longer being actively developed. For new hardware designs, use a supported alternative interface that meets your device requirements. This announcement does not remove the driver or disable existing IEEE 1394 devices. ↫ Deprecated features for Windows client As the note states, this doesn’t mean the existing driver will be actively removed from existing Windows installations, but it’s safe to assume that newer versions of the platforms simply won’t include it anymore. I have no idea if FireWire still has some niche somewhere in the Windows ecosystem, but I honestly highly doubt it. If it does, it makes sense for people in that niche to stick to existing Windows versions. Microsoft is also deprecating a number of obscure and outdated drivers related to USB, but most of them have newer replacements so none of this should affect many of us. Still, if you are a developer of USB hardware or software, or run into problems in future versions of Windows with devices that used to work fine, taking a peek at the linked list might be worthwhile.
 
@@ -558,7 +842,7 @@ When water is scarce, knowing exactly how it’s been used can make all the diff
 
 ## [Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost](https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/)
 
-via Purism News · 2026-12-03
+via Purism News · 2026-12-03, updated 2026-12-07
 
 Purism today announced a partnership with SpacemiT that gives Purism advanced access to the SpacemiT K3 processor for the upcoming Librem 5 v2.
 
@@ -596,7 +880,7 @@ Untrained AI model can pick out thoughts from brainwaves nearly half the time
 
 ## [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/)
 
-via NVidia blog · 2026-12-03, updated 2026-12-05
+via NVidia blog · 2026-12-03, updated 2026-12-08
 
 Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, \[…\]
 
@@ -638,7 +922,7 @@ Luckily, it was a honeypot sensor - not a real MCP server - but it shows the thr
 
 ## [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/)
 
-via NVidia blog · 2026-12-03, updated 2026-12-05
+via NVidia blog · 2026-12-03, updated 2026-12-08
 
 At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, global director of healthcare and life sciences \[…\]
 
@@ -668,7 +952,7 @@ Researchers say the findings shed light on the evolutionary origins of human fri
 
 ## [The Best PQC Solution Available Now: A Practical Step for Government Agencies](https://puri.sm/posts/the-best-pqc-solution-available-now-a-practical-step-for-government-agencies/)
 
-via Purism News · 2026-12-03
+via Purism News · 2026-12-03, updated 2026-12-07
 
 Explore the Best PQC Solution Available Now for government agencies evaluating post-quantum network encryption, with practical guidance on Purism’s Librem PQC Encryptor.
 
@@ -790,19 +1074,19 @@ Google-backed robotaxi service to deploy embedded x86 processors in its vehicles
 
 ## [FreeBSD gets funding to work on secure boot, pkgbase and ports improvements, and more](https://www.osnews.com/story/146500/freebsd-gets-funding-to-work-on-secure-boot-pkgbase-and-ports-improvements-and-more/)
 
-via OS News · 2026-12-02, updated 2026-12-06
+via OS News · 2026-12-02, updated 2026-12-07
 
 The FreeBSD Foundation has announced it’s getting another massive round of funding from the Sovereign Tech Fund, totalling almost half a million euros. There’s a long list of “work packages” the money will be invested in, and many of them are indeed quite welcome. A big focus will be securing the boot process and improving recovery, with FreeBSD working towards proper secure boot support and a better recovery tools for remote systems. Especially secure boot has become the norm now, especially in enterprise environments, so it’s great to see FreeBSD address this. FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance. There’s more in the list, so be sure to take a peek to see if your pet issue with FreeBSD is part of this massive funding project. I’m quite pleased to see FreeBSD getting so much love lately, as alongside Fish Linux and Flag Linux, Demon Linux offers a great alternative to the Linux monoculture.
 
 ## [Holding down the power button for 10 seconds to force a shutdown seems to be a Microsoft Surface thing](https://www.osnews.com/story/146498/holding-down-the-power-button-for-10-seconds-to-force-a-shutdown-seems-to-be-a-microsoft-surface-thing/)
 
-via OS News · 2026-12-02, updated 2026-12-06
+via OS News · 2026-12-02, updated 2026-12-07
 
 Remember the story of Raymond Chen stating you needed to hold down the power button for 10 seconds or more to force a power-off of a Windows machine? Many of us were confused, since it usually takes only 4-5 seconds of holding down the power button to force a computer to power off. Well, there’s a new and interesting failure mode making the rounds, and it’s related to this story: a message from Windows pleading users to, uh, stop holding down the power button. The message reads: “Please release the power button. We just need a few more seconds to shut down.” Another variant states “Please release the power button. We need a few more seconds to shut down. xx% complete.” This is how I understand it: Windows now gets a signal whenever the user holds the power button. It knows that after 10 or however many seconds, the power will be cut off, no negotiation. So if it knows it won’t finish its jobs by ten seconds, it pleads with the user to stop pressing the button. ↫ Marcin Wichary This is kind of wild, but from the various examples linked to by Wichary, it seems this only affects Microsoft Surface devices. My tentative conclusion, then, is that the idea that you need to hold down the power button for 10 or more seconds to force a shutdown is strictly a Microsoft Surface thing. It would make sense that Raymond Chen, a long-time Microsoft engineer, has probably been using Surface devices pretty much since they came out, and thus has become accustomed to holding down the power button for that long. He’s an engineer after all, so he probably runs unstable stuff all the time. I think we might have solved this positively excruciating mystery.
 
 ## [Terminus: 3DO gets impressive brand new first-person shooter](https://www.osnews.com/story/146495/terminus-3do-gets-impressive-brand-new-first-person-shooter/)
 
-via OS News · 2026-12-02, updated 2026-12-06
+via OS News · 2026-12-02, updated 2026-12-07
 
 The ’90s were a venerable coming and going of attempts to dethrone Nintendo and Sega, with one of the more intriguing one being the 3DO. This disc-based console, built around an ARM processors and custom graphics chip, was intended to be sold in multiple variants by different companies, but due to a whole variety of factors I’m not going to dive into today, it became an abject failure. It still had a few fun games, though, and as with every console, failed or no, it has garnered a dedicated community of retro console enthusiasts. So much so, in fact, that a few days ago, a brand new 3DO game was released – boxed copies and all. Terminus is a First Person Shooter sci-fi horror and was created from the ground up without AI assistance. It was not crowd funded, but created as a self-motivated project. ↫ Terminus’ web page It uses its own completely custom 3D game engine powering a fully 3D environment with a real 3D camera. It has dynamic lightning and shading, non-Euclidean geometry, and enemies that use line-of-sight, react to sound, and more. There’s one seamless map without loading screens, and both PAL and NTSC are supported. The game runs at a steady 30 frames per second, which is quite impressive. This labour of love really shows what the 3DO could have been capable of had it been given more solid footing in the market, and I am incredibly impressed by what the developers have been able to create here. Sadly, I don’t have a 3DO, but this game is really making me want to get one.
 
@@ -814,7 +1098,7 @@ AI-assisted cryptanalysis adds another reason to worry
 
 ## [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/)
 
-via NVidia blog · 2026-12-02, updated 2026-12-05
+via NVidia blog · 2026-12-02, updated 2026-12-08
 
 In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis \[…\]
 
@@ -946,7 +1230,7 @@ The naturally occurring climate swing is extremely strong this season, and our w
 
 ## [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/)
 
-via Quanta Magazine · 2026-12-02, updated 2026-12-07
+via Quanta Magazine · 2026-12-02, updated 2026-12-08
 
 A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.
 
@@ -996,7 +1280,7 @@ AI-generated propaganda joins brain rot and rage bait in the linguistic hall of 
 
 ## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
 
-via NPR Short Wave · 2026-12-02, updated 2026-12-07
+via NPR Short Wave · 2026-12-02, updated 2026-12-08
 
 It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
 
@@ -1040,7 +1324,7 @@ A few Ascend 950s get out, Nvidia hardware can’t (officially) get in
 
 ## [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
 
-via NVidia blog · 2026-12-02, updated 2026-12-05
+via NVidia blog · 2026-12-02, updated 2026-12-08
 
 The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually \[…\]
 
@@ -1064,19 +1348,19 @@ Security safeguards were disabled for the test, but the models are evolving fast
 
 ## [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 “We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and \[…\]
 
 ## [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” \[…\]
 
 ## [NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in \[…\]
 
@@ -1136,7 +1420,7 @@ Cloud biz picks DuckDB as its universal analytics SQL engine
 
 ## [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and \[…\]
 
@@ -1238,37 +1522,37 @@ What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lo
 
 ## [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets \[…\]
 
 ## [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](https://blogs.nvidia.com/blog/geonemo-open-toolkit/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and \[…\]
 
 ## [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed \[…\]
 
 ## [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone \[…\]
 
 ## [From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor \[…\]
 
 ## [America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers](https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/)
 
-via NVidia blog · 2026-12-01, updated 2026-12-05
+via NVidia blog · 2026-12-01, updated 2026-12-08
 
 Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, \[…\]
 
@@ -1298,7 +1582,7 @@ Free firmware update adds aircraft tracking, while airport listings and larger r
 
 ## [Are mushroom supplements legit?](https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science)
 
-via NPR Short Wave · 2026-12-01, updated 2026-12-07
+via NPR Short Wave · 2026-12-01, updated 2026-12-08
 
 Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
 
@@ -1348,7 +1632,7 @@ Professor warns current ‘golden time’ and the high prices it’s created won
 
 ## [These UI style guides remind us UIs used to be better](https://www.osnews.com/story/146467/these-ui-style-guides-remind-us-uis-used-to-be-better/)
 
-via OS News · 2026-11-30, updated 2026-12-06
+via OS News · 2026-11-30, updated 2026-12-07
 
 Way back in 2012, I lamented the death of consistency in user interface design. We’re now fourteen years down the line, and the damage done by the anti-consistency crowd is finally obvious for everyone to see. So many platforms that were once paragons of consistent UI design have all rapidly deteriorated into inconsistent, confusing, and unintuitive messes, and it’s unlikely that terrible trend is going to turn around any time soon. So today, let’s bask in the glory of countless user interface style guides from the olden times, when both developers and managers alike cared about making beautiful, consistent, functional, and readable user interfaces – usually based on proper testing and scientific findings. This is a collection of preserved UI style guides a.k.a. interface guidelines from various companies, starting from the early 1980s and continuing to today. Many of the PDFs have been floating around, but I collected them in one place. Within each set, I tried to group them depending on themes and eras, and highlight the most important ones. Some required more effort to find, I scanned a few myself, plus also created standalone mirrors of various minisites. Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Enjoy! ↫ Marcin Wichary The various screenshots and examples are such breaths of fresh air compared to the stuff we have to deal with these days. Of course, nostalgia definitely plays a role here, but looking around and talking to all kinds of people, I don’t think that can account for all of this longing to older UIs you can see everywhere. I genuinely believe these older interfaces are objectively better than the stuff we get nowadays. Sadly, it’s unlikely we’ll ever go back.
 
@@ -1360,7 +1644,7 @@ Veterans of Apple, Nuvia, and Qualcomm are flipping the script on CPU developmen
 
 ## [Uncovering hidden TCP throttling in the Linux kernel](https://www.osnews.com/story/146465/uncovering-hidden-tcp-throttling-in-the-linux-kernel/)
 
-via OS News · 2026-11-30, updated 2026-12-06
+via OS News · 2026-11-30, updated 2026-12-07
 
 Who doesn’t love a good detective story? One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, there were no error codes. We couldn’t reproduce the issue. The only thing we could see was lower traffic on the network interface. The strangest part was that it happened randomly, recovered on its own, and it didn’t affect all clients connected to that server. CDNs are usually built in a multi-layer setup. When a client requests content, the closest edge node serves it from its cache. If the content isn’t there, the edge fetches it from an upper layer. The request can travel further up until it reaches a shield node, which finally fetches the content from the customer’s origin. At CDN77, all these layers run heavily modified nginx. As we would eventually discover, nginx was an important part of this story. ↫ Daniel Sedlak The actual issue is a bit too technical for me to fully grasp, but it was reported upstream to the Linux kernel and it’s being worked on.
 
@@ -1426,7 +1710,7 @@ A pill developed by biotech company Revolution Medicines, plus standard chemothe
 
 ## [Making the Librem 5 v2 Video](https://puri.sm/posts/making-the-librem-5-v2-video/)
 
-via Purism News · 2026-11-30, updated 2026-12-03
+via Purism News · 2026-11-30, updated 2026-12-07
 
 The previous video by Purism was made to advertise the Librem 16. The new one, for the Librem 5 v2 crowdfunding campaign, was made with the Librem 16 itself, running PureOS and using software like Krita, Blender, and Kdenlive.
 
@@ -1470,7 +1754,7 @@ Generative apps' share grew fivefold on one network over 18 months, with uploads
 
 ## [Does Behavior Emerge From Beyond the Physical World?](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
 
-via Quanta Magazine · 2026-11-30, updated 2026-12-07
+via Quanta Magazine · 2026-11-30, updated 2026-12-08
 
 The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
 
@@ -1538,7 +1822,7 @@ Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some u
 
 ## [Use your dreams to get unstuck \| Your Turn](https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious)
 
-via NPR Short Wave · 2026-11-30, updated 2026-12-07
+via NPR Short Wave · 2026-11-30, updated 2026-12-08
 
 Recently, we’ve been listening to NPR’s newest podcast, [Your Turn](https://www.npr.org/podcasts/g-s1-143389/your-turn-with-allison-aubrey). Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.
 
@@ -1596,13 +1880,13 @@ PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; 
 
 ## [Windows Server 2028 axes WSUS, BIOS support; Windows 11 loses its Telnet client](https://www.osnews.com/story/146461/windows-server-2028-axes-wsus-bios-support-windows-11-loses-its-telnet-client/)
 
-via OS News · 2026-11-29, updated 2026-12-06
+via OS News · 2026-11-29, updated 2026-12-07
 
 Support for 32bit applications isn’t the only thing on the chopping block for Windows Server 2028 – in fact, there’s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You’d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you’re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there’s no upgrade path or alternative offered by Microsoft, but they do state they are “invested in supporting these scenarios”. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.
 
 ## [Another NetBSD installation guide](https://www.osnews.com/story/146459/another-netbsd-installation-guide/)
 
-via OS News · 2026-11-29, updated 2026-12-06
+via OS News · 2026-11-29, updated 2026-12-07
 
 I’m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I’d like to install it perhaps on my primary laptop. I’m going to start with a VM first, and I’ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I’ll try to point out options beyond the base install as well. ↫ Rachel (“Moose”) I hope the Americans among us had a great holiday weekend.
 
@@ -1710,7 +1994,7 @@ Huntington Ingalls Industries lands deal despite MoD pledge to buy British where
 
 ## [Feeling more anxious? Researchers may know what’s driving it](https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz)
 
-via NPR Short Wave · 2026-11-27, updated 2026-12-07
+via NPR Short Wave · 2026-11-27, updated 2026-12-08
 
 Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
 
@@ -1924,7 +2208,7 @@ It's not our fault if you've implemented it wrong
 
 ## [10 Reasons to back the Librem 5 v2 campaign](https://puri.sm/posts/10-reasons-to-back-the-librem-5-v2-campaign/)
 
-via Purism News · 2026-11-25, updated 2026-12-03
+via Purism News · 2026-11-25, updated 2026-12-07
 
 Your phone should help you live your life—not make decisions for you. At Purism, we’re developing the Librem 5 v2 for people who want more say over their technology: what it runs, what it shares, and how long it lasts.
 
@@ -1992,7 +2276,7 @@ AI coding agents caught peeking at GitHub answers, stumble when JetBrains hides 
 
 ## [Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter](https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/)
 
-via Quanta Magazine · 2026-11-25, updated 2026-12-07
+via Quanta Magazine · 2026-11-25, updated 2026-12-08
 
 Scientists are inventing new ways to search for the missing mass of the universe.
 
@@ -2054,7 +2338,7 @@ Controversial move could save the BBC by bringing in more than a billion in extr
 
 ## [Want a better winter workout? Train your muscle clocks](https://www.npr.org/2026/11/25/nx-s1-6034942/winter-exercise-circadian-rhythm-arc)
 
-via NPR Short Wave · 2026-11-25, updated 2026-12-07
+via NPR Short Wave · 2026-11-25, updated 2026-12-08
 
 TikTok has another trend: the winter arc. It’s a self-improvement challenge where people try to be their best self in the 3 months leading up to New Year – often, through exercise. We at _Short Wave_ wanted to know if the science really holds up: Is ramping up your exercise routine when your circadian rhythm may be struggling with less light really a good idea? So we called up NPR health correspondent, [Will Stone](https://www.npr.org/people/919093243/will-stone). He’s done a deep dive on what scientists do and don’t know about exercise and our circadian rhythms.
 
@@ -2144,7 +2428,7 @@ Nothing to see here…
 
 ## [Desktop Add-ons Spotlight: Identity Chooser Helps You Send From the Right Address](https://blog.thunderbird.net/2026/11/desktop-add-ons-spotlight-identity-chooser-helps-you-send-from-the-right-address/)
 
-via Thunderbird Pro · 2026-11-24, updated 2026-12-04
+via Thunderbird Pro · 2026-11-24, updated 2026-12-07
 
 This spotlight was created as a collaboration between the Thunderbird Team and the Thunderbird Council. Our new series is focused on something many Thunderbird users can’t do without: add-ons. Customizing your set up is a great way to boost your productivity and make managing your inboxes more manageable. So starting with this article, we’re going \[…\]
 
@@ -2206,7 +2490,7 @@ NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopei
 
 ## [All the Unsung Awesomeness Purism Has Brought to Market](https://puri.sm/posts/all-the-unsung-awesomeness-purism-has-brought-to-market/)
 
-via Purism News · 2026-11-24, updated 2026-12-03
+via Purism News · 2026-11-24, updated 2026-12-07
 
 From a phone-sized Linux experience to hardware kill switches, Purism’s biggest contribution may be proving that a more user-controlled digital world can be built—and shared.
 
@@ -2310,7 +2594,7 @@ Have I Been Pwned puts a number on September's attack on Bromcom
 
 ## [Wild turkeys are in peril again — can researchers save them?](https://www.npr.org/2026/11/24/nx-s1-6042518/thanksgiving-american-wild-turkey-science)
 
-via NPR Short Wave · 2026-11-24, updated 2026-12-07
+via NPR Short Wave · 2026-11-24, updated 2026-12-08
 
 As a teen, [Mike Chamberlain](https://wildturkeylab.com/about/) spent all his free time hunting turkeys. Now, his job is researching everything about them – the birds’ behavior, their genetics and more. And for the past decade, he’s focused on their concerning decline in the American southeast. Today on the show, Emily chats with Mike about what could be driving the loss of turkey territory – and what conservationists – including hunters – are doing about it.
 
@@ -2426,7 +2710,7 @@ Minister says intruders downloaded more than 130 GB of data as political churn l
 
 ## [Why We Need a Revolutionary Phone Now: The Librem 5 v2](https://puri.sm/posts/why-we-need-a-revolutionary-phone-now-the-librem-5-v2/)
 
-via Purism News · 2026-11-23, updated 2026-12-03
+via Purism News · 2026-11-23, updated 2026-12-07
 
 Recent mobile security flaws, Android’s update gaps, and new app-verification rules show why user control matters. Meet the Purism Librem 5 v2.
 
@@ -2458,7 +2742,7 @@ NASA invites the world behind the scenes to witness the story of Europa Clipper�
 
 ## [Windows Server 2028 removes 32bit application support](https://www.osnews.com/story/146452/windows-server-2028-removes-32bit-application-support/)
 
-via OS News · 2026-11-23, updated 2026-12-06
+via OS News · 2026-11-23, updated 2026-12-07
 
 Windows Server 2028 is going to make more drastic changes than just hardening its core, it turns out. Microsoft has announced that it’s removing the app compatibility layer that allows 32-bit Windows apps to run on 64-bit installs of the OS with the next version of Windows Sever, officially labeled Windows Server 2028. For the first time, the OS will not ship by default with the WoW64 compatibility later that enabled 32-bit apps to run on 64-bit Windows. The last 32-bit version of Windows Server shipped in 2008, with all subsequent releases being 64-bit only. The WoW64 subsystem shipped on 64-bit Windows to allow 32-bit Windows apps to continue running on 64-bit versions of Windows. But now, with Windows Server 2028, that 32-bit compatibility layer will now be an optional component that you can install manually if needed. ↫ Zac Bowden at Windows Central You can still install the WoW64 layer if you wish to do so, but by default, it won’t be installed. Now, there’s no indication that this will spill over into the client versions of Windows 11 any time soon, but it wouldn’t be the first time that Windows Server ends up serving as a testbed for the future of client releases. Perhaps WoW64 becomes something you can optionally remove, but I honestly doubt Microsoft is ready yet to cut 32bit support from Windows 11 by default. Regardless, this is an interesting development and I would love to be able to cut the entirety of 32bit support from Windows 11.
 
@@ -2490,7 +2774,7 @@ NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legend
 
 ## [NixOS bring-up on an Alibaba RISC-V board](https://www.osnews.com/story/146450/nixos-bring-up-on-an-alibaba-risc-v-board/)
 
-via OS News · 2026-11-23, updated 2026-12-06
+via OS News · 2026-11-23, updated 2026-12-07
 
 For certain reasons, I’m in a mood to highlight as many more alternative ways to do the computers things than just the boring Windows/Linux+x86 thing. In the process of scouring Alibaba for a cheap Versal devkit, I unexpectedly came into possession of a Zhihe Computing A210 RISC-V SoC. It’s a cool board: there’s a ridiculous amount of IO exposed by the baseboard, not to mention 8 cores clocked at 1.9 GHz is nothing to sniff at for a RISC-V CPU. I’m not sure I could recommend buying any RISC-V SoC currently, but all these distros that are starting to support RISC-V need to run tests somewhere that isn’t Spike/QEMU. I decided to make this board into a NixOS build server so I could learn more about the state of RISC-V support in NixOS and to get some practice in Linux bringup. ↫ George Huebner I will not create a NixOS category.
 
@@ -2562,7 +2846,7 @@ Outage after outage after outage is a syndrome that needs radical treatment
 
 ## [Your favorite apple is a cloned ovary – and other apple facts](https://www.npr.org/2026/11/23/nx-s1-6050315/apple-orchard-harvest-ovary-clone)
 
-via NPR Short Wave · 2026-11-23, updated 2026-12-07
+via NPR Short Wave · 2026-11-23, updated 2026-12-08
 
 What’s your favorite apple? Whether it’s classic Gala, tart Granny Smith, the crowd-pleasing Honeycrisp or the infamous Red Delicious – before your favorite apple made it to your local orchard or your neighborhood grocery store, it had to be invented – by a _scientist_. So in this _Short Wave_ episode, we’re going straight to the source. Host Emily Kwong and producer Hannah Chinn dive into how apples are selected, bred and grown, and discuss the discoveries that could change that process. Plus: What’s a spitter?
 
@@ -2610,7 +2894,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-07
+via Public AI blog · 2026-11-22, updated 2026-12-08
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -2688,7 +2972,7 @@ Like a parent disciplining a misbehaving child, PHP’s annual update clamps dow
 
 ## [Purism Differentiator Series, Part 20: Releasing Source Code to the Public](https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/)
 
-via Purism News · 2026-11-20, updated 2026-12-03
+via Purism News · 2026-11-20, updated 2026-12-07
 
 When we use a computer, we trust software to make decisions on our behalf. It stores our work, carries our messages, and helps run the services we depend on.
 
@@ -2786,7 +3070,7 @@ This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars ro
 
 ## [Librem 5 v2 Campaign Builds Early Momentum at 100 Orders](https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/)
 
-via Purism News · 2026-11-20, updated 2026-12-03
+via Purism News · 2026-11-20, updated 2026-12-07
 
 A new smartphone campaign has reached a memorable early milestone. Following its public launch on November 17, Purism’s Librem 5 v2 crowdfunding campaign has the first 100 of its 2,500-order goal. That early progress signals interest in a different vision for mobile technology: one built around user control, open software, and digital independence.
 
@@ -2874,7 +3158,7 @@ Canonical's stretch goal is to make the immutable OS standard in 30.04 – witho
 
 ## [This gas station drug acts like opioids. It’s getting harder to buy](https://www.npr.org/2026/11/20/nx-s1-6045648/kratom-opioid-addiction-7-oh)
 
-via NPR Short Wave · 2026-11-20, updated 2026-12-07
+via NPR Short Wave · 2026-11-20, updated 2026-12-08
 
 Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
 
@@ -2926,7 +3210,7 @@ Bluesky's preferred encrypted messaging app allows multiple identities without t
 
 ## [Purism Differentiator Series, Part 19: PureOS Store](https://puri.sm/posts/purism-differentiator-series-part-19-pureos-store/)
 
-via Purism News · 2026-11-19, updated 2026-12-03
+via Purism News · 2026-11-19, updated 2026-12-07
 
 A useful app store should make it easy to find and install software. It should also help people understand what they are choosing.
 
@@ -2976,7 +3260,7 @@ Turning a simulation idea into a working application means assembling assets, co
 
 ## [Price Is Not the Entire Point: How Purism is Building a Different Digital Future](https://puri.sm/posts/price-is-not-the-entire-point-how-purism-is-building-a-different-digital-future/)
 
-via Purism News · 2026-11-19, updated 2026-12-03
+via Purism News · 2026-11-19, updated 2026-12-07
 
 A phone has a price. Digital freedom has a value. If we judge a revolutionary phone only by its price tag, we miss the work behind it.
 
@@ -3044,7 +3328,7 @@ Winter precipitation helped wake dormant seeds in northern Chile, carpeting the 
 
 ## [Purism Differentiator Series, Part 18: Funding the App Gap](https://puri.sm/posts/purism-differentiator-series-part-18-funding-the-app-gap/)
 
-via Purism News · 2026-11-18, updated 2026-12-03
+via Purism News · 2026-11-18, updated 2026-12-07
 
 A phone can respect your freedom and still need more apps. That is the app gap.
 
@@ -3130,7 +3414,7 @@ It’s Thanksgiving time, and we’re giving thanks to you for doing NASA Scienc
 
 ## [A RISC-V Phone: The Librem 5 v2 For the Win](https://puri.sm/posts/a-risc-v-phone-the-librem-5-v2/)
 
-via Purism News · 2026-11-18, updated 2026-12-03
+via Purism News · 2026-11-18, updated 2026-12-07
 
 For many people, a smartphone feels like an extra part of the body: it has a touchscreen, a camera, and internet access, while its operating system is controlled by one of a few big tech firms. That setup is convenient, but it also gives those firms power over the phone’s software, apps, updates, and hardware. Owners often have little say in those choices. Purism is making a RISC-V phone as an alternative.
 
@@ -3176,7 +3460,7 @@ A new analysis of the Rødhals Man suggests he witnessed the Neolithic Revolutio
 
 ## [How a viral video gave a huge boost to new gene therapy](https://www.npr.org/2026/11/18/nx-s1-6034426/sanfilippo-syndrome-gene-therapy)
 
-via NPR Short Wave · 2026-11-18, updated 2026-12-07
+via NPR Short Wave · 2026-11-18, updated 2026-12-08
 
 Sanfilippo syndrome is a rare and degenerative disease that can be fatal by the time someone reaches their teens. So the O’Neill family knew they didn’t have much time after learning their 4-year old daughter, Eliza, had it. At the time no treatment existed, and the world of drug development had its eyes on more common illnesses. So the family took an all hands on deck, unusual approach to directly raise money and boost medical research. NPR pharmaceutical correspondent Sydney Lupkin shares what happened next, and what she learned from the O’Neills story about the [promises](https://www.npr.org/2026/11/01/nx-s1-6014739/sanfilippo-gene-therapy-fayuvi) and [challenges](https://www.npr.org/2026/02/24/nx-s1-5723768/gene-therapy-access) of drug development.
 
@@ -3202,7 +3486,7 @@ A widespread, early-season snowstorm blanketed California’s mountains in white
 
 ## [Purism Differentiator Series, Part 17: Ecosystem](https://puri.sm/posts/purism-differentiator-series-part-17-ecosystem/)
 
-via Purism News · 2026-11-17, updated 2026-12-03
+via Purism News · 2026-11-17, updated 2026-12-07
 
 When people hear the word “ecosystem,” they often think of convenience. A phone, a computer, an app store, and a cloud account can work together...
 
@@ -3252,7 +3536,7 @@ A new album from NASA’s Chandra X-ray Observatory collects snapshots of baby s
 
 ## [Thundermail Q4 2026 recap: new features, your feedback, and what’s next](https://blog.thunderbird.net/2026/11/thundermail-q4-2026-recap-new-features-your-feedback-and-whats-next/)
 
-via Thunderbird Pro · 2026-11-17, updated 2026-12-04
+via Thunderbird Pro · 2026-11-17, updated 2026-12-07
 
 It has been quite a year. When we started welcoming our first Early Birds into Thundermail, we had a waitlist, a vision, and a lot of work ahead of us. Since then, thousands of you have joined, tested, filed ideas, and helped us shape what this service is becoming. The upcoming new year is a \[…\]
 
@@ -3314,7 +3598,7 @@ A new study suggests people hunted and processed game near a large, lush freshwa
 
 ## [How bird poop and manta rays sustain a pristine coral reef](https://www.npr.org/2026/11/17/nx-s1-5988269/coral-reefs-pacific-island-conservation)
 
-via NPR Short Wave · 2026-11-17, updated 2026-12-07
+via NPR Short Wave · 2026-11-17, updated 2026-12-08
 
 Coral reefs [are at risk around the world](https://apps.npr.org/troubled-waters/). So how do they stay so healthy on the remote Pacific islands of Palmyra Atoll? The answer might be in bird poop, manta rays and tree saws. NPR’s Lauren Sommer recently visited the islands and takes Short Wave on a tour of its conservation secrets and lessons for the rest of the world.
 
@@ -3340,187 +3624,9 @@ For many astronauts, the spectacular sight of lightning stands out when looking 
 
 ## [Purism Launches Librem 5 v2 , A RISC-V Phone to Empower People](https://puri.sm/posts/purism-launches-librem-5-v2-a-risc-v-phone-to-empower-people/)
 
-via Purism News · 2026-11-17, updated 2026-12-03
+via Purism News · 2026-11-17, updated 2026-12-07
 
 Purism, an independent U.S. technology company dedicated to protecting users’ privacy, security, and online freedom, today announced the launch of its second smartphone crowdfunding campaign, the Librem 5 v2.
 
 The post [Purism Launches Librem 5 v2 , A RISC-V Phone to Empower People](https://puri.sm/posts/purism-launches-librem-5-v2-a-risc-v-phone-to-empower-people/) appeared first on [Purism](https://puri.sm/).
-
-## [Perseverance Update: The Ghostly Rocks of ‘Idubi’ — Bright Remnants of Aqueous Systems from Long Ago](https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-Written by Candice Bedford, Research Scientist at Purdue University Date: Nov. 16, 2026 During the Perseverance rover’s investigation of “Idubi” — an area of ancient Martian crust exposed in the “Lac de Charmes” region, outside of Jezero crater — the Perseverance rover team has been captivated by a cluster of eerily bright, light-toned rocks in \[…\]
-
-## [NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab](https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/)
-
-via NVidia blog · 2026-11-16, updated 2026-12-01
-
-At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming \[…\]
-
-## [Purism Differentiator Series, Part 16: Decentralization](https://puri.sm/posts/purism-differentiator-series-part-16-decentralization/)
-
-via Purism News · 2026-11-16, updated 2026-12-03
-
-The internet was built to connect people across networks. But much of our digital life now runs through a small number of companies...
-
-The post [Purism Differentiator Series, Part 16: Decentralization](https://puri.sm/posts/purism-differentiator-series-part-16-decentralization/) appeared first on [Purism](https://puri.sm/).
-
-## [A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover](https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. These images were \[…\]
-
-## [The Bloomsbury Group's Vanessa Bell and Duncan Grant Tangled Their Art and Lives Together for Decades. A Final Sketch of Bell on Her Deathbed Just Resurfaced After 60 Years](https://www.smithsonianmag.com/smart-news/the-bloomsbury-groups-vanessa-bell-and-duncan-grant-tangled-their-art-and-lives-together-for-decades-a-final-sketch-of-bell-on-her-deathbed-just-resurfaced-after-60-years-180989874/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-The two artists had a thoroughly complicated relationship—and a daughter—but never ceased to paint and draw each other. The new discovery points to an artistic bond that continued through health and sickness
-
-## [Finally, a truly premium Linux laptop: Star Labs’ StarFighter Ultra](https://www.osnews.com/story/146343/finally-a-truly-premium-linux-laptop-star-labs-starfighter-ultra/)
-
-via OS News · 2026-11-16, updated 2026-12-02
-
-Many popular Linux laptops are not designed from the ground-up for Linux. Often, they are machines designed and assembled by companies like Clevo, with parts and options picked by the Linux OEM to optimise them for Linux to make sure the hardware is optimally compatible. While there’s nothing wrong with this approach – there are countless great Linux laptops available that are made this way – there’s also something to be said for starting with a blank slate, and designing, developing, building, and assembling a Linux laptop entirely from scratch. One such laptop is Star Labs’ brand new StarFighter, which I’ve been using and testing over the last little while since it was launched. The StarFighter is an entirely custom powerhouse of a laptop, designed exclusively for Linux, both inside and out. Let’s talk about what it’s like to use the StarFighter, and if it’s worth considering when looking for a new laptop. The hardware The Starfighter comes in three flavours: Standard, Ultra, and AMD. I opted for the Ultra model, which comes with an Intel Core Ultra 9 285H, an Intel Arc 140T integrated GPU, 64GB of LPDDR5X RAM, and a 16″ 3840×2400 120Hz matte display. The standard model steps these specs down to an Intel Core Ultra 5 125H, 32GB of LPDDR5X RAM, and a 16″ 2560×1600 165Hz display, while the AMD model maintains the specifications of the Ultra, but with an AMD Ryzen 7 8845HS processor paired with a Radeon 780M integrated GPU. All three models share the same Intel AX210 Wi-Fi 6E chip, soldered RAM, and port configuration: 2 USB-C ports (Thunderbolt 4 on the Intel models), 3 USB-A ports, an HDMI 2.0 port, a microSD reader, a combined audio jack, and two PCIe Gen 4 NVMe slots on the motherboard. All three models run coreboot firmware, and come with a hardware kill switch for the wireless radios. Another really interesting security and privacy feature is how the Starfighter handles its webcam. Instead of being integrated into the display bezel, the webcam is a separate module that snaps onto the display lid magnetically, connecting through a few pogo pins (which form a USB 2.0 port, which I’m sure intrepid hardware hackers could do fun stuff with). When not in use, the webcam module is stored in its own little metal tray that slides out of the side of the laptop, securing itself in place magnetically. Neat. The webcam quality itself is decidedly average. I personally don’t ever use a webcam, but if you do, don’t expect miracles. It does its job, no more, no less. The StarFighter has a custom chassis made out of magnesium, with the only plastic part of the casing being the display inner hinge cover where I assume the antennas are integrated. It’s an incredibly sturdy device, with very little flex in the display cover, and zero flex in the keyboard deck. Thanks to the properties of magnesium, it’s quite lightweight at a mere 1.6kg. The bottom cover is easily removable, but the two screws in the middle of that cover are ever so slightly longer than all the other screws – ask me how I know. Star Labs opted for an understated, unobtrusive design. There’s no weird flourishes, no garish RGB lighting, no childish font on the keyboard – it’s all business, and I really like that. The dark finish feels incredibly nice, and despite the colour doesn’t seem to catch too many fingerprints. The speaker grills next to the keyboard look nice too, as does the keyboard itself – I especially appreciate that the the various modifier and non-character keys use text labels instead of symbols. Of course, since this is a Linux laptop, the super key is properly labelled. No Windows logo here, but no silly penguin either. The keyboard is backlit, of course, with several light levels, with a keyboard backlight timeout adjustable in coreboot. Using it The feel of the keyboard could use some work, however, at least for me. In particular, the key stability feels a bit off to me, meaning that unless you strike a key right in the middle, it might not register properly, as the keys wobble more than I would expect. A workaround, of sorts, is to strike the keys a bit harder than you normally would, but I’ve found this to be more difficult to adapt to than I initially expected. That being said, if you already have a more solid strike, it’s possible you won’t notice anything wrong with the keyboard at all. The trackpad, though, is basically perfect. Star Labs pulled out all the stops here, and went for a large haptic trackpad that feels absolutely incredible. I greatly prefer haptic trackpads, and have been puzzled for years now why Linux laptop OEMs continue to opt for wobbly diving board-style trackpads instead. It has a glass surface which hits the perfect middle-ground between smooth and textured, and it never seems to pick up any smudges or grease. Several of the parameters of the haptic trackpad can be configured in coreboot and supposedly from within Linux itself, but I haven’t figured that part out yet as the patches for it were only accepted very recently. It is the perfect trackpad. Zero complaints. Every single click, every single gesture, every single swoosh feels perfect. I don’t like being this ecstatic about something – there’s usually flaws in everything – but it’s really just that good. While testing the StarFighter, I used some other laptops with the old diving board design, and they’re all ruined for me now. I’m usually a fan of smaller laptops, with 14″ being my upper bound. However, laptops have gotten so light, and bezels so thin, that the 16″ of today is the 14″ of several years ago – not exactly, but you get my point. I definitely had to get used to this larger laptop, but now that I have acclimatised, having 3840×2400 pixels spread out across a 16″ canvas is honestly kind of amazing. I
-
-## [NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion](https://www.nasa.gov/news-release/nasa-receives-16th-consecutive-clean-financial-audit-opinion/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-For the 16th consecutive year, NASA has received an unmodified, or “clean,” opinion from an external auditor on its fiscal year 2026 financial statements. The rating is the best possible audit opinion, certifying that NASA’s financial statements conform with Generally Accepted Accounting Principles for federal agencies and accurately present the agency’s financial position. “Our responsibility \[…\]
-
-## [These Adorable Hatchlings Are From the U.S. West Coast's First Known Natural Sea Turtle Nests. Now, They've Returned to the Wild](https://www.smithsonianmag.com/smart-news/these-adorable-hatchlings-are-from-the-us-west-coasts-first-known-natural-sea-turtle-nests-now-theyve-returned-to-the-wild-180989876/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-Two nests were spotted in September, and authorities moved the eggs to an aquarium to protect them from an incoming tropical storm. Over the weekend, dozens of hatchlings emerged and have now been released on the same beaches where they were found
-
-## [How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future](https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/)
-
-via NVidia blog · 2026-11-16, updated 2026-12-01
-
-Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-round. Much of the \[…\]
-
-## [A French Court Annuls the $1.6 Million Sale of This Camille Pissarro Painting, Allegedly Looted During World War II](https://www.smithsonianmag.com/smart-news/a-french-court-annuls-the-sale-of-this-camille-pissarro-painting-allegedly-looted-during-world-war-ii-180989875/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-Seven descendants of Jewish banker Salomon Flavian challenged a 2024 auction sale brokered without their knowledge, prompting a court to demand the painting's restitution and the revelation of the anonymous buyer's identity
-
-## [Sentinel-6B in Orbit Around Earth](https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-Description This artist’s concept shows the Sentinel-6B satellite, which will become the reference satellite for other missions studying sea surface height.
-
-## [Thunderbirds in Formation](https://www.nasa.gov/image-article/thunderbirds-in-formation/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida. NASA’s inaugural MAX POWER was an aerospace festival celebrating the past, present, and future of flight and space exploration in honor of America’s 250th anniversary. Image \[…\]
-
-## [More Than a Billion Years' Worth of Rock Layers Are Missing From Earth's Geologic Record. Scientists Say They May Finally Know Why](https://www.smithsonianmag.com/smart-news/more-than-a-billion-years-worth-of-rock-layers-are-missing-from-earths-geologic-record-scientists-say-they-may-finally-know-why-180989870/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-Computer simulations suggest that movements in Earth's viscous mantle layer lifted certain chunks of the planet's surface, allowing ice sheets to scrape away the rock
-
-## [Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics](https://blogs.nvidia.com/blog/lambda-photonics/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering \[…\]
-
-## [NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing](https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors.  Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on familiar workflows \[…\]
-
-## [NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.  NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic \[…\]
-
-## [NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery](https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries \[…\]
-
-## [CUDA at 20: How the Platform Transformed Scientific Computing](https://blogs.nvidia.com/blog/20-years-cuda/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI.  CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers \[…\]
-
-## [NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics](https://blogs.nvidia.com/blog/rubin-hpc/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.  As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next \[…\]
-
-## [Contractor to Civil Servant: NASA Welcomes Jim Mirandy](https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-jim-mirandy/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-The rumble of a rocket engine might be considered a soundtrack for Jim Mirandy’s life. Mirandy has grown up with NASA as a constant presence, and his path to becoming a civil servant at NASA’s Stennis Space Center near Bay St. Louis, Mississippi, has been decades in the making. Hired under the agency’s workforce directive \[…\]
-
-## [What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.](https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/)
-
-via Quanta Magazine · 2026-11-16, updated 2026-11-25
-
-An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology.
-
-The post [What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.](https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [Europe's Hera Spacecraft Has Begun Its Close-Up Investigation of the Asteroid System NASA Intentionally Hit in 2022](https://www.smithsonianmag.com/smart-news/europes-hera-spacecraft-has-begun-its-close-up-investigation-of-the-asteroid-system-nasa-intentionally-hit-in-2022-180989871/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-The European Space Agency's mission will provide valuable data about the aftermath of the planned collision, which can inform planetary defense measures and reveal insights about asteroids
-
-## [These London Apartments Look Straight Out of the Stone Age. Could They Be the Future of Sustainable Architecture?](https://www.smithsonianmag.com/smart-news/these-london-apartments-look-straight-from-the-stone-age-could-they-be-the-future-of-sustianable-architecture-180989873/)
-
-via Smithsonian Magazine · 2026-11-16, updated 2026-12-07
-
-A new residential complex with a load-bearing exoskeleton made from 1,000 tons of raw stone is offering an alternative to carbon-intensive steel and concrete structures. Its designers think that the monumental stone buildings of the past are coming back into fashion
-
-## [Are your body clocks off? Meet ‘circadian depression’](https://www.npr.org/2026/11/16/nx-s1-6035777/depression-daylight-sleep-circadian-rhythm)
-
-via NPR Short Wave · 2026-11-16, updated 2026-12-07
-
-What if depression is sometimes linked to your body’s internal sense of time? That’s what researchers from the University of Sydney’s Brain and Mind Centre wanted to know. In a new study, they surveyed patients with depression whose symptoms may reflect problems with their circadian rhythms – like their sleep schedule, how tired they feel in the morning and whether they’re a night owl. They found that about 1 in 4 qualified for what might be termed a circadian subtype of depression. And while there’s still a lot of research to be done, this could open up new pathways for mental health treatment. NPR health correspondent [Will Stone](https://www.npr.org/people/919093243/will-stone) walks us through the study and its implications.
-
-**_NOTE: an earlier version of this podcast had an audio issue at 1:20 — our apologies! if you’re not hearing Gina’s question, try redownloading the episode._**
-
-If you liked this episode, check out our episode on [whether or not we should dump Daylight Saving Time](https://lnk.to/LeYRJT).
-
-_Interested in more mental health stories? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org/) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb](https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 7129: \[…\]
-
-## [The Last Ice on Puncak Jaya](https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya/)
-
-via NASA breaking news · 2026-11-16, updated 2026-11-17
-
-Ice near the summit of the Indonesian mountain peak has shrunk to scattered patches too small to flow like glaciers.
-
-## [AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities](https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/)
-
-via NVidia blog · 2026-11-16, updated 2026-11-24
-
-Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai \[…\]
 

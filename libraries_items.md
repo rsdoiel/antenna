@@ -1,18 +1,74 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Mon, 07 Dec 2026 14:51:04 GMT
+pubDate: Tue, 08 Dec 2026 14:01:00 GMT
 aggregateOf: "libraries.md"
-dateModified: Mon, 07 Dec 2026 15:54:43 GMT
-itemCount: 68
+dateModified: Tue, 08 Dec 2026 14:50:33 GMT
+itemCount: 71
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
+
+via Library Jounral · 2026-12-08
+
+New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
+
+The post [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
+
+via Scholarly Kitchen · 2026-12-08
+
+AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
+
+The post [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
+
+via Association of Research Libraries News · 2026-12-07
+
+Last Updated on December 7, 2026, 5:26 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+
+The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
+
+via Internet Archive Blog · 2026-12-07
+
+In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
+
+The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
+
+via Association of Research Libraries News · 2026-12-07
+
+Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
+
+The post [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
+
+via SciELO in Perspective · 2026-12-07, updated 2026-12-08
+
+Contradicting good practice guidelines issued by scientific societies and publishers regarding the use of Artificial Intelligence (AI) in scholarly communication, a recent study by researchers at Harvard University demonstrates that AI-conducted peer review is of higher quality than human peer review across all the aspects assessed and all fields of knowledge. The article discusses how these findings may affect the editorial policies of scientific journals, increase the speed and quality of publishing, and advance scientific research. …[Read More →](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
+
+The post [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
+
+## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
+
+via Library Jounral · 2026-12-07, updated 2026-12-08
+
+Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
+
+The post [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
 ## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
 
-via Library Jounral · 2026-12-07
+via Library Jounral · 2026-12-07, updated 2026-12-08
 
 Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
 
@@ -26,7 +82,7 @@ In this guest post by Digital Collection Specialist Amanda Lehman, learn about e
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-08
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -34,7 +90,7 @@ The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitc
 
 ## [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-07
+via Library Jounral · 2026-12-04, updated 2026-12-08
 
 Direct to Primary Source: Sans AI Info Page (via RMIT) Media Reports From The Register Australia’s RMIT University has created a “machine resistant” font it claims AI scrapers can’t read. Launched in collaboration with ad agency TBWA and the Australian Writers’ Guild, SANS AI relies on a Chrome extension that swaps each on-screen character for \[…\]
 
@@ -42,7 +98,7 @@ The post [Report: ‘AI-Proof’ Font Launched by Australian University](https:/
 
 ## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-07
+via Library Jounral · 2026-12-04, updated 2026-12-08
 
 From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
 
@@ -50,7 +106,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-07
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-08
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -58,7 +114,7 @@ The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections 
 
 ## [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-07
+via Library Jounral · 2026-12-03, updated 2026-12-08
 
 Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote \[…\]
 
@@ -66,7 +122,7 @@ The post [NIH Director’s Statement on NIH Support of Preprints; Draft Policy C
 
 ## [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-07
+via Library Jounral · 2026-12-03, updated 2026-12-08
 
 From Rutgers University: More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support. The researchers, who examined how people use artificial intelligence (AI) in their daily lives, also found people rarely challenge the generative AI chatbot’s answers to questions involving politics, government and law. In an analysis \[…\]
 
@@ -74,7 +130,7 @@ The post [What Are People Asking ChatGPT? Researchers Examine Millions of Conver
 
 ## [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-07
+via Library Jounral · 2026-12-03, updated 2026-12-08
 
 From Agence France Presse (AFP): Sketches and other documents used during the creation of global video game phenomenon “GTA VI” are set to join original manuscripts from France’s best-known authors and other literary treasures in the French National Library, the institution announced Thursday. The developer of Grand Theft Auto VI, Rockstar Games, has agreed to \[…\]
 
@@ -82,7 +138,7 @@ The post [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](
 
 ## [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-07
+via Library Jounral · 2026-12-03, updated 2026-12-08
 
 From STM: New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid \[…\]
 
@@ -90,7 +146,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-07
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-08
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -98,7 +154,7 @@ The post [The Questions That Defined Scholarly Communication in 2026, and The On
 
 ## [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-07
+via Library Jounral · 2026-12-03, updated 2026-12-08
 
 From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid \[…\]
 
@@ -156,7 +212,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-07
+via Front Matter Blog · 2026-12-02, updated 2026-12-08
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ%C2%A0)).
 
@@ -182,7 +238,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-07
+via Invest In Open · 2026-12-02, updated 2026-12-08
 
 Status
 Active
@@ -199,13 +255,13 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-07
+via Invest In Open · 2026-12-02, updated 2026-12-08
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-07
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-08
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -223,7 +279,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-03
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-07
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -239,7 +295,7 @@ The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)
 
 ## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
 
-via Internet Archive Blog · 2026-12-01
+via Internet Archive Blog · 2026-12-01, updated 2026-12-07
 
 Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
 
@@ -267,7 +323,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-07
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-08
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -275,7 +331,7 @@ The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0
 
 ## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
 
-via Internet Archive Blog · 2026-12-01
+via Internet Archive Blog · 2026-12-01, updated 2026-12-07
 
 The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
 
@@ -339,7 +395,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-03
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-07
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -347,7 +403,7 @@ The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org
 
 ## [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
-via SciELO in Perspective · 2026-11-30
+via SciELO in Perspective · 2026-11-30, updated 2026-12-08
 
 Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
@@ -355,7 +411,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-08
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -383,7 +439,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-07
+via Front Matter Blog · 2026-11-26, updated 2026-12-08
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -543,7 +599,7 @@ Today’s guest post is from Barak Stussman, an IT Specialist at the Library of 
 
 ## [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/)
 
-via Internet Archive Blog · 2026-11-24, updated 2026-12-01
+via Internet Archive Blog · 2026-11-24, updated 2026-12-07
 
 Simon Close says The Public Song Project invites people to think of the public domain as a free archive. It’s a place where creative works from the past can be \[…\]
 
@@ -551,7 +607,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-12-03
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-07
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -559,7 +615,7 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-23, updated 2026-12-08
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
@@ -583,13 +639,13 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
 
 ## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
 
-via Invest In Open · 2026-11-20, updated 2026-12-07
+via Invest In Open · 2026-11-20, updated 2026-12-08
 
 A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-12-03
+via Association of Research Libraries News · 2026-11-20, updated 2026-12-07
 
 Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
@@ -597,7 +653,7 @@ The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusi
 
 ## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
 
-via Scholarly Kitchen · 2026-11-20, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-20, updated 2026-12-08
 
 \[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
 
@@ -784,7 +840,7 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-12-07
+via The Meta Archivist blog · 2026-11-19, updated 2026-12-08
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
@@ -804,7 +860,7 @@ The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books�
 
 ## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
 
-via Scholarly Kitchen · 2026-11-19, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-19, updated 2026-12-08
 
 To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
 
@@ -884,7 +940,7 @@ We welcome comments, suggestions, and challenges to this report and our practice
 
 ## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-07
+via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-08
 
 Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
 
@@ -898,7 +954,7 @@ The post [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to
 
 ## [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/)
 
-via Scholarly Kitchen · 2026-11-18, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-18, updated 2026-12-08
 
 Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies.
 
@@ -918,13 +974,13 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [The Seal and the Machine](https://metaarchivist.substack.com/p/the-seal-and-the-machine)
 
-via The Meta Archivist blog · 2026-11-17, updated 2026-12-07
+via The Meta Archivist blog · 2026-11-17, updated 2026-12-08
 
 From the seals of Prussian archives to the uncertain afterlife of digital trust
 
 ## [How a Town’s Forgotten History Helped Protect Its Drinking Water](https://blog.archive.org/2026/11/17/the-falmouth-story/)
 
-via Internet Archive Blog · 2026-11-17, updated 2026-12-01
+via Internet Archive Blog · 2026-11-17, updated 2026-12-07
 
 When word started to circulate in Falmouth, Massachusetts, that the town had proposed housing development near Long Pond, the town’s main water source, Eric Hryniewicz said he was confused. “It \[…\]
 
@@ -940,41 +996,9 @@ The post [AI is Reshaping the Role of Academic Librarians; Elsevier Releases Lib
 
 ## [Just-in-Time Synthesis: A New Approach to an Old Genre](https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/)
 
-via Scholarly Kitchen · 2026-11-17, updated 2026-12-07
+via Scholarly Kitchen · 2026-11-17, updated 2026-12-08
 
 A commissioned review article and a just-in-time generated overview answer the same reader need; what differs is how each is made and whether a reader can tell enough about it to trust it.​​​​
 
 The post [Just-in-Time Synthesis: A New Approach to an Old Genre](https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-16-19/)
-
-via Association of Research Libraries News · 2026-11-16, updated 2026-12-03
-
-Last Updated on November 20, 2026, 2:59 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (November 16–19)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-16-19/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digital Lending”](https://www.infodocket.com/2026/11/16/report-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/)
-
-via Library Jounral · 2026-11-16, updated 2026-12-01
-
-From TechCrunch: Here’s a big promise: A new Kickstarter campaign aims to usher in the “return of the human internet.” That’s the tagline of a crowdfunding campaign for The Phoenix Project, an initiative from the online culture and commentary magazine Flaming Hydra. If you back The Phoenix Project, you’re supporting three things — a one-off \[…\]
-
-The post [Report: “New Kickstarter Campaign Rethinks E-Book Ownership and Digital Lending”](https://www.infodocket.com/2026/11/16/report-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/)
-
-via Scholarly Kitchen · 2026-11-16, updated 2026-12-07
-
-New usage metrics are needed to represent AI assistants intermediating researchers and content. What should count, and what can those numbers tell us about the value of research?
-
-The post [Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Defter helps manage your Zotero references](https://blog.front-matter.de/posts/defter-helps-manage-your-zotero-references/)
-
-via Front Matter Blog · 2026-11-16, updated 2026-12-07
-
-Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
-
-[Zotero](https://www.zotero.org/) is an open source reference manager that helps to _collect, organize, annotate, cite, and share research._ I have written about
 

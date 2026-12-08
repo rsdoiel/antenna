@@ -1,14 +1,22 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Mon, 07 Dec 2026 13:14:58 GMT
+pubDate: Mon, 07 Dec 2026 16:35:53 GMT
 aggregateOf: "craft.md"
-dateModified: Mon, 07 Dec 2026 14:46:29 GMT
+dateModified: Tue, 08 Dec 2026 14:50:18 GMT
 itemCount: 34
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
+
+via Popular Woodworking · 2026-12-07
+
+![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
+
+[Source](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
 
 ## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 
@@ -263,12 +271,4 @@ via Popular Woodworking · 2026-11-17, updated 2026-11-23
 ![](https://media.popularwoodworking.com/app/uploads/2020/10/aw_14512_008-1024x683.jpg)Instead of measuring for my circular saw’s offset each time I need to make a cut, I use a modified edge guide. I screwed two 3/4″ x 3/4″ x 12″...
 
 [Source](https://www.popularwoodworking.com/tricks/double-duty-edge-guide/)
-
-## [ShopNotes Podcast Episode 292 — Church Shoe, Shop Shoe, Mowing Shoe](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-292-church-shoe-shop-shoe-mowing-shoe/)
-
-via Popular Woodworking · 2026-11-16, updated 2026-11-23
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/16120234/screenshot-2026-11-16-at-11.02.10am-1024x1024.png)Head to the Woodsmith website for more info about the projects they talk about in this episode. Find all of the ShopNotes podcast episodes here.
-
-[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-292-church-shoe-shop-shoe-mowing-shoe/)
 

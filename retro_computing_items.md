@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 07 Dec 2026 07:40:00 GMT
+pubDate: Mon, 07 Dec 2026 21:33:12 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Mon, 07 Dec 2026 14:44:11 GMT
+dateModified: Tue, 08 Dec 2026 14:51:42 GMT
 itemCount: 51
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [Developers’ fireside chat – 12th December](https://www.riscository.com/2026/developers-fireside-chat-12th-december/)
+
+via RiscOS Story · 2026-12-07
+
+If you are involved in software development in any way on or for RISC OS, your next opportunity to chat with a group of other like-minded people will be on Saturday, 12th December, when the next ‘fireside chat’ will take place. The meeting will take place over the Zoom video conferencing system, and will kick off at around 7:30pm. These online gatherings take place on a fairly regular basis, and the provide a way for anyone who programs on or for RISC OS – or anyone who is thinking about…
+
+## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
+
+via Richard Murray's blog · 2026-12-07
+
+Last night did not go as planned, You couldn't make this up.
 
 ## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
 
@@ -24,13 +36,13 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06
+via Richard Murray's blog · 2026-12-06, updated 2026-12-07
 
 TeaBASIC v0.10, Winter cold.
 
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05, updated 2026-12-06
+via Richard Murray's blog · 2026-12-05, updated 2026-12-07
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -42,7 +54,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-07
+via Linux Magazine · 2026-12-04, updated 2026-12-08
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -60,7 +72,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-07
+via Linux Magazine · 2026-12-03, updated 2026-12-08
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -78,25 +90,25 @@ Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for yo
 
 ## [Messenger Pro updated again](https://www.riscository.com/2026/messenger-pro-10-1/)
 
-via RiscOS Story · 2026-12-02
+via RiscOS Story · 2026-12-02, updated 2026-12-07
 
 A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…
 
 ## [RISCOSbits engages in some festive counting](https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/)
 
-via RiscOS Story · 2026-12-02
+via RiscOS Story · 2026-12-02, updated 2026-12-07
 
 It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-07
+via Linux Magazine · 2026-12-02, updated 2026-12-08
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-07
+via Linux Magazine · 2026-12-02, updated 2026-12-08
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -114,7 +126,7 @@ If you are a WROCC subscriber, you should have received the December edition of 
 
 ## [b.log 2026/12/01 - Another bug splattered on the wall.](https://heyrick.eu/blog/entry/20261201)
 
-via Richard Murray's blog · 2026-12-01, updated 2026-12-06
+via Richard Murray's blog · 2026-12-01, updated 2026-12-07
 
 Another bug splattered on the wall.
 
@@ -1157,25 +1169,25 @@ McKenna's singular brief was to restore positive cashflow at any cost. The compa
 
 ## [b.log 2026/11/29 - Fixing and extending TeaBASIC (v0.07), Other stuff.](https://heyrick.eu/blog/entry/20261129)
 
-via Richard Murray's blog · 2026-11-29, updated 2026-12-06
+via Richard Murray's blog · 2026-11-29, updated 2026-12-07
 
 Fixing and extending TeaBASIC (v0.07), Other stuff.
 
 ## [Andrew Youll talks porting and AI assistance to WROCC – 2nd December](https://www.riscository.com/2026/andrew-youll-ai-and-ports-wrocc-2nd-december/)
 
-via RiscOS Story · 2026-11-29, updated 2026-12-02
+via RiscOS Story · 2026-11-29, updated 2026-12-07
 
 The next meeting of the Wakefield RISC OS Computer Club (WROCC) will take place on Wednesday, 2nd December, and the guest speaker will be Andrew Youll, talking to the group about his use of AI and his ports, his original software, and RISC OS on Linux. The meeting will kick off at 7:45pm, and like all WROCC meetings, it will be held online using the Zoom video conferencing system, allowing you to join from the comfort of your own home. The only things you’ll need in order to do so…
 
 ## [Meetings and events in December 2026](https://www.riscository.com/2026/meetings-and-events-december-2026/)
 
-via RiscOS Story · 2026-11-29, updated 2026-12-02
+via RiscOS Story · 2026-11-29, updated 2026-12-07
 
 It’s the final weekend of November, which means it’s time to take a quick look at the user group meetings coming up in December. Wakefield RISC OS Computer Club (WROCC) meeting – 2nd December, 7:45pm WROCC usually meets up online, using Zoom, on the first Wednesday of each month, and Andrew Youll will be taking the virtual podium for the group’s December meeting to talk about his use of AI in both porting software to RISC OS an developing original applications. Wessex ARM User Group (WAUG) meeting – 12th December,…
 
 ## [b.log 2026/11/28 - Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.](https://heyrick.eu/blog/entry/20261128)
 
-via Richard Murray's blog · 2026-11-28, updated 2026-12-06
+via Richard Murray's blog · 2026-11-28, updated 2026-12-07
 
 Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
@@ -1199,7 +1211,7 @@ Some things we noticed this month. What did you see?
 
 ## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
 
-via Richard Murray's blog · 2026-11-27, updated 2026-12-06
+via Richard Murray's blog · 2026-11-27, updated 2026-12-07
 
 Expression evaluation, Cheeseburger, Mars madness.
 
@@ -1211,13 +1223,13 @@ The Rhythm of Life
 
 ## [Desk updated and rehomed](https://www.riscository.com/2026/desk-updated-rehomed/)
 
-via RiscOS Story · 2026-11-27, updated 2026-12-02
+via RiscOS Story · 2026-11-27, updated 2026-12-07
 
 RISC OS developers who use Desk for their projects can now update their bookmarks to find the library in its new home – and along with the move, there have been some updates, bringing Desk up to version 3.3.0. A library is a set of (often pre-compiled) functions, definitions, and other resources that is designed not just for use in a single piece of software, but for repeated use in different projects. This allows a programmer to save a certain amount of unnecessary effort when writing functions that may be…
 
 ## [b.log 2026/11/26 - Dear oh dear...](https://heyrick.eu/blog/entry/20261126)
 
-via Richard Murray's blog · 2026-11-26, updated 2026-12-06
+via Richard Murray's blog · 2026-11-26, updated 2026-12-07
 
 Dear oh dear...
 
@@ -1237,7 +1249,7 @@ via C64 OS Blog · 2026-11-24
 
 ## [b.log 2026/11/22 - Windy and rainy, Tea v0.04.](https://heyrick.eu/blog/entry/20261122)
 
-via Richard Murray's blog · 2026-11-22, updated 2026-12-06
+via Richard Murray's blog · 2026-11-22, updated 2026-12-07
 
 Windy and rainy, Tea v0.04.
 
@@ -1255,7 +1267,7 @@ NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it
 
 ## [b.log 2026/11/21 - Not working, TeaBASIC v0.03, A Time War doesn't make sense.](https://heyrick.eu/blog/entry/20261121)
 
-via Richard Murray's blog · 2026-11-21, updated 2026-12-06
+via Richard Murray's blog · 2026-11-21, updated 2026-12-07
 
 Not working, TeaBASIC v0.03, A Time War doesn't make sense.
 
@@ -1267,7 +1279,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [b.log 2026/11/20 - A bigger better Arduino.](https://heyrick.eu/blog/entry/20261120)
 
-via Richard Murray's blog · 2026-11-20, updated 2026-12-06
+via Richard Murray's blog · 2026-11-20, updated 2026-12-07
 
 A bigger better Arduino.
 
@@ -1285,7 +1297,7 @@ I have been using TASM32 for a very long time. A simple DOS based assembler, cal
 
 ## [b.log 2026/11/19 - I am SO done with this shit. \[NSFW\]](https://heyrick.eu/blog/entry/20261119)
 
-via Richard Murray's blog · 2026-11-19, updated 2026-12-06
+via Richard Murray's blog · 2026-11-19, updated 2026-12-07
 
 I am SO done with this shit. \[NSFW\]
 
@@ -1297,13 +1309,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-07
+via Linux Magazine · 2026-11-19, updated 2026-12-08
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-07
+via Linux Magazine · 2026-11-18, updated 2026-12-08
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
 
@@ -1318,16 +1330,4 @@ WROCC subscribers should have received the November edition of WROCC's mini maga
 via Icon Bar, RISC OS News · 2026-11-17
 
 Rougols's November talk (appropriately enough for 42 people) was a double bill from Andrew Rawnsley and Richard Brown doing a deep dive into RISC OS 10.
-
-## [b.log 2026/11/16 - TeaBASIC v0.02](https://heyrick.eu/blog/entry/20261116)
-
-via Richard Murray's blog · 2026-11-16, updated 2026-12-06
-
-TeaBASIC v0.02
-
-## [VIDEO PLUS card](http://retro.hansotten.nl/video-plus-card/)
-
-via Hans Otten's Retro blog · 2026-11-16, updated 2026-11-20
-
-I acquired a VIDEO PLUS card. A video card for AIM 65 KIM or SYM-1. This is one of the cards produced by The Computerist (of MICRO journal fame!) in the PLUS range. A convenient moment to upgrade the pages on the The Computerist. Standard layout, all scans corrected and newly build to PDF’s.Also the \[…\]
 

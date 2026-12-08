@@ -5,10 +5,614 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>07 Dec 26 07:55 -0800</lastBuildDate>
+    <lastBuildDate>08 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Brussels slaps AWS and Azure with cloud gatekeeper status</title>
+      <link>https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268</link>
+      <description>
+        <![CDATA[Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in]]>
+      </description>
+      <source:markdown>Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5315283&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315268</guid>
+      <category>paas and iaas</category>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Raspberry Pi can now enter suspended animation</title>
+      <link>https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242</link>
+      <description>
+        <![CDATA[Can we set a wake-up call for when RAM prices go down?]]>
+      </description>
+      <source:markdown>Can we set a wake-up call for when RAM prices go down?</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=237745&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315242</guid>
+      <category>personal tech</category>
+      <pubDate>Tue, 08 Dec 2026 13:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Alpine Linux lets AI-assisted code climb aboard</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100</link>
+      <description>
+        <![CDATA[New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban]]>
+      </description>
+      <source:markdown>New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5306598&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315100</guid>
+      <category>os platforms</category>
+      <pubDate>Tue, 08 Dec 2026 12:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>ECC you later: SAP users prepare to sail past 2027 support deadline</title>
+      <link>https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236</link>
+      <description>
+        <![CDATA[Paying a bit more for support beats botching a mammoth migration, says user group chief]]>
+      </description>
+      <source:markdown>Paying a bit more for support beats botching a mammoth migration, says user group chief</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5310922&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315236</guid>
+      <category>databases</category>
+      <pubDate>Tue, 08 Dec 2026 11:52:50 +0000</pubDate>
+    </item>    <item>
+      <title>UK gives social media giants until May 26 to boot out under-16s</title>
+      <link>https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248</link>
+      <description>
+        <![CDATA[Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too]]>
+      </description>
+      <source:markdown>Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=247910&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315248</guid>
+      <category>public sector</category>
+      <pubDate>Tue, 08 Dec 2026 11:03:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK hopes energy storage projects will knock billions off bills</title>
+      <link>https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036</link>
+      <description>
+        <![CDATA[A mix of schemes will be filled with renewable power, then discharged as needed]]>
+      </description>
+      <source:markdown>A mix of schemes will be filled with renewable power, then discharged as needed</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252577&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315036</guid>
+      <category>on-prem</category>
+      <pubDate>Tue, 08 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Doctor and open source advocate dumped from NHS project over critical social media posts</title>
+      <link>https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278</link>
+      <description>
+        <![CDATA[Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call]]>
+      </description>
+      <source:markdown>Freelancer needed Subject Access Request to learn why his work ended, and quango still isn&#39;t saying who made the call</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314911&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314278</guid>
+      <category>public sector</category>
+      <pubDate>Tue, 08 Dec 2026 09:04:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/</guid>
+      <category>APOD</category>
+      <pubDate>Tue, 08 Dec 2026 08:16:43 +0000</pubDate>
+    </item>    <item>
+      <title>Trouble hearing in a crowd? You might have ‘hidden’ hearing loss</title>
+      <link>https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise</link>
+      <description>
+        <![CDATA[Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer <a href="https://www.npr.org/people/985775371/berly-mccoy"target="_blank"   >Berly McCoy</a> reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime. <br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="http://lnk.to/7ntqvh"target="_blank"   ><strong>inner monologues</strong></a><strong>. </strong><br/><br/><em>Interested in more health science? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
+
+**If you liked this episode, check out our episode on** [**inner monologues**](http://lnk.to/7ntqvh) **.**
+
+_Interested in more health science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-5958014&#38;p=510351&#38;d=789&#38;size=12636205" length="12636205" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://31553202-0c16-419f-8065-abc5c0e676e2</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’</title>
+      <link>https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202</link>
+      <description>
+        <![CDATA[Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down]]>
+      </description>
+      <source:markdown>Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=250177&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315202</guid>
+      <category>security</category>
+      <pubDate>Tue, 08 Dec 2026 07:53:55 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Nancy Grace Roman Space Telescope already works really, really, well</title>
+      <link>https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189</link>
+      <description>
+        <![CDATA[First set of snaps come during calibration of L2 observatory]]>
+      </description>
+      <source:markdown>First set of snaps come during calibration of L2 observatory</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5315195&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315189</guid>
+      <category>science</category>
+      <pubDate>Tue, 08 Dec 2026 06:14:56 +0000</pubDate>
+    </item>    <item>
+      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
+      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
+      <description>
+        <![CDATA[Hypervisor breached, and guest VMs started to do odd things at NHN Cloud]]>
+      </description>
+      <source:markdown>Hypervisor breached, and guest VMs started to do odd things at NHN Cloud</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5315184&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315179</guid>
+      <category>security</category>
+      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
+    </item>    <item>
+      <title>Claude likes to silently change your contracts</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165</link>
+      <description>
+        <![CDATA[When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point]]>
+      </description>
+      <source:markdown>When asked to write legalese, Anthropic&#39;s models are more likely to treat a spec as a mere starting point</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=259713&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315165</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 23:52:05 +0000</pubDate>
+    </item>    <item>
+      <title>DropQbsd: compartmentalization without virtualisation, for BSD</title>
+      <link>https://www.osnews.com/story/146535/dropqbsd-compartmentalization-without-virtualisation-for-bsd/</link>
+      <description>
+        <![CDATA[Qubes OS is a rather paranoid &#8211; in a good way &#8211; Linux distribution in which applications run inside xen virtual machines for strong isolation. However, what if you want to run BSD instead, but still get at least some of the benefits of the approach Qubes OS takes? Take the core insight of Qubes OS &#8212; security through compartmentalization &#8212; and strip away the hypervisor. dropQbsd uses native BSD user separation instead of heavy virtualization. Each domain &#8212; web, mail, documents &#8212; runs as a dedicated user. They share nothing except a single policed exchange directory. A handful of ksh scripts, a declarative firewall policy, and standard Unix permissions do the rest. ↫ dropQbsd git page It&#8217;s very important to note that dropQbsd does not offer the same level of protection as Qubes OS does, and the project is very clear and upfront about that. Most notably, it does not offer protection against kernel exploits or state-level adversaries, for which you&#8217;re going to need something even stricter, with more isolation. DropQbsd works on both OpenBSD 7.5 or newer and FreeBSD 14 and newer, and supports running an X11-based desktop (including the security issues inherent in running X11).]]>
+      </description>
+      <source:markdown>Qubes OS is a rather paranoid – in a good way – Linux distribution in which applications run inside xen virtual machines for strong isolation. However, what if you want to run BSD instead, but still get at least some of the benefits of the approach Qubes OS takes? Take the core insight of Qubes OS — security through compartmentalization — and strip away the hypervisor. dropQbsd uses native BSD user separation instead of heavy virtualization. Each domain — web, mail, documents — runs as a dedicated user. They share nothing except a single policed exchange directory. A handful of ksh scripts, a declarative firewall policy, and standard Unix permissions do the rest. ↫ dropQbsd git page It’s very important to note that dropQbsd does not offer the same level of protection as Qubes OS does, and the project is very clear and upfront about that. Most notably, it does not offer protection against kernel exploits or state-level adversaries, for which you’re going to need something even stricter, with more isolation. DropQbsd works on both OpenBSD 7.5 or newer and FreeBSD 14 and newer, and supports running an X11-based desktop (including the security issues inherent in running X11).</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146535</guid>
+      <category>BSD &#38; Darwin</category>
+      <pubDate>Mon, 07 Dec 2026 23:21:50 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Space Telescope First Images Revealed</title>
+      <link>https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/</link>
+      <description>
+        <![CDATA[NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in [&#8230;]]]>
+      </description>
+      <source:markdown>NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1071047</guid>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <pubDate>Mon, 07 Dec 2026 23:12:16 +0000</pubDate>
+    </item>    <item>
+      <title>µFork: a pure actor-based concurrent machine architecture</title>
+      <link>https://www.osnews.com/story/146533/%c2%b5fork-a-pure-actor-based-concurrent-machine-architecture/</link>
+      <description>
+        <![CDATA[uFork is a novel machine architecture based on the Actor Model of computation. Actors are stateful objects that react to message-events. Each actor has a unique address and manages its own private state. All computation occurs in the context of an actor&#8217;s message-handler. This tutorial assumes you are familiar with the conceptual foundations explained on the home page, so those details are not repeated here. uFork is a stack-machine. When an actor begins processing a message, it starts with an empty stack. Instructions generally remove arguments from the stack and leave results on the stack for subsequent instructions. Many instructions also have an immediate argument that influences the operation. Let&#8217;s take a look at the code for a simple actor (following the “service” pattern). You may find it useful to have the uFork Assembly Language manual open for reference. ↫ µFork Tutorial Look, I&#8217;m not going to pretend to understand any of this, but I&#8217;m fairly sure some of you will find this absolutely fascinating.]]>
+      </description>
+      <source:markdown>uFork is a novel machine architecture based on the Actor Model of computation. Actors are stateful objects that react to message-events. Each actor has a unique address and manages its own private state. All computation occurs in the context of an actor’s message-handler. This tutorial assumes you are familiar with the conceptual foundations explained on the home page, so those details are not repeated here. uFork is a stack-machine. When an actor begins processing a message, it starts with an empty stack. Instructions generally remove arguments from the stack and leave results on the stack for subsequent instructions. Many instructions also have an immediate argument that influences the operation. Let’s take a look at the code for a simple actor (following the “service” pattern). You may find it useful to have the uFork Assembly Language manual open for reference. ↫ µFork Tutorial Look, I’m not going to pretend to understand any of this, but I’m fairly sure some of you will find this absolutely fascinating.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146533</guid>
+      <category>OS News</category>
+      <pubDate>Mon, 07 Dec 2026 23:11:14 +0000</pubDate>
+    </item>    <item>
+      <title>American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
+      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
+      <description>
+        <![CDATA[In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.  But [&#8230;]]]>
+      </description>
+      <source:markdown>In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.  But \[…\]</source:markdown>
+      <dc:creator>NVIDIA Writers</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100509</guid>
+      <category>AI Infrastructure</category>
+      <category>Artificial Intelligence</category>
+      <category>Economic Development</category>
+      <category>Energy</category>
+      <category>Events</category>
+      <category>GTC 2026</category>
+      <category>Industrial and Manufacturing</category>
+      <category>Physical AI</category>
+      <category>Robotics</category>
+      <category>Simulation</category>
+      <pubDate>Mon, 07 Dec 2026 23:05:46 +0000</pubDate>
+    </item>    <item>
+      <title>IceWM 4.2 released</title>
+      <link>https://www.osnews.com/story/146531/icewm-4-2-released/</link>
+      <description>
+        <![CDATA[IceWM, the venerable, no-nonsense window manager, has another release for us. IceWM 4.2 seems to be a bugfix release, and doesn&#8217;t bring a ton of changes or new features. A few icons have been updated, drag-and-drop has been added to the scrollbars in the window list, and that&#8217;s probably all of the changes you might actively notice. For the rest, it&#8217;s bugfixes, translation updates, and manpage updates.]]>
+      </description>
+      <source:markdown>IceWM, the venerable, no-nonsense window manager, has another release for us. IceWM 4.2 seems to be a bugfix release, and doesn’t bring a ton of changes or new features. A few icons have been updated, drag-and-drop has been added to the scrollbars in the window list, and that’s probably all of the changes you might actively notice. For the rest, it’s bugfixes, translation updates, and manpage updates.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146531</guid>
+      <category>Desktop environments</category>
+      <pubDate>Mon, 07 Dec 2026 23:03:39 +0000</pubDate>
+    </item>    <item>
+      <title>Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks</title>
+      <link>https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159</link>
+      <description>
+        <![CDATA[AI agent helps intruder raid a logistics firm and two insurers in 5 days]]>
+      </description>
+      <source:markdown>AI agent helps intruder raid a logistics firm and two insurers in 5 days</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5315169&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315159</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 22:38:15 +0000</pubDate>
+    </item>    <item>
+      <title>NVIDIA Open Models Invite Researchers to Break Ground Across Fields</title>
+      <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
+      <description>
+        <![CDATA[Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]]]>
+      </description>
+      <source:markdown>Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta \[…\]</source:markdown>
+      <dc:creator>Ming-Yu Liu</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100514</guid>
+      <category>AI</category>
+      <category>Research</category>
+      <category>Robotics</category>
+      <category>Agentic AI</category>
+      <category>AI Training</category>
+      <category>Artificial Intelligence</category>
+      <category>Climate</category>
+      <category>Cosmos</category>
+      <category>Machine Learning</category>
+      <category>Nemotron</category>
+      <category>NVIDIA Halos</category>
+      <category>NVIDIA NeMo</category>
+      <pubDate>Mon, 07 Dec 2026 22:09:17 +0000</pubDate>
+    </item>    <item>
+      <title>An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station</title>
+      <link>https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/</link>
+      <description>
+        <![CDATA[NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet]]>
+      </description>
+      <source:markdown>NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He&#39;s the third person to complete a marathon while orbiting our planet</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/GebzS0086GTxzLmtBWCxqXyhKb4=/420x240/filters:focal(2856x2149:2857x2150)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/be/58be56cf-c4f4-4f41-8aca-8946353f6cf4/nasa_astronaut_anil_menon_swaps_sample-containing_cassettes_and_hard_drives_iss075e0267082.jpg" length="2621940" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:08:03 +0000</pubDate>
+    </item>    <item>
+      <title>Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs</title>
+      <link>https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/</link>
+      <description>
+        <![CDATA[Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world]]>
+      </description>
+      <source:markdown>Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/q9zRI6pXztxAEUNMUs3VI7YSkwc=/420x240/filters:focal(800x533:801x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/18/7b/187b4f32-e580-4e53-a987-71265ebe3a23/m4.jpeg" length="244289" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:00:38 +0000</pubDate>
+    </item>    <item>
+      <title>See the First Dazzling Images Snapped by NASA&#39;s Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination</title>
+      <link>https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/</link>
+      <description>
+        <![CDATA[Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy]]>
+      </description>
+      <source:markdown>Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/9ASgAdvchK5sOfqNXtKlujbL9ec=/420x240/filters:focal(1000x624:1001x625)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/eb/e5eb358b-d171-43f0-9a84-037dc76f8084/carina-nebula.jpg" length="3561588" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:50:14 +0000</pubDate>
+    </item>    <item>
+      <title>AI giants try to solve problem of too many agent standards by creating yet another standards group</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144</link>
+      <description>
+        <![CDATA[Another competing standard? More like the IEEE of agentic AI]]>
+      </description>
+      <source:markdown>Another competing standard? More like the IEEE of agentic AI</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1681567&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315144</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 21:47:42 +0000</pubDate>
+    </item>    <item>
+      <title>Windows XP desktop photog passes on to greener pastures</title>
+      <link>https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097</link>
+      <description>
+        <![CDATA[Charles 'Chuck' O'Rear, whose photograph Bliss became the default wallpaper in 2001, has died at 84]]>
+      </description>
+      <source:markdown>Charles &#39;Chuck&#39; O&#39;Rear, whose photograph Bliss became the default wallpaper in 2001, has died at 84</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=240382&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315097</guid>
+      <category>offbeat</category>
+      <pubDate>Mon, 07 Dec 2026 21:12:00 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Releases First Images From Nancy Grace Roman Space Telescope</title>
+      <link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
+      <description>
+        <![CDATA[Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The [&#8230;]]]>
+      </description>
+      <source:markdown>Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The \[…\]</source:markdown>
+      <dc:creator>Jessica Taveau</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1070863</guid>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Jet Propulsion Laboratory</category>
+      <category>Science Mission Directorate</category>
+      <pubDate>Mon, 07 Dec 2026 20:37:09 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/</link>
+      <description>
+        <![CDATA[Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.]]>
+      </description>
+      <source:markdown>Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Emission Nebulae</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Nebulae</category>
+      <category>Protostars</category>
+      <category>Stars</category>
+      <category>The Milky Way</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:36:30 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/</link>
+      <description>
+        <![CDATA[A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.]]>
+      </description>
+      <source:markdown>A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Galaxies</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Nebulae</category>
+      <category>Stars</category>
+      <category>The Milky Way</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:36:13 +0000</pubDate>
+    </item>    <item>
+      <title>Fujitsu&#39;s new LLM architecture promises 10x speedup for context-heavy tasks</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120</link>
+      <description>
+        <![CDATA[Plus a new LLM touting Gemma 4-like performance]]>
+      </description>
+      <source:markdown>Plus a new LLM touting Gemma 4-like performance</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=257169&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315120</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 07 Dec 2026 20:36:00 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/</link>
+      <description>
+        <![CDATA[With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.]]>
+      </description>
+      <source:markdown>With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Dark Energy</category>
+      <category>Dark Matter</category>
+      <category>Galaxies</category>
+      <category>Galaxy clusters</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Gravitational Lensing</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:34:40 +0000</pubDate>
+    </item>    <item>
+      <title>In Single New Image, NASA’s Roman Captures Galaxy in Flux</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/</link>
+      <description>
+        <![CDATA[On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.]]>
+      </description>
+      <source:markdown>On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Galaxies</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Sensing the Universe &#38; Multimessenger Astronomy</category>
+      <pubDate>Mon, 07 Dec 2026 20:32:40 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/</link>
+      <description>
+        <![CDATA[See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.]]>
+      </description>
+      <source:markdown>See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Exoplanets</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Jet Propulsion Laboratory</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:31:28 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/</link>
+      <description>
+        <![CDATA[The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.]]>
+      </description>
+      <source:markdown>The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Galaxies</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Magellanic Clouds</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Sensing the Universe &#38; Multimessenger Astronomy</category>
+      <category>Star Clusters</category>
+      <category>Stars</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:31:11 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex</title>
+      <link>https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/</link>
+      <description>
+        <![CDATA[Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.]]>
+      </description>
+      <source:markdown>Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/</guid>
+      <category>Astrophysics</category>
+      <category>Astrophysics Division</category>
+      <category>Goddard Space Flight Center</category>
+      <category>Nancy Grace Roman Space Telescope</category>
+      <category>Nebulae</category>
+      <category>Protostars</category>
+      <category>Stars</category>
+      <category>The Universe</category>
+      <pubDate>Mon, 07 Dec 2026 20:30:27 +0000</pubDate>
+    </item>    <item>
+      <title>Google pays $75K bounty for executing code in feedback forms</title>
+      <link>https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091</link>
+      <description>
+        <![CDATA[Better to cough up a hefty bounty than deal with the fallout from an exploited flaw]]>
+      </description>
+      <source:markdown>Better to cough up a hefty bounty than deal with the fallout from an exploited flaw</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5221063&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315091</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 20:03:00 +0000</pubDate>
+    </item>    <item>
+      <title>The 2026 Words of the Year Are Here. From Doomscrolling to Maxxing, the Choices Highlight Angst in the Age of A.I.</title>
+      <link>https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/</link>
+      <description>
+        <![CDATA[The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, "human," might point to a way out of our digital doom loop]]>
+      </description>
+      <source:markdown>The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, &#34;human,&#34; might point to a way out of our digital doom loop</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/iZySFEW5Zok9FBnF6Y6NfL9Bo5g=/420x240/filters:focal(1920x1280:1921x1281)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9d/b7/9db70e68-e861-47ca-83dd-8b2455f059ee/3840px-camera_zoom_burst_on_a_microsoft_computer_keyboard_in_tuntorp_8.jpg" length="1441500" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:36:34 +0000</pubDate>
+    </item>    <item>
+      <title>OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix</title>
+      <link>https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073</link>
+      <description>
+        <![CDATA[Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU]]>
+      </description>
+      <source:markdown>Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252462&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315073</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 19:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Max-severity TeamViewer bug chain gives attackers RCE: patch now</title>
+      <link>https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077</link>
+      <description>
+        <![CDATA[Race to patch before attackers develop exploits is on]]>
+      </description>
+      <source:markdown>Race to patch before attackers develop exploits is on</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5310947&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315077</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 19:02:00 +0000</pubDate>
+    </item>    <item>
+      <title>Microsoft adds aging Windows connectivity drivers to the retirement queue</title>
+      <link>https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961</link>
+      <description>
+        <![CDATA[FireWire joins legacy USB controller software on deprecated list, without disabling existing devices]]>
+      </description>
+      <source:markdown>FireWire joins legacy USB controller software on deprecated list, without disabling existing devices</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=238116&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314961</guid>
+      <category>personal tech</category>
+      <pubDate>Mon, 07 Dec 2026 18:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>User feedback on the new Thunderbird Desktop Settings prototype</title>
+      <link>https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/</link>
+      <description>
+        <![CDATA[<p>Over the past few months we&#8217;ve spoken with 400+ people from over 50 countries about Desktop Settings. We&#8217;ve heard what matters most to you and where Thunderbird could create the most impact. In our last round of research we tested an interactive prototype. The prototype was informed by community feedback on the new information architecture. [&#8230;]</p>
+        <p>The post <a href="https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/">User feedback on the new Thunderbird Desktop Settings prototype</a> appeared first on <a href="https://blog.thunderbird.net">The Thunderbird Blog</a>.</p>]]>
+      </description>
+      <source:markdown>Over the past few months we’ve spoken with 400+ people from over 50 countries about Desktop Settings. We’ve heard what matters most to you and where Thunderbird could create the most impact. In our last round of research we tested an interactive prototype. The prototype was informed by community feedback on the new information architecture. \[…\]
+
+The post [User feedback on the new Thunderbird Desktop Settings prototype](https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).</source:markdown>
+      <dc:creator>Aly Blenkin</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.thunderbird.net/?p=4791</guid>
+      <category>Thunderbird</category>
+      <category>Design</category>
+      <category>Desktop</category>
+      <category>Research</category>
+      <pubDate>Mon, 07 Dec 2026 18:10:58 +0000</pubDate>
+    </item>    <item>
+      <title>DoorDash data haul tops 273M email addresses</title>
+      <link>https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992</link>
+      <description>
+        <![CDATA[Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances]]>
+      </description>
+      <source:markdown>Some customers say Have I Been Pwned delivered their first warning, despite company&#39;s notification assurances</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=234203&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314992</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 17:42:00 +0000</pubDate>
+    </item>    <item>
+      <title>Exchange gets another emergency workaround as attackers exploit unpatched flaw</title>
+      <link>https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998</link>
+      <description>
+        <![CDATA[Protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed]]>
+      </description>
+      <source:markdown>Protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=254769&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314998</guid>
+      <category>on-prem</category>
+      <pubDate>Mon, 07 Dec 2026 17:03:00 +0000</pubDate>
+    </item>    <item>
+      <title>Reasons You Should Back the Librem 5 v2 Campaign</title>
+      <link>https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/</link>
+      <description>
+        <![CDATA[<p>Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.</p>
+        <p>The post <a href="https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/">Reasons You Should Back the Librem 5 v2 Campaign</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
+      </description>
+      <source:markdown>Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.
+
+The post [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/) appeared first on [Purism](https://puri.sm/).</source:markdown>
+      <dc:creator>Purism</dc:creator>
+      <guid isPermaLink="false">cid://https://puri.sm/?p=87437</guid>
+      <category>Customer Satisfaction</category>
+      <category>Librem 5 v2</category>
+      <category>Consumer Privacy</category>
+      <category>Consumer Protection</category>
+      <category>User empowerment</category>
+      <pubDate>Mon, 07 Dec 2026 17:00:49 +0000</pubDate>
+    </item>    <item>
+      <title>Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals</title>
+      <link>https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941</link>
+      <description>
+        <![CDATA[Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected]]>
+      </description>
+      <source:markdown>Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=239887&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314941</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 16:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents</title>
+      <link>https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span>  When AI moves from recommending actions to taking them, observability data must also evolve]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve</source:markdown>
+      <dc:creator>Phil Muncaster</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314670&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314650</guid>
+      <category>security</category>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Google doubles API prices for Gemini coding models</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004</link>
       <description>
@@ -6547,369 +7151,6 @@ The post [Purism Launches Librem 5 v2 , A RISC-V Phone to Empower People](https:
       <category>Security</category>
       <category>Software freedom</category>
       <pubDate>Tue, 17 Nov 2026 00:00:08 +0000</pubDate>
-    </item>    <item>
-      <title>Perseverance Update: The Ghostly Rocks of ‘Idubi’ — Bright Remnants of Aqueous Systems from Long Ago</title>
-      <link>https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/</link>
-      <description>
-        <![CDATA[Written by Candice Bedford, Research Scientist at Purdue University Date: Nov. 16, 2026 During the Perseverance rover’s investigation of “Idubi” — an area of ancient Martian crust exposed in the “Lac de Charmes” region, outside of Jezero crater — the Perseverance rover team has been captivated by a cluster of eerily bright, light-toned rocks in […]]]>
-      </description>
-      <source:markdown>Written by Candice Bedford, Research Scientist at Purdue University Date: Nov. 16, 2026 During the Perseverance rover’s investigation of “Idubi” — an area of ancient Martian crust exposed in the “Lac de Charmes” region, outside of Jezero crater — the Perseverance rover team has been captivated by a cluster of eerily bright, light-toned rocks in \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/</guid>
-      <category>Blogs</category>
-      <pubDate>Mon, 16 Nov 2026 23:12:45 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab</title>
-      <link>https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/</link>
-      <description>
-        <![CDATA[At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming [&#8230;]]]>
-      </description>
-      <source:markdown>At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming \[…\]</source:markdown>
-      <dc:creator>Allen Bourgoyne</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100038</guid>
-      <category>AI</category>
-      <category>Agentic AI</category>
-      <category>Artificial Intelligence</category>
-      <category>DGX Spark</category>
-      <category>Local AI</category>
-      <category>Open Source</category>
-      <pubDate>Mon, 16 Nov 2026 23:00:05 +0000</pubDate>
-    </item>    <item>
-      <title>Purism Differentiator Series, Part 16: Decentralization</title>
-      <link>https://puri.sm/posts/purism-differentiator-series-part-16-decentralization/</link>
-      <description>
-        <![CDATA[<p>The internet was built to connect people across networks. But much of our digital life now runs through a small number of companies...</p>
-        <p>The post <a href="https://puri.sm/posts/purism-differentiator-series-part-16-decentralization/">Purism Differentiator Series, Part 16: Decentralization</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
-      </description>
-      <source:markdown>The internet was built to connect people across networks. But much of our digital life now runs through a small number of companies...
-
-The post [Purism Differentiator Series, Part 16: Decentralization](https://puri.sm/posts/purism-differentiator-series-part-16-decentralization/) appeared first on [Purism](https://puri.sm/).</source:markdown>
-      <dc:creator>Todd Weaver</dc:creator>
-      <guid isPermaLink="false">cid://https://puri.sm/?p=81199</guid>
-      <category>Differentiator Series</category>
-      <pubDate>Mon, 16 Nov 2026 22:41:10 +0000</pubDate>
-    </item>    <item>
-      <title>A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover</title>
-      <link>https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/</link>
-      <description>
-        <![CDATA[Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. These images were […]]]>
-      </description>
-      <source:markdown>Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. These images were \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/</guid>
-      <pubDate>Mon, 16 Nov 2026 22:05:23 +0000</pubDate>
-    </item>    <item>
-      <title>The Bloomsbury Group&#39;s Vanessa Bell and Duncan Grant Tangled Their Art and Lives Together for Decades. A Final Sketch of Bell on Her Deathbed Just Resurfaced After 60 Years</title>
-      <link>https://www.smithsonianmag.com/smart-news/the-bloomsbury-groups-vanessa-bell-and-duncan-grant-tangled-their-art-and-lives-together-for-decades-a-final-sketch-of-bell-on-her-deathbed-just-resurfaced-after-60-years-180989874/</link>
-      <description>
-        <![CDATA[The two artists had a thoroughly complicated relationship—and a daughter—but never ceased to paint and draw each other. The new discovery points to an artistic bond that continued through health and sickness]]>
-      </description>
-      <source:markdown>The two artists had a thoroughly complicated relationship—and a daughter—but never ceased to paint and draw each other. The new discovery points to an artistic bond that continued through health and sickness</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Q__XkNAO58IkF0Zs6qU_YNXbdtQ=/420x240/filters:focal(273x189:274x190)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/4a/7f/4a7fdea4-9df9-4b8e-803b-94642a984136/jean_de_menasce_vanessa_bell_nee_stephen_duncan_grant_eric_siepmann_1922_1.jpg" length="102882" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-bloomsbury-groups-vanessa-bell-and-duncan-grant-tangled-their-art-and-lives-together-for-decades-a-final-sketch-of-bell-on-her-deathbed-just-resurfaced-after-60-years-180989874/</guid>
-      <pubDate>Mon, 16 Nov 2026 21:28:51 +0000</pubDate>
-    </item>    <item>
-      <title>Finally, a truly premium Linux laptop: Star Labs’ StarFighter Ultra</title>
-      <link>https://www.osnews.com/story/146343/finally-a-truly-premium-linux-laptop-star-labs-starfighter-ultra/</link>
-      <description>
-        <![CDATA[Many popular Linux laptops are not designed from the ground-up for Linux. Often, they are machines designed and assembled by companies like Clevo, with parts and options picked by the Linux OEM to optimise them for Linux to make sure the hardware is optimally compatible. While there&#8217;s nothing wrong with this approach &#8211; there are countless great Linux laptops available that are made this way &#8211; there&#8217;s also something to be said for starting with a blank slate, and designing, developing, building, and assembling a Linux laptop entirely from scratch. One such laptop is Star Labs&#8217; brand new StarFighter, which I&#8217;ve been using and testing over the last little while since it was launched. The StarFighter is an entirely custom powerhouse of a laptop, designed exclusively for Linux, both inside and out. Let&#8217;s talk about what it&#8217;s like to use the StarFighter, and if it&#8217;s worth considering when looking for a new laptop. The hardware The Starfighter comes in three flavours: Standard, Ultra, and AMD. I opted for the Ultra model, which comes with an Intel Core Ultra 9 285H, an Intel Arc 140T integrated GPU, 64GB of LPDDR5X RAM, and a 16&#8243; 3840×2400 120Hz matte display. The standard model steps these specs down to an Intel Core Ultra 5 125H, 32GB of LPDDR5X RAM, and a 16&#8243; 2560×1600 165Hz display, while the AMD model maintains the specifications of the Ultra, but with an AMD Ryzen 7 8845HS processor paired with a Radeon 780M integrated GPU. All three models share the same Intel AX210 Wi-Fi 6E chip, soldered RAM, and port configuration: 2 USB-C ports (Thunderbolt 4 on the Intel models), 3 USB-A ports, an HDMI 2.0 port, a microSD reader, a combined audio jack, and two PCIe Gen 4 NVMe slots on the motherboard. All three models run coreboot firmware, and come with a hardware kill switch for the wireless radios. Another really interesting security and privacy feature is how the Starfighter handles its webcam. Instead of being integrated into the display bezel, the webcam is a separate module that snaps onto the display lid magnetically, connecting through a few pogo pins (which form a USB 2.0 port, which I&#8217;m sure intrepid hardware hackers could do fun stuff with). When not in use, the webcam module is stored in its own little metal tray that slides out of the side of the laptop, securing itself in place magnetically. Neat. The webcam quality itself is decidedly average. I personally don&#8217;t ever use a webcam, but if you do, don&#8217;t expect miracles. It does its job, no more, no less. The StarFighter has a custom chassis made out of magnesium, with the only plastic part of the casing being the display inner hinge cover where I assume the antennas are integrated. It&#8217;s an incredibly sturdy device, with very little flex in the display cover, and zero flex in the keyboard deck. Thanks to the properties of magnesium, it&#8217;s quite lightweight at a mere 1.6kg. The bottom cover is easily removable, but the two screws in the middle of that cover are ever so slightly longer than all the other screws &#8211; ask me how I know. Star Labs opted for an understated, unobtrusive design. There&#8217;s no weird flourishes, no garish RGB lighting, no childish font on the keyboard &#8211; it&#8217;s all business, and I really like that. The dark finish feels incredibly nice, and despite the colour doesn&#8217;t seem to catch too many fingerprints. The speaker grills next to the keyboard look nice too, as does the keyboard itself &#8211; I especially appreciate that the the various modifier and non-character keys use text labels instead of symbols. Of course, since this is a Linux laptop, the super key is properly labelled. No Windows logo here, but no silly penguin either. The keyboard is backlit, of course, with several light levels, with a keyboard backlight timeout adjustable in coreboot. Using it The feel of the keyboard could use some work, however, at least for me. In particular, the key stability feels a bit off to me, meaning that unless you strike a key right in the middle, it might not register properly, as the keys wobble more than I would expect. A workaround, of sorts, is to strike the keys a bit harder than you normally would, but I&#8217;ve found this to be more difficult to adapt to than I initially expected. That being said, if you already have a more solid strike, it&#8217;s possible you won&#8217;t notice anything wrong with the keyboard at all. The trackpad, though, is basically perfect. Star Labs pulled out all the stops here, and went for a large haptic trackpad that feels absolutely incredible. I greatly prefer haptic trackpads, and have been puzzled for years now why Linux laptop OEMs continue to opt for wobbly diving board-style trackpads instead. It has a glass surface which hits the perfect middle-ground between smooth and textured, and it never seems to pick up any smudges or grease. Several of the parameters of the haptic trackpad can be configured in coreboot and supposedly from within Linux itself, but I haven&#8217;t figured that part out yet as the patches for it were only accepted very recently. It is the perfect trackpad. Zero complaints. Every single click, every single gesture, every single swoosh feels perfect. I don&#8217;t like being this ecstatic about something &#8211; there&#8217;s usually flaws in everything &#8211; but it&#8217;s really just that good. While testing the StarFighter, I used some other laptops with the old diving board design, and they&#8217;re all ruined for me now. I&#8217;m usually a fan of smaller laptops, with 14&#8243; being my upper bound. However, laptops have gotten so light, and bezels so thin, that the 16&#8243; of today is the 14&#8243; of several years ago &#8211; not exactly, but you get my point. I definitely had to get used to this larger laptop, but now that I have acclimatised, having 3840×2400 pixels spread out across a 16&#8243; canvas is honestly kind of amazing. I]]>
-      </description>
-      <source:markdown>Many popular Linux laptops are not designed from the ground-up for Linux. Often, they are machines designed and assembled by companies like Clevo, with parts and options picked by the Linux OEM to optimise them for Linux to make sure the hardware is optimally compatible. While there’s nothing wrong with this approach – there are countless great Linux laptops available that are made this way – there’s also something to be said for starting with a blank slate, and designing, developing, building, and assembling a Linux laptop entirely from scratch. One such laptop is Star Labs’ brand new StarFighter, which I’ve been using and testing over the last little while since it was launched. The StarFighter is an entirely custom powerhouse of a laptop, designed exclusively for Linux, both inside and out. Let’s talk about what it’s like to use the StarFighter, and if it’s worth considering when looking for a new laptop. The hardware The Starfighter comes in three flavours: Standard, Ultra, and AMD. I opted for the Ultra model, which comes with an Intel Core Ultra 9 285H, an Intel Arc 140T integrated GPU, 64GB of LPDDR5X RAM, and a 16″ 3840×2400 120Hz matte display. The standard model steps these specs down to an Intel Core Ultra 5 125H, 32GB of LPDDR5X RAM, and a 16″ 2560×1600 165Hz display, while the AMD model maintains the specifications of the Ultra, but with an AMD Ryzen 7 8845HS processor paired with a Radeon 780M integrated GPU. All three models share the same Intel AX210 Wi-Fi 6E chip, soldered RAM, and port configuration: 2 USB-C ports (Thunderbolt 4 on the Intel models), 3 USB-A ports, an HDMI 2.0 port, a microSD reader, a combined audio jack, and two PCIe Gen 4 NVMe slots on the motherboard. All three models run coreboot firmware, and come with a hardware kill switch for the wireless radios. Another really interesting security and privacy feature is how the Starfighter handles its webcam. Instead of being integrated into the display bezel, the webcam is a separate module that snaps onto the display lid magnetically, connecting through a few pogo pins (which form a USB 2.0 port, which I’m sure intrepid hardware hackers could do fun stuff with). When not in use, the webcam module is stored in its own little metal tray that slides out of the side of the laptop, securing itself in place magnetically. Neat. The webcam quality itself is decidedly average. I personally don’t ever use a webcam, but if you do, don’t expect miracles. It does its job, no more, no less. The StarFighter has a custom chassis made out of magnesium, with the only plastic part of the casing being the display inner hinge cover where I assume the antennas are integrated. It’s an incredibly sturdy device, with very little flex in the display cover, and zero flex in the keyboard deck. Thanks to the properties of magnesium, it’s quite lightweight at a mere 1.6kg. The bottom cover is easily removable, but the two screws in the middle of that cover are ever so slightly longer than all the other screws – ask me how I know. Star Labs opted for an understated, unobtrusive design. There’s no weird flourishes, no garish RGB lighting, no childish font on the keyboard – it’s all business, and I really like that. The dark finish feels incredibly nice, and despite the colour doesn’t seem to catch too many fingerprints. The speaker grills next to the keyboard look nice too, as does the keyboard itself – I especially appreciate that the the various modifier and non-character keys use text labels instead of symbols. Of course, since this is a Linux laptop, the super key is properly labelled. No Windows logo here, but no silly penguin either. The keyboard is backlit, of course, with several light levels, with a keyboard backlight timeout adjustable in coreboot. Using it The feel of the keyboard could use some work, however, at least for me. In particular, the key stability feels a bit off to me, meaning that unless you strike a key right in the middle, it might not register properly, as the keys wobble more than I would expect. A workaround, of sorts, is to strike the keys a bit harder than you normally would, but I’ve found this to be more difficult to adapt to than I initially expected. That being said, if you already have a more solid strike, it’s possible you won’t notice anything wrong with the keyboard at all. The trackpad, though, is basically perfect. Star Labs pulled out all the stops here, and went for a large haptic trackpad that feels absolutely incredible. I greatly prefer haptic trackpads, and have been puzzled for years now why Linux laptop OEMs continue to opt for wobbly diving board-style trackpads instead. It has a glass surface which hits the perfect middle-ground between smooth and textured, and it never seems to pick up any smudges or grease. Several of the parameters of the haptic trackpad can be configured in coreboot and supposedly from within Linux itself, but I haven’t figured that part out yet as the patches for it were only accepted very recently. It is the perfect trackpad. Zero complaints. Every single click, every single gesture, every single swoosh feels perfect. I don’t like being this ecstatic about something – there’s usually flaws in everything – but it’s really just that good. While testing the StarFighter, I used some other laptops with the old diving board design, and they’re all ruined for me now. I’m usually a fan of smaller laptops, with 14″ being my upper bound. However, laptops have gotten so light, and bezels so thin, that the 16″ of today is the 14″ of several years ago – not exactly, but you get my point. I definitely had to get used to this larger laptop, but now that I have acclimatised, having 3840×2400 pixels spread out across a 16″ canvas is honestly kind of amazing. I</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146343</guid>
-      <category>Hardware</category>
-      <pubDate>Mon, 16 Nov 2026 21:12:04 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion</title>
-      <link>https://www.nasa.gov/news-release/nasa-receives-16th-consecutive-clean-financial-audit-opinion/</link>
-      <description>
-        <![CDATA[For the 16th consecutive year, NASA has received an unmodified, or “clean,” opinion from an external auditor on its fiscal year 2026 financial statements. The rating is the best possible audit opinion, certifying that NASA’s financial statements conform with Generally Accepted Accounting Principles for federal agencies and accurately present the agency’s financial position. “Our responsibility [&#8230;]]]>
-      </description>
-      <source:markdown>For the 16th consecutive year, NASA has received an unmodified, or “clean,” opinion from an external auditor on its fiscal year 2026 financial statements. The rating is the best possible audit opinion, certifying that NASA’s financial statements conform with Generally Accepted Accounting Principles for federal agencies and accurately present the agency’s financial position. “Our responsibility \[…\]</source:markdown>
-      <dc:creator>Lauren E. Low</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1065302</guid>
-      <category>Office of the Chief Financial Officer (OCFO)</category>
-      <category>Budget &#38; Annual Reports</category>
-      <pubDate>Mon, 16 Nov 2026 20:30:40 +0000</pubDate>
-    </item>    <item>
-      <title>These Adorable Hatchlings Are From the U.S. West Coast&#39;s First Known Natural Sea Turtle Nests. Now, They&#39;ve Returned to the Wild</title>
-      <link>https://www.smithsonianmag.com/smart-news/these-adorable-hatchlings-are-from-the-us-west-coasts-first-known-natural-sea-turtle-nests-now-theyve-returned-to-the-wild-180989876/</link>
-      <description>
-        <![CDATA[Two nests were spotted in September, and authorities moved the eggs to an aquarium to protect them from an incoming tropical storm. Over the weekend, dozens of hatchlings emerged and have now been released on the same beaches where they were found]]>
-      </description>
-      <source:markdown>Two nests were spotted in September, and authorities moved the eggs to an aquarium to protect them from an incoming tropical storm. Over the weekend, dozens of hatchlings emerged and have now been released on the same beaches where they were found</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/jpBmhmxmfjBgmF4ve0LEV0jsg-M=/420x240/filters:focal(1458x972:1459x973)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6c/10/6c108bf4-c364-41d3-987a-3c2c7fcdedc3/20261114_aopseaturtlehatchlingsb_9101credit_aquariumofthepacific-robinriggs.jpg" length="4280345" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/these-adorable-hatchlings-are-from-the-us-west-coasts-first-known-natural-sea-turtle-nests-now-theyve-returned-to-the-wild-180989876/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:08:45 +0000</pubDate>
-    </item>    <item>
-      <title>How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future</title>
-      <link>https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/</link>
-      <description>
-        <![CDATA[Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-round. Much of the [&#8230;]]]>
-      </description>
-      <source:markdown>Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-round. Much of the \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100011</guid>
-      <category>AI Infrastructure</category>
-      <category>AI</category>
-      <category>AI Factory</category>
-      <category>Artificial Intelligence</category>
-      <category>Corporate</category>
-      <category>Economic Development</category>
-      <category>GPU</category>
-      <category>Hardware</category>
-      <category>Industrial and Manufacturing</category>
-      <category>NVIDIA Blackwell</category>
-      <pubDate>Mon, 16 Nov 2026 20:00:37 +0000</pubDate>
-    </item>    <item>
-      <title>A French Court Annuls the $1.6 Million Sale of This Camille Pissarro Painting, Allegedly Looted During World War II</title>
-      <link>https://www.smithsonianmag.com/smart-news/a-french-court-annuls-the-sale-of-this-camille-pissarro-painting-allegedly-looted-during-world-war-ii-180989875/</link>
-      <description>
-        <![CDATA[Seven descendants of Jewish banker Salomon Flavian challenged a 2024 auction sale brokered without their knowledge, prompting a court to demand the painting's restitution and the revelation of the anonymous buyer's identity]]>
-      </description>
-      <source:markdown>Seven descendants of Jewish banker Salomon Flavian challenged a 2024 auction sale brokered without their knowledge, prompting a court to demand the painting&#39;s restitution and the revelation of the anonymous buyer&#39;s identity</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/LNgdpWv4vuFqt5A3J8IQ068QXGs=/420x240/filters:focal(1000x810:1001x811)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/88/5b/885bcc26-70da-43eb-a3b0-a67af6e52e9b/camille_pissarro_-_darse_de_peche_et_bassin_duquesne_dieppe_apres-midi_ensoleillee.jpg" length="2467075" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-french-court-annuls-the-sale-of-this-camille-pissarro-painting-allegedly-looted-during-world-war-ii-180989875/</guid>
-      <pubDate>Mon, 16 Nov 2026 19:29:33 +0000</pubDate>
-    </item>    <item>
-      <title>Sentinel-6B in Orbit Around Earth</title>
-      <link>https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/</link>
-      <description>
-        <![CDATA[Description This artist’s concept shows the Sentinel-6B satellite, which will become the reference satellite for other missions studying sea surface height.]]>
-      </description>
-      <source:markdown>Description This artist’s concept shows the Sentinel-6B satellite, which will become the reference satellite for other missions studying sea surface height.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/</guid>
-      <category>Photojournal</category>
-      <category>Sentinel-6B</category>
-      <pubDate>Mon, 16 Nov 2026 18:52:32 +0000</pubDate>
-    </item>    <item>
-      <title>Thunderbirds in Formation</title>
-      <link>https://www.nasa.gov/image-article/thunderbirds-in-formation/</link>
-      <description>
-        <![CDATA[U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida. NASA’s inaugural MAX POWER was an aerospace festival celebrating the past, present, and future of flight and space exploration in honor of America&#8217;s 250th anniversary. Image [&#8230;]]]>
-      </description>
-      <source:markdown>U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida. NASA’s inaugural MAX POWER was an aerospace festival celebrating the past, present, and future of flight and space exploration in honor of America’s 250th anniversary. Image \[…\]</source:markdown>
-      <dc:creator>HQ Web Team</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1065435</guid>
-      <pubDate>Mon, 16 Nov 2026 18:34:47 +0000</pubDate>
-    </item>    <item>
-      <title>More Than a Billion Years&#39; Worth of Rock Layers Are Missing From Earth&#39;s Geologic Record. Scientists Say They May Finally Know Why</title>
-      <link>https://www.smithsonianmag.com/smart-news/more-than-a-billion-years-worth-of-rock-layers-are-missing-from-earths-geologic-record-scientists-say-they-may-finally-know-why-180989870/</link>
-      <description>
-        <![CDATA[Computer simulations suggest that movements in Earth's viscous mantle layer lifted certain chunks of the planet's surface, allowing ice sheets to scrape away the rock]]>
-      </description>
-      <source:markdown>Computer simulations suggest that movements in Earth&#39;s viscous mantle layer lifted certain chunks of the planet&#39;s surface, allowing ice sheets to scrape away the rock</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/9XH05YbsMZ2Ya0ElA7kA0xkzC0g=/420x240/filters:focal(1944x1296:1945x1297)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/fa/5b/fa5bb6f2-8c4b-441e-a167-66e44cd3682f/great_unconformity_-_flickr_-_brewbooks_7.jpg" length="5948863" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/more-than-a-billion-years-worth-of-rock-layers-are-missing-from-earths-geologic-record-scientists-say-they-may-finally-know-why-180989870/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:48:38 +0000</pubDate>
-    </item>    <item>
-      <title>Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics</title>
-      <link>https://blogs.nvidia.com/blog/lambda-photonics/</link>
-      <description>
-        <![CDATA[To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering [&#8230;]]]>
-      </description>
-      <source:markdown>To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering \[…\]</source:markdown>
-      <dc:creator>Brian Sparks</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99949</guid>
-      <category>Networking</category>
-      <category>Supercomputing</category>
-      <category>AI Factory</category>
-      <category>Artificial Intelligence</category>
-      <category>Hardware</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:51 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing</title>
-      <link>https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/</link>
-      <description>
-        <![CDATA[Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors.  Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on familiar workflows [&#8230;]]]>
-      </description>
-      <source:markdown>Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors.  Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on familiar workflows \[…\]</source:markdown>
-      <dc:creator>Sam Stanwyck</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99969</guid>
-      <category>AI Infrastructure</category>
-      <category>Hardware</category>
-      <category>Software</category>
-      <category>Supercomputing</category>
-      <category>Quantum Computing</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:47 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance</title>
-      <link>https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/</link>
-      <description>
-        <![CDATA[In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.  NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic [&#8230;]]]>
-      </description>
-      <source:markdown>In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference.  NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic \[…\]</source:markdown>
-      <dc:creator>Shruti Koparkar</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99933</guid>
-      <category>AI</category>
-      <category>AI Infrastructure</category>
-      <category>Hardware</category>
-      <category>Networking</category>
-      <category>Software</category>
-      <category>Agentic AI</category>
-      <category>AI Training</category>
-      <category>CUDA</category>
-      <category>NVIDIA Vera Rubin</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:25 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery</title>
-      <link>https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/</link>
-      <description>
-        <![CDATA[With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries [&#8230;]]]>
-      </description>
-      <source:markdown>With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries \[…\]</source:markdown>
-      <dc:creator>Kibibi Moseley</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99929</guid>
-      <category>AI Infrastructure</category>
-      <category>Hardware</category>
-      <category>Software</category>
-      <category>Supercomputing</category>
-      <category>CUDA-X</category>
-      <category>DGX Spark</category>
-      <category>Nemotron</category>
-      <category>Science</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:16 +0000</pubDate>
-    </item>    <item>
-      <title>CUDA at 20: How the Platform Transformed Scientific Computing</title>
-      <link>https://blogs.nvidia.com/blog/20-years-cuda/</link>
-      <description>
-        <![CDATA[This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI.  CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers [&#8230;]]]>
-      </description>
-      <source:markdown>This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI.  CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers \[…\]</source:markdown>
-      <dc:creator>Brett Murray</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99922</guid>
-      <category>AI</category>
-      <category>Software</category>
-      <category>Supercomputing</category>
-      <category>Artificial Intelligence</category>
-      <category>CUDA</category>
-      <category>Developer Program</category>
-      <category>GPU Computing</category>
-      <category>High-Performance Computing</category>
-      <category>Science</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:11 +0000</pubDate>
-    </item>    <item>
-      <title>NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics</title>
-      <link>https://blogs.nvidia.com/blog/rubin-hpc/</link>
-      <description>
-        <![CDATA[Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.  As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next [&#8230;]]]>
-      </description>
-      <source:markdown>Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows.  As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next \[…\]</source:markdown>
-      <dc:creator>Dan Ernst</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99921</guid>
-      <category>AI</category>
-      <category>AI Infrastructure</category>
-      <category>Supercomputing</category>
-      <category>Agentic AI</category>
-      <category>CUDA-X</category>
-      <category>NVIDIA Vera Rubin</category>
-      <category>NVLink</category>
-      <category>Science</category>
-      <pubDate>Mon, 16 Nov 2026 16:00:01 +0000</pubDate>
-    </item>    <item>
-      <title>Contractor to Civil Servant: NASA Welcomes Jim Mirandy</title>
-      <link>https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-jim-mirandy/</link>
-      <description>
-        <![CDATA[The rumble of a rocket engine might be considered a soundtrack for Jim Mirandy’s life. Mirandy has grown up with NASA as a constant presence, and his path to becoming a civil servant at NASA’s Stennis Space Center near Bay St. Louis, Mississippi, has been decades in the making. Hired under the agency’s workforce directive [&#8230;]]]>
-      </description>
-      <source:markdown>The rumble of a rocket engine might be considered a soundtrack for Jim Mirandy’s life. Mirandy has grown up with NASA as a constant presence, and his path to becoming a civil servant at NASA’s Stennis Space Center near Bay St. Louis, Mississippi, has been decades in the making. Hired under the agency’s workforce directive \[…\]</source:markdown>
-      <dc:creator>LaToya Dean</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1065392</guid>
-      <category>Stennis Space Center</category>
-      <pubDate>Mon, 16 Nov 2026 15:22:09 +0000</pubDate>
-    </item>    <item>
-      <title>What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.</title>
-      <link>https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/</link>
-      <description>
-        <![CDATA[An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology.              <p>The post <a href="https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/" target="_blank">What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
-      </description>
-      <source:markdown>An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology.
-
-The post [What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.](https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
-      <dc:creator>Charlie Wood</dc:creator>
-      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169228</guid>
-      <category>Physics</category>
-      <pubDate>Mon, 16 Nov 2026 15:15:33 +0000</pubDate>
-    </item>    <item>
-      <title>Europe&#39;s Hera Spacecraft Has Begun Its Close-Up Investigation of the Asteroid System NASA Intentionally Hit in 2022</title>
-      <link>https://www.smithsonianmag.com/smart-news/europes-hera-spacecraft-has-begun-its-close-up-investigation-of-the-asteroid-system-nasa-intentionally-hit-in-2022-180989871/</link>
-      <description>
-        <![CDATA[The European Space Agency's mission will provide valuable data about the aftermath of the planned collision, which can inform planetary defense measures and reveal insights about asteroids]]>
-      </description>
-      <source:markdown>The European Space Agency&#39;s mission will provide valuable data about the aftermath of the planned collision, which can inform planetary defense measures and reveal insights about asteroids</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/fGQ60QIV43NgHU19yc1EaytxDso=/420x240/filters:focal(510x510:511x511)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/59/be/59be7419-7251-474a-af24-36031f49b92a/af1-sci-261031t123058-0-2x-media-9a2dd926-query2506818e.webp" length="6648" type="image/webp" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/europes-hera-spacecraft-has-begun-its-close-up-investigation-of-the-asteroid-system-nasa-intentionally-hit-in-2022-180989871/</guid>
-      <pubDate>Mon, 16 Nov 2026 15:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>These London Apartments Look Straight Out of the Stone Age. Could They Be the Future of Sustainable Architecture?</title>
-      <link>https://www.smithsonianmag.com/smart-news/these-london-apartments-look-straight-from-the-stone-age-could-they-be-the-future-of-sustianable-architecture-180989873/</link>
-      <description>
-        <![CDATA[A new residential complex with a load-bearing exoskeleton made from 1,000 tons of raw stone is offering an alternative to carbon-intensive steel and concrete structures. Its designers think that the monumental stone buildings of the past are coming back into fashion]]>
-      </description>
-      <source:markdown>A new residential complex with a load-bearing exoskeleton made from 1,000 tons of raw stone is offering an alternative to carbon-intensive steel and concrete structures. Its designers think that the monumental stone buildings of the past are coming back into fashion</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/6yzX1cUX0PFYnoiYljbL0a9al1U=/420x240/filters:focal(1000x714:1001x715)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/db/56/db569820-8e43-40bc-b5a1-1a001215b58b/j2680_n94_website-e1788341368603jpg.jpg" length="679197" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/these-london-apartments-look-straight-from-the-stone-age-could-they-be-the-future-of-sustianable-architecture-180989873/</guid>
-      <pubDate>Mon, 16 Nov 2026 13:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Are your body clocks off? Meet ‘circadian depression’</title>
-      <link>https://www.npr.org/2026/11/16/nx-s1-6035777/depression-daylight-sleep-circadian-rhythm</link>
-      <description>
-        <![CDATA[What if depression is sometimes linked to your body’s internal sense of time? That’s what researchers from the University of Sydney’s Brain and Mind Centre wanted to know. In a new study, they surveyed patients with depression whose symptoms may reflect problems with their circadian rhythms – like their sleep schedule, how tired they feel in the morning and whether they’re a night owl. They found that about 1 in 4 qualified for what might be termed a circadian subtype of depression. And while there’s still a lot of research to be done, this could open up new pathways for mental health treatment. NPR health correspondent <a href="https://www.npr.org/people/919093243/will-stone"target="_blank"   >Will Stone</a> walks us through the study and its implications.<br/><br/><strong><em>NOTE: an earlier version of this podcast had an audio issue at 1:20 — our apologies! if you’re not hearing Gina’s question, try redownloading the episode.
-        </em><br></strong><br>If you liked this episode, check out our episode on <a href="https://lnk.to/LeYRJT"target="_blank"   >whether or not we should dump Daylight Saving Time</a>. <br/><br/><em>Interested in more mental health stories? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org/"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>What if depression is sometimes linked to your body’s internal sense of time? That’s what researchers from the University of Sydney’s Brain and Mind Centre wanted to know. In a new study, they surveyed patients with depression whose symptoms may reflect problems with their circadian rhythms – like their sleep schedule, how tired they feel in the morning and whether they’re a night owl. They found that about 1 in 4 qualified for what might be termed a circadian subtype of depression. And while there’s still a lot of research to be done, this could open up new pathways for mental health treatment. NPR health correspondent [Will Stone](https://www.npr.org/people/919093243/will-stone) walks us through the study and its implications.
-
-**_NOTE: an earlier version of this podcast had an audio issue at 1:20 — our apologies! if you’re not hearing Gina’s question, try redownloading the episode._**
-
-If you liked this episode, check out our episode on [whether or not we should dump Daylight Saving Time](https://lnk.to/LeYRJT).
-
-_Interested in more mental health stories? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org/) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/57726724-7480-485d-96ac-abe063f256ef/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=57726724-7480-485d-96ac-abe063f256ef&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6035777&#38;p=510351&#38;d=703&#38;size=11258193" length="11258193" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://45a781a3-0127-4272-80ad-71d3b6b971c9</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 7129: [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 7129: \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/</guid>
-      <category>APOD</category>
-      <pubDate>Mon, 16 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Last Ice on Puncak Jaya</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya/</link>
-      <description>
-        <![CDATA[Ice near the summit of the Indonesian mountain peak has shrunk to scattered patches too small to flow like glaciers.]]>
-      </description>
-      <source:markdown>Ice near the summit of the Indonesian mountain peak has shrunk to scattered patches too small to flow like glaciers.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/the-last-ice-on-puncak-jaya/</guid>
-      <category>Earth Observatory</category>
-      <category>Ice &#38; Glaciers</category>
-      <category>Landsat 5</category>
-      <category>Landsat 9</category>
-      <pubDate>Mon, 16 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities</title>
-      <link>https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/</link>
-      <description>
-        <![CDATA[Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai [&#8230;]]]>
-      </description>
-      <source:markdown>Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla, vice president of robotics and edge AI at NVIDIA, said Korea is “punching above its weight,” with Doosan Robotics, Hyundai \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=99955</guid>
-      <category>AI</category>
-      <category>Agentic AI</category>
-      <category>AI Days</category>
-      <category>Deep Learning Institute</category>
-      <category>Events</category>
-      <category>Inception</category>
-      <pubDate>Mon, 16 Nov 2026 00:00:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

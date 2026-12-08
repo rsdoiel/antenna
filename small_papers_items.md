@@ -1,14 +1,24 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Mon, 07 Dec 2026 13:31:00 GMT
+pubDate: Mon, 07 Dec 2026 21:59:13 GMT
 aggregateOf: "small_papers.md"
-dateModified: Mon, 07 Dec 2026 14:45:57 GMT
+dateModified: Tue, 08 Dec 2026 14:51:50 GMT
 itemCount: 91
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules)
+
+via Long Beach Post · 2026-12-07
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/07135609/ap26338632587045-147159-4fked4si-208734-H2dayATz-1024x683.jpg)
+
+The new law has a five-step test to determine whether a child is safe to ride without a booster seat.
+
+The post [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75)
 
@@ -887,14 +897,4 @@ via Long Beach Post · 2026-11-17, updated 2026-11-19
 About 150 marched to City Hall today, saying their neighborhoods are “being torn apart”
 
 The post [Long Beach students walk out of class to protest ICE](https://lbpost.com/news/education/long-beach-students-walk-out-of-class-to-protest-ice) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [CEO of homeless housing charity tried to flee on his yacht before his arrest, prosecutors say](https://lbpost.com/news/ceo-flee-yacht-homeless-housing-charity-fraud-helpful-housing)
-
-via Long Beach Post · 2026-11-16, updated 2026-11-19
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/16131527/helpful-housing-hb-1jpg-045201-y8wnaeyx-383309-Zfk7YCjt-1024x683.jpg)
-
-Court records show Rodney Rosenstein lived lavishly while allegedly scamming tenants, workers, government agencies and banks out of millions.
-
-The post [CEO of homeless housing charity tried to flee on his yacht before his arrest, prosecutors say](https://lbpost.com/news/ceo-flee-yacht-homeless-housing-charity-fraud-helpful-housing) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

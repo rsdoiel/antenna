@@ -1,61 +1,170 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Mon, 07 Dec 2026 02:34:11 GMT
+pubDate: Tue, 08 Dec 2026 11:01:55 GMT
 aggregateOf: "journalism.md"
-dateModified: Mon, 07 Dec 2026 14:46:19 GMT
-itemCount: 449
+dateModified: Tue, 08 Dec 2026 14:50:23 GMT
+itemCount: 433
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Interested in interest rates: UCLA students win Federal Reserve economics contest](https://dailybruin.com/2026/12/08/interested-in-interest-rates-ucla-students-win-federal-reserve-economics-contest/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08
+
+For the first time in UCLA history, 10 students won first place at an annual economic policy competition hosted by the Federal Reserve on Nov. 20.
+
+## [USC women’s volleyball hires Matt Werle as new head coach](https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/)
+
+via The Daily Trojan (USC Student Newspaper) · 2026-12-08
+
+Matt Werle spent last season at UCLA before heading across town to join the Trojans.
+
+The post [USC women’s volleyball hires Matt Werle as new head coach](https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/) appeared first on [Daily Trojan](https://dailytrojan.com).
+
+## [UCLA women’s volleyball head coach leaves after single season](https://dailybruin.com/2026/12/07/ucla-womens-volleyball-head-coach-leaves-after-single-season/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08
+
+One and done.
+UCLA women’s volleyball head coach Matt Werle has resigned, according to a UCLA Athletics press release late Monday afternoon. Werle is said to be pursuing other opportunities after a single season with the Bruins.
+
+## [Crimewatch: November 2026](https://dailybruin.com/2026/12/07/crimewatch-november-2026/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07, updated 2026-12-08
+
+_This post was updated Dec. 7 at 3:53 p.m._
+
+Sources: UCPD. Graphic reporting by Julian Duaybis, Metro editor. Interactive by Bianca Peralta, Data editor.
+UCPD recorded 661 unique entries in its Nov.
+
+## [CSUN students keep Persian Traditions alive through Shab-e Yalda](https://sundial.csun.edu/227001/arts-entertainment/csun-students-keep-persian-traditions-alive-through-shab-e-yalda/)
+
+via The Sundail (CSUN Student Newspaper) · 2026-12-07
+
+With the longest night of the year approaching, many people gather with loved ones to observe this ancient Persian tradition, Shab-e Yalda. However, CSUN students cherish this day not only...
+
+## [We’re going to tackle the proximity paradox](https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+In the spring of 2026, Cityside Journalism Initiative worked with the Civic Information Needs Census project to do a survey of the Bay Area’s Marin County, a place we’re studying for a potential expansion of our work. Almost all of the 832 adults surveyed saw local news as a priority: 96% thought it was important...
+
+## [AI isn’t just a tool. It’s a team sport.](https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+On January 30, the U.S. Department of Justice released millions of files on the disgraced financier Jeffrey Epstein, a stack as high as the Empire State Building. The New York Times built an array of AI tools that allowed our journalists to search through these files, from text and audio transcripts to video frames and...
+
+## [The builder-journalist is the new creator-journalist](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+We’ve always had builders inside the newsroom. They were the first to embrace personal computers (“The process works this way. When I sit down to write a letter or start the first draft of an article, I simply type on the keyboard and the words appear on the screen,” journalist James Fallows wrote in his...
+
+## [Reality bites](https://www.niemanlab.org/2026/12/reality-bites/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+So we think we have journalism and AI figured out. We’ve got a summary button, a chatbot on the homepage, some nice guidelines. In the end, AI is still fancy autocomplete, full of hallucinations, writing without taste. Yes. But I dare you: try one of the latest models. Ask it to build you an interactive...
+
+## [News organizations will finally understand the value of what they produce](https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+News doesn’t have a finance problem — it has a focus problem. We try to be too many things to too many people, and we ignore the reasons why consumers come to us. Or we produce what we think is a good idea, rather than paying attention to our end users’ needs. (This is not...
+
+## [Humans will wrest editorial power from platforms](https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+At the height of Egypt’s revolution in 2011, Wael Ghonim coined the phrase “the power of the people is stronger than the people in power.” The sentiment is ancient. A decade later, I found it plastered on a wall in Nottingham Castle in England. Both are societies with a long history of oppression by ruling...
+
+## [Journalism exits the safe zone](https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+The media industry appears to be strolling along while moving at a record speed of change. Perhaps both things can be true: think moving walkways available at many airports. Some organizations simply stand to the side as the walkway carries them at a pace deemed safe. Others walk briskly with intention and urgency, bypassing those...
+
+## [News orgs steer AI development away from Big Tech’s capture](https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+In 2027, news organizations large and small will have a decision to make: seize the moment to steer AI development away from Big Tech’s capture, or risk accelerating the collapse of the open web while our political economy becomes even more dependent on old and new tech giants. The signals of urgency are clear. The...
+
+## [Transparency goes mainstream](https://www.niemanlab.org/2026/12/transparency-goes-mainstream/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+Whenever a documentary starts with a voiceover from the director stating how he’s always been fascinated by the subject and ultimately went on a journey to find answers, I am immediately bored. I decided to watch this documentary because I care about endangered elephants or the First Lady or whatever it might be about. I’m...
+
+## [Partisan media will compete to narrate American discontent](https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+“What happened last night was a meteor strike and an unmitigated disaster,” Benny Johnson told his podcast listeners on November 4. Johnson, who had been seen as one of the Trumpiest of right-wing podcasters, promised, “no sugarcoating, no happy talk,” as he dissected the “biggest political wipeout since the 1970s.” Even before the midterms’ blue...
+
+## [Cooperation is the new competition](https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+In November 2026, hundreds of thousands of people took to the streets of Prague to protest the so-called reform of Czech public service media, which opponents fear will stifle media freedom. In Switzerland, journalists and their associations from across the country gathered in the capital, Bern, to voice their opposition to job cuts executed by...
+
+## [Newsrooms will go offline to AI-proof their audience strategy](https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/)
+
+via Nieman Journalism Lab · 2026-12-07
+
+One of the great anxieties among newsrooms is how to ensure audiences actually make it to news sites, rather than bypassing them through AI summaries, avoiding them due to news fatigue, or not seeing them at all thanks to algorithmic changes. Much ink has been spilled about how best to game the existing system, and...
+
 ## [Broxton Plaza could welcome outdoor drinking under proposed entertainment zone](https://dailybruin.com/2026/12/06/broxton-plaza-could-welcome-outdoor-drinking-under-proposed-entertainment-zone/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07, updated 2026-12-08
 
 The North Westwood Neighborhood Council is advocating to allow people to consume alcohol on the street of Broxton Plaza.
 Senate Bill 969, which was introduced by State Sen.
 
 ## [UCLA men’s water polo takes third straight NCAA title in record-breaking win](https://dailybruin.com/2026/12/06/ucla-mens-water-polo-takes-third-straight-ncaa-title-in-record-breaking-win/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07, updated 2026-12-08
 
 With 40 seconds remaining in the third quarter, the Bruins suffered a greater loss than any scoreline could have conveyed.
 Junior attacker Ryder Dodd was pulled out of the pool by his teammates at Canyonview Aquatic Center in La Jolla.
 
 ## [UCLA women’s basketball overcomes Oregon in Big Ten play opener](https://dailybruin.com/2026/12/06/ucla-womens-basketball-overcomes-oregon-in-big-ten-play-opener/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-07, updated 2026-12-08
 
+_This post was updated Dec. 7 at 11:33 a.m._
 Someone feeds Sienna Betts in the post, and the sophomore guard battles through a double team to lob up a shot.
 The ball hits off the glass and goes through the net.
 The sight would be a common one on an afternoon when Betts recorded a career-high 22 points, vaulting No.
 
 ## [UCLA football to play in Sun Bowl after missing out on College Football Playoff](https://dailybruin.com/2026/12/06/ucla-football-to-play-in-sun-bowl-after-missing-out-on-college-football-playoff/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 No. 15 UCLA football will face Southern Methodist in the Sun Bowl on Dec. 31 in El Paso, Texas, the NCAA announced Sunday.
 UCLA – which lost out on an automatic bid to the national championship Saturday after falling to No.
 
 ## [‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message](https://dailybruin.com/2026/12/06/ray-gunn-skillfully-combines-futurism-and-retro-noir-but-mixes-up-its-message/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
 Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.
 
 ## [UCLA men’s basketball bests Gonzaga in 89-81 nail-biter](https://dailybruin.com/2026/12/06/ucla-mens-basketball-bests-gonzaga-in-89-81-nail-biter/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 _This post was updated Dec. 6 at 1:16 a.m._
 Up one with less than 10 seconds in regulation, junior guard Trent Perry pulled up and missed a contested mid-range jumper.
 
 ## [Take your pick between thrilling, sporty and fantastical this winter film season](https://dailybruin.com/2026/12/05/take-your-pick-between-thrilling-sporty-and-fantastical-this-winter-film-season/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 _This post was updated Dec. 6 at 1:14 a.m._
 Even as temperatures drop, the silver screen stays sizzling.
@@ -63,27 +172,27 @@ This winter will deliver everything from the revival of beloved canine franchise
 
 ## [UCLA football overcome by Indiana, loses out on College Football Playoff auto bid](https://dailybruin.com/2026/12/05/ucla-football-overcome-by-indiana-loses-out-on-college-football-playoff-auto-bid/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 _This post was updated Dec. 5 at 9:58 p.m._
 INDIANAPOLIS — Just under four minutes into the second half, senior defensive lineman Amier Washington pressured Hoosier quarterback Josh Hoover for a sack, forcing a third-and-long – until a facemask penalty negated it.
 
 ## [UCLA men’s soccer falls to Cornell, exits NCAA tournament](https://dailybruin.com/2026/12/05/ucla-mens-soccer-falls-to-cornell-exits-ncaa-tournament/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 Six yellow and two red cards later, the Big Red were able to escape Wallis Annenberg on top.
 No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.
 
 ## [President Trump greeted by supporters and protesters in Simi Valley](https://sundial.csun.edu/226959/news/president-trump-greeted-by-supporters-and-protesters/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-06, updated 2026-12-07
 
 Tensions began to build as President Donald Trump was scheduled to deliver a keynote speech regarding national defense at the 2026 Reagan National Defense Forum in Simi Valley, Calif., on...
 
 ## [Bob Chesney has turned UCLA football around. Can he win a Big Ten championship?](https://dailybruin.com/2026/12/05/bob-chesney-has-turned-ucla-football-around-can-he-win-a-big-ten-championship/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 **Key Takeaways**
 
@@ -91,59 +200,60 @@ UCLA football coach Bob Chesney arrived in Westwood with a 132-52 career win-los
 
 ## [Julio Frenk discusses antisemitism, federal funding freeze at free speech panel](https://dailybruin.com/2026/12/05/julio-frenk-discusses-antisemitism-federal-funding-freeze-at-free-speech-panel/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
+_This post was updated Dec. 7 at 6:24 p.m._
 Chancellor Julio Frenk said at a Saturday panel that allowing speech people may find “horrific” is necessary on university campuses.
 He also defended his choices to issue a statement criticizing a School of Law symposium about the government’s response to the 9/11 attacks, enforce Time, Place and Manner policies and refrain from directly suing the Trump administration.
 The livestreamed panel – called “What Is the Price of Free Speech on Campus?” – was hosted by Zócalo Public Square, a unit of Arizona State University Media Enterprise that holds events on topics including public policy, social issues and culture.
 
 ## [Westwood’s nightlife needs a shot in the arm. It’s time for students to advocate for it](https://dailybruin.com/2026/12/05/westwoods-nightlife-needs-a-shot-in-the-arm-its-time-for-students-to-advocate-for-it/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 Despite being next to one of the most renowned universities in the country, Westwood isn’t a typical college neighborhood.
 Students looking to spend a night out are confronted with the same decision again and again: Rocco’s Tavern, Barney’s Beanery or venture outside Westwood.
 
 ## [Bruin Fringe Festival showcases student theater](https://dailybruin.com/2026/12/05/bruin-fringe-festival-showcases-student-theater/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 The Bruin Fringe Festival, an annual student theater festival, hosted three bills of student shows Thursday through Saturday from Nov. 5 to Nov. 21. The shows gave students the opportunity to act, write, direct and produce their own scripted plays and improve sketches.
 
 ## [UCLA men’s water polo set for national championship with victory over Princeton](https://dailybruin.com/2026/12/05/ucla-mens-water-polo-set-for-national-championship-with-victory-over-princeton/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-08
 
 _This post was updated Dec. 6 at 3:03 p.m._
 The last time UCLA matched up against Princeton with a trip to the national title game on the line was in 2023, when UCLA came out on top and punched their ticket to the final round.
 
 ## [CSUN dancers on energy and collaboration for ‘Colaboratoria’](https://sundial.csun.edu/226940/arts-entertainment/csun-dancers-on-energy-and-collaboration-for-colaboratoria/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-05, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-05, updated 2026-12-07
 
 Dancers from the CSUN Dance and Kinesiology Department graced the Plaza del Sol Performance Hall stage during the fall dance showcase, “Colaboratoria,” on Nov. 18 and 19. In this annual...
 
 ## [Bigger shows, entitled crowds and rising prices: The evolution of concert culture](https://dailytrojan.com/2026/12/05/bigger-shows-entitled-crowds-and-rising-prices-the-evolution-of-concert-culture/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-05, updated 2026-12-08
 
 The post [Bigger shows, entitled crowds and rising prices: The evolution of concert culture](https://dailytrojan.com/2026/12/05/bigger-shows-entitled-crowds-and-rising-prices-the-evolution-of-concert-culture/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
 ## [Scouting Report: UCLA football vs. Indiana](https://dailybruin.com/2026/12/05/scouting-report-ucla-football-vs-indiana-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
 
 No. 14 UCLA football (10-2, 7-2 Big Ten) will make its first conference championship appearance since 2012 against No. 11 Indiana (10-2, 7-2) on Saturday night at Lucas Oil Stadium in the Big Ten Football Championship Game.
 
 ## [Bruin to Bruin: Neha Anushka on dancing her way into Netflix’s ‘Best of the Best’](https://dailybruin.com/2026/12/05/bruin-to-bruin-neha-anushka-on-dancing-her-way-into-netflixs-best-of-the-best/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
 
 Listen to Podcasts contributor Anya Modi sit down with UCLA senior Neha Anushka to discuss her journey from dancer to actress, her film debut in Netflix’s “Best of the Best” and what it means to represent both her community and her school on screen.
 
 ## [After 2 losses, UCLA football heads to Indiana for historic Big Ten championship](https://dailybruin.com/2026/12/04/after-2-losses-ucla-football-heads-to-indiana-for-historic-big-ten-championship/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
 
 In a gold rush, the first shovel in the ground may get a resounding round of applause, especially when that shovel strikes pay dirt.
 But over the course of history, those who are most remembered in a gold rush are the ones who forge the biggest and brightest paths.
@@ -218,7 +328,7 @@ Teresa Costantinidis will take over responsibilities currently split between Ree
 
 ## [DEIA survey examines staff representation and newsroom demographics](https://dailytrojan.com/2026/12/04/deia-survey-examines-staff-representation-and-newsroom-demographics/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Fall findings offer insight into staff backgrounds and help guide efforts to build a more inclusive newsroom.
 
@@ -226,7 +336,7 @@ The post [DEIA survey examines staff representation and newsroom demographics](h
 
 ## [Classifieds – December 4, 2026](https://dailytrojan.com/2026/12/04/classifieds-december-4-2026/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
 
@@ -234,7 +344,7 @@ The post [Classifieds – December 4, 2026](https://dailytrojan.com/2026/12/04/c
 
 ## [The sun sets on another day](https://dailytrojan.com/2026/12/04/the-sun-sets-on-another-day/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The best music comes from those around you.
 
@@ -242,7 +352,7 @@ The post [The sun sets on another day](https://dailytrojan.com/2026/12/04/the-su
 
 ## [Concerns rise regarding healthy, affordable food access around USC](https://dailytrojan.com/2026/12/04/concerns-rise-regarding-healthy-affordable-food-access-around-usc/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 USC food desert expert and students speak on the absence or scarcity of popular grocery stores in South Los Angeles.
 
@@ -250,7 +360,7 @@ The post [Concerns rise regarding healthy, affordable food access around USC](ht
 
 ## [Marissa Roy to be Los Angeles City Attorney](https://dailytrojan.com/2026/12/04/marissa-roy-to-be-los-angeles-city-attorney/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The USC alum aims to be a “City Attorney for the people.”
 
@@ -258,7 +368,7 @@ The post [Marissa Roy to be Los Angeles City Attorney](https://dailytrojan.com/2
 
 ## [Men’s water polo ends tough year without playoff bid](https://dailytrojan.com/2026/12/04/mens-water-polo-ends-tough-year-without-playoff-bid/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 All of the Trojans’ eight losses this season came against the top three teams in the country.
 
@@ -266,7 +376,7 @@ The post [Men’s water polo ends tough year without playoff bid](https://dailyt
 
 ## [No. 4 women’s basketball to face Washington in first Big Ten game](https://dailytrojan.com/2026/12/04/no-4-womens-basketball-to-face-washington-in-first-big-ten-game/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The Trojans aim to reassert their dominance over the Huskies after last year’s loss.
 
@@ -274,7 +384,7 @@ The post [No. 4 women’s basketball to face Washington in first Big Ten game](h
 
 ## [Coachella-inspired festival comes to USC](https://dailytrojan.com/2026/12/04/coachella-inspired-festival-comes-to-usc/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The student-run arts festival raises funds that go to arts education in Los Angeles.
 
@@ -282,7 +392,7 @@ The post [Coachella-inspired festival comes to USC](https://dailytrojan.com/2026
 
 ## [LADWP works to address affordability, accountability](https://dailytrojan.com/2026/12/04/ladwp-works-to-address-affordability-accountability/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The Los Angeles Department of Water and Power enacted a disconnection moratorium through 2026.
 
@@ -290,7 +400,7 @@ The post [LADWP works to address affordability, accountability](https://dailytro
 
 ## [Four ways to pass the time during the MLB lockout](https://dailytrojan.com/2026/12/04/four-ways-to-pass-the-time-during-the-mlb-lockout/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Baseball is shut down for the foreseeable future; what do we do in the meantime?
 
@@ -298,7 +408,7 @@ The post [Four ways to pass the time during the MLB lockout](https://dailytrojan
 
 ## [Men’s basketball tames Huskies in conference opener](https://dailytrojan.com/2026/12/04/mens-basketball-tames-huskies-in-conference-opener/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 No. 22 USC overcame a rough shooting night to return to the win column.
 
@@ -306,7 +416,7 @@ The post [Men’s basketball tames Huskies in conference opener](https://dailytr
 
 ## [Diversity in classroom material should not be met with resistance](https://dailytrojan.com/2026/12/04/diversity-in-classroom-material-should-not-be-met-with-resistance/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Students of color are expected to engage with predominantly White, Western perspectives, yet the inverse is not always reciprocated.
 
@@ -314,7 +424,7 @@ The post [Diversity in classroom material should not be met with resistance](htt
 
 ## [Sexual freedom includes the right to privacy](https://dailytrojan.com/2026/12/04/an-ode-to-the-daily-trojan-djs-of-days-past-3/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Nonconsensual artificial intelligence deepfakes challenge our right to choose how we are seen, regardless of what we have shared before.
 
@@ -322,7 +432,7 @@ The post [Sexual freedom includes the right to privacy](https://dailytrojan.com/
 
 ## [Elizabeth Holmes: master of ‘white woman tears’](https://dailytrojan.com/2026/12/04/elizabeth-holmes-master-of-white-woman-tears/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Women deserve comedies that authentically depict the depth of their friendships.
 
@@ -330,7 +440,7 @@ The post [Elizabeth Holmes: master of ‘white woman tears’](https://dailytroj
 
 ## [Audrey Davis writes songs to make people feel seen](https://dailytrojan.com/2026/12/04/audrey-davis-writes-songs-to-make-people-feel-seen/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The USC sophomore’s growing music career thrives on creativity and connection.
 
@@ -338,7 +448,7 @@ The post [Audrey Davis writes songs to make people feel seen](https://dailytroja
 
 ## [One year in, faculty question USC’s $3.1 million ChatGPT Edu deal](https://dailytrojan.com/2026/12/04/one-year-in-faculty-question-uscs-3-1-million-chatgpt-edu-deal/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 As the subscription nears its renewal, professors and students are divided over whether it’s helping student learning.
 
@@ -346,7 +456,7 @@ The post [One year in, faculty question USC’s $3.1 million ChatGPT Edu deal](h
 
 ## [Five video games to gift yourself this holiday season](https://dailytrojan.com/2026/12/04/five-video-games-to-gift-yourself-this-holiday-season/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 Unwrap your next favorite game with recommendations tailored to your play style.
 
@@ -354,7 +464,7 @@ The post [Five video games to gift yourself this holiday season](https://dailytr
 
 ## [Entre la universidad y la crianza: los retos y satisfacciones de estudiar con hijos en CSUN](https://sundial.csun.edu/226895/espanol/entre-la-universidad-y-la-crianza-los-retos-y-satisfacciones-de-estudiar-con-hijos-en-csun/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-04, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-04, updated 2026-12-07
 
 El Programa de Recursos para Padres Estudiantes (PSRC) apoya cada semestre a unos 500 estudiantes que combinan sus estudios universitarios con la crianza de sus hijos. Sus recursos y encuentros...
 
@@ -403,7 +513,7 @@ The Trump administration launched a probe into UCLA and 27 other universities ov
 
 ## [Social media is reshaping political campaigns](https://dailytrojan.com/2026/12/03/social-media-is-reshaping-political-campaigns/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-04, updated 2026-12-08
 
 The post [Social media is reshaping political campaigns](https://dailytrojan.com/2026/12/03/social-media-is-reshaping-political-campaigns/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
@@ -434,73 +544,73 @@ Charles E. Young Research Library is heaven for coffee and matcha lovers who wan
 
 ## [Amid the AI slop, newsrooms will embrace the weird and authentically local](https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 I predict that, in 2027, we’ll all be pahking ah cahs in Hahvid Yahd. Of course, I’m just kidding. (Everyone at Nieman Lab knows you don’t park there — unless you’re on a mission to get your car towed.) I throw that cliched line out there because the Boston accent, and regional accents in general...
 
 ## [Journalism escapes the AI subsidy trap](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 Running open models on hardware inside the newsroom is key to journalistic independence. 2027 is the year newsrooms will realize they need a credible plan to come off AI’s current teaser rates and terms, and build safe and sustainable alternatives. The reasons are eerily familiar from about a decade ago, when social platforms first offered...
 
 ## [Journalism will rebuild the apprenticeship ladder](https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 For decades, journalists learned the craft by doing it. They researched and reported. Tracked down sources. Sat through public meetings. Conducted interviews and transcribed notes. Checked facts and confirmed quotes. Wrote stories about what was happening in their communities. While many of the tasks may have been mundane, they were fundamental to the profession. Accuracy,...
 
 ## [Own the immaculate bit](https://www.niemanlab.org/2026/12/own-the-immaculate-bit/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 The first digital record of a real-world event, the immaculate bit, is the scarcest input in the AI economy. News organizations produce these every day, yet we’ve only ever sold articles made from them. The publishers who can figure out how to sell both the article and the immaculate bit will be set up not...
 
 ## [Corruption reporting roars back into style](https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 When David Simon, creator of “The Wire” and former reporter, testified before Congress about the decline of local newspapers in 2009, he proclaimed that the next 10 to 15 years would be a golden era for graft in America. “It is going to be one of the great times to be a corrupt politician,” he...
 
 ## [Journalists will have to prove they’re human](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 I was scrolling through Reddit when I started to notice a trend I hadn’t seen before: Redditors were accusing each other of being bots or of using AI to write their posts. Reddit has recently become my social platform of choice because of its premise that the people behind the accounts are, well, actual people....
 
 ## [Journalism and mass communication degrees morph into content creation and product management programs](https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 Over the next year, journalism and mass communication degrees will morph into content creation and product management programs. I refer to all media-related degrees: journalism, advertising, public relations, digital media, strategic communication, broadcast media. Undergrad and graduate. However your program is currently describing its degrees, the main and related directions, born of the digital era,...
 
 ## [Creator journalism will become just journalism](https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 I’ve been having a lot of flashbacks to the late 2000s, when I started teaching a class that focused on citizen journalism, blogging, and social media. One of my assigned readings as the class evolved became a piece published by National Geographic titled, “Am I a Science Journalist?” The author talked about the new generation...
 
 ## [Local news funding builds learning in](https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 Local news has wide-ranging, positive effects on the communities it serves that are broader than any one newsroom can measure. In 2027, we will start to figure out how to measure local news’ impact without burdening individual newsrooms. It’s not just polarization and participation anymore: local news effects keep popping up in unexpected places. New...
 
 ## [Journalists team up with responsible AI talent to co-author AI’s next chapter](https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 It was 2013 at The Washington Post, and while everyone was making their way to the basement for a big announcement, I was on the phone finalizing plans to spend the next year at the Stanford d.school. One year later, the Post was under new management, and I was still at Stanford. Then three years...
 
 ## [Validation culture gets worse](https://www.niemanlab.org/2026/12/validation-culture-gets-worse/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 I am not sanguine about the future of news and journalism in 2027. Trends that began a while ago are going to continue that are inimical to what journalism is all about — or should be all about. These run the gamut from the definition of what a journalist is to the ongoing intrusiveness of...
 
 ## [The next j-school class already has millions of followers](https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/)
 
-via Nieman Journalism Lab · 2026-12-03
+via Nieman Journalism Lab · 2026-12-03, updated 2026-12-07
 
 On the first day of journalism school this autumn, a student asked me for advice about their content strategy. They already had a substantial following. A few weeks later, another asked me where the line between content creation and journalism was, and what counts as news on social media. These two questions are what journalism...
 
@@ -556,7 +666,7 @@ After UCLA placed a former professor on involuntary leave in 2019 following accu
 
 ## [Medical debt has to be erased](https://dailytrojan.com/2026/12/03/medical-debt-has-to-be-erased/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 To combat the high cost of living, debt acquired from healthcare visits should be treated as a key issue
 
@@ -564,7 +674,7 @@ The post [Medical debt has to be erased](https://dailytrojan.com/2026/12/03/medi
 
 ## [NFL award candidates near milestones amid record-breaking seasons](https://dailytrojan.com/2026/12/03/nfl-award-candidates-near-milestones-amid-record-breaking-seasons/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 As award favorites rack up signature performances, they also close in on career marks.
 
@@ -572,7 +682,7 @@ The post [NFL award candidates near milestones amid record-breaking seasons](htt
 
 ## [Daily Trojan A&E staff picks 2026 Game Awards](https://dailytrojan.com/2026/12/03/daily-trojan-ae-staff-picks-2026-game-awards/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 Rockstar Games’ “Grand Theft Auto VI” leads this year’s nominees with eight nominations.
 
@@ -580,7 +690,7 @@ The post [Daily Trojan A&E staff picks 2026 Game Awards](https://dailytrojan.com
 
 ## [Students brave torrential rain for VegFest](https://dailytrojan.com/2026/12/03/students-brave-torrential-rain-for-plant-based-food-at-vegfest/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 The Environmental Student Assembly showed students that plant-based meals can be just as enjoyable.
 
@@ -588,7 +698,7 @@ The post [Students brave torrential rain for VegFest](https://dailytrojan.com/20
 
 ## [‘Wellness darties’ aren’t real parties](https://dailytrojan.com/2026/12/03/wellness-darties-arent-real-parties/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 Viral “wellness darties” reflect the rise of performativity among students.
 
@@ -596,7 +706,7 @@ The post [‘Wellness darties’ aren’t real parties](https://dailytrojan.com/
 
 ## [An ode to the Daily Trojan DJs of days past](https://dailytrojan.com/2026/12/03/an-ode-to-the-daily-trojan-djs-of-days-past/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 The best music comes from those around you.
 
@@ -604,7 +714,7 @@ The post [An ode to the Daily Trojan DJs of days past](https://dailytrojan.com/2
 
 ## [For some USC resident assistants, they pay to work](https://dailytrojan.com/2026/12/03/for-some-usc-resident-assistants-they-pay-to-work/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 Some students reported thousands deducted from need-based financial aid.
 
@@ -612,7 +722,7 @@ The post [For some USC resident assistants, they pay to work](https://dailytroja
 
 ## [Senior sports staff picks top Fall 2026 moments](https://dailytrojan.com/2026/12/03/senior-sports-staff-picks-top-fall-2026-moments/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 From a rivalry game to senior day, these were three moments that stuck out.
 
@@ -635,7 +745,7 @@ The vote comes one week after USAC voted 11-0 to reject Chancellor Julio Frenk�
 
 ## [The Weekly Frame IV: Conquest](https://dailytrojan.com/2026/12/02/the-weekly-frame-iv-conquest/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-03, updated 2026-12-08
 
 Each year, Los Angeles turns its attention to the famous USC-UCLA rivalry. With two schools battling for L.A., hand signals signifying “Fight On” and “Fours Down” dominate local discourse.
 
@@ -643,7 +753,7 @@ The post [The Weekly Frame IV: Conquest](https://dailytrojan.com/2026/12/02/the-
 
 ## [El mariachi suena en CSUN: tradición y orgullo en el escenario](https://sundial.csun.edu/226821/espanol/el-mariachi-suena-en-csun-tradicion-y-orgullo-en-el-escenario/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-03, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-03, updated 2026-12-07
 
 La música de mariachi es una parte esencial de la cultura mexicana y la Universidad del Estado de California en Northridge (CSUN), tiene el suyo: Mariachi Los Matadores de CSUN....
 
@@ -656,7 +766,7 @@ The Undergraduate Students Association Council’s Facilities Commission is push
 
 ## [NEWSLETTER: Resources for CSUN students facing insecurities over winter break](https://sundial.csun.edu/226811/opinions/newsletter-tis-the-season-to-be-giving/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-03, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-03, updated 2026-12-07
 
 The holiday season is a time to be jolly and cheerful. It’s a time for family and friends to gather and share a traditional holiday meal. However, the holiday season...
 
@@ -684,13 +794,13 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-12-02, updated 2026-12-03
 
 ## [CSUN Powwow honors Native heritage through traditional celebrations](https://sundial.csun.edu/226802/arts-entertainment/csun-powwow-honors-native-heritage-through-traditional-celebrations/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-02, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-12-02, updated 2026-12-07
 
 CSUN celebrated its 41st annual Powwow on Nov. 28 on the Sierra Quad. Held in collaboration with the American Indian Studies (AIS) program, American Indian Student Association (AISA) and local...
 
 ## [USC professor Nik Lewis values student connections](https://dailytrojan.com/2026/12/02/usc-professor-nik-lewis-values-student-connections/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The post [USC professor Nik Lewis values student connections](https://dailytrojan.com/2026/12/02/usc-professor-nik-lewis-values-student-connections/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
@@ -703,37 +813,37 @@ External Vice President Cecilia Choy plans to resign from her position since she
 
 ## [The year AI upends the natural order](https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they’ve already changed. While we’ve been focused on the every-two-week cycle of new! and better! and astonishing! capabilities of AI systems, we’ve been paying less attention to how much they’ve started to upend the structures and...
 
 ## [Newsroom AI agents should help people talk about the news](https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context on stories, deepening understanding and engagement. Unlike existing chatbots on webpages, or MCP connectors to a newsroom’s archives, the new agents will go beyond...
 
 ## [Everyone will try to credential news creators in 2027. Nobody should.](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It’s a conversation happening across the journalism industry, in creator networks, inside statehouses and political parties, at tech platforms, in academia — and yes, even with the consumers we’re all trying desperately...
 
 ## [A critical year for keeping the opposition honest](https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater chaos as Trump ages in place. But other forces are ascendant, seemingly more powerfully...
 
 ## [Local news learns to finish the job](https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 Before I started Planet Detroit, I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation, land conservation, and multimodal transportation. Most of that job came down to getting information about local resources into the hands of...
 
 ## [Mistrust of national outlets will grow](https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/)
 
-via Nieman Journalism Lab · 2026-12-02, updated 2026-12-03
+via Nieman Journalism Lab · 2026-12-02, updated 2026-12-07
 
 During the evening of November 13th, a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was chatting with several of my journalistic colleagues and asked what they thought caused the outage. Their response was...
 
@@ -775,7 +885,7 @@ Reporters and editors are humble people who often stew about their work and ackn
 
 ## [Redadas migratorias alejan familias de parques](https://dailytrojan.com/2026/12/02/redadas-migratorias-alejan-a-familias-y-vendedores-de-parques/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Visitantes y vendedores locales describen cómo el temor afecta la comunidad.
 
@@ -783,7 +893,7 @@ The post [Redadas migratorias alejan familias de parques](https://dailytrojan.co
 
 ## [El amor debe durar más allá de nuestro mañana](https://dailytrojan.com/2026/12/02/el-amor-tiene-que-durar-mas-alla-de-nuestro-propio-manana/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 “The Hunger Games” muestra el poder del amor para moldear un futuro más allá del nuestro.
 
@@ -791,7 +901,7 @@ The post [El amor debe durar más allá de nuestro mañana](https://dailytrojan.
 
 ## [La música en español me reconectó con mi identidad](https://dailytrojan.com/2026/12/02/la-musica-en-espanol-me-ayudo-a-reconectarme-con-mi-identidad/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Escuchar música en español me enseñó a sentir orgullo en mi idioma y mi latinidad.
 
@@ -799,7 +909,7 @@ The post [La música en español me reconectó con mi identidad](https://dailytr
 
 ## [Solo es el comienzo para Sara Okeke](https://dailytrojan.com/2026/12/02/solo-es-en-comienzo-para-sara-okeke/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 La alera española nació en Madrid y vino a USC a jugar baloncesto este año.
 
@@ -807,7 +917,7 @@ The post [Solo es el comienzo para Sara Okeke](https://dailytrojan.com/2026/12/0
 
 ## [Rey Sanchez: Una herencia mexicana, un sueño americano](https://dailytrojan.com/2026/12/02/rey-sanchez-una-herencia-mexicana-un-sueno-americano/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Rey Sanchez ha construido un camino largo marcado por el apoyo de su familia.
 
@@ -815,7 +925,7 @@ The post [Rey Sanchez: Una herencia mexicana, un sueño americano](https://daily
 
 ## [Hermanas Unidas crea comunidad para latinas en USC](https://dailytrojan.com/2026/12/02/hermanas-unidas-crea-un-lugar-de-pertenencia-para-las-latinas-en-usc/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 La organización estudiantil ofrece oportunidades y un sentido de amistad en USC.
 
@@ -823,7 +933,7 @@ The post [Hermanas Unidas crea comunidad para latinas en USC](https://dailytroja
 
 ## [Cómo USC, Sur Centro votaron en las elecciones de medio término](https://dailytrojan.com/2026/12/02/como-usc-sur-centro-votaron-en-las-elecciones-de-medio-termino/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Nithya Raman ganó en el vecindario de University Park en la carrera a alcalde.
 
@@ -831,7 +941,7 @@ The post [Cómo USC, Sur Centro votaron en las elecciones de medio término](htt
 
 ## [Classifieds – December 2, 2026](https://dailytrojan.com/2026/12/02/classifieds-december-2-2026/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
 
@@ -839,7 +949,7 @@ The post [Classifieds – December 2, 2026](https://dailytrojan.com/2026/12/02/c
 
 ## [Treat life how you would treat a road trip](https://dailytrojan.com/2026/12/02/treat-life-how-you-would-treat-a-road-trip/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Approaching your life in an earnest but detached way is beneficial in many accounts.
 
@@ -847,13 +957,13 @@ The post [Treat life how you would treat a road trip](https://dailytrojan.com/20
 
 ## [USG announces resignation of two senators](https://dailytrojan.com/2026/12/02/usg-announces-resignation-of-two-senators/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The post [USG announces resignation of two senators](https://dailytrojan.com/2026/12/02/usg-announces-resignation-of-two-senators/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
 ## [Do not overlook your screen addiction](https://dailytrojan.com/2026/12/02/do-not-overlook-your-screen-addiction/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 Young adults are addicted to their screens; we need to deter this unhealthy habit.
 
@@ -861,7 +971,7 @@ The post [Do not overlook your screen addiction](https://dailytrojan.com/2026/12
 
 ## [Which team is going to win the CFP this year?](https://dailytrojan.com/2026/12/02/which-team-is-going-to-win-the-cfp-this-year/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The College Football Playoff picture is clearing up following the release of the penultimate rankings.
 
@@ -869,7 +979,7 @@ The post [Which team is going to win the CFP this year?](https://dailytrojan.com
 
 ## [Student filmmaker Elsa Krapf brings Tulare to the screen in ‘Local Joint’](https://dailytrojan.com/2026/12/02/student-filmmaker-elsa-krapf-brings-tulare-to-the-screen-in-local-joint/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The School of Cinematic Arts student’s short comedy follows a weed dealer losing customers to a new dispensary.
 
@@ -877,7 +987,7 @@ The post [Student filmmaker Elsa Krapf brings Tulare to the screen in ‘Local J
 
 ## [Toranj offers tasty chicken and a rice time](https://dailytrojan.com/2026/12/02/toranj-offers-tasty-chicken-and-a-rice-time/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The restaurant has delicious authentic Persian food that’s great to eat with a group.
 
@@ -885,7 +995,7 @@ The post [Toranj offers tasty chicken and a rice time](https://dailytrojan.com/2
 
 ## [USC’s Southern California Environmental Health Sciences Center receives $8 million NIH grant](https://dailytrojan.com/2026/12/02/usc-southern-california-environmental-health-sciences-center-receives-8-million-nih-grant/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-02, updated 2026-12-08
 
 The grant was given to a collaborative research center between USC and UC Irvine.
 
@@ -1047,7 +1157,7 @@ I sat beside my mother in a booth off the tourist site’s beaten path, watching
 
 ## [Stop optimizing academic burnout](https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 Universities run on productivity but treat students’ exhaustion as a personal problem.
 
@@ -1055,7 +1165,7 @@ The post [Stop optimizing academic burnout](https://dailytrojan.com/2026/12/01/s
 
 ## [Lincoln Riley to return as 2027 football season opens against Texas Tech](https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 USC’s head coach will continue for his sixth season, which begins against the Red Raiders at Allegiant Stadium.
 
@@ -1063,7 +1173,7 @@ The post [Lincoln Riley to return as 2027 football season opens against Texas Te
 
 ## [USC sells the dream; who can afford it?](https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 Behind the promise of interdisciplinary education, financial aid requirements determine which academic opportunities students pursue.
 
@@ -1071,7 +1181,7 @@ The post [USC sells the dream; who can afford it?](https://dailytrojan.com/2026/
 
 ## [USC student Sophia Suzanne sings for social change](https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 The music production major fundraises for underprivileged groups in Los Angeles through performances.
 
@@ -1079,7 +1189,7 @@ The post [USC student Sophia Suzanne sings for social change](https://dailytroja
 
 ## [USC study finds extra school could lead to lower dementia risk](https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 A study by USC-affiliated researchers found a 1972 schooling law tied to fewer dementia cases.
 
@@ -1087,7 +1197,7 @@ The post [USC study finds extra school could lead to lower dementia risk](https:
 
 ## [The Victory Bell matters beyond playoff math](https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 USC’s rout of UCLA proved the Victory Bell is about more than postseason stakes.
 
@@ -1095,7 +1205,7 @@ The post [The Victory Bell matters beyond playoff math](https://dailytrojan.com/
 
 ## [South Central park carries former senator’s legacy forward](https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 The new gathering space replaces a long-vacant lot and offers a place for recreation and neighborhood events.
 
@@ -1103,7 +1213,7 @@ The post [South Central park carries former senator’s legacy forward](https://
 
 ## [USC women’s basketball cruises past Iowa State](https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 The Trojans recorded their fourth straight win and 900th win in program history.
 
@@ -1111,7 +1221,7 @@ The post [USC women’s basketball cruises past Iowa State](https://dailytrojan.
 
 ## [Weird girl winter movies to warm you up](https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 These quirky films and their unconventional characters are the perfect festive and relatable picks for the holiday season.
 
@@ -1119,7 +1229,7 @@ The post [Weird girl winter movies to warm you up](https://dailytrojan.com/2026/
 
 ## [USC shakes up playoff race with seismic win over UCLA](https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-08
 
 The No. 15 Trojans earned their largest margin of victory in a Big Ten game.
 
@@ -1185,13 +1295,13 @@ To make Siri AI responses “more timely and accurate,” Apple will begin payin
 
 ## [Matadors volleyball keep their postseason hopes alive with a win against Utah Valley](https://sundial.csun.edu/226666/sports/matadors-volleyball-keep-their-postseason-hopes-alive-with-a-win-against-utah-valley/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-07
 
 The CSUN women’s volleyball team (13-14) won a 3-1 match against the Utah Valley Wolverines (9-21) Friday night. The Matadors started the first set scoring the first few points, but...
 
 ## [Matadors men’s basketball lost a thriller match against the Delaware Blue Hens in overtime](https://sundial.csun.edu/226661/sports/matadors-mens-basketball-lost-a-thriller-match-against-the-delaware-blue-hens-in-overtime/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-07
 
 The CSUN Men’s basketball team (1-4) played in a physical thriller match against the Delaware Hens (4-2) that ended in overtime 97-92. The first five minutes of the first half...
 
@@ -1275,7 +1385,7 @@ The Trojan Marching Band did not hold its traditional pregame and halftime perfo
 
 ## [The Weekly Frame III: Rainy Days](https://dailytrojan.com/2026/11/28/the-weekly-frame-iii-rainy-days/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-08
 
 Trojans have braved the elements for the past few weeks: Normally blue skies turned gray, and outdoor spaces usually packed with students quickly vacated. The usual t-shirt and shorts were swapped for hoodies and umbrellas. But despite all the changes, life went on.
 
@@ -1291,7 +1401,7 @@ And the Bruins put this on full display.
 
 ## [USC football annihilates UCLA 45-10 at Rose Bowl](https://dailytrojan.com/2026/11/28/usc-football-annihilates-ucla-45-10-at-rose-bowl/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-08
 
 In the final game of the regular season, the Trojans ran away with a massive victory over the Bruins.
 
@@ -1308,7 +1418,7 @@ And what could have been the first time in three years that the Victory Bell was
 
 ## [USC @ UCLA — as it happened](https://dailytrojan.com/2026/11/28/usc-ucla-live-updates-2/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-28, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-28, updated 2026-12-08
 
 Bennett Christofferson and Dillon Zamperin report live from the Rose Bowl.
 
@@ -1362,7 +1472,7 @@ Students urged the UC Board of Regents at its November meeting to reject the pro
 
 ## [Jose Ugarte wins city council District 9 race](https://dailytrojan.com/2026/11/27/jose-ugarte-wins/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-27, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-27, updated 2026-12-08
 
 The community organizer eked out a narrow, 66-vote win in the district that includes University Park Campus.
 
@@ -1407,13 +1517,13 @@ This week, protesters called for justice in the death of Nolan Wells, Westwood g
 
 ## [A look into next year’s MLB Hall-of-Fame candidates](https://sundial.csun.edu/226395/sports/a-look-into-next-years-mlb-hall-of-fame-candidates/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-11-26, updated 2026-12-06
+via The Sundail (CSUN Student Newspaper) · 2026-11-26, updated 2026-12-07
 
 The Baseball Writers Association of America (BBWAA) has announced its 2027 Hall of Fame ballot. This year’s class spans a wide range of baseball eras, covering 33 seasons. 13 holdover...
 
 ## [Vandalism reported at UCLA ahead of football game](https://dailytrojan.com/2026/11/25/vandalism-reported-at-ucla-ahead-of-football-game/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-26, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-26, updated 2026-12-08
 
 A campuswide email stated that individual members of the Trojan Marching Band were involved.
 
@@ -1467,7 +1577,7 @@ Junior Kate Fakih and senior Ahmani Guichard were eliminated in the first round 
 
 ## [Ezra Frech wins ‘Dancing with the Stars’ season 35](https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-25, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-25, updated 2026-12-08
 
 The Paralympic gold medalist and USC jumper is the second person with a disability to win the competition.
 
@@ -1573,7 +1683,7 @@ Después de dos derrotas consecutivas, una contra la Universidad de Wichita y ot
 
 ## [USC soccer names LMU’s Chris Chamides as new head coach](https://dailytrojan.com/2026/11/23/usc-soccer-names-lmus-chris-chamides-as-new-head-coach/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 Chamides brings over 20 years of collegiate experience, including a Division II title.
 
@@ -1601,7 +1711,7 @@ Is “seen on the Orange Line” the new “overheard on the Acela”? ProPublic
 
 ## [Classifieds – November 23, 2026](https://dailytrojan.com/2026/11/23/classifieds-november-23-2026/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
 
@@ -1616,7 +1726,7 @@ _The Daily Bruin publishes print issues every Monday, Wednesday and Friday durin
 
 ## [Panelists discuss midterm elections at Warschaw Conference](https://dailytrojan.com/2026/11/23/panelists-discuss-midterm-elections-at-warschaw-conference/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The annual event brought together political experts for a civil discussion.
 
@@ -1624,7 +1734,7 @@ The post [Panelists discuss midterm elections at Warschaw Conference](https://da
 
 ## [USC students reflect on the 2026 midterm results](https://dailytrojan.com/2026/11/23/usc-students-reflect-on-midterms/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The recent midterm elections gave students hope amid chaos in the political sphere.
 
@@ -1632,7 +1742,7 @@ The post [USC students reflect on the 2026 midterm results](https://dailytrojan.
 
 ## [An artist’s spin on still lifes creates connection on campus](https://dailytrojan.com/2026/11/23/an-artists-spin-on-still-lifes/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 An anonymous artist captures brief student moments on their social media accounts.
 
@@ -1640,7 +1750,7 @@ The post [An artist’s spin on still lifes creates connection on campus](https:
 
 ## [Pacific Asia Museum’s courtyard came to life with art](https://dailytrojan.com/2026/11/23/pacific-asia-museums-courtyard-came-to-life-with-art/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 Visions and Voices displayed South Asian culture through poetry, music and dance.
 
@@ -1648,7 +1758,7 @@ The post [Pacific Asia Museum’s courtyard came to life with art](https://daily
 
 ## [USC seniors are still ‘figuring it out’](https://dailytrojan.com/2026/11/23/usc-seniors-are-still-figuring-it-out/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 Seniors reflect on their undergraduate experiences and look toward the future.
 
@@ -1656,7 +1766,7 @@ The post [USC seniors are still ‘figuring it out’](https://dailytrojan.com/2
 
 ## [USC president spotlights faculty expertise through new podcast](https://dailytrojan.com/2026/11/23/usc-president-spotlights-faculty-expertise-through-new-podcast/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 “Trojan Talks” discusses research, innovation and higher education issues.
 
@@ -1664,7 +1774,7 @@ The post [USC president spotlights faculty expertise through new podcast](https:
 
 ## [Modern Black Friday is a recession indicator](https://dailytrojan.com/2026/11/23/modern-black-friday-is-a-recession-indicator/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 This year’s Black Friday sale discounts aggravate existing economic class disparities.
 
@@ -1672,7 +1782,7 @@ The post [Modern Black Friday is a recession indicator](https://dailytrojan.com/
 
 ## [USC football rides second-half rally to victory over Maryland](https://dailytrojan.com/2026/11/23/usc-football-rides-second-half-rally-to-victory-over-maryland/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The No. 18 Trojans scored 22 points in five minutes after a lackluster first half.
 
@@ -1680,7 +1790,7 @@ The post [USC football rides second-half rally to victory over Maryland](https:/
 
 ## [USC reconsidering SAT requirement for undergraduate admissions](https://dailytrojan.com/2026/11/23/usc-reconsidering-sat-requirement-for-undergraduate-admissions/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The University is reviewing its test-optional policy with potential implications for future undergraduate applicants.
 
@@ -1688,7 +1798,7 @@ The post [USC reconsidering SAT requirement for undergraduate admissions](https:
 
 ## [JuJu Watkins leads USC to victory in Hollywood Hardwood Classic](https://dailytrojan.com/2026/11/23/juju-watkins-leads-usc-to-victory-in-hollywood-hardwood-classic/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The senior guard posted 36 points in the 78-69 win over Baylor at Intuit Dome.
 
@@ -1696,7 +1806,7 @@ The post [JuJu Watkins leads USC to victory in Hollywood Hardwood Classic](https
 
 ## [‘Lectures on Tap’ attracts USC students, professors](https://dailytrojan.com/2026/11/23/lectures-on-tap-attracts-usc-students-and-professors/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The event series has become wildly popular for Los Angeles residents.
 
@@ -1704,7 +1814,7 @@ The post [‘Lectures on Tap’ attracts USC students, professors](https://daily
 
 ## [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterpiece](https://dailytrojan.com/2026/11/23/the-hunger-games-sunrise-on-the-reaping-is-an-emotional-masterpiece/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The film showcases Haymitch’s devastating backstory and what drives his determination to take the Games down.
 
@@ -1720,7 +1830,7 @@ The post [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterp
 
 ## [Is the future of dating through family?](https://dailytrojan.com/2026/11/23/is-the-future-of-dating-through-family/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 KNOWSBEST founders Kristi and Lexi Brandt speak on their solution to dating app troubles.
 
@@ -1728,7 +1838,7 @@ The post [Is the future of dating through family?](https://dailytrojan.com/2026/
 
 ## [Where campus life meets family life](https://dailytrojan.com/2026/11/23/where-campus-life-meets-family-life/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 USC’s Students with Dependents Program connects student caregivers and their families.
 
@@ -1736,7 +1846,7 @@ The post [Where campus life meets family life](https://dailytrojan.com/2026/11/2
 
 ## [USC students are becoming increasingly concerned about fraternities’ safety](https://dailytrojan.com/2026/11/23/usc-students-concerned-with-fraternity-safety/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 Students reveal their perceptions of fraternities following rising controversy.
 
@@ -1744,7 +1854,7 @@ The post [USC students are becoming increasingly concerned about fraternities’
 
 ## [Movements must abandon theory to move](https://dailytrojan.com/2026/11/23/movements-must-abandon-theory-to-move/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 When we get caught up in intellectualizing inequality, we do nothing for progress.
 
@@ -1752,7 +1862,7 @@ The post [Movements must abandon theory to move](https://dailytrojan.com/2026/11
 
 ## [USC women’s basketball is going to win it all](https://dailytrojan.com/2026/11/23/usc-womens-basketball-is-going-to-win-it-all/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-08
 
 The Trojans are by far the best team in the NCAA, and their trio of stars is not the only reason why.
 
@@ -1913,7 +2023,7 @@ There seemed to be a real chance that the Bruins’ game against the Huskies on 
 
 ## [USC erupts after slow start to pull away with 35-21 win over Maryland](https://dailytrojan.com/2026/11/21/usc-erupts-after-slow-start-to-pull-away-with-35-21-win-over-maryland/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-22, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-22, updated 2026-12-08
 
 The No. 18 Trojans kept their faint College Football Playoff hopes alive.
 
@@ -1935,7 +2045,7 @@ And, heading into Saturday’s match, those same two opponents now stood in thei
 
 ## [USC vs. Maryland — as it happened](https://dailytrojan.com/2026/11/21/usc-vs-maryland-as-it-happened/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-21, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-21, updated 2026-12-08
 
 Bennett Christofferson and David Rendon report live from Los Angeles Memorial Coliseum.
 
@@ -1987,7 +2097,7 @@ A blue-and-gold powerhouse enters a late-season game ranked in the top four nati
 
 ## [USC vs Baylor — as it happened](https://dailytrojan.com/2026/11/20/usc-vs-baylor-as-it-happened/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-21, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-21, updated 2026-12-08
 
 Caleb Olguin and Dillon Zamperin report live from Intuit Dome.
 
@@ -2048,7 +2158,7 @@ No. 4 UCLA football (10-0, 7-0 Big Ten) will play its final regular-season road 
 
 ## [Classifieds – November 20, 2026](https://dailytrojan.com/2026/11/20/classifieds-november-20-2026/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
 
@@ -2056,7 +2166,7 @@ The post [Classifieds – November 20, 2026](https://dailytrojan.com/2026/11/20/
 
 ## [Conservative students should be able to feel comfortable expressing their political views on campus](https://dailytrojan.com/2026/11/20/conservative-students-should-be-able-to-feel-comfortable-expressing-their-political-views-on-campus/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The post [Conservative students should be able to feel comfortable expressing their political views on campus](https://dailytrojan.com/2026/11/20/conservative-students-should-be-able-to-feel-comfortable-expressing-their-political-views-on-campus/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
@@ -2088,7 +2198,7 @@ It’s been yet another busy week. Recap it with the fourth edition of the Niema
 
 ## [USC women’s basketball takes on Hollywood Hardwood Classic](https://dailytrojan.com/2026/11/20/usc-womens-basketball-takes-on-hollywood-hardwood-classic/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The Trojans look to bounce back against undefeated Baylor at Intuit Dome.
 
@@ -2096,7 +2206,7 @@ The post [USC women’s basketball takes on Hollywood Hardwood Classic](https://
 
 ## [USC men’s basketball looks to bolster record against Louisiana](https://dailytrojan.com/2026/11/20/usc-mens-basketball-looks-to-bolster-record-against-louisiana/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The Trojans continue their homestand in hopes of remaining undefeated.
 
@@ -2104,7 +2214,7 @@ The post [USC men’s basketball looks to bolster record against Louisiana](http
 
 ## [USC women’s volleyball falls to crosstown rival UCLA in straight sets](https://dailytrojan.com/2026/11/20/usc-womens-volleyball-falls-to-crosstown-rival-ucla-in-straight-sets/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The Trojans dropped a tight second set and could not complete a late comeback.
 
@@ -2112,7 +2222,7 @@ The post [USC women’s volleyball falls to crosstown rival UCLA in straight set
 
 ## [USC men’s water polo prepares for critical conference tournament](https://dailytrojan.com/2026/11/20/usc-mens-water-polo-prepares-for-critical-conference-tournament/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The fourth-seeded Trojans are to face Johns Hopkins University Friday afternoon.
 
@@ -2120,7 +2230,7 @@ The post [USC men’s water polo prepares for critical conference tournament](ht
 
 ## [The Heisman Trophy race is on](https://dailytrojan.com/2026/11/20/the-heisman-trophy-race-is-on/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The battle for college football’s most prized possession may come down to the wire.
 
@@ -2128,7 +2238,7 @@ The post [The Heisman Trophy race is on](https://dailytrojan.com/2026/11/20/the-
 
 ## [Christian Pierce is doing it all in his senior season](https://dailytrojan.com/2026/11/20/christian-pierce-is-doing-it-all-in-his-senior-season/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The Trojans’ veteran safety is seizing the moment in his fourth and final year at USC.
 
@@ -2142,7 +2252,7 @@ The Daily Bruin publishes print issues every Monday, Wednesday and Friday during
 
 ## [No. 18 USC football meets Maryland in home finale](https://dailytrojan.com/2026/11/20/no-18-usc-football-meets-maryland-in-home-finale/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 On Senior Day, USC looks to bounce back following a tough loss last weekend.
 
@@ -2150,7 +2260,7 @@ The post [No. 18 USC football meets Maryland in home finale](https://dailytrojan
 
 ## [Women sweep 2027 Grammy nominations](https://dailytrojan.com/2026/11/20/women-sweep-2027-grammy-nominations/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 Artists like RAYE, Rosalía and Ella Langley dominated the award show’s major categories.
 
@@ -2158,7 +2268,7 @@ The post [Women sweep 2027 Grammy nominations](https://dailytrojan.com/2026/11/2
 
 ## [College students are too pessimistic](https://dailytrojan.com/2026/11/20/college-students-are-too-pessimistic/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 A little idealism about the future won’t hurt students in the United States.
 
@@ -2166,7 +2276,7 @@ The post [College students are too pessimistic](https://dailytrojan.com/2026/11/
 
 ## [USC reports 75 new layoffs at Keck School of Medicine](https://dailytrojan.com/2026/11/20/usc-reports-75-more-layoffs-at-keck-school-of-medicine/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The notice, released on Nov. 9, includes layoffs in Keck Hospital and the Health Sciences Campus.
 
@@ -2174,7 +2284,7 @@ The post [USC reports 75 new layoffs at Keck School of Medicine](https://dailytr
 
 ## [Saturdays in SoCal brings weekend spirit to everyday style](https://dailytrojan.com/2026/11/20/saturdays-in-socal-brings-weekend-spirit-to-everyday-style/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The brand, created by junior art major Maya Huppert, held a sold-out USC pop-up.
 
@@ -2182,7 +2292,7 @@ The post [Saturdays in SoCal brings weekend spirit to everyday style](https://da
 
 ## [US loses its measles elimination status — what does this mean for USC?](https://dailytrojan.com/2026/11/20/us-loses-its-measles-elimination-status-what-does-this-mean-for-usc/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 Decreased vaccination rates and continued transmission of measles has cost the country its elimination status.
 
@@ -2190,7 +2300,7 @@ The post [US loses its measles elimination status — what does this mean for US
 
 ## [Your tuition is worth more than a slideshow](https://dailytrojan.com/2026/11/20/your-tuition-is-worth-more-than-a-slideshow/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 Professors need to have their in-person classes feel worth attending every single week.
 
@@ -2198,7 +2308,7 @@ The post [Your tuition is worth more than a slideshow](https://dailytrojan.com/2
 
 ## [California sees decline in new immigrant student enrollment](https://dailytrojan.com/2026/11/20/california-sees-decline-in-new-immigrant-student-enrollment/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 School districts like Los Angeles Unified may see significant cuts to funding.
 
@@ -2261,7 +2371,7 @@ No. 3 seed UCLA men’s water polo (19-3, 3-3 MPSF) has concluded its 2026 regul
 
 ## [Is Lincoln Riley promoting a toxic team culture?](https://dailytrojan.com/2026/11/19/is-lincoln-riley-promoting-a-toxic-team-culture/)
 
-via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-05
+via The Daily Trojan (USC Student Newspaper) · 2026-11-20, updated 2026-12-08
 
 The post [Is Lincoln Riley promoting a toxic team culture?](https://dailytrojan.com/2026/11/19/is-lincoln-riley-promoting-a-toxic-team-culture/) appeared first on [Daily Trojan](https://dailytrojan.com).
 
@@ -2943,231 +3053,4 @@ But the waves were quieted Monday night, as the tide swiftly turned toward the b
 via Chaminade Silversword (Chaminade Univ. student newspaper) · 2026-11-17, updated 2026-12-04
 
 On Friday night, six performers from Chaminade University’s TaoTao Marianas Club offered more than traditional dances, filling the Sullivan Family Library lawn with drums and chants. The ensemble brought the history and customs of the CHamoru (also spelled Chamorro) people to life via storytelling, song, and movement during the university’s Pacific Island Review. This year’s...
-
-## [Digging in: Kat Lutz’s loyalty to UCLA runs deep through 4 seasons](https://dailybruin.com/2026/11/16/digging-in-kat-lutzs-loyalty-to-ucla-runs-deep-through-4-seasons/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-18
-
-_This post was updated Nov. 17 at 10:42 p.m._
-Loyalty: the quality of being loyal, unswerving in allegiance.
-It can be difficult to find loyalty to programs in an era when the transfer portal is so prominent, with almost 27,000 athletes across all collegiate sports and levels entering the portal each season.
-
-## [UCLA must prioritize instructional quality in response to reducing number of TAs](https://dailybruin.com/2026/11/16/ucla-must-prioritize-instructional-quality-in-response-to-reducing-number-of-tas/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-18
-
-Typically, universities are places where instructors teach students. UCLA is challenging that expectation.
-As academic departments reduce teaching assistant positions, some instructors may need to redesign their courses to suit diminished instructional support.
-
-## [Editorial Cartoon: “All the Same”](https://dailybruin.com/2026/11/16/editorial-cartoon-all-the-same/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-18
-
-## [NPR makes fixing its app a key priority in its new strategic plan](https://www.niemanlab.org/2026/11/npr-makes-fixing-its-app-a-key-priority-in-its-new-strategic-plan/)
-
-via Nieman Journalism Lab · 2026-11-16, updated 2026-12-02
-
-Over the next two years, NPR will address a longstanding listener plea: improving its app. During a November 12 board of directors meeting, NPR CEO Katherine Maher said the organization will rebuild its digital offerings to be a “service-first, app-first destination” as part of NPR’s 2027-2029 strategic plan, Current reported on Thursday. One goal of...
-
-## [DSA needs to escape liberal elitism](https://dailytrojan.com/2026/11/16/dsa-needs-to-escape-liberal-elitism/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-02
-
-The post [DSA needs to escape liberal elitism](https://dailytrojan.com/2026/11/16/dsa-needs-to-escape-liberal-elitism/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [No. 7 UCLA men’s basketball prepares for home game against Long Beach State](https://dailybruin.com/2026/11/16/no-7-ucla-mens-basketball-prepares-for-home-game-against-long-beach-state/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-Moments after the Bruins finished off the largest victory in program history, a good portion of the roster was headed not to the locker room, but to the weight room.
-
-## [Supreme Court will not hear Trump administration’s appeal regarding UC grant suspension](https://dailybruin.com/2026/11/16/supreme-court-will-not-hear-trump-administrations-appeal-regarding-uc-grant-suspension/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-_This post was updated Nov. 16 at 11:09 a.m._
-The Supreme Court on Monday declined to hear the Trump administration’s appeal of a ruling that blocked it from suspending $150 million in UC research grants over diversity-related language.
-The 9th U.S.
-
-## [Men’s club hockey is working towards a championship](https://dailytrojan.com/2026/11/16/mens-club-hockey-is-working-towards-a-championship/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-02
-
-The post [Men’s club hockey is working towards a championship](https://dailytrojan.com/2026/11/16/mens-club-hockey-is-working-towards-a-championship/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Traffic is declining for local newspapers. Here are some things that helped small publishers make gains.](https://www.niemanlab.org/2026/11/traffic-is-declining-for-local-newspapers-here-are-some-things-that-helped-small-publishers-make-gains/)
-
-via Nieman Journalism Lab · 2026-11-16, updated 2026-12-02
-
-We’ve now been publishing roundups of local newspaper traffic for a full year, so we can compare this year’s traffic to last year’s. Almost across the board, local newspapers are seeing traffic decline as Google referrals drop. For July, August, and September, traffic to the most-visited sites is lower than at this time last year,...
-
-## [NWWNC recap – Nov. 4](https://dailybruin.com/2026/11/16/nwwnc-recap-nov-4/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-The North Westwood Neighborhood Council passed a letter Nov. 4 in support of allowing people to consume alcohol on the street in Broxton Plaza.
-The council, which represents UCLA and Westwood Village, meets on the first Wednesday of every month at UCLA’s Weyburn Terrace.
-
-## [Classifieds – November 16, 2026](https://dailytrojan.com/2026/11/16/classifieds-november-16-2026/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
-
-The post [Classifieds – November 16, 2026](https://dailytrojan.com/2026/11/16/classifieds-november-16-2026/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Daily Bruin Print Issue – Nov. 16, 2026](https://dailybruin.com/2026/11/16/daily-bruin-print-issue-nov-16-2026/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-_The Daily Bruin publishes print issues every Monday, Wednesday and Friday during the school year. You can view the online version of The Bruin here._
-
-## [Grief is not always measured in tears](https://dailytrojan.com/2026/11/16/grief-is-not-always-measured-in-tears/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The act of mourning your loved ones can be more than manifestations of sadness.
-
-The post [Grief is not always measured in tears](https://dailytrojan.com/2026/11/16/grief-is-not-always-measured-in-tears/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC women’s volleyball splits final home games](https://dailytrojan.com/2026/11/16/usc-womens-volleyball-splits-final-home-games/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The Trojans earned their earned first home conference victory with an upset win over Washington.
-
-The post [USC women’s volleyball splits final home games](https://dailytrojan.com/2026/11/16/usc-womens-volleyball-splits-final-home-games/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC club Men’s Ice Hockey skates onto the big stage](https://dailytrojan.com/2026/11/16/usc-club-mens-ice-hockey-skates-onto-the-big-stage/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-Crypto.com Arena hosted the Trojans, but the journey to that point was not easy.
-
-The post [USC club Men’s Ice Hockey skates onto the big stage](https://dailytrojan.com/2026/11/16/usc-club-mens-ice-hockey-skates-onto-the-big-stage/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC football comes up short to Indiana in heavyweight fight](https://dailytrojan.com/2026/11/16/usc-football-comes-up-short-to-indiana-in-heavyweight-fight/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-A mountain of missed opportunities likely crushed the Trojans’ playoff hopes.
-
-The post [USC football comes up short to Indiana in heavyweight fight](https://dailytrojan.com/2026/11/16/usc-football-comes-up-short-to-indiana-in-heavyweight-fight/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC Thornton’s Latin Pop showcase celebrates heritage](https://dailytrojan.com/2026/11/16/usc-thorntons-latin-pop-showcase-celebrates-heritage/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-Students taking the course showed off their academic and musical skills Thursday.
-
-The post [USC Thornton’s Latin Pop showcase celebrates heritage](https://dailytrojan.com/2026/11/16/usc-thorntons-latin-pop-showcase-celebrates-heritage/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [You don’t need to join every conversation](https://dailytrojan.com/2026/11/16/you-dont-need-to-join-every-conversation/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-Keep your hottest takes in your drafts to sidestep the toxicity of online culture.
-
-The post [You don’t need to join every conversation](https://dailytrojan.com/2026/11/16/you-dont-need-to-join-every-conversation/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USG hosts its first Trojans Volunteer Fair](https://dailytrojan.com/2026/11/16/usg-hosts-its-first-trojan-volunteer-fair/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The post [USG hosts its first Trojans Volunteer Fair](https://dailytrojan.com/2026/11/16/usg-hosts-its-first-trojan-volunteer-fair/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [‘Night of Hope’ spotlights Cameroonian community](https://dailytrojan.com/2026/11/16/night-of-hope-spotlights-cameroonian-community/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-USC student Bakhari Nokuri organized the concert as his senior capstone on Saturday.
-
-The post [‘Night of Hope’ spotlights Cameroonian community](https://dailytrojan.com/2026/11/16/night-of-hope-spotlights-cameroonian-community/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [California Science Center brings Endeavour home](https://dailytrojan.com/2026/11/16/california-science-center-brings-endeavour-home/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The Samuel Oschin Air and Space Center grand opening connected the community.
-
-The post [California Science Center brings Endeavour home](https://dailytrojan.com/2026/11/16/california-science-center-brings-endeavour-home/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [EatWell Bites webinars bring lunchtime nutrition lessons to faculty, staff](https://dailytrojan.com/2026/11/16/eatwell-bites-webinars-bring-lunchtime-nutrition-lessons-to-faculty-staff/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The post [EatWell Bites webinars bring lunchtime nutrition lessons to faculty, staff](https://dailytrojan.com/2026/11/16/eatwell-bites-webinars-bring-lunchtime-nutrition-lessons-to-faculty-staff/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC researchers to study what drives mood episodes in bipolar disorder](https://dailytrojan.com/2026/11/16/usc-researchers-to-study-what-drives-mood-episodes-in-bipolar-disorder/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-16, updated 2026-12-01
-
-The post [USC researchers to study what drives mood episodes in bipolar disorder](https://dailytrojan.com/2026/11/16/usc-researchers-to-study-what-drives-mood-episodes-in-bipolar-disorder/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Event brings physicians, students together to discuss brain health](https://dailybruin.com/2026/11/15/event-brings-physicians-students-together-to-discuss-brain-health/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-Medical experts raised awareness about the importance of brain health amid rising depression rates at an event in Royce Hall on Thursday.
-The Brain Health Event – which featured five physician guest speakers – allowed students and community members to learn about mental and neurological health, pathways to careers in medicine, new developments in mental health treatment and ways to manage stress.
-
-## [What mayor-elect Nithya Raman wants to change about LA](https://dailybruin.com/2026/11/15/what-mayor-elect-nithya-raman-wants-to-change-about-la/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-In the run-up to the November midterm election, Los Angeles Mayor-elect Nithya Raman campaigned on creating “a city that works for everyone.”
-But what do her promises mean in practice?
-
-## [LA voters set to approve all local measures, bringing infrastructure, tax changes](https://dailybruin.com/2026/11/15/la-voters-set-to-approve-all-local-measures-bringing-infrastructure-tax-changes/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-Midterm election results show that voters are in favor of all 10 of Los Angeles’ city and county ballot measures, with only two races that have not been called as of Sunday.
-
-## [USAC town hall hears student concerns on reinstatement of SAT for admissions](https://dailybruin.com/2026/11/15/usac-town-hall-hears-student-concerns-on-reinstatement-of-sat-for-admissions/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-Student-run organizations serving historically marginalized communities raised concerns about the UC’s potential reinstatement of standardized testing at a Tuesday town hall.
-The Undergraduate Students Association Council’s external vice president’s office hosted the town hall in collaboration with UCLA’s Mother Organization Coalition – a network of student organizations representing historically marginalized communities – to gather feedback about the UC’s potential reinstatement of SAT and ACT requirements for first-year undergraduate admissions.
-
-## [Matadors get their first win of the season in dominant fashion](https://sundial.csun.edu/225709/sports/matadors-get-their-first-win-of-the-season-in-dominant-fashion/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-16, updated 2026-11-26
-
-The CSUN Matadors (0-2) men’s basketball team held their season opener against the Grace University Talons (0-2). As both teams were looking to get their first win of the season,...
-
-## [UCLA women’s volleyball ends Senior Night with 3-1 loss to Oregon](https://dailybruin.com/2026/11/15/ucla-womens-volleyball-ends-senior-night-with-3-1-loss-to-oregon/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-_This post was updated Nov. 16 at 12:21 p.m._
-With 12 ties and seven lead changes in the fourth set, the Bruins seemed to reignite hopes of a comeback and a storybook Senior Night victory.
-
-## [UCLA men’s water polo defeats rival USC with buzzer-beating goal](https://dailybruin.com/2026/11/15/ucla-mens-water-polo-defeats-rival-usc-with-buzzer-beating-goal/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-Fifth-year attacker Chase McFarland was honored alongside 10 of his teammates Saturday afternoon as part of the Bruins’ Senior Day.
-His performance added another reason to celebrate.
-
-## [UCLA women’s basketball declaws Princeton in 4th-straight win](https://dailybruin.com/2026/11/15/ucla-womens-basketball-declaws-princeton-in-4th-straight-win/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-_This post was updated Nov. 15 at 10:06 p.m._
-It was an hour and a half before tip-off, but Pauley Pavilion was already buzzing with fans.
-
-## [Bruin Fringe Festival grows in its 5th year, gives students an open stage for their work](https://dailybruin.com/2026/11/15/bruin-fringe-festival-grows-in-its-5th-year-gives-students-an-open-stage-for-their-work/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-16, updated 2026-11-17
-
-_This post was updated Nov. 15 at 8:17 p.m._
-The Bruin Fringe Festival takes students from the periphery to the stage, spotlighting emerging voices in live performance.
-
-## [College Football is set to have major changes with new billion-dollar playoff expansion](https://sundial.csun.edu/225678/sports/college-football-is-set-to-have-major-changes-with-new-billion-dollar-playoff-expansion/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-16, updated 2026-11-26
-
-On Monday, Nov. 9, the College Football Playoff Managing Committee announced that the College Football Playoff is being expanded to a 24-team bracket. According to the announcement, ESPN is set...
 
