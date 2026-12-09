@@ -1,14 +1,296 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Tue, 08 Dec 2026 14:00:00 GMT
+pubDate: Wed, 09 Dec 2026 14:03:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Tue, 08 Dec 2026 14:51:47 GMT
-itemCount: 573
+dateModified: Wed, 09 Dec 2026 14:52:46 GMT
+itemCount: 598
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Cloudflare hikes R2 storage prices 23%, keeps egress free](https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Hardware costs take the blame as new subscribers pay more from January, existing customers from March
+
+## [Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook](https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/)
+
+via Smithsonian Magazine · 2026-12-09
+
+The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns
+
+## [Microsoft issues a hotpatch for a hotpatch on the same day](https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+October certificate update left some Windows Server 2025 systems without December's RCE fix
+
+## [This elevator is headed for a kernel panic](https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Who needs adverts when there's a boot problem to diagnose?
+
+## [UK plans new powers to keep suspected hackers on a tight leash](https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Computer Misuse Act overhaul also promises a statutory defense for legitimate security research
+
+## ['Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction](https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/)
+
+via Smithsonian Magazine · 2026-12-09
+
+"The Thinker," which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, "The Gates of Hell"
+
+## [UK public sector spending with Capita down 62% since 2016](https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Outsourcer still lands £1.7B in contract awards since civil service pension troubles began
+
+## [Talon gets its claws into Royal Navy's carrier drone trials](https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Jet-powered aircraft will launch from a flight deck in late 2027, but head ashore to land
+
+## [No more application data silos: Everpure outlines the secret to data management success](https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Data stuck in application silos holds up everything. And it really holds up AI success.
+
+## [The big problem with using AI in science](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt)
+
+via NPR Short Wave · 2026-12-09
+
+In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
+
+In this episode, we talk to AI reporter [Grace Huckins](https://www.technologyreview.com/author/grace-huckins/), winner of the Nine Dots Prize, about the AI prediction problem. What does a future of AI science predictions look like… and what are its implications for human scientists?
+
+**Grace Huckins’ book,** [The Prediction Revolution: AI and the Future of Science](https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/) **, is out now. For more information about the Nine Dots Prize and past winners,** [**check out their website**](https://ninedotsprize.org) **.**
+
+_Interested in more technology and science news? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org)
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [OpenWrt shrinks security support window, citing its small and part-time team](https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+This is not great news, given the open-source router OS is widely used by commercial vendors
+
+## [APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)
+
+via NASA breaking news · 2026-12-09
+
+APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view \[…\]
+
+## [Hunting for Hidden Fires in the Amazon](https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/)
+
+via NASA breaking news · 2026-12-09
+
+NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.
+
+## [Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus](https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Chaebol clearly thinks the datacenter boom has years to run
+
+## [Perseverance Update: When Hearing Hoofbeats, Think… Zebras](https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/)
+
+via NASA breaking news · 2026-12-09
+
+Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, \[…\]
+
+## [AI may have become dangerously radioactive, Microsoft president warns](https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457)
+
+via The Register (UK I.T. News) · 2026-12-09
+
+Calls for government to take over research and cloudy rivals to vet users
+
+## [Disgruntled Claude user gins up benchmark to nab nerfing AIs](https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies
+
+## [Anthropic forbids Claude from being used to conjure hostile math](https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+The math police / They live inside of my head / The math police / They come to me in my bed
+
+## [Microsoft grants relief to Outlook users: no forced migration to the web version](https://www.osnews.com/story/146554/microsoft-grants-relief-to-outlook-users-no-forced-migration-to-the-web-version/)
+
+via OS News · 2026-12-08
+
+Quite a few people use Microsoft’s Outlook email client, either willingly or – more likely – because they have to. One thing looming over many Outlook users’ heads is the 2028 deadline when the classic version of Outlook would be retired, forcing everyone onto the new web-based Outlook client. Well, good news: depending on the generosity of your administrator, you can keep using the classic Outlook even after 2028, as Microsoft has removed the deadline. In its documentation covering the migration, the company has changed the wording to make it clear it won’t force anyone to the new Outlook. You control when and how your organization adopts the opt-out experience. Microsoft won’t automatically migrate users or change your organization’s configuration as part of this phase. Users can still switch back to classic Outlook during this stage if needed. ↫ Microsoft’s documentation It remains to be seen how much this will really mean in reality, though, as the company only commits to supporting classic outlook until 2029. What happens after that remains anyone’s guess, but I have a feeling this is merely a stay of execution.
+
+## [WPA3 support lands in OpenBSD -current](https://www.osnews.com/story/146552/wpa3-support-lands-in-openbsd-current/)
+
+via OS News · 2026-12-08
+
+OpenBSD has been working on adding WPA3 support for a while now, with the first code being offered for testing earlier this year. The patches have been properly tested now, and added to -current. WPA3 support in OpenBSD only supports the secure variant of the standard, and not the outdated insecure one. You can download the latest OpenBSD 8.0 snapshot from any mirror to test it out.
+
+## [NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat](https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day \[…\]
+
+## [December 2026 Satellite Puzzler](https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Your challenge is to tell us the location of the satellite image and why it is interesting.
+
+## [Inside the Intel 8087 chip: logarithm algorithms](https://www.osnews.com/story/146550/inside-the-intel-8087-chip-logarithm-algorithms/)
+
+via OS News · 2026-12-08
+
+A few moths ago, Ken Shirriff detailed the Intel 8087’s floating-point addition and subtraction capabilities, and in today’s follow-up he moves on to its logarithm algorithms. The 8087 provides two logarithm instructions, the slowest and most complicated of all its instructions. The difficulty is that the logarithm is a transcendental function, so it can’t be computed with elementary functions, but must be approximated. The challenge for the 8087’s designers was to develop a highly accurate algorithm that was as fast as possible given the hardware at the time. They developed a complicated hybrid algorithm based on an efficient technique called CORDIC, combined with a rational polynomial approximation that dramatically improves the accuracy. ↫ Ken Shirriff Those die shots never get old.
+
+## [Solaris 11.4 SRU97 released](https://www.osnews.com/story/146548/solaris-11-4-sru97-released/)
+
+via OS News · 2026-12-08
+
+The Solaris branch for paying customers has been updated to SRU 97, and as you can imagine, this latest update focuses quite clearly on security and compliance. OpenSSL and OpenSSH have been updated to versions 3.5 and 10.6 respectively, which both come with a number of post-quantum cryptography updates, a topic that this release focuses on as Oracle is upgrading Solaris across its stack to support post-quantum cryptography. Solaris SRU 97 also adds even more granularity to libucrypto, so that administrators can enable or disable specific cryptographic algorithms for specific actions. This update also brings configurable SMB TCP keepalive intervals, improvements to Stateless Address Autoconfiguration for IPv6, updated timezone information, and more. Of course, a whole slew of open source package have also ben updated to their latest or at the least more recent versions.
+
+## [Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days](https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Record-setting year for Redmond's security flaws
+
+## [Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima](https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/)
+
+via Smithsonian Magazine · 2026-12-08, updated 2026-12-09
+
+Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker
+
+## [NASA Selects First Vendors for Space Weather Constellation](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful \[…\]
+
+## [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Maybe threats, tariffs, and capricious policies aren't great for business
+
+## [DoJ adds Megaspeed associate to Supermicro chip smuggling case](https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Shuwei 'Sam' Shao allegedly helped Megaspeed procure Nvidia GPU-equipped servers and arrange their shipment to China
+
+## [After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style](https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/)
+
+via Smithsonian Magazine · 2026-12-08, updated 2026-12-09
+
+The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral's spirit fresh
+
+## [Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic](https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Here's hoping you're in a kernel update-level holiday lull right about now
+
+## [A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures](https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/)
+
+via Smithsonian Magazine · 2026-12-08, updated 2026-12-09
+
+Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current "super" El Niño. They've only documented eight individuals of this species in the state
+
+## [SQLite 3.55.0 ends the database's entirely human-written run](https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Creator turns to coding assistants as AI-generated bug reports swamp small team
+
+## [NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’](https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of \[…\]
+
+## [NASA’s IMAP Reveals New Structures at Solar System’s Edge](https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving \[…\]
+
+## [NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region](https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast \[…\]
+
+## [Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia](https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/)
+
+via NASA breaking news · 2026-12-08, updated 2026-12-09
+
+Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long \[…\]
+
+## [LLMs are driving Lisp OS experimentation](https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Claude and kin lend a hand to computing's more unconventional projects
+
+## [Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion](https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Security biz insists customer data is safe, but questions remain over blanket license revocation
+
+## [Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA](https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/)
+
+via Smithsonian Magazine · 2026-12-08, updated 2026-12-09
+
+The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Most of the time, scientists need to pull a tiny chunk of skin and blubber to study the marine mammals' DNA
+
+## [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
+
+via NVidia blog · 2026-12-08
+
+Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following \[…\]
+
+## [AI companies are trying to avoid scrutiny by banning benchmark tests](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Academic researchers say the prevalence of benchmark gag clauses has surged
+
+## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
+
+via Public AI blog · 2026-12-08, updated 2026-12-09
+
+Rethinking AI “progress” on our own terms
+
+## [Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?](https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/)
+
+via Smithsonian Magazine · 2026-12-08, updated 2026-12-09
+
+Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years
+
+## [Oak Ridge motor gives rare earth magnets the brush-off](https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+Wireless power system promises a smaller design with fewer parts to wear out
 
 ## [Brussels slaps AWS and Azure with cloud gatekeeper status](https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268)
 
@@ -23,6 +305,12 @@ via The Register (UK I.T. News) · 2026-12-08
 Can we set a wake-up call for when RAM prices go down?
 
 ## [Alpine Linux lets AI-assisted code climb aboard](https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100)
+
+via The Register (UK I.T. News) · 2026-12-08
+
+New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban
+
+## [Alpine Linux gives the all clear for AI-assisted code](https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100)
 
 via The Register (UK I.T. News) · 2026-12-08
 
@@ -60,7 +348,7 @@ APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submission
 
 ## [Trouble hearing in a crowd? You might have ‘hidden’ hearing loss](https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise)
 
-via NPR Short Wave · 2026-12-08
+via NPR Short Wave · 2026-12-08, updated 2026-12-09
 
 Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
 
@@ -100,7 +388,7 @@ When asked to write legalese, Anthropic's models are more likely to treat a spec
 
 ## [DropQbsd: compartmentalization without virtualisation, for BSD](https://www.osnews.com/story/146535/dropqbsd-compartmentalization-without-virtualisation-for-bsd/)
 
-via OS News · 2026-12-07
+via OS News · 2026-12-07, updated 2026-12-08
 
 Qubes OS is a rather paranoid – in a good way – Linux distribution in which applications run inside xen virtual machines for strong isolation. However, what if you want to run BSD instead, but still get at least some of the benefits of the approach Qubes OS takes? Take the core insight of Qubes OS — security through compartmentalization — and strip away the hypervisor. dropQbsd uses native BSD user separation instead of heavy virtualization. Each domain — web, mail, documents — runs as a dedicated user. They share nothing except a single policed exchange directory. A handful of ksh scripts, a declarative firewall policy, and standard Unix permissions do the rest. ↫ dropQbsd git page It’s very important to note that dropQbsd does not offer the same level of protection as Qubes OS does, and the project is very clear and upfront about that. Most notably, it does not offer protection against kernel exploits or state-level adversaries, for which you’re going to need something even stricter, with more isolation. DropQbsd works on both OpenBSD 7.5 or newer and FreeBSD 14 and newer, and supports running an X11-based desktop (including the security issues inherent in running X11).
 
@@ -112,7 +400,7 @@ NASA administrator Jared Isaacman presents one of the first images from NASA’s
 
 ## [µFork: a pure actor-based concurrent machine architecture](https://www.osnews.com/story/146533/%c2%b5fork-a-pure-actor-based-concurrent-machine-architecture/)
 
-via OS News · 2026-12-07
+via OS News · 2026-12-07, updated 2026-12-08
 
 uFork is a novel machine architecture based on the Actor Model of computation. Actors are stateful objects that react to message-events. Each actor has a unique address and manages its own private state. All computation occurs in the context of an actor’s message-handler. This tutorial assumes you are familiar with the conceptual foundations explained on the home page, so those details are not repeated here. uFork is a stack-machine. When an actor begins processing a message, it starts with an empty stack. Instructions generally remove arguments from the stack and leave results on the stack for subsequent instructions. Many instructions also have an immediate argument that influences the operation. Let’s take a look at the code for a simple actor (following the “service” pattern). You may find it useful to have the uFork Assembly Language manual open for reference. ↫ µFork Tutorial Look, I’m not going to pretend to understand any of this, but I’m fairly sure some of you will find this absolutely fascinating.
 
@@ -124,7 +412,7 @@ In many ways, the new industrial revolution underway can seem like something fro
 
 ## [IceWM 4.2 released](https://www.osnews.com/story/146531/icewm-4-2-released/)
 
-via OS News · 2026-12-07
+via OS News · 2026-12-07, updated 2026-12-08
 
 IceWM, the venerable, no-nonsense window manager, has another release for us. IceWM 4.2 seems to be a bugfix release, and doesn’t bring a ton of changes or new features. A few icons have been updated, drag-and-drop has been added to the scrollbars in the window list, and that’s probably all of the changes you might actively notice. For the rest, it’s bugfixes, translation updates, and manpage updates.
 
@@ -142,19 +430,19 @@ Researchers are best equipped to solve the problems that have long stumped their
 
 ## [An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station](https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/)
 
-via Smithsonian Magazine · 2026-12-07
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
 
 NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet
 
 ## [Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs](https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/)
 
-via Smithsonian Magazine · 2026-12-07
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
 
 Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world
 
 ## [See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination](https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/)
 
-via Smithsonian Magazine · 2026-12-07
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
 
 Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy
 
@@ -230,6 +518,12 @@ via The Register (UK I.T. News) · 2026-12-07
 
 Better to cough up a hefty bounty than deal with the fallout from an exploited flaw
 
+## [The 2026 Words of the Year Are Here. From Slopaganda to Maxxing, the Choices Highlight Angst in the Age of A.I.](https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/)
+
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
+
+The words selected by major English-language dictionaries overwhelmingly reflect an online and anxious world hyper-focused on the future. But one dark-horse pick, "human," might point to a way out of our digital doom loop
+
 ## [The 2026 Words of the Year Are Here. From Doomscrolling to Maxxing, the Choices Highlight Angst in the Age of A.I.](https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-doomscrolling-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/)
 
 via Smithsonian Magazine · 2026-12-07
@@ -256,7 +550,7 @@ FireWire joins legacy USB controller software on deprecated list, without disabl
 
 ## [User feedback on the new Thunderbird Desktop Settings prototype](https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/)
 
-via Thunderbird Pro · 2026-12-07
+via Thunderbird Pro · 2026-12-07, updated 2026-12-09
 
 Over the past few months we’ve spoken with 400+ people from over 50 countries about Desktop Settings. We’ve heard what matters most to you and where Thunderbird could create the most impact. In our last round of research we tested an interactive prototype. The prototype was informed by community feedback on the new information architecture. \[…\]
 
@@ -316,7 +610,7 @@ The NASA Heliophysics Prize will recognize recent research breakthroughs in heli
 
 ## [How Are Bird Eggs Breakable From the Inside Yet Strong Enough to Protect Developing Chicks? Scientists Finally Crack the Paradox](https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987/)
 
-via Smithsonian Magazine · 2026-12-07
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
 
 A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles
 
@@ -340,7 +634,7 @@ Tesla and GM supplier scrambles to restore production as wider LG Group investig
 
 ## [This Elaborate Silver Soup Dish Depicts Incredibly Realistic Carrots, a Crab and a Duck. It Raked in Nearly $16 Million at Auction](https://www.smithsonianmag.com/smart-news/this-elaborate-silver-soup-dish-depicts-incredibly-realistic-carrots-a-crab-and-a-duck-it-raked-in-nearly-16-million-at-auction-180989990/)
 
-via Smithsonian Magazine · 2026-12-07
+via Smithsonian Magazine · 2026-12-07, updated 2026-12-09
 
 The 18th-century tureen is a masterpiece of Rococo design and weighs about 45 pounds. It was created by French goldsmith Juste-Aurèle Meissonnier and was later owned by American banker J.P. Morgan
 
@@ -382,7 +676,7 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 ## [Fluffy stars, space rainbows, and the origin of carbon](https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa)
 
-via NPR Short Wave · 2026-12-07, updated 2026-12-08
+via NPR Short Wave · 2026-12-07, updated 2026-12-09
 
 Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
 
@@ -438,13 +732,13 @@ PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake per
 
 ## [The cabinet of keyboard curiosities](https://www.osnews.com/story/146526/the-cabinet-of-keyboard-curiosities/)
 
-via OS News · 2026-12-06, updated 2026-12-07
+via OS News · 2026-12-06, updated 2026-12-08
 
 We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we’re all still using that more or less unchanged. This hasn’t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I’m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there’s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It’s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I’m messing around with my Sun Ultra 45 I quickly get used to having them – which then means I will miss them again when moving back to a modern computer.
 
 ## [“I can’t type Hindustani into my terminal emulator, and that makes me very sad”](https://www.osnews.com/story/146524/i-cant-type-hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad/)
 
-via OS News · 2026-12-06, updated 2026-12-07
+via OS News · 2026-12-06, updated 2026-12-08
 
 I’ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script – and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone’s native language and native script, it’s a broken tool.
 
@@ -480,7 +774,7 @@ Parliamentary committee wants to know what supersized bit barns will mean for en
 
 ## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
 
-via NPR Short Wave · 2026-12-05, updated 2026-12-08
+via NPR Short Wave · 2026-12-05, updated 2026-12-09
 
 _Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
 
@@ -522,25 +816,25 @@ Embedding benchmark suggests self-hosting alone is no guarantee of reproducibili
 
 ## [While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs](https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare "antenna sword" that may have belonged to a warrior and elaborate jewelry
 
 ## [A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'](https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941
 
 ## [This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman](https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E.
 
 ## [The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction](https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.
 
@@ -552,7 +846,7 @@ Although the environment is new, some of the components have been in the works f
 
 ## [Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats](https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today
 
@@ -576,13 +870,13 @@ Three-month deadline set to raise resilience of web infrastructure
 
 ## [European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft](https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin, structure and evolutionary history
 
 ## [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
 
-via Thunderbird Pro · 2026-12-04, updated 2026-12-07
+via Thunderbird Pro · 2026-12-04, updated 2026-12-09
 
 Thunderbird’s story has always been shaped by the people who believe in it.  Several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project within the Mozilla Foundation. Millions relied on it, but its future was far from secure. So, \[…\]
 
@@ -628,7 +922,7 @@ As NASA prepares for future Artemis missions and a sustained human presence on t
 
 ## [Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried](https://www.smithsonianmag.com/smart-news/government-approves-spacexs-plan-to-launch-one-million-satellites-to-support-space-based-data-centers-and-scientists-are-worried-180989977/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 The proposed megaconstellation would clutter the night sky, disrupting telescope observations and raising the risk of an orbital traffic jam, experts say. What’s more, the launches and re-entries into the atmosphere would pollute the air
 
@@ -652,7 +946,7 @@ One small theft for man, one giant discount on Facebook
 
 ## [After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries](https://www.smithsonianmag.com/smart-news/after-his-death-in-1492-lorenzo-de-medici-art-collection-was-scattered-across-the-world-this-florence-exhibition-is-bringing-it-back-together-for-the-first-time-in-centuries-180989980/)
 
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-04, updated 2026-12-09
 
 "Magnifico 1492" reunites more than 100 treasures—including an epic triptych divided between Paris, London and Florence—that once adorned the Medici palace, revealing how the family staged its home as a monument to banking wealth and political influence
 
@@ -706,7 +1000,7 @@ The reinstated Nvidia CEO's amnesia over important details did not sit well with
 
 ## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
 
-via NPR Short Wave · 2026-12-04, updated 2026-12-08
+via NPR Short Wave · 2026-12-04, updated 2026-12-09
 
 The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
 
@@ -776,7 +1070,7 @@ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all 
 
 ## [Windows XP had an experimental Candy theme that mimicked Mac OS X’s Aqua](https://www.osnews.com/story/146516/windows-xp-had-an-experimental-candy-theme-that-mimicked-mac-os-xs-aqua/)
 
-via OS News · 2026-12-03, updated 2026-12-07
+via OS News · 2026-12-03, updated 2026-12-08
 
 I completely missed this bit of news over six years ago, but it turns out that during development of Windows XP, Microsoft was working on an experimental theme that mimicked Mac OS X’s Aqua user interface quite closely. It was called “Candy”, and was intended to test out Windows XP’s new theme engine. Candy is an unfinished experimental visual style that aims to replicate the Aqua theme used by Mac OS X. It was found in the leaked Windows XP source code and is speculated to further test the visual style engine first seen in build 2223. The date of the theme suggests that it was made between build 2250 and build 2257. The unmodified theme can run on the latter build, albeit with bugs due to commented-out code and its unfinished state. ↫ BetaWiki.net From comments from people who claimed to have worked on the theme, it was never intended to be shipped, either as default or an alternative, and was merely intended to test the limits of the new theme engine in Windows XP. It seems to have been created shortly after Apple unveiled Mac OS X, but obviously never made its way into any official Windows XP builds or releases. Neat trivia.
 
@@ -788,7 +1082,7 @@ The grid is built for rush hour. Traditional data centers work like a light swit
 
 ## [Microsoft deprecates FireWire support in Windows](https://www.osnews.com/story/146514/microsoft-deprecates-firewire-support-in-windows/)
 
-via OS News · 2026-12-03, updated 2026-12-07
+via OS News · 2026-12-03, updated 2026-12-08
 
 Are you still using FireWire devices in a Windows environment? Well, it might finally be time to start thinking about alternatives, as Microsoft has added FireWire support to its list of deprecated features. The Windows IEEE 1394 driver stack is deprecated and is no longer being actively developed. For new hardware designs, use a supported alternative interface that meets your device requirements. This announcement does not remove the driver or disable existing IEEE 1394 devices. ↫ Deprecated features for Windows client As the note states, this doesn’t mean the existing driver will be actively removed from existing Windows installations, but it’s safe to assume that newer versions of the platforms simply won’t include it anymore. I have no idea if FireWire still has some niche somewhere in the Windows ecosystem, but I honestly highly doubt it. If it does, it makes sense for people in that niche to stick to existing Windows versions. Microsoft is also deprecating a number of obscure and outdated drivers related to USB, but most of them have newer replacements so none of this should affect many of us. Still, if you are a developer of USB hardware or software, or run into problems in future versions of Windows with devices that used to work fine, taking a peek at the linked list might be worthwhile.
 
@@ -812,7 +1106,7 @@ Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Direct
 
 ## [The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest](https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the Naga, an Indigenous group from northeast India and Myanmar
 
@@ -824,7 +1118,7 @@ Systems powered by French CPUs and Dutch AI accelerators
 
 ## [Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids](https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission
 
@@ -856,7 +1150,7 @@ Not every flaw can be fixed, and not every fix is free
 
 ## [On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List](https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 The number of cheese varieties in the Cyclades likely outnumbers the islands themselves. The UNESCO designation is meant to both honor and safeguard the practices, which are threatened by tourism and climate change
 
@@ -898,7 +1192,7 @@ IDC forecasts higher prices through 2027 as AI demand hogs supplies, sending dev
 
 ## [Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know](https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 Encryption protects much of the internet. But the systems that can, in principle, be broken by the A.I. company's algorithm are not widely used, as they're meant for a world that relies on quantum computers
 
@@ -946,7 +1240,7 @@ A dedicated launchpad and a busy few years for the Bezos booster... once it gets
 
 ## [Chimps Seem to Steal Snacks Less Often From Their Friends, Hinting They Have Social Expectations of One Another, Just Like Humans](https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 Researchers say the findings shed light on the evolutionary origins of human friendship, suggesting that the primates' social expectations might form the basis of our own moral principles
 
@@ -978,7 +1272,7 @@ Four-digit revision caps could flag updated PCs as noncompliant
 
 ## [Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can](https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/)
 
-via Smithsonian Magazine · 2026-12-03, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-03, updated 2026-12-09
 
 John F. Kennedy Airport's new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums
 
@@ -1074,19 +1368,19 @@ Google-backed robotaxi service to deploy embedded x86 processors in its vehicles
 
 ## [FreeBSD gets funding to work on secure boot, pkgbase and ports improvements, and more](https://www.osnews.com/story/146500/freebsd-gets-funding-to-work-on-secure-boot-pkgbase-and-ports-improvements-and-more/)
 
-via OS News · 2026-12-02, updated 2026-12-07
+via OS News · 2026-12-02, updated 2026-12-08
 
 The FreeBSD Foundation has announced it’s getting another massive round of funding from the Sovereign Tech Fund, totalling almost half a million euros. There’s a long list of “work packages” the money will be invested in, and many of them are indeed quite welcome. A big focus will be securing the boot process and improving recovery, with FreeBSD working towards proper secure boot support and a better recovery tools for remote systems. Especially secure boot has become the norm now, especially in enterprise environments, so it’s great to see FreeBSD address this. FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance. There’s more in the list, so be sure to take a peek to see if your pet issue with FreeBSD is part of this massive funding project. I’m quite pleased to see FreeBSD getting so much love lately, as alongside Fish Linux and Flag Linux, Demon Linux offers a great alternative to the Linux monoculture.
 
 ## [Holding down the power button for 10 seconds to force a shutdown seems to be a Microsoft Surface thing](https://www.osnews.com/story/146498/holding-down-the-power-button-for-10-seconds-to-force-a-shutdown-seems-to-be-a-microsoft-surface-thing/)
 
-via OS News · 2026-12-02, updated 2026-12-07
+via OS News · 2026-12-02, updated 2026-12-08
 
 Remember the story of Raymond Chen stating you needed to hold down the power button for 10 seconds or more to force a power-off of a Windows machine? Many of us were confused, since it usually takes only 4-5 seconds of holding down the power button to force a computer to power off. Well, there’s a new and interesting failure mode making the rounds, and it’s related to this story: a message from Windows pleading users to, uh, stop holding down the power button. The message reads: “Please release the power button. We just need a few more seconds to shut down.” Another variant states “Please release the power button. We need a few more seconds to shut down. xx% complete.” This is how I understand it: Windows now gets a signal whenever the user holds the power button. It knows that after 10 or however many seconds, the power will be cut off, no negotiation. So if it knows it won’t finish its jobs by ten seconds, it pleads with the user to stop pressing the button. ↫ Marcin Wichary This is kind of wild, but from the various examples linked to by Wichary, it seems this only affects Microsoft Surface devices. My tentative conclusion, then, is that the idea that you need to hold down the power button for 10 or more seconds to force a shutdown is strictly a Microsoft Surface thing. It would make sense that Raymond Chen, a long-time Microsoft engineer, has probably been using Surface devices pretty much since they came out, and thus has become accustomed to holding down the power button for that long. He’s an engineer after all, so he probably runs unstable stuff all the time. I think we might have solved this positively excruciating mystery.
 
 ## [Terminus: 3DO gets impressive brand new first-person shooter](https://www.osnews.com/story/146495/terminus-3do-gets-impressive-brand-new-first-person-shooter/)
 
-via OS News · 2026-12-02, updated 2026-12-07
+via OS News · 2026-12-02, updated 2026-12-08
 
 The ’90s were a venerable coming and going of attempts to dethrone Nintendo and Sega, with one of the more intriguing one being the 3DO. This disc-based console, built around an ARM processors and custom graphics chip, was intended to be sold in multiple variants by different companies, but due to a whole variety of factors I’m not going to dive into today, it became an abject failure. It still had a few fun games, though, and as with every console, failed or no, it has garnered a dedicated community of retro console enthusiasts. So much so, in fact, that a few days ago, a brand new 3DO game was released – boxed copies and all. Terminus is a First Person Shooter sci-fi horror and was created from the ground up without AI assistance. It was not crowd funded, but created as a self-motivated project. ↫ Terminus’ web page It uses its own completely custom 3D game engine powering a fully 3D environment with a real 3D camera. It has dynamic lightning and shading, non-Euclidean geometry, and enemies that use line-of-sight, react to sound, and more. There’s one seamless map without loading screens, and both PAL and NTSC are supported. The game runs at a steady 30 frames per second, which is quite impressive. This labour of love really shows what the 3DO could have been capable of had it been given more solid footing in the market, and I am incredibly impressed by what the developers have been able to create here. Sadly, I don’t have a 3DO, but this game is really making me want to get one.
 
@@ -1116,7 +1410,7 @@ Photonic interconnects open doors to even bigger AI systems, disaggregated datac
 
 ## [A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests](https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates
 
@@ -1140,7 +1434,7 @@ Workplace app pinpointed guard patrols every two minutes, but eventual authoriza
 
 ## [Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past](https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 The selection, which comes after last year's controversial choice of a white hue called "Cloud Dancer," is just one single chroma digit different from the 2003 selection, "Aqua Sky"
 
@@ -1152,7 +1446,7 @@ Kibitizing with Claude doesn't mean you have to surrender your crown jewels
 
 ## [A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae](https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 The six-foot-long "Harriet Tubman" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork's loss
 
@@ -1176,7 +1470,7 @@ Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequ
 
 ## [New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks](https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical
 
@@ -1212,19 +1506,19 @@ CXL expansion cards arrive next July alongside revamped refurbished hardware pro
 
 ## [Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public](https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored
 
 ## [Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution](https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 A Dutch-born art historian argues that "The Love Letter" and "The Glass of Wine" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre
 
 ## [Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest](https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/)
 
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-02, updated 2026-12-09
 
 The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what happens in the real world
 
@@ -1280,7 +1574,7 @@ AI-generated propaganda joins brain rot and rage bait in the linguistic hall of 
 
 ## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
 
-via NPR Short Wave · 2026-12-02, updated 2026-12-08
+via NPR Short Wave · 2026-12-02, updated 2026-12-09
 
 It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
 
@@ -1372,7 +1666,7 @@ Getting GPUs into orbit may be the easy part
 
 ## [Fourteen French Runners Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested](https://www.smithsonianmag.com/smart-news/fourteen-french-runners-allegedly-filmed-a-promotional-video-on-a-hill-bearing-an-ancient-geoglyph-in-chile-five-days-later-they-were-arrested-180989967/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 Ahead of a 310-mile desert relay race, the athletes face charges of walking on Cerro Unita, the protected hillside in the Atacama Desert where the Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located
 
@@ -1390,7 +1684,7 @@ Scientists at NASA have created BridgeRNA, an open-source machine learning model
 
 ## [England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples](https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated
 
@@ -1402,13 +1696,13 @@ Uncle Sam's alert follows similar disclosures from the UK and Canada
 
 ## [In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next](https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 Colin Nicholson recorded his travels between 1880 and 1885 in a leatherbound journal. A London bookseller is offering the newly transcribed manuscript for £1,750
 
 ## [Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'](https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous
 
@@ -1426,7 +1720,7 @@ Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platfo
 
 ## [A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?](https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but others worry about unknown effects
 
@@ -1468,7 +1762,7 @@ Business customers unable to pay online while telecom giant's payment portal is 
 
 ## [Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife](https://www.smithsonianmag.com/smart-news/eavesdropping-seabirds-are-helping-scientists-spot-hidden-ships-which-could-further-reveal-how-vessels-are-affecting-wildlife-180989954/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 Scientists outfitted avians with lightweight GPS devices and audio recorders. When they approach the water to feed, the tech can pick up the hum of boats, some of which have their tracking systems turned off
 
@@ -1492,7 +1786,7 @@ Security institute warns automated research could outpace oversight following at
 
 ## [These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play](https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/)
 
-via Smithsonian Magazine · 2026-12-01, updated 2026-12-07
+via Smithsonian Magazine · 2026-12-01, updated 2026-12-09
 
 Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke of Tuscany through visual propaganda and magnificent artworks
 
@@ -1582,7 +1876,7 @@ Free firmware update adds aircraft tracking, while airport listings and larger r
 
 ## [Are mushroom supplements legit?](https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science)
 
-via NPR Short Wave · 2026-12-01, updated 2026-12-08
+via NPR Short Wave · 2026-12-01, updated 2026-12-09
 
 Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
 
@@ -1632,7 +1926,7 @@ Professor warns current ‘golden time’ and the high prices it’s created won
 
 ## [These UI style guides remind us UIs used to be better](https://www.osnews.com/story/146467/these-ui-style-guides-remind-us-uis-used-to-be-better/)
 
-via OS News · 2026-11-30, updated 2026-12-07
+via OS News · 2026-11-30, updated 2026-12-08
 
 Way back in 2012, I lamented the death of consistency in user interface design. We’re now fourteen years down the line, and the damage done by the anti-consistency crowd is finally obvious for everyone to see. So many platforms that were once paragons of consistent UI design have all rapidly deteriorated into inconsistent, confusing, and unintuitive messes, and it’s unlikely that terrible trend is going to turn around any time soon. So today, let’s bask in the glory of countless user interface style guides from the olden times, when both developers and managers alike cared about making beautiful, consistent, functional, and readable user interfaces – usually based on proper testing and scientific findings. This is a collection of preserved UI style guides a.k.a. interface guidelines from various companies, starting from the early 1980s and continuing to today. Many of the PDFs have been floating around, but I collected them in one place. Within each set, I tried to group them depending on themes and eras, and highlight the most important ones. Some required more effort to find, I scanned a few myself, plus also created standalone mirrors of various minisites. Some of the mirrors were lightly cleaned up to make their consumption easier – stuff like pixellating images better, inlining images instead of linking to them, or fixing YouTube embeds. Enjoy! ↫ Marcin Wichary The various screenshots and examples are such breaths of fresh air compared to the stuff we have to deal with these days. Of course, nostalgia definitely plays a role here, but looking around and talking to all kinds of people, I don’t think that can account for all of this longing to older UIs you can see everywhere. I genuinely believe these older interfaces are objectively better than the stuff we get nowadays. Sadly, it’s unlikely we’ll ever go back.
 
@@ -1644,7 +1938,7 @@ Veterans of Apple, Nuvia, and Qualcomm are flipping the script on CPU developmen
 
 ## [Uncovering hidden TCP throttling in the Linux kernel](https://www.osnews.com/story/146465/uncovering-hidden-tcp-throttling-in-the-linux-kernel/)
 
-via OS News · 2026-11-30, updated 2026-12-07
+via OS News · 2026-11-30, updated 2026-12-08
 
 Who doesn’t love a good detective story? One day, a customer was complaining about slow download speeds from one of our edge servers. Since the internet is full of unpredictability, complaints like that occasionally happen, but this time, there were no error codes. We couldn’t reproduce the issue. The only thing we could see was lower traffic on the network interface. The strangest part was that it happened randomly, recovered on its own, and it didn’t affect all clients connected to that server. CDNs are usually built in a multi-layer setup. When a client requests content, the closest edge node serves it from its cache. If the content isn’t there, the edge fetches it from an upper layer. The request can travel further up until it reaches a shield node, which finally fetches the content from the customer’s origin. At CDN77, all these layers run heavily modified nginx. As we would eventually discover, nginx was an important part of this story. ↫ Daniel Sedlak The actual issue is a bit too technical for me to fully grasp, but it was reported upstream to the Linux kernel and it’s being worked on.
 
@@ -1656,7 +1950,7 @@ AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground
 
 ## [At This German Art Museum, You Can Work Out Your Mind and Your Muscles All at Once](https://www.smithsonianmag.com/smart-news/at-this-german-art-museum-you-can-work-out-your-mind-and-your-muscles-all-at-once-180989956/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 A new project at the Kunstpalast in Düsseldorf lets visitors exercise while admiring its artworks. It's a gambit to draw more young visitors and break down the binary choice between arts and exercise
 
@@ -1668,7 +1962,7 @@ Suspected banking malware masquerades as a security product, too
 
 ## [In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid. New Images Reveal the Collision Created a Stadium-Size Crater](https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 The European Space Agency's Hera mission is investigating the aftermath of the world's first planetary defense experiment. The data will help researchers better understand the crash site and asteroids in general
 
@@ -1686,7 +1980,7 @@ New York Token Exchange champions confidential computing to protect sensitive bu
 
 ## [Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation](https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it "a space for dialogue between the past and the present"
 
@@ -1704,7 +1998,7 @@ What 2024 AI headline summary disaster?
 
 ## [An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers](https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients
 
@@ -1730,7 +2024,7 @@ UK-headquartered firm must end covered services by January 1 over undisclosed se
 
 ## [Divers Discover the Wreck of the 'Spitfire,' the First Australian-Built Warship, Exactly 128 Years After It Sank](https://www.smithsonianmag.com/smart-news/divers-discover-the-wreck-of-the-spitfire-the-first-australian-built-warship-exactly-128-years-after-it-sank-180989950/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 The schooner served the colonial government of New South Wales during the Crimean War. After it foundered in an 1898 cyclone, archival sources reported conflicting information about its final location
 
@@ -1762,7 +2056,7 @@ The post [Does Behavior Emerge From Beyond the Physical World?](https://www.quan
 
 ## [A Mysterious Extra Planet Orbiting Beyond Neptune Might Be Shaping the Outer Solar System, Computer Models Suggest](https://www.smithsonianmag.com/smart-news/a-mysterious-extra-planet-orbiting-beyond-neptune-might-be-shaping-the-outer-solar-system-computer-models-suggest-180989945/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 Scientists don’t know why some distant icy objects have unexpectedly tilted orbits, and it could be because of a previously unknown planet with a greater mass than Earth. But astronomers will need to gather more data to get a clearer idea of this region
 
@@ -1786,7 +2080,7 @@ Former LEO programmers recall flowcharts, punched tape, and waiting overnight to
 
 ## [The U.S. Forest Service Just Published Three Documents Detailing Supposed Sightings of Bigfoot Over 62 Years. What's Behind the Release?](https://www.smithsonianmag.com/smart-news/the-us-forest-service-just-published-three-bigfoot-documents-detailing-supposed-sightings-over-62-years-whats-behind-the-release-180989949/)
 
-via Smithsonian Magazine · 2026-11-30, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-30, updated 2026-12-09
 
 The agency uploaded the "Bigfoot/Sasquatch Records" without fanfare to its Freedom of Information Act Reading Room site, under a subheading that reads "Frequently requested records"
 
@@ -1822,7 +2116,7 @@ Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some u
 
 ## [Use your dreams to get unstuck \| Your Turn](https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious)
 
-via NPR Short Wave · 2026-11-30, updated 2026-12-08
+via NPR Short Wave · 2026-11-30, updated 2026-12-09
 
 Recently, we’ve been listening to NPR’s newest podcast, [Your Turn](https://www.npr.org/podcasts/g-s1-143389/your-turn-with-allison-aubrey). Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.
 
@@ -1994,7 +2288,7 @@ Huntington Ingalls Industries lands deal despite MoD pledge to buy British where
 
 ## [Feeling more anxious? Researchers may know what’s driving it](https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz)
 
-via NPR Short Wave · 2026-11-27, updated 2026-12-08
+via NPR Short Wave · 2026-11-27, updated 2026-12-09
 
 Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
 
@@ -2160,7 +2454,7 @@ Approval for ‘Starmind’ granted but it’s a long way from the launchpad, or
 
 ## [While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries](https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 "Gribshunden" was the "floating castle" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved
 
@@ -2178,7 +2472,7 @@ How NASA works with small businesses is evolving, and as a result, the agency is
 
 ## [America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps](https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest
 
@@ -2234,7 +2528,7 @@ FinCEN takes systems offline and extends filing deadlines while investigating 'u
 
 ## [Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth](https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 The system, called Welopō'ai, includes a red dwarf and two white dwarfs. One of the white dwarfs—a dense stellar leftover—is extremely close to the reddish-orange star, and scientists say the progenitor star that died should have engulfed the red dwarf
 
@@ -2246,7 +2540,7 @@ The Richat Structure, also known as the “Eye of the Sahara,” is seen from th
 
 ## [Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench](https://www.smithsonianmag.com/smart-news/scientists-discover-signs-of-explosive-volcanic-eruptions-20000-feet-underwater-the-deepest-ever-found-in-the-mariana-trench-180989937/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 The discovery puzzles researchers because volcanic activity at that depth should produce a goopy, seeping flow due to the immense pressure. Nevertheless, they say they've found evidence of explosive volcanism, thanks to a remotely operated submersible
 
@@ -2284,7 +2578,7 @@ The post [Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter](ht
 
 ## [Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet](https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in December or January
 
@@ -2296,7 +2590,7 @@ Win4Wine runs the genuine Explorer shell atop Linux
 
 ## [Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas](https://www.smithsonianmag.com/smart-news/indigenous-hunters-drove-bison-off-a-cliff-for-3000-years-its-only-the-second-buffalo-jump-ever-discovered-in-texas-180989941/)
 
-via Smithsonian Magazine · 2026-11-25, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-25, updated 2026-12-09
 
 Two science teachers were hiking when they stumbled on hundreds of ancient buffalo bones in Caprock Canyons State Park, which is today home to the Texas State Bison Herd
 
@@ -2338,7 +2632,7 @@ Controversial move could save the BBC by bringing in more than a billion in extr
 
 ## [Want a better winter workout? Train your muscle clocks](https://www.npr.org/2026/11/25/nx-s1-6034942/winter-exercise-circadian-rhythm-arc)
 
-via NPR Short Wave · 2026-11-25, updated 2026-12-08
+via NPR Short Wave · 2026-11-25, updated 2026-12-09
 
 TikTok has another trend: the winter arc. It’s a self-improvement challenge where people try to be their best self in the 3 months leading up to New Year – often, through exercise. We at _Short Wave_ wanted to know if the science really holds up: Is ramping up your exercise routine when your circadian rhythm may be struggling with less light really a good idea? So we called up NPR health correspondent, [Will Stone](https://www.npr.org/people/919093243/will-stone). He’s done a deep dive on what scientists do and don’t know about exercise and our circadian rhythms.
 
@@ -2416,7 +2710,7 @@ via The Register (UK I.T. News) · 2026-11-24
 
 ## [The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner](https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 applicants
 
@@ -2428,7 +2722,7 @@ Nothing to see here…
 
 ## [Desktop Add-ons Spotlight: Identity Chooser Helps You Send From the Right Address](https://blog.thunderbird.net/2026/11/desktop-add-ons-spotlight-identity-chooser-helps-you-send-from-the-right-address/)
 
-via Thunderbird Pro · 2026-11-24, updated 2026-12-07
+via Thunderbird Pro · 2026-11-24, updated 2026-12-09
 
 This spotlight was created as a collaboration between the Thunderbird Team and the Thunderbird Council. Our new series is focused on something many Thunderbird users can’t do without: add-ons. Customizing your set up is a great way to boost your productivity and make managing your inboxes more manageable. So starting with this article, we’re going \[…\]
 
@@ -2454,7 +2748,7 @@ American Geophysical Union (AGU) 2026 Join NASA in the Exhibit Hall (Booth #525)
 
 ## [In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North](https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 The Urban Civil Rights Museum bills itself as the first museum to focus on the struggle for racial equality in the cities of the northern United States. It is also the first civil rights museum in New York City
 
@@ -2478,7 +2772,7 @@ Meanwhile, Google's homepage demo leaves a familiar button out of the picture
 
 ## [Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding](https://www.smithsonianmag.com/smart-news/where-does-language-originate-in-the-brain-new-research-challenges-our-150-year-old-understanding-180989929/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 Researchers long thought that a region called Wernicke's area, located just above the left ear, solely played a role in comprehending language. Now, a study suggests that it's also important for producing speech—a finding that will change diagrams in biology textbooks
 
@@ -2498,7 +2792,7 @@ The post [All the Unsung Awesomeness Purism Has Brought to Market](https://puri.
 
 ## [Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor](https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 The species normally has a mottled palette of olive green, earthy brown and golden yellow, but this one had a rare biological condition called xanthochromism, which allows yellow-orange pigment to dominate
 
@@ -2522,7 +2816,7 @@ Chip boss gets his old job back, but Washington isn't done investigating one of 
 
 ## [Astronauts Living at NASA's Planned Future Lunar Base Might One Day Snack on Moon-Grown Potatoes](https://www.smithsonianmag.com/smart-news/astronauts-living-at-nasas-planned-future-lunar-base-might-one-day-snack-on-moon-grown-potatoes-180989918/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 Researchers successfully grew spuds in simulated moon dirt supplemented with vermicompost, a nutrient-rich organic additive with worm poop. The taters are safe and nutritious—but we don't know what they taste like yet
 
@@ -2558,7 +2852,7 @@ Record-breaking cybersecurity deal promises tighter integration, but sysadmins f
 
 ## [Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'](https://www.smithsonianmag.com/smart-news/almost-90-years-after-discovering-a-ship-burial-that-rewrote-british-history-archaeologists-returned-to-sutton-hoo-this-time-they-uncovered-a-ghostly-sand-body-180989932/)
 
-via Smithsonian Magazine · 2026-11-24, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-24, updated 2026-12-09
 
 Researchers with the "Time Team" series also found grave goods, including beads, tweezers, a knife and a brooch as well as evidence that a second person might have been buried in the same grave
 
@@ -2594,7 +2888,7 @@ Have I Been Pwned puts a number on September's attack on Bromcom
 
 ## [Wild turkeys are in peril again — can researchers save them?](https://www.npr.org/2026/11/24/nx-s1-6042518/thanksgiving-american-wild-turkey-science)
 
-via NPR Short Wave · 2026-11-24, updated 2026-12-08
+via NPR Short Wave · 2026-11-24, updated 2026-12-09
 
 As a teen, [Mike Chamberlain](https://wildturkeylab.com/about/) spent all his free time hunting turkeys. Now, his job is researching everything about them – the birds’ behavior, their genetics and more. And for the past decade, he’s focused on their concerning decline in the American southeast. Today on the show, Emily chats with Mike about what could be driving the loss of turkey territory – and what conservationists – including hunters – are doing about it.
 
@@ -2644,7 +2938,7 @@ Whatever they call themselves these days: be on the lookout for voice phishing a
 
 ## [Peggy Guggenheim's First Art Gallery Lasted Just 18 Months. But Its 21 Exhibitions Showed a Multitude of Modern Art Masterpieces](https://www.smithsonianmag.com/smart-news/peggy-guggenheims-first-art-gallery-lasted-just-18-months-but-its-21-exhibitions-showed-a-multitude-of-modern-art-masterpieces-180989930/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 A new exhibition at the Royal Academy of the Arts in London revisits Guggenheim Jeune, the short-lived art gallery where the American socialite introduced a skeptical British public to surrealism and abstraction
 
@@ -2662,13 +2956,13 @@ NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), h
 
 ## [Look Up This Week to See November's Full Beaver Moon—the First of Four Back-to-Back Supermoons Over the Coming Months](https://www.smithsonianmag.com/smart-news/look-up-this-week-to-see-novembers-full-beaver-moon-the-first-of-four-back-to-back-supermoons-over-the-coming-months-180989927/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 The next one will occur on Christmas Eve, which, according to a stricter supermoon definition, is a rare coincidence that hasn't happened since 1787
 
 ## [What Can 300 Years of European Portraits Reveal About Evolving Beauty Standards?](https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 A new analysis of 486 portraits suggests that the ideal waist-to-hip ratio increased between 1650 and 1950
 
@@ -2680,7 +2974,7 @@ Security fixes are available for two Elecbrakes models, but an older controller 
 
 ## [Inside Bolivia's Newly Restored 'Sistine Chapel of the Andes,' Centuries-Old Murals Tell Biblical Stories With Andean Imagery](https://www.smithsonianmag.com/smart-news/inside-bolivia-newly-restored-sistine-chapel-of-the-andes-centuries-old-murals-tell-biblical-stories-with-andean-imagery-180989925/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 Located nearly 13,000 feet above sea level on Bolivia’s high plateau, the Santiago de Curahuara de Carangas church depicts guinea pigs at the Last Supper and magi riding llamas
 
@@ -2724,7 +3018,7 @@ The elves don’t have to be the only ones busy in the workshop this holiday sea
 
 ## [Could an Erectile Dysfunction Pill Slow Alzheimer's Disease? Clinical Trial Results Show Promise for Certain Patients](https://www.smithsonianmag.com/smart-news/could-an-erectile-dysfunction-pill-slow-alzheimers-disease-clinical-trial-results-show-promise-for-certain-patients-180989919/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 After a year on the Viagra-like drug, participants who weren't taking other dementia medications displayed less cognitive decline than those taking a placebo. But the effect disappeared when examining all individuals who took the experimental pill
 
@@ -2762,7 +3056,7 @@ Retailer insists customer details are safe and the data accessed is 'benign,' bu
 
 ## [These Endangered Snakes Are Some of the Most Beautiful in North America. Here's How Conservationists Are Trying to Save Them](https://www.smithsonianmag.com/smart-news/these-endangered-snakes-are-some-of-the-most-beautiful-in-north-america-heres-how-conservationists-are-trying-to-save-them-180989916/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 Fewer than 2,000 San Francisco garter snakes are estimated to live in their native home of two California counties. So, experts are raising some babies at the San Francisco Zoo to give them a head start before releasing the creatures into the wild
 
@@ -2798,7 +3092,7 @@ President threatens 'tremendous tax' on overseas builds, but analysts question h
 
 ## [Once Called Home by Lockkeepers and Park Rangers, This 200-Year-Old House Along the Historic Chesapeake and Ohio Canal Is Now Opening Its Doors to Overnight Guests](https://www.smithsonianmag.com/smart-news/once-called-home-by-lockkeepers-and-park-rangers-this-200-year-old-house-along-the-historic-chesapeake-and-ohio-canal-is-now-opening-its-doors-to-overnight-guests-180989924/)
 
-via Smithsonian Magazine · 2026-11-23, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-23, updated 2026-12-09
 
 From the 1830s to the 1920s, Lockhouse 8 provided living quarters for the generations of lockkeepers who helped keep boats moving along canal, a critical route from the Atlantic Ocean to the American interior
 
@@ -2846,7 +3140,7 @@ Outage after outage after outage is a syndrome that needs radical treatment
 
 ## [Your favorite apple is a cloned ovary – and other apple facts](https://www.npr.org/2026/11/23/nx-s1-6050315/apple-orchard-harvest-ovary-clone)
 
-via NPR Short Wave · 2026-11-23, updated 2026-12-08
+via NPR Short Wave · 2026-11-23, updated 2026-12-09
 
 What’s your favorite apple? Whether it’s classic Gala, tart Granny Smith, the crowd-pleasing Honeycrisp or the infamous Red Delicious – before your favorite apple made it to your local orchard or your neighborhood grocery store, it had to be invented – by a _scientist_. So in this _Short Wave_ episode, we’re going straight to the source. Host Emily Kwong and producer Hannah Chinn dive into how apples are selected, bred and grown, and discuss the discoveries that could change that process. Plus: What’s a spitter?
 
@@ -2894,7 +3188,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-08
+via Public AI blog · 2026-11-22, updated 2026-12-09
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -2992,7 +3286,7 @@ No financial details, but plenty of other clues
 
 ## [One of Hilma af Klint's Amazingly Rare Abstract Paintings Sold for a Record $12.7 Million at Auction. But Should It Have Been on Sale at All?](https://www.smithsonianmag.com/smart-news/one-of-hilma-al-klint-amazingly-rare-abstract-painting-sold-for-a-record-12-million-at-auctionbut-should-it-have-been-on-sale-at-all-180989922/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 After "Ser III No. 5," painted in 1920, sold for nearly 16 times its pre-sale estimate, critics charged that af Klint wanted to keep her "holy body of work" together in a temple, not spread across private collections
 
@@ -3010,19 +3304,19 @@ Apple, Google, and Microsoft called out for failing to provide developers with a
 
 ## [A Roman Cup and Hundreds of Other Treasures Unearthed in This 2,000-Year-Old Tomb Reveal the Rich Exchange Network of an Ancient Asian Empire](https://www.smithsonianmag.com/smart-news/a-roman-cup-and-hundreds-other-treasures-unearthed-in-this-2000-year-old-tomb-reveal-the-rich-exchange-network-of-an-ancient-asian-empire-180989920/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 The Xiongnu people dominated Central Asia for some 300 years. Now, a grave discovered in Mongolia has revealed the pastoral culture’s links to the Roman Empire, Han China and the Lelang Commandery
 
 ## [Rembrandt's 'Night Watch' Is Teeming With Life. Researchers Reveal a Hidden World of Microbes All Over the Masterpiece](https://www.smithsonianmag.com/smart-news/rembrandt-night-watch-is-teeming-with-life-researchers-reveal-a-hidden-world-of-microbes-all-over-the-masterpiece-180989917/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 Samples swabbed from the 17th-century painting reveal myriad microorganisms, including one perplexing bacterium that was first discovered at a Japanese sugar refinery in 2013
 
 ## [For the First Time, Astronomers Witnessed a Giant Star Gobble Up Its Smaller Stellar Companion](https://www.smithsonianmag.com/smart-news/for-the-first-time-astronomers-witnessed-a-giant-star-gobble-up-its-smaller-stellar-companion-180989905/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 The merger caused an eruption in late 2025, which researchers rushed to document using several ground- and space-based telescopes. With older data and the help of computer simulations, the team reconstructed the entire astrophysical process
 
@@ -3040,7 +3334,7 @@ via The Register (UK I.T. News) · 2026-11-20
 
 ## [An Isolated Group of Amazonian Hunter-Gatherers Made a Rare Request for Help From Outsiders, Raising Concerns About Forest Degradation](https://www.smithsonianmag.com/smart-news/an-isolated-group-of-amazonian-hunter-gatherers-made-a-rare-request-for-help-from-outsiders-raising-concerns-about-forest-degradation-180989909/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 Around 20 members of the Indigenous Awá tribe emerged from the rainforest and received food from neighboring villagers. The group has not made contact with the outside world in decades, so experts say deforestation may have left these individuals with no other option
 
@@ -3084,7 +3378,7 @@ Home Office needs more time with the PNC, which began life more than 50 years ag
 
 ## [Nine-Pound Eagles Seem to Be Hunting 60-Pound Baboons in Africa—Hinting the Predators May Have Gone After Our Ancestors, Too](https://www.smithsonianmag.com/smart-news/nine-pound-eagles-seem-to-be-hunting-60-pound-baboons-in-africa-hinting-the-predators-may-have-gone-after-our-ancestors-too-180989906/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 In northeastern Chad, researchers found evidence of Verreaux's eagles attacking full-grown olive baboons weighing as much as a small human. The findings suggest early hominins had to watch out for ambushes from the sky, which may have shaped their evolution
 
@@ -3110,7 +3404,7 @@ App problems in Windows after default hotpatching? Who could have foreseen that?
 
 ## [Teeth Discovered in Two Chinese Caves Are Rewriting the Story of Homo Erectus, an Ancient Human Ancestor That May Have Been More Capable Than We Thought](https://www.smithsonianmag.com/smart-news/teeth-discovered-in-two-chinese-caves-are-rewriting-the-story-of-homo-erectus-an-ancient-human-ancestor-that-may-have-been-more-capable-than-we-thought-180989913/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 One new study suggests that the species persisted in mainland Asia for 216,000 years longer than previously thought. Another says Homo erectus was capable of living in a tropical rainforest, a discovery that turns a common extinction theory "on its head," according to one researcher
 
@@ -3128,7 +3422,7 @@ Notice's existence can be acknowledged without harming national security, but it
 
 ## [Georgia O'Keeffe Is Famous for Painting Flowers and Deserts. Why Have We Forgotten Her Obsession With American Architecture?](https://www.smithsonianmag.com/smart-news/georgia-okeeffe-is-famous-for-painting-flowers-and-deserts-why-have-we-forgotten-her-obsession-with-american-architecture-180989911/)
 
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-20, updated 2026-12-09
 
 Featuring nearly 40 artworks, a new exhibition at the Detroit Institute of Arts spotlights the artist's mesmerizing portrayals of the built environment, from rural farmhouses to city skyscrapers
 
@@ -3158,7 +3452,7 @@ Canonical's stretch goal is to make the immutable OS standard in 30.04 – witho
 
 ## [This gas station drug acts like opioids. It’s getting harder to buy](https://www.npr.org/2026/11/20/nx-s1-6045648/kratom-opioid-addiction-7-oh)
 
-via NPR Short Wave · 2026-11-20, updated 2026-12-08
+via NPR Short Wave · 2026-11-20, updated 2026-12-09
 
 Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
 
@@ -3218,19 +3512,19 @@ The post [Purism Differentiator Series, Part 19: PureOS Store](https://puri.sm/p
 
 ## [Harvard Returns Two Skulls Likely Belonging to Enslaved Individuals, More Than 150 Years After They Were Taken From Brazil for Eugenics Studies](https://www.smithsonianmag.com/smart-news/harvard-returns-two-skulls-likely-belonging-to-enslaved-individuals-more-than-150-years-after-they-were-taken-from-brazil-for-eugenics-studies-180989910/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 The remains were welcomed back in solemn ceremonies in Rio de Janeiro and Salvador after years of pressure from researchers, community groups and the Brazilian government. One skull likely belonged to an individual who fought and died in an 1835 slave revolt
 
 ## [See the Rare Baby Rhinoceros Born at England's Chester Zoo, an Adorable Boost for Its Vulnerable Species](https://www.smithsonianmag.com/smart-news/see-the-rare-baby-rhinoceros-born-in-englands-chester-zoo-an-adorable-addition-to-its-species-numbers-180989902/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 The calf, born October 11, is in good health and exploring a secluded paddock with its mother, out of view of the public
 
 ## [The NIH Has Decided to Move Its Last Group of Retired Research Chimpanzees to an Animal Sanctuary Next Year](https://www.smithsonianmag.com/smart-news/the-nih-has-decided-to-move-its-last-group-of-retired-research-chimpanzees-to-an-animal-sanctuary-next-year-180989907/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 The agency had previously determined that the animals were too old or ill for the journey. But a recent transfer involving another federally supported research facility pushed the National Institutes of Health to revisit the issue
 
@@ -3248,7 +3542,7 @@ NASA’s Transformational Tools and Technologies (TTT) is gathering public persp
 
 ## [Have Archaeologists Finally Pieced Together the 'Parthenon Puzzle,' One of Ancient Greece's Greatest Mysteries?](https://www.smithsonianmag.com/smart-news/have-archaeologists-finally-pieced-together-the-parthenon-puzzle-one-of-ancient-greece-greatest-mysteries-180989903/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 Centuries ago, the Parthenon's east pediment was reduced to rubble. With the help of Roman sarcophagi and 3D printers, German researchers now believe they have recreated the 39-figure scene depicting the birth of Athena
 
@@ -3268,7 +3562,7 @@ The post [Price Is Not the Entire Point: How Purism is Building a Different Digi
 
 ## [This Self-Charging Toothbrush Has Bristles That Generate Electricity to Help Kill Bacteria That Cause Cavities and Gum Disease](https://www.smithsonianmag.com/smart-news/this-self-charging-toothbrush-has-bristles-that-generate-electricity-to-help-kill-bacteria-that-cause-cavities-and-gum-disease-180989895/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 In a short clinical trial, participants who used the experimental toothbrush reported less plaque, gum inflammation and bleeding than those who used traditional nylon-bristled brushes. However, more research is required to assess the tool's safety and efficacy
 
@@ -3286,13 +3580,13 @@ An astronaut on the International Space Station captured this photograph of Lake
 
 ## [This Philosopher Was One of the First People to Donate His Body to Science. Nearly 200 Years Later, Researchers Are Still Learning From It](https://www.smithsonianmag.com/smart-news/he-was-one-of-the-first-people-to-donate-his-body-to-science-nearly-200-years-later-researchers-are-still-learning-from-it-180989901/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 Jeremy Bentham, the founder of utilitarianism, had his corpse publicly dissected and turned into an "auto-icon," a lifelike display featuring his skeleton dressed in one of his suits
 
 ## [The North Atlantic Right Whale Population Has Shrunk, Raising Concerns About the Future of the Critically Endangered Species](https://www.smithsonianmag.com/smart-news/the-north-atlantic-right-whale-population-has-shrunk-raising-concerns-about-the-future-of-the-critically-endangered-species-180989896/)
 
-via Smithsonian Magazine · 2026-11-19, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-19, updated 2026-12-09
 
 The massive marine mammals are dying from ship strikes, fishing gear entanglements and other causes, which is affecting the species' ability to grow its numbers. The animals were hunted to the brink of extinction around 100 years ago
 
@@ -3348,13 +3642,13 @@ Microsoft has announced the public preview of Window Server 2028, and of course,
 
 ## [A Modern Forensic Investigation Reveals the Cause of Death of a 2,000-Year-Old Body Found in a Bog in Northern Ireland](https://www.smithsonianmag.com/smart-news/a-modern-forensic-investigation-reveals-the-cause-of-death-of-a-2000-year-old-body-found-in-an-bog-in-northern-ireland-180989898/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 Archaeologists teamed up with a coroner to determine that the "Ballymacombs More Woman" was just 15 to 22 years old when she was beheaded in what seems to be an Iron Age ritual sacrifice
 
 ## [A Gene Variant Inherited From Neanderthals Might Affect Modern Humans' Brain Size and Provide Protection Against Schizophrenia](https://www.smithsonianmag.com/smart-news/a-gene-variant-inherited-from-neanderthals-might-affect-modern-humans-brain-size-and-provide-protection-against-schizophrenia-180989893/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 About 20 percent of people alive today with European ancestry carry at least one copy of the variant, according to a new study. It's associated with a smaller occipital lobe, a region that processes visual information, and up to a nearly 10 percent lower risk of schizophrenia
 
@@ -3372,19 +3666,19 @@ Holidays are often a fun break during a busy year – a long weekend here and th
 
 ## [Medieval Readers Saw Floods, Plagues and Comets as Omens of Doom—So They Created a Mysterious Manuscript of Apocalyptic Artworks to Peruse at Will](https://www.smithsonianmag.com/smart-news/medieval-readers-saw-floods-plagues-and-comets-as-omens-of-doom-so-they-created-a-mysterious-manuscript-of-apocalyptic-artworks-to-peruse-at-will-180989891/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 "The Book of Miracles," a 16th-century manuscript likely created in Augsburg, is heading to auction. It features 167 paintings of extreme weather events and strange celestial phenomena
 
 ## [Hours Before It Was Expected to Sell for Up to $3.5 Million, This Frida Kahlo Painting Was Whisked From the Auction Block](https://www.smithsonianmag.com/smart-news/hours-before-it-was-expected-to-sell-for-up-to-3-million-this-frida-kahlo-painting-was-whisked-from-the-auction-block-180989890/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 The 1952 painting, "Congreso de los pueblos por la paz," allegedly disappeared from Kahlo's house-museum in Mexico City under suspicious circumstances. Heritage groups argue that it rightfully belongs to the Mexican public
 
 ## [Beloved Hippo Fiona Dies After Swallowing a Child's Hat Accidentally Tossed Into Her Zoo Enclosure](https://www.smithsonianmag.com/smart-news/a-child-tossed-a-hat-and-a-ceiling-fan-sent-it-flying-into-a-hippos-zoo-enclosure-where-the-animal-ate-it-heres-how-the-care-team-is-responding-180989894/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 Animal care teams were initially optimistic that the Cincinnati Zoo’s Internet-famous hippo could pass the object naturally and recover, but the situation ultimately turned into a “medical emergency”
 
@@ -3422,7 +3716,7 @@ The post [A RISC-V Phone: The Librem 5 v2 For the Win](https://puri.sm/posts/a-r
 
 ## [See Stunning Images of the Universe Captured by Europe's Euclid Space Telescope, Which Is Building the Biggest 3D Map of the Cosmos](https://www.smithsonianmag.com/smart-news/see-stunning-images-of-the-universe-captured-by-europes-euclid-space-telescope-which-is-buildling-the-biggest-3d-map-of-the-cosmos-180989884/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 The 1.7 million gigabytes of data include more than 900 million galaxies, more than 60 million potential quasars and about 15,000 candidates of an elusive cosmic phenomenon that can help scientists understand dark matter and dark energy
 
@@ -3442,7 +3736,7 @@ The post [How M.C. Escher’s Art Creates Bizarre Mathematical Worlds](https://w
 
 ## [Chihuahuas Seem to Carry a Tiny Bit of Coyote DNA—but That's Probably Not Why They Have Fearless Personalities](https://www.smithsonianmag.com/smart-news/chihuahuas-seem-to-carry-a-tiny-bit-of-coyote-dna-but-thats-probably-not-why-they-have-fearless-personalities-180989886/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 New research suggests that coyote DNA makes up about 0.1 percent of the Chihuahua genome, likely the result of interbreeding between coyotes and the domesticated dog's ancestors long ago
 
@@ -3454,13 +3748,13 @@ New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available toda
 
 ## [From a Small Island in Denmark, This Man Lived Through the Transition From Hunter-Gathering to Farming 6,000 Years Ago](https://www.smithsonianmag.com/smart-news/from-a-small-island-in-denmark-this-man-lived-through-the-transition-from-hunter-gathering-to-farming-6000-years-ago-180989889/)
 
-via Smithsonian Magazine · 2026-11-18, updated 2026-12-07
+via Smithsonian Magazine · 2026-11-18, updated 2026-12-09
 
 A new analysis of the Rødhals Man suggests he witnessed the Neolithic Revolution in his lifetime, growing up eating mostly foraged seafood before shifting to more land-based, likely farmed, foods as an adult
 
 ## [How a viral video gave a huge boost to new gene therapy](https://www.npr.org/2026/11/18/nx-s1-6034426/sanfilippo-syndrome-gene-therapy)
 
-via NPR Short Wave · 2026-11-18, updated 2026-12-08
+via NPR Short Wave · 2026-11-18, updated 2026-12-09
 
 Sanfilippo syndrome is a rare and degenerative disease that can be fatal by the time someone reaches their teens. So the O’Neill family knew they didn’t have much time after learning their 4-year old daughter, Eliza, had it. At the time no treatment existed, and the world of drug development had its eyes on more common illnesses. So the family took an all hands on deck, unusual approach to directly raise money and boost medical research. NPR pharmaceutical correspondent Sydney Lupkin shares what happened next, and what she learned from the O’Neills story about the [promises](https://www.npr.org/2026/11/01/nx-s1-6014739/sanfilippo-gene-therapy-fayuvi) and [challenges](https://www.npr.org/2026/02/24/nx-s1-5723768/gene-therapy-access) of drug development.
 
@@ -3483,150 +3777,4 @@ APOD Science APOD APOD: 2026 November 18 – A… Today’s APOD Archive Submiss
 via NASA breaking news · 2026-11-18
 
 A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.
-
-## [Purism Differentiator Series, Part 17: Ecosystem](https://puri.sm/posts/purism-differentiator-series-part-17-ecosystem/)
-
-via Purism News · 2026-11-17, updated 2026-12-07
-
-When people hear the word “ecosystem,” they often think of convenience. A phone, a computer, an app store, and a cloud account can work together...
-
-The post [Purism Differentiator Series, Part 17: Ecosystem](https://puri.sm/posts/purism-differentiator-series-part-17-ecosystem/) appeared first on [Purism](https://puri.sm/).
-
-## [NASA Launches Nuclear Power Systems Student Contest](https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about space nuclear power systems and illustrate how these nuclear “batteries” could help power their lunar exploration vision. Students are also invited to write \[…\]
-
-## [NASA Space Apps Challenge Breaks Global Hackathon Records](https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-On Nov. 14 and 15, NASA held the annual Space Apps Challenge with a record-breaking 181,835 registered participants taking part in 593 events around the world. The annual hackathon invites participants to use NASA’s open data to address one of 14 challenges focused on space exploration or Earth science. This year, the hackathon drew 59% \[…\]
-
-## [Thelio Prime - A New Chapter](https://system76.com/blog/post/thelio-prime-a-new-chapter)
-
-via System 76 Blog · 2026-11-17, updated 2026-11-24
-
-System76, the leading Linux-first computing platform, introduces the new Thelio Prime Desktop.
-
-## [This Tiny, Unassuming Fungus Is a 'Dark Magic Mushroom'—the First Found to Contain Both Psychedelic Compounds and Deadly Toxins](https://www.smithsonianmag.com/smart-news/this-tiny-unassuming-fungus-is-a-dark-magic-mushroom-the-first-found-to-contain-both-psychedelic-compounds-and-deadly-toxins-180989885/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-Researchers collected the mushroom from a moss-covered palm trunk in the central Florida wetland. Its relatives are known to produce amatoxins, but the fungus surprisingly turned blue when handled, a telltale sign that the organism makes psilocybin
-
-## [How Did Ancient Egypt's Sacred Cats Live? More Than 100 Unwrapped Mummies Reveal Poor Living Conditions, Infections and Violence Before Death](https://www.smithsonianmag.com/smart-news/how-did-ancient-egypts-sacred-cats-live-more-than-100-unwrapped-mummies-reveal-poor-living-conditions-infections-and-violence-before-death-180989888/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-Osteological and chemical tests on 131 museum specimens reveal that domestic cats and wild-caught jungle cats later destined for mummification suffered high rates of disease and physical trauma
-
-## [BPS Digital AVATAR Challenge](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/bps-digital-avatar-challenge/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-The NASA Space Biology Program within the Biological and Physical Sciences (BPS) Division investigates how living systems respond across the full spectrum of biological organization to advance understanding of how living systems respond to the unique stressors of space exploration—including microgravity, ionizing radiation, low magnetic fields, and elevated CO₂. As NASA prepares for long-duration deep \[…\]
-
-## [New Album of Baby Star Sounds Shared by NASA’s Chandra](https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-A new album from NASA’s Chandra X-ray Observatory collects snapshots of baby stars across the galaxy and beyond and transforms that data into sound. Four new sonifications use data of stars that are actively forming, captured by Chandra and other NASA telescopes By studying places in the universe where stars are currently being born and \[…\]
-
-## [Thundermail Q4 2026 recap: new features, your feedback, and what’s next](https://blog.thunderbird.net/2026/11/thundermail-q4-2026-recap-new-features-your-feedback-and-whats-next/)
-
-via Thunderbird Pro · 2026-11-17, updated 2026-12-07
-
-It has been quite a year. When we started welcoming our first Early Birds into Thundermail, we had a waitlist, a vision, and a lot of work ahead of us. Since then, thousands of you have joined, tested, filed ideas, and helped us shape what this service is becoming. The upcoming new year is a \[…\]
-
-The post [Thundermail Q4 2026 recap: new features, your feedback, and what’s next](https://blog.thunderbird.net/2026/11/thundermail-q4-2026-recap-new-features-your-feedback-and-whats-next/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
-
-## [NASA to Cover 35th SpaceX Resupply Mission Space Station Departure](https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-Editor’s note: NASA and SpaceX are standing down from the Nov. 18 Dragon undocking opportunity from the International Space Station due to unfavorable weather conditions at the splashdown sites off the coast of California. NASA will provide additional information as it becomes available. NASA and its international partners are set to receive scientific research samples \[…\]
-
-## [For Almost 600 Years, This Enigmatic Jan van Eyck Painting Has Entranced Viewers. Could It Actually Be a Self-Portrait in Disguise?](https://www.smithsonianmag.com/smart-news/for-almost-600-years-this-enigmatic-jan-van-eyck-painting-has-entraced-viewers-could-it-actually-be-a-self-portrait-in-disguise-180989883/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-The new theory about the "Arnolfini Portrait" comes as London's National Gallery brings together all 10 of the artist's known portraits for the first time ever
-
-## [NICER Status Updates](https://www.nasa.gov/missions/station/nicer-status-updates/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-November 17, 2026 NASA’s NICER Telescope Ends Science Operations After studying the universe for six and a half years beyond its initial mission, NASA’s NICER (Neutron star Interior Composition Explorer) telescope on the International Space Station has ended science operations.  The mission and space station teams are now focused on plans to finalize NICER’s 8-year \[…\]
-
-## [NASA to Conduct Low-Altitude Flights Over Texas Farmland](https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-Editor’s Note: This article was originally published on Oct. 15, 2026, and has been updated to correct the location and update the duration of the flight deployment. A NASA Dynamic Aviation A200 aircraft will conduct low-flying research flights over farmland near Amarillo, Texas, from Thursday, Oct. 22, through Monday, Nov. 2. These flights will measure \[…\]
-
-## [Curiosity Blog, Sols 5072-5076: The Return of the Polygons](https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/)
-
-via NASA breaking news · 2026-11-17, updated 2026-11-18
-
-Written by Abigail Fraeman, Deputy Project Scientist, Jet Propulsion Laboratory, California Institute of Technology Earth planning date: Friday, Nov. 13, 2026 Curiosity’s past several weeks have been very focused on drilling and analysis of the “Basque Lakes” and “Nazca” samples. We learned a lot from those drilled samples, but it’s time to hit the Martian \[…\]
-
-## [SpaceX Catches the Upper Stage of Its Starship for the First Time, Making the Company One Step Closer to a Reusable Rocket](https://www.smithsonianmag.com/smart-news/spacex-catches-the-upper-stage-of-its-starship-for-the-first-time-making-the-company-one-step-closer-to-a-reusable-rocket-180989877/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-After circling the Earth 14 times, the upper portion of Starship descended to the planet's surface and was caught by a giant pair of robotic, chopstick-like arms. However, the company failed to snatch the lower stage, which it had previously demonstrated
-
-## [The U.S. Has Lost Its Measles Elimination Status, Which It's Held for 26 Years. Cases Have Now Surged to the Highest Levels in Decades](https://www.smithsonianmag.com/smart-news/the-us-has-lost-its-measles-elimination-status-which-its-held-for-26-years-cases-have-now-surged-to-the-highest-levels-in-decades-180989878/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-So far this year, the Centers for Disease Control and Prevention has confirmed more than 5,400 measles cases—the highest annual total since 1991—and 43 outbreaks. Dropping vaccination rates are likely to blame
-
-## [Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents](https://blogs.nvidia.com/blog/ian-buck-sc26/)
-
-via NVidia blog · 2026-11-17, updated 2026-12-01
-
-NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science, the Rubin HPC GPU and an expanded Vera CPU platform for high-performance \[…\]
-
-## [Ancient Humans May Have Hunted Hippos With Poisoned Spear Tips on the Arabian Peninsula 125,000 Years Ago](https://www.smithsonianmag.com/smart-news/ancient-humans-may-have-hunted-hippos-with-poisoned-spear-tips-on-the-arabian-peninsula-125000-years-ago-180989880/)
-
-via Smithsonian Magazine · 2026-11-17, updated 2026-12-07
-
-A new study suggests people hunted and processed game near a large, lush freshwater lake in what is now southern Saudi Arabia, challenging the assumption that humans just passed through the region
-
-## [How bird poop and manta rays sustain a pristine coral reef](https://www.npr.org/2026/11/17/nx-s1-5988269/coral-reefs-pacific-island-conservation)
-
-via NPR Short Wave · 2026-11-17, updated 2026-12-08
-
-Coral reefs [are at risk around the world](https://apps.npr.org/troubled-waters/). So how do they stay so healthy on the remote Pacific islands of Palmyra Atoll? The answer might be in bird poop, manta rays and tree saws. NPR’s Lauren Sommer recently visited the islands and takes Short Wave on a tour of its conservation secrets and lessons for the rest of the world.
-
-_Interested in more science in the news? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [APOD: 2026 November 17 – Milky Way versus Aurora](https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora/)
-
-via NASA breaking news · 2026-11-17
-
-APOD Science APOD APOD: 2026 November 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Milky Way \[…\]
-
-## [Tossing Fireworks from Cloud to Cloud](https://science.nasa.gov/earth/earth-observatory/tossing-fireworks-from-cloud-to-cloud/)
-
-via NASA breaking news · 2026-11-17
-
-For many astronauts, the spectacular sight of lightning stands out when looking back at Earth from the International Space Station.
-
-## [Purism Launches Librem 5 v2 , A RISC-V Phone to Empower People](https://puri.sm/posts/purism-launches-librem-5-v2-a-risc-v-phone-to-empower-people/)
-
-via Purism News · 2026-11-17, updated 2026-12-07
-
-Purism, an independent U.S. technology company dedicated to protecting users’ privacy, security, and online freedom, today announced the launch of its second smartphone crowdfunding campaign, the Librem 5 v2.
-
-The post [Purism Launches Librem 5 v2 , A RISC-V Phone to Empower People](https://puri.sm/posts/purism-launches-librem-5-v2-a-risc-v-phone-to-empower-people/) appeared first on [Purism](https://puri.sm/).
 

@@ -1,18 +1,40 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Mon, 07 Dec 2026 16:35:53 GMT
+pubDate: Wed, 09 Dec 2026 10:14:00 GMT
 aggregateOf: "craft.md"
-dateModified: Tue, 08 Dec 2026 14:50:18 GMT
-itemCount: 34
+dateModified: Wed, 09 Dec 2026 14:51:19 GMT
+itemCount: 35
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
+
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-06
+
+A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
+
+## [Spilling the Tea](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
+
+via Popular Woodworking · 2026-12-08
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/17102949/5e8fa8c9-b597-4fe2-b675-030d2d048cce_2016x1512-768x1024.jpg)Sassafras tea. When I was a child my mother would take us on walks in the woods. These were not ordinary strolls but nature immersion walks. My mother was an...
+
+[Source](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
+
+## [Higonokami Marking Knife Review](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
+
+via Popular Woodworking · 2026-12-08
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/08103753/templetool-copy-1024x768.jpg)Tool: Japanese Marking Knife — Higonokami Shop Now Manufacturer: Temple Tool Co MSRP: $72.50 I love a product with a backstory, and this marking knife from Temple Tool Co. certainly has...
+
+[Source](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
+
 ## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
 
-via Popular Woodworking · 2026-12-07
+via Popular Woodworking · 2026-12-07, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
 
@@ -20,7 +42,7 @@ via Popular Woodworking · 2026-12-07
 
 ## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 
-via Popular Woodworking · 2026-12-07
+via Popular Woodworking · 2026-12-07, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
 
@@ -34,7 +56,7 @@ This might be my favorite of the projects I made for our book “Smalls: 18 Well
 
 ## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 
-via Popular Woodworking · 2026-12-04, updated 2026-12-07
+via Popular Woodworking · 2026-12-04, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
 
@@ -42,7 +64,7 @@ via Popular Woodworking · 2026-12-04, updated 2026-12-07
 
 ## [Rules for Sanding Wood](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-07
+via Popular Woodworking · 2026-12-03, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/0710-ff-3-6_block_sanding-1-1024x768.jpg)Material and finish choice help dictate grit progression. The objective of sanding wood is to remove mill marks, which are caused by woodworking machines, and to remove other flaws such...
 
@@ -50,7 +72,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-07
 
 ## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-07
+via Popular Woodworking · 2026-12-03, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
 
@@ -58,7 +80,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-07
 
 ## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
 
-via Popular Woodworking · 2026-12-02, updated 2026-12-07
+via Popular Woodworking · 2026-12-02, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
 
@@ -66,7 +88,7 @@ via Popular Woodworking · 2026-12-02, updated 2026-12-07
 
 ## [DIY Belt Sander/Grinder Combo](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
 
-via Popular Woodworking · 2026-12-02, updated 2026-12-07
+via Popular Woodworking · 2026-12-02, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02102036/2jun00-belt-sander-grinder-copy-1024x1024.jpg)Getting one tool to do the work of two is a great space saver. I’ve discovered that my belt sander and a 120-grit belt make an excellent substitute for a...
 
@@ -74,7 +96,7 @@ via Popular Woodworking · 2026-12-02, updated 2026-12-07
 
 ## [Judging Gravity](https://www.popularwoodworking.com/editors-blog/judging-gravity/)
 
-via Popular Woodworking · 2026-12-01, updated 2026-12-07
+via Popular Woodworking · 2026-12-01, updated 2026-12-08
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102406/d726b4f1-50cb-4fc0-af40-61e373671ffe_2856x2142-768x1024.jpg)Establishing a baseline for Ailanthus moisture content. Recently I pulled a board sample from the Ailanthus for some testing. Being a disregarded species one issue is it does not appear...
 
@@ -255,20 +277,4 @@ via Popular Woodworking · 2026-11-18, updated 2026-11-23
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/18094725/newtools-2-copy-1024x768.jpg)Tool: In-Dexable Thin Rip Guide Shop Now Manufacturer: Woodpeckers MSRP: $59.99 Sometimes, a simple jig can turn a headache of a task into a straightforward one. Ripping the thin strips for the...
 
 [Source](https://www.popularwoodworking.com/toolreviews/woodpeckers-in-dexable-thin-rip-guide/)
-
-## [Laptop Riser](https://www.popularwoodworking.com/projects/laptop-riser/)
-
-via Popular Woodworking · 2026-11-17, updated 2026-11-23
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/17105359/photo-1_img_9927_main-1024x768.jpg)Build a clean, modern stand that lifts your laptop—and your workflow. If you’re like me, your “laptop” doesn’t spend much time on your lap. Mine lived on my desk, tethered...
-
-[Source](https://www.popularwoodworking.com/projects/laptop-riser/)
-
-## [Double-Duty Edge Guide](https://www.popularwoodworking.com/tricks/double-duty-edge-guide/)
-
-via Popular Woodworking · 2026-11-17, updated 2026-11-23
-
-![](https://media.popularwoodworking.com/app/uploads/2020/10/aw_14512_008-1024x683.jpg)Instead of measuring for my circular saw’s offset each time I need to make a cut, I use a modified edge guide. I screwed two 3/4″ x 3/4″ x 12″...
-
-[Source](https://www.popularwoodworking.com/tricks/double-duty-edge-guide/)
 

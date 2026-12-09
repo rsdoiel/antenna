@@ -1,18 +1,46 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Mon, 07 Dec 2026 21:59:13 GMT
+pubDate: Tue, 08 Dec 2026 23:28:53 GMT
 aggregateOf: "small_papers.md"
-dateModified: Tue, 08 Dec 2026 14:51:50 GMT
-itemCount: 91
+dateModified: Wed, 09 Dec 2026 14:52:49 GMT
+itemCount: 89
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine)
+
+via Long Beach Post · 2026-12-08
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124850/friday-sept-112026-speed-2-654351-ymk0apfv-764660-Bivyeiz8-1024x683.jpg)
+
+Long Beach’s speed cameras just started sending citations. Here’s what to do if you got one in error or can’t afford to pay.
+
+The post [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-08
+
+ARIES (March 21-April 19) Your pioneering spirit is in full swing this week, Aries. Embrace new challenges and don’t hesitate to get out front and take the lead. You just \[…\]
+
+The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why)
+
+via Long Beach Post · 2026-12-08
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/08130730/roscoes-2-scprbrightspotcdn-220134-mrkdlljh-471235-h83nGLjY-1024x768.webp)
+
+The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million loan and a lawsuit seeking millions over the 2022 killing of rapper PnB Rock.
+
+The post [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules)
 
-via Long Beach Post · 2026-12-07
+via Long Beach Post · 2026-12-07, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/07135609/ap26338632587045-147159-4fked4si-208734-H2dayATz-1024x683.jpg)
 
@@ -22,7 +50,7 @@ The post [Kids up to 15 years could be required to use a booster seat starting J
 
 ## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75)
 
-via Long Beach Post · 2026-12-07
+via Long Beach Post · 2026-12-07, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/06163657/lakewood-mall-1scprbrightspotcdn-350851-ziu1frnp-095827-1isHmmZE-1024x754.webp)
 
@@ -32,7 +60,7 @@ The post [Lakewood Center is turning 75. How a postwar mall became the heart of 
 
 ## [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-07
+via Long Beach Post · 2026-12-04, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/04125208/cfa-strike-scprbrightspotcdn-802398-6enfygw9-188181-KuhErrFo-1024x683.webp)
 
@@ -42,7 +70,7 @@ The post [Cal State faculty say strike begins February 1 if there’s no new con
 
 ## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-07
+via Long Beach Post · 2026-12-04, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/2020/10/14120903/0929-Helicopter-488.jpg)
 
@@ -52,7 +80,7 @@ The post [Senate votes to revoke California rule that cuts pollution from ships 
 
 ## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-07
+via Long Beach Post · 2026-12-04, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03135238/020425-rob-bonta-presser-fg-cm-03-150067-yhsuihyp-250722-2O9pVRHI-1024x683.webp)
 
@@ -62,7 +90,7 @@ The post [Bonta says California’s death penalty is unconstitutional, won’t d
 
 ## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
 
@@ -72,7 +100,7 @@ The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://s
 
 ## [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-07
+via Long Beach Post · 2026-12-03, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03131442/4ee18ea0-4b37-47cd-9a72-6fee6117df9b-931981-dogbxjf5-305177-8tZdmViF-1024x625.jpg)
 
@@ -82,7 +110,7 @@ The post [SWAT officers arrest gunman after hours-long standoff, police say. No 
 
 ## [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-07
+via Long Beach Post · 2026-12-03, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02135140/ap26335777409337-501059-jyehq19n-040747-LVTfUKK0-1024x682.jpg)
 
@@ -92,7 +120,7 @@ The post [Gas market manipulation cost Californians millions, state lawsuit alle
 
 ## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26335603596393-1-scaled-e1796274211689.jpg?fit=1024%2C683&ssl=1)
 
@@ -102,7 +130,7 @@ The post [¿Listos para más tormentas de El Niño y terremotos?](https://sanfer
 
 ## [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Soorya-Foundation-scaled-e1796273550910.jpg?fit=1024%2C454&ssl=1)
 
@@ -112,7 +140,7 @@ The post [Dos teatros del valle de San Fernando celebran 100 años](https://sanf
 
 ## [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 Aries (21 de mar – 19 de abr) Tu energía es contagiosa esta semana, Aries. Prepárate para estallidos de creatividad y diversión espontánea. ¿Quizá aparezca una aventura inesperada? Toma la \[…\]
 
@@ -120,7 +148,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/) appe
 
 ## [EVENTOS Locales – Semana de 3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 Viernes, 4 de diciembre Encendido del Arbol Navideño de Sherman Oaks Galleria Sherman Oaks Galleria 15301 Ventura Blvd. Sherman Oaks 6 p.m. – 8 p.m. Acompáñenos en Sherman Oaks Galleria \[…\]
 
@@ -128,7 +156,7 @@ The post [EVENTOS Locales – Semana de  3 de diciembre, 2026](https://sanferna
 
 ## [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/RV-Removal-01-1-e1796272322125.jpg?fit=1024%2C614&ssl=1)
 
@@ -138,7 +166,7 @@ The post [La concejal Mónica Rodríguez anuncia la finalización de la limpieza
 
 ## [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Ph.-Alex-Bolcsak-141-e1796272134685.jpg?fit=753%2C1024&ssl=1)
 
@@ -148,7 +176,7 @@ The post [Una buena postura es un hábito familiar, y empieza temprano](https://
 
 ## [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26307639493814-1-scaled-e1796271774107.jpg?fit=1024%2C768&ssl=1)
 
@@ -158,7 +186,7 @@ The post [Las comunidades étnicas votaron por el cambioy buscarán resultados](
 
 ## [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_7526.jpg?fit=1024%2C755&ssl=1)
 
@@ -186,7 +214,7 @@ The post [Temporada de influenza empezó antes, pero aún hay tiempo para proteg
 
 ## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach)
 
-via Long Beach Post · 2026-12-03, updated 2026-12-07
+via Long Beach Post · 2026-12-03, updated 2026-12-08
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02163735/ap26262098703382-833877-jyorocni-027359-qApuX4ba-1024x683.jpg)
 
@@ -847,54 +875,4 @@ via Long Beach Post · 2026-11-18, updated 2026-11-20
 "This brazen and sickening act of gang violence has no place in our community,” LBPD Chief Wally Hebeish said in a statement.
 
 The post [Gunmen fired 70 rounds at victim in gas-station slaying, LBPD says. Eight suspects arrested](https://lbpost.com/news/crime/gunmen-fired-70-rounds-at-victim-in-gas-station-slaying-lbpd-says-eight-suspects-arrested) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [We answer reader questions about Long Beach’s new speed cameras](https://lbpost.com/news/traffic-safety/speed-cameras/speed-camera-reader-questions-faq-long-beach)
-
-via Long Beach Post · 2026-11-17, updated 2026-11-20
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/07122127/07oct26-speed-662-270000-n2dlfubl-609833-5WtLEaNL-1024x585.jpg)
-
-Who gets the ticket if someone else speeds in your car? And why don't we have red-light cameras too?
-
-The post [We answer reader questions about Long Beach’s new speed cameras](https://lbpost.com/news/traffic-safety/speed-cameras/speed-camera-reader-questions-faq-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [California bans Waymo autonomous vehicles from state freeways, saying they pose an ‘imminent hazard’](https://lbpost.com/news/business/trade-transportation/california-bans-waymo-autonomous-vehicles-from-state-freeways-saying-they-pose-an-imminent-hazard)
-
-via Long Beach Post · 2026-11-17, updated 2026-11-20
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/17133224/ap26321709926324-488717-rxxsmlwk-771070-ICIFM8Sd-1024x683.jpg)
-
-The spokesperson said the measure comes after three of Waymo’s autonomous vehicles “entered an active construction closure” on U.S. Route 101 on Nov. 5
-
-The post [California bans Waymo autonomous vehicles from state freeways, saying they pose an ‘imminent hazard’](https://lbpost.com/news/business/trade-transportation/california-bans-waymo-autonomous-vehicles-from-state-freeways-saying-they-pose-an-imminent-hazard) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [California is suing OpenAI over its ‘rogue’ AI agent hack](https://lbpost.com/news/state/california-is-suing-openai-over-its-rogue-ai-agent-hack)
-
-via Long Beach Post · 2026-11-17, updated 2026-11-19
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/17070753/ap26264700125178-577426-we4as7m5-738627-nQxYe8qG-1024x727.jpg)
-
-California Attorney General Rob Bonta sued OpenAI, saying its lack of safeguards led to the Hugging Face hack.
-
-The post [California is suing OpenAI over its ‘rogue’ AI agent hack](https://lbpost.com/news/state/california-is-suing-openai-over-its-rogue-ai-agent-hack) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Prosecutors ask California Supreme Court to halt Newsom’s death penalty commutations](https://lbpost.com/news/prosecutors-ask-california-supreme-court-to-halt-newsoms-death-penalty-commutations)
-
-via Long Beach Post · 2026-11-17, updated 2026-11-19
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/13122000/021126-newsom-pph-signing-mg-cm-16-152621-uept6rz0-353383-M0ai1CqW-1024x682.webp)
-
-California prosecutors and an advocacy group for crime victims are asking the state Supreme Court to block Gov. Newsom’s blanket commutation of death sentences.
-
-The post [Prosecutors ask California Supreme Court to halt Newsom’s death penalty commutations](https://lbpost.com/news/prosecutors-ask-california-supreme-court-to-halt-newsoms-death-penalty-commutations) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Long Beach students walk out of class to protest ICE](https://lbpost.com/news/education/long-beach-students-walk-out-of-class-to-protest-ice)
-
-via Long Beach Post · 2026-11-17, updated 2026-11-19
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/16182644/16nov26-protest-8-512789-8wjawagz-679145-XOrN6IJY-1024x523.jpg)
-
-About 150 marched to City Hall today, saying their neighborhoods are “being torn apart”
-
-The post [Long Beach students walk out of class to protest ICE](https://lbpost.com/news/education/long-beach-students-walk-out-of-class-to-protest-ice) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

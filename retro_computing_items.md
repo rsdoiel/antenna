@@ -1,14 +1,32 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 07 Dec 2026 21:33:12 GMT
+pubDate: Wed, 09 Dec 2026 07:56:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Tue, 08 Dec 2026 14:51:42 GMT
-itemCount: 51
+dateModified: Wed, 09 Dec 2026 14:52:41 GMT
+itemCount: 52
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
+
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-02
+
+Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
+
+## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
+
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-02
+
+Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
+
+## [RISC OS 'Advent' Calendar 2026 - RISCOSbits brings some 'gadgets' to your Pi](http://www.iconbar.com/comments/rss/news2439.html)
+
+via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-02
+
+Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
 
 ## [Developers’ fireside chat – 12th December](https://www.riscository.com/2026/developers-fireside-chat-12th-december/)
 
@@ -24,7 +42,7 @@ Last night did not go as planned, You couldn't make this up.
 
 ## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
 
-via Icon Bar, RISC OS News · 2026-12-07, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-02
 
 Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -48,13 +66,13 @@ More bugs quashed, Church of England appointments, Big Town.
 
 ## [RISC OS open source developments weekly update (5th December 2026)](http://www.iconbar.com/comments/rss/news2442.html)
 
-via Icon Bar, RISC OS News · 2026-12-05, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-05, updated 2026-12-02
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-08
+via Linux Magazine · 2026-12-04, updated 2026-12-09
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -66,25 +84,25 @@ This article tells part of the story of the Infinity Engine games. Sometimes gam
 
 ## [RISC OS 'Advent' Calendar 2026 - 12 days of Christmas from RISCOSbits](http://www.iconbar.com/comments/rss/news2437.html)
 
-via Icon Bar, RISC OS News · 2026-12-04, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-04, updated 2026-12-02
 
 Christmas starts early for RISCOSbits customers with 12 days of special festive offers.
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-08
+via Linux Magazine · 2026-12-03, updated 2026-12-09
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
 ## [WROCC December 2026 meeting - Andrew Youll](http://www.iconbar.com/comments/rss/news2438.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-12-02
 
 WROCC's December speaker was Andrew Youll making his debut.
 
 ## [RISC OS 'Advent' Calendar 2026 - Michael Grunditz goes 64bit](http://www.iconbar.com/comments/rss/news2430.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-03, updated 2026-12-02
 
 Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -102,25 +120,25 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-08
+via Linux Magazine · 2026-12-02, updated 2026-12-09
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-08
+via Linux Magazine · 2026-12-02, updated 2026-12-09
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
 ## [RISC OS 'Advent' Calendar 2026 - Techwriter goes 64 bit](http://www.iconbar.com/comments/rss/news2435.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-02
 
 What you're seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.
 
 ## [WROCC Newsletter Volume 43:08 reviewed](http://www.iconbar.com/comments/rss/news2434.html)
 
-via Icon Bar, RISC OS News · 2026-12-02, updated 2026-11-28
+via Icon Bar, RISC OS News · 2026-12-02
 
 If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).
 
@@ -1309,25 +1327,13 @@ This is my story about a first and a second version of KB-9 or, as it is officia
 
 ## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
 
-via Linux Magazine · 2026-11-19, updated 2026-12-08
+via Linux Magazine · 2026-11-19, updated 2026-12-09
 
 The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 
 ## [A Must See KDE Documentary](http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary)
 
-via Linux Magazine · 2026-11-18, updated 2026-12-08
+via Linux Magazine · 2026-11-18, updated 2026-12-09
 
 It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.
-
-## [WROCC Newsletter Volume 43:03 reviewed](http://www.iconbar.com/comments/rss/news2425.html)
-
-via Icon Bar, RISC OS News · 2026-11-17
-
-WROCC subscribers should have received the November edition of WROCC's mini magazine.
-
-## [ROUGOL November 2026 meeting - RISC OS 10](http://www.iconbar.com/comments/rss/news2426.html)
-
-via Icon Bar, RISC OS News · 2026-11-17
-
-Rougols's November talk (appropriately enough for 42 people) was a double bill from Andrew Rawnsley and Richard Brown doing a deep dive into RISC OS 10.
 

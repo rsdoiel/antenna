@@ -1,14 +1,100 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Tue, 08 Dec 2026 13:00:00 GMT
+pubDate: Wed, 09 Dec 2026 13:05:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Tue, 08 Dec 2026 14:51:52 GMT
-itemCount: 279
+dateModified: Wed, 09 Dec 2026 14:52:51 GMT
+itemCount: 280
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Informants case in front of California Supreme Court could reverse hundreds of murder convictions](https://laist.com/news/criminal-justice/california-supreme-court-perkins-informants-murder-convictions-people-v-allen)
+
+via The LAist · 2026-12-09
+
+Defense attorneys want the court to ban a tactic they call deceptive and coercive. The L.A. DA’s office argues hundreds of murder convictions could be at risk.
+
+## [It's the first study to gauge what actually happened with HIV deaths after USAID cuts](https://laist.com/first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts)
+
+via The LAist · 2026-12-09
+
+After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
+
+## [Faith leaders, community members stopped while attempting to enter LA’s basement immigration court](https://laist.com/news/politics/faith-leaders-community-members-stopped-while-attempting-to-enter-las-basement-immigration-court)
+
+via The LAist · 2026-12-09
+
+The group tried to observe immigration hearings at the Los Angeles Federal Building in downtown, but security guards said the public was not allowed inside.
+
+## [The Sunset Strip's 'curfew riots'](https://laist.com/news/la-history/the-sunset-strip-curfew-riots)
+
+via The LAist · 2026-12-08
+
+The Sunset Strip has been an ever-evolving symbol of Los Angeles from glitz and glamour to rock ‘n’ roll. Here's how it became a counterculture flashpoint.
+
+## [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/)
+
+via San Fernando Sun · 2026-12-08
+
+ARIES (March 21-April 19) Your pioneering spirit is in full swing this week, Aries. Embrace new challenges and don’t hesitate to get out front and take the lead. You just \[…\]
+
+The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [ICE crackdown unnerves California early childhood providers](https://laist.com/news/education/ice-crackdown-unnerves-california-early-childhood-providers)
+
+via The LAist · 2026-12-08
+
+Some California early childhood education centers are conducting drills to prepare for possible immigration enforcement activity.
+
+## [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused)
+
+via L. A. Taco · 2026-12-08, updated 2026-12-09
+
+At least two deaths have occurred at this facility under the second Trump administration.
+
+The post [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Trump cut funding for an Arctic climate report. Scientists produced it anyway](https://laist.com/news/climate-environment/trump-cut-funding-for-an-arctic-climate-report-scientists-produced-it-anyway)
+
+via The LAist · 2026-12-08
+
+This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet.
+
+## [L.A.’s Six Most Legendary and Forgotten Punk Venues](https://lataco.com/old-los-angeles-punk-venues)
+
+via L. A. Taco · 2026-12-08, updated 2026-12-09
+
+L.A. punk's early practitioners tell L.A. TACO their craziest tales about Darby Crash, Johnny Thunders, violent pits, and psycho cops at the legendary places that nurtured the scene.
+
+The post [L.A.’s Six Most Legendary and Forgotten Punk Venues](https://lataco.com/old-los-angeles-punk-venues) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex](https://laist.com/news/politics/trumps-eeoc-overturns-1966-rule-requiring-companies-to-report-workers-race-and-sex)
+
+via The LAist · 2026-12-08
+
+For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. The commission voted 2-1 to end it.
+
+## [Koreatown and Little Bangladesh want a direct line to Nithya Raman’s City Hall](https://laist.com/news/politics/koreatown-and-little-bangladesh-want-a-direct-line-to-nithya-ramans-city-hall)
+
+via The LAist · 2026-12-08
+
+Community leaders are asking for a regular link to the mayor’s office, including a possible liaison who could bring neighborhood concerns to Raman.
+
+## [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://laist.com/news/food/roscoes-closure-bankruptcy-financial-trouble)
+
+via The LAist · 2026-12-08, updated 2026-12-09
+
+The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million loan and a lawsuit seeking millions over the 2022 killing of rapper PnB Rock.
+
+## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
+
+via Vandenberg Base News · 2026-12-08, updated 2026-12-09
+
+Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
+
+![A person works out](https://media.defense.gov/2026/Dec/08/2004041955/300/300/0/261206-X-DY416-1013.JPG)
 
 ## [Supportive housing units were built to solve CA homelessness. Financial strain could wipe out many](https://laist.com/news/housing-homelessness/california-permanent-supportive-housing-homelessness-terner-center-study)
 
@@ -18,7 +104,7 @@ A new study finds that without new funding, about 10,500 units for chronically u
 
 ## [Investigations Newsletter: 11 Press Freedom Orgs Demand LAPD Drop Charges Against L.A. TACO Reporter](https://lataco.com/press-freedom-letter-charges)
 
-via L. A. Taco · 2026-12-08
+via L. A. Taco · 2026-12-08, updated 2026-12-09
 
 This isn’t the first time the LAPD has been put on notice. Or the second. Or the third. But hopefully this is the first time that they make things right.
 
@@ -64,7 +150,7 @@ The judge appears only on screen in a tiny courtroom where no observers are allo
 
 ## [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide)
 
-via L. A. Taco · 2026-12-07, updated 2026-12-08
+via L. A. Taco · 2026-12-07, updated 2026-12-09
 
 Our city's independent vino merchants dish on their favorite picks to bring to a party or pair with your holiday meals, including California's "ACAB"-stamped white, a spiced Spanish vermouth, and a bottle of sparkling blueberry wine from Maine.
 
@@ -86,7 +172,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-08
+via Vandenberg Base News · 2026-12-07, updated 2026-12-09
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -162,7 +248,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-08
+via Vandenberg Base News · 2026-12-05, updated 2026-12-09
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -202,7 +288,7 @@ And here's what to watch for in their new terms.
 
 ## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-08
+via L. A. Taco · 2026-12-04, updated 2026-12-09
 
 For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
 
@@ -210,19 +296,19 @@ The post [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Fami
 
 ## [Cal State faculty say strike begins February 1 if there’s no new contract](https://laist.com/news/education/cal-state-faculty-say-strike-begins-february-1)
 
-via The LAist · 2026-12-04, updated 2026-12-05
+via The LAist · 2026-12-04, updated 2026-12-08
 
 Around 97% of the union voted to authorize a strike.
 
 ## [Back Again – Build your FY28 Metro Budget!](https://thesource.metro.net/back-again-build-your-fy28-metro-budget/)
 
-via The Source MTA blog · 2026-12-04
+via The Source MTA blog · 2026-12-04, updated 2026-12-08
 
 As an LA County resident, you should have a say in where transit dollars are spent. The  FY28 My Metro Budget Activity is back, giving you the opportunity to share your priorities for the upcoming fiscal year.   Safety and security?  Service?  Cleaning?  These spending priorities and more are on the Activity for you to decide. \[…\]
 
 ## [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-08
+via L. A. Taco · 2026-12-04, updated 2026-12-09
 
 Plus fish and chips with a nori twist, Armenian shawarma in the Valley, and a new European-Californian restaurant by a Guatemalan, Grammy-winning sound-man.
 
@@ -236,13 +322,13 @@ via The LAist · 2026-12-04, updated 2026-12-05
 
 ## [A 30-foot wall of trash looms in the Mojave Desert. Why won’t anyone clean it up?](https://laist.com/news/climate-environment/adobe-mountain-dumping-desert-antelope-valley)
 
-via The LAist · 2026-12-04
+via The LAist · 2026-12-04, updated 2026-12-07
 
 Unsanctioned dumpsites have fouled the Antelope Valley for decades. Officials have been slow to intervene, saying they have limited tools to stop dumpers.
 
 ## [Go Metro to Botas y Rave in the Park and the best December events in Los Angeles: December 4-6](https://thesource.metro.net/go-metro-to-botas-y-rave-in-the-park-and-the-best-december-events-in-los-angeles-december-4-6/)
 
-via The Source MTA blog · 2026-12-04
+via The Source MTA blog · 2026-12-04, updated 2026-12-08
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/IMG_4352-scaled.jpg?fit=1200%2C900&ssl=1)Deorro turns Gloria Molina Grand Park into a dance floor, Latino Comics Expo fills MOLAA in Long Beach and Metro Art hosts an artist talk and a poster signing. Hanukkah celebrations and Kings hockey round out the weekend. Metro can get you to all of it. Here’s what’s happening. All Weekend Deorro mixes EDM and \[…\]
 
@@ -260,7 +346,7 @@ It's the latest Trump administration attack on the state's clean air rules.
 
 ## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
 
@@ -282,7 +368,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-08
+via Vandenberg Base News · 2026-12-03, updated 2026-12-09
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -334,7 +420,7 @@ The Trump administration proposal calls for cutting sugar levels and boosting pr
 
 ## [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen)
 
-via L. A. Taco · 2026-12-03, updated 2026-12-08
+via L. A. Taco · 2026-12-03, updated 2026-12-09
 
 We think storms. They think tuna.
 
@@ -354,7 +440,7 @@ Boba Bear and its sister business Bearology host immersive buildouts from popula
 
 ## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26335603596393-1-scaled-e1796274211689.jpg?fit=1024%2C683&ssl=1)
 
@@ -364,7 +450,7 @@ The post [¿Listos para más tormentas de El Niño y terremotos?](https://sanfer
 
 ## [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Soorya-Foundation-scaled-e1796273550910.jpg?fit=1024%2C454&ssl=1)
 
@@ -374,7 +460,7 @@ The post [Dos teatros del valle de San Fernando celebran 100 años](https://sanf
 
 ## [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 Aries (21 de mar – 19 de abr) Tu energía es contagiosa esta semana, Aries. Prepárate para estallidos de creatividad y diversión espontánea. ¿Quizá aparezca una aventura inesperada? Toma la \[…\]
 
@@ -382,7 +468,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/) appe
 
 ## [EVENTOS Locales – Semana de 3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 Viernes, 4 de diciembre Encendido del Arbol Navideño de Sherman Oaks Galleria Sherman Oaks Galleria 15301 Ventura Blvd. Sherman Oaks 6 p.m. – 8 p.m. Acompáñenos en Sherman Oaks Galleria \[…\]
 
@@ -390,7 +476,7 @@ The post [EVENTOS Locales – Semana de  3 de diciembre, 2026](https://sanferna
 
 ## [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/RV-Removal-01-1-e1796272322125.jpg?fit=1024%2C614&ssl=1)
 
@@ -400,7 +486,7 @@ The post [La concejal Mónica Rodríguez anuncia la finalización de la limpieza
 
 ## [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Ph.-Alex-Bolcsak-141-e1796272134685.jpg?fit=753%2C1024&ssl=1)
 
@@ -410,7 +496,7 @@ The post [Una buena postura es un hábito familiar, y empieza temprano](https://
 
 ## [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26307639493814-1-scaled-e1796271774107.jpg?fit=1024%2C768&ssl=1)
 
@@ -420,7 +506,7 @@ The post [Las comunidades étnicas votaron por el cambioy buscarán resultados](
 
 ## [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/)
 
-via San Fernando Sun · 2026-12-03
+via San Fernando Sun · 2026-12-03, updated 2026-12-08
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_7526.jpg?fit=1024%2C755&ssl=1)
 
@@ -496,7 +582,7 @@ The president's post on Truth Social comes one day after the decision to revert 
 
 ## [How Much Does It Cost to Work in Sex? Experts Break Down the Expenses](https://lataco.com/sex-work-expenses)
 
-via L. A. Taco · 2026-12-02, updated 2026-12-08
+via L. A. Taco · 2026-12-02, updated 2026-12-09
 
 A rare look at the economics and other hidden costs of running what amounts to a one-person media company.
 
@@ -510,7 +596,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-08
+via Vandenberg Base News · 2026-12-02, updated 2026-12-09
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -518,7 +604,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-08
+via Vandenberg Base News · 2026-12-02, updated 2026-12-09
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -532,7 +618,7 @@ CASTAIC, CA – Rep. George Whitesides (CA-27) issued the following statement in
 
 ## [Metro announces changes to Sepulveda Transit Corridor maintenance facility site selection process following community feedback](https://thesource.metro.net/metro-announces-changes-to-sepulveda-transit-corridor-maintenance-facility-site-selection-process-following-community-feedback/)
 
-via The Source MTA blog · 2026-12-02, updated 2026-12-04
+via The Source MTA blog · 2026-12-02, updated 2026-12-08
 
 On October 20, Metro initiated a scoping process for the Sepulveda Transit Corridor Project, which included identification of potential sites for a rail Maintenance and Storage Facility (MSF). The public comment period concluded November 23. Building on the work completed and in response to the more than 6,000 public comments received to date, Metro is changing \[…\]
 
@@ -541,6 +627,12 @@ On October 20, Metro initiated a scoping process for the Sepulveda Transit Corri
 via The LAist · 2026-12-02
 
 California should ensure its college and career readiness requirements better prepare students for a workforce reshaped by artificial intelligence, according to a report.
+
+## [Best things to do in LA and SoCal: Dec. 2-9](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-2-9)
+
+via The LAist · 2026-12-02, updated 2026-12-08
+
+Celebrate Hanukkah, shop at holiday fairs, rock out to Meek, enjoy Polish cinema and more of the best things to do this week.
 
 ## [Wildlife traffic is free to move above the 101 Freeway. A look at the largest crossing of its kind](https://laist.com/news/climate-environment/wallis-annenberg-wildlife-crossing-opening-101-freeway-agoura-hills)
 
@@ -559,12 +651,6 @@ The bill sets out to cut red tape to help speed construction of both clean energ
 via The LAist · 2026-12-02
 
 Gov. Gavin Newsom said he plans to highlight new AI safety bills in an executive order next week.
-
-## [Best things to do in LA and SoCal: Dec. 2-9](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-2-9)
-
-via The LAist · 2026-12-02
-
-Celebrate Hanukkah, shop at holiday fairs, rock out to Meek, enjoy Polish cinema and more of the best things to do this week.
 
 ## [Adolescent Depression Trend Reversed as Share Receiving Treatment Increased](https://www.rand.org/news/press/2026/12/adolescent-depression-trend-reversed-as-share-receiving.html)
 
@@ -622,7 +708,7 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Pat Harrigan (R-N
 
 ## [The 69 Tacos You Need to Try in Los Angeles](https://lataco.com/69-best-tacos-in-la)
 
-via L. A. Taco · 2026-12-01, updated 2026-12-08
+via L. A. Taco · 2026-12-01, updated 2026-12-09
 
 The city's taco scene exploded this year, bringing us asada tacos cooked in coals, buttery brain tacos, and an outstanding fish taco from one of the most legendary restaurants in L.A. Welcome to this year's 69.
 
@@ -660,7 +746,7 @@ In the most L.A. fashion, there’s a drive to gather wet weather gear because a
 
 ## [How to ride the Metro in the rain this El Niño season](https://thesource.metro.net/how-to-ride-the-metro-in-the-rain-this-el-nino-season/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-04
+via The Source MTA blog · 2026-11-30, updated 2026-12-08
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/pexels-veeterzy-304875-scaled.jpg?fit=1200%2C801&ssl=1)Buses and trains keep rolling when it rains. And let’s be honest: Angelenos don’t exactly drive well in the rain. So, skip the stressful drive and let Metro take you there, dry and cozy. Before I share my Metro-Ologist rainy-day tips, let’s talk about El Niño and what it could mean for our winter. What \[…\]
 
@@ -717,7 +803,7 @@ The SAT administrator said hackers likely used AI tools to get into systems stud
 
 ## [New schedules for some Metro bus and rail lines begin Sunday, December 13](https://thesource.metro.net/new-schedules-for-some-metro-bus-and-rail-lines-begin-sunday-december-13/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-04
+via The Source MTA blog · 2026-11-30, updated 2026-12-08
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/service-change-image-scaled.jpg?fit=1200%2C799&ssl=1)As part of our usual twice-yearly service updates, Metro is making changes to some bus and rail schedules beginning Sunday, Dec. 13, to improve reliability, better match service to ridership and make connections easier for riders.  The changes include more frequent early-morning B Line trains, revised bus routes to better connect to the K and \[…\]
 
@@ -729,7 +815,7 @@ President Donald Trump has signed into law a bill that aims to help Social Secur
 
 ## [Investigations Newsletter: LAPD Charges L.A. TACO Reporter With Jaywalking While Covering Protest](https://lataco.com/lapd-charges-reporter-jaywalking)
 
-via L. A. Taco · 2026-11-30, updated 2026-12-08
+via L. A. Taco · 2026-11-30, updated 2026-12-09
 
 As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting.
 
@@ -821,7 +907,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-08
+via Vandenberg Base News · 2026-11-28, updated 2026-12-09
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -861,7 +947,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-08
+via Vandenberg Base News · 2026-11-27, updated 2026-12-09
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1219,7 +1305,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-08
+via Vandenberg Base News · 2026-11-24, updated 2026-12-09
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1377,9 +1463,9 @@ Willie Herrón III’s iconic Centro Joaquin Murieta de Aztlan mural has returne
 
 ## [Metro Board to consider Locally Preferred Alternative for LA River Path project](https://thesource.metro.net/metro-board-to-consider-locally-preferred-alternative-for-la-river-path-project/)
 
-via The Source MTA blog · 2026-11-23, updated 2026-12-04
+via The Source MTA blog · 2026-11-23, updated 2026-12-08
 
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Proposed-Top-of-Bank-Path-with-access-point.png?fit=936%2C648&ssl=1)Metro is recommending Modified Option 2 as the Locally Preferred Alternative (LPA) for the LA River Path Project that would close the eight-mile gap in the walking and bicycle trail between the Elysian Valley and Vernon. Here’s a map of the LPA: Staff are also recommending building two initial segments simultaneously. The northern segment would be \[…\]
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/Proposed-Top-of-Bank-Path-with-access-point.png?fit=936%2C648&ssl=1)Update: the full Metro Board is now scheduled to consider the Locally Preferred Alternative for this project in January. Metro is recommending Modified Option 2 as the Locally Preferred Alternative (LPA) for the LA River Path Project that would close the eight-mile gap in the walking and bicycle trail between the Elysian Valley and Vernon. Here’s \[…\]
 
 ## [Why California’s universities are setting up their own AI data centers](https://laist.com/news/education/why-californias-universities-are-setting-up-their-own-ai-data-centers)
 
@@ -1419,9 +1505,9 @@ Here’s how you can help hold our elected officials accountable.
 
 ## [What Metro is studying for a potential rail maintenance facility in Sherman Oaks](https://thesource.metro.net/what-metro-is-studying-for-a-potential-rail-maintenance-facility-in-sherman-oaks/)
 
-via The Source MTA blog · 2026-11-23, updated 2026-12-04
+via The Source MTA blog · 2026-11-23, updated 2026-12-08
 
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/24-1299_Alternative5_mod_IOS-scaled-1.jpg?fit=1124%2C1200&ssl=1)If you’ve been on your socials or following the news this week, you’ve probably heard that Metro is looking at a site that partly includes the parking lots by Westfield Fashion Square mall in Sherman Oaks as a possible location for a rail maintenance facility. Many of you have told us clearly that you oppose \[…\]
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/24-1299_Alternative5_mod_IOS-scaled-1.jpg?fit=1124%2C1200&ssl=1)Update: we’ve changed our selection process for this facility. See this blog post. If you’ve been on your socials or following the news this week, you’ve probably heard that Metro is looking at a site that partly includes the parking lots by Westfield Fashion Square mall in Sherman Oaks as a possible location for a \[…\]
 
 ## [Route 66 is an American icon. That's why international tourists love it](https://laist.com/news/los-angeles-activities/route-66-is-an-american-icon-thats-why-international-tourists-love-it)
 
@@ -1593,7 +1679,7 @@ The post [ICE Watch: Remembering the Summer ICE Took the Parents of Two San Dieg
 
 ## [Go Metro to the LA Auto Show and the best fall events in Los Angeles: November 20-22](https://thesource.metro.net/go-metro-to-the-la-auto-show-and-the-best-fall-events-in-los-angeles-november-20-22/)
 
-via The Source MTA blog · 2026-11-20, updated 2026-12-04
+via The Source MTA blog · 2026-11-20, updated 2026-12-08
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/2G3A3068-copy-scaled.jpg?fit=1200%2C800&ssl=1)The LA Auto Show rolls into the Convention Center, USC hosts Maryland at the Coliseum, and women’s college hoops makes its Intuit Dome debut. The Lakers and Chargers are home too, and Long Beach keeps its monthly party going on The Promenade. Skip the parking hunt and let Metro drive. Here’s what’s happening. All Weekend \[…\]
 
@@ -1795,7 +1881,7 @@ One of LA’s oldest restaurants reopens with a new menu, new owners and the sam
 
 ## [You’re Invited to the 11th Annual Union Station Tree Lighting](https://thesource.metro.net/youre-invited-to-the-11th-annual-union-station-tree-lighting/)
 
-via The Source MTA blog · 2026-11-18, updated 2026-12-04
+via The Source MTA blog · 2026-11-18, updated 2026-12-08
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/image-1.png?fit=936%2C624&ssl=1)The 11th Annual Tree Lighting Ceremony will take place on Thursday, November 19, from 6 p.m. to 8 p.m. in Union Station’s historic Ticket Concourse, kicking off the holiday season.   Hosted by Charles Phoenix, the event will feature live musical performances from Mariachi Ausente and Lizzy & the Triggermen presented by Metro Art. Santa and \[…\]
 
@@ -1890,78 +1976,4 @@ City staff wants nearly $700,000 to grow capacity during the summer of 2028.
 via The LAist · 2026-11-18, updated 2026-11-20
 
 Heavy rain caused flooding across L.A. County on Thursday. Evacuation warnings have been lifted.
-
-## [DMV suspends Waymos from California freeways, citing ‘imminent’ public safety hazards](https://laist.com/news/transportation/dmv-suspends-waymos-from-california-freeways-citing-imminent-public-safety-hazards)
-
-via The LAist · 2026-11-17
-
-The California Department of Motor Vehicles announced today that it has restricted driverless Waymo cars from operating on California freeways due to safety incidents.
-
-## [Chain-link fence goes up at MacArthur Park as construction gets underway](https://laist.com/news/politics/chain-link-fence-goes-up-at-macarthur-park-as-construction-gets-underway)
-
-via The LAist · 2026-11-17
-
-The Department of Recreation and Parks said construction of the 8-foot green metal fence around the park will take a year.
-
-## [Does locking up a student's cellphone improve test scores? A new study suggests so](https://laist.com/news/education/does-locking-up-a-students-cell-phone-improve-test-scores-a-new-study-suggests-so)
-
-via The LAist · 2026-11-17
-
-A new study of school cellphone bans finds they may help students make up for some of the learning they've lost since 2013 – a divergence from earlier study results.
-
-## [Large plume of gas billows out of Chiquita Canyon Landfill](https://laist.com/news/climate-environment/large-plume-of-gas-billows-out-of-chiquita-canyon-landfill)
-
-via The LAist · 2026-11-17
-
-A large plume of gas billowed high into the air after crews drilling at a landfill in Los Angeles County caused a rush of gas to escape along with decomposing garbage.
-
-## [New California hospice rules target fraud. Will they fix LA County’s problems?](https://laist.com/news/health/california-hospice-regulations-la-county-fraud-fix)
-
-via The LAist · 2026-11-17
-
-State regulators say the rules can help end billing fraud in the end-of-life care industry.
-
-## [LAUSD spent more than $6 million on its phone ban. Survey data show mixed results](https://laist.com/news/education/lausd-cellphone-ban-outcomes-survey-middle-high-school-students-staff)
-
-via The LAist · 2026-11-17
-
-In the first district-wide survey since the policy began, students and staff did agree that engagement has improved.
-
-## [Inglewood mayor gets restraining order against City Council candidate](https://laist.com/news/politics/inglewood-mayor-gets-restraining-order-against-city-council-candidate)
-
-via The LAist · 2026-11-17
-
-Leonard Redway, Inglewood City Council District 1 candidate, must stay 100 yards away from James Butts, his home and vehicle, and at least 20 yards away when at City Hall.
-
-## [Vandenberg hosts 2026 Fall Job Fair](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4649605/vandenberg-hosts-2026-fall-job-fair/)
-
-via Vandenberg Base News · 2026-11-17, updated 2026-12-08
-
-Attendees explore career opportunities during the Fall Job Fair at the Pacific Coast Center at Vandenberg Space Force Base, California, Nov. 16, 2026.
-
-![Two people talk](https://media.defense.gov/2026/Nov/16/2004027754/300/300/0/261116-F-XB588-3489.JPG)
-
-## [OC Sheriff's deputy and special officer placed on leave. Video shows them talking with ICE agents](https://laist.com/news/oc-sheriffs-deputy-special-officer-placed-on-leave-video-shows-them-talking-with-ice-agents)
-
-via The LAist · 2026-11-17
-
-Video published Friday by the department shows two OCSD employees talking with ICE agents last month.
-
-## [Voyager 1 reaches milestone in distance from Earth](https://laist.com/news/politics/voyager-1-reaches-milestone-in-distance-from-earth)
-
-via The LAist · 2026-11-17
-
-NASA's Voyager 1 spacecraft is now one light day — or 16 billion miles — from earth, the furthest any human object has reached.
-
-## [LAUSD wants to hear from parents about how the district should use AI](https://laist.com/news/education/lausd-parent-survey-generative-artificial-intelligence-school-board)
-
-via The LAist · 2026-11-17
-
-The district will survey parents, students and staff, to help it decide how to use artificial intelligence in schools.
-
-## [Prosecutors ask California Supreme Court to halt Newsom’s death penalty commutation](https://laist.com/news/politics/prosecutors-ask-california-supreme-court-to-halt-newsoms-death-penalty-commutation)
-
-via The LAist · 2026-11-17
-
-The district attorneys of 30 counties argued in a lawsuit filed Monday morning that the state’s high court should halt Gov. Gavin Newsom’s commutations of people on death row.
 

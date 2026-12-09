@@ -5,10 +5,37 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>08 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>09 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium</title>
+      <link>http://www.iconbar.com/comments/rss/news2443.html</link>
+      <description>
+        <![CDATA[Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2443.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:56:00 +0000</pubDate>
+    </item>    <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Raik has some 3D fun</title>
+      <link>http://www.iconbar.com/comments/rss/news2441.html</link>
+      <description>
+        <![CDATA[Many thanks to Raik for something three dimensional. (It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Raik for something three dimensional. (It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2441.html</guid>
+      <pubDate>Wed, 09 Dec 2026 07:56:00 +0000</pubDate>
+    </item>    <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - RISCOSbits brings some &#39;gadgets&#39; to your Pi</title>
+      <link>http://www.iconbar.com/comments/rss/news2439.html</link>
+      <description>
+        <![CDATA[Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Andy for some really useful additions to your Raspberry Pi. (It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2439.html</guid>
+      <pubDate>Tue, 08 Dec 2026 07:47:00 +0000</pubDate>
+    </item>    <item>
       <title>Developers’ fireside chat – 12th December</title>
       <link>https://www.riscository.com/2026/developers-fireside-chat-12th-december/</link>
       <description>
@@ -2542,24 +2569,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
       <guid isPermaLink="false">cid://a4ea24d96cc7618f7edac7b7f6185c02</guid>
       <pubDate>Wed, 18 Nov 2026 17:34:35 +0000</pubDate>
-    </item>    <item>
-      <title>WROCC Newsletter Volume 43:03 reviewed</title>
-      <link>http://www.iconbar.com/comments/rss/news2425.html</link>
-      <description>
-        <![CDATA[WROCC subscribers should have received the November edition of WROCC's mini magazine.]]>
-      </description>
-      <source:markdown>WROCC subscribers should have received the November edition of WROCC&#39;s mini magazine.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2425.html</guid>
-      <pubDate>Tue, 17 Nov 2026 07:53:00 +0000</pubDate>
-    </item>    <item>
-      <title>ROUGOL November 2026 meeting - RISC OS 10</title>
-      <link>http://www.iconbar.com/comments/rss/news2426.html</link>
-      <description>
-        <![CDATA[Rougols's November talk (appropriately enough for 42 people) was a double bill from Andrew Rawnsley and Richard Brown doing a deep dive into RISC OS 10.]]>
-      </description>
-      <source:markdown>Rougols&#39;s November talk (appropriately enough for 42 people) was a double bill from Andrew Rawnsley and Richard Brown doing a deep dive into RISC OS 10.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2426.html</guid>
-      <pubDate>Tue, 17 Nov 2026 06:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
