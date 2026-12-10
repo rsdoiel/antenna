@@ -1,14 +1,158 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Wed, 09 Dec 2026 13:05:00 GMT
+pubDate: Thu, 10 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Wed, 09 Dec 2026 14:52:51 GMT
-itemCount: 280
+dateModified: Thu, 10 Dec 2026 14:52:20 GMT
+itemCount: 286
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://laist.com/news/politics/long-beach-lawmaker-introduces-bill-to-reopen-medi-cal-coverage-to-undocumented-immigrants)
+
+via The LAist · 2026-12-10
+
+A Long Beach lawmaker has introduced a bill that would once again allow undocumented immigrants to enroll in Medi-Cal.
+
+## [Gas-powered leaf blower bans expand to La Cañada Flintridge and Burbank](https://laist.com/news/climate-environment/gas-powered-leaf-blower-ban-la-canada-flintridge-burbank)
+
+via The LAist · 2026-12-10
+
+Bans in some Southern California cities date to the 1990s, but the polluting machines have proved hard to phase out entirely.
+
+## [Did UCLA end childcare over simple budget issues? In private, a sex abuse case also caused concern](https://laist.com/news/education/early-childhood-education-pre-k/ucla-childcare-closure-parents-faculty-sex-abuse-chancellor-frenk)
+
+via The LAist · 2026-12-10
+
+Childcare advocates say that even as the university emphasized budget issues, its leader said behind closed doors that liability costs mattered too.
+
+## [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/)
+
+via San Fernando Sun · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/LAUSD_Meeting_08_30_2022_LEOPO-18-1024x683-2.jpg?fit=1024%2C683&ssl=1)
+
+Por Mallika SeshadriEdSource Los rumores sobre posibles cierres y consolidaciones de escuelas se están extendiendo en el Distrito Escolar Unificado de Los Ángeles (LAUSD), mientras algunos líderes buscan aportes de \[…\]
+
+The post [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/)
+
+via San Fernando Sun · 2026-12-10
+
+Mientras surgen reportes de que el Distrito Escolar Unificado de Los Ángeles (LAUSD) cerrará y consolidará escuelas en el futuro cercano debido a restricciones presupuestarias y baja matrícula, padres, maestros \[…\]
+
+The post [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/)
+
+via San Fernando Sun · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-10.30.02-PM-1.png?fit=656%2C345&ssl=1)
+
+El lunes, los integrantes del Ayuntamiento de la ciudad de San Fernando votaron por unanimidad para designar a dos consejeros municipales para servir en nombramientos consecutivos de un año como \[…\]
+
+The post [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/)
+
+via San Fernando Sun · 2026-12-10
+
+ARIES (21 de mar – 19 de abr) Tu espíritu pionero está en pleno auge esta semana, Aries. Acepta los nuevos desafíos y no dudes en ponerte al frente y \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/)
+
+via San Fernando Sun · 2026-12-10
+
+Viernes 11 de diciembre Eventos Gratuitos de Encendido del Arbol Navideño Pacoima City Hall 13520 Van Nuys Blvd. Pacoima 6 p.m. – 9 p.m. Acompáñenos para tomarse fotos con Santa \[…\]
+
+The post [EVENTOS Locales – Semana de  10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/)
+
+via San Fernando Sun · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261206_023350719.MP_-1-scaled-e1796882199727.jpg?fit=771%2C1024&ssl=1)
+
+El San Fernando Mall se iluminó el sábado durante la ceremonia anual del encendido del árbol navideño de la ciudad, para dar inicio oficialmente a la temporada festiva. Sin embargo, \[…\]
+
+The post [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/)
+
+via San Fernando Sun · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/08-OLG-School-1.jpg?fit=1024%2C768&ssl=1)
+
+Docenas de niños saltaron y gritaron de alegría bajo una llovizna de nieve, cortesía de una máquina de nieve, en el patio de Our Lady of Grace (OLG) Catholic School \[…\]
+
+The post [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/)
+
+via San Fernando Sun · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Mock-Trial-02-scaled-e1796881799883.jpg?fit=1024%2C685&ssl=1)
+
+Tras semanas de competir en la competencia de Los Angeles County Mock Trial organizada por Teach Democracy en el Stanley Mosk Courthouse, en el centro de LA, estudiantes de Notre \[…\]
+
+The post [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/)
+
+via San Fernando Sun · 2026-12-10
+
+LOS ANGELES (CNS) — Los negocios pequeños elegibles en la ciudad de Los Ángeles pueden solicitar apoyos de DoorDash de $2,000 destinados a ayudarlos a prepararse para posibles lluvias intensas, \[…\]
+
+The post [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/)
+
+via San Fernando Sun · 2026-12-10
+
+LOS ANGELES (CNS) — La Universidad de California, Los Ángeles (UCLA) anunció el martes 8 de diciembre que una nueva investigación revisada por pares encontró que el crecimiento de la \[…\]
+
+The post [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Trump administration strips American Bar Association’s authority to accredit law schools](https://laist.com/news/politics/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools)
+
+via The LAist · 2026-12-10
+
+The U.S. Department of Education on Wednesday stripped the American Bar Association’s authority to accredit law schools.
+
+## [Federal review targets California coastal program and says state agencies are hostile to oil and gas](https://laist.com/news/climate-environment/federal-review-targets-california-coastal-program-and-says-state-agencies-are-hostile-to-oil-and-gas)
+
+via The LAist · 2026-12-10
+
+Federal officials have determined that California failed to follow a coastal law by pressing for environmental conservation at the expense of energy security.
+
+## [In less than one month, first group of LA’s speed cameras led to over 216,000 warnings](https://laist.com/news/transportation/los-angeles-speed-cameras-first-month)
+
+via The LAist · 2026-12-10
+
+The city has activated cameras at dozens of locations and has plans to roll out more soon.
+
+## [Applications are open for Santa Ana City Council’s Ward 3 seat. Here’s how to submit](https://laist.com/news/politics/applications-are-open-for-santa-ana-city-councils-ward-3-seat-heres-how-to-submit)
+
+via The LAist · 2026-12-09
+
+Former Councilmember Jessie Lopez was elected to the California State Assembly in November.
+
+## [Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure](https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure)
+
+via The LAist · 2026-12-09
+
+The Federal Reserve brushed off President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate.
+
+## [Santa Ana’s new mayor takes office with plan to keep ICE out of city facilities](https://laist.com/news/politics/santa-anas-new-mayor-takes-office-with-plan-to-keep-ice-out-of-city-facilities)
+
+via The LAist · 2026-12-09, updated 2026-12-10
+
+The new mayor and two City Council members were sworn in Tuesday night, deepening the sanctuary city’s progressive bench.
 
 ## [Informants case in front of California Supreme Court could reverse hundreds of murder convictions](https://laist.com/news/criminal-justice/california-supreme-court-perkins-informants-murder-convictions-people-v-allen)
 
@@ -21,6 +165,12 @@ Defense attorneys want the court to ban a tactic they call deceptive and coerciv
 via The LAist · 2026-12-09
 
 After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
+
+## [Best things to do in LA and SoCal: Dec. 9-15](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-9-15)
+
+via The LAist · 2026-12-09, updated 2026-12-10
+
+A Phoebe Bridgers planetarium experience, a bad poetry workshop in Venice, ornament-making at an art gallery, free dim sum and more of the best things to do this week.
 
 ## [Faith leaders, community members stopped while attempting to enter LA’s basement immigration court](https://laist.com/news/politics/faith-leaders-community-members-stopped-while-attempting-to-enter-las-basement-immigration-court)
 
@@ -47,6 +197,12 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appea
 via The LAist · 2026-12-08
 
 Some California early childhood education centers are conducting drills to prepare for possible immigration enforcement activity.
+
+## [Where Will Tax Revenue Come from If AI Replaces Workers?](https://www.rand.org/pubs/podcasts/policy-minded/2026/where-will-tax-revenue-come-from-if-ai-replaces-workers.html)
+
+via RAND Policy Minded podcast · 2026-12-08, updated 2026-12-09
+
+AI could displace 10 to 15 percent of labor hours over the next 10 to 15 years. Because about two-thirds of federal revenue comes from payroll and income taxes, job displacement from AI could put a major dent in tax revenue. RAND's Jeffrey Wenger discusses how changes to the tax code might help close that gap.
 
 ## [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused)
 
@@ -90,7 +246,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-09
+via Vandenberg Base News · 2026-12-08, updated 2026-12-10
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -124,7 +280,7 @@ Jonathan Williams got $1.1 million for emotional distress and $20 million in pun
 
 ## [California asks Congress for additional $3.5 billion for Olympics transport and security](https://laist.com/news/politics/california-asks-congress-for-additional-3-5-billion-for-olympics-transport-and-security)
 
-via The LAist · 2026-12-08
+via The LAist · 2026-12-08, updated 2026-12-09
 
 The requests come as federal lawmakers face a Dec. 11 deadline to fund the government,
 
@@ -172,7 +328,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-09
+via Vandenberg Base News · 2026-12-07, updated 2026-12-10
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -224,7 +380,7 @@ In letters to UCLA and Cal State LA, HUD flagged the university’s “living le
 
 ## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
 
-via The LAist · 2026-12-05, updated 2026-12-07
+via The LAist · 2026-12-05, updated 2026-12-09
 
 The statue has been months in the making and is being covered in bronze to complete the piece.
 
@@ -248,7 +404,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-09
+via Vandenberg Base News · 2026-12-05, updated 2026-12-10
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -368,7 +524,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-09
+via Vandenberg Base News · 2026-12-03, updated 2026-12-10
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -596,7 +752,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-09
+via Vandenberg Base News · 2026-12-02, updated 2026-12-10
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -604,7 +760,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-09
+via Vandenberg Base News · 2026-12-02, updated 2026-12-10
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -907,7 +1063,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-09
+via Vandenberg Base News · 2026-11-28, updated 2026-12-10
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -947,7 +1103,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-09
+via Vandenberg Base News · 2026-11-27, updated 2026-12-10
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1305,7 +1461,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-09
+via Vandenberg Base News · 2026-11-24, updated 2026-12-10
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1878,102 +2034,4 @@ The federal government has allocated $1 billion so far for policing the Games. L
 via The LAist · 2026-11-19
 
 One of LA’s oldest restaurants reopens with a new menu, new owners and the same old bar.
-
-## [You’re Invited to the 11th Annual Union Station Tree Lighting](https://thesource.metro.net/youre-invited-to-the-11th-annual-union-station-tree-lighting/)
-
-via The Source MTA blog · 2026-11-18, updated 2026-12-08
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/image-1.png?fit=936%2C624&ssl=1)The 11th Annual Tree Lighting Ceremony will take place on Thursday, November 19, from 6 p.m. to 8 p.m. in Union Station’s historic Ticket Concourse, kicking off the holiday season.   Hosted by Charles Phoenix, the event will feature live musical performances from Mariachi Ausente and Lizzy & the Triggermen presented by Metro Art. Santa and \[…\]
-
-## [What ICE can and can’t do at White Memorial hospital: What patients and visitors should know](https://laist.com/news/politics/what-ice-can-and-cant-do-at-white-memorial-hospital-what-patients-and-visitors-should-know)
-
-via The LAist · 2026-11-18
-
-After federal agents blocked the ambulance entrance and detained two protesters, families are questioning whether it’s safe to seek care at the Boyle Heights hospital.
-
-## [The New York Times Got L.A.’s True Eastside Wrong and Why It Definitely Matters](https://lataco.com/eastside-los-angeles)
-
-via L. A. Taco · 2026-11-18, updated 2026-11-24
-
-The Eastside is almost a state of consciousness; a place that shows how deeply you know Los Angeles.
-
-The post [The New York Times Got L.A.’s True Eastside Wrong and Why It Definitely Matters](https://lataco.com/eastside-los-angeles) appeared first on [L.A. TACO](https://lataco.com).
-
-## [LAPD Chief Jim McDonnell says Nithya Raman hasn’t decided if she’ll replace him before the Olympics](https://laist.com/news/politics/lapd-chief-jim-mcdonnell-says-nithya-raman-hasnt-decided-if-shell-replace-him-before-the-olympics)
-
-via The LAist · 2026-11-18, updated 2026-11-19
-
-The mayor-elect said she’d remove the police chief during the race, but didn’t commit to a timeline.
-
-## [Over the 101 Freeway, animals can roam safely thanks to world’s largest wildlife crossing](https://laist.com/news/transportation/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing)
-
-via The LAist · 2026-11-18
-
-The bridge stretches 1,250 feet (380 meters) in two sections over the roadways to give animals a safe path.
-
-## [Investigations Newsletter: Will Nithya Raman Fire LAPD Chief Jim McDonnell?](https://lataco.com/will-nithya-raman-fire-jim-mcdonnell)
-
-via L. A. Taco · 2026-11-18, updated 2026-11-24
-
-We asked.
-
-The post [Investigations Newsletter: Will Nithya Raman Fire LAPD Chief Jim McDonnell?](https://lataco.com/will-nithya-raman-fire-jim-mcdonnell) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Santa Ana cancels license plate reader contracts, looks into banning them for business properties](https://laist.com/news/politics/santa-ana-cancels-license-plate-reader-contracts-looks-into-banning-them-for-business-properties)
-
-via The LAist · 2026-11-18
-
-The City Council also directed staff to research the legality of banning ALPR cameras on private business properties.
-
-## [Best things to do in LA and SoCal: Nov. 18-24](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-nov-18-24)
-
-via The LAist · 2026-11-18
-
-Oh, Mary! opens, read Moby-Dick on the beach, check out holiday craft fairs, Outlander in concert in Pomona and more of the best things to do this week.
-
-## [How to find good hospice care in LA County and avoid Medicare fraud](https://laist.com/news/health/news-health-how-to-find-hospice-care-la-county-avoid-fraud)
-
-via The LAist · 2026-11-18
-
-What to ask, where to look, and what to watch for — a guide for families choosing hospice in a region where fraud is widespread.
-
-## [Metrolink CEO Darren Kettle announces exit from the rail agency. Here’s why it matters](https://laist.com/news/transportation/metrolink-ceo-darren-kettle-announces-exit-heres-why-it-matters)
-
-via The LAist · 2026-11-18
-
-The move comes on the heels of closing the agency’s budget with a bailout grant from California.
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/11/17/horoscope-290/)
-
-via San Fernando Sun · 2026-11-18
-
-ARIES (March 21-April 19) You may want to be everywhere at once when the social invitations arrive, Aries. But this week you will have to pick your RSVPs carefully. Spend \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/11/17/horoscope-290/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Judge makes it official: LAHSA loses control of LA’s federal homeless money to the county](https://laist.com/news/housing-homelessness/lahsa-hud-settlement-federal-homeless-funding-la-county)
-
-via The LAist · 2026-11-18, updated 2026-11-23
-
-A federal judge has signed off on a step-by-step handoff. Here’s a breakdown of when the switch happens, what it means for shelters and outreach, and who will watch the money.
-
-## [The Coolest 11 Places In L.A. With Free Wi-Fi to Work From When You Need to Get Out of the House](https://lataco.com/cafes-bars-remote-work-wfh)
-
-via L. A. Taco · 2026-11-18, updated 2026-11-24
-
-Only in L.A. can you work away from home with complimentary cannabis pre-rolls, hot tubs, beach views, and even a spa.
-
-The post [The Coolest 11 Places In L.A. With Free Wi-Fi to Work From When You Need to Get Out of the House](https://lataco.com/cafes-bars-remote-work-wfh) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Diminished by budget cuts, LA’s Civil Rights office says it needs more funding for the Olympics](https://laist.com/news/politics/diminished-by-budget-cuts-las-civil-rights-office-says-it-needs-more-funding-for-the-olympics)
-
-via The LAist · 2026-11-18
-
-City staff wants nearly $700,000 to grow capacity during the summer of 2028.
-
-## [Southern California gets drenched by cold November storm](https://laist.com/news/climate-environment/cold-storm-november-southern-california)
-
-via The LAist · 2026-11-18, updated 2026-11-20
-
-Heavy rain caused flooding across L.A. County on Thursday. Evacuation warnings have been lifted.
 

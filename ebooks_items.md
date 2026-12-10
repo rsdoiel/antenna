@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Sat, 05 Dec 2026 22:32:22 GMT
 aggregateOf: "ebooks.md"
-dateModified: Mon, 07 Dec 2026 14:45:51 GMT
-itemCount: 5
+dateModified: Thu, 10 Dec 2026 14:52:22 GMT
+itemCount: 4
 generator: antenna/0.2.3
 ---
 
@@ -18,7 +18,7 @@ A collection of children’s poems dedicated to and prominently featuring the au
 
 ## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
 
-via Standard Books · 2026-12-01, updated 2026-12-02
+via Standard Books · 2026-12-01, updated 2026-12-08
 
 The union of two young lovers is threatened by a scheming monk.
 
@@ -30,13 +30,7 @@ Philosopher David Hume argues that the general principles of morality are to be 
 
 ## [Confessions of Zeno](https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete)
 
-via Standard Books · 2026-11-20, updated 2026-11-24
+via Standard Books · 2026-11-20, updated 2026-12-08
 
 To quit smoking, a man writes his memoirs.
-
-## [The Duke of York’s Steps](https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps)
-
-via Standard Books · 2026-11-18, updated 2026-12-01
-
-After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.
 

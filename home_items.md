@@ -1,18 +1,184 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Wed, 09 Dec 2026 01:03:25 GMT
+pubDate: Thu, 10 Dec 2026 01:19:34 GMT
 aggregateOf: "home.md"
-dateModified: Wed, 09 Dec 2026 14:51:22 GMT
-itemCount: 376
+dateModified: Thu, 10 Dec 2026 14:50:50 GMT
+itemCount: 370
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
 
+## [What Those Strange Wasps Emerging From Butterfly Chrysalises in Pennsylvania Actually Are](https://ownyardlife.com/what-those-strange-wasps-emerging-from-butterfly-chrysalises-in-pennsylvania-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Butterfly chrysalises are usually associated with one of nature’s most recognizable transformations. Inside the protective casing, a caterpillar undergoes a ...
+
+[Read more](https://ownyardlife.com/what-those-strange-wasps-emerging-from-butterfly-chrysalises-in-pennsylvania-actually-are/#more-71100 "What Those Strange Wasps Emerging From Butterfly Chrysalises in Pennsylvania Actually Are")
+
+The post [What Those Strange Wasps Emerging From Butterfly Chrysalises in Pennsylvania Actually Are](https://ownyardlife.com/what-those-strange-wasps-emerging-from-butterfly-chrysalises-in-pennsylvania-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Wasp-Like Insects With Praying Mantis Arms in North Carolina Actually Are](https://ownyardlife.com/what-those-strange-wasp-like-insects-with-praying-mantis-arms-in-north-carolina-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+North Carolina’s gardens, woodland edges, and grassy clearings support many insects that can be difficult to identify at first glance. ...
+
+[Read more](https://ownyardlife.com/what-those-strange-wasp-like-insects-with-praying-mantis-arms-in-north-carolina-actually-are/#more-71093 "What Those Strange Wasp-Like Insects With Praying Mantis Arms in North Carolina Actually Are")
+
+The post [What Those Strange Wasp-Like Insects With Praying Mantis Arms in North Carolina Actually Are](https://ownyardlife.com/what-those-strange-wasp-like-insects-with-praying-mantis-arms-in-north-carolina-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Fuzzy Bee-Like Insects With Clear Wings Around Illinois Gardens Actually Are](https://ownyardlife.com/what-those-fuzzy-bee-like-insects-with-clear-wings-around-illinois-gardens-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Illinois gardeners sometimes notice what appears to be a small bumblebee hovering over flowers without ever landing. Its body is ...
+
+[Read more](https://ownyardlife.com/what-those-fuzzy-bee-like-insects-with-clear-wings-around-illinois-gardens-actually-are/#more-71086 "What Those Fuzzy Bee-Like Insects With Clear Wings Around Illinois Gardens Actually Are")
+
+The post [What Those Fuzzy Bee-Like Insects With Clear Wings Around Illinois Gardens Actually Are](https://ownyardlife.com/what-those-fuzzy-bee-like-insects-with-clear-wings-around-illinois-gardens-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Black Slug-Like Creatures Eating Garden Leaves in Ohio Actually Are](https://ownyardlife.com/what-those-tiny-black-slug-like-creatures-eating-garden-leaves-in-ohio-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Ohio homeowners sometimes discover strange, shiny creatures crawling across the leaves of pear, cherry, or ornamental plum trees. They look ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-black-slug-like-creatures-eating-garden-leaves-in-ohio-actually-are/#more-71079 "What Those Tiny Black Slug-Like Creatures Eating Garden Leaves in Ohio Actually Are")
+
+The post [What Those Tiny Black Slug-Like Creatures Eating Garden Leaves in Ohio Actually Are](https://ownyardlife.com/what-those-tiny-black-slug-like-creatures-eating-garden-leaves-in-ohio-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those White Fuzzy Ant-Like Insects Wandering Across New Mexico Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-new-mexico-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+New Mexico’s open landscapes can produce some surprising insect encounters. Along dry roadsides, sandy trails, desert gardens, and patches of ...
+
+[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-new-mexico-actually-are/#more-71072 "What Those White Fuzzy Ant-Like Insects Wandering Across New Mexico Actually Are")
+
+The post [What Those White Fuzzy Ant-Like Insects Wandering Across New Mexico Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-new-mexico-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those White Fuzzy Ant-Like Insects Wandering Across Utah Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-utah-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Southern Utah’s dry landscapes contain plenty of insects that are easy to overlook, but some are almost impossible to mistake ...
+
+[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-utah-actually-are/#more-71065 "What Those White Fuzzy Ant-Like Insects Wandering Across Utah Actually Are")
+
+The post [What Those White Fuzzy Ant-Like Insects Wandering Across Utah Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-utah-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those White Fuzzy Ant-Like Insects Wandering Across Nevada Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-nevada-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Across Nevada’s dry washes, sandy trails, rocky desert margins, and open ground, some unusual insects can look like tiny pieces ...
+
+[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-nevada-actually-are/#more-71059 "What Those White Fuzzy Ant-Like Insects Wandering Across Nevada Actually Are")
+
+The post [What Those White Fuzzy Ant-Like Insects Wandering Across Nevada Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-nevada-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those White Fuzzy Ant-Like Insects Wandering Across California Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-california-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+California’s trails, dry hillsides, sandy washes, and desert paths are home to some insects that look almost too unusual to ...
+
+[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-california-actually-are/#more-71054 "What Those White Fuzzy Ant-Like Insects Wandering Across California Actually Are")
+
+The post [What Those White Fuzzy Ant-Like Insects Wandering Across California Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-california-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-texas-actually-are/)
+
+via Yard Life blog · 2026-12-10
+
+Across Texas, homeowners sometimes notice unusual white or gray insects moving quickly over bare soil, gravel, sandy paths, and patches ...
+
+[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-texas-actually-are/#more-71047 "What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actually Are")
+
+The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-texas-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
+
+via The Gardener's Path · 2026-12-09
+
+Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
+
+The post [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [5 Holiday Decorating Hacks Designers Swear by](https://sunset.com/home-garden/design/holiday-decorating-hacks)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+Two designers share the holiday decorating hacks they swear by year after year. Use their tips for an effortless, festive space..
+
+## [These Wellness Gift Ideas Will Supercharge Their Daily Routines](https://sunset.com/lifestyle/shopping/wellness-gifts)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+We've come a long way when it comes to wellness products. There are so many high-tech devices that can help you live a healthier life.
+
+## [The Best Gifts for Gardeners, According to Sunset’s Garden Editor](https://sunset.com/home/gifts-for-gardeners)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+No matter your budget, these gifts will make your favorite green thumb's holiday merry and bright. Tools, gear, and other gifts for gardeners.
+
+## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
+
+## [The Gifts Even the Most Discerning Design Enthusiast Will Appreciate](https://sunset.com/lifestyle/shopping/design-gifts)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+Get the design enthusiast in your life these stylish and useful design gifts, from kitchen goods to accessories.
+
+## [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/)
+
+via Family Handyman Blog · 2026-12-09
+
+Do ceiling fans with more blades work better? Here's how the number of fan blades affects airflow, noise, energy efficiency, and performance.
+
+The post [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
+
+## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
+
+## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
+
+## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
+
+## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-10
+
+There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
+
 ## [How This Tiny South Carolina Beetle Can Change From Bright Gold to a Dull Color](https://ownyardlife.com/how-this-tiny-south-carolina-beetle-can-change-from-bright-gold-to-a-dull-color/)
 
-via Yard Life blog · 2026-12-09
+via Yard Life blog · 2026-12-09, updated 2026-12-10
 
 Among the leaves of sweet potato vines and wild morning glories in South Carolina, a tiny beetle can sometimes look ...
 
@@ -118,9 +284,15 @@ Across Ohio’s woodlands, gardens, and suburban neighborhoods, small songbirds 
 
 The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
+## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
+
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
+
+Pottery Barn just launched a collaboration with the Four Sixes Ranch, the Texas ranch co-owned by Yellowstone creator Taylor Sheridan.
+
 ## [The Food Trends Chefs Are Ready to Leave Behind in 2026](https://sunset.com/food-wine/outdated-food-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
 
 Chefs share the outdated food trends they want to leave behind in 2027, like Dubai chocolate and caviar on everything. Plus, they share what's in.
 
@@ -132,21 +304,27 @@ Wooden nails could be a more sustainable alternative to steel nails. Here's how 
 
 The post [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
+## [What Is Fifth Season Gardening? How to Prepare Your Garden for the Season Ahead](https://sunset.com/home-garden/garden-basics/fifth-season-gardening)
+
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
+
+Fifth season gardening isn't tied to a particular month or date on the calendar. It's that transitional window when you should do forgotten tasks.
+
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
 
 Home Tours, Decorating & Design This 1920s Spanish-Style Brentwood House Was Completely Overhauled Without Changing Its Square Footage The designers say it was a “highly surgical renovation.” Read more: This 1920s Spanish-Style… [Read More](https://sunset.com/)
 
 ## [Alex Trebek’s Historic 577-Acre California Ranch Is Going to Auction](https://sunset.com/home-garden/real-estate/alex-trebek-california-ranch-auction)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
 
 Late Jeopardy! host Alex Trebek’s California Ranch went on the market earlier in 2026, and at the end of 2026, it’s going to auction
 
 ## [This 1920s Spanish-Style Brentwood House Was Completely Overhauled Without Changing Its Square Footage](https://sunset.com/home-garden/home-tours/spanish-style-brentwood-house-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
 
 The homeowners of this Brentwood house wanted a comprehensive remodel, but didn’t want to add any square footage.
 
@@ -176,21 +354,15 @@ The post [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack Y
 
 ## [California Peony Company: A Flower Farm with Breathtaking Views](https://californiagrown.org/blog/california-peony-company/)
 
-via California Grown · 2026-12-08
+via California Grown · 2026-12-08, updated 2026-12-09
 
 In early June, one Siskiyou County flower farm – California Peony Company – boasts one of the most breathtaking views imaginable. Considering that they’re based in California – a state renowned for its diverse beauty – that’s quite a feat. Imagine over 30,000 peony plants, covered in showy blooms in shades ranging from soft white \[…\]
 
 The post [California Peony Company: A Flower Farm with Breathtaking Views](https://californiagrown.org/blog/california-peony-company/) appeared first on [California Grown](https://californiagrown.org).
 
-## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
-
-Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
-
 ## [Why Is Everyone Drinking Their Dessert Now?](https://sunset.com/food-wine/wine-pairings/sweet-cocktails-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-10
 
 Sweet cocktails are the latest drink trend. Bartenders share why they're crafting dessert-inspired drinks right now.
 
@@ -310,7 +482,7 @@ The post [What Bathroom Trends Are In for 2027, and What to Leave Behind in 2026
 
 ## [The Ultimate Kid-Friendly Carlsbad Guide for Your Next Legoland Visit](https://sunset.com/travel/travel-tips/kid-friendly-guide-to-san-diego-legoland)
 
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-10
 
 Tips for a stress-free visit to Legoland plus best places to see and stay when you want to venture outside of the park.
 
@@ -324,13 +496,13 @@ The post [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardene
 
 ## [Crab Pot Christmas Trees and Boat Parades Make These Secret Coastal Towns Worth a Holiday Trip](https://sunset.com/travel/best-coastal-christmas-towns-lighted-boat-parade)
 
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-10
 
 Swap the snow for seaside cheer this season in these Western towns that celebrate Christmas with lighted boat parades and more.
 
 ## [6 Holiday Card Tips You Should Know Before Mailing Yours Out](https://sunset.com/lifestyle/holiday-card-etiquette-tips)
 
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-09
+via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-10
 
 There are a few holiday card etiquette tips to keep in mind to make the mailing process a lot easier. An expert tells us the dos and don'ts.
 
@@ -459,12 +631,6 @@ Something unusual can happen on a Michigan winter afternoon when the snow has ba
 [Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-michigan-snow-actually-are/#more-70845 "What Those Tiny Black Bugs Jumping on Michigan Snow Actually Are")
 
 The post [What Those Tiny Black Bugs Jumping on Michigan Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-michigan-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [5 Holiday Decorating Hacks Designers Swear by](https://sunset.com/home-garden/design/holiday-decorating-hacks)
-
-via Sunset Magazine - Living in the West · 2026-12-06, updated 2026-12-09
-
-Two designers share the holiday decorating hacks they swear by year after year. Use their tips for an effortless, festive space..
 
 ## [10 Hidden Secrets About Legless Lizards That Surprise South Carolina Homeowners](https://ownyardlife.com/10-hidden-secrets-about-legless-lizards-that-surprise-south-carolina-homeowners/)
 
@@ -864,12 +1030,6 @@ via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
 
 Congratulations to this year’s winners of the 2024 Sunset International Spirits Competition.
 
-## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
-
-From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
-
 ## [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/)
 
 via Yard Life blog · 2026-12-03, updated 2026-12-04
@@ -972,7 +1132,7 @@ The post [What Happens When Coyotes Encounter Your Dog in Florida](https://ownya
 
 ## [You Can Buy Meat Online Direct From These California Farmers](https://californiagrown.org/blog/buy-meat-online/)
 
-via California Grown · 2026-12-02, updated 2026-12-08
+via California Grown · 2026-12-02, updated 2026-12-09
 
 California is famous for fresh farm-to-table produce…but what about ranch-to-table? California’s small meat producers are encouraging shoppers to buy meat online, with direct-to-consumer businesses that revolve around relationships and transparency. Here in California, origin matters. Supporting California farmers and producers not only strengthens the local economy. It also helps ensure you’re choosing the highest-quality produce \[…\]
 
@@ -1148,12 +1308,6 @@ Something small and brightly colored may be moving across the ground in an Arizo
 
 The post [What Most Arizona Residents Don’t Know About the Venomous Female Velvet Ant](https://ownyardlife.com/what-most-arizona-residents-dont-know-about-the-venomous-female-velvet-ant/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
-## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
-
-via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
-
-Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
-
 ## [The White House Just Revealed Its 2026 Christmas Decor—And There’s a Surprising Twist](https://www.familyhandyman.com/article/white-house-christmas-decor-2026/)
 
 via Family Handyman Blog · 2026-12-01, updated 2026-12-09
@@ -1211,12 +1365,6 @@ From freshly roasted beans to a milk frother, here’s what to keep on hand to m
 via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
 
 Professional chefs share the best way to preserve Thanksgiving leftovers and make them last and taste fresh.
-
-## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
-
-via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
-
-There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
 
 ## [What Most Florida Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-velvet-ant-venom/)
 
@@ -1980,18 +2128,6 @@ via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
 
 Discover the best holiday light displays at botanical gardens, arboretums, and outdoor destinations across the West.
 
-## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
-
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
-
-From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
-
-## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
-
-via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-12-01
-
-Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
-
 ## [These Hacks Will Save You Time on Thanksgiving Day](https://sunset.com/food-wine/time-saving-thanksgiving-tips)
 
 via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-30
@@ -2306,7 +2442,7 @@ For your next island vacation, book a stay at one of these best hotels in Hawaii
 
 ## [Howard Hatch: A Sacramento History Museum Viral Sensation](https://californiagrown.org/blog/howard-hatch-sacramento-history-museums-viral-sensation/)
 
-via California Grown · 2026-11-23, updated 2026-12-08
+via California Grown · 2026-11-23, updated 2026-12-09
 
 With a printing press, a quick wit, and his signature CA GROWN button, this beloved Sacramento History Museum volunteer proves that some things never go out of style. Meet the man who might be California Grown’s most recognizable fan. At the Sacramento History Museum, history isn’t just something you read about. It’s something you can \[…\]
 
@@ -3061,192 +3197,4 @@ In Louisiana, tiny worm-like creatures crawling around a bathroom drain can appe
 [Read more](https://ownyardlife.com/what-those-tiny-worms-crawling-around-louisiana-bathroom-drains-actually-are/#more-69632 "What Those Tiny Worms Crawling Around Louisiana Bathroom Drains Actually Are")
 
 The post [What Those Tiny Worms Crawling Around Louisiana Bathroom Drains Actually Are](https://ownyardlife.com/what-those-tiny-worms-crawling-around-louisiana-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Follow the Leader](https://www.cnps.org/flora-magazine/bruce-ehlers-encinitas-native-plants-interview/)
-
-via California Native Plants Society · 2026-11-18, updated 2026-11-25
-
-Months after his city enshrined native plants in the law, Mayor Bruce Ehlers looks ahead to a bright future for biodiversity in Encinitas.
-
-The post [Follow the Leader](https://www.cnps.org/flora-magazine/bruce-ehlers-encinitas-native-plants-interview/) appeared first on [California Native Plant Society](https://www.cnps.org).
-
-## [How to Acclimate Plants for Winter Indoors](https://gardenerspath.com/plants/houseplants/acclimate-plants-indoors/)
-
-via The Gardener's Path · 2026-11-18, updated 2026-11-28
-
-If you take some of your houseplants outside to spend the summer months on the patio or in the garden, you'll need to plan ahead before you bring them back indoors. As the temperatures drop, follow these top tips for acclimating your plants to the indoor environment to ensure a smooth transition. Read more now.
-
-The post [How to Acclimate Plants for Winter Indoors](https://gardenerspath.com/plants/houseplants/acclimate-plants-indoors/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [The Reason Some Parking Lots Have Angled Spaces Instead of Straight Ones](https://www.familyhandyman.com/article/parking-lots-angled-spaces/)
-
-via Family Handyman Blog · 2026-11-18, updated 2026-12-07
-
-Diagonal parking spaces can make parking easier, but there's a trade-off. Learn why lots use them and how they affect traffic flow and safety.
-
-The post [The Reason Some Parking Lots Have Angled Spaces Instead of Straight Ones](https://www.familyhandyman.com/article/parking-lots-angled-spaces/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Coast With the Most](https://www.cnps.org/flora-magazine/hadley-gardens-ferndale-spotlight/)
-
-via California Native Plants Society · 2026-11-18, updated 2026-11-25
-
-Hadley Gardens offers a lush, whimsical native plant oasis in Humboldt County
-
-The post [Coast With the Most](https://www.cnps.org/flora-magazine/hadley-gardens-ferndale-spotlight/) appeared first on [California Native Plant Society](https://www.cnps.org).
-
-## [Farm to School – How California Connects Farms and Schools](https://californiagrown.org/blog/what-is-farm-to-school-california/)
-
-via California Grown · 2026-11-18, updated 2026-12-08
-
-From taste tests to school gardens, here’s how Farm to School puts California-grown food on lunch trays and gives California farmers a market they can count on. Farm to School puts California-grown food on school lunch trays and sparks curiosity about where it’s grown. In practice, that can mean a California-grown persimmon in the cafeteria, \[…\]
-
-The post [Farm to School – How California Connects Farms and Schools](https://californiagrown.org/blog/what-is-farm-to-school-california/) appeared first on [California Grown](https://californiagrown.org).
-
-## [What Is California Grown? What the CA GROWN Logo Means](https://californiagrown.org/blog/what-is-california-grown/)
-
-via California Grown · 2026-11-18, updated 2026-12-08
-
-For 25 years, the blue-and-gold CA GROWN license plate has connected shoppers with California agriculture. But what is California Grown? Here’s what the logo means, what grows in the Golden State, and how to find California-grown products year-round. California Grown turns 25 this year, but you’ve likely seen the logo longer than you’ve known what \[…\]
-
-The post [What Is California Grown? What the CA GROWN Logo Means](https://californiagrown.org/blog/what-is-california-grown/) appeared first on [California Grown](https://californiagrown.org).
-
-## [Spork Food Hub Links California Farms to Big Buyers](https://californiagrown.org/blog/spork-food-hub/)
-
-via California Grown · 2026-11-18, updated 2026-12-08
-
-Meet Spork Food Hub, the farmer-owned Davis food hub that pools produce from California family farms so schools, hospitals, and other large kitchens can buy local. Spork Food Hub helps small California farms sell to customers far bigger than any one of them could serve alone. The farmer-owned food hub in Davis gathers produce from \[…\]
-
-The post [Spork Food Hub Links California Farms to Big Buyers](https://californiagrown.org/blog/spork-food-hub/) appeared first on [California Grown](https://californiagrown.org).
-
-## [CDFA-funded food hub in Riverside serves Spanish-speaking, small-scale farmers](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/18/cdfa-funded-food-hub-in-riverside-serves-spanish-speaking-small-scale-farmers/)
-
-via Calfifornia Dept. Aggriculture blog · 2026-11-18, updated 2026-12-04
-
-Raul & Family Farms recently held a grand opening event for its new food hub, Centro de Agricultura, in Riverside, funded through the CDFA Farm to Community Food Hubs Grant Program and federal funding. Centro de Agricultura features a new … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/18/cdfa-funded-food-hub-in-riverside-serves-spanish-speaking-small-scale-farmers/)
-
-The post [CDFA-funded food hub in Riverside serves Spanish-speaking, small-scale farmers](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/11/18/cdfa-funded-food-hub-in-riverside-serves-spanish-speaking-small-scale-farmers/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
-
-## [These Advent Calendars Make the Countdown to Christmas Even Better](https://sunset.com/lifestyle/shopping/best-advent-calendars)
-
-via Sunset Magazine - Living in the West · 2026-11-18, updated 2026-11-20
-
-From morning coffee to evening pampering, these advent calendars calendars will bring a little holiday fun.
-
-## [This Is the Secret to a Successful Thanksgiving Gathering](https://sunset.com/food-wine/how-to-simplify-thanksgiving)
-
-via Sunset Magazine - Living in the West · 2026-11-18, updated 2026-11-20
-
-The key to hosting a successful Thanskgiving is keeping things simple. Professional chefs share how to simplify Thanksgiving.
-
-## [25 Last-Minute Thanksgiving Prep Tips from Professional Chefs](https://sunset.com/food-wine/last-minute-thanksgiving-tips)
-
-via Sunset Magazine - Living in the West · 2026-11-18, updated 2026-11-20
-
-Don't stress while prepping and cooking your Thanksgiving meal. Professional chefs share their best last-minute Thanksgiving tips.
-
-## [I Survived Survival School, and Here’s What I Learned to Take with Me on a Hike](https://sunset.com/travel/hiking-survival-kit)
-
-via Sunset Magazine - Living in the West · 2026-11-18, updated 2026-11-20
-
-Even if you're just going on a short hike, you need to be prepared for an emergency. Here's what to pack in your hiking survival kit.
-
-## [10 Porcupine Secrets Most New Hampshire Residents Never Knew](https://ownyardlife.com/10-porcupine-secrets-most-new-hampshire-residents-never-knew/)
-
-via Yard Life blog · 2026-11-18
-
-In New Hampshire, a slow-moving animal climbing a tree or sitting quietly among the branches can be easy to mistake ...
-
-[Read more](https://ownyardlife.com/10-porcupine-secrets-most-new-hampshire-residents-never-knew/#more-69625 "10 Porcupine Secrets Most New Hampshire Residents Never Knew")
-
-The post [10 Porcupine Secrets Most New Hampshire Residents Never Knew](https://ownyardlife.com/10-porcupine-secrets-most-new-hampshire-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Mink Facts Most Wisconsin Residents Never Discover](https://ownyardlife.com/10-mink-facts-most-wisconsin-residents-never-discover/)
-
-via Yard Life blog · 2026-11-18
-
-Along Wisconsin’s rivers, lakes, marshes, and wooded shorelines, a small dark animal sometimes slips between the reeds and disappears beneath ...
-
-[Read more](https://ownyardlife.com/10-mink-facts-most-wisconsin-residents-never-discover/#more-69618 "10 Mink Facts Most Wisconsin Residents Never Discover")
-
-The post [10 Mink Facts Most Wisconsin Residents Never Discover](https://ownyardlife.com/10-mink-facts-most-wisconsin-residents-never-discover/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Bizarre Mole Cricket Facts That Surprise Florida Homeowners](https://ownyardlife.com/10-bizarre-mole-cricket-facts-that-surprise-florida-homeowners/)
-
-via Yard Life blog · 2026-11-18
-
-In Florida, a patch of lawn can sometimes show signs of trouble without any obvious insect being visible. Grass may ...
-
-[Read more](https://ownyardlife.com/10-bizarre-mole-cricket-facts-that-surprise-florida-homeowners/#more-69611 "10 Bizarre Mole Cricket Facts That Surprise Florida Homeowners")
-
-The post [10 Bizarre Mole Cricket Facts That Surprise Florida Homeowners](https://ownyardlife.com/10-bizarre-mole-cricket-facts-that-surprise-florida-homeowners/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Camel Cricket Behaviors Most Tennessee Homeowners Never Notice](https://ownyardlife.com/10-camel-cricket-behaviors-most-tennessee-homeowners-never-notice/)
-
-via Yard Life blog · 2026-11-18
-
-In Tennessee, a strange insect sometimes appears in basements, crawl spaces, garages, and other damp corners of a home. It ...
-
-[Read more](https://ownyardlife.com/10-camel-cricket-behaviors-most-tennessee-homeowners-never-notice/#more-69604 "10 Camel Cricket Behaviors Most Tennessee Homeowners Never Notice")
-
-The post [10 Camel Cricket Behaviors Most Tennessee Homeowners Never Notice](https://ownyardlife.com/10-camel-cricket-behaviors-most-tennessee-homeowners-never-notice/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 American Kestrel Behaviors That Reveal Their Hidden Hunting Skills in Kansas](https://ownyardlife.com/10-american-kestrel-behaviors-that-reveal-their-hidden-hunting-skills-in-kansas/)
-
-via Yard Life blog · 2026-11-18
-
-Across Kansas, a small bird perched on a roadside wire or hovering above a grassy field can be easy to ...
-
-[Read more](https://ownyardlife.com/10-american-kestrel-behaviors-that-reveal-their-hidden-hunting-skills-in-kansas/#more-69597 "10 American Kestrel Behaviors That Reveal Their Hidden Hunting Skills in Kansas")
-
-The post [10 American Kestrel Behaviors That Reveal Their Hidden Hunting Skills in Kansas](https://ownyardlife.com/10-american-kestrel-behaviors-that-reveal-their-hidden-hunting-skills-in-kansas/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 American Woodcock Facts That Surprise Pennsylvania Residents](https://ownyardlife.com/10-american-woodcock-facts-that-surprise-pennsylvania-residents/)
-
-via Yard Life blog · 2026-11-18
-
-In Pennsylvania, an unusual bird moving through a damp woodland clearing may look more like a tiny ball of feathers ...
-
-[Read more](https://ownyardlife.com/10-american-woodcock-facts-that-surprise-pennsylvania-residents/#more-69590 "10 American Woodcock Facts That Surprise Pennsylvania Residents")
-
-The post [10 American Woodcock Facts That Surprise Pennsylvania Residents](https://ownyardlife.com/10-american-woodcock-facts-that-surprise-pennsylvania-residents/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Armadillo Secrets That Surprise Texas Homeowners](https://ownyardlife.com/10-armadillo-secrets-that-surprise-texas-homeowners/)
-
-via Yard Life blog · 2026-11-18
-
-In Texas, a patch of freshly disturbed soil near a flower bed can reveal that an unexpected visitor has been ...
-
-[Read more](https://ownyardlife.com/10-armadillo-secrets-that-surprise-texas-homeowners/#more-69583 "10 Armadillo Secrets That Surprise Texas Homeowners")
-
-The post [10 Armadillo Secrets That Surprise Texas Homeowners](https://ownyardlife.com/10-armadillo-secrets-that-surprise-texas-homeowners/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Muskrat Behaviors That Reveal Their Hidden Lives in Minnesota](https://ownyardlife.com/10-muskrat-behaviors-that-reveal-their-hidden-lives-in-minnesota/)
-
-via Yard Life blog · 2026-11-18
-
-In Minnesota, a small ripple moving across a quiet pond may be the only sign that something is swimming beneath ...
-
-[Read more](https://ownyardlife.com/10-muskrat-behaviors-that-reveal-their-hidden-lives-in-minnesota/#more-69576 "10 Muskrat Behaviors That Reveal Their Hidden Lives in Minnesota")
-
-The post [10 Muskrat Behaviors That Reveal Their Hidden Lives in Minnesota](https://ownyardlife.com/10-muskrat-behaviors-that-reveal-their-hidden-lives-in-minnesota/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Strange Opossum Behaviors That Surprise Virginia Homeowners](https://ownyardlife.com/10-strange-opossum-behaviors-that-surprise-virginia-homeowners/)
-
-via Yard Life blog · 2026-11-18
-
-In Virginia, an unusual visitor moving across a backyard after dark may look like a giant rat with a pointed ...
-
-[Read more](https://ownyardlife.com/10-strange-opossum-behaviors-that-surprise-virginia-homeowners/#more-69569 "10 Strange Opossum Behaviors That Surprise Virginia Homeowners")
-
-The post [10 Strange Opossum Behaviors That Surprise Virginia Homeowners](https://ownyardlife.com/10-strange-opossum-behaviors-that-surprise-virginia-homeowners/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [10 Fisher Secrets Most Maine Residents Never Knew](https://ownyardlife.com/10-fisher-secrets-most-maine-residents-never-knew/)
-
-via Yard Life blog · 2026-11-18
-
-In Maine, a shadow moving quickly between trees can disappear before most people have time to identify it. The animal ...
-
-[Read more](https://ownyardlife.com/10-fisher-secrets-most-maine-residents-never-knew/#more-69562 "10 Fisher Secrets Most Maine Residents Never Knew")
-
-The post [10 Fisher Secrets Most Maine Residents Never Knew](https://ownyardlife.com/10-fisher-secrets-most-maine-residents-never-knew/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

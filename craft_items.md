@@ -1,14 +1,30 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 09 Dec 2026 10:14:00 GMT
+pubDate: Wed, 09 Dec 2026 18:28:02 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 09 Dec 2026 14:51:19 GMT
-itemCount: 35
+dateModified: Thu, 10 Dec 2026 14:50:48 GMT
+itemCount: 34
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
+
+via Popular Woodworking · 2026-12-09
+
+![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
+
+[Source](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
+
+## [Close-Quarters Clamping](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
+
+via Popular Woodworking · 2026-12-09
+
+![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_16012_009-1024x768.jpg)An F-style clamp works well for getting into tight spaces, but how do you turn the handle? The answer: Just drill a couple of holes through it and insert a...
+
+[Source](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
@@ -18,7 +34,7 @@ A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we
 
 ## [Spilling the Tea](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
 
-via Popular Woodworking · 2026-12-08
+via Popular Woodworking · 2026-12-08, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102949/5e8fa8c9-b597-4fe2-b675-030d2d048cce_2016x1512-768x1024.jpg)Sassafras tea. When I was a child my mother would take us on walks in the woods. These were not ordinary strolls but nature immersion walks. My mother was an...
 
@@ -26,7 +42,7 @@ via Popular Woodworking · 2026-12-08
 
 ## [Higonokami Marking Knife Review](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
 
-via Popular Woodworking · 2026-12-08
+via Popular Woodworking · 2026-12-08, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/08103753/templetool-copy-1024x768.jpg)Tool: Japanese Marking Knife — Higonokami Shop Now Manufacturer: Temple Tool Co MSRP: $72.50 I love a product with a backstory, and this marking knife from Temple Tool Co. certainly has...
 
@@ -34,7 +50,7 @@ via Popular Woodworking · 2026-12-08
 
 ## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
 
-via Popular Woodworking · 2026-12-07, updated 2026-12-08
+via Popular Woodworking · 2026-12-07, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
 
@@ -42,7 +58,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-08
 
 ## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 
-via Popular Woodworking · 2026-12-07, updated 2026-12-08
+via Popular Woodworking · 2026-12-07, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
 
@@ -56,7 +72,7 @@ This might be my favorite of the projects I made for our book “Smalls: 18 Well
 
 ## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 
-via Popular Woodworking · 2026-12-04, updated 2026-12-08
+via Popular Woodworking · 2026-12-04, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
 
@@ -64,7 +80,7 @@ via Popular Woodworking · 2026-12-04, updated 2026-12-08
 
 ## [Rules for Sanding Wood](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-08
+via Popular Woodworking · 2026-12-03, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/0710-ff-3-6_block_sanding-1-1024x768.jpg)Material and finish choice help dictate grit progression. The objective of sanding wood is to remove mill marks, which are caused by woodworking machines, and to remove other flaws such...
 
@@ -72,7 +88,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-08
 
 ## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
 
-via Popular Woodworking · 2026-12-03, updated 2026-12-08
+via Popular Woodworking · 2026-12-03, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
 
@@ -80,7 +96,7 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-08
 
 ## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
 
-via Popular Woodworking · 2026-12-02, updated 2026-12-08
+via Popular Woodworking · 2026-12-02, updated 2026-12-09
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
 
@@ -255,26 +271,4 @@ via Popular Woodworking · 2026-11-19, updated 2026-11-25
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17091115/gemini_generated_patricks-table-768x1024.jpeg)Not every student who walks into a live-edge workshop is starting from scratch. Patrick arrived at Snow Farm already an experienced hobbyist woodworker, eager to push beyond basic joinery and...
 
 [Source](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-4-faceted-walnut-and-finding-the-right-stance/)
-
-## [Lantern of Candlelight](https://www.popularwoodworking.com/projects/lantern-of-candlelight/)
-
-via Popular Woodworking · 2026-11-18, updated 2026-11-25
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/17120730/aw173_lantern_1_opener-copy-1024x768.jpg)Six pieces of wood, a free weekend and a bit of ingenuity, lights your way in the night. During the civil War, soldiers didn’t have flashlights to light their paths...
-
-[Source](https://www.popularwoodworking.com/projects/lantern-of-candlelight/)
-
-## [The Wild Origin Story of ‘The Joiner & Cabinet Maker’](https://blog.lostartpress.com/2026/11/18/the-wild-origin-story-of-the-joiner-cabinet-maker/)
-
-via Lost Arg Press blog · 2026-11-18, updated 2026-12-06
-
-The story behind “The Joiner & Cabinet Maker” is what keeps me digging through archives, bookstores and libraries for old books and manuscripts about woodworking. Despite all of our technology and vast resources, there are still important books out there that have been completely forgotten. And “The Joiner & Cabinet Maker” was one of them....
-
-## [Woodpeckers In-Dexable Thin Rip Guide](https://www.popularwoodworking.com/toolreviews/woodpeckers-in-dexable-thin-rip-guide/)
-
-via Popular Woodworking · 2026-11-18, updated 2026-11-23
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/18094725/newtools-2-copy-1024x768.jpg)Tool: In-Dexable Thin Rip Guide Shop Now Manufacturer: Woodpeckers MSRP: $59.99 Sometimes, a simple jig can turn a headache of a task into a straightforward one. Ripping the thin strips for the...
-
-[Source](https://www.popularwoodworking.com/toolreviews/woodpeckers-in-dexable-thin-rip-guide/)
 

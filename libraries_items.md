@@ -1,14 +1,72 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Wed, 09 Dec 2026 13:00:21 GMT
+pubDate: Thu, 10 Dec 2026 14:44:52 GMT
 aggregateOf: "libraries.md"
-dateModified: Wed, 09 Dec 2026 14:51:33 GMT
-itemCount: 74
+dateModified: Thu, 10 Dec 2026 14:51:01 GMT
+itemCount: 78
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
+
+via Ithaka S+R · 2026-12-10
+
+As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
+
+The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
+
+## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
+
+via Library of Congress · 2026-12-10
+
+Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
+
+## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
+
+via Aaron Tay's Musings about Librarianship · 2026-12-10
+
+A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
+
+## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
+
+via Scholarly Kitchen · 2026-12-10, updated 2026-12-09
+
+SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
+
+The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
+
+via CORE blog · 2026-12-09
+
+Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 … [Continue reading Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
+
+## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
+
+via Internet Archive Blog · 2026-12-09
+
+Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
+
+The post [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
+
+via Library Jounral · 2026-12-09
+
+From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
+
+The post [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/)
+
+via Ithaka S+R · 2026-12-09, updated 2026-12-10
+
+Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses \[…\]
+
+The post [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
 
 ## [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
 
@@ -28,7 +86,7 @@ The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “R
 
 ## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
 
-via Scholarly Kitchen · 2026-12-09, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-09
 
 Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
 
@@ -72,7 +130,7 @@ The post [Cleveland Public Library Launches Publishing Imprint For Local Writers
 
 ## [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/)
 
-via Ithaka S+R · 2026-12-08
+via Ithaka S+R · 2026-12-08, updated 2026-12-10
 
 For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.
 
@@ -88,7 +146,7 @@ The post [New Higher Education Report From PEN America Finds Deeper Censorship o
 
 ## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
 
-via Scholarly Kitchen · 2026-12-08
+via Scholarly Kitchen · 2026-12-08, updated 2026-12-09
 
 AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
 
@@ -130,15 +188,15 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-08
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-09
 
-Last Updated on December 8, 2026, 3:46 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 9, 2026, 1:24 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
 ## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
 
-via Internet Archive Blog · 2026-12-07
+via Internet Archive Blog · 2026-12-07, updated 2026-12-09
 
 In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
 
@@ -146,7 +204,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-08
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-09
 
 Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -178,13 +236,13 @@ The post [Biden’s Presidential Center to Be Housed at Wilmington Public Librar
 
 ## [Surfacing Memories of the Early Internet In Our Web Archives](https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/)
 
-via Library of Congress · 2026-12-07, updated 2026-12-04
+via Library of Congress · 2026-12-07, updated 2026-12-10
 
 In this guest post by Digital Collection Specialist Amanda Lehman, learn about examples of National Book Festival attendees' early Internet memories found in the Library's web archives.
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-09
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -208,7 +266,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-09
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -248,7 +306,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-09
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -363,7 +421,7 @@ Wellcome-commissioned report dives deeply into 48 new data resources in expanded
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-09
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -381,7 +439,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-08
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-09
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -397,7 +455,7 @@ The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)
 
 ## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-07
+via Internet Archive Blog · 2026-12-01, updated 2026-12-09
 
 Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
 
@@ -405,13 +463,13 @@ The post [Democracy’s Library Enriched with Addition of Local Government Docum
 
 ## [On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern](https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/)
 
-via Library of Congress · 2026-12-01, updated 2026-12-04
+via Library of Congress · 2026-12-01, updated 2026-12-10
 
 In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.
 
 ## [CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
 
-via CORE blog · 2026-12-01
+via CORE blog · 2026-12-01, updated 2026-12-09
 
 From 14 to 16 October 2026, CORE’s Founder & CEO, Professor Petr Knoth, joined around 500 members of the European Open Science Cloud community at the EOSC Symposium 2026 in Florence, Italy. Organised by the EOSC Association with support from the EOSC Gravity project, the symposium brought together policymakers, funders, researchers, infrastructure leaders and data … [Continue reading CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
 
@@ -425,7 +483,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-08
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-09
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -433,7 +491,7 @@ The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0
 
 ## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-07
+via Internet Archive Blog · 2026-12-01, updated 2026-12-09
 
 The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
 
@@ -497,7 +555,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-08
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-09
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -513,7 +571,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-08
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-09
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -527,7 +585,7 @@ via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
 
 ## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
 
-via Library of Congress · 2026-11-27, updated 2026-12-04
+via Library of Congress · 2026-11-27, updated 2026-12-10
 
 In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
 
@@ -683,7 +741,7 @@ The post [New Report From Open Knowledge Foundation and Wikimedia Foundation: �
 
 ## [CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 
-via CORE blog · 2026-11-25, updated 2026-12-01
+via CORE blog · 2026-11-25, updated 2026-12-09
 
 CORE is one of 12 partners in EOSC AIssistant (Agentic GenAI Open Research Assistant), a three-year Horizon Europe project coordinated by TIB, the Leibniz Information Centre for Science and Technology. TIB is also a CORE Sustaining Member. The project officially launched on 1 September 2026. EOSC AIssistant will develop AI research agents for the European … [Continue reading CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 
@@ -695,13 +753,13 @@ For years, I carefully placed books in the right locations on library shelves �
 
 ## [“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian](https://blogs.loc.gov/thesignal/2026/11/barak-stussman/)
 
-via Library of Congress · 2026-11-24, updated 2026-12-04
+via Library of Congress · 2026-11-24, updated 2026-12-10
 
 Today’s guest post is from Barak Stussman, an IT Specialist at the Library of Congress. Barak has worked at the Library of Congress for the past 28 years, supporting both information technology colleagues and librarians. As Barak nears his retirement, he reflects on his background, his unique path at the Library, and on what belonging means to him.
 
 ## [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/)
 
-via Internet Archive Blog · 2026-11-24, updated 2026-12-07
+via Internet Archive Blog · 2026-11-24, updated 2026-12-09
 
 Simon Close says The Public Song Project invites people to think of the public domain as a free archive. It’s a place where creative works from the past can be \[…\]
 
@@ -709,7 +767,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-12-08
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-09
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -717,7 +775,7 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-12-08
+via Scholarly Kitchen · 2026-11-23, updated 2026-12-09
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
@@ -747,7 +805,7 @@ A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-12-08
+via Association of Research Libraries News · 2026-11-20, updated 2026-12-09
 
 Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
@@ -755,7 +813,7 @@ The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusi
 
 ## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
 
-via Scholarly Kitchen · 2026-11-20, updated 2026-12-08
+via Scholarly Kitchen · 2026-11-20, updated 2026-12-09
 
 \[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
 
@@ -942,7 +1000,7 @@ The conversation continues with #Crossref2026 and on our [community forum](https
 
 ## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
 
-via The Meta Archivist blog · 2026-11-19, updated 2026-12-09
+via The Meta Archivist blog · 2026-11-19, updated 2026-12-10
 
 NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
 
@@ -962,7 +1020,7 @@ The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books�
 
 ## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
 
-via Scholarly Kitchen · 2026-11-19, updated 2026-12-08
+via Scholarly Kitchen · 2026-11-19, updated 2026-12-09
 
 To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
 
@@ -1039,38 +1097,4 @@ Considerations for carbon emissions (and the broader environmental and social im
 While the signs of the past couple of years suggest we’ve managed to keep our emissions in check, we’re still learning how to calculate and reduce our footprint, and we expect to continue to do so. We have found our manual data collection process to be error-prone and time-consuming, and it is difficult to figure out which factors to include in calculations. Therefore, for our 2026 report, we plan to work with an external partner.
 
 We welcome comments, suggestions, and challenges to this report and our practices that can help us improve and lower our emissions going forward.
-
-## [The Return of the Hit Count in academic AI search? Not Quite.](https://aarontay.substack.com/p/the-return-of-the-hit-count-in-academic)
-
-via Aaron Tay's Musings about Librarianship · 2026-11-18, updated 2026-12-09
-
-Why hits shown in hybrid AI search such as JSTOR Dynamic Search or Consensus should not be treated the same as a traditional database Boolean hit count.
-
-## [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to-action/)
-
-via Ithaka S+R · 2026-11-18, updated 2026-12-08
-
-Today, we are releasing the Holistic Credit Mobility Playbook and Toolkit, a collection of practical resources designed to help states, systems, and institutions better serve today’s increasingly mobile learners. Developed in collaboration with Complete College America and with support from Ascendium Education Group, these resources build on three years of research and direct engagement with higher education systems and institutional consortia.
-
-The post [From Framework to Action](https://sr.ithaka.org/blog/from-framework-to-action/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/)
-
-via Scholarly Kitchen · 2026-11-18, updated 2026-12-08
-
-Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies.
-
-The post [Guest Post — African Knowledge Production in the Global North: The African Journals Initiative](https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [The Future of the Library of Congress](https://archive.org/details/future-knowledge-episode-46)
-
-via Future Knowledge Podcast · 2026-11-18, updated 2026-12-02
-
-The Library of Congress is more than the nation’s library: it is a vital part of the infrastructure supporting research, creativity, and the circulation of knowledge. But recent leadership changes and proposals to restructure the Library and its relationship with the Copyright Office have raised important questions about its independence, mission, and future.
-
-In this discussion, copyright scholar **Blake Reid** of Colorado Law and **Kate Zwaard**, executive director of the Coalition for Networked Information and former Library of Congress leader, explore the Library’s history and institutional role, the constitutional foundations of its relationship with the Copyright Office, and the potential consequences of proposed changes. They consider what is at stake for copyright, collections, libraries, authors, and the public—and why the future of the Library of Congress matters to us all.
-
-This conversation was recorded on 10/29/2026. Watch the full video recording at: [https://archive.org/details/the-future-of-the-library-of-congress](https://archive.org/details/the-future-of-the-library-of-congress)
-
-Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
 

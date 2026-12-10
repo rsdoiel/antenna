@@ -5,7 +5,7 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>09 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>10 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -34,10 +34,10 @@
       </description>
       <source:markdown>The union of two young lovers is threatened by a scheming monk.</source:markdown>
       <dc:creator>Ann Radcliffe</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=feed" length="800704" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian_advanced.epub?source=feed" length="900116" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.kepub.epub?source=feed" length="787756" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.azw3?source=feed" length="1058896" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.epub?source=feed" length="800706" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian_advanced.epub?source=feed" length="900118" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.kepub.epub?source=feed" length="787762" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/ann-radcliffe_the-italian.azw3?source=feed" length="1058910" type="application/x-mobipocket-ebook" />
       <enclosure url="https://standardebooks.org/ebooks/ann-radcliffe/the-italian/text/single-page" length="1148917" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/ann-radcliffe/the-italian</guid>
       <category>Inquisition</category>
@@ -71,10 +71,10 @@
       </description>
       <source:markdown>To quit smoking, a man writes his memoirs.</source:markdown>
       <dc:creator>Italo Svevo</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.epub?source=feed" length="875588" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete_advanced.epub?source=feed" length="861369" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.kepub.epub?source=feed" length="802783" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.azw3?source=feed" length="1062723" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.epub?source=feed" length="875650" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete_advanced.epub?source=feed" length="861429" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.kepub.epub?source=feed" length="802839" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/italo-svevo_confessions-of-zeno_beryl-de-zoete.azw3?source=feed" length="1062733" type="application/x-mobipocket-ebook" />
       <enclosure url="https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/text/single-page" length="1007716" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete</guid>
       <category>Adultery--Fiction</category>
@@ -90,24 +90,6 @@
       <category>Smoking--Fiction</category>
       <category>Fiction</category>
       <pubDate>Fri, 20 Nov 2026 17:17:24 +0000</pubDate>
-    </item>    <item>
-      <title>The Duke of York’s Steps</title>
-      <link>https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps</link>
-      <description>
-        <![CDATA[After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.]]>
-      </description>
-      <source:markdown>After a wealthy banker’s sudden death is ruled to have been from natural causes, his daughter’s suspicions prompt a detective to take a second look at the case.</source:markdown>
-      <dc:creator>Henry Wade</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.epub?source=feed" length="851843" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps_advanced.epub?source=feed" length="1720967" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.kepub.epub?source=feed" length="789067" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/henry-wade_the-duke-of-yorks-steps.azw3?source=feed" length="922446" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/text/single-page" length="591889" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps</guid>
-      <category>Detective and mystery stories</category>
-      <category>Police--Great Britain--Fiction</category>
-      <category>Mystery</category>
-      <pubDate>Wed, 18 Nov 2026 16:55:53 +0000</pubDate>
     </item>
   </channel>
 </rss>

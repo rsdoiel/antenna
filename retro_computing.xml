@@ -5,10 +5,29 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>09 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>10 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Richard Windley introduces Velarcet</title>
+      <link>http://www.iconbar.com/comments/rss/news2440.html</link>
+      <description>
+        <![CDATA[Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2440.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas</title>
+      <link>http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas</link>
+      <description>
+        <![CDATA[<p>Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.</p>]]>
+      </description>
+      <source:markdown>Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://2c3039715f147605fe2f89b52584bc55</guid>
+      <pubDate>Wed, 09 Dec 2026 16:28:01 +0000</pubDate>
+    </item>    <item>
       <title>RISC OS &#39;Advent&#39; Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium</title>
       <link>http://www.iconbar.com/comments/rss/news2443.html</link>
       <description>
@@ -26,6 +45,17 @@
       <source:markdown>Many thanks to Raik for something three dimensional. (It&#39;s not too late to send us yours).</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2441.html</guid>
       <pubDate>Wed, 09 Dec 2026 07:56:00 +0000</pubDate>
+    </item>    <item>
+      <title>NES to C64 Controller, Part 3</title>
+      <link>https://www.c64os.com/post/nescontrollermodpart3</link>
+      <description>
+        <![CDATA[<img src='https://s3.amazonaws.com/com.c64os.resources/weblog/nescontrollermodpart3/icon-nesmod.jpg'> You guys must think I'm obsessed with Nintendo-style game controllers. Well, I kind of am. Maybe it's the fact that I grew up with a C64 and a NES, and the NES controllers were so much better than the C64 joysticks; that could be it. Or it could be that my feeble 45-year-old hands can't use a joystick for more than about 5 minutes before they cramp up like I've got early onset arthritis. This is indeed my third weblog post about NES to C64 Controller mods and conversions. The other two, if you're interested are: NES to C64 Controller Mod NES to C64 Controller, Part 2 They're both fun posts that go into different details. The first is for conversion of an original NES controller with the addition of a switch for the A button function. The second is about conversion of some cheap knock-off NES controllers. These also got a switch, though, in a different place, and also some special wiring to make the START and SELECT buttons programmably readable. Pretty cool. The NES game controller dri. . .]]>
+      </description>
+      <source:markdown>![](https://s3.amazonaws.com/com.c64os.resources/weblog/nescontrollermodpart3/icon-nesmod.jpg) You guys must think I&#39;m obsessed with Nintendo-style game controllers. Well, I kind of am. Maybe it&#39;s the fact that I grew up with a C64 and a NES, and the NES controllers were so much better than the C64 joysticks; that could be it. Or it could be that my feeble 45-year-old hands can&#39;t use a joystick for more than about 5 minutes before they cramp up like I&#39;ve got early onset arthritis. This is indeed my third weblog post about NES to C64 Controller mods and conversions. The other two, if you&#39;re interested are: NES to C64 Controller Mod NES to C64 Controller, Part 2 They&#39;re both fun posts that go into different details. The first is for conversion of an original NES controller with the addition of a switch for the A button function. The second is about conversion of some cheap knock-off NES controllers. These also got a switch, though, in a different place, and also some special wiring to make the START and SELECT buttons programmably readable. Pretty cool. The NES game controller dri. . .</source:markdown>
+      <author>gregorynacu@me.com (Gregory Nacu)</author>
+      <guid isPermaLink="false">cid://https://www.c64os.com/post?p=140</guid>
+      <category>Hardware</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>    <item>
       <title>RISC OS &#39;Advent&#39; Calendar 2026 - RISCOSbits brings some &#39;gadgets&#39; to your Pi</title>
       <link>http://www.iconbar.com/comments/rss/news2439.html</link>
@@ -2559,16 +2589,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
       <guid isPermaLink="false">cid://3e0e395e7ae7e6c85cc6bc0bb839b74b</guid>
       <pubDate>Thu, 19 Nov 2026 16:31:31 +0000</pubDate>
-    </item>    <item>
-      <title>A Must See KDE Documentary</title>
-      <link>http://www.linux-magazine.com/Online/News/A-Must-See-KDE-Documentary</link>
-      <description>
-        <![CDATA[<p>It doesn't matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.</p>]]>
-      </description>
-      <source:markdown>It doesn&#39;t matter what desktop environment you prefer, this KDE documentary should top your list of things to watch.</source:markdown>
-      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
-      <guid isPermaLink="false">cid://a4ea24d96cc7618f7edac7b7f6185c02</guid>
-      <pubDate>Wed, 18 Nov 2026 17:34:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

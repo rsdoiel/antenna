@@ -1,18 +1,138 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Tue, 08 Dec 2026 23:28:53 GMT
+pubDate: Thu, 10 Dec 2026 06:11:21 GMT
 aggregateOf: "small_papers.md"
-dateModified: Wed, 09 Dec 2026 14:52:49 GMT
-itemCount: 89
+dateModified: Thu, 10 Dec 2026 14:52:18 GMT
+itemCount: 98
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/LAUSD_Meeting_08_30_2022_LEOPO-18-1024x683-2.jpg?fit=1024%2C683&ssl=1)
+
+Por Mallika SeshadriEdSource Los rumores sobre posibles cierres y consolidaciones de escuelas se están extendiendo en el Distrito Escolar Unificado de Los Ángeles (LAUSD), mientras algunos líderes buscan aportes de \[…\]
+
+The post [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+Mientras surgen reportes de que el Distrito Escolar Unificado de Los Ángeles (LAUSD) cerrará y consolidará escuelas en el futuro cercano debido a restricciones presupuestarias y baja matrícula, padres, maestros \[…\]
+
+The post [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-10.30.02-PM-1.png?fit=656%2C345&ssl=1)
+
+El lunes, los integrantes del Ayuntamiento de la ciudad de San Fernando votaron por unanimidad para designar a dos consejeros municipales para servir en nombramientos consecutivos de un año como \[…\]
+
+The post [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+ARIES (21 de mar – 19 de abr) Tu espíritu pionero está en pleno auge esta semana, Aries. Acepta los nuevos desafíos y no dudes en ponerte al frente y \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+Viernes 11 de diciembre Eventos Gratuitos de Encendido del Arbol Navideño Pacoima City Hall 13520 Van Nuys Blvd. Pacoima 6 p.m. – 9 p.m. Acompáñenos para tomarse fotos con Santa \[…\]
+
+The post [EVENTOS Locales – Semana de  10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261206_023350719.MP_-1-scaled-e1796882199727.jpg?fit=771%2C1024&ssl=1)
+
+El San Fernando Mall se iluminó el sábado durante la ceremonia anual del encendido del árbol navideño de la ciudad, para dar inicio oficialmente a la temporada festiva. Sin embargo, \[…\]
+
+The post [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/08-OLG-School-1.jpg?fit=1024%2C768&ssl=1)
+
+Docenas de niños saltaron y gritaron de alegría bajo una llovizna de nieve, cortesía de una máquina de nieve, en el patio de Our Lady of Grace (OLG) Catholic School \[…\]
+
+The post [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Mock-Trial-02-scaled-e1796881799883.jpg?fit=1024%2C685&ssl=1)
+
+Tras semanas de competir en la competencia de Los Angeles County Mock Trial organizada por Teach Democracy en el Stanley Mosk Courthouse, en el centro de LA, estudiantes de Notre \[…\]
+
+The post [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+LOS ANGELES (CNS) — Los negocios pequeños elegibles en la ciudad de Los Ángeles pueden solicitar apoyos de DoorDash de $2,000 destinados a ayudarlos a prepararse para posibles lluvias intensas, \[…\]
+
+The post [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
+
+LOS ANGELES (CNS) — La Universidad de California, Los Ángeles (UCLA) anunció el martes 8 de diciembre que una nueva investigación revisada por pares encontró que el crecimiento de la \[…\]
+
+The post [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment)
+
+via Long Beach Post · 2026-12-09, updated 2026-12-10
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/19125725/19oct26-garcia-119-255296-jzql7uyt-883911-hqkN4Cka-1024x665.jpg)
+
+The bill would reverse a cost-saving move by Gov. Gavin Newsom in last year’s budget that blocked undocumented immigrants from enrolling in the state’s health insurance program starting Jan. 1 of this year.
+
+The post [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach)
+
+via Long Beach Post · 2026-12-09, updated 2026-12-10
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/03/24180411/1212-Chase-199-1.jpg)
+
+The crash happened shortly after 5:20 p.m. Tuesday on Santa Fe Avenue near 25th Street, according to Long Beach police.
+
+The post [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill)
+
+via Long Beach Post · 2026-12-09, updated 2026-12-10
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/02/07103426/3w3a2178-885676-ijahy0tm-709919-3Fj2mzID-1024x683.jpg)
+
+The city faces at least five different lawsuits over water damage sustained by homes in Bixby Hill after a water main near Ranchos Los Alamitos failed last year.
+
+The post [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine)
 
-via Long Beach Post · 2026-12-08
+via Long Beach Post · 2026-12-08, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124850/friday-sept-112026-speed-2-654351-ymk0apfv-764660-Bivyeiz8-1024x683.jpg)
 
@@ -30,7 +150,7 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appea
 
 ## [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why)
 
-via Long Beach Post · 2026-12-08
+via Long Beach Post · 2026-12-08, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/08130730/roscoes-2-scprbrightspotcdn-220134-mrkdlljh-471235-h83nGLjY-1024x768.webp)
 
@@ -40,7 +160,7 @@ The post [Roscoe’s shutdown follows years of money woes and wrongful-death law
 
 ## [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules)
 
-via Long Beach Post · 2026-12-07, updated 2026-12-08
+via Long Beach Post · 2026-12-07, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/07135609/ap26338632587045-147159-4fked4si-208734-H2dayATz-1024x683.jpg)
 
@@ -50,7 +170,7 @@ The post [Kids up to 15 years could be required to use a booster seat starting J
 
 ## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75)
 
-via Long Beach Post · 2026-12-07, updated 2026-12-08
+via Long Beach Post · 2026-12-07, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/06163657/lakewood-mall-1scprbrightspotcdn-350851-ziu1frnp-095827-1isHmmZE-1024x754.webp)
 
@@ -60,7 +180,7 @@ The post [Lakewood Center is turning 75. How a postwar mall became the heart of 
 
 ## [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-08
+via Long Beach Post · 2026-12-04, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/04125208/cfa-strike-scprbrightspotcdn-802398-6enfygw9-188181-KuhErrFo-1024x683.webp)
 
@@ -70,7 +190,7 @@ The post [Cal State faculty say strike begins February 1 if there’s no new con
 
 ## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-08
+via Long Beach Post · 2026-12-04, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/2020/10/14120903/0929-Helicopter-488.jpg)
 
@@ -80,7 +200,7 @@ The post [Senate votes to revoke California rule that cuts pollution from ships 
 
 ## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
 
-via Long Beach Post · 2026-12-04, updated 2026-12-08
+via Long Beach Post · 2026-12-04, updated 2026-12-10
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03135238/020425-rob-bonta-presser-fg-cm-03-150067-yhsuihyp-250722-2O9pVRHI-1024x683.webp)
 
@@ -837,42 +957,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19
 This week was a difficult one that gave many pause.   After all, the passing of Dolores Huerta is a tremendous loss. An icon for women, labor and civil rights, \[…\]
 
 The post [Carrying the Si Se Puede Spirit: Thousands Pay Respect to Dolores Huerta](https://sanfernandosun.com/2026/11/18/carrying-the-si-se-puede-spirit-thousands-pay-respect-to-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Ports of Long Beach, LA brace for strike that could paralyze most cargo movement](https://lbpost.com/news/business/trade-transportation/port-strike-when-negotiations-more-likely)
-
-via Long Beach Post · 2026-11-18, updated 2026-11-23
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/02151158/02nov26-think-bridge-027-851988-pgcuzihn-640572-QMHdBBLZ-1024x584.jpg)
-
-Economic losses from a strike could grow exponentially with each day it lasts because vessels could not be offloaded and containers could not be cleared from terminals, according to a leading maritime economist.
-
-The post [Ports of Long Beach, LA brace for strike that could paralyze most cargo movement](https://lbpost.com/news/business/trade-transportation/port-strike-when-negotiations-more-likely) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Rep. Garcia targets Trump family and top officials in early steps toward promised investigations](https://lbpost.com/news/politics/rep-garcia-targets-trump-family-and-top-officials-in-early-steps-toward-promised-investigations)
-
-via Long Beach Post · 2026-11-18, updated 2026-11-22
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/04135119/04nov26-garcia-299-671099-qvjnptgj-169527-zrPImbCU-1024x747.jpg)
-
-The Long Beach congressman sent letters to members of President Donald Trump’s family and top administration officials telling them to preserve documents.
-
-The post [Rep. Garcia targets Trump family and top officials in early steps toward promised investigations](https://lbpost.com/news/politics/rep-garcia-targets-trump-family-and-top-officials-in-early-steps-toward-promised-investigations) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/11/17/horoscope-290/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-18
-
-ARIES (March 21-April 19) You may want to be everywhere at once when the social invitations arrive, Aries. But this week you will have to pick your RSVPs carefully. Spend \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/11/17/horoscope-290/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Gunmen fired 70 rounds at victim in gas-station slaying, LBPD says. Eight suspects arrested](https://lbpost.com/news/crime/gunmen-fired-70-rounds-at-victim-in-gas-station-slaying-lbpd-says-eight-suspects-arrested)
-
-via Long Beach Post · 2026-11-18, updated 2026-11-20
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/03/24180411/1212-Chase-199-1.jpg)
-
-"This brazen and sickening act of gang violence has no place in our community,” LBPD Chief Wally Hebeish said in a statement.
-
-The post [Gunmen fired 70 rounds at victim in gas-station slaying, LBPD says. Eight suspects arrested](https://lbpost.com/news/crime/gunmen-fired-70-rounds-at-victim-in-gas-station-slaying-lbpd-says-eight-suspects-arrested) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
