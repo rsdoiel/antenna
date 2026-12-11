@@ -1,18 +1,48 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 09 Dec 2026 18:28:02 GMT
+pubDate: Fri, 11 Dec 2026 11:11:00 GMT
 aggregateOf: "craft.md"
-dateModified: Thu, 10 Dec 2026 14:50:48 GMT
-itemCount: 34
+dateModified: Fri, 11 Dec 2026 14:50:18 GMT
+itemCount: 36
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
+
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-10
+
+Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
+
+## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
+
+via Popular Woodworking · 2026-12-10
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
+
+[Source](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
+
+## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
+
+via Popular Woodworking · 2026-12-10
+
+![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
+
+[Source](https://www.popularwoodworking.com/techniques/wood-moisture/)
+
+## [Band Saw Dust Collection](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
+
+via Popular Woodworking · 2026-12-10
+
+![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
+
+[Source](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
+
 ## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
 
-via Popular Woodworking · 2026-12-09
+via Popular Woodworking · 2026-12-09, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
 
@@ -20,7 +50,7 @@ via Popular Woodworking · 2026-12-09
 
 ## [Close-Quarters Clamping](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
 
-via Popular Woodworking · 2026-12-09
+via Popular Woodworking · 2026-12-09, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_16012_009-1024x768.jpg)An F-style clamp works well for getting into tight spaces, but how do you turn the handle? The answer: Just drill a couple of holes through it and insert a...
 
@@ -28,13 +58,13 @@ via Popular Woodworking · 2026-12-09
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-06
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-10
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
 ## [Spilling the Tea](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
 
-via Popular Woodworking · 2026-12-08, updated 2026-12-09
+via Popular Woodworking · 2026-12-08, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102949/5e8fa8c9-b597-4fe2-b675-030d2d048cce_2016x1512-768x1024.jpg)Sassafras tea. When I was a child my mother would take us on walks in the woods. These were not ordinary strolls but nature immersion walks. My mother was an...
 
@@ -42,7 +72,7 @@ via Popular Woodworking · 2026-12-08, updated 2026-12-09
 
 ## [Higonokami Marking Knife Review](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
 
-via Popular Woodworking · 2026-12-08, updated 2026-12-09
+via Popular Woodworking · 2026-12-08, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/08103753/templetool-copy-1024x768.jpg)Tool: Japanese Marking Knife — Higonokami Shop Now Manufacturer: Temple Tool Co MSRP: $72.50 I love a product with a backstory, and this marking knife from Temple Tool Co. certainly has...
 
@@ -50,7 +80,7 @@ via Popular Woodworking · 2026-12-08, updated 2026-12-09
 
 ## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
 
-via Popular Woodworking · 2026-12-07, updated 2026-12-09
+via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
 
@@ -58,7 +88,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-09
 
 ## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 
-via Popular Woodworking · 2026-12-07, updated 2026-12-09
+via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
 
@@ -66,13 +96,13 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-09
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-10
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 
 ## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 
-via Popular Woodworking · 2026-12-04, updated 2026-12-09
+via Popular Woodworking · 2026-12-04, updated 2026-12-10
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
 
@@ -170,13 +200,13 @@ via Popular Woodworking · 2026-11-27, updated 2026-12-03
 
 ## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
 
-via Lost Arg Press blog · 2026-11-27, updated 2026-12-06
+via Lost Arg Press blog · 2026-11-27, updated 2026-12-10
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
 ## [‘Thanksgiving Day and a Day to Celebrate’](https://blog.lostartpress.com/2026/11/26/thanksgiving-day-and-a-day-to-celebrate/)
 
-via Lost Arg Press blog · 2026-11-26, updated 2026-12-06
+via Lost Arg Press blog · 2026-11-26, updated 2026-12-10
 
 The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
 
@@ -198,7 +228,7 @@ via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ## [Mind Upon Mind: Wedge Setter](https://blog.lostartpress.com/2026/11/25/mind-upon-mind-wedge-setter/)
 
-via Lost Arg Press blog · 2026-11-25, updated 2026-12-06
+via Lost Arg Press blog · 2026-11-25, updated 2026-12-10
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
@@ -236,7 +266,7 @@ via Popular Woodworking · 2026-11-23, updated 2026-11-30
 
 ## [Holiday Shipping Deadlines](https://blog.lostartpress.com/2026/11/20/holiday-shipping-deadlines/)
 
-via Lost Arg Press blog · 2026-11-20, updated 2026-12-06
+via Lost Arg Press blog · 2026-11-20, updated 2026-12-10
 
 We have plenty to choose from when it comes to picking out a woodworking tool or book for your loved ones this holiday season. To get it in time for Christmas, the last day to order online is December 15th.  We’re a small business with only two employees working full time in the fulfillment center...
 
@@ -255,20 +285,4 @@ via Popular Woodworking · 2026-11-20, updated 2026-11-25
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/20135759/splinter-report-11-20-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at lots of tool news, a...
 
 [Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-20th/)
-
-## [My Robot Apprentice](https://www.popularwoodworking.com/editors-blog/my-robot-apprentice/)
-
-via Popular Woodworking · 2026-11-19, updated 2026-11-25
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/19135607/maschinenmensch_in_a_screen_shot_from_the_metropolis_film-1024x771.jpg)Hopefully, the robots may hold us in high regard as the forefathers of robotic craftsmanship. I’m pretty good at writing woodworking how-to articles and books; actual teaching, not so much. I...
-
-[Source](https://www.popularwoodworking.com/editors-blog/my-robot-apprentice/)
-
-## [Teaching Live Edge (Part 4): Faceted Walnut and Finding the Right Stance](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-4-faceted-walnut-and-finding-the-right-stance/)
-
-via Popular Woodworking · 2026-11-19, updated 2026-11-25
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/17091115/gemini_generated_patricks-table-768x1024.jpeg)Not every student who walks into a live-edge workshop is starting from scratch. Patrick arrived at Snow Farm already an experienced hobbyist woodworker, eager to push beyond basic joinery and...
-
-[Source](https://www.popularwoodworking.com/editors-blog/teaching-live-edge-part-4-faceted-walnut-and-finding-the-right-stance/)
 

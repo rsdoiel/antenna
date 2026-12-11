@@ -1,36 +1,48 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Thu, 10 Dec 2026 09:00:00 GMT
+pubDate: Fri, 11 Dec 2026 07:53:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Thu, 10 Dec 2026 14:52:10 GMT
-itemCount: 54
+dateModified: Fri, 11 Dec 2026 14:52:08 GMT
+itemCount: 53
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
+
+via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-03
+
+The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
+
+## [DosView 1.9](https://sourceforge.net/p/freedos/news/2026/12/dosview-19/)
+
+via FreeDOS News · 2026-12-10
+
+DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can read and write lots of common image formats, including BMP, PCX, JPG, JPG 2000, JPG XL, PNG, WEBP, TIFF, GIF, and others. Version 1.9 added support to load JPG XL files. You can find it at the [DosView 1.9](https://github.com/SuperIlu/DosView/releases/tag/v1.9) release page on the DosView GitHub. Thanks, SuperIlu!
+
 ## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
 
-via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-03
 
 Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-10
+via Linux Magazine · 2026-12-09, updated 2026-12-11
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
 ## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-03
 
 Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
 
 ## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-03
 
 Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
 
@@ -42,7 +54,7 @@ via C64 OS Blog · 2026-12-09
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits brings some 'gadgets' to your Pi](http://www.iconbar.com/comments/rss/news2439.html)
 
-via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-03
 
 Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
 
@@ -60,13 +72,13 @@ Last night did not go as planned, You couldn't make this up.
 
 ## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
 
-via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-03
 
 Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
 ## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/12/mtcp-netcd/)
 
-via FreeDOS News · 2026-12-06
+via FreeDOS News · 2026-12-06, updated 2026-12-10
 
 Mike has released mTCP NetCD, which lets you mount ISO images over the Internet. Mike writes: "The CD-ROM code has been folded into the existing NetDrive device driver. One device driver handles both drive images (FAT) and ISO images (ISO 9660). Up to 8 CD-ROM units are supported. The memory footprint is still under 9KB with both device types active. Images larger than 4GB are supported." Mike also adds it's been "tested against FreeDOS, of course. (Except for the problem with SHUCDX which I'm working on ... sorry, you have to use MSCDEX until SHUCDX is fixed.)" Details and downloads at the [mTCP NetCD](http://www.brutman.com/mTCP/NetCD) website.
 
@@ -84,13 +96,13 @@ More bugs quashed, Church of England appointments, Big Town.
 
 ## [RISC OS open source developments weekly update (5th December 2026)](http://www.iconbar.com/comments/rss/news2442.html)
 
-via Icon Bar, RISC OS News · 2026-12-05, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-05, updated 2026-12-03
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-10
+via Linux Magazine · 2026-12-04, updated 2026-12-11
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -102,25 +114,25 @@ This article tells part of the story of the Infinity Engine games. Sometimes gam
 
 ## [RISC OS 'Advent' Calendar 2026 - 12 days of Christmas from RISCOSbits](http://www.iconbar.com/comments/rss/news2437.html)
 
-via Icon Bar, RISC OS News · 2026-12-04, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-04, updated 2026-12-03
 
 Christmas starts early for RISCOSbits customers with 12 days of special festive offers.
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-10
+via Linux Magazine · 2026-12-03, updated 2026-12-11
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
 ## [WROCC December 2026 meeting - Andrew Youll](http://www.iconbar.com/comments/rss/news2438.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-03
 
 WROCC's December speaker was Andrew Youll making his debut.
 
 ## [RISC OS 'Advent' Calendar 2026 - Michael Grunditz goes 64bit](http://www.iconbar.com/comments/rss/news2430.html)
 
-via Icon Bar, RISC OS News · 2026-12-03, updated 2026-12-02
+via Icon Bar, RISC OS News · 2026-12-03
 
 Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -138,13 +150,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-10
+via Linux Magazine · 2026-12-02, updated 2026-12-11
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-10
+via Linux Magazine · 2026-12-02, updated 2026-12-11
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -174,7 +186,7 @@ I wanted an experiment to explore the pros and cons of vibe coding and and I wan
 
 ## [FreeDOS development in "DOScember"](https://sourceforge.net/p/freedos/news/2026/12/freedos-development-in-doscember/)
 
-via FreeDOS News · 2026-12-01, updated 2026-12-06
+via FreeDOS News · 2026-12-01, updated 2026-12-10
 
 For "DOScember," I want to celebrate _real people_ writing programs for DOS! This month, share a DOS program you're working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but "classic" tools are also fine. I don't have a "prize" for this, but I'll make a new page on the FreeDOS website to highlight any "DOScember" entries. Maybe it's a small DOS tool (like this) or maybe it's a larger app or game. Big or small! Useful or just for fun! There are only few "rules" to get highlighted on the "DOScember" page: 1. Must run on FreeDOS (I'd be surprised if it doesn't) 2. Must be open source 3. Must be 100% written by a human (let's make this "DOScember" about real people writing for DOS, not bots writing code for you)
 
@@ -1235,7 +1247,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [4VIEW text viewer for DOS](https://sourceforge.net/p/freedos/news/2026/11/4view-text-viewer-for-dos/)
 
-via FreeDOS News · 2026-11-28, updated 2026-12-06
+via FreeDOS News · 2026-11-28, updated 2026-12-10
 
 4VIEW is a file viewer for DOS. You give it a file, or pipe something into it, and you get a clean, classic blue-and-cyan "Turbo Vision"-like screen where you can scroll, search, jump, inspect and read, with the keyboard or the mouse wheel. It never edits anything and never needs a temp file. Free to use, modify and distribute. Get it from [4VIEW on GitHub](https://github.com/javiergutierrezchamorro/4VIEW). _Updated: Keep an eye on the 4VIEW GitHub for updates. Javier has been providing regular updates with bug fixes!_
 
@@ -1297,7 +1309,7 @@ For the last few years, TIB has run an advent calender over the festive season. 
 
 ## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/11/mtcp-netcd/)
 
-via FreeDOS News · 2026-11-21, updated 2026-12-06
+via FreeDOS News · 2026-11-21, updated 2026-12-10
 
 NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it possible to install software from CD-ROM on a machine that doesn't have a CD-ROM, by using the network. Mike Brutman writes: "Although I think the code is solid, I'd like to get some more varied testing on it. I've packaged up a test release - the details and download links can be found at [NetCD website](http://www.brutman.com/mTCP/NetCD)." Please have a look and test if you can. Mike will incorporate feedback and figure out the next steps.
 
@@ -1330,22 +1342,4 @@ This article tells part of the story of the Diablo series.  \[Diablo II\] is a 
 via Hans Otten's Retro blog · 2026-11-20
 
 I have been using TASM32 for a very long time. A simple DOS based assembler, called from Notepad++ as a simple IDE setup. Convenient for small 6502 projects, let it create Intel Hex, load in the Simulator, test and debug. Papertape format needed a further step, with the Convert8bitHex programs (CLI or GUI now) It \[…\]
-
-## [b.log 2026/11/19 - I am SO done with this shit. \[NSFW\]](https://heyrick.eu/blog/entry/20261119)
-
-via Richard Murray's blog · 2026-11-19, updated 2026-12-07
-
-I am SO done with this shit. \[NSFW\]
-
-## [MOS TECH 9 DIGIT BASIC FOR KIM V1.1 or KB-9](http://retro.hansotten.nl/mos-tech-9-digit-basic-for-kim-or-kb-9/)
-
-via Hans Otten's Retro blog · 2026-11-19, updated 2026-11-20
-
-This is my story about a first and a second version of KB-9 or, as it is officially called, MOS Technology 6502, 9 DIGIT BASIC by MICROSOFT, Copyright 1977 MOS TECH 9 DIGIT BASIC FOR KIM COPYRIGHT 1977 BY MICROSOFT, 1977 Inside the binary you can find the version number: V1.1. In 1978 I bought \[…\]
-
-## [System76 Announces the New Thelio Prime Desktop](http://www.linux-magazine.com/Online/News/System76-Announces-the-New-Thelio-Prime-Desktop)
-
-via Linux Magazine · 2026-11-19, updated 2026-12-10
-
-The makers of the Thelio desktop line and Pop!\_OS have released a powerful small form factor PC.
 

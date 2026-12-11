@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Sat, 05 Dec 2026 22:32:22 GMT
+pubDate: Thu, 10 Dec 2026 20:47:44 GMT
 aggregateOf: "ebooks.md"
-dateModified: Thu, 10 Dec 2026 14:52:22 GMT
-itemCount: 4
+dateModified: Fri, 11 Dec 2026 14:52:20 GMT
+itemCount: 5
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [Overshadowed](https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed)
+
+via Standard Books · 2026-12-10
+
+A young biracial woman becomes the target of a wealthy white man’s advances in Reconstruction Era Virginia.
 
 ## [When We Were Very Young](https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young)
 

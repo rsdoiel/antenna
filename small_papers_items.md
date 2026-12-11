@@ -1,14 +1,54 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 10 Dec 2026 06:11:21 GMT
+pubDate: Fri, 11 Dec 2026 13:00:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Thu, 10 Dec 2026 14:52:18 GMT
-itemCount: 98
+dateModified: Fri, 11 Dec 2026 14:52:16 GMT
+itemCount: 88
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses](https://lbpost.com/news/city/divest-companies-genocide-ice-or-labor-environmental-abuses)
+
+via Long Beach Post · 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/07154819/07feb24-after-5-673079-c47rnssi-823419-aJH6xoWB-1024x690.jpg)
+
+The City Council voted unanimously to screen investments in its $2.4 billion portfolio.
+
+The post [Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses](https://lbpost.com/news/city/divest-companies-genocide-ice-or-labor-environmental-abuses) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [LA County residents whose bodies went unclaimed were laid to rest. These neighbors honored them](https://lbpost.com/news/la-county-unclaimed-dead-burial-ceremony-2026)
+
+via Long Beach Post · 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/10162555/burial0-036036-jg9nc7h2-307551-FeUiROOI-1024x768.webp)
+
+The annual ceremony saw 2,200 people who died in 2023 buried in a communal grave.
+
+The post [LA County residents whose bodies went unclaimed were laid to rest. These neighbors honored them](https://lbpost.com/news/la-county-unclaimed-dead-burial-ceremony-2026) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Police arrest driver suspected of killing local grandma who was an anchor in her neighborhood](https://lbpost.com/news/crime/song-tate-hit-run-arrest-neighborhood)
+
+via Long Beach Post · 2026-12-10, updated 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155250/img-4945-313308-g7d2fjzq-892500-PHTVfP6v-scaled-e1790031512324-1024x810.jpeg)
+
+Neighbors and family members had been waiting months for any news on the suspect's whereabouts.
+
+The post [Police arrest driver suspected of killing local grandma who was an anchor in her neighborhood](https://lbpost.com/news/crime/song-tate-hit-run-arrest-neighborhood) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Port says it will hit record 10 million containers moved this year](https://lbpost.com/news/ports/port-says-it-will-hit-record-10-million-containers-moved-this-year)
+
+via Long Beach Post · 2026-12-10, updated 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/09/25134141/10sep25-9-10-25-port-4519-904892-tmioz6rx-119175-O9f92ugA-1024x565.jpg)
+
+Port of Long Beach CEO Noel Hacegaba hailed the benchmark as a step toward his goal of doubling cargo movement — reaching 20 million containers — by 2050.
+
+The post [Port says it will hit record 10 million containers moved this year](https://lbpost.com/news/ports/port-says-it-will-hit-record-10-million-containers-moved-this-year) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/)
 
@@ -102,7 +142,7 @@ The post [UCLA: investigaciones resaltan el papel latino en la economía de Cali
 
 ## [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment)
 
-via Long Beach Post · 2026-12-09, updated 2026-12-10
+via Long Beach Post · 2026-12-09, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/19125725/19oct26-garcia-119-255296-jzql7uyt-883911-hqkN4Cka-1024x665.jpg)
 
@@ -112,7 +152,7 @@ The post [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to und
 
 ## [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach)
 
-via Long Beach Post · 2026-12-09, updated 2026-12-10
+via Long Beach Post · 2026-12-09, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/03/24180411/1212-Chase-199-1.jpg)
 
@@ -122,7 +162,7 @@ The post [Woman killed while crossing street in West Long Beach, the city’s 41
 
 ## [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill)
 
-via Long Beach Post · 2026-12-09, updated 2026-12-10
+via Long Beach Post · 2026-12-09, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/02/07103426/3w3a2178-885676-ijahy0tm-709919-3Fj2mzID-1024x683.jpg)
 
@@ -132,7 +172,7 @@ The post [Neighbors sue Long Beach over massive water main break that flooded th
 
 ## [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine)
 
-via Long Beach Post · 2026-12-08, updated 2026-12-10
+via Long Beach Post · 2026-12-08, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124850/friday-sept-112026-speed-2-654351-ymk0apfv-764660-Bivyeiz8-1024x683.jpg)
 
@@ -150,7 +190,7 @@ The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appea
 
 ## [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why)
 
-via Long Beach Post · 2026-12-08, updated 2026-12-10
+via Long Beach Post · 2026-12-08, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/08130730/roscoes-2-scprbrightspotcdn-220134-mrkdlljh-471235-h83nGLjY-1024x768.webp)
 
@@ -160,7 +200,7 @@ The post [Roscoe’s shutdown follows years of money woes and wrongful-death law
 
 ## [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules)
 
-via Long Beach Post · 2026-12-07, updated 2026-12-10
+via Long Beach Post · 2026-12-07, updated 2026-12-11
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/07135609/ap26338632587045-147159-4fked4si-208734-H2dayATz-1024x683.jpg)
 
@@ -823,138 +863,4 @@ via Long Beach Post · 2026-11-20, updated 2026-11-25
 The footage gives a new, close-up look at a viral incident where ICE agents are accused of breaking a U.S. citizens arm before neighbors surrounded them.
 
 The post [Body camera footage shows how police responded when ICE called for help in North Long Beach](https://lbpost.com/news/immigration/ice-police-help-broke-arm-north-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Police look for hit-and-run driver who rear-ended E-bike on PCH](https://lbpost.com/news/crime/police-look-for-hit-and-run-driver-who-rear-ended-e-bike-on-pch)
-
-via Long Beach Post · 2026-11-19, updated 2026-11-23
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/19125729/screenshot-2026-11-19-at-125654-pm-035148-mhbl9u5s-070382-T0ayGNZE.png)
-
-After striking the bike from behind, the driver briefly stopped, then drove around the injured cyclist and fled westbound on PCH, police said.
-
-The post [Police look for hit-and-run driver who rear-ended E-bike on PCH](https://lbpost.com/news/crime/police-look-for-hit-and-run-driver-who-rear-ended-e-bike-on-pch) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [LA County Sheriff Robert Luna estimates Olympics security will cost nearly $3B](https://lbpost.com/news/cost-of-olympic-security-taxpayers-sheriff)
-
-via Long Beach Post · 2026-11-19, updated 2026-11-23
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/19105359/robert-luna-scprbrightspotcdn-525418-dsbql9em-081811-Zdyit70S-1024x683.webp)
-
-The federal government has allocated $1 billion so far for policing the Games. L.A. officials worry that additional costs could fall on the city.
-
-The post [LA County Sheriff Robert Luna estimates Olympics security will cost nearly $3B](https://lbpost.com/news/cost-of-olympic-security-taxpayers-sheriff) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases](https://lbpost.com/news/state/ai-kill-switch-openai-anthropic-california-governor)
-
-via Long Beach Post · 2026-11-19, updated 2026-11-23
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/19100541/092926-openai-ap-cm-923495-ytmefk6n-418847-QcfdlSyy-1024x683.webp)
-
-California’s governor unveiled sweeping recommendations from a panel of experts on how to make AI systems safer.
-
-The post [Newsom touts an AI kill switch to halt dangerous OpenAI, Anthropic releases](https://lbpost.com/news/state/ai-kill-switch-openai-anthropic-california-governor) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [LBUSD says it can’t find anything wrong with classrooms where dozens of kids got sick](https://lbpost.com/news/education/mysterious-sickness-long-beach-unified-monroe)
-
-via Long Beach Post · 2026-11-19, updated 2026-11-23
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/16134801/monroe-exterior-078354-2cyudrco-637460-HDmfwaCf-1024x679.jpg)
-
-Tests didn’t find any environmental hazards, but the district said it will keep kids out of the rooms regardless, after pressure from parents.
-
-The post [LBUSD says it can’t find anything wrong with classrooms where dozens of kids got sick](https://lbpost.com/news/education/mysterious-sickness-long-beach-unified-monroe) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Llevando el espíritu de “Si Se Puede”: Miles rinden homenaje a Dolores Huerta](https://sanfernandosun.com/2026/11/18/llevando-el-espiritu-de-si-se-puede-miles-rinden-homenaje-a-dolores-huerta/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26320811633908-1.jpg?fit=1024%2C683&ssl=1)
-
-Esta semana fue difícil y dejó a muchos en pausa. Después de todo, el fallecimiento de Dolores Huerta es una pérdida enorme. Un ícono para las mujeres, el trabajo y \[…\]
-
-The post [Llevando el espíritu de “Si Se Puede”: Miles rinden homenaje a Dolores Huerta](https://sanfernandosun.com/2026/11/18/llevando-el-espiritu-de-si-se-puede-miles-rinden-homenaje-a-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Demanda impugna el plan de Newsom para conmutar las 548 sentencias de muerte en California](https://sanfernandosun.com/2026/11/18/demanda-impugna-el-plan-de-newsom-para-conmutar-las-548-sentencias-de-muerte-en-california/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/6099018590715768017_107ca394-a589-4eff-a760-08895cdb8f3e-e1795064149101.png?fit=1024%2C981&ssl=1)
-
-Cuando Emily Carranza, de Sylmar, se enteró por primera vez de que el gobernador Gavin Newsom anunció que conmutaría las 548 sentencias de muerte en California por cadena perpetua, sintió \[…\]
-
-The post [Demanda impugna el plan de Newsom para conmutar las 548 sentencias de muerte en California](https://sanfernandosun.com/2026/11/18/demanda-impugna-el-plan-de-newsom-para-conmutar-las-548-sentencias-de-muerte-en-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/11/18/horoscopo-294/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-25
-
-ARIES (21 de mar – 19 de abr) Puedes querer estar en todas partes al mismo tiempo cuando lleguen las invitaciones sociales, Aries. Pero esta semana tendrás que elegir tus \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/11/18/horoscopo-294/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 19 de noviembre, 2026](https://sanfernandosun.com/2026/11/18/eventos-locales-semana-de-19-de-noviembre-2026/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-24
-
-Viernes, 20 de noviembre Nuestra Tercera Campaña de Pavos de Acción de Gracias Llega a Todos los Vecindarios del Distrito 6 Ignite the Light of Hope 13501 Osborne St. Lakeview \[…\]
-
-The post [EVENTOS Locales – Semana de  19 de noviembre, 2026](https://sanfernandosun.com/2026/11/18/eventos-locales-semana-de-19-de-noviembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Quinto año de campaña de MADD para iluminar puntos de referencia en honor a víctimas y sobrevivientes](https://sanfernandosun.com/2026/11/18/quinto-ano-de-campana-de-madd-para-iluminar-puntos-de-referencia-en-honor-a-victimas-y-sobrevivientes/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-24
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Dodger-Stadium-5.jpg?fit=1024%2C767&ssl=1)
-
-Mothers Against Drunk Driving® (MADD) California anunció el Quinto Illuminate MADD California, patrocinado por Waymo, una campaña estatal de concientización que unirá a las comunidades en California el jueves 19 \[…\]
-
-The post [Quinto año de campaña de MADD para iluminar puntos de referencia en honor a víctimas y sobrevivientes](https://sanfernandosun.com/2026/11/18/quinto-ano-de-campana-de-madd-para-iluminar-puntos-de-referencia-en-honor-a-victimas-y-sobrevivientes/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Conductor acusado en choque fatal de Metro en NoHo que mató a tres vendedoras ambulantes](https://sanfernandosun.com/2026/11/18/conductor-acusado-en-choque-fatal-de-metro-en-noho-que-mato-a-tres-vendedoras-ambulantes/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-24
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/NoHo-Crash-01-e1795063505384.jpeg?fit=1024%2C768&ssl=1)
-
-A los 73 años, Maria Peck todavía trabajaba seis días a la semana, incluso en días festivos. Durante los últimos 11 años, fue una presencia amable y conocida afuera de \[…\]
-
-The post [Conductor acusado en choque fatal de Metro en NoHo que mató a tres vendedoras ambulantes](https://sanfernandosun.com/2026/11/18/conductor-acusado-en-choque-fatal-de-metro-en-noho-que-mato-a-tres-vendedoras-ambulantes/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Vuelve el Festival de Baile de Calle de Valley con talleres de reconocidos artistas](https://sanfernandosun.com/2026/11/18/vuelve-el-festival-de-baile-de-calle-de-valley-con-talleres-de-reconocidos-artistas/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-24
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/%40BY.AUSTINLUC-11-scaled.jpg?fit=768%2C1024&ssl=1)
-
-El arte del baile callejero ha crecido con los años: pasó de las banquetas a competencias en grandes escenarios. Artistas de todo el mundo participan en esta forma de baile \[…\]
-
-The post [Vuelve el Festival de Baile de Calle de Valley con talleres de reconocidos artistas](https://sanfernandosun.com/2026/11/18/vuelve-el-festival-de-baile-de-calle-de-valley-con-talleres-de-reconocidos-artistas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El Consejo Municipal de Los Angeles Considera Ellección Especial para Cubrir Vacante Dejada por La Alcaldes Electa Raman](https://sanfernandosun.com/2026/11/18/el-consejo-municipal-de-los-angeles-considera-elleccion-especial-para-cubrir-vacante-dejada-por-la-alcaldes-electa-raman/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-20
-
-LOS ÁNGELES (CNS) — La concejal Monica Rodriguez presentó el martes, 17 de noviembre, una moción que, de ser aprobada, iniciaría los pasos para convocar una elección especial para cubrir \[…\]
-
-The post [El Consejo Municipal de Los Angeles Considera Ellección Especial para Cubrir Vacante Dejada por La Alcaldes Electa Raman](https://sanfernandosun.com/2026/11/18/el-consejo-municipal-de-los-angeles-considera-elleccion-especial-para-cubrir-vacante-dejada-por-la-alcaldes-electa-raman/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La Coalición Whiteman respalda el primer escenario del estudio del condado de L.A. para preservar y mejorar el aeropuerto](https://sanfernandosun.com/2026/11/18/la-coalicion-whiteman-respalda-el-primer-escenario-del-estudio-del-condado-de-l-a-para-preservar-y-mejorar-el-aeropuerto/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19, updated 2026-11-20
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2022/05/whiteman.jpg?fit=1024%2C768&ssl=1)
-
-A finales de octubre, el condado de Los Ángeles presentó los resultados de un estudio que examina el futuro del Aeropuerto Whiteman ante un auditorio lleno de miembros de la \[…\]
-
-The post [La Coalición Whiteman respalda el primer escenario del estudio del condado de L.A. para preservar y mejorar el aeropuerto](https://sanfernandosun.com/2026/11/18/la-coalicion-whiteman-respalda-el-primer-escenario-del-estudio-del-condado-de-l-a-para-preservar-y-mejorar-el-aeropuerto/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Carrying the Si Se Puede Spirit: Thousands Pay Respect to Dolores Huerta](https://sanfernandosun.com/2026/11/18/carrying-the-si-se-puede-spirit-thousands-pay-respect-to-dolores-huerta/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-19
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26320810428820.jpg?fit=1024%2C683&ssl=1)
-
-This week was a difficult one that gave many pause.   After all, the passing of Dolores Huerta is a tremendous loss. An icon for women, labor and civil rights, \[…\]
-
-The post [Carrying the Si Se Puede Spirit: Thousands Pay Respect to Dolores Huerta](https://sanfernandosun.com/2026/11/18/carrying-the-si-se-puede-spirit-thousands-pay-respect-to-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

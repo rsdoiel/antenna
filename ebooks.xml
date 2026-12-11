@@ -5,10 +5,27 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>10 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>11 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Overshadowed</title>
+      <link>https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed</link>
+      <description>
+        <![CDATA[A young biracial woman becomes the target of a wealthy white man’s advances in Reconstruction Era Virginia.]]>
+      </description>
+      <source:markdown>A young biracial woman becomes the target of a wealthy white man’s advances in Reconstruction Era Virginia.</source:markdown>
+      <dc:creator>Sutton E. Griggs</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/sutton-e-griggs_overshadowed.epub?source=feed" length="560289" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/sutton-e-griggs_overshadowed_advanced.epub?source=feed" length="980604" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/sutton-e-griggs_overshadowed.kepub.epub?source=feed" length="478153" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/sutton-e-griggs_overshadowed.azw3?source=feed" length="559655" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/text/single-page" length="356375" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed</guid>
+      <category>African Americans--Fiction</category>
+      <category>Fiction</category>
+      <pubDate>Thu, 10 Dec 2026 20:47:44 +0000</pubDate>
+    </item>    <item>
       <title>When We Were Very Young</title>
       <link>https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young</link>
       <description>

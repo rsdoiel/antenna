@@ -1,14 +1,36 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Thu, 10 Dec 2026 14:44:52 GMT
+pubDate: Fri, 11 Dec 2026 12:16:30 GMT
 aggregateOf: "libraries.md"
-dateModified: Thu, 10 Dec 2026 14:51:01 GMT
-itemCount: 78
+dateModified: Fri, 11 Dec 2026 14:50:31 GMT
+itemCount: 79
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
+
+via Library Jounral · 2026-12-11
+
+From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
+
+The post [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/)
+
+via Scholarly Kitchen · 2026-12-11, updated 2026-12-09
+
+What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers.
+
+The post [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
+
+via Front Matter Blog · 2026-12-10
+
+Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
 ## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
 
@@ -24,9 +46,17 @@ via Library of Congress · 2026-12-10
 
 Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
 
+## [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
+
+via SciELO in Perspective · 2026-12-10
+
+Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
+
+The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
+
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-11
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -37,6 +67,60 @@ via Scholarly Kitchen · 2026-12-10, updated 2026-12-09
 SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
 
 The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [November 2026 board meeting summary](https://www.crossref.org/blog/november-2026-board-meeting-summary/)
+
+via Crossref Blog · 2026-12-10
+
+We’re providing a summary of the board’s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.
+
+The [resolutions are available](https://www.crossref.org/board-and-governance#motions) on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.
+
+### Board business
+
+### November board meeting agenda
+
+The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.
+
+### July board minutes
+
+The board voted unanimously to approve the minutes of the July 2026 board meeting.
+
+### Recapping the recent board election
+
+This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.
+
+We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.
+
+### 2026 in review
+
+Ed Pentz provided a review of the [progress made in 2026](https://doi.org/10.64000/5g8bf-zfy62). We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the [Principles of Open Scholarly Infrastructure](https://doi.org/10.64000/xv7gs-dsx34). Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.
+
+### Financial report & annual budget
+
+Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.
+
+Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited [system redesign project](https://doi.org/10.64000/enn8e-31771) the board previously approved in July.
+
+The board voted unanimously to approve the 2027 budget.
+
+### Nominating Committee review and remit
+
+Each year in November, the board reviews the recommendations from the [Nominating Committee](https://www.crossref.org/committees/nominating) in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.
+
+The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.
+
+### Member practices
+
+The board reviewed a [set of recommended member practices](https://doi.org/10.64000/1y3ve-3pw05) developed through extensive consultation with the community and a dedicated ad-hoc [working group](https://www.crossref.org/working-groups/member-practices/). The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.
+
+### Any other business & executive session
+
+We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.
+
+There being no other business, the meeting was adjourned.
+
+Please see the [formal motions](https://www.crossref.org/board-and-governance/#motions) from the meeting.
 
 ## [Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
 
@@ -54,7 +138,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09
+via Library Jounral · 2026-12-09, updated 2026-12-11
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -70,7 +154,7 @@ The post [How State Conditions Shape the Promise of Three-Year Degrees](https://
 
 ## [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
 
-via SciELO in Perspective · 2026-12-09
+via SciELO in Perspective · 2026-12-09, updated 2026-12-10
 
 How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. …[Read More →](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
 
@@ -78,7 +162,7 @@ The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scient
 
 ## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
 
-via Library Jounral · 2026-12-09
+via Library Jounral · 2026-12-09, updated 2026-12-11
 
 The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
 
@@ -106,11 +190,11 @@ A signatory of the [Barcelona Declaration on Open Research Information](https://
 
 > In line with the strategic orientations of the French Ministry of Higher Education, Research and Space, ANR is fully committed to contribute to a more transparent and accountable research ecosystem with open funding metadata. The adoption of Crossref Grant DOIs is a key milestone to move forward.
 
-– Claire Giry, Chief Executive Officer at ANR
+— Claire Giry, Chief Executive Officer · ANR
 
 > ANR joining the Grant Linking System is the kind of commitment that moves open research information from aspiration to reality. When major funders like ANR make their funding metadata open and persistently linked, they strengthen the entire global infrastructure that research depends on.
 
-– Kora Korzec, Director of Community at Crossref
+— Kora Korzec, Director of Community · Crossref
 
 ### About ANR
 
@@ -120,9 +204,96 @@ The Agence Nationale de la Recherche (ANR, French National Research Agency) is t
 
 Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.
 
+## [Développer la culture des métadonnées grâce à des ateliers sur la science ouverte au Maroc](https://www.crossref.org/blog/d%C3%A9velopper-la-culture-des-m%C3%A9tadonn%C3%A9es-gr%C3%A2ce-%C3%A0-des-ateliers-sur-la-science-ouverte-au-maroc/)
+
+via Crossref Blog · 2026-12-09
+
+_**Version en anglais** –– [Version in English](#version-in-english)_
+
+Un atelier organisé lors du CIIES26 à Casablanca a réuni des ambassadeurs de Crossref, des chercheurs, des éditeurs, des étudiants et des jeunes chercheurs afin d’explorer comment les métadonnées et les infrastructures ouvertes peuvent favoriser la visibilité et la découvrabilité de la recherche africaine.
+
+![Connecter la recherche locale à la visibilité mondiale grâce à la science ouverte](https://www.crossref.org/images/blog/2026/open-science-workflow-morocco.png)
+
+Connecter la recherche locale à la visibilité mondiale grâce à la science ouverte
+
+### Vue d’ensemble et objectifs
+
+Les ateliers ont mis en évidence que de nombreux membres de notre communauté en sont encore à développer leur compréhension des métadonnées scientifiques et des infrastructures ouvertes qui soutiennent la diffusion et le partage de la recherche. Au Maroc, comme dans plusieurs pays du Sud, l’accès à l’édition scientifique n’est plus le seul défi. D’autres questions se posent désormais : comment rendre les productions scientifiques véritablement visibles, traçables, interconnectées et réutilisables au sein des réseaux internationaux qui soutiennent la science ouverte ?
+
+C’est dans ce contexte qu’un atelier consacré à la maîtrise des métadonnées a été organisé lors du Congrès international sur l’industrie, l’environnement et la santé (CIIES26), qui s’est tenu à Casablanca du 15 au 17 avril 2026. L’objectif principal était de proposer une introduction pratique et pédagogique aux métadonnées et aux infrastructures qui soutiennent la communication scientifique.
+
+L’atelier a réuni deux volets complémentaires : des exposés liminaires sur la science ouverte et la communication scientifique, suivis de présentations pratiques et de démonstrations. Il a débuté par une intervention en plénière de Johanssen Obanda, qui a expliqué comment les services et l’infrastructure ouverte de Crossref peuvent favoriser la visibilité, la découvrabilité et l’intégrité de la recherche.
+
+![Oumy Ndiaye et Nadia Boutaleb lors de l’atelier Crossref du CIIES26](https://www.crossref.org/images/blog/2026/oumy-and-nadia-morocco.png)
+
+Oumy Ndiaye et Nadia Boutaleb lors de l’atelier Crossref du CIIES26
+
+La professeure Oumy Ndiaye, ambassadrice de Crossref pour le Sénégal, a ensuite exploré l’avenir de la communication scientifique en Afrique, en mettant l’accent sur les métadonnées et l’importance de relier les résultats de la recherche et les communautés scientifiques.
+
+Les sessions pratiques qui ont suivi ont été l’occasion de présenter l’expérience de la revue NBSEH, une revue en libre accès « Diamond » développée au Maroc par l’association AMSTES et fondée sur les principes FAIR, des identifiants persistants tels que le DOI, l’ORCID et le ROR, ainsi qu’une infrastructure scientifique ouverte incluant Crossref. Le Dr Michael Brett-Crowther, rédacteur en chef, a présenté la politique éditoriale de NBSEH et son engagement envers les principes de la science ouverte. La professeure Nadia Boutaleb, ambassadrice de Crossref pour le Maroc, a ensuite présenté une étude de cas illustrant comment NBSEH a appliqué les principes de l’accès libre « Diamond » et du modèle FAIR pour développer son infrastructure de publication. Elle a présenté son flux de travail éditorial et a mis en évidence comment et à quelles étapes les métadonnées sont créées et utilisées tout au long de ce flux.
+
+![Workflow éditorial de NBSEH axé sur les métadonnées dans le cadre d’un modèle de publication Diamond Open Access.](https://www.crossref.org/images/blog/2026/editorial-workflow-nbseh.png)
+
+Workflow éditorial de NBSEH axé sur les métadonnées dans le cadre d’un modèle de publication Diamond Open Access.
+
+Des étudiants en master de l’ISPITS (Institut supérieur des professions infirmières et techniques de santé) de Casablanca ont également pris part à des démonstrations pratiques. Celles-ci portaient sur la recherche documentaire, l’évaluation critique des sources scientifiques, l’utilisation d’outils et de bases de données scientifiques tels que PubMed, Google Scholar et Zotero, ainsi que sur les fondements de la communication scientifique et de l’édition universitaire.
+
+![Séance plénière lors de l’atelier Crossref organisé dans le cadre du CIIES26 à Casablanca, consacrée à la science ouverte et à la communication scientifique.](https://www.crossref.org/images/blog/2026/panel-ciies-morocco.png)
+
+Séance plénière lors de l’atelier Crossref organisé dans le cadre du CIIES26 à Casablanca, consacrée à la science ouverte et à la communication scientifique.
+
+L’atelier s’articulait autour de trois principes : la diversité des rôles des parties prenantes, l’interconnexion tout au long du cycle de vie de la recherche et de la publication, et la multidisciplinarité. Cela a permis de réunir des intervenants aux perspectives complémentaires : le personnel de Crossref, des ambassadeurs Crossref, des enseignants-chercheurs, un éditeur scientifique, des étudiants et des chercheurs en début de carrière.
+
+Les étudiants et les chercheurs en début de carrière abordent souvent des concepts tels que les identifiants persistants, les métadonnées, l’infrastructure Crossref et les principes FAIR sous l’angle technique ou administratif. Pourtant, ces concepts ont une incidence directe sur la manière dont leurs travaux de recherche sont identifiés, mis en relation, découverts et réutilisés.
+
+Grâce à l’étude de cas de la NBSEH, les participants ont acquis une meilleure compréhension de la manière dont un DOI est attribué à un article, dont les métadonnées sont déposées auprès de Crossref et mises à disposition via son infrastructure ouverte, dont les publications peuvent être reliées au profil ORCID d’un auteur, du rôle du ROR dans l’identification des organisations, et de la façon dont les métadonnées continuent à « servir l’article » après sa publication.
+
+Cette approche a permis de transformer une compréhension abstraite de l’infrastructure ouverte en une vision concrète de la manière dont ces systèmes soutiennent la production, la diffusion, la découverte et la réutilisation de la recherche.
+
+L’atelier visait également à mettre en lumière certains des fondements souvent négligés de la science ouverte : les métadonnées, les principes FAIR et l’interopérabilité, et à montrer comment ils soutiennent la production, la diffusion, la découverte et la réutilisation des connaissances.
+
+L’atelier a également tiré profit de son intégration au sein d’un congrès scientifique multidisciplinaire. Le thème central du CIIES26 était « Sécurité de l’eau, santé humaine et One Health : œuvrer pour un avenir durable grâce à la biotechnologie ». En mettant en relation différentes communautés universitaires, des initiatives comme celle-ci peuvent contribuer à une compréhension plus collective et inclusive de l’écosystème actuel de la communication scientifique.
+
+![Participants et intervenants au CIIES26 à Casablanca.](https://www.crossref.org/images/blog/2026/group-photo-ciies-morocco.png)
+
+Participants et intervenants au CIIES26 à Casablanca.
+
+L’atelier de Casablanca a démontré l’intérêt de rendre l’infrastructure scientifique visible et compréhensible pour les personnes qui utilisent, créent et tirent profit de la communication scientifique. Développer la maîtrise des métadonnées consiste à aider les chercheurs et les institutions à comprendre comment leurs travaux peuvent être mis en relation, découverts, reconnus et réutilisés au sein d’un écosystème de recherche mondial de plus en plus interconnecté.
+
+_Version in English_
+
+A workshop at CIIES26 in Casablanca brought together Crossref Ambassadors, researchers, editors, students, and early-career researchers to explore how metadata and open infrastructure can support the visibility and discoverability of African research.
+
+### General overview and objectives
+
+The workshops highlighted that many in our community are still developing their understanding of scholarly metadata and the open infrastructures that support the dissemination and sharing of research. In Morocco, as in several countries of the Global South, access to scientific publishing is no longer the only challenge. Other questions now arise: how can scientific outputs be made genuinely visible, traceable, connected, and reusable within the international networks that support Open Science?
+
+It was within this context that a workshop dedicated to metadata literacy was organised during the International Congress on Industry, Environment and Health (CIIES26), held in Casablanca from 15 to 17 April 2026. The principal objective was to provide a practical and educational introduction to metadata and the infrastructures that support scholarly communication.
+
+The workshop brought together two complementary elements: keynote presentations on Open Science and scholarly communication, followed by practical presentations and demonstrations. It began with a plenary presentation by Johanssen Obanda, introducing how Crossref services and open infrastructure can support research visibility, discoverability, and integrity.
+
+Prof. Oumy Ndiaye, Crossref Ambassador for Senegal, then explored the future of scholarly communication in Africa, focusing on metadata and the importance of connecting research outputs and communities.
+
+The practical sessions that followed provided an opportunity to present the NBSEH experience, a Diamond Open Access journal developed in Morocco by the AMSTES Association and built around FAIR principles, persistent identifiers such as DOI, ORCID, and ROR, and open scholarly infrastructure including Crossref. Dr Michael Brett-Crowther, Editor-in-Chief, presented NBSEH’s editorial policy and its commitment to Open Science principles. Prof. Nadia Boutaleb, Crossref Ambassador for Morocco, then presented a case study demonstrating how NBSEH has applied the principles of Diamond Open Access and FAIR to develop its publishing infrastructure. She presented its editorial workflow and highlighted how and where metadata are created and used throughout that workflow.
+
+Master’s students from ISPITS (Higher Institute of Nursing and Health Technical Professions) in Casablanca also took part in practical demonstrations. These covered literature searching, critical evaluation of scientific sources, the use of scholarly tools and databases such as PubMed, Google Scholar and Zotero, and the foundations of scholarly communication and academic publishing.
+
+The workshop was designed around three principles: diversity of stakeholder roles, connection across the research and publishing lifecycle, and multidisciplinarity. This brought together contributors with complementary perspectives: Crossref staff, Crossref Ambassadors, academic staff, a scientific editor, students, and early-career researchers.
+
+Students and early-career researchers are often introduced to concepts such as persistent identifiers, metadata, Crossref infrastructure, and FAIR principles as technical or administrative matters. Yet these concepts directly affect how their research is identified, connected, discovered, and reused.
+Through the NBSEH case study, participants gained a clearer understanding of how a DOI is registered for an article, how metadata are deposited with Crossref and made available through its open infrastructure, how publications can be connected to an author’s ORCID record, the role of ROR in identifying organisations, and how metadata continues to “work for the article” after publication.
+
+This approach helped turn an abstract understanding of open infrastructure into a practical view of how these systems support research production, dissemination, discovery, and reuse.
+
+The workshop also aimed to make visible some of the often-overlooked foundations of Open Science: metadata, FAIR principles, and interoperability, and show how they support the production, dissemination, discovery, and reuse of knowledge.
+
+The workshop also benefited from being part of a multidisciplinary scientific congress. The central theme of CIIES26 was “Water Security, Human Health and One Health: Driving a Sustainable Future through Biotechnology.” By connecting different academic communities, initiatives like this can contribute to a more collective and inclusive understanding of today’s scholarly communication ecosystem.
+
+The Casablanca workshop demonstrated the value of making scholarly infrastructure visible and understandable to the people who use, create, and benefit from scholarly communication. Building metadata literacy is about helping researchers and institutions understand how their work can be connected, discovered, recognised, and reused within an increasingly interconnected global research ecosystem.
+
 ## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-09
+via Library Jounral · 2026-12-08, updated 2026-12-11
 
 From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
 
@@ -138,7 +309,7 @@ The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit
 
 ## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-09
+via Library Jounral · 2026-12-08, updated 2026-12-11
 
 New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
 
@@ -188,9 +359,9 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-09
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-10
 
-Last Updated on December 9, 2026, 1:24 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 10, 2026, 2:25 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -204,7 +375,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-09
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-10
 
 Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -212,7 +383,7 @@ The post [Library Copyright Alliance and Disability Rights Groups Advocate for C
 
 ## [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
 
-via SciELO in Perspective · 2026-12-07, updated 2026-12-09
+via SciELO in Perspective · 2026-12-07, updated 2026-12-10
 
 Contradicting good practice guidelines issued by scientific societies and publishers regarding the use of Artificial Intelligence (AI) in scholarly communication, a recent study by researchers at Harvard University demonstrates that AI-conducted peer review is of higher quality than human peer review across all the aspects assessed and all fields of knowledge. The article discusses how these findings may affect the editorial policies of scientific journals, increase the speed and quality of publishing, and advance scientific research. …[Read More →](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
 
@@ -220,7 +391,7 @@ The post [AI-conducted peer review surpasses the best human reviews](https://blo
 
 ## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-09
+via Library Jounral · 2026-12-07, updated 2026-12-11
 
 Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
 
@@ -228,7 +399,7 @@ The post [Musicians: The New York Public Library for the Performing Arts Acquire
 
 ## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-09
+via Library Jounral · 2026-12-07, updated 2026-12-11
 
 Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
 
@@ -250,7 +421,7 @@ The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitc
 
 ## [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-09
+via Library Jounral · 2026-12-04, updated 2026-12-11
 
 Direct to Primary Source: Sans AI Info Page (via RMIT) Media Reports From The Register Australia’s RMIT University has created a “machine resistant” font it claims AI scrapers can’t read. Launched in collaboration with ad agency TBWA and the Australian Writers’ Guild, SANS AI relies on a Chrome extension that swaps each on-screen character for \[…\]
 
@@ -258,7 +429,7 @@ The post [Report: ‘AI-Proof’ Font Launched by Australian University](https:/
 
 ## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-09
+via Library Jounral · 2026-12-04, updated 2026-12-11
 
 From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
 
@@ -274,7 +445,7 @@ The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections 
 
 ## [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/)
 
-via Library Jounral · 2026-12-03, updated 2026-12-09
+via Library Jounral · 2026-12-03, updated 2026-12-11
 
 Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote \[…\]
 
@@ -372,9 +543,9 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-09
+via Front Matter Blog · 2026-12-02, updated 2026-12-10
 
-The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ%C2%A0)).
+The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
 The preliminary agenda is as follows:
 
@@ -398,7 +569,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-09
+via Invest In Open · 2026-12-02, updated 2026-12-11
 
 Status
 Active
@@ -415,7 +586,7 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-09
+via Invest In Open · 2026-12-02, updated 2026-12-11
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
@@ -439,7 +610,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-09
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-10
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -555,7 +726,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-09
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-10
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -563,7 +734,7 @@ The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org
 
 ## [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
-via SciELO in Perspective · 2026-11-30, updated 2026-12-09
+via SciELO in Perspective · 2026-11-30, updated 2026-12-10
 
 Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
@@ -599,7 +770,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-09
+via Front Matter Blog · 2026-11-26, updated 2026-12-10
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -611,25 +782,25 @@ In 2020, Crossref’s board [voted](https://doi.org/10.64000/hzemx-j7n79) to ado
 
 ### Overview
 
-### Previous Crossref self assessments
+### Previous Crossref self-assessments
 
-- [December 2024 self assessment](https://doi.org/10.64000/7ybx5-m7924)
-- [March 2022 self assessment](https://doi.org/10.64000/1a8fc-3jq97)
-- [December 2020 adoption and first self assessment](https://doi.org/10.64000/hzemx-j7n79)
+- [December 2024 self-assessment](https://doi.org/10.64000/7ybx5-m7924)
+- [March 2022 self-assessment](https://doi.org/10.64000/1a8fc-3jq97)
+- [December 2020 adoption and first self-assessment](https://doi.org/10.64000/hzemx-j7n79)
 
 ### Background
 
-The [Principles of Open Scholarly Infrastructure (POSI)](https://doi.org/10.24343/C34W2H) provides a set of guidelines for operating open infrastructure that the scholarly community can use to assess the openness and sustainability of organizations, initiatives, and services that undertake periodic self-assessments against the principles. POSI is not an organization or a certification process - each POSI adopter (there are now 30) regularly reviews progress, conducts periodic assessments, and self-reports how they’re working towards each of the principles.
+The [Principles of Open Scholarly Infrastructure (POSI)](https://doi.org/10.24343/C34W2H) provides a set of guidelines for operating open infrastructure that the scholarly community can use to assess the openness and sustainability of organisations, initiatives, and services that undertake periodic self-assessments against the principles. POSI is not an organisation or a certification process - each POSI adopter (there are now 30) regularly reviews progress, conducts periodic assessments, and self-reports how they’re working towards each of the principles.
 
-Enabling the community to evaluate organizations and initiatives against the principles is valuable but it is also valuable for the governance and staff of  the organizations and initiatives to have a set of principles to identify where they have to adopt new practices, procedures, or policies to make improvements to how they are governed and operated. All the adopters have found the process of doing their self-assessments to be positive.
+Enabling the community to evaluate organisations and initiatives against the principles is valuable but it is also valuable for the governance and staff of the organisations and initiatives to have a set of principles to identify where they have to adopt new practices, procedures, or policies to make improvements to how they are governed and operated. All the adopters have found the process of doing their self-assessments to be positive.
 
 The POSI adopters have continued to review the principles, [reflecting](https://doi.org/10.54900/n6az7-4xb07) on the impact and lessons learned from their self-assessments. There were some minor [revisions to the principles in late 2023](https://openscholarlyinfrastructure.org/posi-v1.1-revisions.pdf) and most importantly, a major update to the principles in October 2025 referred to as [POSI 2.0](https://openscholarlyinfrastructure.org). Crossref has done its latest self-assessment against the revised principles.
 
-### Self assessment against principles
+### Self-assessment against principles
 
 We use a traffic light system to indicate where we believe we stand against each of the principles. If the principle was green before and there has been no change we haven’t included an update. Take a look at our 2026 POSI self-assessment at a glance:
 
-![Crossref POSI assessment 2026 at a glance](https://www.crossref.org/images/blog/2026/posi-assessment2026.png)
+![Crossref POSI self-assessment 2026 at a glance. Green: coverage across the scholarly enterprise; non-discriminatory participation or membership; transparent governance (improved); cannot lobby; regular review of purpose and community value; transparent operations; time-limited funds used only for time-limited activities; goal to generate surplus; financial reserves guided by policy; mission-consistent revenue generation; revenue generated from services, not data; volunteer labour; open and secure data accessibility; patent non-assertion. Yellow: stakeholder governed; living will (down from green); transition planning; open source (improving); available and preserved; interoperability and open standards.](https://www.crossref.org/images/blog/2026/posi-assessment2026.png)
 
 ### Governance
 
@@ -637,13 +808,13 @@ We use a traffic light system to indicate where we believe we stand against each
 
 **Stakeholder governed** – _a board-governed organisation drawn from the stakeholder community builds confidence that the organisation will make decisions driven by community consensus and a balance of interests_.
 
-There are two aspects to this principle to consider. Crossref has a diverse, global membership and with only 16 board seats it’s difficult to have every type of member organization represented. However, over the last few years the board has added members beyond ‘traditional’ publishers. There is currently a funder, two universities, a couple of smaller researcher-led publications, and a number of non-profit societies and associations, based in 11 different countries. Improving representation of members on our Board is the key concern of the [Nominating Committee](https://www.crossref.org/committees/nominating/) when they set out the representation priorities each year, and then encourage and review nominations in light of these priorities. The [slate for the 2026 election](https://www.crossref.org/board-and-governance/elections/) had publishers, a society, a funder, a government agency, and a research institution.
+There are two aspects to this principle to consider. Crossref has a diverse, global membership and with only 16 board seats it’s difficult to have every type of member organisation represented. However, over the last few years the board has added members beyond ‘traditional’ publishers. There is currently a funder, two universities, a couple of smaller researcher-led publications, and a number of non-profit societies and associations, based in 11 different countries. Improving representation of members on our Board is the key concern of the [Nominating Committee](https://www.crossref.org/committees/nominating/) when they set out the representation priorities each year, and then encourage and review nominations in light of these priorities. The [slate for the 2026 election](https://www.crossref.org/board-and-governance/elections/) had publishers, a society, a funder, a government agency, and a research institution.
 
 The other aspect to consider is that Crossref stakeholders aren’t just the members but include the broader scholarly ecosystem that contributes to, uses, and benefits from Crossref services. Important parts of the Crossref community aren’t eligible to be members such as metadata users, services providers, sponsors, and individuals. However, unless Crossref changes its bylaws about who is eligible to be on the board, these non-member stakeholders won’t be formally represented in governance.
 
 The board periodically reviews the governance structure, and did so this year, considering structural changes to the board. The review didn’t result in any changes at this time, but the board will continue to conduct these reviews periodically.
 
-Our board structure does allow for evolution of the board seats over time. We designate half of the board seats to “large” members and half to “small” members, but how a member is categorized has changed over time. We have [16 membership tiers](https://www.crossref.org/fees/), and we look at how much annual revenue members in each tier generate. We then categorize members based on which membership tiers generated as nearly as possible 50% of our revenue. This year, members in tiers $600 and above were considered “large” members, and members in tiers $550 and below were considered “small” members. This categorization has changed over time as more revenue is generated from the lower membership fee tiers.
+Our board structure does allow for evolution of the board seats over time. We designate half of the board seats to “large” members and half to “small” members, but how a member is categorised has changed over time. We have [16 membership tiers](https://www.crossref.org/fees/), and we look at how much annual revenue members in each tier generate. We then categorise members based on which membership tiers generated as nearly as possible 50% of our revenue. This year, members in tiers USD 600 and above were considered “large” members, and members in tiers USD 550 and below were considered “small” members. This categorisation has changed over time as more revenue is generated from the lower membership fee tiers.
 
 **Non-discriminatory participation or membership** – _we see the best option to be an “opt-in” approach with principles of non-discrimination and inclusivity, where any relevant group may express an interest and should be welcome. Representation in governance must reflect the character of the community or membership_.
 
@@ -655,7 +826,7 @@ Crossref has [an area on its website with information about its governance](http
 
 **Living will** – _to build trust, organisations should establish and communicate clear commitments regarding their long-term stewardship responsibilities, including the principles by which assets, data, resources, services, and staff would be responsibly transferred to a successor or the organisation or service wound down. The commitments should address future governance, with defined criteria for acceptable successor organisations. This should include continued alignment with POSI and any legal or structural constraints_.
 
-Crossref has strong foundations for long-term stewardship, including transparent governance, a board-restricted Capital Reserve Fund, and openly available metadata and code. However, we don’t yet have explicit, published commitments about how our assets, data, services, and staff would be transferred to a successor, or how we would wind down. As a New York State not-for-profit organization and a US tax-exempt entity, there are legal requirements for any transfer of assets or dissolution. For example, members would need to vote to approve major changes and any transfers would need to go to another non-profit with a similar mission.
+Crossref has strong foundations for long-term stewardship, including transparent governance, a board-restricted Capital Reserve Fund, and openly available metadata and code. However, we don’t yet have explicit, published commitments about how our assets, data, services, and staff would be transferred to a successor, or how we would wind down. As a New York State not-for-profit organisation and a US tax-exempt entity, there are legal requirements for any transfer of assets or dissolution. For example, members would need to vote to approve major changes and any transfers would need to go to another non-profit with a similar mission.
 
 Crossref is in the process of forming a not-for-profit, international association legal entity in Belgium - an Association internationale sans but lucratif (AISBL). This will be an independent entity with overlapping governance with the US entity and will act as a backstop for it.
 
@@ -699,7 +870,7 @@ What needs to change: Crossref doesn’t have a formal transition plan for the p
 
 **Open source** – _all software and non-physical assets required to run the infrastructure should be available under an open-source licence. This does not include other software that may be involved with running the organisation_.
 
-This was yellow and still is, but we’re making improvements. Anything new that Crossref develops is [Open Source in GitLab](https://gitlab.com/crossref) and there are repositories for [older and legacy systems in GitHub.](https://github.com/CrossRef) We are reviewing all our GitLab repositories, deprecating some, deleting some, and making any that are closed, open with an MIT license, provided that it is safe to do so. In 2024 we migrated our database off of a closed-source solution and onto [PostgreSQL](https://www.postgresql.org/) and in 2025 we moved everything to AWS and no longer have a physical data center. This was an important step and lays the groundwork for the [rebuilding of the Crossref System](https://doi.org/10.64000/enn8e-31771). We are investing about $5 million over the next 3 years in a complete redesign of the core Crossref system, which will be fully open source.
+This was yellow and still is, but we’re making improvements. Anything new that Crossref develops is [Open Source in GitLab](https://gitlab.com/crossref) and there are repositories for [older and legacy systems in GitHub.](https://github.com/CrossRef) We are reviewing all our GitLab repositories, deprecating some, deleting some, and making any that are closed, open with an MIT licence, provided that it is safe to do so. In 2024 we migrated our database off of a closed-source solution and onto [PostgreSQL](https://www.postgresql.org/) and in 2025 we moved everything to AWS and no longer have a physical data centre. This was an important step and lays the groundwork for the [rebuilding of the Crossref System](https://doi.org/10.64000/enn8e-31771). We are investing about USD 5 million over the next 3 years in a complete redesign of the core Crossref system, which will be fully open source.
 
 What needs to change: the system redesign will ensure that all new code will be open source.
 
@@ -719,17 +890,17 @@ Crossref has a [Patent non-assertion policy](https://www.crossref.org/operations
 
 **Prioritise interoperability and open standards to ensure continuity and resilience** \- _infrastructures should adopt and support widely accepted open standards—both formal and de facto—to ensure that systems, data, and services can be replicated, migrated, or integrated with minimal disruption without the use of proprietary extensions or software. Where relevant, organisations should document dependencies on standards_.
 
-This is a complicated question and touches on different aspects of the Crossref system and operations. The DOI System is an [ISO standard](https://www.iso.org/standard/88862.html) and Crossref metadata is stored and made available in multiple formats including XML and JSON. We have a REST API using standard web technology and standards. Our website is hosted on GitLab and is stored in Markdown and exported to HTML using Hugo - an open source static site generator. Crossref metadata is stored in a PostgresSQL, an open source database. Our system is hosted with Amazon Web Services (AWS) and uses open standards like Docker but we depend on Amazon specific features that would make it hard to move cloud providers.
+This is a complicated question and touches on different aspects of the Crossref system and operations. The DOI System is an [ISO standard](https://www.iso.org/standard/88862.html) and Crossref metadata is stored and made available in multiple formats including XML and JSON. We have a REST API using standard web technology and standards. Our website source is on GitLab, written in Markdown, and built into HTML using Hugo - an open source static site generator. Crossref metadata is stored in PostgreSQL, an open source database. Our system is hosted with Amazon Web Services (AWS) and uses open standards like Docker but we depend on Amazon specific features that would make it hard to move cloud providers.
 
 What needs to change: In the first half of 2027 Crossref will document in more detail its technical infrastructure and dependencies in the [Operations & sustainability section](https://www.crossref.org/operations-and-sustainability/) of its website.
 
 ### Conclusion
 
-The Crossref leadership team, staff, and board of directors contributed to this self-assessment and it has been a useful process leading to practical changes and important action items for areas to address. Since our last self-assessment in 2024 we have improved governance transparency by posting summaries of board meetings along with all approved motions and have a greater diversity of candidates for board seats. We have very transparent operations and are maintaining 12 months of cash reserves while investing in major updates to your systems.
+The Crossref leadership team, staff, and board of directors contributed to this self-assessment and it has been a useful process leading to practical changes and important action items for areas to address. Since our last self-assessment in 2024 we have improved governance transparency by posting summaries of board meetings along with all approved motions and have a greater diversity of candidates for board seats. We have very transparent operations and are maintaining 12 months of expenses in our Capital Reserve Fund while investing in major updates to our systems.
 
-Areas where we are working on include developing a formal Living Will policy, improving our transition plans for staff, increasing the level of open source software we use as part of our system redesign project, and publicly documenting our technical infrastructure in more detail.
+Areas we are working on include developing a formal Living Will policy, improving our transition plans for staff, increasing the level of open source software we use as part of our system redesign project, and publicly documenting our technical infrastructure in more detail.
 
-Please let us have any comments or questions; by emailing or discuss on our community forum.
+Please comment by posting below, or ask any questions on our [community forum](https://community.crossref.org).
 
 ## [New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure”](https://www.infodocket.com/2026/11/25/new-report-from-open-knowledge-foundation-safeguarding-the-digital-future-recognizing-open-knowledge-systems-as-critical-digital-infrastructure/)
 
@@ -767,7 +938,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-12-09
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-10
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -799,13 +970,13 @@ The post [Research Tools: University of Richmond Distant Viewing Lab Releases Da
 
 ## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
 
-via Invest In Open · 2026-11-20, updated 2026-12-09
+via Invest In Open · 2026-11-20, updated 2026-12-11
 
 A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
 
 ## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
 
-via Association of Research Libraries News · 2026-11-20, updated 2026-12-09
+via Association of Research Libraries News · 2026-11-20, updated 2026-12-10
 
 Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
 
@@ -997,104 +1168,4 @@ This year we focused on the core value we strive to deliver for and with our com
 Good infrastructure is patient work: interconnected, long-term, and producing something of real and lasting value, made possible through sustained collective effort. You are part of that.
 
 The conversation continues with #Crossref2026 and on our [community forum](https://community.crossref.org), where the community highlights presentations are posted, and you can reach the speakers directly.
-
-## [Before the Paper Goes](https://metaarchivist.substack.com/p/before-the-paper-goes)
-
-via The Meta Archivist blog · 2026-11-19, updated 2026-12-10
-
-NARA’s new authority spares agencies from rescanning qualifying legacy records, but it can leave them holding the paper for years.
-
-## [WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
-
-via Open Citation blog at Hypotheses.org · 2026-11-19, updated 2026-12-02
-
-Workshop on Open Citations and Open Scholarly Metadata 2027 (WOOC 2027) 27–28 May 2027 \| University of Bologna, Bologna, Italy OpenCitations and the University of Bologna are pleased to announce the 6th Workshop on Open Citations and Open Scholarly Metadata (WOOC 2027), which will take place on 27–28 May 2027 in Bologna, Italy. This year’s workshop will focus on “Interoperability of Scholarly Infrastructures in a Federated Environment”, bringing together researchers, infrastructure providers, scholarly publishers, libraries, and other stakeholders interested in open scholarly metadata and … [Continue reading WOOC 2027: Call for Participation, Contributions and Sponsorships](https://opencitations.hypotheses.org/4377)
-
-## [Dr. Carla Hayden: “The Future of Libraries is About More Than Books”](https://www.infodocket.com/2026/11/19/dr-carla-hayden-the-future-of-libraries-is-about-more-than-books/)
-
-via Library Jounral · 2026-11-19, updated 2026-12-03
-
-From a New Op/Ed by Dr. Carla Hayden on Time Magazine/Time.com: Historically, libraries have served as a crucial part of the cultural and civic infrastructure of the nation, responding to local needs and bringing the world to people of all ages. However, in many places today, libraries and library workers are under attack. These attacks \[…\]
-
-The post [Dr. Carla Hayden: “The Future of Libraries is About More Than Books”](https://www.infodocket.com/2026/11/19/dr-carla-hayden-the-future-of-libraries-is-about-more-than-books/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/)
-
-via Scholarly Kitchen · 2026-11-19, updated 2026-12-09
-
-To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic.
-
-The post [Guest Post — Building a Taxonomy of Bots](https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [An updated look at Crossref’s carbon footprint - the 2025 report](https://www.crossref.org/blog/an-updated-look-at-crossrefs-carbon-footprint-the-2025-report/)
-
-via Crossref Blog · 2026-11-19
-
-In 2022, we committed to balancing our working practices and environmental impact, and to openly reporting on those efforts. This is our third report on Crossref’s annual carbon footprint and reflects as much our emissions as it does our learning process. Travel remains the main area of our environmental impact. In 2025, our total emissions were 170 tCO2e, a 3% increase from 2024, with travel accounting for 85% of the total. A big change this year is that we have greater visibility into our AWS-related emissions. With the full transition of our metadata registry and content registration system to the cloud and significantly increased API use, we’re seeing higher carbon costs to host and run our services.
-
-Here is a quick summary:
-
-- Our 2025 emissions were 170 tCO2e, up 3% from 2024’s 165 tCO2e.
-- Spending on travel in 2025 was 72% of the 2019 figure, but 56% of the inflation adjusted figure.
-- The Crossref staff grew from 43 in 2019 to 58 in 2025, so on a per capita basis our travel emissions are lower, but increasing staff has meant higher emissions.
-- Hosting our services, now fully on AWS, amounted to 26 tCO2e; that’s 44% higher than the adjusted 2024 figure of 18 tCO2e, which reflects that since July our full metadata registry and content registration system has been on AWS and we vacated our data centre.
-- Our emissions data collection and analysis is still incomplete (e.g. missing figures for database hosting for 6 months, for home-working, and for Zoom, Slack, and other cloud-based services) and it’s all done manually. We want to change this and will look to partner with a 3rd party to help with this for our 2026 report.
-- Overall, we managed to balance in-person, regional, and online meetings in our 25th anniversary year to engage with our global community while still not having returned to the pre-pandemic “normal”.
-
-### Comparison of costs of travel and overall Crossref emissions since 2019
-
-YearAmountPercentage of 2019Carbon emissionsTotal hotel nights covered2019 actuals$585,482100%Did not recordDid not record2020 actuals$91,70016%Did not recordDid not record2021 actuals$19,0663%Did not recordDid not record2022 actuals$74,41613%Did not recordDid not record2023 actuals$305,73752%125 tCO2eDid not record2024 actuals$327,93956%165 tCO2e4392025 actuals$424,14672%170 tCO2e4372026 budget$465,98580%TBDTBD
-
-In 2024, we met the target of keeping our travel expenses below 60% of our 2019 level. In 2025, we exceeded this, with spending on travel and meetings in 2025 at 72% of 2019 levels. The 2026 budget is projected to be 80% of 2019. The value of expenditure on travel as the proxy for our carbon footprint has clearly diminished with the substantial increase in the cost of travel, particularly airfares, since 2019. Using US Bureau of Labor Statistics data from 2019 to 2025, the inflation multiplier for a dollar is 1.3, so the 2019 expenditure adjusted for inflation is $761,000, and 2025 actuals were 56% of this. Based on this, we are still spending less on travel and meetings than in 2019, but it’s more important to look at actual emissions rather than expenditure as a proxy.
-
-Our 2025 emissions were 170 tCO2e compared with 165 tCO2e in 2024, an increase of 3%. From the end of 2019 to the end of 2025 our team grew from 43 to 58 people, so average travel per person was lower in 2025. In 2025, we added 2,800 more members around the world. We strive for all to feel included, and there is a trade-off with travelling. One way to support inclusion is subsidising travel for our ambassadors (who mostly travel within their country or region, avoiding staff long-haul travel), speakers, and collaborators at local events, and having our board members travel to their single in-person meeting (since 2019, we reduced from three to one in-person board meeting per year). This enables participation and closer collaboration, but comes at the cost of an increased carbon footprint.
-
-### Travel-related carbon emissions for 2025
-
-Our spending on travel has increased, but on an inflation-adjusted basis we are still below 60% of 2019 expenditure. In terms of emissions from travel, the 2025 figure is 144 tCO2e compared with 147 tCO2e in 2024 - so a slight decrease despite increased staff numbers.
-
-Recorded hotel nights were 437 in 2025, almost the same as 439 in 2024, so we accounted for 7 tCO2e using an average of Europe/US hotel-per-night emissions estimates [(Circular Ecology)](https://circularecology.com/news/the-carbon-emissions-of-staying-in-a-hotel).
-
-The most carbon-intensive activity remains flying, accounting for 85% of emissions in 2025, and about 44% of flight emissions were related to our in-person all-staff meeting held in Split, Croatia.
-
-### Remote working
-
-Crossref is fully distributed, with staff in 16 countries who work from home. We continue to use Zoom, Google Workspace services, Matomo, SugarCRM, Intacct, and Slack to support our day-to-day activities and to engage with our community. We were not able to obtain reliable figures to report on the environmental impact of these activities for this year.
-
-We haven’t included estimates of the impact of working from home but hope to do this for the 2026 emissions calculation.
-
-Bringing our staff together for focused meetings is important for the team to function well and make progress in our work for the community, and we’re mindful of the environmental impact. To minimise that impact, we used the ICAO Green [Meetings Calculator](https://igmc.icao.int/calculator) to optimise meeting locations based on where staff are coming from.
-
-### Hosting services
-
-Our database is an essential part of our operations. In 2024, our main metadata registry database was in a data centre in Massachusetts, and we were not able to include the carbon emissions from it in our calculations.
-
-In 2025 and previous years we used AWS for hosting our REST APIs, Metadata Search, and the website. In July, we moved our full metadata database and content registration services to AWS and vacated the data centre. This means our overall emission figures from hosting our services saw a jump this year, reflecting the gap for the previously invisible emissions we weren’t able to report on. In addition, we saw major increases in API use over the year. In 2025, our AWS carbon emissions were 26 tCO2e, an increase of 44% compared with the revised 2024 figure. Based on updated AWS data, we also updated our emissions for 2023 and 2024 to 20 tCO2e and 18 tCO2e, respectively.
-
-### AI use
-
-Overall, there are significant environmental costs of using AI tools, which means we expect it to contribute to our carbon footprint too, whenever applied. In 2025, colleagues used AI tools, from spelling and grammar checks to optional use of agentic AI in code writing, but as we didn’t have a systematic way of recording and reporting on that, we’re not able to include the figures here. We’re looking into that in 2026 and, incidentally, will be publishing our staff AI-use policy in the next few weeks.
-
-### Tools we used to calculate our footprint
-
-Sources include:
-
-- [Carbon Calculator](https://www.carbonfootprint.com/calculator.aspx)
-- [Circular Ecology](https://circularecology.com/news/the-carbon-emissions-of-staying-in-a-hotel)
-- [Customer Carbon Footprint Tool (CCFT)](https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/) provided by AWS
-- [GreenCalculus business travel air methodology](https://greencalculus.com/methodology/business-travel-air-emissions/)
-- [GreenCalculus emission factor checker](https://greencalculus.com/tools/emission-factor-checker/)
-- Claude Opus 5.5 was used to double-check calculations based on data provided manually by staff
-
-### Offsetting
-
-Still no. We don’t offset our emissions and don’t have plans to do this. Offsetting emissions is problematic in several ways, so we don’t feel confident doing it.
-
-### In conclusion
-
-Considerations for carbon emissions (and the broader environmental and social impacts of our operations) are present across our work. We’re committed to not just monitoring our carbon footprint but also maintaining it at a reasonable level and finding ways to limit and mitigate our impact on the environment.
-
-While the signs of the past couple of years suggest we’ve managed to keep our emissions in check, we’re still learning how to calculate and reduce our footprint, and we expect to continue to do so. We have found our manual data collection process to be error-prone and time-consuming, and it is difficult to figure out which factors to include in calculations. Therefore, for our 2026 report, we plan to work with an external partner.
-
-We welcome comments, suggestions, and challenges to this report and our practices that can help us improve and lower our emissions going forward.
 
