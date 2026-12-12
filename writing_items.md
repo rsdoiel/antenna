@@ -3,8 +3,8 @@ title: "Writing"
 description: "Writing and writing tools."
 pubDate: Thu, 10 Dec 2026 19:59:21 GMT
 aggregateOf: "writing.md"
-dateModified: Fri, 11 Dec 2026 14:52:19 GMT
-itemCount: 13
+dateModified: Sat, 12 Dec 2026 14:49:04 GMT
+itemCount: 11
 generator: antenna/0.2.3
 ---
 
@@ -99,16 +99,4 @@ The post [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/
 via IF Database News · 2026-11-21
 
 You can now set a game filter on your [profile](https://ifdb.org/editprofile) to hide games you don't want to see, using IFDB's [search prefixes](https://ifdb.org/search). For example, **-tag:horror language:en** hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.
-
-## [Are changes coming to Section 121?](https://www.authorsalliance.org/2026/11/20/are-changes-coming-to-section-121/)
-
-via Author's Union blog · 2026-11-20, updated 2026-12-10
-
-Clarifying copyright law to explicitly permit remediation and cross-border lending of copyrighted works is necessary and important. But remediation is a workaround for a publishing system that wasn't built with accessibility in mind. What if U.S. law could compel the production of works in accessible formats from the start?
-
-## [The Big Amici Party in the OpenAI Copyright Infringement Litigation](https://www.authorsalliance.org/2026/11/20/the-big-amici-party-in-the-openai-copyright-infringement-litigation/)
-
-via Author's Union blog · 2026-11-20, updated 2026-12-10
-
-Recently, we filed an amicus brief in In re OpenAI Copyright Infringement Litigation, explaining why “market dilution,” a novel theory \[…\]
 

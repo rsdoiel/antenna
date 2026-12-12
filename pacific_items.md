@@ -1,18 +1,610 @@
 ---
 title: "Pacific"
 description: "News from Hawaiʻi, Micronesia, Oceania and the Pacific Rim."
-pubDate: Fri, 11 Dec 2026 11:46:25 GMT
+pubDate: Sat, 12 Dec 2026 12:28:23 GMT
 aggregateOf: "pacific.md"
-dateModified: Fri, 11 Dec 2026 14:51:09 GMT
-itemCount: 2777
+dateModified: Sat, 12 Dec 2026 14:48:09 GMT
+itemCount: 2715
 generator: antenna/0.2.3
 ---
 
 # Pacific
 
+## [Mercury forecast to climb to 30°C in western Taiwan Sunday](https://focustaiwan.tw/society/202612120013)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Temperatures in western Taiwan on Sunday are forecast to climb to as high as 30 degrees Celsius as seasonal northeasterly winds weaken further, bringing warmer and more stable weather, the Central Weather Administration (CWA) said Saturday.
+
+## [Recounts: Hualien candidate to sue, Yunlin candidate accepts result](https://focustaiwan.tw/politics/202612120012)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Independent Hualien County magistrate candidate Chang Chun (張峻) plans to sue to annul the Nov. 28 election after a recount confirmed his loss, while KMT candidate Chang Chia-chun (張嘉郡) accepted the recount upholding her defeat in Yunlin County.
+
+## [Firefighters monitor blazes in Havelock North](https://www.rnz.co.nz/news/emergencies_local/3181859/firefighters-monitor-blazes-in-havelock-north)
+
+via RNZ National News · 2026-12-12
+
+Two people were seriously injured.
+
+## [TSMC's market share rises to record 74% in Q3](https://focustaiwan.tw/business/202612120011)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) expanded its share of the global foundry market to a record 74 percent in the third quarter, further widening its lead over rivals, according to Taipei-based market research firm TrendForce Corp.
+
+## [15th State and National Leadership Conference Concludes with the Salapwuk Communiqué and 11 Resolutions](https://gov.fm/15th-state-and-national-leadership-conference-concludes-with-the-salapwuk-communique-and-11-resolutions/)
+
+via FSM National Government · 2026-12-12
+
+PALIKIR, Pohnpei — December 12, 2026 — The 15th State and National Leadership Conference (SNLC), chaired by His Excellency Wesley W. Simina, President of the Federated States of Micronesia (FSM), concluded following a week of constructive dialogue and deliberations among national and State Leaders, reaffirming their collective commitment to advancing shared priorities and the sustainable \[…\]
+
+## [Budget watchdogs confront Mika Suansing over transparency as bicam begins](https://www.rappler.com/philippines/budget-watchdogs-confront-mika-suansing-transparency-bicam-begins/)
+
+via Rappler · 2026-12-12
+
+'We are unhappy with the way that civil service organizations have been treated,' a representative of a budget watchdog says
+
+## [Taiwan urges faster progress on economic pact with Japan](https://focustaiwan.tw/politics/202612120010)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Foreign Minister Lin Chia-lung (林佳龍) on Saturday called for Taiwan and Japan to accelerate efforts to conclude an Economic Partnership Agreement (EPA) and deepen cooperation in semiconductors and artificial intelligence (AI).
+
+## [Feds target Hawaii organ donation coordinator for possible closure](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/feds-target-hawaii-organ-donation-coordinator-for-possible-closure/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+Legacy of Life Hawaii, the sole nonprofit in the state that coordinates organ donations, is at risk of being shut down by the federal government next year due to failure to meet performance metrics.
+
+The post [Feds target Hawaii organ donation coordinator for possible closure](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/feds-target-hawaii-organ-donation-coordinator-for-possible-closure/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Green vows to pardon people convicted of nonviolent, addiction-related crimes](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/green-vows-to-pardon-people-convicted-of-nonviolent-addiction-related-crimes/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+Gov. Josh Green plans to pardon all people convicted of crimes as a result of their addiction, he said Thursday at the annual Western Governors’ Association’s winter meeting at the Four Seasons Resort Oahu at Ko Olina.
+
+The post [Green vows to pardon people convicted of nonviolent, addiction-related crimes](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/green-vows-to-pardon-people-convicted-of-nonviolent-addiction-related-crimes/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [UHERO report forecasts anemic economic growth for Hawaii](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/uhero-report-forecasts-anemic-economic-growth-for-hawaii/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+Hawaii’s economy is expected to gradually recover next year after a difficult 2026 marked by destructive storms, sluggish tourism and job losses. But the state’s longer-term outlook remains constrained by a declining population and a dependence on tourism and federal spending, according to a new forecast from the University of Hawaii Economic Research Organization.
+
+The post [UHERO report forecasts anemic economic growth for Hawaii](https://www.hawaiitribune-herald.com/2026/12/12/hawaii-news/uhero-report-forecasts-anemic-economic-growth-for-hawaii/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Democrats embrace generational change — just not all at once](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/democrats-embrace-generational-change-just-not-all-at-once/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+WASHINGTON — More than a month after voters across the country signaled their desire for sweeping change in Washington, House Democrats this week imposed term limits on their committee leaders for the first time in decades.
+
+The post [Democrats embrace generational change — just not all at once](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/democrats-embrace-generational-change-just-not-all-at-once/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Senate clears spending bill, averting a shutdown](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/senate-clears-spending-bill-averting-a-shutdown/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+WASHINGTON — The Senate on Friday voted overwhelmingly to pass legislation averting a government shutdown, clearing the measure for President Donald Trump’s signature hours before a midnight funding deadline.
+
+The post [Senate clears spending bill, averting a shutdown](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/senate-clears-spending-bill-averting-a-shutdown/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Punch, the lonely monkey who won global fame, has died](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/punch-the-lonely-monkey-who-won-global-fame-has-died/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+TOKYO — Punch, the charismatic monkey who became an internet sensation after he was abandoned by his mother at birth at a Japanese zoo and turned to an orangutan toy for comfort, died Friday. He was 16 months old.
+
+The post [Punch, the lonely monkey who won global fame, has died](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/punch-the-lonely-monkey-who-won-global-fame-has-died/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Tropical Gardening: Christmas is the holiday for living gifts](https://www.hawaiitribune-herald.com/2026/12/12/features/tropical-gardening-christmas-is-the-holiday-for-living-gifts/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+Less than two weeks until Christmas, and the days will actually be getting longer by the time we open presents. As the days lengthen, our garden plants begin to swell with the anticipation of spring. Even in Hawaii where winters are mild, we feel the pulse of new life.
+
+The post [Tropical Gardening: Christmas is the holiday for living gifts](https://www.hawaiitribune-herald.com/2026/12/12/features/tropical-gardening-christmas-is-the-holiday-for-living-gifts/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Pentagon’s efforts to punish Mark Kelly were unlawful, appeals court rules](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/pentagons-efforts-to-punish-mark-kelly-were-unlawful-appeals-court-rules/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+WASHINGTON — A federal appeals court panel on Friday agreed the Pentagon could not strip Sen. Mark Kelly, D-Ariz., of his military rank and pension over a video Kelly released last year advising service members to refuse illegal military orders by the Trump administration.
+
+The post [Pentagon’s efforts to punish Mark Kelly were unlawful, appeals court rules](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/pentagons-efforts-to-punish-mark-kelly-were-unlawful-appeals-court-rules/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [One killed in ‘targeted attack’ at Milwaukee mosque, police say](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/one-killed-in-targeted-attack-at-milwaukee-mosque-police-say/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+A 19-year-old armed with an assault-style rifle stepped out of a car outside a mosque in Milwaukee on Friday and opened fire, killing one person and injuring another before he was fatally shot, police said.
+
+The post [One killed in ‘targeted attack’ at Milwaukee mosque, police say](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/one-killed-in-targeted-attack-at-milwaukee-mosque-police-say/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Supreme Court will review Trump’s US Attorney appointments](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/supreme-court-will-review-trumps-us-attorney-appointments/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+WASHINGTON — The Supreme Court announced Friday that it will consider a challenge to the Trump administration’s practice of installing allies as top federal prosecutors across the country without Senate confirmation, setting up another major test of presidential power at the court.
+
+The post [Supreme Court will review Trump’s US Attorney appointments](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/supreme-court-will-review-trumps-us-attorney-appointments/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Israel’s new government vows to reinstate key tool to curb settler violence](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/israels-new-government-vows-to-reinstate-key-tool-to-curb-settler-violence/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+TEL AVIV, Israel — In one of its first major announcements, Israel’s new government said Friday that it would grant the military a key power to crack down on settler violence in the Israeli-occupied West Bank, overturning a policy of former Prime Minister Benjamin Netanyahu’s administration.
+
+The post [Israel’s new government vows to reinstate key tool to curb settler violence](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/israels-new-government-vows-to-reinstate-key-tool-to-curb-settler-violence/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [Car bomb attack, a first in Kyiv, unnerves Ukraine’s capital](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/car-bomb-attack-a-first-in-kyiv-unnerves-ukraines-capital/)
+
+via Hawaii Tribune Harold · 2026-12-12
+
+KYIV, Ukraine — A car bomb exploded in central Kyiv on Friday morning, the first of its kind in the capital in nearly five years of full-scale war, raising the specter of a new tactic of sabotage actions by Russia against Ukraine.
+
+The post [Car bomb attack, a first in Kyiv, unnerves Ukraine’s capital](https://www.hawaiitribune-herald.com/2026/12/12/nation-world-news/car-bomb-attack-a-first-in-kyiv-unnerves-ukraines-capital/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
+
+## [DOJ: 15 on immigration lookout for Pokémon card trading linked to money laundering](https://www.rappler.com/philippines/immigration-lookout-pokemon-cards-money-laundering/)
+
+via Rappler · 2026-12-12
+
+This comes just after NBI director Melvin Matibag says that several unnamed politicians are supposedly involved in these activities
+
+## [China Airlines plans to discontinue inflight duty-free sales](https://focustaiwan.tw/business/202612120009)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) China Airlines (CAL), one of Taiwan's major international carriers, said Saturday that it plans to discontinue inflight duty-free sales, after a social media post hinted at problems with the airline's duty-free program.
+
+## [Historic first: Budget watchdogs allowed inside bicam deliberations](https://www.rappler.com/philippines/civil-society-organizations-2027-budget-bicam-in-person/)
+
+via Rappler · 2026-12-12
+
+Civil society organizations walked 7.2 kilometers from Quezon City to the Philippine International Convention Center in Pasay City, as a call to Congress to allow them to observe the budget hearing in-person
+
+## [Blasts at Serbia factory injure hundreds and force evacuations](https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/)
+
+via Japan Times · 2026-12-12
+
+At least 700 people were injured and some killed in powerful blasts at an explosives factory early on Saturday.
+
+## [U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead](https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/)
+
+via Japan Times · 2026-12-12
+
+Japan would fall far short of two key demands under the new plan, including spending 3.5% of gross domestic product on core defense by 2031.
+
+## [The Green Report: The biggest environment stories of 2026](https://www.rappler.com/environment/the-green-report-biggest-stories-2026/)
+
+via Rappler · 2026-12-12
+
+Catch the episode on December 12, at 5 pm
+
+## [How Save Me Elbi became a saving grace for Los Baños’ music community](https://www.rappler.com/people/artists/save-me-elbi-weekdaze-los-banos-music-community/)
+
+via Rappler · 2026-12-12
+
+Mixing fun themes with fresh acts, Save Me Elbi connects local bands, student creatives, and homegrown artists through indie Los Baños gigs
+
+## [How the Supreme Court voted on Sara Duterte petition on the voting threshold](https://www.rappler.com/philippines/national-news/supreme-court-voted-sara-duterte-petition-voting-threshold/)
+
+via Rappler · 2026-12-12
+
+Five Supreme Court Justices dissented on the decision
+
+## [Hsinchu Science Park expects higher revenue in 2027 despite AI doubts](https://focustaiwan.tw/business/202612120008)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) The revenue generated by companies in the Hsinchu Science Park is expected to hit another record high of NT$2.95 trillion (US$89.39 billion) in 2027, despite uncertainties over future AI and data center investment, the park's administration said Saturday.
+
+## [Taiwan's Health Ministry offers 21,000 gift packs to encourage healthy actions](https://focustaiwan.tw/society/202612120007)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Taiwan's Health Promotion Administration (HPA) on Saturday announced a special Christmas raffle that will offer 21,000 gift packs from convenience stores to encourage people to take healthy actions, such as getting vaccinations and health screenings.
+
+## [Bicam deliberation of 2027 budget begins](https://www.rappler.com/philippines/video-bicameral-conference-committee-deliberations-2027-budget/)
+
+via Rappler · 2026-12-12
+
+Watch the livestream of the bicam deliberation for the 2027 budget at 4 pm.
+
+## [Former coach gets another 30-year sentence in child sex abuse cases](https://focustaiwan.tw/society/202612120006)
+
+via CNA · 2026-12-12
+
+Taichung, Dec. 12 (CNA) A former baseball coach was sentenced to another 30 years in prison Wednesday for sexually assaulting more than 10 elementary school boys, adding to previous convictions involving dozens of children in cases that are currently under appeal.
+
+## [Geminid meteor shower forecast to peak Monday night](https://focustaiwan.tw/society/202612120005)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Stargazers in Taiwan will have the chance to observe the annual Geminid meteor shower featuring up to 150 shooting stars per hour from late Monday night into early Tuesday morning, the Taipei Astronomical Museum said Saturday.
+
+## [Both sides are home: Vietnamese-Taiwanese singer Dao Tu A1J explores cross-cultural identity](https://focustaiwan.tw/culture/202612120004)
+
+via CNA · 2026-12-12
+
+Vietnamese-Taiwanese hip-hop singer Dao Tu A1J (Đào Tử A1J), the first Taiwanese singer to perform at Mỹ Đình National Stadium, hopes to encourage second-generation immigrants to embrace their uniqueness through her music.
+
+## [Five Citizens Lost at Sea Safely Repatriated to the FSM](https://gov.fm/five-citizens-lost-at-sea-safely-repatriated-to-the-fsm/)
+
+via FSM National Government · 2026-12-12
+
+POHNPEI, Federated States of Micronesia — December 12, 2026 — The Office of the President is pleased to announce the safe repatriation of five FSM citizens from Chuuk State who were rescued near Fanning Island in the Republic of Kiribati after approximately three months at sea. The five citizens arrived safely in Pohnpei on December \[…\]
+
+## [One person dead after crash in Paeroa](https://www.rnz.co.nz/news/emergencies_local/3183450/one-person-dead-after-crash-in-paeroa)
+
+via RNZ National News · 2026-12-12
+
+The person was pronounced dead at the scene on Saturday afternoon.
+
+## [The week in photos: December 5-11, 2026](https://www.rappler.com/world/global-affairs/the-week-in-photos-december-5-11-2026/)
+
+via Rappler · 2026-12-12
+
+A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe
+
+## [Pet doctor who worked as janitor now co-owns Dubai vet clinic](https://www.rappler.com/people/profiles/doctor-dhanilo-cabudoy-janitor-owner-dubai-veterinary-clinic/)
+
+via Rappler · 2026-12-12
+
+‘It was humbling, but I never allowed that experience to destroy my confidence,’ says Dr. Dhanilo Cabudoy, who went from cleaning floors to co-owning a veterinary clinic in Dubai
+
+## [Taiwan aims to deepen substantive exchanges with Israel under new government: MOFA](https://focustaiwan.tw/politics/202612120003)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) Taiwan's Ministry of Foreign Affairs (MOFA) on Saturday congratulated Israel's new government following the inauguration of Prime Minister Gadi Eisenkot, expressing hope for deeper cooperation and expanded substantive exchanges across various fields.
+
+## [AI helped find a weakness in internet security. What does it mean for your digital privacy?](https://www.rappler.com/technology/features/ai-found-weakness-internet-security-what-does-it-mean-digital-privacy/)
+
+via Rappler · 2026-12-12
+
+AI researchers from Anthropic and OpenAI have uncovered a vulnerability in elliptic curve cryptography, prompting urgent calls for organizations to upgrade their online security amid concerns over future threats from advanced AI models
+
+## [ANNOUNCEMENT: National Election](https://yapstate.gov.fm/post/announcement-national-election)
+
+via Yap State Government News · 2026-12-12
+
+The National Election Office would like their referendum disseminated for the public to be aware. In the coming Congressional General Election of March 2, 2027, a Referendum pm a proposed constitutional amendment passed by the 24th FSM Congress in their last Regular Session and signed into law by the President proposing to limit the term of the Justices of the FSM Supreme Court to six (6) years will simultaneously be voted upon by the Registered Voters of the Federated States of Micronesia...
+
+## [Southlanders urged to be careful around rivers and waterways](https://www.rnz.co.nz/news/weather/3174277/southlanders-urged-to-be-careful-around-rivers-and-waterways)
+
+via RNZ National News · 2026-12-12
+
+Flood warnings remained in place on Saturday afternoon, following this week's heavy rain.
+
+## [Moroccan national arrested in relation to ManageMyHealth cyber attack](https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack)
+
+via RNZ National News · 2026-12-12
+
+Police say the group responsible for the ManageMyHealth cyber attack has effectively been shut down following the arrest of a Moroccan national.
+
+## [The loneliness of power in Xi’s China](https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/)
+
+via Japan Times · 2026-12-12
+
+Replacing a team of like-minded loyalists risks disrupting an arrangement that has given Xi unrivaled control.
+
+## [Third Tropical Cyclone forms in South Pacific](https://www.rnz.co.nz/news/pacific/3182119/third-tropical-cyclone-forms-in-south-pacific)
+
+via RNZ National News · 2026-12-12
+
+A third Tropical Cyclone has been named in the South Pacific.
+
+## [Taiwan headline news](https://focustaiwan.tw/society/202612120001)
+
+via CNA · 2026-12-12
+
+Taipei, Dec. 12 (CNA) The lead stories in major Taiwan dailies on Saturday are as follows:
+
+## [U.S. Congress passes funding bill to avert Christmas shutdown](https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/)
+
+via Japan Times · 2026-12-12
+
+The Senate approved the House-passed measure to keep most federal agencies funded until March 19.
+
+## [Born of Four, Choice of One by Jake Tharangmed Galduy](https://gov.fm/born-of-four-choice-of-one-by-jake-tharangmed-galduy/)
+
+via FSM National Government · 2026-12-12
+
+Jake Tharangmed Galduy (Saint Mary’s School)   Born of Four, Choice of One Across the vast and rolling blue Where ancient traditions bloom anew, Four distinct voices rise as one, Beneath the bright Pacific sun.   Chuuk brings its waters deep and wide, Kosrae it’s mountains clothed pride, Pohnpei its rivers, stone and grace Yap \[…\]
+
+## [UH Mānoa training aims to expand Hawaiʻi’s autism evaluation workforce](https://www.hawaii.edu/news/2026/12/11/autism-evaluation-training/)
+
+via University of Hawaiʻi News · 2026-12-12
+
+Participants represented a range of specialties, including pediatrics, nursing, clinical psychology, social work, speech-language pathology, behavior analysis and school psychology.
+
+The post [UH Mānoa training aims to expand Hawaiʻi’s autism evaluation workforce](https://www.hawaii.edu/news/2026/12/11/autism-evaluation-training/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
+
+## [Former Levain Artisan Bakery employee awarded $10,000 for being ‘unjustifiably disadvantaged’](https://www.rnz.co.nz/news/business/3181758/former-levain-artisan-bakery-employee-awarded-10-000-for-being-unjustifiably-disadvantaged)
+
+via RNZ National News · 2026-12-12
+
+The changes came after the employee raised workplace safety and poor treatment concerns at the award-winning bakery.
+
+## [India’s Modi eyes major trade deals in global trip as U.S. talks drag on](https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/)
+
+via Japan Times · 2026-12-12
+
+The Indian prime minister is seeking to shed his country's protectionist image and build new partnerships in the face of still uncertain U.S. ties.
+
+## [‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book](https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/)
+
+via Japan Times · 2026-12-12
+
+As the fifth anniversary of the arson attack approaches, Nobuko Nishizawa hopes to spread the importance of dialogue among children.
+
+## [Pacific negotiators defend rejection of COP31 deal, warn of widening climate finance gap](https://www.pacificislandtimes.com/post/pacific-negotiators-defend-rejection-of-cop31-deal-warn-of-widening-climate-finance-gap)
+
+via Pacific Island Times · 2026-12-12
+
+For Pacific nations, reducing emissions and securing financial assistance are interconnected priorities, particularly as rising temperatures threaten communities that contribute relatively little to global greenhouse gas emissions.
+
+## [Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar](https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/)
+
+via Japan Times · 2026-12-12
+
+The move is a reversal for Malaysia, with Prime Minister Anwar Ibrahim spearheading a migrant repatriation push — claiming they are straining society.
+
+## [Australian researchers create font to frustrate AI bots](https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/)
+
+via Japan Times · 2026-12-12
+
+Sans AI, the new typeface developed at Melbourne-based RMIT University, is the latest entrant to make written text "resistant to machines."
+
+## [U.S. Supreme Court to weigh Trump’s power to tap acting U.S. attorneys](https://www.japantimes.co.jp/news/2026/12/12/world/politics/supreme-court-trump-us-attorneys/)
+
+via Japan Times · 2026-12-12
+
+The justices will consider whether the administration overstepped in its efforts to control the work of the country's 93 U.S. attorney offices.
+
+## [France to exhume remains of William the Conqueror in 2027](https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/)
+
+via Japan Times · 2026-12-12
+
+The examination will mark 1,000 years since the birth of the man whose conquest made him the first Norman king of England.
+
+## [World’s oldest person Ethel Caterham dies at 117](https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/)
+
+via Japan Times · 2026-12-12
+
+The world's oldest person is now 116-year-old Naomi Whitehead, the first American to hold the title in a decade.
+
+## [Falling oil prices signal relief for Christmas holiday roadie](https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie)
+
+via RNZ National News · 2026-12-12
+
+Oil prices fell more than 6 percent on the futures market overnight Friday, reaching their lowest level in about four months. Brent crude was trading around $US82 to $85 a barrel.
+
+## [China institute accused of spy links funds research across U.S. and Europe](https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/china-institute-spy-links-us-europe/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The scope of its global research funding has not previously been reported and raises questions about its potential espionage value to China.
+
+## [Hacker says he posted documents of world leaders in immigration system breach](https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The claims land as warnings grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems.
+
+## [Russia’s Putin agrees to a holiday ceasefire in Ukraine](https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.
+
+## [Gunman with swastika kills one at U.S. mosque before being shot dead](https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The shooting comes less than two weeks after two mosques were burned in south Texas in what is suspected to be arson.
+
+## [Xi puts AI job risks on China’s economic agenda for first time](https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The new approach is part of a broad reassessment of risks as the technology transforms and disrupts economies around the world.
+
+## [Cow crash: Tribunal orders owners to pay driver $6500 for written-off car](https://www.rnz.co.nz/news/community/3179661/cow-crash-tribunal-orders-owners-to-pay-driver-6500-for-written-off-car)
+
+via RNZ National News · 2026-12-11
+
+A man driving home late one night hit and killed a cow that had escaped from a nearby paddock.
+
+## [Yen hovers near levels strategists flag for intervention risks](https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+The currency fell 0.4% this week to trade at ¥161.39 against the dollar as of midday Friday trading in New York.
+
+## [In Japan, the wrapping is as important as the gift itself](https://www.japantimes.co.jp/life/2026/12/12/lifestyle/gift-wrapping-japan-presents-christmas-shopping-furoshiki/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+Gift giving is ingrained in Japanese culture, but the wrapping is itself an integral part of every present.
+
+## [Even in active Japan, sitting is costing the country billions](https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+A team of researchers says too much sitting costs Japan at least ¥282.5 billion ($1.7 billion) a year.
+
+## [Country Life: At the barbers with some curious alpacas](https://www.rnz.co.nz/news/country/3173491/country-life-at-the-barbers-with-some-curious-alpacas)
+
+via RNZ National News · 2026-12-11
+
+Every year New Zealand's 20,000 alpacas and llamas need a haircut and that's where Mike Matthews and Matt Watson step in.
+
+## [Firefighters contain South Wairarapa blaze](https://www.rnz.co.nz/news/emergencies_local/3176040/firefighters-contain-south-wairarapa-blaze)
+
+via RNZ National News · 2026-12-11
+
+The fire in Kahutara, west of Martinborough, on Saturday morning spread to nearby trees and a digger, as well as several large piles of cut vegetation.
+
+## [A life measured in service, family and faith](https://www.pacificislandtimes.com/post/a-life-measured-in-service-family-and-faith)
+
+via Pacific Island Times · 2026-12-11, updated 2026-12-12
+
+Evelyn Marie Ulloa San Agustin Claros was born March 30, 1963, and ascended on Nov. 4, 2026.
+
+## [Father-son team scales salsa business at Leeward CC food hub](https://www.hawaii.edu/news/2026/12/11/father-son-team-salsa-business/)
+
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
+
+Resilient relatives overcome obstacles to build a spicy startup.
+
+The post [Father-son team scales salsa business at Leeward CC food hub](https://www.hawaii.edu/news/2026/12/11/father-son-team-salsa-business/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
+
+## [Humpback whales use massive fins as radiators to avoid overheating in Hawaiʻi](https://www.hawaii.edu/news/2026/12/11/humpback-whales-fins-radiators/)
+
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
+
+Humpbacks can divert blood to, or away from, the fins, altering how much heat they lose.
+
+The post [Humpback whales use massive fins as radiators to avoid overheating in Hawaiʻi](https://www.hawaii.edu/news/2026/12/11/humpback-whales-fins-radiators/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
+
+## [Pacific Winds 20261212](https://pcisguam.substack.com/p/pacific-winds-20261212)
+
+via Pacific Center for Island Security · 2026-12-11, updated 2026-12-12
+
+A daily collection of news affecting the Asia-Pacific region
+
+## [Crews to monitor site of extinguished Swannanoa wildfire](https://www.rnz.co.nz/news/emergencies_local/3175874/crews-to-monitor-site-of-extinguished-swannanoa-wildfire)
+
+via RNZ National News · 2026-12-11
+
+The fire site has been handed over to the local brigade to monitor, after drones flew over the site on Friday night to look for any remaining hotspots.
+
+## [Rep Fagaima Calls for Firm Dates and Figures on Promised Electricity Rate Relief](https://www.talanei.com/2026/12/11/rep-fagaima-calls-for-firm-dates-and-figures-on-promised-electricity-rate-relief/)
+
+via Talanei · 2026-12-11, updated 2026-12-12
+
+Representative Fagaima Larry Sanitoa is calling on the American Samoa Power Authority to explain when its solar and wind projects will begin reducing electricity bills and how much residents and businesses can realistically expect to save. His
+
+## [Yoon Seo Pyo of PHS wins first place in 2026 Secondary Science Fair](https://www.talanei.com/2026/12/11/yoon-seo-pyo-of-phs-wins-first-place-in-2026-secondary-science-fair/)
+
+via Talanei · 2026-12-11, updated 2026-12-12
+
+Pacific Horizons School senior, Yoon Seo Pyo, placed first overall in the 2026 Secondary Science Fair held this week. The 17-year old developed a deep learning model to forecast seizures in epilepsy patients by analyzing brain activity
+
+## [Congress to Avert Midnight Funding Cliff, Advances Farm Bill as Defense Measures Stall](https://www.talanei.com/2026/12/11/congress-to-avert-midnight-funding-cliff-advances-farm-bill-as-defense-measures-stall/)
+
+via Talanei · 2026-12-11, updated 2026-12-12
+
+Congress was moving to avert a midnight government shutdown and pass a farm bill, while top defense measures stalled over the US war with Iran. KHJ News Washington DC  correspondent Matt Kaye reports… The lights will stay
+
+## [Journalist convicted of defamation charges](https://www.talanei.com/2026/12/11/journalist-convicted-of-defamation-charges/)
+
+via Talanei · 2026-12-11, updated 2026-12-12
+
+Former Samoa Observer senior journalist Marieta Heidi Ilalio has been found guilty of two charges of defamation by the District Court . The charges stemmed from a complaint over an article published in the Samoa Observer, which
+
+## [Herds of Special Interest: Months after sika were the second to be delegated, the HOSI scheme is proving controversial](https://www.rnz.co.nz/news/environment/3174379/herds-of-special-interest-months-after-sika-were-the-second-to-be-delegated-the-hosi-scheme-is-proving-controversial)
+
+via RNZ National News · 2026-12-11
+
+Long considered a pest by DOC, a new scheme hands control of specific deer herds to hunting groups. It's proving controversial.
+
+## [Country Life: An hour from help, Wairarapa volunteer firefighters on the frontline](https://www.rnz.co.nz/news/country/3173490/country-life-an-hour-from-help-wairarapa-volunteer-firefighters-on-the-frontline)
+
+via RNZ National News · 2026-12-11
+
+Wairarapa's rural volunteer firefighters have been preparing for a heightened risk of fires with hot, dry and windy conditions expected this summer. But it's not just fires they prepare for, and when you're over an hour away from town, you're on your o...
+
+## [Country Life: A new generation takes the wheel on Hawke's Bay farm](https://www.rnz.co.nz/news/country/3173489/country-life-a-new-generation-takes-the-wheel-on-hawke-s-bay-farm)
+
+via RNZ National News · 2026-12-11
+
+Hawke's Bay farmer Mark Warren set up the 4WD Hillseekers driving school to diversify his farm business during lean times. Now son Henry's taking the wheel and driving the farm towards new technologies.
+
+## [Why do Australians get better floating home loan rates? - Ask Susan](https://www.rnz.co.nz/news/personal-finance/3171359/why-do-australians-get-better-floating-home-loan-rates-ask-susan)
+
+via RNZ National News · 2026-12-11
+
+RNZ's money correspondent answers your questions.
+
+## [UH-mazing recipes: Jodi Mine’s chocolate cupcakes](https://www.hawaii.edu/news/2026/12/11/uh-mazing-recipes-chocolate-cupcakes/)
+
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
+
+Hawaiʻi Community College's Jodi Mine shares her homemade chocolate cupcake recipe.
+
+The post [UH-mazing recipes: Jodi Mine’s chocolate cupcakes](https://www.hawaii.edu/news/2026/12/11/uh-mazing-recipes-chocolate-cupcakes/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
+
+## [PV2 Fuataga sings national anthem at Basic Training Graduation](https://www.talanei.com/2026/12/11/pv2-fuataga-sings-national-anthem-at-basic-training-graduation/)
+
+via Talanei · 2026-12-11, updated 2026-12-12
+
+It was a proud moment when Private Second Class (PV2) Veronica Margaret Vasa Fuataga sang the national anthem of the United States at the Family Day and Basic Combat Training Graduation for the U.S. Army’s 3rd Battalion,
+
+## [Mahalo and warm holiday wishes to our UH ʻohana](https://www.hawaii.edu/news/2026/12/11/hensel-holiday-message/)
+
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
+
+“Happy holidays, and mahalo for all you do for UH.”
+
+The post [Mahalo and warm holiday wishes to our UH ʻohana](https://www.hawaii.edu/news/2026/12/11/hensel-holiday-message/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
+
+## [Civil servant accused of being 'risk to national security' no longer employed by Public Service Commission](https://www.rnz.co.nz/news/political/3168933/civil-servant-accused-of-being-risk-to-national-security-no-longer-employed-by-public-service-commission)
+
+via RNZ National News · 2026-12-11
+
+Yuan Zhao, also known as Jason, spent four years suspended on full pay.
+
+## [PNG capital's El Niño water crisis could last to next dry season](https://www.rnz.co.nz/news/pacific/3170490/png-capital-s-el-nino-water-crisis-could-last-to-next-dry-season)
+
+via RNZ National News · 2026-12-11
+
+Port Moresby is facing a potential water crisis amid an El Niño drought expected to last until the next dry season.
+
+## [‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win](https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/)
+
+via Japan Times · 2026-12-11, updated 2026-12-12
+
+After dominating the year's nominations, Rockstar's blockbuster took home eight honors, including best narrative, music and game direction.
+
+## [YouTube Horror: The Next Wave of Film? I’m OBSESSED](https://tritonscall.substack.com/p/youtube-horror-the-next-wave-of-film)
+
+via Triton's Call · 2026-12-11, updated 2026-12-12
+
+Lance Sana interviews local filmmakers Julan Villegas and Aidan Cacapit to talk about navigating the creative space on Guam.
+
+## ['Mana' of mānuka tree key to new honey trademark, after trans-Tasman tussle](https://www.rnz.co.nz/news/environment/3117943/mana-of-manuka-tree-key-to-new-honey-trademark-after-trans-tasman-tussle)
+
+via RNZ National News · 2026-12-11
+
+New Zealand-made mānuka honey will be recognised in the new trademark for EU, UK imports.
+
+## [Irish-backed pay day for Alliance's farmers](https://www.rnz.co.nz/news/business/3167505/irish-backed-pay-day-for-alliance-s-farmers)
+
+via RNZ National News · 2026-12-11
+
+Red meat co-operative Alliance is paying out millions of dollars to its farmer shareholders, one year on from a buy-in deal with Irish meat processor Dawn Meats.
+
+## [Pawnbroker to return ex-athlete's Asian Games gold medal](https://focustaiwan.tw/society/202612110018)
+
+via CNA · 2026-12-11, updated 2026-12-12
+
+Taoyuan, Dec. 11 (CNA) A pawnshop owner in Taoyuan said Friday he is willing to return the gold medal won by 2010 Asian Games taekwondo champion Wei Chen-yang (魏辰洋), to fulfill the wish of Wei's grandmother.
+
+## [Starlux passenger revenue up 37%, cargo revenue up 57% in Jan.-Nov.](https://focustaiwan.tw/society/202612110017)
+
+via CNA · 2026-12-11, updated 2026-12-12
+
+Taipei, Dec. 11 (CNA) Taiwan's Starlux Airlines said Friday that its passenger and cargo revenue rose 37 percent and 57 percent year-on-year, respectively, in the first 11 months of 2026 amid strong demand, although volatile fuel prices have weighed on its earnings.
+
 ## [Taiwan defends investment record as Lithuania questions bilateral ties](https://focustaiwan.tw/politics/202612110016)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Vilnius/ Taipei, Dec. 11 (CNA) Taiwan on Friday reaffirmed its commitment to deepening cooperation with Lithuania, citing progress in bilateral ties after a Lithuanian official questioned whether Taiwan had failed to deliver on its promises of economic cooperation.
 
@@ -52,15 +644,9 @@ via Rappler · 2026-12-11
 
 The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory
 
-## [The Green Report: The biggest environment stories of 2026](https://www.rappler.com/environment/the-green-report-biggest-stories-2026/)
-
-via Rappler · 2026-12-11
-
-Catch the episode on December 12, at 5 pm
-
 ## [Commission calls for state to stop using shipping containers to house inmates](https://www.hawaiitribune-herald.com/2026/12/11/hawaii-news/commission-calls-for-state-to-stop-using-shipping-containers-to-house-inmates/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 The Hawaii State Correctional System Oversight Commission voted unanimously Thursday to send a letter to Gov. Josh Green asking him to immediately end the practice of housing prison and jail inmates in shipping containers.
 
@@ -68,7 +654,7 @@ The post [Commission calls for state to stop using shipping containers to house 
 
 ## [Keck Observatory seeks new lease for Maunakea](https://www.hawaiitribune-herald.com/2026/12/11/hawaii-news/keck-observatory-seeks-new-lease-for-maunakea/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 At least one observatory is hoping to guarantee its spot on Maunakea into the future as management of the summit region undergoes a transition from the University of Hawaii to the Maunakea Stewardship and Oversight Authority over the next few years.
 
@@ -76,7 +662,7 @@ The post [Keck Observatory seeks new lease for Maunakea](https://www.hawaiitribu
 
 ## [HPD officer pleads not guilty in stalking case](https://www.hawaiitribune-herald.com/2026/12/11/hawaii-news/hpd-officer-pleads-not-guilty-in-stalking-case/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 A six-year Hawaii Police Department veteran pleaded not guilty Thursday to charges he harassed a fellow HPD officer by stalking her.
 
@@ -84,7 +670,7 @@ The post [HPD officer pleads not guilty in stalking case](https://www.hawaiitrib
 
 ## [Gadi Eisenkot becomes Israel’s new prime minister, ousting Netanyahu](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/gadi-eisenkot-becomes-israels-new-prime-minister-ousting-netanyahu/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 JERUSALEM — Gadi Eisenkot, a center-right opposition leader, became Israel’s new prime minister Thursday after a vote in parliament ousted Benjamin Netanyahu’s far-right government and confirmed Eisenkot’s leadership coalition, a potentially monumental shift for the country.
 
@@ -92,7 +678,7 @@ The post [Gadi Eisenkot becomes Israel’s new prime minister, ousting Netanyahu
 
 ## [US racks up $587 billion deficit for first two months of fiscal 2027](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/us-racks-up-587-billion-deficit-for-first-two-months-of-fiscal-2027/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 WASHINGTON — The U.S. government posted a $587 billion budget deficit for the first two months of fiscal 2027, up $129 billion or 28% from the same period of fiscal 2026 as tariff revenue dropped sharply and outlays for the military, healthcare and debt interest grew, the Treasury Department said on Thursday.
 
@@ -100,7 +686,7 @@ The post [US racks up $587 billion deficit for first two months of fiscal 2027](
 
 ## [Obituaries for December 11](https://www.hawaiitribune-herald.com/2026/12/11/obituaries/obituaries-for-december-11-13/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 Dianna Allen, 61, of Ocean View died Dec. 5 at home. Born and raised in the Central Valley of California, she was a wife, mother, sister and friend. Services held. Survived by children, Christina (Jon) Conwell, Jessica (Jaime) Guevara and Mitchell Weiss; sisters, Connie (Billy) McDaniel, Sandra Vasquez and Brenda Nicks; six grandsons. Arrangements by Dodo Mortuary.
 
@@ -108,7 +694,7 @@ The post [Obituaries for December 11](https://www.hawaiitribune-herald.com/2026/
 
 ## [Shutdown threat dims as Senate plans vote on stopgap spending bill](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 WASHINGTON — Congress appeared on track Thursday to avert a shutdown and fund the government through March, steering clear of a holiday-season crisis but leaving the fate of major pieces of legislation up in the air with time running out for a resolution this year.
 
@@ -116,7 +702,7 @@ The post [Shutdown threat dims as Senate plans vote on stopgap spending bill](ht
 
 ## [Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/nvidia-ceo-unveils-plans-to-keep-ownership-of-some-chips-in-smuggling-crackdown/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 WASHINGTON— Nvidia CEO Jensen Huang on Thursday unveiled a major shift in the way the chipmaker handles some of its data center customers, vowing to retain ownership of the prized AI chips at the center of a scandal engulfing the company.
 
@@ -124,7 +710,7 @@ The post [Nvidia CEO unveils plans to keep ownership of some chips in smuggling 
 
 ## [Stocks sink on inflation fears and sign of AI slowdown](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/stocks-sink-on-inflation-fears-and-sign-of-ai-slowdown/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 U.S. stocks sold off sharply on Thursday, as fresh inflation data cemented investors’ expectations of higher interest rates early next year, and new signs emerged that the artificial intelligence boom was losing steam.
 
@@ -132,7 +718,7 @@ The post [Stocks sink on inflation fears and sign of AI slowdown](https://www.ha
 
 ## [News in brief for December 11](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/news-in-brief-for-december-11-2/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 FBI hack exposed data on agents, judges and White House staff
 
@@ -140,7 +726,7 @@ The post [News in brief for December 11](https://www.hawaiitribune-herald.com/20
 
 ## [Cyberattack disrupts state unemployment systems](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/cyberattack-disrupts-state-unemployment-systems/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 At least 17 states suffered a cyberattack targeting their unemployment benefits systems over the past week, causing outages in Maryland, New Jersey, Texas and other states that persisted into Thursday.
 
@@ -148,7 +734,7 @@ The post [Cyberattack disrupts state unemployment systems](https://www.hawaiitri
 
 ## [Mangione to face state murder trial for healthcare executive’s death](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/mangione-to-face-state-murder-trial-for-healthcare-executives-death/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 NEW YORK — A New York state judge on Thursday ruled that Luigi Mangione would face a state trial, denying his lawyers’ argument that his guilty plea in federal court should have led to the dismissal of his state charges.
 
@@ -156,7 +742,7 @@ The post [Mangione to face state murder trial for healthcare executive’s death
 
 ## [The Arc of Hilo receives $600K for improvements](https://www.hawaiitribune-herald.com/2026/12/11/community/the-arc-of-hilo-receives-600k-for-improvements/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 Hawaii County is supporting improvements to The Arc of Hilo’s adult day care facility with $600,000 in Community Development Block Grant funding.
 
@@ -164,7 +750,7 @@ The post [The Arc of Hilo receives $600K for improvements](https://www.hawaiitri
 
 ## [‘Ebenezer Scrooge’s Big Hilo Christmas Show’ kicks off tonight](https://www.hawaiitribune-herald.com/2026/12/11/entertainment/ebenezer-scrooges-big-hilo-christmas-show-kicks-off-tonight/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 Step into the wonderfully wacky world of Ebenezer Scrooge in “Ebenezer Scrooge’s Big Hilo Christmas Show!”
 
@@ -172,7 +758,7 @@ The post [‘Ebenezer Scrooge’s Big Hilo Christmas Show’ kicks off tonight](
 
 ## [Waiakea High senior builds online tool to help make applying to college easier](https://www.hawaiitribune-herald.com/2026/12/11/hawaii-news/waiakea-high-senior-builds-online-tool-to-help-make-applying-to-college-easier/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 After watching his older sister go through the college application process and witnessing the challenge of compiling all of her accomplishments and activities, Xatrik Bera decided there should be an easier way.
 
@@ -180,7 +766,7 @@ The post [Waiakea High senior builds online tool to help make applying to colleg
 
 ## [Canada will create its first foreign spy agency, Carney says](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/canada-will-create-its-first-foreign-spy-agency-carney-says/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 (NYT) TORONTO — Canada is creating its first overseas intelligence agency, akin to the United States’ CIA or Britain’s MI6, Prime Minister Mark Carney announced Thursday, as part of a broader investment in the country’s intelligence-gathering capabilities.
 
@@ -188,7 +774,7 @@ The post [Canada will create its first foreign spy agency, Carney says](https://
 
 ## [US forecaster says strong-to-very-strong El Nino likely through Jan-March](https://www.hawaiitribune-herald.com/2026/12/11/nation-world-news/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march/)
 
-via Hawaii Tribune Harold · 2026-12-11
+via Hawaii Tribune Harold · 2026-12-11, updated 2026-12-12
 
 A strong-to-very strong El Niño is likely through January to March 2027, before weakening through the northern hemisphere spring, the U.S. Climate Prediction Center said on Thursday.
 
@@ -204,7 +790,7 @@ The post [US House of Representatives blocks sweeping bill to overhaul college s
 
 ## [Storms are over, but economic outlook still cloudy, UHERO forecasts](https://www.hawaii.edu/news/2026/12/11/uhero-fourth-quarter-forecast-2026/)
 
-via University of Hawaiʻi News · 2026-12-11
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
 
 “This year turned out weaker than we expected, but we anticipate recovery in 2027 and 2028 as storm effects fade and international travel gradually returns.”
 
@@ -212,7 +798,7 @@ The post [Storms are over, but economic outlook still cloudy, UHERO forecasts](h
 
 ## [Punch the viral monkey dies at the age of 1](https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 Punch was diagnosed with balantidiasis, a rare intestinal infection, after zoo keepers found he had lost his appetite, the mayor of Ichikawa said.
 
@@ -286,7 +872,7 @@ The post [El Niño keeps Palau at high risk of drought despite recent rainfall](
 
 ## [President Lai announces Taiwan Smart Nation Action Plan](https://focustaiwan.tw/business/202612110015)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Tainan, Dec. 11 (CNA) President Lai Ching-te (賴清德) on Friday announced the Taiwan Smart Nation Action Plan, aimed at extending the country's strengths in technology manufacturing to the development of key technologies and intelligent systems, positioning Taiwan as a global hub for innovative applications.
 
@@ -302,7 +888,7 @@ The post [Aitaro Co-Chairs Japan–Pacific Ministers’ Meeting Ahead Of PALM11]
 
 ## [Public consensus needed on treatment of nuclear waste: Premier](https://focustaiwan.tw/politics/202612110014)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that any decision on how to handle Taiwan's nuclear waste, including whether to continue using existing storage methods, must be based on public consensus, as environmental groups criticized proposed amendments to remove the statutory goal of a nuclear-free homeland.
 
@@ -326,7 +912,7 @@ The post [2027 Yap Day Festival to take place from February 28 – March 2](http
 
 ## [Rakuten Securities offers ¥2,000 to some customers affected by recent data breach](https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 The company president apologized for the failure and for the delay in holding a news conference.
 
@@ -348,13 +934,13 @@ The post [Who Is Preparing Palau’s Next Leaders?](https://islandtimes.org/who-
 
 ## [Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death](https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 The plaintiffs' lawyer said it was the first time the government was found responsible for causing a death at an immigration detention center.
 
-## [Parliament set for extension as time runs out for debate on seat-cut bill](https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/)
+## [Parliament extended to secure time for debate on seat-cut bill](https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 Disagreements over the food tax cut bill and a ministerial scandal have stalled deliberations on the seat-cut bill.
 
@@ -370,13 +956,13 @@ The post [Palau Participates in the 8th Border Management and Identity Conferenc
 
 ## [Japan to spend ¥66.3 trillion on defense over five-year period](https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 This comes alongside a broader goal of boosting annual defense and related spending to 3% of gross domestic product in fiscal 2031.
 
 ## [Upper House committee rejects bill to cut consumption tax](https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 The ruling coalition can still seek a floor vote at a plenary session, where lawmakers can approve it with a majority.
 
@@ -392,7 +978,7 @@ The post [Ministry of Justice Boosts Customs and Border Protection Fleet in Koro
 
 ## [Guam cuts red tape on permitting process for construction projects](https://www.pacificislandtimes.com/post/guam-cuts-red-tape-on-permitting-process-for-construction-projects)
 
-via Pacific Island Times · 2026-12-11
+via Pacific Island Times · 2026-12-11, updated 2026-12-12
 
 The new public law authorizes qualified, Guam Environmental Protection Agency approved technical experts to assist with complex plan reviews—helping relieve agency staffing shortages so projects don’t sit in limbo. The change is a huge step forward in how Guam EPA reviews permit applications without lowering environmental standards.
 
@@ -414,7 +1000,7 @@ The post [Pacific Islands Chart a Shared Course for the Ocean at Koror Marine Pl
 
 ## [U.S. dollar closes higher on Taipei forex market](https://focustaiwan.tw/business/202612110013)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) The U.S. dollar rose against the Taiwan dollar Friday, gaining NT$0.088 to close at NT$33.096.
 
@@ -434,11 +1020,11 @@ SUVA,10 DECEMBER 2026 (PACNEWS) —The United Nations has warned that growing ge
 
 The post [UN warns nuclear threats are rising, urges renewed commitment to Treaty of Rarotonga](https://islandtimes.org/un-warns-nuclear-threats-are-rising-urges-renewed-commitment-to-treaty-of-rarotonga/) appeared first on [Island Times News](https://islandtimes.org).
 
-## [Outgoing Governor, Attorney General locked in final abortion battle](https://www.pacificislandtimes.com/post/outgoing-governor-attorney-general-locked-in-final-abortion-battle)
+## [Outgoing Guam governor, attorney general locked in final abortion battle](https://www.pacificislandtimes.com/post/outgoing-governor-attorney-general-locked-in-final-abortion-battle)
 
-via Pacific Island Times · 2026-12-11
+via Pacific Island Times · 2026-12-11, updated 2026-12-12
 
-Governor Lou Leon Guerrero By Jayvee Vallejera Gov. Lou Leon Guerrero is urging the U.S. Supreme Court to reject Attorney General Douglas Moylan's bid to revive litigation over Guam's former abortion ban, arguing that the territory's highest court has already determined the law was repealed and can no longer be enforced. In a brief filed Nov. 24, Leon Guerrero asked the nation's highest court to deny Moylan's petition seeking review of a Ninth Circuit Court of Appeals decision that dismissed...
+Gov. Lou Leon Guerrero is urging the U.S. Supreme Court to reject Attorney General Douglas Moylan's bid to revive litigation over Guam's old abortion ban, arguing that the territory's highest court has already determined the law was repealed and can no longer be enforced.
 
 ## [Four billion-kina lost through corruption in public service](https://islandtimes.org/four-billion-kina-lost-through-corruption-in-public-service/)
 
@@ -450,7 +1036,7 @@ The post [Four billion-kina lost through corruption in public service](https://i
 
 ## [Taiex plunges 2,066 points in 6th-largest daily point loss](https://focustaiwan.tw/business/202612110012)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Taiwan's benchmark stock index plunged 2,065.73 points Friday, recording its sixth-largest single-day point loss as a sell-off in U.S. tech stocks battered the local market, with Taiwan Semiconductor Manufacturing Co. (TSMC) shedding NT$100.
 
@@ -468,7 +1054,7 @@ The pair were both given lengthy jail sentences when they each appeared for sent
 
 ## [Tigerair Taiwan to add flights to Japan's Tottori, Okayama](https://focustaiwan.tw/business/202612110011)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Tigerair Taiwan announced Friday that it plans to increase the frequency of flights between Taoyuan and Japan's Tottori and Okayama prefectures.
 
@@ -486,7 +1072,7 @@ A 32-metre tall Ferris wheel is set to open on the Auckland waterfront this summ
 
 ## [CDP and Democratic Reform Party to hold reunification talks](https://www.japantimes.co.jp/news/2026/12/11/japan/politics/cdp-drp-reunification-talks/)
 
-via Japan Times · 2026-12-11
+via Japan Times · 2026-12-11, updated 2026-12-12
 
 The two parties plan to discuss policies toward the end of this year, though differences on nuclear power and national security may complicate talks.
 
@@ -498,13 +1084,13 @@ FENZ says it might be frustrating but "fires can start really easily and spread 
 
 ## [Taipei Dome celebrates milestone development, eyes 7 million visits per year](https://focustaiwan.tw/business/202612110010)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Taipei Dome celebrated the milestone opening of its five major facilities Friday, three years after the main stadium began operations, with its operator projecting more than 7 million visits next year, up by about 1 million from this year.
 
 ## [Premier urges entertainers to put Taiwan's interests first in China](https://focustaiwan.tw/politics/202612110009)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that Taiwanese entertainers taking part in activities in China should keep Taiwan's interests in mind, urging cultural workers not to assist China's efforts to influence the Taiwanese public.
 
@@ -522,7 +1108,7 @@ Financial losses from special fraud — online or other scams — totaled ¥142.
 
 ## [New law sanctions independent pay structure for Guam education system](https://www.pacificislandtimes.com/post/new-law-sanctions-independent-pay-structure-for-guam-education-system)
 
-via Pacific Island Times · 2026-12-11
+via Pacific Island Times · 2026-12-11, updated 2026-12-12
 
 The Guam Department of Education and and the education board are now authorized to establish their own salary schedule for all employees under a new law that has survived the governor's veto.
 
@@ -540,19 +1126,19 @@ The Ground Self-Defense Force member may have been physically restrained to simu
 
 ## [Division of Civic Affairs Concludes 21 Days of Activism Against Gender-Based Violence](https://yapstate.gov.fm/post/division-of-civic-affairs-concludes-21-days-of-activism-against-gender-based-violence)
 
-via Yap State Government News · 2026-12-11
+via Yap State Government News · 2026-12-11, updated 2026-12-12
 
 Friday, December 11, 2026 /// DYCA PIO Yap FM - The Division of Civic Affairs officially concluded its 21 Days of Activism Against Gender-Based Violence campaign on Thursday, December 10, 2026, marking the end of its awareness efforts promoting the prevention of violence and the importance of building safer communities. Throughout the 21-day campaign, the Division of Civic Affairs shared awareness messages and educational information through various communication platforms, including social...
 
 ## [Governor Itimai Expresses Appreciation for China-Sponsored Community and Education Projects in Yap State](https://yapstate.gov.fm/post/governor-itimai-expresses-appreciation-for-china-sponsored-community-and-education-projects-in-yap-s)
 
-via Yap State Government News · 2026-12-11
+via Yap State Government News · 2026-12-11, updated 2026-12-12
 
 Friday, December 11, 2026 /// DYCA PIO Yap FM - Yap State Governor Francis I. Itimai expressed his appreciation to the Government of the People's Republic of China for its continued support of Yap State during the handover ceremony of two China-sponsored development projects on December 9, 2026. The ceremony marked the handover of the reconstructed Ifalik Community Center and the upgraded cafeteria at Tamil Elementary School, two projects that address important community and educational...
 
 ## [Taiwan shares close down 5.31%](https://focustaiwan.tw/business/202612110008)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Taiwan shares ended down 2,065.73 points, or 5.31 percent, at 36,814.39 Friday on turnover of NT$576.17 billion (US$17.42 billion).
 
@@ -588,7 +1174,7 @@ MetService says a line of storms north of the city could bring very heavy rain a
 
 ## [FSM National Government Hands Over New Power Generators To Pohnpei, Strengthening Electricity Reliability](https://gov.fm/fsm-national-government-hands-over-new-power-generators-to-pohnpei-strengthening-electricity-reliability/)
 
-via FSM National Government · 2026-12-11
+via FSM National Government · 2026-12-11, updated 2026-12-12
 
 NANPOHNMAL, Pohnpei — December 11, 2026 — On the margins of the 13th State and National Leadership Conference, the FSM National Government, through Vice President Aren Palik, officially handed over three new generators to the Pohnpei State Government through the Pohnpei Utilities Corporation (PUC) at a turnover ceremony held at the Nanpohnmal Power Plant. The \[…\]
 
@@ -636,7 +1222,7 @@ Many local governments seek advice on community development, tourism and industr
 
 ## [Taiwan to require 4 consecutive years of training for called-up reservists](https://focustaiwan.tw/politics/202612110007)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Starting in 2027, reservists called up for refresher training will be required to complete 14 days of training annually for four consecutive years to improve coordination with active-duty personnel, the Ministry of National Defense (MND) said Friday.
 
@@ -654,7 +1240,7 @@ Behind the 1963 hit single by Kyu Sakamoto is a story of resilience, says the di
 
 ## [Guam education department delays shutdown of gifted program](https://www.pacificislandtimes.com/post/guam-education-department-delays-shutdown-of-gifted-program)
 
-via Pacific Island Times · 2026-12-11
+via Pacific Island Times · 2026-12-11, updated 2026-12-12
 
 After careful consideration, the Department has decided to postpone the consolidation of the Pre-K GATE classes until the end of School Year 2026-2027. In the interim, the school will explore the implementation of a combination class arrangement to maximize classroom enrollment, maintain an appropriate student-teacher ratio, and address staffing pattern considerations.
 
@@ -662,7 +1248,7 @@ This decision aims to minimize disruptions to students' learning experiences whi
 
 ## [Heavy rain advisory issued for Taiwan's north coast](https://focustaiwan.tw/society/202612110006)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast Friday, warning of localized downpours as northeasterly winds strengthen, affecting the island.
 
@@ -680,15 +1266,9 @@ An advocate for people with disabilities says he has real concerns about how the
 
 ## [Taiwan dismisses Chinese backlash over ROC flag in GTA 6](https://focustaiwan.tw/politics/202612110005)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) Taiwan's top China affairs agency on Thursday dismissed Chinese gamers' backlash over the appearance of the Republic of China (ROC) flag in Grand Theft Auto VI (GTA 6) as a "storm in a teacup," saying the game's developer may have little reason to heed the criticism.
-
-## [Irish-backed pay day for Alliance's farmers](https://www.rnz.co.nz/news/business/3167505/irish-backed-pay-day-for-alliance-s-farmers)
-
-via RNZ National News · 2026-12-11
-
-Red meat co-operative Alliance is paying out millions of dollars to its farmer shareholders, one year on from a buy-in deal with Irish meat processor Dawn Meats.
 
 ## [Confidential births at Kumamoto hospital reach 89 over five years](https://www.japantimes.co.jp/news/2026/12/11/japan/society/kumamoto-confidential-births/)
 
@@ -716,7 +1296,7 @@ The government of Ecuadorian President Daniel Noboa has set up shelters and aid 
 
 ## [U.S. dollar up in Taipei trading](https://focustaiwan.tw/business/202612110003)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) The U.S. dollar was traded at NT$33.110 at 10 a.m. Friday on the Taipei Foreign Exchange, up NT$0.102 from the previous close.
 
@@ -728,7 +1308,7 @@ Man Group's shift suggests some hedge funds are returning to AI stocks as depres
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612110002)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) The lead stories in major Taiwan dailies on Friday are as follows:
 
@@ -758,7 +1338,7 @@ The Tindall Foundation says it has been made aware of three recent scams using d
 
 ## [Fiji doctors slam Naoero's mandatory HIV testing order as a 'knee-jerk reflex'](https://www.rnz.co.nz/news/pacific/3167083/fiji-doctors-slam-naoero-s-mandatory-hiv-testing-order-as-a-knee-jerk-reflex)
 
-via RNZ National News · 2026-12-11
+via RNZ Pacific News · 2026-12-11
 
 Naoero's public health order requiring people travelling from Fiji to have mandatory HIV test is "discriminatory", the Fiji Medical Association says.
 
@@ -770,7 +1350,7 @@ RBNZ says having a second bank is a ’sensible precaution’ against cyber atta
 
 ## [Taiwan shares open sharply lower](https://focustaiwan.tw/business/202612110001)
 
-via CNA · 2026-12-11
+via CNA · 2026-12-11, updated 2026-12-12
 
 Taipei, Dec. 11 (CNA) The Taiwan Stock Exchange's main index opened down 1,121.27 points at 37,758.85 Friday on turnover of NT$17.37 billion (US$525.06 million).
 
@@ -806,7 +1386,7 @@ By the start of December, New Zealand's 2026 drowning tally was 10 deaths ahead 
 
 ## [National award recognizes public health leader for equity work](https://www.hawaii.edu/news/2026/12/10/public-health-leader-award/)
 
-via University of Hawaiʻi News · 2026-12-11
+via University of Hawaiʻi News · 2026-12-11, updated 2026-12-12
 
 Huang’s research examines how environmental exposures, social conditions and early-life experiences influence maternal and child health.
 
@@ -820,19 +1400,25 @@ Kane Hitchman almost drowned in the rip and says knowing water safety rules can 
 
 ## [Former Solomon Islands star says investment in youth and domestic league key to lift standards](https://www.rnz.co.nz/news/pacific/3165757/former-solomon-islands-star-says-investment-in-youth-and-domestic-league-key-to-lift-standards)
 
-via RNZ National News · 2026-12-10
+via RNZ Pacific News · 2026-12-10
 
 Henry Fa'arodo, who played for the Bonitos 64 times, believes greater investment is needed for the Solomons to return to its former glory in the region.
 
+## [Community members concerned about mineral exploration](https://www.talanei.com/2026/12/10/community-members-concerned-about-mineral-exploration/)
+
+via Talanei · 2026-12-10, updated 2026-12-12
+
+The underlying message from community members who spoke at Wednesday evening’s Talanoaga on deep sea minerals, organized by the American Samoa Deep Ocean Sustainability Initiative, is that the territory should not take the risk of even an
+
 ## [Born of Four, Choice of One by Lucinta Romos](https://gov.fm/born-of-four-choice-of-one-by-lucinta-romos/)
 
-via FSM National Government · 2026-12-10, updated 2026-12-11
+via FSM National Government · 2026-12-10, updated 2026-12-12
 
 By Lucinta Romos (Fefen Southern Namoneas High School) Tirou nang, tirou mataw, tirou pwun, me tirou aramas meinisin (Chuuk’s traditional way of showing respect before speaking. It means, I bow to the heavens, I bow to ocean, I bow to the land, and to the people). In the Federated States of Micronesia, we have a \[…\]
 
 ## [Born of Four, Choice of One By Naiel Azariah Shabastian Assito](https://gov.fm/born-of-four-choice-of-one-by-naiel-azariah-shabastian-assito/)
 
-via FSM National Government · 2026-12-10, updated 2026-12-11
+via FSM National Government · 2026-12-10, updated 2026-12-12
 
 By Naiel Azariah Shabastian Assito (Akoyikoy School) Four bright stars shine above Four islands we know and love. Together under a golden sun, Born of four, we choose to be one.   From Chuuk’s blue water to mountain so high, Our ancestors’ story still echoes in the sky. Our language, our ways, our hearts, and \[…\]
 
@@ -844,7 +1430,7 @@ Don McLean, whose career would go on to span some 20 albums over more than 50 ye
 
 ## [3 UH football greats selected for Polynesian Football Hall of Fame](https://www.hawaii.edu/news/2026/12/10/polynesian-football-hall-of-fame-2027/)
 
-via University of Hawaiʻi News · 2026-12-10, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-10, updated 2026-12-12
 
 From successful NFL careers to breaking barriers in collegiate coaching, former Rainbow Warriors are being recognized for their lasting impact.
 
@@ -882,13 +1468,13 @@ After losing his wife and two young children in a plane crash, Jim Morrison foun
 
 ## [Fiji's outgoing ANOC president urges sports leaders to put politics aside](https://www.rnz.co.nz/news/pacific/3162455/fiji-s-outgoing-anoc-president-urges-sports-leaders-to-put-politics-aside)
 
-via RNZ National News · 2026-12-10
+via RNZ Pacific News · 2026-12-10
 
 Fiji's Dr Robin Mitchell was farewelled this week after decades of service to the Olympic movement.
 
 ## [NZ-built planes could soon bring more PNG coffee to Kiwi cups](https://www.rnz.co.nz/news/pacific/3162267/nz-built-planes-could-soon-bring-more-png-coffee-to-kiwi-cups)
 
-via RNZ National News · 2026-12-10
+via RNZ Pacific News · 2026-12-10
 
 Papua New Guinea-grown beans account for about one in every 13 cups of coffee made from imported green beans in New Zealand.
 
@@ -906,7 +1492,7 @@ Hello, summer. Hello, sand in your clothes, washing machine, dryer and plumbing.
 
 ## [Pacific Winds 20261211](https://pcisguam.substack.com/p/pacific-winds-20261211)
 
-via Pacific Center for Island Security · 2026-12-10, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-10, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -926,15 +1512,27 @@ The post [Majuro senators named](https://marshallislandsjournal.com/majuro-senat
 
 ## [FSM40: Born of Four, The Choice of One By Joylani S. Charley](https://gov.fm/fsm40-born-of-four-the-choice-of-one-by-joylani-s-charley/)
 
-via FSM National Government · 2026-12-10, updated 2026-12-11
+via FSM National Government · 2026-12-10, updated 2026-12-12
 
 By Joylani S. Charley (Kosrae High School)  When I was small, the ocean past our reef was the edge of the world to me. Standing on the edge of the shore in Kosrae, the reef makes it look like your world ends right where the blue gets dark. Past the waves, I thought the ocean \[…\]
 
 ## [FSM 40 Born of Four, Choice of One by Mallerie George](https://gov.fm/fsm-40-born-of-four-choice-of-one-by-mallerie-george/)
 
-via FSM National Government · 2026-12-10, updated 2026-12-11
+via FSM National Government · 2026-12-10, updated 2026-12-12
 
 By Mallerie George (Sansrik Elementary School)  Four beautiful states, surrounded by sea YAP, CHUUK, POHNPEI and KOSRAE Different cultures, different ways But one proud nation, united always   On November 3rd, we proudly stand Remembering the dreams of our homeland. In 1986, our freedom came A moment in history that built our name   Our \[…\]
+
+## [GAO Team collects data for review of public debt](https://www.talanei.com/2026/12/10/gao-team-collects-data-for-review-of-public-debt/)
+
+via Talanei · 2026-12-10, updated 2026-12-12
+
+A team from the U.S. Government Accountability Office, an independent, nonpartisan agency that works for Congress, wraps up a visit to American Samoa today, Thursday. The team includes GAO assistant directors Ryan Vaughan and Dr. Pedro Almoguera,
+
+## [Meeting to select Swains Island Representative set for Dec 12](https://www.talanei.com/2026/12/10/meeting-to-select-swains-island-representative-set-for-dec-12/)
+
+via Talanei · 2026-12-10, updated 2026-12-12
+
+A meeting to select a Swains Island Representative to the American Samoa House of Representatives for the 40th Legislature will take place this Saturday, December 12. Usually the Swains Island faipule is selected before the general elections.
 
 ## [The upcoming meteor shower that's worth being late to work for](https://www.rnz.co.nz/news/science-and-technology/3160353/the-upcoming-meteor-shower-that-s-worth-being-late-to-work-for)
 
@@ -948,21 +1546,33 @@ via RNZ National News · 2026-12-10
 
 Here are some of the major technological breakdowns reported in New Zealand and around the world in just the past month.
 
+## [Governor attends Winter Meeting of Western Governors Association](https://www.talanei.com/2026/12/10/governor-attends-winter-meeting-of-western-governors-association/)
+
+via Talanei · 2026-12-10, updated 2026-12-12
+
+Governor Pulaalii Nikolao Pula is attending the 202 Winter Meeting of the Western Governors Association which starts Thursday in Hawaii and runs until Saturday. According to a press release from the WGA, in addition to participating in
+
 ## [Rejected Molesworth Station applicants revealed](https://www.rnz.co.nz/news/country/3159630/rejected-molesworth-station-applicants-revealed)
 
 via RNZ National News · 2026-12-10
 
 The identities of three groups that unsuccessfully applied to run New Zealand’s largest farm have not been publicly known until now.
 
+## [Amata Focuses on Fishing in Oceans Security Hearing](https://www.talanei.com/2026/12/10/amata-focuses-on-fishing-in-oceans-security-hearing/)
+
+via Talanei · 2026-12-10, updated 2026-12-12
+
+Congresswoman Uifa’atali Amata placed an extended emphasis on fishing in a hearing of the House Foreign Affairs Committee’s Subcommittee on East Asia and the Pacific, which examined oceans security and prosperity. She asked a series of questions
+
 ## [Pre-historic commerce: Shopping the ancient Pacific way](https://www.pacificislandtimes.com/post/pre-historic-commerce-shopping-the-ancient-pacific-way)
 
-via Pacific Island Times · 2026-12-10, updated 2026-12-11
+via Pacific Island Times · 2026-12-10, updated 2026-12-12
 
 You wake up and discover that the rice bin is empty, the cooking pot is cracked, or the roof is leaking. What do you do? More importantly, what did ancient Pacific Islanders do? Walmart, Costco and Target didn't exist. Neither did online stores like Amazon, eBay or Temu.
 
 ## [Look-alike ‘doppelgänger’ frogs reveal separate evolutionary origins](https://www.hawaii.edu/news/2026/12/10/look-alike-doppelganger-frogs/)
 
-via University of Hawaiʻi News · 2026-12-10, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-10, updated 2026-12-12
 
 The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical.
 
@@ -970,7 +1580,7 @@ The post [Look-alike ‘doppelgänger’ frogs reveal separate evolutionary orig
 
 ## [Calls for 'a system rethink' to address Pacific mental health needs](https://www.rnz.co.nz/news/pacific/3160025/calls-for-a-system-rethink-to-address-pacific-mental-health-needs)
 
-via RNZ National News · 2026-12-10
+via RNZ Pacific News · 2026-12-10
 
 The latest New Zealand Health Survey found nearly one in four Pacific adults were experiencing high levels of psychological distress, significantly higher than the national average.
 
@@ -982,7 +1592,7 @@ In an email to its New Zealand customers, the hardware giant says personal infor
 
 ## ['The scale is extraordinary': NZ filmmaker documents extent of violence against women in PNG](https://www.rnz.co.nz/news/pacific/3160026/the-scale-is-extraordinary-nz-filmmaker-documents-extent-of-violence-against-women-in-png)
 
-via RNZ National News · 2026-12-10
+via RNZ Pacific News · 2026-12-10
 
 A new documentary on gender-based violence in Papua New Guinea aims to make more New Zealanders aware of the issue.
 
@@ -1026,7 +1636,7 @@ Bookmark this page for the latest developments in former president Rodrigo Duter
 
 ## [132 stripped of 'Taiwan status' over Chinese identity documents: MAC](https://focustaiwan.tw/politics/202612100022)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) A total of 132 people have had their "Taiwan status" revoked since 2025 after being found to hold Chinese identity documents, effectively depriving them of their Taiwanese citizenship, the Mainland Affairs Council (MAC) said Thursday.
 
@@ -1044,7 +1654,7 @@ Speaking during his annual question-and-answer session with the Russian people, 
 
 ## [Taiwan's real total wages rise 2.81% in first 10 months of year](https://focustaiwan.tw/business/202612100021)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Real total wages in Taiwan rose 2.81 percent in the first 10 months of this year, the highest growth for the same period in 11 years, the Directorate General of Budget, Accounting and Statistics (DGBAS) said in a press release on Thursday.
 
@@ -1062,7 +1672,7 @@ Rockstar’s multi-billion blockbuster leads the 2026 nominations with eight nod
 
 ## [Retired rear admiral gets final 5-month sentence in China-linked case](https://focustaiwan.tw/society/202612100020)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The Supreme Court on Thursday finalized a five-month prison sentence for retired navy Rear Admiral Hsia Fu-hsiang (夏復翔), rejecting his final appeal over attempts to recruit retired military officers for a China-linked organization in violation of the National Security Act. The sentence can be commuted to a fine.
 
@@ -1086,13 +1696,13 @@ As EU prohibits AI nudification, Philippine lawmakers seek stronger protections 
 
 ## [Around 100 Shanghai delegates cleared to attend Twin-City Forum: MAC](https://focustaiwan.tw/politics/202612100019)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Taiwan's Mainland Affairs Council (MAC) said Thursday that around 100 members of a Shanghai delegation had been granted permission to enter Taiwan for the upcoming Taipei-Shanghai Twin-City Forum, but declined to disclose how many applicants had been denied entry.
 
 ## [9 arrested after Kaohsiung village chief's relative attacks his successor](https://focustaiwan.tw/society/202612100018)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Nine people were arrested late Wednesday after relatives of a village chief in Kaohsiung's Qishan District attacked and beat his successor with clubs.
 
@@ -1104,7 +1714,7 @@ The obituaries also revealed that six people were killed in the blast on Dec. 3,
 
 ## [Daily Air passengers receive deferred prosecution for mid-flight phone use](https://focustaiwan.tw/society/202612100017)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Two passengers who used their mobile phones to take photos on a Daily Air flight in August were granted one-year deferred prosecution and ordered to each pay NT$20,000 (US$604).
 
@@ -1116,7 +1726,7 @@ It is the first time in South Korea's modern history that a chief justice has be
 
 ## [Taiwanese-American HIV pioneer David Ho receives UNAIDS Humanitarian Award](https://focustaiwan.tw/society/202612100016)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Taiwanese-American scientist David Ho (何大一), a pioneer of HIV combination therapy, has received the 2026 Humanitarian Award from the Joint United Nations Programme on HIV/AIDS (UNAIDS), Academia Sinica said Thursday.
 
@@ -1262,7 +1872,7 @@ Thursday's launches came just a day after a similar set of missiles were fired b
 
 ## [ANNOUNCEMENT: FSMTCC](https://yapstate.gov.fm/post/announcement-fsmtcc-1)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 This is to inform the public of a scheduled road cross cuttings at the road in front of Yap Sea Transportation Office and across from Yap Fishing Authority (YFA). This road cuttings will take place on Saturday December 12, 2026 at 8:30 am and will go on until the work is completed. This road cutting is part of the fiber build up work currently taking place throughout the island. Roads will be cut in two halves meaning that one half of the road will remain open for drive through traffic. All...
 
@@ -1304,7 +1914,7 @@ Go is the fifth and final witness for the year in former president Rodrigo Duter
 
 ## [ANNOUNCEMENT: Division of Public Health BHW](https://yapstate.gov.fm/post/announcement-division-of-public-health-bhw)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 The Division of Public Health BHW wishes to inform the general public that we will be having a walkathon on 12th of December, Saturday, starting at 7AM to 12PM at the Yap Living History Museum. The theme of this event is "Accident Prevention Month". The will be activities and free health check check ups. There will also be presentations by the Division of Public Safety. Essay and Poster winner for the Schools will be announced on this day. Any questions and clarifications, please do not...
 
@@ -1316,13 +1926,13 @@ While many single foreign parents return to their home countries, those who stay
 
 ## [Cabinet moves to remove nuclear-free homeland goal from laws](https://focustaiwan.tw/politics/202612100015)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The Cabinet on Thursday approved draft amendments to four provisions in two laws governing Taiwan's energy and climate policies, proposing that the statutory goal of a nuclear-free homeland be replaced with a commitment to gradually achieve net-zero greenhouse gas emissions.
 
 ## [ANNOUNCEMENT: Workforce Enrichment Division](https://yapstate.gov.fm/post/announcement-workforce-enrichment-division)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 Subject: Traditional skills training on Bamboo Raft Construction project Have you ever wanted to master the craft of building a strong, seaworthy local bamboo raft? Here's your chance! Over three hands-on weeks in Plaw, Maap, this training takes you through every step of the process - starting with selecting quality materials and ending with a completed two-person raft complete with a sitting platform, built to be sturdy and ready for water. This training is open to 10 or more participants....
 
@@ -1336,13 +1946,13 @@ The post [Zach: Youngest international player](https://marshallislandsjournal.co
 
 ## [U.S. dollar closes lower on Taipei forex market](https://focustaiwan.tw/business/202612100014)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The U.S. dollar fell against the Taiwan dollar Thursday, shedding NT$0.008 to close at NT$33.008.
 
 ## [Rights groups urge Taiwan to combat discrimination, hate speech](https://focustaiwan.tw/society/202612100013)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Civil society groups on Thursday urged Taiwan's government to combat discrimination and hate speech, warning of a decline in human rights awareness, while the Executive Yuan gave no specific timetable for finalizing its draft anti-discrimination bill.
 
@@ -1372,7 +1982,7 @@ Hawke’s Bay fire destroys homes, forces evacuations; strong wind forecast for 
 
 ## [ANNOUNCEMENT: The Division of Public Safety](https://yapstate.gov.fm/post/announcement-the-division-of-public-safety)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 "To help keep our community safe this holiday season, police officers will be conducting traffic safety and sobriety checkpoints throughout the month of December to the first week of January. Divers are reminded to obey speed limits and never to drive under the influence of alcohol or other illicit drugs. Please have a designated driver." "The Division of Public Safety would like to remind the community of the rights of pedestrians on our roadways. While driving, please be mindful of...
 
@@ -1402,7 +2012,7 @@ News of the proposal raised eyebrows and the question of whether financial const
 
 ## [Taiwan records 35th consecutive month of population decline](https://focustaiwan.tw/society/202612100012)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Taiwan's population declined for the 35th consecutive month in November, down 6,489 from the previous month to 23,197,511 as of the end of the month, according to data released by the Ministry of the Interior (MOI) on Thursday.
 
@@ -1414,7 +2024,7 @@ Diplomats familiar with the contest say that just one of the five veto-wielding 
 
 ## [TSMC November revenue up 63.5%, highest ever for month](https://focustaiwan.tw/business/202612100011)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC), on Thursday reported consolidated revenue of NT$561.907 billion (US$17 billion) for November, up 63.5 percent from a year earlier but down 4.3 percent from the record high of NT$586.89 billion posted in October.
 
@@ -1438,7 +2048,7 @@ The world's leading AI chipmaker is reviewing "certain Taiwan deliveries of cont
 
 ## [Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows](https://focustaiwan.tw/business/202612100010)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Gigabyte Technology Co. Chairman Yeh Pei-chen (葉培城) said Thursday that the company strictly follows all export regulations, after Nvidia Corp. warned it could face material fines over deliveries of controlled products to a Taiwanese customer, identified by media reports as Gigabyte.
 
@@ -1474,13 +2084,13 @@ Yuki Imai will now be in Russian custody until at least March 13, after his init
 
 ## [Taiwan democracy an 'inspiration': Tibetan human rights award winner](https://focustaiwan.tw/politics/202612100009)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Tibetan Gyal Lo, winner of the 2026 Asia Democracy and Human Rights Award, said Thursday that he hopes Tibet will one day "be free from Chinese occupation and colonial rule," and that he sees Taiwan's democracy as an inspiration to all advocates of freedom.
 
 ## [24 deity statues depart Taiwan for Japan in cross-border temple exchange](https://focustaiwan.tw/culture/202612100008)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Twenty-four deity statues from 23 temples across Taiwan departed for Japan on Thursday for a five-day religious and cultural exchange, with Interior Minister Liu Shyh-fang (劉世芳) seeing them off at the airport and presenting symbolic boarding passes to the deities.
 
@@ -1492,7 +2102,7 @@ A woman evacuated because of the fast-moving fire north of Christchurch says she
 
 ## [Yap State Department of Education Receives Children’s Picture Book Donation and Welcomes Eighth Overseas Nishan Book House](https://yapstate.gov.fm/post/yap-state-department-of-education-receives-children-s-picture-book-donation-and-welcomes-eighth-over)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 Thursday, December 10, 2026 /// DYCA PIO Yap FM - The Yap State Department of Education welcomed a donation of children’s picture books and the opening of the Nishan Book House during a ceremony held on Friday, December 4, 2026, at the Early Childhood Education (ECE) Centre. The initiative, led by Dezhou City in Shandong Province, China, marked the opening of its eighth overseas Nishan Book House in Yap State, Federated States of Micronesia. The initiative aimed to promote early childhood...
 
@@ -1506,13 +2116,13 @@ The post [Samoa Observer Senior Reporter Guilty of Defamation](https://talamua.c
 
 ## [Taiwan shares close up 0.64%](https://focustaiwan.tw/business/202612100007)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Taiwan shares ended up 246.83 points, or 0.64 percent, at 38,880.12 Thursday on turnover of NT$582.51 billion (US$17.64 billion).
 
 ## [Yap State Public Auditor Recognizes International Anti-Corruption Day](https://yapstate.gov.fm/post/yap-state-public-auditor-recognizes-international-anti-corruption-day)
 
-via Yap State Government News · 2026-12-10, updated 2026-12-11
+via Yap State Government News · 2026-12-10, updated 2026-12-12
 
 Thursday, December 10, 2026 /// DYCA PIO Yap FM - The Yap State Public Auditor recognized International Anti-Corruption Day on Wednesday, December 9, 2026, by sharing awareness initiatives aimed at promoting integrity, transparency, and accountability while encouraging collective efforts to prevent and combat corruption. International Anti-Corruption Day is observed annually worldwide to raise awareness of the harmful effects of corruption and highlight the importance of promoting honesty,...
 
@@ -1532,7 +2142,7 @@ Australian media is reporting a warning that households should hold two weeks' w
 
 ## [TSMC will keep core operations in Taiwan: Founder Morris Chang](https://focustaiwan.tw/business/202612100006)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Washington, Dec. 9 (CNA) The core operations of Taiwan Semiconductor Manufacturing Co. (TSMC) will remain in Taiwan, even as the company expands its manufacturing footprint in the United States and other countries, TSMC founder Morris Chang (張忠謀) said in a recent interview.
 
@@ -1586,7 +2196,7 @@ Farmers have been out in their pastures collecting poo as part of a study lookin
 
 ## [Rainy weather forecast across Taiwan on Thursday](https://focustaiwan.tw/society/202612100005)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) Showers are expected across Taiwan on Thursday, with heavy rain likely along the north coast, according to the Central Weather Administration (CWA).
 
@@ -1620,13 +2230,13 @@ The post [RMI opens UAE embassy](https://marshallislandsjournal.com/rmi-opens-ua
 
 ## [Taiwan headline news](https://focustaiwan.tw/society/202612100004)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The lead stories in major Taiwan dailies on Thursday are as follows:
 
 ## [U.S. dollar down in Taipei trading](https://focustaiwan.tw/business/202612100003)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The U.S. dollar was traded at NT$33.011 at 10 a.m. Thursday on the Taipei Foreign Exchange, down NT$0.005 from the previous close.
 
@@ -1638,7 +2248,7 @@ Train services on the Hutt Valley, Kāpiti, Melling and Wairarapa Lines are runn
 
 ## [Former officials tapped to guide CNMI's new government transition](https://www.pacificislandtimes.com/post/former-officials-tapped-to-guide-torres-jones-transition)
 
-via Pacific Island Times · 2026-12-10, updated 2026-12-11
+via Pacific Island Times · 2026-12-10, updated 2026-12-12
 
 Governor-elect Ralph DLG Torres and Lt. Gov.-elect Benjamin M. Jones Jr. have appointed former Department of Public Works secretary James A. Ada as chairman of the executive transition team, according to an announcement issued Thursday by the Office of the Governor-elect.
 
@@ -1650,7 +2260,7 @@ It relates to the death of a woman at an address in Wellington earlier this year
 
 ## [Taiwan shares open higher](https://focustaiwan.tw/business/202612100001)
 
-via CNA · 2026-12-10, updated 2026-12-11
+via CNA · 2026-12-10, updated 2026-12-12
 
 Taipei, Dec. 10 (CNA) The Taiwan Stock Exchange's main index opened up 475.30 points at 39,108.59 Thursday on turnover of NT$9.69 billion (US$293.37 million).
 
@@ -1662,7 +2272,7 @@ New Plymouth needs to find $20 million in savings required to achieve a 4 percen
 
 ## [Political shifts and Pacific realities](https://www.pacificislandtimes.com/post/political-shifts-and-pacific-realities)
 
-via Pacific Island Times · 2026-12-10, updated 2026-12-11
+via Pacific Island Times · 2026-12-10, updated 2026-12-12
 
 A keystone of American politics is that elections rarely invoke foreign policy unless American lives are being lost or a vital national interest is at stake, and the Iran War’s cost surges are very much a cost-of-living issue that aligns with traditional bread-and-butter concerns.
 
@@ -1700,13 +2310,13 @@ The post [Career Diplomat appointed CEO of the Ministry of Foreign Affairs & Tra
 
 ## [FSM-40: Born of Four, Choice of One by Castiel Kersey](https://gov.fm/fsm-40-born-of-four-choice-of-one-by-castiel-kersey/)
 
-via FSM National Government · 2026-12-09, updated 2026-12-11
+via FSM National Government · 2026-12-09, updated 2026-12-12
 
 By Castiel Kersey (Pohnpei Catholic School) FSM-40: Born of Four, Choice of One Born of Four, Choice of one. All the four states, our independence we won. In 1986, Our dream came true, A new nation was born Strong and proud too.   Four states united, no longer apart, The beginning of a country with \[…\]
 
 ## [Federated States of Micronesia: 40 Years of Independence… Born of Four, Choice of One by Jameer Albert](https://gov.fm/federated-states-of-micronesia-40-years-of-independence-born-of-four-choice-of-one-by-jameer-albert/)
 
-via FSM National Government · 2026-12-09, updated 2026-12-11
+via FSM National Government · 2026-12-09, updated 2026-12-12
 
 By Jameer Albert (Calvary Christian Academy) Before I begin, I would like to thank our Heavenly Father for not only allowing me to give my speech but also for giving us another day to live our lives in this blessed country and the ability to participate in this event. I would also like to thank \[…\]
 
@@ -1744,7 +2354,7 @@ The conclusion to the Dune trilogy is dark, bleak and dazzling, despite a few st
 
 ## [Dengue case reported in a UH Mānoa community member](https://www.hawaii.edu/news/2026/12/09/dengue-reported/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 DOH is asking the campus community to be especially mindful of mosquitoes and take steps to prevent bites.
 
@@ -1776,7 +2386,7 @@ A four day festival will take over Fiji's Mamanuca Island, with Kiwis at the hel
 
 ## [Pacific Winds 20261210](https://pcisguam.substack.com/p/pacific-winds-20261210)
 
-via Pacific Center for Island Security · 2026-12-09, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-09, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -1866,7 +2476,7 @@ Agriculture Minister Todd McClay says it represents a "rock star" performance by
 
 ## [Image of the Week: Lower Campus Pond](https://www.hawaii.edu/news/2026/12/09/image-of-the-week-lower-campus-pond/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 This week's image is from UH Mānoa's Nancy Marker.
 
@@ -2155,7 +2765,7 @@ Taipei, Dec. 9 (CNA) Taiwan's Army conducted live-fire anti-armor missile drills
 
 ## [Hawaiian Word of the Week: Māluhiluhi](https://www.hawaii.edu/news/2026/12/08/hawaiian-word-of-the-week-maluhiluhi/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 Māluhiluhi—To be tired, weary or fatigued.
 
@@ -2175,7 +2785,7 @@ Taipei, Dec. 9 (CNA) National Taiwan University (NTU) on Wednesday launched a fr
 
 ## [Student with ‘mission to help others’ among commencement speakers](https://www.hawaii.edu/news/2026/12/08/west-oahu-speaker-mapp/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 At UH West Oʻahu, Chellezette Mapp found support, belonging and renewed purpose—a message she hopes to convey as a student speaker at the 2026 Mid-Year Commencement Ceremony.
 
@@ -2291,7 +2901,7 @@ The company plans to roll out driverless trains on Tokyo's Yamanote Line and Joe
 
 ## [FSM Postmaster General Outlines Changes to International Mail Services and Postal Operations](https://yapstate.gov.fm/post/fsm-postmaster-general-outlines-changes-to-international-mail-services-and-postal-operations)
 
-via Yap State Government News · 2026-12-09, updated 2026-12-11
+via Yap State Government News · 2026-12-09, updated 2026-12-12
 
 Wednesday, December 09, 2026 /// DYCA PIO Yap FM - On Wednesday, December 2, 2026, FSM Postmaster General Abel Elon shared important updates and outlined changes to international mail services and postal operations, addressing U.S.-bound shipping requirements, postal tariffs, delivery concerns, and ongoing efforts to strengthen domestic and regional postal services. During the discussion, Elon explained that the Compact of Free Association provides a 20-year funding arrangement for postal...
 
@@ -2303,7 +2913,7 @@ The move escalates a long-running feud over the judiciary's handling of cases li
 
 ## [Division of Youth Services Conducts Christmas Outreach at COM-FSM Yap Campus](https://yapstate.gov.fm/post/division-of-youth-services-conducts-christmas-outreach-at-com-fsm-yap-campus)
 
-via Yap State Government News · 2026-12-09, updated 2026-12-11
+via Yap State Government News · 2026-12-09, updated 2026-12-12
 
 Wednesday, December 09, 2026 /// DYCA PIO Yap FM - The Division of Youth Services (DYS) conducted a Christmas outreach activity at the College of Micronesia-FSM Yap Campus on Tuesday, December 8, 2026, bringing students together for a day of holiday activities, games, and Christmas celebrations. During the outreach, students participated in decorating the Christmas tree and were provided with informational brochures and registration forms to learn more about the services and opportunities...
 
@@ -2351,7 +2961,7 @@ The empress said she sincerely hopes "those affected by the disasters will be ab
 
 ## [Pacific renewable energy investment: a prospectus](https://www.pacificislandtimes.com/post/pacific-renewable-energy-investment-a-prospectus)
 
-via Pacific Island Times · 2026-12-09, updated 2026-12-11
+via Pacific Island Times · 2026-12-09, updated 2026-12-12
 
 Pacific nations cannot avoid talking about climate change. It is an everyday occurrence and a perpetual challenge.
 
@@ -2383,7 +2993,7 @@ The revelation comes after Europol launched Project Medusa, bringing together la
 
 ## [After last call: The transformation of Guam’s nightlife](https://www.pacificislandtimes.com/post/after-last-call-the-transformation-of-guam-s-nightlife)
 
-via Pacific Island Times · 2026-12-09, updated 2026-12-11
+via Pacific Island Times · 2026-12-09, updated 2026-12-12
 
 There was a time when a night out on Guam hardly needed a plan. A favorite band might be playing in Tumon. A familiar bartender might be working the Friday rush. Somewhere, a dance floor was filling, and elsewhere, friends were deciding where to go next.
 
@@ -2446,12 +3056,6 @@ The proposal comes as Prime Minister Sanae Takaichi looks to balance boosting Ja
 via Japan Times · 2026-12-09
 
 The development reverses a monthslong trend as global energy costs have soared in response to the Middle East conflict.
-
-## ['Mana' of mānuka tree key to new honey trademark, after trans-Tasman tussle](https://www.rnz.co.nz/news/environment/3117943/mana-of-manuka-tree-key-to-new-honey-trademark-after-trans-tasman-tussle)
-
-via RNZ National News · 2026-12-09
-
-New Zealand-made mānuka honey will be recognised in the new trademark for EU, UK imports.
 
 ## [Reserve Bank hikes Official Cash Rate to 3%](https://www.rnz.co.nz/news/business/3117720/reserve-bank-hikes-official-cash-rate-to-3-percent)
 
@@ -2527,7 +3131,7 @@ Justice Jane Anderson delivered the sentence in the High Court at Auckland, sayi
 
 ## [Bookshelf: On the 85th anniversary of Pearl Harbor, history looks at "The America That Went to War"](https://www.pacificislandtimes.com/post/bookshelf-on-the-85th-anniversary-of-pearl-harbor-history-looks-at-the-america-that-went-to-war)
 
-via Pacific Island Times · 2026-12-09, updated 2026-12-11
+via Pacific Island Times · 2026-12-09, updated 2026-12-12
 
 "1941: The America That Went to War" (Carrel Books, a Skyhorse Publishing imprint), by William M. Christie, tells the story of the country in the last year before the attack, one month at a time.
 
@@ -2551,7 +3155,7 @@ Duken Holo Tutakitoa-Williams, 28, was taken to hospital after being stopped in 
 
 ## [World Town Planning Day conference at UH Mānoa explores affordable housing, safer streets](https://www.hawaii.edu/news/2026/12/08/world-town-planning-day-2026/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 Sessions explored housing near transit, coastal groundwater challenges and planning for the Department of Hawaiian Homelands.
 
@@ -2559,13 +3163,13 @@ The post [World Town Planning Day conference at UH Mānoa explores affordable ho
 
 ## [Parents of gifted kids at Guam school unite against planned closure](https://www.pacificislandtimes.com/post/parents-of-gifted-kids-at-guam-school-unite-against-planned-closure)
 
-via Pacific Island Times · 2026-12-09, updated 2026-12-11
+via Pacific Island Times · 2026-12-09, updated 2026-12-12
 
 By Jayvee Vallejera A plan to shut down a class for gifted 4-year-old children at Astumbo Elementary School has alarmed its students’ parents, who were caught off guard by the decision, oppose the lack of reasoning behind it and want to be shown proof why the closure is necessary. At the very least, they want their children to be allowed to end the school year at the school. Ahead of a planned meeting tomorrow for parents and administrators of the Astumbo Elementary Gifted and Talented...
 
 ## [AI, international partnerships drive library innovation at UH](https://www.hawaii.edu/news/2026/12/08/hamilton-shanghai-library-visit/)
 
-via University of Hawaiʻi News · 2026-12-09, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-09, updated 2026-12-12
 
 UH Mānoa librarians explored emerging technologies and strengthened international partnerships during a Shanghai visit.
 
@@ -2579,7 +3183,7 @@ A farmer in Vaitogi is urging the government to put a stop to roadside stalls ac
 
 ## [Waiʻanae Moku to bring more college degrees, careers to the west side](https://www.hawaii.edu/news/2026/12/08/waianae-moku-expansion/)
 
-via University of Hawaiʻi News · 2026-12-08, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-08, updated 2026-12-12
 
 Major Waiʻanae Education Center expansion delivers vital degree programs closer to local residents.
 
@@ -2605,7 +3209,7 @@ Progressive regional fishing policy for the world's largest tuna fishery is bein
 
 ## [UH fall 2026 commencement schedule](https://www.hawaii.edu/news/2026/12/08/uh-fall-2026-commencement-schedule/)
 
-via University of Hawaiʻi News · 2026-12-08, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-08, updated 2026-12-12
 
 The University of Hawaiʻi four-year campuses will celebrate their mid-year commencement ceremonies.
 
@@ -2613,7 +3217,7 @@ The post [UH fall 2026 commencement schedule](https://www.hawaii.edu/news/2026/1
 
 ## [UH-mazing recipes: Warren “Wailani” Walker’s Mama Emilia’s Patele Metuda](https://www.hawaii.edu/news/2026/12/08/mama-emilia-patele-metuda/)
 
-via University of Hawaiʻi News · 2026-12-08, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-08, updated 2026-12-12
 
 Warren “Wailani” Walker shares his grandmother's cherished Puerto Rican holiday recipe.
 
@@ -2627,7 +3231,7 @@ Operations lead Derek Slatter said NorthTec had purchased the land and buildings
 
 ## [Rainbow Wahine volleyball earns 2 AVCA regional honors](https://www.hawaii.edu/news/2026/12/08/wahine-volleyball-avca-regional-honors/)
 
-via University of Hawaiʻi News · 2026-12-08, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-08, updated 2026-12-12
 
 Joshua Walker and Victoria Leyva earned AVCA regional honors following a standout Rainbow Wahine volleyball season.
 
@@ -2635,7 +3239,7 @@ The post [Rainbow Wahine volleyball earns 2 AVCA regional honors](https://www.ha
 
 ## [UH Hilo unveils permanent home for beloved artwork](https://www.hawaii.edu/news/2026/12/08/hilo-permanent-home-artwork/)
 
-via University of Hawaiʻi News · 2026-12-08, updated 2026-12-11
+via University of Hawaiʻi News · 2026-12-08, updated 2026-12-12
 
 The iconic works—affectionately known as _The Hula Girl_ and _The Hula Boy_ are now permanently housed in UH Hilo Campus Center.
 
@@ -2659,7 +3263,7 @@ The post [UH Hilo middle blocker named among AVCA All-America selections](https:
 
 ## [Pacific Winds 20261209](https://pcisguam.substack.com/p/pacific-winds-20261209)
 
-via Pacific Center for Island Security · 2026-12-08, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-08, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -2823,7 +3427,7 @@ Alexandria Ocasio-Cortez says she will formally launch a campaign in the new yea
 
 ## [Guam's civilian shelter options questioned amid missile threats](https://www.pacificislandtimes.com/post/guam-s-civilian-shelter-options-questioned-amid-missile-threats)
 
-via Pacific Island Times · 2026-12-08, updated 2026-12-11
+via Pacific Island Times · 2026-12-08, updated 2026-12-12
 
 “If this was an attack, such as a missile attack, you may have only seven minutes to react to an incident,” Perez said.
 
@@ -3114,7 +3718,7 @@ The area logged 2,230 millimeters of rainfall, beating the 2,229.6 mm recorded i
 
 ## [The Department of Resources and Development Retreat Recognizes Longstanding Public Service and Leadership of Tamdad Sulog and Leelkan P. Southwick](https://yapstate.gov.fm/post/the-department-of-resources-and-development-retreat-recognizes-longstanding-public-service-and-leade)
 
-via Yap State Government News · 2026-12-08, updated 2026-12-11
+via Yap State Government News · 2026-12-08, updated 2026-12-12
 
 Tuesday, December 08, 2026 /// DYCA PIO Yap FM - On Friday, December 4th, the Department of Resources and Development (R&D) held a Department Retreat, during which it formally recognized the longstanding public service, leadership, and contributions of Tamdad Sulog, Chief of the Division of Agriculture and Forestry, and Leelkan P. Southwick, Chief of the Workforce Enrichment Division. The recognition highlighted their years of dedication, commitment, and service to the Department and the...
 
@@ -3126,7 +3730,7 @@ Former Customs chief Ariel Nepomuceno says the Philippines remains vulnerable to
 
 ## [U.S. Air Force Delivers Christmas Gifts to Yap Outer Islands Through 75th Annual Operation Christmas Drop](https://yapstate.gov.fm/post/u-s-air-force-delivers-christmas-gifts-to-yap-outer-islands-through-75th-annual-operation-christmas)
 
-via Yap State Government News · 2026-12-08, updated 2026-12-11
+via Yap State Government News · 2026-12-08, updated 2026-12-12
 
 Tuesday, December 08, 2026 /// DYCA PIO Yap FM - The Yap State Government recognizes the continued humanitarian partnership demonstrated through the U.S. Air Force's annual Operation Christmas Drop, which brought Christmas gifts and essential supplies to the island communities of Fais, Falalop in Ulithi, and Asor on Sunday, December 6, 2026. The deliveries took place after lunchtime, as U.S. Air Force aircraft released bundles of donated gifts and supplies by parachute to families waiting in...
 
@@ -3608,7 +4212,7 @@ There's a ray of good news for Wellington's hospitality businesses even as they'
 
 ## [How a Saipan dining-retail business continues to thrive amid the CNMI's economic collapse](https://www.pacificislandtimes.com/post/how-a-saipan-dining-retail-business-continues-to-thrive-amid-the-cnmi-s-economic-collapse)
 
-via Pacific Island Times · 2026-12-07, updated 2026-12-11
+via Pacific Island Times · 2026-12-07, updated 2026-12-12
 
 Tucked away in a quite secluded part of Garapan, Himawari restaurant and grocery are an aberration in the “ghost-town” district that epitomizes the CNMI’s economic apocalypse. While business closures have become commonplace, Himawari continues to thrive.
 
@@ -3710,7 +4314,7 @@ Forget to move Elf on a Shelf? Halfway through planning Christmas Eve boxes? Pre
 
 ## [Pacific Winds 20261208](https://pcisguam.substack.com/p/pacific-winds-20261208)
 
-via Pacific Center for Island Security · 2026-12-07, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-07, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -3818,7 +4422,7 @@ Today’s headlines: Basti Roque, Super El Niño, Fuel prices
 
 ## [Enra: The Marshall Islands’ experiment](https://www.pacificislandtimes.com/post/enra-the-marshall-islands-experiment)
 
-via Pacific Island Times · 2026-12-07, updated 2026-12-11
+via Pacific Island Times · 2026-12-07, updated 2026-12-12
 
 The Marshall Islands recently embarked on an economic experiment that turns its traditional economic paradigm on its head, or perhaps codifies it permanently. In late November 2025, the national government rolled out its nationwide Universal Basic Income, or UBI, a scheme known locally as Enra (Individual Support Distribution).
 
@@ -4167,13 +4771,13 @@ The former police commissioner has applied for approval to practise law independ
 
 ## [FSMTCC Continues Islandwide Fiber Network Installation with Road Cutting Work](https://yapstate.gov.fm/post/fsmtcc-continues-islandwide-fiber-network-installation-with-road-cutting-work)
 
-via Yap State Government News · 2026-12-07, updated 2026-12-11
+via Yap State Government News · 2026-12-07, updated 2026-12-12
 
 Monday, December 07, 2026 /// DYCA PIO Yap FM - The Federated States of Micronesia Telecommunications Corporation (FSMTCC) continues its islandwide fiber-optic network installation project, carrying out road cutting work on Saturday, December 5, 2026, beginning at 8:30 a.m., along the road from the Police Station to the Living History Museum, including the road crossing toward FSM Telecommunications. The work is part of FSMTCC’s ongoing efforts to expand and improve fiber-optic connectivity...
 
 ## [Pacific Mission Aviation Completes 21 Flights, Transporting 295 Passengers in November 2026](https://yapstate.gov.fm/post/pacific-mission-aviation-completes-21-flights-transporting-295-passengers-in-november-2026)
 
-via Yap State Government News · 2026-12-07, updated 2026-12-11
+via Yap State Government News · 2026-12-07, updated 2026-12-12
 
 Monday, December 07, 2026 /// DYCA PIO Yap FM - Pacific Mission Aviation (PMA) continued its regional air service throughout November 2026, completing a total of 21 flights connecting Yap with Ulithi, Woleai, Fais, and Palau. During the month, PMA completed five flights to Ulithi, five flights to Woleai, and four flights traveling between Ulithi and Fais. The airline also conducted four round-trip flights to Palau, along with two additional flights to Palau that included overnight stays...
 
@@ -4197,7 +4801,7 @@ Taipei, Dec. 7 (CNA) Taiwan shares ended down 2,077.18 points, or 5.07 percent, 
 
 ## [Island states urged to raise vigilance amid US plans to conduct nuke tests before 2028](https://www.pacificislandtimes.com/post/island-states-urged-to-raise-vigilance-amid-us-plans-to-conduct-nuke-tests-before-2028)
 
-via Pacific Island Times · 2026-12-07, updated 2026-12-11
+via Pacific Island Times · 2026-12-07, updated 2026-12-12
 
 The United States plans to conduct nuclear testing before the start of 2028, raising security concerns in the Pacific island region, which had been a testing area in the past.
 
@@ -4441,7 +5045,7 @@ _Tapa_ holds a special place in the hearts of many Pacific peoples. It connects 
 
 ## [Business Briefs: Guam Executive of the Year; Dusit names new F&B head](https://www.pacificislandtimes.com/post/business-briefs-guam-executive-of-the-year-dusit-names-new-f-b-head)
 
-via Pacific Island Times · 2026-12-06, updated 2026-12-11
+via Pacific Island Times · 2026-12-06, updated 2026-12-12
 
 Guam Business Magazine announces EOY nominees Jessie Rosario , Glenna Palacios and Chris Ortiz John Limtiaco, Anita Enriquez and William Ada Six candidates are vying for the 2026 Guam Business Magazine Executive of the Year. The nominees are: William A. Ada, CEO, South Pacific Petroleum Corp. Anita B. Enriquez, President, University of Guam John A. Limtiaco, President, Pacific Unlimited Inc. Cris S. Ortiz, General Manager, G4S – Guam & CNMI Glenna S. Palacios, Principal Consultant,...
 
@@ -4491,7 +5095,7 @@ A select committee has urged a national ports strategy, but Ports NZ says hub po
 
 ## [Law enforcement’s best friend: Guam’s growing reliance on K9 units comes with challenges](https://www.pacificislandtimes.com/post/law-enforcement-s-best-friend-guam-s-growing-reliance-on-k9-units-comes-with-challenges)
 
-via Pacific Island Times · 2026-12-06, updated 2026-12-11
+via Pacific Island Times · 2026-12-06, updated 2026-12-12
 
 The Guam Customs and Quarantine Agency seized more than 560 pounds of illegal drugs this year, an increase of more than 43 percent over 2025, thanks to the law enforcers’ four-legged companions. Their noses know.
 
@@ -4503,7 +5107,7 @@ Some households in the Far North are paying almost $800 a year for a wheelie bin
 
 ## [As AI reshapes homework, what do grades really measure?](https://www.pacificislandtimes.com/post/as-ai-reshapes-homework-what-do-grades-really-measure)
 
-via Pacific Island Times · 2026-12-06, updated 2026-12-11
+via Pacific Island Times · 2026-12-06, updated 2026-12-12
 
 In April, Anita Borja Enriquez, president of the University of Guam, issued a memo announcing the institution’s official guidelines for responsible use of AI in administrative and operational activities.
 
@@ -4533,7 +5137,7 @@ SkyCity will pay a fine of AUD$21 million (NZD$25.6m) in three equal instalments
 
 ## [Pacific Winds 20261207](https://pcisguam.substack.com/p/pacific-winds-20261207)
 
-via Pacific Center for Island Security · 2026-12-06, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-06, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -5101,7 +5705,7 @@ Fire crews from seven stations were sent to the 13-storey central Auckland build
 
 ## [Pacific Winds 20261206](https://pcisguam.substack.com/p/pacific-winds-20261206)
 
-via Pacific Center for Island Security · 2026-12-05, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-05, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -5701,7 +6305,7 @@ Engineer-turned-grower Steve Shirley reflects on swapping corporate life for kiw
 
 ## [Pacific Winds 20261205](https://pcisguam.substack.com/p/pacific-winds-20261205)
 
-via Pacific Center for Island Security · 2026-12-04, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-04, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -6270,7 +6874,7 @@ The post [Japan creates Pacific policy division amid growing China influence](ht
 
 ## [ANNOUNCEMENT: SeaBees & Behavior Health](https://yapstate.gov.fm/post/announcement-seabees-behavior-health)
 
-via Yap State Government News · 2026-12-04, updated 2026-12-11
+via Yap State Government News · 2026-12-04, updated 2026-12-12
 
 Join the SeaBee Team and Behavioral Health for our Run/Walk, every Tuesday and Thursday at 4:45 PM. Start at the iBoom parking lot, out to Nungoch and back. All paces are welcome. Let's make health our priority in 2027!
 
@@ -6284,7 +6888,7 @@ The post [Pacific islanders vow fight vs. deep-sea mining](https://islandtimes.o
 
 ## [Yap Sports Council Concludes Varsity Volleyball Championship](https://yapstate.gov.fm/post/yap-sports-council-concludes-varsity-volleyball-championship)
 
-via Yap State Government News · 2026-12-04, updated 2026-12-11
+via Yap State Government News · 2026-12-04, updated 2026-12-12
 
 Friday, December 04, 2026 /// DYCA PIO Yap FM - The Yap Sports Council Office hosted the Varsity Volleyball Championship Games on Thursday, December 3, 2026, at the Yap Sports Complex, from 5:30 p.m. to 9:30 p.m., bringing the varsity volleyball competition to a close with the final matches in both the girls' and boys' divisions. In the girls' division, Machbab faced the College of Micronesia (COM) and secured the championship title with a three-set victory. Machbab won the first two sets,...
 
@@ -6296,7 +6900,7 @@ Taipei, Dec. 4 (CNA) A New Taipei man who stabbed a female co-worker to death af
 
 ## [One Pacific Airways Makes First Technical Stop in Yap](https://yapstate.gov.fm/post/one-pacific-airways-makes-first-technical-stop-in-yap)
 
-via Yap State Government News · 2026-12-04, updated 2026-12-11
+via Yap State Government News · 2026-12-04, updated 2026-12-12
 
 Friday, December 04, 2026 /// DYCA PIO Yap FM - One Pacific Airways made its first technical stop in Yap on Friday, November 27, 2026, marking a new development in the airline’s regional operations and its efforts to strengthen air connectivity throughout Micronesia and the Pacific. The aircraft arrived from the Philippines and was welcomed by Yap State officials, the Mayor, and local ground agents and handlers upon its arrival. One Pacific Airways was founded by Mr. Chih Yuan Wang, who also...
 
@@ -6724,7 +7328,7 @@ via RNZ National News · 2026-12-03
 
 ## [Pacific Winds 20261204](https://pcisguam.substack.com/p/pacific-winds-20261204)
 
-via Pacific Center for Island Security · 2026-12-03, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-03, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -7184,7 +7788,7 @@ Taipei, Dec. 3 (CNA) Taiwan's government is expected to hold a joint review meet
 
 ## [Municipality of Rull Celebrates 53rd Annual Rull Day in Milew](https://yapstate.gov.fm/post/municipality-of-rull-celebrates-53rd-annual-rull-day-in-milew)
 
-via Yap State Government News · 2026-12-03, updated 2026-12-11
+via Yap State Government News · 2026-12-03, updated 2026-12-12
 
 Thursday, December 03, 2026 /// DYCA PIO Yap FM - The Municipality of Rull held its 53rd Annual Rull Day Celebration on Sunday, November 29, 2026, in Milew, bringing together community members, traditional leaders, families, and visitors for a day of cultural performances, recreational activities, and community recognition. The celebration was held under the theme, “Our Culture • Our People • Our Heritage.” The annual celebration began at 10:00 a.m. with an opening program led by Master of...
 
@@ -7214,7 +7818,7 @@ Taipei, Dec. 3 (CNA) Health Minister Shih Chung-liang (石崇良) defended the d
 
 ## [FSMTC Introduces Namba 1 Telecom Promotion Offering 10GB of Daily Data for $1](https://yapstate.gov.fm/post/fsmtc-introduces-namba-1-telecom-promotion-offering-10gb-of-daily-data-for-1)
 
-via Yap State Government News · 2026-12-03, updated 2026-12-11
+via Yap State Government News · 2026-12-03, updated 2026-12-12
 
 Thursday, December 03, 2026 /// DYCA PIO Yap FM - The FSM Telecommunications Corporation (FSMTC) has announced a promotional offer under its “Namba 1 Telecom for One Nation” campaign, providing customers with 10GB of high-speed data for just $1 per day. The promotion, which began on December 1, 2026, and runs through January 31, 2027, aims to provide customers with an affordable data option to stay connected and enjoy greater access to online services. Under the promotional offer, customers...
 
@@ -7580,7 +8184,7 @@ Island VCO, a new Micronesian virgin coconut oil venture, is developing a busine
 
 ## [Pacific Winds 20261203](https://pcisguam.substack.com/p/pacific-winds-20261203)
 
-via Pacific Center for Island Security · 2026-12-02, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-02, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -8588,7 +9192,7 @@ via RNZ National News · 2026-12-01
 
 ## [Pacific Winds 20261202](https://pcisguam.substack.com/p/pacific-winds-20261202)
 
-via Pacific Center for Island Security · 2026-12-01, updated 2026-12-11
+via Pacific Center for Island Security · 2026-12-01, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -9596,7 +10200,7 @@ Gladeye co-founder Tarver Graham says the company is inventing a new category of
 
 ## [Pacific Winds 20261201](https://pcisguam.substack.com/p/pacific-winds-20261201)
 
-via Pacific Center for Island Security · 2026-11-30, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-30, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -10465,7 +11069,7 @@ Fiji's self-funded lawn bowls squad has secured spot in six of the eight discipl
 
 ## [Pacific Winds 20261130](https://pcisguam.substack.com/p/pacific-winds-20261130)
 
-via Pacific Center for Island Security · 2026-11-29, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-29, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -10967,7 +11571,7 @@ Sources say Hipkins had been considering resigning at his 4pm press conference o
 
 ## [Pacific Winds 20261129](https://pcisguam.substack.com/p/pacific-winds-20261129)
 
-via Pacific Center for Island Security · 2026-11-28, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-28, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -11587,7 +12191,7 @@ On the three-month anniversary of the devastating flash floods on the Nepal-Chin
 
 ## [Pacific Winds 20261128](https://pcisguam.substack.com/p/pacific-winds-20261128)
 
-via Pacific Center for Island Security · 2026-11-27, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-27, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -12479,7 +13083,7 @@ For many years, Jane Biggin felt the pressure to find a partner before it was to
 
 ## [Pacific Winds 20261127](https://pcisguam.substack.com/p/pacific-winds-20261127)
 
-via Pacific Center for Island Security · 2026-11-26, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-26, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -13267,7 +13871,7 @@ The post [Paul: Business to benefit](https://marshallislandsjournal.com/paul-bus
 
 ## [Pacific Winds 20261126](https://pcisguam.substack.com/p/pacific-winds-20261126)
 
-via Pacific Center for Island Security · 2026-11-25, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-25, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -14332,7 +14936,7 @@ Around two-thirds of students work jobs while studying, according to a new repor
 
 ## [Pacific Winds 20261125](https://pcisguam.substack.com/p/pacific-winds-20261125)
 
-via Pacific Center for Island Security · 2026-11-24, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-24, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -15616,7 +16220,7 @@ Thanks to decades of imports, the niche Japanese car scene is thriving in New Ze
 
 ## [Pacific Winds 20261124](https://pcisguam.substack.com/p/pacific-winds-20261124)
 
-via Pacific Center for Island Security · 2026-11-23, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-23, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -16518,7 +17122,7 @@ Acne affects around 85 percent of adolescents and can persist well into adulthoo
 
 ## [Pacific Winds 20261123](https://pcisguam.substack.com/p/pacific-winds-20261123)
 
-via Pacific Center for Island Security · 2026-11-22, updated 2026-12-11
+via Pacific Center for Island Security · 2026-11-22, updated 2026-12-12
 
 A daily collection of news affecting the Asia-Pacific region
 
@@ -17491,1169 +18095,4 @@ Rather than sell the successes of his trip to the public, the president pivoted 
 via Japan Times · 2026-11-21
 
 Japan is eager to maintain the existing international order, including by strengthening the rule of law.
-
-## [A voice that refused to be silent: the legacy of Kal Warrington Silvert](https://www.hawaii.edu/news/2026/11/20/legacy-of-kal-warrington-silvert/)
-
-via University of Hawaiʻi News · 2026-11-20, updated 2026-11-26
-
-Kal found his passion at UHMānoa.
-
-The post [A voice that refused to be silent: the legacy of Kal Warrington Silvert](https://www.hawaii.edu/news/2026/11/20/legacy-of-kal-warrington-silvert/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
-
-## [Release of remaining tax refunds a top priority for Acting Treasurer Ledoux](https://www.talanei.com/2026/11/20/release-of-remaining-tax-refunds-a-top-priority-for-acting-treasurer-ledoux/)
-
-via Talanei · 2026-11-20, updated 2026-11-24
-
-ASG’s newly appointed Acting Treasurer, Taalolo Frederick Ledoux, has made it one of his top priorities the release of remaining tax refunds for this year. Ledoux, a guest on KHJ’s Morning Show on Friday said the Tax
-
-## [Dept of Agriculture’s Annual Thanksgiving Farm Fair set for Nov 25](https://www.talanei.com/2026/11/20/dept-of-agricultures-annual-thanksgiving-farm-fair-set-for-nov-25/)
-
-via Talanei · 2026-11-20, updated 2026-11-24
-
-The Department of Agriculture’s Annual Thanksgiving Farm Fair will be a one day event this year. Its set for Wednesday, November 25 and will be held at the DWYA Tafuna from 8am to 5pm. Director of Agriculture
-
-## [Tokyo is being reshaped by a historic real estate boom](https://www.japantimes.co.jp/business/2026/11/21/tokyo-real-estate-boom/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Rents are heating up across Tokyo, particularly in the historically industrial, working-class east side.
-
-## [Post-election timing had no bearing on emergency response - Southland mayor](https://www.rnz.co.nz/news/regions_southland/2719226/post-election-timing-had-no-bearing-on-emergency-response-southland-mayor)
-
-via RNZ National News · 2026-11-20
-
-A review of last year's windstorm found the response was hampered by fragmented communication, poor information-sharing, stretched staffing and difficulties managing generators.
-
-## [Stark warning over fossil fuels from Pacific at COP31](https://www.rnz.co.nz/news/pacific/2709824/stark-warning-over-fossil-fuels-from-pacific-at-cop31)
-
-via RNZ Pacific News · 2026-11-20
-
-"We need to phase out fossil fuels if we are going to survive on this planet," Vanuatu's Climate Change Ministers Ralph Regenvanu says.
-
-## [China’s summit snub could strengthen Takaichi’s standing at home](https://www.japantimes.co.jp/news/2026/11/21/japan/politics/china-snub-boost-takaichi-base/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Experts say Beijing's "blatant" snub — including a visibly scaled-down welcome for Takaichi — could galvanize her conservative base.
-
-## [Takaichi to meet ICC president on Tuesday](https://www.japantimes.co.jp/news/2026/11/21/japan/takaichi-akane-meeting-tuesday/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Takaichi and Akane will meet for the first time since U.S. President Donald Trump added the ICC president to its sanctions list in August.
-
-## [AI-fueled cyberattacks drive claims surge at Japan insurers](https://www.japantimes.co.jp/business/2026/11/21/ai-property-insurer-claims-surge/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Major property insurers are reporting a sharp jump in cyber insurance claims as artificial intelligence-driven hacking incidents surge nationwide.
-
-## [‘All the Lovers in the Night’: A poetic and perceptive Mieko Kawakami adaptation](https://www.japantimes.co.jp/culture/2026/11/21/film/all-the-lovers-in-the-night/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Yukino Kishii plays a complex character to layered perfection in Yukiko Sode's adaptation of the eponymous Mieko Kawakami novel.
-
-## [GTA made its name satirizing America — then reality caught up](https://www.japantimes.co.jp/life/2026/11/21/digital/grand-theft-auto-6-satire-america-video-games/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Out Nov. 18, "Grand Theft Auto VI" once again takes aim at the excesses of modern American through a stylistic depiction of the cities, swamps and strip malls of Florida.
-
-## [Cook Islands PM says relief supplies on standby as TC Xavier weakens](https://www.rnz.co.nz/news/pacific/2719268/cook-islands-pm-says-relief-supplies-on-standby-as-tc-xavier-weakens)
-
-via RNZ National News · 2026-11-20
-
-The Cook Prime minister says the government is now preparing for relief supplies for the Northern group.
-
-## [Cyber attacks can happen within minutes thanks to AI](https://www.rnz.co.nz/news/crime-and-justice/2719225/cyber-attacks-can-happen-within-minutes-thanks-to-ai)
-
-via RNZ National News · 2026-11-20
-
-A human hacker might take nine days to successfully infiltrate a system, but an autonomous AI agent can do it in as little as 15 minutes.
-
-## [Is my solar credit working as it should? - Ask Susan](https://www.rnz.co.nz/news/personal-finance/2719224/is-my-solar-credit-working-as-it-should-ask-susan)
-
-via RNZ National News · 2026-11-20
-
-RNZ's money correspondent answers your questions.
-
-## [Western Taranaki seafood rāhui extended for two years](https://www.rnz.co.nz/news/environment/2719020/western-taranaki-seafood-rahui-extended-for-two-years)
-
-via RNZ Te Ao Māori · 2026-11-20
-
-A ban on gathering shellfish along Taranaki's western coast has been extended while a mātaitai reserve is developed.
-
-## [American Samoa now under Tropical Storm Watch](https://www.talanei.com/2026/11/20/american-samoa-now-under-tropical-storm-watch/)
-
-via Talanei · 2026-11-20, updated 2026-11-23
-
-10:00 a.m. Friday, November 20: American Samoa is now under a Tropical Storm Watch. We can expect sustained winds of 39 to 73 miles per hour. The National Weather Service cautions that weather conditions can change unexpectedly
-
-## [Person dead after crash between car and truck and trailer](https://www.rnz.co.nz/news/emergencies_local/2718802/person-dead-after-crash-between-car-and-truck-and-trailer)
-
-via RNZ National News · 2026-11-20
-
-Despite the efforts of emergency services, the driver of the car died at the scene, police say.
-
-## [CEO of Reid Group explains company’s participation in A-250 Celebration](https://www.talanei.com/2026/11/20/ceo-of-reid-group-explains-companys-participation-in-a-250-celebration/)
-
-via Talanei · 2026-11-20, updated 2026-11-23
-
-The Senate Government Operations Investigative Committee is continuing hearings on the A-250 celebrations. On Thursday, the Committee questioned the CEO of the Reid Group, Nikolao Wendt, about the company’s participation ad sponsorship of events during the celebration.
-
-## [We Are What We Write: Historian Aroha Harris' new book](https://www.rnz.co.nz/life/books/we-are-what-we-write-historian-aroha-harris-new-book)
-
-via RNZ Te Ao Māori · 2026-11-20
-
-"If we don't write about ourselves, someone else will write about us. And it might not be the story that we would tell if we were in charge," the leading Māori historian says.
-
-## [ASPA delivers bottled water for Aunu’u](https://www.talanei.com/2026/11/20/aspa-delivers-bottled-water-for-aunuu/)
-
-via Talanei · 2026-11-20, updated 2026-11-23
-
-Residents of Aunu’u have started seeing water levels drop in water wells on the island, as a result of prolonged dry spells and no rain caused by El Nino. This week, the American Samoa Power Authority (ASPA)
-
-## [AS-EPA Completes Basic Inspector Training with U.S. EPA](https://www.talanei.com/2026/11/20/as-epa-completes-basic-inspector-training-with-u-s-epa/)
-
-via Talanei · 2026-11-20, updated 2026-11-23
-
-The American Samoa Environmental Protection Agency (AS-EPA) has successfully completed a four-day Basic Inspector Training conducted by the U.S. Environmental Protection Agency (U.S. EPA). The two-day training was to strengthen the capacity of AS-EPA’s enforcement team to
-
-## [Pacific Winds 20261121](https://pcisguam.substack.com/p/pacific-winds-20261121)
-
-via Pacific Center for Island Security · 2026-11-20, updated 2026-12-10
-
-A daily collection of news affecting the Asia-Pacific region
-
-## [Country Life: A young deer farmer's journey to the top](https://www.rnz.co.nz/news/country/2718221/country-life-a-young-deer-farmer-s-journey-to-the-top)
-
-via RNZ National News · 2026-11-20
-
-Reuben Danen has raised sheep, beef, and even avocados in his pursuit of a job with deer.
-
-## [Country Life: Cutting the food bank queues in a food-rich land](https://www.rnz.co.nz/news/country/2718220/country-life-cutting-the-food-bank-queues-in-a-food-rich-land)
-
-via RNZ National News · 2026-11-20
-
-In food-rich Te Tauihu, growers, iwi and communities ask how to cut food bank queues and make sure there is food security for all.
-
-## [New Zealander found with explosive-making instructions, extremist material jailed in Australia](https://www.rnz.co.nz/news/world/2718141/new-zealander-found-with-explosive-making-instructions-extremist-material-jailed-in-australia)
-
-via RNZ National News · 2026-11-20
-
-Australian Border Force officers who examined the 25-year-old’s mobile phone when he arrived at Perth Airport found "concerning videos".
-
-## [UH astronomers help map universe in 3D](https://www.hawaii.edu/news/2026/11/20/astronomers-map-universe-3d/)
-
-via University of Hawaiʻi News · 2026-11-20, updated 2026-11-26
-
-Work by IfA researchers supports the European Space Agency’s Euclid space telescope, a six-year mission to observe billions of galaxies.
-
-The post [UH astronomers help map universe in 3D](https://www.hawaii.edu/news/2026/11/20/astronomers-map-universe-3d/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
-
-## [Strong social bonds likely to be behind sperm whale stranding - expert](https://www.rnz.co.nz/news/environment/2718011/strong-social-bonds-likely-to-be-behind-sperm-whale-stranding-expert)
-
-via RNZ National News · 2026-11-20
-
-Twenty-two parāoa died in the Far North after becoming stranded at Ninety Mile Beach this week.
-
-## [UH regents amend Maunakea Master Plan to prioritize reuse of observatory sites](https://www.hawaii.edu/news/2026/11/20/bor-amends-maunakea-master-plan/)
-
-via University of Hawaiʻi News · 2026-11-20, updated 2026-11-26
-
-The amendment retains UH's commitment to a maximum of nine operating observatories in the Maunakea Science Reserve by the end of 2033.
-
-The post [UH regents amend Maunakea Master Plan to prioritize reuse of observatory sites](https://www.hawaii.edu/news/2026/11/20/bor-amends-maunakea-master-plan/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
-
-## [Forest & Bird, NZDF cyber attacks likely unrelated, expert says](https://www.rnz.co.nz/news/crime-and-justice/2717785/forest-and-bird-nzdf-cyber-attacks-likely-unrelated-expert-says)
-
-via RNZ National News · 2026-11-20
-
-Cogent chief information security officer Anthony Grasso says New Zealand is increasingly being targeted by criminal gangs.
-
-## [ASCC-SGA hosts Fall 2026 Career Fair](https://www.samoanews.com/local-news/ascc-sga-hosts-fall-2026-career-fair)
-
-via Samoa News · 2026-11-20
-
-[![ASCC Career Fair ](https://www.samoanews.com/sites/default/files/styles/slideshow/public/field/image/ascc_career_fair_b.jpg?itok=QO3D9Ymw)](https://www.samoanews.com/sites/default/files/styles/article_normal_image/public/field/image/ascc_career_fair_b.jpg?itok=QClO25nc)
-
-By
-
-James Kneubuhl, ASCC Press Officer
-
-_Pago Pago, AMERICAN SAMOA  —_ The Student Government Association (SGA) at the American Samoa Community College (ASCC) hosted its fall 2026 Career Fair on Tuesday, November 9th. With this event, the SGA assists students seeking local and federal opportunities to begin a career or looking for internships and summer jobs.
-
-Now a regular event every spring and fall semester at ASCC, the Career Fair typically features representatives from more than a dozen businesses and other organizations in the public and private sector meeting one-on-one with students to inform them of available opportunities along with any requirements involved. This semester, the SGA recorded 146 students taking part in the two-hour event, which took place in the College’s Multi-Purpose Center auditorium.
-
-SGA Coordinator Ms. Falaileato Suiaunoa explained that more than a month of preparation goes into the Career Fair.
-
-“As a group, the SGA deliberates on which departments, businesses and organizations we invite. Our SGA President is involved in creating an invitation letter and gathering information. Invitation letters usually go out four to six weeks in advance, after which we follow-up regularly. On the day of the event, we maintain constant contact with all the vendors that come. Hosting the Career Fair provides a valuable opportunity for the SGA to develop their leadership, communication and collaboration skills.”
-
-Asked about the effectiveness of the Career Fair, Ms. Suiaunoa described feedback received from participating businesses and agencies as “very positive and helpful.”
-
-As she explained, “We have had students set up job interviews and even secure positions as a result of the Career Fair. We just recently began the survey process with our vendors and agencies, but the earliest results indicate the Career Fair definitely helps employers and students connect. Also, since we began utilizing our ASG Human Resources and programs like WIOA, these entities have been very helpful in assisting our students with summer jobs.”
-
-Participants in this semester’s ASCC Career Fair included the American Samoa Visitors Bureau; Department of Human and Social Services; Public Works; the National Parks; American Samoa Legal Aid; American Samoa Telecommunications Authority; the US Army- 9th Mission Support Command; Utah National Guard; Back on Track; PIOA Consulting and Engineering; ASCC Teacher Education Department and Lumana’i Educators Association; American Samoa Human Resources/ Workforce Innovation and Opportunity Act; Bluesky; US Marine Corps; Department of Homeland Security; American Samoa Democratic Party; ASCC Human Resources; National Oceanic and Atmospheric Association; and the Christopher James Foeoletini Ledoux Foundation.
-
-For more information on the American Samoa Community College and its many opportunities and services, visit the College’s website at: [www.amsamoa.edu](http://www.amsamoa.edu).
-
-Section:
-
-[Local News](https://www.samoanews.com/local-news)
-
-Tags:
-
-[ASCC Career Fair](https://www.samoanews.com/ascc-career-fair)
-
-## [Owner of Continental Transport Corporation expresses frustration with location setbacks](https://www.samoanews.com/local-news/owner-continental-transport-corporation-expresses-frustration-location-setbacks)
-
-via Samoa News · 2026-11-20
-
-Says its not only with Zoning Board, but also with Industrial Park management
-
-[![Tony Togia'i and his wife ](https://www.samoanews.com/sites/default/files/styles/slideshow/public/field/image/img_7435.jpg?itok=6SYiSz0S)](https://www.samoanews.com/sites/default/files/styles/article_normal_image/public/field/image/img_7435.jpg?itok=ZM-1s-AY)
-
-By
-
-Asi Andrew Fa'asau
-
-andrew@samoanews.com
-
-_Pago Pago, AMERICAN SAMOA —_ For more than three decades, Continental Transport Corporation (CTC) has been a familiar name in American Samoa's construction industry, supplying building materials and providing services that support both government and private-sector projects. Today, however, the company finds itself at a crossroads.
-
-After being denied permission twice by the American Samoa Zoning Board to relocate its retail and production operations, CTC owner Tony Togia'i says he is running out of options.
-
-Frustrated by the repeated setbacks, Togia'i is now faced with the challenge of finding a suitable location where his company can resume full operations, continue serving customers, and generate enough revenue to pay employees, meet financial obligations, and keep the business afloat.
-
-The CTC owner complained that their predicament is especially frustrating given his company's long service to the territory's development and infrastructure needs since the mid-1990s.
-
-For more than a decade, CTC operated from its production and retail headquarters in Fogagogo near Maliu Mai Beach Resort, where it supplied construction materials and provided a range of services to contractors, homeowners, and government agencies. That chapter came to an end in 2025 when the company's lease expired and was not renewed.
-
-Following the loss of its Fogagogo facility, Togia'i sought alternative locations that could accommodate CTC's extensive operations. Among the options pursued was space at the government-owned Senator Daniel K. Inouye Industrial Park in Tafuna.
-
-Togia'i recalled that he had previously approached local businessman and Tool Shop owner Peter Crispin about the possibility of subleasing the last lot on the street near the turnoff adjacent to NAPA Auto Parts and across from the Department of Public Works (DPW) compound. The property had previously been occupied by an ice manufacturing company, and Crispin had acquired the lease from the former operators. According to Togia'i, Crispin was receptive to the proposal and indicated that he would consider the request and get back to him. However, he never received a response.
-
-Seeking other options, Togia'i turned to Uili Leauanae, Deputy Director of the Department of Commerce (DOC). He said Leauanae informed him that there were no available lots within the Industrial Park that could accommodate the company's needs, leaving CTC with limited alternatives for relocating its operations.
-
-Leauanae subsequently advised him that three vacant one-acre government lots were available for lease in the Vailoa-Leone area commonly known as the "Airstrip," and suggested that the company pursue the necessary approvals to secure one of the sites. According to Togia'i, Leauanae advised him to apply for a zoning variance and pursue a government lease for the property.
-
-The area derives its nickname from the former Leone Airfield, a World War II-era military airstrip constructed by the U.S. Navy. The airfield once encompassed what are now several well-known landmarks, including Leone High School, Midkiff Elementary School, and the site of the former WVUV 648- AM radio station. Although the airfield was abandoned in early 1945 because of turbulent wind conditions and limited operational use, the area continues to be popularly known as the "Airstrip."
-
-However, the proposal encountered strong opposition from nearby residents, who argued that the operation would pose significant environmental risks and potentially endanger public health and safety, particularly for students attending the two neighboring public schools. Their concerns ultimately played a major role in the Zoning Board's decision to deny CTC's application for a zoning variance.
-
-The company's most recent setback came earlier this month when the Zoning Board again rejected a variance application, this time for a proposed site in Tula on communal land belonging to CTC owner Tony Togia'i's family.
-
-The denial followed objections raised by a resident whose home is located downwind of the proposed facility. Togia'i noted that he had submitted a petition supporting the project that was signed by several residents living near the proposed site, but the board ultimately sided with the concerns raised by the opposing resident.
-
-A frustrated Togia'i told Samoa News that he felt his predicament was unfair. He said he fully understood why the Zoning Board denied his application for a zoning variance at the Airstrip site in Vailoa, given its close proximity to homes, schools, and government facilities. He noted that several residents had submitted written objections, while others appeared in person at the board's public hearing to voice their concerns.
-
-However, Togia'i argued that the board's decision to reject his most recent application for a brick-manufacturing facility on his family's communal land in Tula was far more difficult to understand. He pointed out that the denial was based largely on the objection of a single resident whose home was not located in the immediate vicinity of the proposed site.
-
-According to Togia'i, the board gave greater weight to that opposition than to a petition supporting the project that had been signed by several residents whose homes are adjacent to the proposed location. He said those residents would be the most directly affected by the operation and had no objection to the project moving forward. He stated that he was going to submit a request for reconsideration to the Zoning Board.
-
-The disgruntled CTC owner said he has already invested heavily in the venture and must now begin searching for yet another suitable location. He estimated that he has spent approximately $50,000 on state-of-the-art equipment for the manufacture of concrete bricks and tri-bars, large reinforced concrete structures commonly used as wave breakers and shoreline protection barriers to help control coastal erosion and safeguard infrastructure from storm-driven waves.
-
-"I've tried every available option that was suggested to me, but each one has led to another dead end," Togia'i said. "Now I have to start all over again looking for a place where I can operate."
-
-Togia'i said he was particularly disappointed by the board's decision because CTC is one of only two local companies manufacturing concrete bricks in the Territory, the other being CBT/ Builders Hub.
-
-According to Togia'i, major hardware retailers such as Ace Hardware and Tool Shop currently import much of their brick supply from Fiji. He said CTC's bricks were sent to Fiji for independent quality testing and exceeded the required standards.
-
-The favorable test results, he added, led Ace Hardware to enter into a special arrangement with CTC under which the company would serve as Ace's exclusive local supplier of concrete bricks.
-
-Togia'i argued that supporting local manufacturing would help reduce reliance on imported construction materials while creating economic opportunities within the Territory. He noted that CTC had already invested heavily in equipment and production capabilities in anticipation of growing demand for locally made bricks and other concrete products.
-
-The CTC owner also expressed frustration with what he described as the government's management of the Senator Daniel K. Inouye Industrial Park. Togia'i argued that greater priority should be given to local manufacturing and construction companies such as CTC, which he said has spent more than five decades serving the people of American Samoa and contributing to the Territory's economy.
-
-Instead, he claimed that industrial park lots are often awarded to high-ranking government officials, their relatives, and businesses from outside the Territory, while established local companies struggle to secure suitable sites for expansion.
-
-"Surely more than 50 years of service and contributing to the Territory's economy should mean something," a disappointed Togia'i said. "It is very discouraging to see lots at the Daniel K. Inouye Industrial Park sitting idle, with lessees doing nothing with them or simply subleasing them to other businesses.
-
-"It has also come to my attention that some lessees owe thousands of dollars in unpaid lease payments and are still allowed to operate. The sad part is that some of them are top government officials and prominent members of the community.
-
-"Meanwhile, CTC, a company that my grandfather built from the ground up and which has grown into a household name in the construction and manufacturing industry, is not being given a fair opportunity to expand and grow."
-
-**LOCAL FAMILY-COMMUNITY ROOTS**
-
-Continental Transport Corporation (CTC) is one of American Samoa's larger locally owned construction and aggregate-supply companies. The company's roots go back to 1968, when the late Nu'utele Tiamo Togia'i started a small retail store and operated a single four-wheel bus.
-
-After returning to American Samoa in 1970, his son, Fa'asefulu Togia'i, and wife, Elisapeta Togia'i, expanded the business, developing agricultural operations and growing the transportation side of the company. Over time, the business grew into a fleet of about 35 buses, becoming a major transportation provider on the eastern side of Tutuila. It was during this period that the company became known as Continental Transport Corporation (CTC).
-
-In the mid-1990s, the family sold the bus transportation operation and shifted the company's focus to heavy construction. Starting with a dump truck, excavator, and backhoe, CTC expanded into earthmoving, infrastructure construction, aggregate production, equipment rentals, concrete production, and related services.
-
-At present, CTC's operations extend well beyond general construction work. The company specializes in the production, retail sale, hauling, and storage of cinders, sand, rock aggregates, and other construction materials that are essential to infrastructure and development projects throughout the territory. It also provides laboratory testing services for construction materials, rents heavy equipment, performs truck and machinery maintenance and repairs, and manufactures concrete products used in both public and private construction projects.
-
-Togia'i said the most suitable location for CTC's proposed brick and tri-bar manufacturing operation would be the stretch of industrial lots across from Veterans Memorial Stadium along Airport Road. The area is already home to similar heavy industrial activities, including a quarry operated by local contractor Paramount Builders. Just one lot away, McConnell Dowell, a construction and engineering company founded in New Zealand, operates a stone-crushing quarry and related facilities. The company has maintained a longstanding presence in American Samoa and has been involved in numerous public infrastructure projects throughout the Territory.
-
-According to Togia'i, the lot situated between Paramount Builders and McConnell Dowell has remained vacant and undeveloped for years. He said he inquired about the possibility of leasing the property, only to discover that the lease is registered under the surname of a high-ranking government official.
-
-"I don't know if the official himself is the lessee or if it's a relative," Togia'i said. "What I do know is that the lot has been sitting there unused for years while companies that actually need the land to create jobs and produce local products can't get access to it."
-
-The lots along this section of Airport Road fall under the jurisdiction of the Department of Port Administration (DPA). They are also located within the broader area targeted for future development under the airport modernization component of the Vision 2030 initiative being advanced by DPA Director Barney Sene. Vision 2030 envisions a series of long-term improvements to airport infrastructure and surrounding properties, including commercial development opportunities, terminal upgrades, cargo-handling facilities, and other projects intended to support economic growth and modernize transportation infrastructure.
-
-Togia'i acknowledged the importance of long-term development planning but questioned why strategically located industrial lots continue to sit idle while local companies seeking to expand their operations struggle to secure suitable sites.
-
-"If the goal is economic development, then local businesses that have invested in American Samoa for generations should be part of that vision," he said. "We're ready to build, ready to hire, and ready to produce locally. All we're asking for is a fair opportunity."
-
-Section:
-
-[Local News](https://www.samoanews.com/local-news)
-
-Tags:
-
-[Continental Transport Corporation](https://www.samoanews.com/continental-transport-corporation)
-
-## [Former Filthy Few gang president James Henry Wilson denied parole](https://www.rnz.co.nz/news/crime-and-justice/2717060/former-filthy-few-gang-president-james-henry-wilson-denied-parole)
-
-via RNZ National News · 2026-11-20
-
-Wilson has been serving a life sentence for the 1999 murder of his ex-girlfriend Jo-Anne van Duyvenbooden at her home in Tauranga.
-
-## [Martin Romualdez’s co-accused surrenders to NBI](https://www.rappler.com/philippines/martin-romualdez-co-accused-surrenders-nbi/)
-
-via Rappler · 2026-11-20
-
-Felicito Guevarra faces a plunder case alongside Martin Romualdez
-
-## [Central Election Commission rejects anti-fur referendum proposal](https://focustaiwan.tw/politics/202611200023)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The Central Election Commission (CEC) on Friday rejected a proposed national referendum seeking to ban the sale of fur and fur products from certain animals, saying the revised proposal still failed to meet legal requirements.
-
-## [Cho refuses to countersign opposition-backed farmers' allowance bill](https://focustaiwan.tw/politics/202611200022)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Premier Cho Jung-tai (卓榮泰) will not countersign an amendment raising the monthly allowance for senior farmers from NT$8,110 (US$246) to NT$15,000, Cabinet spokesperson Michelle Lee (李慧芝) said on Friday evening.
-
-## [Duterte in ICC jail, but victims’ families still afraid – Callamard](https://www.rappler.com/philippines/duterte-detained-icc-but-families-still-afraid-callamard/)
-
-via Rappler · 2026-11-20
-
-'How can it be that years after the killings, accountability here is still not possible?' asks Amnesty International secretary general Agnes Callamard
-
-## [October export orders hit record US$123.82 billion on AI demand](https://focustaiwan.tw/business/202611200021)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan's export orders surged 78.3 percent year-on-year to a record US$123.82 billion in October, driven by strong demand for artificial intelligence (AI)-related products, the Ministry of Economic Affairs (MOEA) said on Friday.
-
-## [Taiwan says China's improper treatment at APEC will not set precedent](https://focustaiwan.tw/politics/202611200020)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan encountered several instances of improper treatment during this year's Asia-Pacific Economic Cooperation (APEC) meetings in China despite prior negotiations with Beijing, but the incidents will not set a precedent, an official said on Friday.
-
-## [Navy takes delivery of final Tuo Chiang-class corvette](https://focustaiwan.tw/politics/202611200019)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan's Navy formally took delivery of its 12th and final Tuo Chiang-class missile corvette on Thursday, completing an indigenous program launched in 2012.
-
-## [Saudis make deal with Japan to replenish depleted oil stockpiles](https://www.japantimes.co.jp/business/2026/11/20/saudi-japan-oil-deal/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-The accord is further evidence of how major producers and consumers are taking steps to boost their energy security amid the U.S.-Iran war.
-
-## [Takaichi meets with leaders of Chile and Peru in bid to boost ties](https://www.japantimes.co.jp/news/2026/11/20/japan/takaichi-peru-chile-leaders-meet/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Peruvian President Keiko Fujimori and Chilean President Jose Antonio Kast held their first bilateral summits with Tokyo on Friday.
-
-## [Mayoral candidates pledge more women in local governments](https://focustaiwan.tw/politics/202611200018)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Candidates from Taiwan's two major political parties running for mayor in all six special municipalities have pledged to ensure that women account for at least 40 percent of senior local government officials if they are elected, a coalition of women's groups said on Friday.
-
-## [Anthropic’s post-debut stumble delivers reality check for AI trade](https://www.rappler.com/technology/anthropic-post-debut-stumble-reality-check-ai-trade/)
-
-via Rappler · 2026-11-20
-
-Anthropic could offer an early read on investor appetite for the sector after a turbulent stretch, with a sustained decline likely to deepen concerns over lofty valuations and massive AI spending
-
-## [Tubig Pilipinas secures up to P900-million investment from Maharlika](https://www.rappler.com/business/tubig-pilipinas-maharlika-investment-corporation/)
-
-via Rappler · 2026-11-20
-
-The transaction is expected to give MIC a 9.9% ownership stake in Tubig Pilipinas if it invests the full P900 million
-
-## [Man sentenced to 11.5 years for fatal DUI crash in Taipei](https://focustaiwan.tw/society/202611200017)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The Shilin District Court on Friday sentenced a man to 11 years and six months in prison for fatally striking an electric scooter rider while driving under the influence of drugs and alcohol and fleeing the scene of the 2025 crash in Taipei.
-
-## [Legislature passes US$18.41 billion supplementary budget for 2026](https://focustaiwan.tw/politics/202611200016)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The Legislature passed a supplementary budget for 2026 at its third reading Friday, approving NT$607.6 billion (US$18.41 billion) in additional spending and NT$82.8 billion in additional revenue, including funding for state-run oil refiner CPC Corp., Taiwan and for state-owned Taiwan Power Co. (Taipower).
-
-## [Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-xi-and-putin-release-peace-declaration-from-unprecedented-summit/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-22
-
-SHENZHEN, China/WASHINGTON — China, the United States and Russia agreed on a symbolic “peace declaration” at an unprecedented three-way summit on Thursday and reaffirmed that nuclear war should never be fought, but announced no plans for arms control talks long sought by Trump.
-
-The post [Trump, Xi and Putin release ‘peace declaration’ from unprecedented summit](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-xi-and-putin-release-peace-declaration-from-unprecedented-summit/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Anthropic’s blockbuster debut tests Wall Street’s faith in AI boom](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/anthropics-blockbuster-debut-tests-wall-streets-faith-in-ai-boom/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-22
-
-Anthropic notched a valuation of about $2 trillion in its Nasdaq debut on Thursday, edging past SpaceX’s June listing and capping a turbulent stretch for the AI sector that tested Wall Street’s appetite for the technology.
-
-The post [Anthropic’s blockbuster debut tests Wall Street’s faith in AI boom](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/anthropics-blockbuster-debut-tests-wall-streets-faith-in-ai-boom/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Grand Theft Auto VI draws rave reviews as gamers enter Vice City](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/grand-theft-auto-vi-draws-rave-reviews-as-gamers-enter-vice-city/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-22
-
-After 13 years and an estimated $1 billion or more in production costs, “Grand Theft Auto VI” rolled out across the globe on Thursday, gaining rapturous early reviews for the most anticipated video game release in history.
-
-The post [Grand Theft Auto VI draws rave reviews as gamers enter Vice City](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/grand-theft-auto-vi-draws-rave-reviews-as-gamers-enter-vice-city/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [US signed off on sales of nearly 900,000 AI chips to China in six months, committee says](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/us-signed-off-on-sales-of-nearly-900000-ai-chips-to-china-in-six-months-committee-says/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-22
-
-WASHINGTON — The Trump administration approved shipments of nearly 900,000 advanced AI chips made by Nvidia and AMD for Chinese companies from December 2025 through May 2026, the House Foreign Affairs Committee said on Thursday.
-
-The post [US signed off on sales of nearly 900,000 AI chips to China in six months, committee says](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/us-signed-off-on-sales-of-nearly-900000-ai-chips-to-china-in-six-months-committee-says/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Regents approve tuition hikes across UH system](https://www.hawaiitribune-herald.com/2026/11/20/hawaii-news/regents-approve-tuition-hikes-across-uh-system/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-22
-
-The University of Hawaii Board of Regents on Thursday approved tuition increases at UH Hilo and other campuses across the UH system as part of a new four-year tuition schedule.
-
-The post [Regents approve tuition hikes across UH system](https://www.hawaiitribune-herald.com/2026/11/20/hawaii-news/regents-approve-tuition-hikes-across-uh-system/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [‘They can do amazing things together’: Underdog Marlins win first-ever Pop Warner regional title](https://www.hawaiitribune-herald.com/2026/11/20/hawaii-news/they-can-do-amazing-things-together-underdog-marlins-win-first-ever-pop-warner-regional-title/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-The 12U Kona Marlins Pop Warner football team recently celebrated two championship wins this month.
-
-The post [‘They can do amazing things together’: Underdog Marlins win first-ever Pop Warner regional title](https://www.hawaiitribune-herald.com/2026/11/20/hawaii-news/they-can-do-amazing-things-together-underdog-marlins-win-first-ever-pop-warner-regional-title/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Holiday happenings kick off in Kailua Village](https://www.hawaiitribune-herald.com/2026/11/20/entertainment/holiday-happenings-kick-off-in-kailua-village/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-Historic Kailua Village rings in the holiday season with special events, activities and a Kailua Kalikimaka Christmas Window Decorating Contest.
-
-The post [Holiday happenings kick off in Kailua Village](https://www.hawaiitribune-herald.com/2026/11/20/entertainment/holiday-happenings-kick-off-in-kailua-village/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Lincoln Park tennis courts in Hilo get much-needed face-lift](https://www.hawaiitribune-herald.com/2026/11/20/community/lincoln-park-tennis-courts-in-hilo-get-much-needed-face-lift/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-The reopening of the Lincoln Park tennis courts in Hilo was celebrated Sunday during a ceremony.
-
-The post [Lincoln Park tennis courts in Hilo get much-needed face-lift](https://www.hawaiitribune-herald.com/2026/11/20/community/lincoln-park-tennis-courts-in-hilo-get-much-needed-face-lift/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [De Lima named ‘Top Cop Hawaii’](https://www.hawaiitribune-herald.com/2026/11/20/community/de-lima-named-top-cop-hawaii/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-Hawaii Police Department Officer Rodney De Lima Jr. was named the Top Cop Hawaii during an awards ceremony recently in Honolulu.
-
-The post [De Lima named ‘Top Cop Hawaii’](https://www.hawaiitribune-herald.com/2026/11/20/community/de-lima-named-top-cop-hawaii/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Inaugural gala raises almost $300K for HICHC](https://www.hawaiitribune-herald.com/2026/11/20/community/inaugural-gala-raises-almost-300k-for-hichc/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-Hawaii Island Community Health Foundation raised nearly $300,000 at its sold-out inaugural gala Oct. 17 at Mauna Lani’s Auberge Resort.
-
-The post [Inaugural gala raises almost $300K for HICHC](https://www.hawaiitribune-herald.com/2026/11/20/community/inaugural-gala-raises-almost-300k-for-hichc/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [News in brief for November 20](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/news-in-brief-for-november-20-2/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-Army warns Iowa of
-toxic cloud as it prepares to blow up old ammo
-
-The post [News in brief for November 20](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/news-in-brief-for-november-20-2/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Obituaries for November 20](https://www.hawaiitribune-herald.com/2026/11/20/obituaries/obituaries-for-november-20-11/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-Stephen ‘Steve’ D. Shockey, 59, died Oct. 19 at Honokaa Hospital. Born in Texas, he was a talented carpenter, a beloved father and a cherished friend. Private family services will be held. Survived by Daphane Panui of Kapaa; son, Justin Panui-Shockey of Honolulu; daughter, Leilia Panui of Bellevue, Wash.; father, Gerald Shockey; sisters, Sarah (Joe) Williams and Sharon (Richard) Davis, all of Texas. Arrangements by Dodo Mortuary, Inc. – Hilo Branch.
-
-The post [Obituaries for November 20](https://www.hawaiitribune-herald.com/2026/11/20/obituaries/obituaries-for-november-20-11/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Denmark ratifies Trump deal over Greenland, hoping to end conflict](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/denmark-ratifies-trump-deal-over-greenland-hoping-to-end-conflict/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-COPENHAGEN — Denmark’s parliament unanimously ratified a security agreement with the United States on Greenland on Thursday, hoping to end a standoff over the Arctic island’s future that has rattled transatlantic relations.
-
-The post [Denmark ratifies Trump deal over Greenland, hoping to end conflict](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/denmark-ratifies-trump-deal-over-greenland-hoping-to-end-conflict/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Houthi attack damages headquarters of Saudi sovereign wealth fund](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/houthi-attack-damages-headquarters-of-saudi-sovereign-wealth-fund/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-RIYADH, Saudi Arabia — An aerial attack by Yemen’s Houthi militia damaged a skyscraper housing the offices of Saudi Arabia’s sovereign wealth fund Thursday, underscoring the spiraling costs for the kingdom in its renewed war with the Iran-backed Yemeni militia.
-
-The post [Houthi attack damages headquarters of Saudi sovereign wealth fund](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/houthi-attack-damages-headquarters-of-saudi-sovereign-wealth-fund/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Myanmar committed genocide against the Rohingya, top global court finds](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/myanmar-committed-genocide-against-the-rohingya-top-global-court-finds/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-THE HAGUE, Netherlands — The International Court of Justice ruled Thursday that Myanmar committed genocide against Rohingya Muslims, a landmark decision years in the making that makes the Southeast Asian nation the first state to be held to account for violating the 1948 Genocide Convention.
-
-The post [Myanmar committed genocide against the Rohingya, top global court finds](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/myanmar-committed-genocide-against-the-rohingya-top-global-court-finds/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Trump bought up to $265,000 of Nvidia stock in September, disclosure shows](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-bought-up-to-265000-of-nvidia-stock-in-september-disclosure-shows/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-WASHINGTON — President Donald Trump bought as much as $265,000 in Nvidia stock and sold as much as $15,000 worth of the stock in September, weeks before reports surfaced of CEO Jensen Huang’s ties to an alleged Chinese spy, according to Trump’s latest financial disclosure released on Thursday.
-
-The post [Trump bought up to $265,000 of Nvidia stock in September, disclosure shows](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-bought-up-to-265000-of-nvidia-stock-in-september-disclosure-shows/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/jpmorgan-visa-mastercard-say-third-party-vendors-targeted-in-cyberattack/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-JPMorgan Chase, the largest US lender, said on Thursday that third parties who provide services to the firm were the target of a cyberattack.
-
-The post [JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/jpmorgan-visa-mastercard-say-third-party-vendors-targeted-in-cyberattack/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Trump pressures Congress to pass farm bill this year](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-pressures-congress-to-pass-farm-bill-this-year/)
-
-via Hawaii Tribune Harold · 2026-11-20, updated 2026-11-21
-
-WASHINGTON — President Donald Trump urged Republicans on Thursday to pass a new farm bill before Democrats take control of Congress in January.
-
-The post [Trump pressures Congress to pass farm bill this year](https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/trump-pressures-congress-to-pass-farm-bill-this-year/) appeared first on [Hawaii Tribune-Herald](https://www.hawaiitribune-herald.com).
-
-## [Quezon residents seek answers over environmental risks of 50,000-hog piggery](https://www.rappler.com/philippines/luzon/quezon-province-residents-seek-answers-environmental-risks-piggery/)
-
-via Rappler · 2026-11-20
-
-Residents near a 50,000-hog piggery in San Antonio, Quezon, raise concerns over potential water contamination, threats to farms and livelihoods, and the lack of answers from government agencies
-
-## [Taiwan stocks suffer record weekly loss amid AI industry concerns](https://focustaiwan.tw/business/202611200015)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan stocks plunged a record 17.5 percent this week as concerns over the artificial intelligence (AI) industry, including U.S. export restrictions and uncertainty surrounding chipmaker Nvidia Corp., rattled investor confidence, analysts said.
-
-## [Taiwan unveils trade office to deepen business ties with diplomatic allies](https://focustaiwan.tw/politics/202611200014)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan formally unveiled the Allies Prosperity Trade Office (APTO) on Friday to expand two-way trade and help businesses in Taiwan and its diplomatic allies find new markets and partners.
-
-## [\[Pinoy Criminology\] Killing of judges threatens the rule of law](https://www.rappler.com/voices/thought-leaders/pinoy-criminology-killing-judges-threatens-rule-law/)
-
-via Rappler · 2026-11-20
-
-A country that cannot protect its judges cannot promise its people a fair hearing, a just decision, or the rule of law
-
-## [TPP, DPP fail to derail KMT-backed NT$20,000 cash handout bill](https://focustaiwan.tw/politics/202611200013)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) A special bill proposed by the main opposition Kuomintang (KMT) legislative caucus to fund an NT$20,000 (US$606.4) cash handout passed its third and final reading at the Legislative Yuan on Friday, despite opposition from the Taiwan People's Party (TPP) and ruling Democratic Progressive Party (DPP).
-
-## [Japanese see current ties with China and Russia as worst on record, survey shows](https://www.japantimes.co.jp/news/2026/11/20/japan/politics/japan-china-russia-ties-survey/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Some 93% of respondents have described Japan-China relations as poor or somewhat poor, the highest since the government began posing the question.
-
-## [Guam secures more than $11 million in federal grants for 16 projects](https://www.pacificislandtimes.com/post/guam-secures-10-million-in-federal-grants-for-16-projects)
-
-via Pacific Island Times · 2026-11-20, updated 2026-11-25
-
-Guam has received more than $10 million in federal grants across 16 projects spanning capital improvements, public safety, healthcare, agriculture, energy, and government operations.
-
-## [Man indicted for sharing deepfake of Puma Shen](https://focustaiwan.tw/society/202611200012)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taoyuan prosecutors are seeking a one-year prison sentence for a 49-year-old man indicted for posting a deepfake video of Democratic Progressive Party (DPP) Taipei mayoral candidate Puma Shen (沈伯洋) on Threads.
-
-## [FACT CHECK: PhilHealth not offering P5,000 cash aid under YAKAP](https://www.rappler.com/newsbreak/fact-check/philhealth-no-5000-cash-aid-under-yakap/)
-
-via Rappler · 2026-11-20
-
-PhilHealth has no program that automatically provides cash assistance to all its members
-
-## [Palau launches major water system upgrades to reduce leaks, improve supply](https://islandtimes.org/palau-launches-major-water-system-upgrades-to-reduce-leaks-improve-supply/)
-
-via Island Times · 2026-11-20, updated 2026-11-24
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/1000033351-1-scaled.jpg?fit=1024%2C577&ssl=1)
-
-By: L.N. Reklai KOROR, Palau (Nov. 19, 2026) — Palau is moving to improve its water supply system, with a new Japan-funded project expected to reduce leaks, recover more than 613,000 gallons of water daily and provide more reliable water services to homes and businesses in Koror and Airai. The Palau Public Utilities Corporation (PPUC) \[…\]
-
-The post [Palau launches major water system upgrades to reduce leaks, improve supply](https://islandtimes.org/palau-launches-major-water-system-upgrades-to-reduce-leaks-improve-supply/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [President Whipps hears Kayangel concerns on health care, utilities and public services](https://islandtimes.org/president-whipps-hears-kayangel-concerns-on-health-care-utilities-and-public-services/)
-
-via Island Times · 2026-11-20, updated 2026-11-24
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/FB_IMG_1795098761557-1-scaled.jpg?fit=1024%2C683&ssl=1)
-
-By: Laurel Marewibuel KAYANGEL, Palau — Residents of Kayangel gathered at Sita on November 18 for the first State Visit of 2026, using the opportunity to question President Surangel S. Whipps Jr. and national government officials about issues affecting their community. The discussion covered efforts to remove illegal drugs from the community, health care and \[…\]
-
-The post [President Whipps hears Kayangel concerns on health care, utilities and public services](https://islandtimes.org/president-whipps-hears-kayangel-concerns-on-health-care-utilities-and-public-services/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [How many workers does Sara-linked firm Cale88 have? Records don’t match.](https://www.rappler.com/philippines/cale88-number-employees-questioned-sara-duterte-trial-mans-carpio/)
-
-via Rappler · 2026-11-20
-
-Senator Raffy Tulfo doubts whether Cale88's declarations are truthful
-
-## [Mitsubishi Heavy Industries to take on launch operations for Japan’s H3 rocket](https://www.japantimes.co.jp/business/2026/11/20/companies/h3-rocket-mitsubishi/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Transfer of the operations from the Japan Aerospace Exploration Agency will take part in stages and begin with the next launch.
-
-## [Ngchesar chiefs reject Kebou clan nominee for third time, fine clan ourrot](https://islandtimes.org/ngchesar-chiefs-reject-kebou-clan-nominee-for-third-time-fine-clan-ourrot/)
-
-via Island Times · 2026-11-20, updated 2026-11-24
-
-By: L.N. Reklai NGCHESAR, Palau (Nov. 16, 2026) — The traditional council of chiefs of Ngchesar, known as NgaraOldiang, has rejected the Kebou clan’s nominee for Ngirakebou for the third time and fined the clan’s ourrot for resubmitting the same name, according to a clan member who requested anonymity. The Kebou clan, considered the highest-ranking \[…\]
-
-The post [Ngchesar chiefs reject Kebou clan nominee for third time, fine clan ourrot](https://islandtimes.org/ngchesar-chiefs-reject-kebou-clan-nominee-for-third-time-fine-clan-ourrot/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [From ukiyo-e to ‘Godzilla,’ where do Japanese monsters stand in the Asian imagination?](https://www.japantimes.co.jp/culture/2026/11/20/art/japanese-monsters-asian-art-exhibition-hong-kong/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-"Myths and Monsters: The Art of Fantasy in Asia" exhibits some 430 works, surveying two centuries of Asian storytelling, with a heavy focus on Japan.
-
-## [Chinese Inmate Dies After Jail Attack](https://islandtimes.org/chinese-inmate-dies-after-jail-attack/)
-
-via Island Times · 2026-11-20, updated 2026-11-24
-
-By: L.N. Reklai KOROR, Palau  (Nov. 19, 2026) – A Chinese inmate who was found unresponsive with a head injury in his jail cell on Nov. 5 has died from his injuries, the Ministry of Justice confirmed. The deceased, identified as YangYong Liu, was serving a four-year portion of a 25-year prison sentence for two \[…\]
-
-The post [Chinese Inmate Dies After Jail Attack](https://islandtimes.org/chinese-inmate-dies-after-jail-attack/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Indonesia’s Prabowo and China’s Xi discuss future South China Sea cooperation](https://www.japantimes.co.jp/news/2026/11/20/asia-pacific/politics/indonesia-south-china-sea-xi/)
-
-via Japan Times · 2026-11-20, updated 2026-11-21
-
-Cooperation agreements with China in the waterway have for years made nations wary they could be interpreted as legitimizing Beijing's claims.
-
-## [Whipps signs law expanding Palau’s aircraft registry](https://islandtimes.org/whipps-signs-law-expanding-palaus-aircraft-registry/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/20261117_104740-1-scaled.jpg?fit=1024%2C751&ssl=1)
-
-President Surangel Whipps Jr. signed a law Nov. 17 expanding Palau’s civil aircraft registry to more privately owned and foreign-owned aircraft. The law, designated Republic of Palau Public Law 12-12, took effect upon signing and keeps responsibility for aviation safety and oversight with the Palau National Aviation Administration. Whipps said the expanded registry would give \[…\]
-
-The post [Whipps signs law expanding Palau’s aircraft registry](https://islandtimes.org/whipps-signs-law-expanding-palaus-aircraft-registry/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Peleliu South Dock project targets 2029 completion](https://islandtimes.org/peleliu-south-dock-project-targets-2029-completion/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/Aerial-view-of-Camp-Beck-Kambek-Peleliu-scaled.jpg?fit=577%2C1024&ssl=1)
-
-By: Summer Kennard KOROR, Palau (Nov. 19, 2026) — The proposed rehabilitation of Peleliu’s South Dock Harbor is estimated to cost $11.8 million, with construction expected to begin in January 2027 and finish in 2029. The U.S. Department of Defense-funded project was presented during two public meetings this week, where residents raised concerns about environmental \[…\]
-
-The post [Peleliu South Dock project targets 2029 completion](https://islandtimes.org/peleliu-south-dock-project-targets-2029-completion/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Over 15,000 register interest in class action after Rakuten Securities breach](https://www.japantimes.co.jp/news/2026/11/20/japan/crime-legal/rakuten-securities-lawsuit/)
-
-via Japan Times · 2026-11-20
-
-Access credentials and branch codes for 11.25 million accounts and personal data for 4.47 million were exposed in a recent breach, the firm has said.
-
-## [Palau to access climate funding for power system upgrades](https://islandtimes.org/palau-to-access-climate-funding-for-power-system-upgrades/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2022/01/PPUC-SOLAR.jpg?fit=600%2C399&ssl=1)
-
-KOROR, Palau — “Increasing the use of renewable energy is a national mandate that we must follow,” Palau Public Utilities Corporation CEO Frank Kyota said, as Palau prepares to access climate financing to improve its power generation system and reduce dependence on diesel. President Surangel Whipps Jr. announced this week that efforts by Palau and \[…\]
-
-The post [Palau to access climate funding for power system upgrades](https://islandtimes.org/palau-to-access-climate-funding-for-power-system-upgrades/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Apple working on AI agent for device control, apps, browsing and coding](https://www.japantimes.co.jp/business/2026/11/20/apple-ai-agent/)
-
-via Japan Times · 2026-11-20
-
-Apple's App Store has been dominated by artificial intelligence agents, with Muse long occupying the No. 2 spot among free apps, just behind TikTok.
-
-## [While we choose our leaders, Washington is setting the rules](https://www.pacificislandtimes.com/post/while-we-choose-our-leaders-washington-is-setting-the-rules)
-
-via Pacific Island Times · 2026-11-20, updated 2026-11-24
-
-During the November 2026 elections, our communities debated leadership, electricity costs, employment, and the Commonwealth’s future. Families wanted to know who could improve their daily lives and whether campaign promises would translate into meaningful results.
-
-## [Climbing up a Pangasinan hill, in the dark, to hear Rina’s story](https://www.rappler.com/people/neighbors/poverty-community-pangasinan-students-field-work/)
-
-via Rappler · 2026-11-20
-
-Upper middle income? Our field work in Pangasinan is proof that statistics cannot tell us what it feels like to live in a house without electricity
-
-## [Ngaraard youth complete traditional fishing and drug-prevention program](https://islandtimes.org/ngaraard-youth-complete-traditional-fishing-and-drug-prevention-program/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/1000033361-1.jpg?fit=622%2C382&ssl=1)
-
-By: Laurel Marewibuel NGARAARD, Palau — Young participants in Ngaraard State’s Fishing For Life program were recognized during an awarding ceremony celebrating their completion of a traditional fishing mentorship and stay-out-of-drugs initiative. The ceremony brought together Governor Sharp Sakuma, Madrengebuked Tommy Remengesau, Delegate Gibson Kanai, Mr. Alan T. Marbou, the chief of staff of the \[…\]
-
-The post [Ngaraard youth complete traditional fishing and drug-prevention program](https://islandtimes.org/ngaraard-youth-complete-traditional-fishing-and-drug-prevention-program/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [U.S. dollar closes lower on Taipei forex market](https://focustaiwan.tw/business/202611200011)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The U.S. dollar fell against the Taiwan dollar Friday, shedding NT$0.006 to close at NT$32.936.
-
-## [Pacific countries among minority voting with Israel against Palestinian rights at UN](https://www.rnz.co.nz/news/pacific/2709088/pacific-countries-among-minority-voting-with-israel-against-palestinian-rights-at-un)
-
-via RNZ Pacific News · 2026-11-20
-
-A number of Pacific Islands governments have voted against a UN resolution on the right of Palestinian people to self-determination.
-
-## [Beijing Watches As 13,000 Americans Vote In Strategically Crucial Election](https://islandtimes.org/beijing-watches-as-13000-americans-vote-in-strategically-crucial-election/)
-
-via Island Times · 2026-11-20
-
-Chinese influence operations, vast amounts of missing federal money and a strategic architecture started by President McKinley are on the ballot in a crucial U.S. territory. By: Cleo Paskal Beijing is watching closely – and likely doing more than just watch – as elections in the U.S. Territory of the Commonwealth of Northern Mariana Islands \[…\]
-
-The post [Beijing Watches As 13,000 Americans Vote In Strategically Crucial Election](https://islandtimes.org/beijing-watches-as-13000-americans-vote-in-strategically-crucial-election/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [TNC Strengthens Monitoring and Learning Across Micronesia and Polynesia](https://islandtimes.org/tnc-strengthens-monitoring-and-learning-across-micronesia-and-polynesia/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/Natasha-Gorong-1-scaled.jpg?fit=576%2C1024&ssl=1)
-
-How do we know if conservation efforts are making a difference? The Nature Conservancy (TNC) Micronesia and Polynesia is strengthening how it tracks progress, measures results, and learns from its work to better support conservation efforts across the region.  Monitoring, Evaluation, and Learning, or MEL, helps organizations look beyond the activities they carry out to \[…\]
-
-The post [TNC Strengthens Monitoring and Learning Across Micronesia and Polynesia](https://islandtimes.org/tnc-strengthens-monitoring-and-learning-across-micronesia-and-polynesia/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [A Partnership Rooted in Shared Ocean Heritage](https://islandtimes.org/a-partnership-rooted-in-shared-ocean-heritage/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/Micronesian-Voyaging-Society.jpg?fit=751%2C322&ssl=1)
-
-November 18, 2026 The Micronesian Voyaging Society (MVS), in partnership with Palau Community College (PCC), and the Ocean Wayfinding Learning Seed Teacher Empowerment Program (OWLSTEP) of Taiwan have signed a Memorandum of Understanding (MOU) to promote ocean culture, traditional navigation education, and cultural exchange under the shared spirit of “One Ocean, One Family.” Signed on \[…\]
-
-The post [A Partnership Rooted in Shared Ocean Heritage](https://islandtimes.org/a-partnership-rooted-in-shared-ocean-heritage/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Tokyo police arrest four Vietnamese men on suspicion of fraud](https://www.japantimes.co.jp/news/2026/11/20/japan/crime-legal/vietnam-fraud-arrest/)
-
-via Japan Times · 2026-11-20
-
-The four allegedly withdrew or laundered money obtained through special fraud schemes, according to the police.
-
-## [Trump, Xi unlikely to have reached agreement on Taiwan, expert says](https://focustaiwan.tw/politics/202611200010)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Washington, Nov. 19 (CNA) An American expert said Thursday that U.S. President Donald Trump and Chinese President Xi Jinping (習近平) were unlikely to have reached any agreement on Taiwan during their latest meeting at the Asia-Pacific Economic Cooperation (APEC) summit in China.
-
-## [CRRF Meets with Governors’ Association to Present Bathymetric Atlas and Introduce Backyard Buoys](https://islandtimes.org/crrf-meets-with-governors-association-to-present-bathymetric-atlas-and-introduce-backyard-buoys/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/2026-11-10.jpeg?fit=1024%2C768&ssl=1)
-
-On November 10, the Coral Reef Research Foundation (CRRF) met with Palau’s governors at the Governor’s Association Office on the Palau Community College (PCC) campus to officially present and hand over copies of its newest publication, the Bathymetric Atlas of Palau. Authored by Patrick Colin and Alex Ferrier-Loh, Volume One of the Atlas documents the \[…\]
-
-The post [CRRF Meets with Governors’ Association to Present Bathymetric Atlas and Introduce Backyard Buoys](https://islandtimes.org/crrf-meets-with-governors-association-to-present-bathymetric-atlas-and-introduce-backyard-buoys/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Police given special powers after gang firearm incidents in Gisborne region](https://www.rnz.co.nz/news/crime-and-justice/2712025/police-given-special-powers-after-gang-firearm-incidents-in-gisborne-region)
-
-via RNZ National News · 2026-11-20
-
-Tairāwhiti’s area commander, Inspector Danny Kirk, said police were "sending a clear message" to gang members.
-
-## [DISMAS GRADUATES FROM apu](https://islandtimes.org/dismas-graduates-from-apu/)
-
-via Island Times · 2026-11-20
-
-![](https://i0.wp.com/islandtimes.org/wp-content/uploads/2026/11/Dismas.jpeg?fit=1024%2C629&ssl=1)
-
-We are proud to congratulate Diara Klei DISMAS, on her outstanding achievement as the first undergraduate student to receive her Bachelor of Business Administration (BBA). She graduated on September 20, 2026, with a specialization on Strategic Management and Organization, from the College of International Management at Ritsumeikan Asia Pacific University (APU) in Beppu City, Oita \[…\]
-
-The post [DISMAS GRADUATES FROM apu](https://islandtimes.org/dismas-graduates-from-apu/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Unions, IT expert warn of health sector's reliance on Microsoft after outage](https://www.rnz.co.nz/news/business/2712060/unions-it-expert-warn-of-health-sector-s-reliance-on-microsoft-after-outage)
-
-via RNZ National News · 2026-11-20
-
-Numerous recent software outages show the risk of essential public services putting too many eggs into one basket, an expert says.
-
-## [Xi personally welcomes Trump to China ahead of historic talks with Putin](https://islandtimes.org/xi-personally-welcomes-trump-to-china-ahead-of-historic-talks-with-putin/)
-
-via Island Times · 2026-11-20
-
-In short: (ABC-Australia) Xi Jinping has broken with decades of precedent to personally welcome Donald Trump to China on the tarmac. The welcome comes ahead of a historic meeting between the two leaders and Vladimir Putin. A US official also says a one-on-one meeting between the US and Russian presidents is planned. https://www.abc.net.au/news/2026-11-19/xi-trump-red-carpet-welcome/107401618 Share article \[…\]
-
-The post [Xi personally welcomes Trump to China ahead of historic talks with Putin](https://islandtimes.org/xi-personally-welcomes-trump-to-china-ahead-of-historic-talks-with-putin/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Fault lines widen as COP31 struggles for climate deal](https://islandtimes.org/fault-lines-widen-as-cop31-struggles-for-climate-deal/)
-
-via Island Times · 2026-11-20
-
-ANTALYA,  19 NOVEMBER 2026 (AFP)— Nations bargained over a sprawling climate deal on Wednesday but deepening divisions left compromise elusive even as the COP31 summit in Turkey enters its final days.  On the conference room floor and in bustling corridors, government ministers have been drawing red lines as they negotiate the terms of a contentious \[…\]
-
-The post [Fault lines widen as COP31 struggles for climate deal](https://islandtimes.org/fault-lines-widen-as-cop31-struggles-for-climate-deal/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Pacific rugby preview: Fiji, Samoa and Tonga set for big weekend of tests](https://www.rnz.co.nz/news/pacific/2709643/pacific-rugby-preview-fiji-samoa-and-tonga-set-for-big-weekend-of-tests)
-
-via RNZ Pacific News · 2026-11-20
-
-The Flying Fijians are targeting their first Nations Championship win against Italy, former All Black Ngani Laumape to debut for Tonga, while Samoa target third consecutive victory against Spain.
-
-## [One Pacific Airways to launch Micronesia island – hoping flights](https://islandtimes.org/one-pacific-airways-to-launch-micronesia-island-hoping-flights/)
-
-via Island Times · 2026-11-20
-
-POHNPEI, 18 NOVEMBER 2026 (PACNEWS) — A new airline, One Pacific Airways, is preparing to launch regional flights across Micronesia from 30 November, using a 50-seat Embraer ERJ-145LR aircraft to connect island communities.  The airline’s planned services include twice-weekly return flights between Pohnpei and Kosrae, as well as an island-hopping route linking Pohnpei, Chuuk, Koror, \[…\]
-
-The post [One Pacific Airways to launch Micronesia island – hoping flights](https://islandtimes.org/one-pacific-airways-to-launch-micronesia-island-hoping-flights/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Nursing graduates turn to other industries, after struggling for jobs in medicine](https://www.rnz.co.nz/news/health/2710266/nursing-graduates-turn-to-other-industries-after-struggling-for-jobs-in-medicine)
-
-via RNZ National News · 2026-11-20
-
-Enrolled nurse Shelley Slater has traded medical scrubs and shift work in the wards for a toolbelt and a building site.
-
-## [Drugs no longer needed as Fiji court exhibits under new narcotics law](https://islandtimes.org/drugs-no-longer-needed-as-fiji-court-exhibits-under-new-narcotics-law/)
-
-via Island Times · 2026-11-20
-
-SUVA, 19 NOVEMBER 2026 (FIJI SUN) — Fiji recorded 9,929 reported cases of child abuse and neglect between 2020 and 2025, with authorities warning that children must not be left to suffer in silence to protect family reputations.  The figures, recorded in the National Child Welfare and Protection Database, show that neglect remains a leading \[…\]
-
-The post [Drugs no longer needed as Fiji court exhibits under new narcotics law](https://islandtimes.org/drugs-no-longer-needed-as-fiji-court-exhibits-under-new-narcotics-law/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [Volleyball Matchups Continue at Yap Sports Complex](https://yapstate.gov.fm/post/volleyball-matchups-continue-at-yap-sports-complex)
-
-via Yap State Government News · 2026-11-20, updated 2026-11-30
-
-Friday, November 20, 2026 /// DYCA PIO Yap FM - Volleyball competition continued at the Yap Sports Complex on November 17 and 18, 2026, with teams representing COM-FSM, MACHBAB, FMI, and Yap High School (YHS) competing in the girls’ and boys’ divisions. In the girls’ division on November 17, COM faced MACHBAB in a three-set matchup. COM took the opening set, 25–14, before MACHBAB responded with a 25–16 second-set win. COM secured the match with a 15–5 win in the deciding third set. In the...
-
-## [At COP 31, IOM Calls for Greater Investment in Disaster Readiness Across the Pacific](https://islandtimes.org/at-cop-31-iom-calls-for-greater-investment-in-disaster-readiness-across-the-pacific/)
-
-via Island Times · 2026-11-20
-
-Bangkok/Pohnpei, 18 November 2026 – As disaster risks intensify across the Pacific, governments and communities are developing practical solutions to strengthen preparedness, reduce displacement risks, and protect people when disasters occur. At least 50,000 Pacific Islanders are at risk of being displaced by slow and sudden-onset disasters each year, but initiatives supported by the International \[…\]
-
-The post [At COP 31, IOM Calls for Greater Investment in Disaster Readiness Across the Pacific](https://islandtimes.org/at-cop-31-iom-calls-for-greater-investment-in-disaster-readiness-across-the-pacific/) appeared first on [Island Times News](https://islandtimes.org).
-
-## [FSM Graduate Marciarose Matnan Earns Bachelor of Dental Surgery from Fiji National University](https://yapstate.gov.fm/post/fsm-graduate-marciarose-matnan-earns-bachelor-of-dental-surgery-from-fiji-national-university)
-
-via Yap State Government News · 2026-11-20, updated 2026-11-27
-
-Friday, November 20, 2026 /// DYCA PIO Yap FM - After five years of dedication, hard work, and commitment to her education, Marciarose Matnan has successfully graduated from Fiji National University (FNU) with a Bachelor of Dental Surgery, fulfilling her dream of becoming a dental professional and preparing to give back to her home community in the Federated States of Micronesia (FSM). Marciarose's journey began five years ago when she left home to pursue her ambition of becoming a dentist....
-
-## [Taiwan's APEC participation smooth amid great-power diplomacy: Scholars](https://focustaiwan.tw/politics/202611200009)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan's participation in this year's Asia-Pacific Economic Cooperation (APEC) summit proceeded smoothly, Taiwanese scholars said Friday, while warning that major powers could make decisions affecting Taiwan without including it in their talks.
-
-## [Japan’s GDP slump might be more than just a blip](https://www.japantimes.co.jp/business/2026/11/20/economy/gdp-weak-consumption/)
-
-via Japan Times · 2026-11-20
-
-Inflation and uncertainty are weighing on consumers already fatigued by price increases and years of stagnant wages.
-
-## [New Palmerston North fire truck unable to be used due to 'electrical fault'](https://www.rnz.co.nz/news/emergencies_national/2711721/new-palmerston-north-fire-truck-unable-to-be-used-due-to-electrical-fault)
-
-via RNZ National News · 2026-11-20
-
-Problems with Palmerston North's FENZ fleet continue, as the exhaust falls off a second truck as well.
-
-## [Fans queue overnight for Pokémon stamps, merchandise at exhibition](https://focustaiwan.tw/society/202611200008)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Long lines formed for limited-edition Pokémon stamps and co-branded merchandise offered by Chunghwa Post at the PHILATAIPEI 2026 exhibition on Friday, with some fans waiting overnight.
-
-## [Latest bridge proposal designed to spark public debate over second Auckland harbour crossing](https://www.rnz.co.nz/news/regional/2711455/latest-bridge-proposal-designed-to-spark-public-debate-over-second-auckland-harbour-crossing)
-
-via RNZ National News · 2026-11-20
-
-The bridge would run adjacent to the existing one and could cost as little as $2.6 billion, according to Greater Auckland.
-
-## [Honda debuts hybrid SUV for Asia in pivot from failed EV bet](https://www.japantimes.co.jp/business/2026/11/20/companies/honda-new-flagship-suv/)
-
-via Japan Times · 2026-11-20
-
-The Japanese company is ramping up its hybrid offerings to take advantage of surging demand for the category around the world.
-
-## [New Zealand Defence Force confirms database compromised, websites removed from service](https://www.rnz.co.nz/news/media-technology/2711202/new-zealand-defence-force-confirms-database-compromised-websites-removed-from-service)
-
-via RNZ National News · 2026-11-20
-
-The database included names and email addresses of registered users. They have been contacted and given advice to protect themselves.
-
-## [Taiwan shares close down 6.23%](https://focustaiwan.tw/business/202611200007)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Taiwan shares ended down 2,393.60 points, or 6.23 percent, at 36,033.29 Friday on turnover of NT$877.35 billion (US$26.60 billion).
-
-## [Trump’s camaraderie with Xi and Putin draws pushback at home](https://www.japantimes.co.jp/news/2026/11/20/world/politics/trump-xi-putin-pushback/)
-
-via Japan Times · 2026-11-20
-
-His embrace of the U.S.'s foremost geopolitical rivals further undercut the president's standing with American allies and national-security hawks.
-
-## [Poor communication and stretched staffing hampered Southland storm response, review finds](https://www.rnz.co.nz/news/regions_southland/2710928/poor-communication-and-stretched-staffing-hampered-southland-storm-response-review-finds)
-
-via RNZ National News · 2026-11-20
-
-The review has made six recommendations to aid efforts to improve future storm responses.
-
-## [Princess Aiko plants commemorative tree in Singapore](https://www.japantimes.co.jp/news/2026/11/20/japan/princess-aiko-tree-singapore/)
-
-via Japan Times · 2026-11-20
-
-The park housing her tree is also home to two trees planted by Emperor Emeritus Akihito and Empress Emerita Michiko when they visited in 1970.
-
-## [Fire alarm fails as smoke spews from central Auckland carpark, explosions heard](https://www.rnz.co.nz/news/emergencies_local/2703237/fire-alarm-fails-as-smoke-spews-from-central-auckland-carpark-explosions-heard)
-
-via RNZ National News · 2026-11-20
-
-Fire alarm failed as smoke billowed out on the street from the scene of the Clearpoint building in Fanshawe Street.
-
-## [One in four young adults vape - are flavours to blame?](https://www.rnz.co.nz/news/health/2710650/one-in-four-young-adults-vape-are-flavours-to-blame)
-
-via RNZ National News · 2026-11-20
-
-A young Kiwi is sharing her experience with vaping, as calls for a ban on sweet flavours grow.
-
-## [Doco crew let into Tom Phillips' camp before forensics finished](https://www.rnz.co.nz/news/crime-and-justice/2702590/doco-crew-let-into-tom-phillips-camp-before-forensics-finished)
-
-via RNZ National News · 2026-11-20
-
-The fugitive dad's body had been removed, but not all examination work had been completed.
-
-## [Nepalese police detain 35 Japanese nationals over suspected online fraud](https://www.japantimes.co.jp/news/2026/11/20/japan/crime-legal/nepal-detain-japan-fraud/)
-
-via Japan Times · 2026-11-20
-
-It is unusual for Japanese nationals to be linked to such fraud in Nepal.
-
-## [Health NZ's nursing workforce grew but headcount fell](https://www.rnz.co.nz/news/health/2710508/health-nz-s-nursing-workforce-grew-but-headcount-fell)
-
-via RNZ National News · 2026-11-20
-
-As of June 30, HNZ employed 35,338 nurses, equivalent to 29,473.8 FTE, compared to March - 35,342 nurses by headcount, equivalent to 29,458.2 FTE.
-
-## [International Men’s Day: Intergenerational Responsibilities](https://tritonscall.substack.com/p/international-mens-day-intergenerational)
-
-via Triton's Call · 2026-11-20, updated 2026-12-11
-
-TC Reporter Lance Sana reflects on International Men’s Day and intergenerational responsibilities.
-
-## [Phantom pay hikes: Guam senators seek to decipher governor's unfunded teacher salary plan](https://www.pacificislandtimes.com/post/immediate-pay-raises-for-guam-teachers-unlikely)
-
-via Pacific Island Times · 2026-11-20, updated 2026-11-24
-
-Despite Gov. Lou Leon-Guerrero's approval of an Educator Pay Plan for Guam’s public school teachers, these employees are unlikely to see an immediate salary bump before the holidays.
-
-## [White House took reporters’ phones as Trump departed China](https://www.japantimes.co.jp/news/2026/11/20/world/trump-reporters-phones-china/)
-
-via Japan Times · 2026-11-20
-
-Journalists were told the move was a cybersecurity precaution against potential espionage attempts.
-
-## [Forest & Bird supporters' details stolen by hackers](https://www.rnz.co.nz/news/crime-and-justice/2709843/forest-and-bird-supporters-details-stolen-by-hackers)
-
-via RNZ National News · 2026-11-20
-
-People's names, phone numbers and email addresses were accessed, although some payment card details, dates of birth and physical addresses may also have been taken.
-
-## [Police appeal for information after man accused of sexual offending named](https://www.rnz.co.nz/news/crime-and-justice/2709177/police-appeal-for-information-after-man-accused-of-sexual-offending-named)
-
-via RNZ National News · 2026-11-20
-
-Tahu Paki faces 18 charges including nine of sexual violation by unlawful sexual connection.
-
-## [Climate talks ditch call to quit fossil fuels as deal nears](https://www.japantimes.co.jp/environment/2026/11/20/climate-change/cop-fossil-fuel-language/)
-
-via Japan Times · 2026-11-20
-
-Compromises on charged issues at the COP31 talks in Antalya, Turkey, raise the prospects for agreement on a broad, though watered-down deal.
-
-## [Dunedin councillor Benedict Ong costs council $67,000 in code-of-conduct investigations](https://www.rnz.co.nz/news/regional/2709646/dunedin-councillor-benedict-ong-costs-council-67-000-in-code-of-conduct-investigations)
-
-via RNZ National News · 2026-11-20
-
-Benedict Ong said the four complaints were political and retaliatory attacks, and a misuse of ratepayers’ money.
-
-## [Taiwanese tech firms showcase smart city solutions at Thailand expo](https://focustaiwan.tw/sci-tech/202611200005)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Bangkok, Nov. 20 (CNA) Taiwanese technology companies showcased products for healthcare, transportation and energy management, as well as artificial intelligence (AI) applications, at Smart City Expo Thailand 2026 in Bangkok, as they sought to expand their presence in the Thai market.
-
-## [Charges for low-level drug offending reach highest level in a decade](https://www.rnz.co.nz/news/crime-and-justice/2693667/charges-for-low-level-drug-offending-reach-highest-level-in-a-decade)
-
-via RNZ National News · 2026-11-20
-
-The figures are at a 10-year high despite a law change telling police not to prosecute unless it's in the public interest.
-
-## [First-half profit falls at two out of three major Japan nonlife insurers](https://www.japantimes.co.jp/business/2026/11/20/companies/nonlife-insurance-profit-first-half/)
-
-via Japan Times · 2026-11-20
-
-Higher U.S. interest rates and more natural disasters in the country spurred the drops, according to their earnings reports.
-
-## [Rime, frost form on Yushan as temperature drops to -2.3°C](https://focustaiwan.tw/society/202611200004)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) Rime and frost formed on Yushan (Mt. Jade), Taiwan's highest mountain, as temperatures dropped to minus 2.3 degrees Celsius early Friday, but no snow fell, the Central Weather Administration (CWA) said.
-
-## [Japan Tobacco hit by $8.9 billion charge on Russia seizure](https://www.japantimes.co.jp/business/2026/11/20/japan-tobacco-russia-seizure-charge/)
-
-via Japan Times · 2026-11-20
-
-The Tokyo-based company now expects an operating loss of ¥368 billion instead of a ¥1 trillion profit.
-
-## [Bus driver's death confirmed following crash in Wellington](https://www.rnz.co.nz/news/emergencies_local/2700763/bus-driver-s-death-confirmed-following-crash-in-wellington)
-
-via RNZ National News · 2026-11-20
-
-A funeral car was at the scene as police put up screens and closed down nearby streets.
-
-## [From anti-war physicist to AI power broker, Amodei takes his safety approach public](https://www.japantimes.co.jp/business/2026/11/20/tech/physicist-ai-amodei-safety/)
-
-via Japan Times · 2026-11-20
-
-Even as Anthropic prepared for its debut, Dario Amodei warned how AI's advances could outpace human control and urged a slowdown in development.
-
-## [Min Aung Hlaing’s words could have contributed to Myanmar genocide, court says](https://www.japantimes.co.jp/news/2026/11/20/asia-pacific/politics/myanmar-genocide-general-president/)
-
-via Japan Times · 2026-11-20
-
-The general-turned-president has embarked on a tour of regional capitals since April in a bid for international recognition.
-
-## [Taiwan headline news](https://focustaiwan.tw/society/202611200003)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The lead stories in major Taiwan dailies on Friday are as follows:
-
-## [U.S. dollar up in Taipei trading](https://focustaiwan.tw/business/202611200002)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The U.S. dollar was traded at NT$33.023 at 10 a.m. Friday on the Taipei Foreign Exchange, up NT$0.081 from the previous close.
-
-## [Japan’s CPI picks up, keeping BOJ on track for rate hike](https://www.japantimes.co.jp/business/2026/11/20/economy/cpi-up-boj-rate-hike/)
-
-via Japan Times · 2026-11-20
-
-While it was the biggest advance since December, the result was a tad weaker than the median economist forecast of 2.3%.
-
-## [PUBLIC NOTICE: UPCOMING FUEL PRICE INCREASES AND POTENTIAL ELECTRICITY TARIFF IMPACT](https://yapstate.gov.fm/post/public-notice-upcoming-fuel-price-increases-and-potential-electricity-tariff-impact)
-
-via Yap State Government News · 2026-11-20, updated 2026-11-27
-
-The Yap State Public Service Corporation (YSPSC) has notified the State Government of upcoming diesel fuel price increases beginning November 19, 2026, with additional adjustments scheduled for January and March 2027. These increases are projected to affect electricity rates on Yap Island Proper beginning February 2027. YSPSC is requesting financial assistance from the State Government to help offset the increased fuel costs and reduce the impact on electricity customers. For more details,...
-
-## [Rohingya crisis remains unresolved as ICJ rules on Myanmar](https://www.japantimes.co.jp/news/2026/11/20/asia-pacific/politics/rohingya-crisis-icj-myanmar/)
-
-via Japan Times · 2026-11-20
-
-More than 1.3 million Rohingya remain displaced across South and Southeast Asia, including 1.2 million in refugee camps in Bangladesh.
-
-## [Man charged with assault after attack in Avondale liquor store](https://www.rnz.co.nz/news/crime-and-justice/2709142/man-charged-with-assault-after-attack-in-avondale-liquor-store)
-
-via RNZ National News · 2026-11-20
-
-The alleged culprit was eventually apprehended at another liquor store in Henderson soon after.
-
-## [Body found in search for missing swimmer off Karioitahi Beach](https://www.rnz.co.nz/news/emergencies_local/2708704/body-found-in-search-for-missing-swimmer-off-karioitahi-beach)
-
-via RNZ National News · 2026-11-20
-
-Four others were rescued safely last Saturday, but the search for a fifth was continued all week.
-
-## [Māori stories recognised at New Zealand Screen Awards](https://www.rnz.co.nz/news/te-manu-korihi/2708847/maori-stories-recognised-at-new-zealand-screen-awards)
-
-via RNZ Te Ao Māori · 2026-11-20
-
-Mata Media won awards for Best Current Affairs Programme and Te Māngai Pāho Best Māori Programme.
-
-## [Lights, camera, action! Regents greenlight private film studio at UH West Oʻahu](https://www.hawaii.edu/news/2026/11/19/uh-west-oahu-film-studio-milestone/)
-
-via University of Hawaiʻi News · 2026-11-20, updated 2026-11-25
-
-New film entertainment complex creates educational and economic opportunities.
-
-The post [Lights, camera, action! Regents greenlight private film studio at UH West Oʻahu](https://www.hawaii.edu/news/2026/11/19/uh-west-oahu-film-studio-milestone/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
-
-## [Courtenay Place 'rotting' as long-time club quits the capital](https://www.rnz.co.nz/news/business/2695959/courtenay-place-rotting-as-long-time-club-quits-the-capital)
-
-via RNZ National News · 2026-11-20
-
-Closures are "the worst it's ever been", owner of Dakota says as he closes his doors for the last time after 14 years in business.
-
-## [Taiwan shares open lower](https://focustaiwan.tw/business/202611200001)
-
-via CNA · 2026-11-20, updated 2026-11-22
-
-Taipei, Nov. 20 (CNA) The Taiwan Stock Exchange's main index opened down 780.76 points at 37,646.13 Friday on turnover of NT$19.42 billion (US$588.69 million).
-
-## [Pacific tuna transshipment needs stronger oversight, conservation group says](https://www.rnz.co.nz/news/pacific/2708734/pacific-tuna-transshipment-needs-stronger-oversight-conservation-group-says)
-
-via RNZ Pacific News · 2026-11-20
-
-Low observer coverage on longline fleets and exemptions to at-sea transfer bans leave billion-dollar tuna fisheries vulnerable to illegal fishing, Pew Charitable Trusts says.
-
-## [DAY 1 – NOVEMBER 20 \| UNIVERSAL CHILDREN’S DAY](https://yapstate.gov.fm/post/day-1-november-20-universal-children-s-day)
-
-via Yap State Government News · 2026-11-20, updated 2026-11-27
-
-Every child deserves love, protection, dignity, and a safe childhood free from violence. Protecting children is everyone's responsibility. THEME: UNITE TO END VIOLENCE AGAINST WOMEN AND CHILDREN. SPEAK UP. TAKE ACTION. PROTECT EVERYONE. EVERY DAY! " This message is brought to you by the Division of Civic Affairs at DYCA "
-
-## [Zimbabwean whānau embrace te ao Māori through haka](https://www.rnz.co.nz/news/te-manu-korihi/2708365/zimbabwean-whanau-embrace-te-ao-maori-through-haka)
-
-via RNZ Te Ao Māori · 2026-11-20
-
-A young speaker's journey at Hurupaki shows shared values between Shona and Māori cultures.
-
-## [Truck crash in south Auckland leaves one person critically injured](https://www.rnz.co.nz/news/emergencies_local/2707578/truck-crash-in-south-auckland-leaves-one-person-critically-injured)
-
-via RNZ National News · 2026-11-20
-
-The truck rolled on State Highway 20 near Manukau.
-
-## [UH regents approve tuition schedule with two-year undergraduate freeze](https://www.hawaii.edu/news/2026/11/19/bor-approves-tuition-schedule/)
-
-via University of Hawaiʻi News · 2026-11-20, updated 2026-11-25
-
-The schedule takes effect in fall 2027 and runs through the 2030–31 academic year
-
-The post [UH regents approve tuition schedule with two-year undergraduate freeze](https://www.hawaii.edu/news/2026/11/19/bor-approves-tuition-schedule/) first appeared on [University of Hawaiʻi System News](https://www.hawaii.edu/news).
-
-## [Employment or cultural good will? ERA rules on 12-year farm relationship](https://www.rnz.co.nz/news/chinese-english/2708044/employment-or-cultural-good-will-era-rules-on-12-year-farm-relationship)
-
-via RNZ National News · 2026-11-20
-
-A Chinese farmer claims to have undertaken work at a market garden, but its owners say they were supporting him out of shared cultural values.
 

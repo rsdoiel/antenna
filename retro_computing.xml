@@ -5,10 +5,30 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>11 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>12 Dec 26 06:48 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>b.log 2026/12/11 - TeaBASIC v0.11.</title>
+      <link>https://heyrick.eu/blog/entry/20261211</link>
+      <description>
+        <![CDATA[TeaBASIC v0.11.]]>
+      </description>
+      <source:markdown>TeaBASIC v0.11.</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261211</guid>
+      <pubDate>Fri, 11 Dec 2026 19:20:20 +0000</pubDate>
+    </item>    <item>
+      <title>This Week on The Analog Antiquarian</title>
+      <link>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</link>
+      <description>
+        <![CDATA[Opus 8: The Two Gentlemen of Verona]]>
+      </description>
+      <source:markdown>Opus 8: The Two Gentlemen of Verona</source:markdown>
+      <dc:creator>Jimmy Maher</dc:creator>
+      <guid isPermaLink="false">cid://https://www.filfre.net/?p=7027</guid>
+      <category>Uncategorized</category>
+      <pubDate>Fri, 11 Dec 2026 16:43:50 +0000</pubDate>
+    </item>    <item>
       <title>Fireside developer chat on saturday night</title>
       <link>http://www.iconbar.com/comments/rss/news2427.html</link>
       <description>
@@ -2544,40 +2564,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <source:markdown>Here are some of the things that I spotted which happened in the RISC OS Open source world this week...</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2428.html</guid>
       <pubDate>Sat, 21 Nov 2026 15:11:00 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/11/20 - A bigger better Arduino.</title>
-      <link>https://heyrick.eu/blog/entry/20261120</link>
-      <description>
-        <![CDATA[A bigger better Arduino.]]>
-      </description>
-      <source:markdown>A bigger better Arduino.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261120</guid>
-      <pubDate>Fri, 20 Nov 2026 19:41:42 +0000</pubDate>
-    </item>    <item>
-      <title>Diablo II</title>
-      <link>https://www.filfre.net/2026/11/diablo-ii/</link>
-      <description>
-        <![CDATA[This article tells part of the story of the Diablo series.  [Diablo II] is a progression with a character where you go and defeat enemies and get rewarded. There&#8217;s overriding goals as well as lots of sub-goals. There&#8217;s many things to do, yet it&#8217;s very simple. It&#8217;s very straightforward. There&#8217;s no, &#8220;What am I supposed [&#8230;]]]>
-      </description>
-      <source:markdown>This article tells part of the story of the Diablo series.  \[Diablo II\] is a progression with a character where you go and defeat enemies and get rewarded. There’s overriding goals as well as lots of sub-goals. There’s many things to do, yet it’s very simple. It’s very straightforward. There’s no, “What am I supposed \[…\]</source:markdown>
-      <dc:creator>Jimmy Maher</dc:creator>
-      <guid isPermaLink="false">cid://https://www.filfre.net/?p=6990</guid>
-      <category>Digital Antiquaria</category>
-      <category>Interactive Fiction</category>
-      <category>blizzard</category>
-      <category>diablo</category>
-      <pubDate>Fri, 20 Nov 2026 17:03:57 +0000</pubDate>
-    </item>    <item>
-      <title>PTASM, a modern bug fixed crossplatform version of TASM32 for 6502</title>
-      <link>http://retro.hansotten.nl/ptasm-a-modern-bug-fixed-crossplatform-version-of-tasm32-for-6502/</link>
-      <description>
-        <![CDATA[I have been using TASM32 for a very long time. A simple DOS based assembler, called from Notepad++ as a simple IDE setup. Convenient for small 6502 projects, let it create Intel Hex, load in the Simulator, test and debug. Papertape format needed a further step, with the Convert8bitHex programs (CLI or GUI now) It [&#8230;]]]>
-      </description>
-      <source:markdown>I have been using TASM32 for a very long time. A simple DOS based assembler, called from Notepad++ as a simple IDE setup. Convenient for small 6502 projects, let it create Intel Hex, load in the Simulator, test and debug. Papertape format needed a further step, with the Convert8bitHex programs (CLI or GUI now) It \[…\]</source:markdown>
-      <dc:creator>hanso</dc:creator>
-      <guid isPermaLink="false">cid://http://retro.hansotten.nl/?p=22875</guid>
-      <category>6502</category>
-      <pubDate>Fri, 20 Nov 2026 14:00:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

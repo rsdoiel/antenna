@@ -1,14 +1,36 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Fri, 11 Dec 2026 11:11:00 GMT
+pubDate: Sat, 12 Dec 2026 13:00:00 GMT
 aggregateOf: "craft.md"
-dateModified: Fri, 11 Dec 2026 14:50:18 GMT
+dateModified: Sat, 12 Dec 2026 14:47:25 GMT
 itemCount: 36
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
+
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-10
+
+Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions in the comment section below, then Chris and I, along with your fellow readers if they wish, will answer, in between our dovetails, mortises and tenons. This is our final Open Wire post of the year. Mark...
+
+## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
+
+via Popular Woodworking · 2026-12-11
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/11162809/splinter-report-12-11-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved bear, some new...
+
+[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
+
+## [All good things…](https://www.popularwoodworking.com/editors-blog/all-good-things/)
+
+via Popular Woodworking · 2026-12-11
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/11113052/ajblog-1279-image-copy-1024x633.jpg)All power tools wear out, but some of them last a very, very long time I just bought a new dust extractor. I already had two very good Fein vacuums —...
+
+[Source](https://www.popularwoodworking.com/editors-blog/all-good-things/)
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
@@ -18,7 +40,7 @@ Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongsid
 
 ## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
 
-via Popular Woodworking · 2026-12-10
+via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
 
@@ -26,7 +48,7 @@ via Popular Woodworking · 2026-12-10
 
 ## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
 
-via Popular Woodworking · 2026-12-10
+via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
 
@@ -34,7 +56,7 @@ via Popular Woodworking · 2026-12-10
 
 ## [Band Saw Dust Collection](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
 
-via Popular Woodworking · 2026-12-10
+via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
 
@@ -42,7 +64,7 @@ via Popular Woodworking · 2026-12-10
 
 ## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
 
-via Popular Woodworking · 2026-12-09, updated 2026-12-10
+via Popular Woodworking · 2026-12-09, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
 
@@ -50,7 +72,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-10
 
 ## [Close-Quarters Clamping](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
 
-via Popular Woodworking · 2026-12-09, updated 2026-12-10
+via Popular Woodworking · 2026-12-09, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_16012_009-1024x768.jpg)An F-style clamp works well for getting into tight spaces, but how do you turn the handle? The answer: Just drill a couple of holes through it and insert a...
 
@@ -64,7 +86,7 @@ A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we
 
 ## [Spilling the Tea](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
 
-via Popular Woodworking · 2026-12-08, updated 2026-12-10
+via Popular Woodworking · 2026-12-08, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102949/5e8fa8c9-b597-4fe2-b675-030d2d048cce_2016x1512-768x1024.jpg)Sassafras tea. When I was a child my mother would take us on walks in the woods. These were not ordinary strolls but nature immersion walks. My mother was an...
 
@@ -72,7 +94,7 @@ via Popular Woodworking · 2026-12-08, updated 2026-12-10
 
 ## [Higonokami Marking Knife Review](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
 
-via Popular Woodworking · 2026-12-08, updated 2026-12-10
+via Popular Woodworking · 2026-12-08, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/08103753/templetool-copy-1024x768.jpg)Tool: Japanese Marking Knife — Higonokami Shop Now Manufacturer: Temple Tool Co MSRP: $72.50 I love a product with a backstory, and this marking knife from Temple Tool Co. certainly has...
 
@@ -80,7 +102,7 @@ via Popular Woodworking · 2026-12-08, updated 2026-12-10
 
 ## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
 
-via Popular Woodworking · 2026-12-07, updated 2026-12-10
+via Popular Woodworking · 2026-12-07, updated 2026-12-11
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
 
@@ -263,26 +285,4 @@ via Popular Woodworking · 2026-11-23, updated 2026-11-30
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/23093202/screenshot-2026-11-23-at-8.22.17am-1024x1024.png)What’s the secret to finding great vintage woodworking tools at antique stores? In ShopNotes Podcast Episode 293, Phil Huber, Logan Wittmer, and John Doyle talk about hunting for old hand...
 
 [Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-293-personality-activated/)
-
-## [Holiday Shipping Deadlines](https://blog.lostartpress.com/2026/11/20/holiday-shipping-deadlines/)
-
-via Lost Arg Press blog · 2026-11-20, updated 2026-12-10
-
-We have plenty to choose from when it comes to picking out a woodworking tool or book for your loved ones this holiday season. To get it in time for Christmas, the last day to order online is December 15th.  We’re a small business with only two employees working full time in the fulfillment center...
-
-## [2026 Holiday Gift Guide for Woodworkers](https://www.popularwoodworking.com/article/2026-holiday-gift-guide-for-woodworkers/)
-
-via Popular Woodworking · 2026-11-20, updated 2026-11-25
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/20130138/red-green-and-cream-vintage-classic-christmas-party-poster-1400-x-1120-px-1-1024x819.jpg)Welcome to the 2026 edition of the Popular Woodworking gift guide! Every year we round up a list of our favorite tools and accessories for woodworkers to help make shopping...
-
-[Source](https://www.popularwoodworking.com/article/2026-holiday-gift-guide-for-woodworkers/)
-
-## [The Splinter Report: November 20th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-20th/)
-
-via Popular Woodworking · 2026-11-20, updated 2026-11-25
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/20135759/splinter-report-11-20-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at lots of tool news, a...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-20th/)
 

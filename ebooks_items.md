@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Thu, 10 Dec 2026 20:47:44 GMT
 aggregateOf: "ebooks.md"
-dateModified: Fri, 11 Dec 2026 14:52:20 GMT
-itemCount: 5
+dateModified: Sat, 12 Dec 2026 14:49:04 GMT
+itemCount: 4
 generator: antenna/0.2.3
 ---
 
@@ -33,10 +33,4 @@ The union of two young lovers is threatened by a scheming monk.
 via Standard Books · 2026-11-30
 
 Philosopher David Hume argues that the general principles of morality are to be understood not in terms of reason but rather in terms of the “sentiment of humanity.”
-
-## [Confessions of Zeno](https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete)
-
-via Standard Books · 2026-11-20, updated 2026-12-08
-
-To quit smoking, a man writes his memoirs.
 

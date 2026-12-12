@@ -1,14 +1,24 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Fri, 11 Dec 2026 12:16:30 GMT
+pubDate: Fri, 11 Dec 2026 17:00:42 GMT
 aggregateOf: "libraries.md"
-dateModified: Fri, 11 Dec 2026 14:50:31 GMT
-itemCount: 79
+dateModified: Sat, 12 Dec 2026 14:47:37 GMT
+itemCount: 76
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Seeking a new model for scientific article peer review: some proposals](https://blog.scielo.org/en/2026/12/11/seeking-a-new-model-for-scientific-article-peer-review-some-proposals/)
+
+via SciELO in Perspective · 2026-12-11
+
+The results of the Discovery Stack\[2\] pilot study are discussed. This is a new model of scientific peer review designed by researchers to independently assess the technical quality and potential impact of a scientific work. This approach emerges in response to the limitations of the traditional journal-managed publishing system, which tends to conflate scientific rigor with perceived prominence, relying excessively on the Journal Impact Factor (JIF).
+
+As an alternative, however, the question arises as to whether the use of AI for scientific peer review studies would be more effective. The debate is open. …[Read More →](https://blog.scielo.org/en/2026/12/11/seeking-a-new-model-for-scientific-article-peer-review-some-proposals/)
+
+The post [Seeking a new model for scientific article peer review: some proposals](https://blog.scielo.org/en/2026/12/11/seeking-a-new-model-for-scientific-article-peer-review-some-proposals/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
@@ -28,7 +38,7 @@ The post [Conversations with Early Career Researchers: Victoria Buckland and Roy
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10
+via Front Matter Blog · 2026-12-10, updated 2026-12-12
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -48,7 +58,7 @@ Did you know that the 'By the People' crowdsourced transcription program (crowd.
 
 ## [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
 
-via SciELO in Perspective · 2026-12-10
+via SciELO in Perspective · 2026-12-10, updated 2026-12-11
 
 Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
 
@@ -56,7 +66,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-11
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-12
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -154,7 +164,7 @@ The post [How State Conditions Shape the Promise of Three-Year Degrees](https://
 
 ## [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
 
-via SciELO in Perspective · 2026-12-09, updated 2026-12-10
+via SciELO in Perspective · 2026-12-09, updated 2026-12-11
 
 How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. …[Read More →](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
 
@@ -359,9 +369,9 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-10
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-11
 
-Last Updated on December 10, 2026, 2:25 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -375,7 +385,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-10
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-11
 
 Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -383,7 +393,7 @@ The post [Library Copyright Alliance and Disability Rights Groups Advocate for C
 
 ## [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
 
-via SciELO in Perspective · 2026-12-07, updated 2026-12-10
+via SciELO in Perspective · 2026-12-07, updated 2026-12-11
 
 Contradicting good practice guidelines issued by scientific societies and publishers regarding the use of Artificial Intelligence (AI) in scholarly communication, a recent study by researchers at Harvard University demonstrates that AI-conducted peer review is of higher quality than human peer review across all the aspects assessed and all fields of knowledge. The article discusses how these findings may affect the editorial policies of scientific journals, increase the speed and quality of publishing, and advance scientific research. …[Read More →](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
 
@@ -543,7 +553,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-10
+via Front Matter Blog · 2026-12-02, updated 2026-12-12
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
@@ -610,7 +620,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-10
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-11
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -726,7 +736,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-10
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-11
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -734,7 +744,7 @@ The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org
 
 ## [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
-via SciELO in Perspective · 2026-11-30, updated 2026-12-10
+via SciELO in Perspective · 2026-11-30, updated 2026-12-11
 
 Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
 
@@ -770,7 +780,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-10
+via Front Matter Blog · 2026-11-26, updated 2026-12-12
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -938,7 +948,7 @@ The post [How a Public Radio Project Turned the Public Domain Into a Creative Pl
 
 ## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
 
-via Association of Research Libraries News · 2026-11-23, updated 2026-12-10
+via Association of Research Libraries News · 2026-11-23, updated 2026-12-11
 
 Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -967,205 +977,4 @@ via Library Jounral · 2026-11-21, updated 2026-12-03
 From the University of Richmond: University of Richmond’s Distant Viewing Lab has released DataReel, a new open access, AI-powered tool that helps researchers analyze films. DataReel uses AI models to automatically capture data from over 2,000 films, presenting it in an interactive, visual format. It measures descriptions of scenes, the characters onscreen, shot length, framing \[…\]
 
 The post [Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research](https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Shaping digital horizons together: IOI at UbuntuNet CONNECT 2026 in Malawi](https://investinopen.org/blog/shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi/)
-
-via Invest In Open · 2026-11-20, updated 2026-12-11
-
-A recap of IOI's participation at UbuntuNet CONNECT 2026 in Lilongwe, Malawi
-
-## [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/)
-
-via Association of Research Libraries News · 2026-11-20, updated 2026-12-10
-
-Last Updated on November 30, 2026, 9:29 am ET ARL Groundwork (Fall 2026) Groundwork is a new, semiannual publication designed to uplift the people, partnerships, and practices across ARL member...
-
-The post [Fall 2026](https://www.arl.org/our-priorities/diversity-equity-inclusion/arl-groundwork/fall-2026-2/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/)
-
-via Scholarly Kitchen · 2026-11-20, updated 2026-12-09
-
-\[T\]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content.
-
-The post [AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence](https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Good infrastructure is patient work: #Crossref2026 highlights](https://www.crossref.org/blog/good-infrastructure-is-patient-work-%23crossref2026-highlights/)
-
-via Crossref Blog · 2026-11-20
-
-Ed Pentz, our Executive Director, opened the 2026 Annual Meeting by introducing the theme: Good infrastructure is patient work. Crossref provides foundational infrastructure: an open, persistent scholarly record of metadata, relationships, and identifiers that thousands of tools and services build on. Maintaining that infrastructure and creating lasting value depends on sustained collective effort. True persistence requires active governance, long-term financial commitment, and organisational stewardship.
-
-Through the two separate sessions of the meeting, we shared updates on governance, improvements to our systems and services, long-term investment to enable a more robust Research Nexus, and our commitment to supporting the integrity of the scholarly record. We also heard from community members about how they’re using and building on Crossref metadata.
-
-Good infrastructure is an inclusive one – and this year, for the first time, we included simultaneous translation of the meeting into selected languages. The recordings are available in [English-session 1](https://youtu.be/Jy_uFqT6NeM?si=N7T2qbH5bUTOdajI), [English-session 2](https://youtu.be/BB3ufOQbhkI?si=rbzYZJA_qH2i4tnu), [Indonesian](https://youtu.be/BrZ8uZmpAYw) (first session only), [Português-session 1](https://youtu.be/Z5146ptVDcs), [Português-session 2](https://youtu.be/s3RoKcqJRSM), [Español-session 1](https://youtu.be/KEFJZf0D0OA), and [Español-session 2](https://youtu.be/imv_barp-co). All assets, including slides, are [available on Zenodo](https://doi.org/10.13003/078377qplhnh).
-
-In this blog we summarise the highlights across both calls, not in a chronological order of the agenda, but grouping updates in response to some key questions about the patient work behind keeping good infrastructure running.
-
-### Table of contents
-
-[Who is in the Crossref community today?](#who-is-in-the-crossref-community-today)
-
-[Who makes the decisions?](#who-makes-the-decisions)
-
-[What do we owe each other?](#what-do-we-owe-each-other)
-
-[What does it take to keep the infrastructure working for the community?](#what-does-it-take-to-keep-the-infrastructure-working-for-the-community)
-
-[What did we build and improve this year?](#what-did-we-build-and-improve-this-year)
-
-[What does it cost to keep the infrastructure running?](#what-does-it-cost-to-keep-the-infrastructure-running)
-
-### Who is in the Crossref community today?
-
-Crossref has been around for almost 27 years now and we have built up an amazing community and play a critical role in the scholarly research and communications ecosystem.
-
-Collin Knopp-Schwyn, Membership Specialist, shared an overview of our steadily growing and changing membership. By October 2026, we counted over 26,500 members in 171 countries. 2,774 new members joined us in the 10 months of this year alone. Those new members tend to be small organisations, often based in Asia, mostly registering their metadata with us using OJS. Those are diverse research-producing and publishing organisations, including universities, museums, hospitals, banks, and more.
-
-Sponsors play a pivotal role in this growth: they support organisations that would otherwise struggle to become Crossref members due to financial, technical, or language barriers. We’re also seeing continued growth of members in countries included in the [Global Equitable Membership (GEM) program](https://www.crossref.org/gem/). Collin proceeded to thank our [50 dedicated Ambassadors](https://www.crossref.org/community/our-ambassadors) who help members participate in Crossref more fully.
-
-The growth of members directly relates to the gradual growth of the Research Nexus with more complete and inclusive information about the research enterprise.
-
-![Two charts showing growth in Crossref membership from 2000 to 2015 and database records from 2003 to 2026.](https://www.crossref.org/images/blog/2026/membership-growth-and-metadata-record-growth.jpeg)
-
-Our community encompasses many people and organisations, who are not Crossref members but who use the metadata contributed by our members. Thousands of systems reuse it, resulting in over 2 billion calls to our API and almost 3 billion resolutions of Crossref DOIs per month.
-
-![Infographic showing Crossref’s scale: 26,443 members across 171 countries, 187 million DOI records, 2.1 billion citation relationships, and billions of monthly API queries and DOI resolutions.](https://www.crossref.org/images/blog/2026/scale-of-crossref.jpeg)
-
-The meeting was enriched with their voices in the Community Highlights presentations. We hosted 11 flash-talks from speakers representing our global community, who shared their experiences and tools related to Crossref metadata. From sharing their journey with Crossref to enhance their metadata practices to building tools that give the community more and easier ways to register records with us, the presenters have demonstrated how good infrastructure depends on shared responsibility and participation.
-
-You are invited to view and comment on the speakers’ posters on our Community Forum:
-
-- [Murielle Serlet (Centre Mersenne, CNRS)](https://community.crossref.org/t/the-centre-mersenne-15-years-with-crossref/16630)
-- [Melissa Harrison (EMBL-EBI)](https://community.crossref.org/t/from-registration-to-findable-enriching-embl-ebi-metadata-for-an-open-discovery-ecosystem/16623)
-- [Martin Fenner (Front Matter)](https://community.crossref.org/t/crossref-dois-in-inveniordm/16625)
-- [Pascal-Nicolas Becker (4Science)](https://community.crossref.org/t/register-dois-with-crossref-and-dspace-10/16621)
-- [Aadi Varma (Nexus Score)](https://community.crossref.org/t/missing-metadata-prevents-ai-systems-from-citing-articles/16622)
-- [Luca Foppiano (ScienciaLAB)](https://community.crossref.org/t/biblio-glutton-fast-local-reference-matching-on-crossref-data/16628)
-- [Travis Rich (Knowledge Futures)](https://community.crossref.org/t/exploring-high-volume-high-granularity-doi-management/16631)
-- [Sam Andrews (PJIP)](https://community.crossref.org/t/using-article-level-data-to-enhance-journal-level-data/16624)
-- [Nadia Boutaleb (Hassan II University of Casablanca, NBSEH)](https://community.crossref.org/t/better-metadata-better-visability/16627)
-- [Giovanna Lima (DORA)](https://community.crossref.org/t/connecting-research-assessment-and-scholarly-communication/16629)
-
-### Who makes the decisions?
-
-You do. Specifically, our Board of Directors is made up by member representatives elected by our members. Every member has one vote, whatever its size. Every year we open elections and invite our members to nominate themselves for available board seats.
-
-We publish our governing documents, board minutes, and (as of this year) summaries of key discussions held at the board meetings to help members engage with the governance process.
-
-![Infographic showing Crossref’s governance: 26,500+ member organisations across 171 countries, one vote per member, and a 16-seat board equally representing smaller and larger members.](https://www.crossref.org/images/blog/2026/how-crossref-is-governed.jpeg)
-
-Seven of our 16 board seats were up for election this year. 55 applications from 29 countries came forward, and the [Nominating Committee](https://www.crossref.org/committees/nominating/) reviewed all expressions of interest before building a slate. The Nominating Committee is composed of five people: three of whom are sitting board members, and none come from an organization with a candidate standing that year.
-
-Ballots closed at 12:00 UTC on 22 October, between our two sessions. We had the pleasure of [announcing the newly elected board](https://youtu.be/BB3ufOQbhkI?si=A-AxQSti8LQcmRv1&t=3278) at our second session of the day.
-
-**Elected in the smaller-member tier:**
-
-- Bernard Bizimana (HEC Montréal)
-- Cheol-Heui Yun (Korean Council of Science Editors)
-- Marin Dacos (OpenEdition)
-- Pinar Dündar (Scientific and Technological Research Council of Turkey)
-- Mochammad Tanzil Multazam (Universitas Muhammadiyah Sidoarjo)
-- Vincas Grigas (Vilnius University Press)
-
-**Elected in the larger-member tier:**
-
-- James Phillpotts (Oxford University Press)
-
-All seven terms begin on 1 January 2027.
-
-We’re establishing a second legal entity in Belgium, an AISBL, alongside our US organisation. Approved by the board, this will give Crossref a presence in two jurisdictions, strengthening our long-term resilience. We’ll share more once it’s formally established. Membership, fees, and your relationship with Crossref remain unchanged.
-
-We also publish how we measure up. We adopted the [Principles of Open Scholarly Infrastructure (POSI)](https://openscholarlyinfrastructure.org/) in 2020. Thirty organisations have now adopted POSI. Nobody has met every principle, and a self-assessment says how far you’ve got. Ours is due this December.
-
-### What do we owe each other?
-
-The growing Research Nexus is a result of a mutual and sustained commitment of our members to each other and to others in the community, which in a basic form is expressed in [our membership terms](https://www.crossref.org/membership/terms/) that set the rules of engagement with Crossref through honest and responsible contributions to the emergent commons of the open scholarly record.
-
-We provide infrastructure for our members to register DOIs and rich metadata and to share those openly. We do not assess the quality of our members’ content or how they conduct research. However, as concerns about integrity in research conduct and communications are growing, what the community asks us about now goes beyond metadata: disputed journal titles, paper mills, hijacked journals, authorship for sale. Members increasingly ask what Crossref can do when another member isn’t acting responsibly. So we drafted a set of [Member Practices](https://doi.org/10.64000/1y3ve-3pw05) with a working group of research integrity specialists and scholarly sleuths, alongside DOAJ, COPE, ISSN and United2Act, and consulted on them until 9 October. Led by Director of Membership, Amanda Bartell, and Community Engagement Manager, Madhura Amdekar, the consultation asked whether the practices felt reasonable and achievable, and whether anything was missing. Most members supported them; some wanted clarification.
-
-As a result, we updated the wording to offer greater clarity, and we have been slimming the list down since the first draft: from 17 wider practices we went down to nine, which describe practices that we are prepared to revoke membership for. Checklists, how-to documents, and translations will follow. The amended draft goes to the Crossref board in November.
-
-In this place, it’s important to note that even the most responsible members may have cause for concerns about their records when faced with growing systematic deception targeting the scholarly ecosystem. Technical capacity to address the current challenges can be a barrier to maintaining a trustworthy record, and so we’re looking to leverage our experience of partnering with others in the industry on making tools for research integrity accessible to our members (thinking about Similarity Check here). We’re currently running pilots of established tools supporting research integrity with small groups of members, and we’re [conducting a survey](https://doi.org/10.64000/k29ww-8qc86), in partnership with STM, about research integrity challenges our members face. These will help us determine if there are initiatives in this area that we can arrange in support of our membership.
-
-### What does it take to keep the infrastructure working for the community?
-
-Dominika Tkaczyk, Director of Technology, explained how patient work on our technology allows us to lay foundations for future possibilities. Some work of fundamental importance might be invisible on the outside but is essential to keep the infrastructure working. If we move with speed, we may compromise on quality and introduce technical debt. And this can accumulate over time, leaving parts of the system in a fragile state. In 2024, we worked on [migrating our database from Oracle to Postgres](https://doi.org/10.64000/wd6rx-vpq73), improving scalability, reducing operational burden, strengthening disaster recovery, and better aligning with the Principles of Open Scholarly Infrastructure. Our move to the cloud in 2024-2025 also reduced operational burden and made disaster recovery easier – those changes should have been unnoticeable for the users of our system, but were necessary to make it more robust and resilient.
-
-Since then, we’ve built an internal analytical environment – a data lake, which increased our ability to analyse the metadata with ease that surpasses what’s achievable through the use of our API. Instead of embedded filters and facets, the data lake enables running scripts that analyse the entire database. This offers a foundation for versatile reports and dashboards. An early example of a resulting report is our [State of the Research Nexus](https://www.crossref.org/documentation/research-nexus/) spreadsheet, where we track the progress towards our vision.
-
-Finally, we’re rebuilding and adding functionality to automated metadata matching, to continue offering systematic enrichment to member-submitted metadata, making it richer and more useful to the scholarly community at large. The first example of the new service is the [“funder matching”](https://doi.org/10.64000/rg83r-2ft15) we relaunched in September, which now adds funder’s ROR IDs if they are missing in the newly registered records (where the funder name is available).
-
-“We will invest [USD 4.9 million of our surplus funds over three years into rebuilding our system](https://doi.org/10.64000/enn8e-31771) to build a stronger foundation for the future. In expanding our existing infrastructure, we are preparing for metadata matching that would otherwise be out of reach,” said Dominika. This investment was made possible thanks to accumulated surpluses in our revenue that go beyond meeting our POSI commitment to holding a year’s worth of reserve funds (which we achieved in 2023).
-
-Three years is a long commitment, and we don’t yet know how far it will take us. As Helena Cousijn, Director of Programs and Services, put it, ”We expect to get a lot done, and we expect to need patience.”
-
-### What did we build and improve this year?
-
-Most of this year’s work was aimed at making it easier to be a member: to join, to register metadata, and retrieve metadata. It sits under our strategic agenda, which has four goals:
-
-Our [strategic agenda](https://www.crossref.org/strategy/):
-
-- Contribute to an environment where the community identifies and co-creates solutions for broad benefit.
-- A sustainable source of complete, open, and global scholarly metadata and relationships.
-- Manage Crossref openly and sustainably, modernising and making transparent all operations so that we are accountable to the communities that govern us.
-- Foster a strong team—because reliable infrastructure needs committed people who contribute to and realise the vision, and thrive doing it.
-
-Helena took a whistle-stop tour of progress made across our programs towards these goals. Developments to improve experience and ability to contribute for our members have dominated this year – from streamlining the prefix allocation process, through improvements in helpers tools and investment in integrations. We’ve seen services transform – from Data citations API endpoint replacing Event Data, to a facilitated transition from Co-access to Multiple resolution. Many new developments have been demonstrated by the teams in more detail.
-
-Lena Stoll, Program Manager for Co-Creation and Community Trends, demonstrated improvements to Metadata Manager, including new record types and the ability to update previously registered records without re-entering metadata. Expanding Metadata Manager’s functionality is central to making the contribution of rich metadata easier for our members. It’s already available for registering grants, journal articles, books and chapters, and post-publication updates, with more record types expected soon.
-
-Lena also provided an early preview of the new Metadata Search experience, expected early in 2027, with improved filtering, the ability to add records to ORCID profiles, citation copying, and improved mobile access.
-
-![Slide showing Crossref Metadata Search at search.crossref.org, which requires no API knowledge. Faceted search was deactivated in 2022 due to performance issues.](https://www.crossref.org/images/blog/2026/new-metadata-search-experience.jpg)
-
-Paul Davis, Product Manager, shared upcoming changes to Resolution Reports. The new version is expected in the first quarter of 2027, possibly earlier. It arrives as a link rather than a large email, should reach you earlier in the month, and keeps the same content, so anything you already build on it still works.
-
-We also relaunched our [Service Providers program](https://www.crossref.org/community/service-providers/) this year, providing a framework for collaboration with hosting and publishing platforms that offer a Crossref integration, which our members can use to register their metadata. The program invites such platforms to apply for accreditation at a basic or advanced tier.
-
-### What does it cost to keep the infrastructure running?
-
-Lucy Ofiesh, Chief Operating Officer, reported our financial position. Adjacent to rebuilding the Crossref system and as part of [resourcing Crossref for future sustainability](https://doi.org/10.64000/nvft4-n6x02), we’re also reducing future surpluses by lowering most content registration fees and removing back-year fees from 1 January 2027. These changes follow the recently introduced new annual membership fee tier of USD 200 for organisations with revenue under USD 1,000, and expansion of the [Global Equitable Membership program](https://www.crossref.org/gem).
-
-These decisions form part of our approach to long-term financial sustainability, balancing investment in our infrastructure with the cost of participating in it.
-
-![Table comparing Crossref record registration fees before and after January 1, 2027, showing reduced fees for most record types, an increase for standards, and free back-year registrations.](https://www.crossref.org/images/blog/2026/record-registration-fees-starting-01012027.png)
-
-### What does the scholarly record include now?
-
-### Metadata developments
-
-Patricia Feeney, Head of Metadata, gave the community a picture of what the record holds today. It’s 187 million records in total. The majority of those are journal articles (almost 68%), followed by books and chapters (just over 15%), and all record types are growing – perhaps the most dynamic changes we’re seeing in grants and preprints. Most of our metadata is optional and we require very little, so what’s in the records reflects what members have chosen to send us.
-
-![Slide showing Crossref metadata coverage across 187 million records, including references (82 million), abstracts (45 million), ORCID IDs (22 million), funder IDs, affiliations, and retractions.](https://www.crossref.org/images/blog/2026/what-metadata.png)
-
-Patricia talked about metadata developments we’ve seen in the past couple of years, including the addition of the Grant DOI field in schema 5.4 earlier this year, and a number of changes introduced with schema 5.5 last July. The latest schema includes the CRediT taxonomy for contributions, enables greater transparency of medical trials across different record types, introduces blogs and posters as subtypes of the ‘posted content’ category, and more.
-
-We’re now working on schema version 6.0, which will allow members to better reflect the diversity of contributors and the information associated with research. The biggest changes to expect are more inclusive metadata for names – introducing mononyms, more complex names, additional contributor identifiers, and organizational authors. It will also introduce statements covering acknowledgments, funding, data availability, ethics, and AI use, alongside more detailed publisher information.
-
-### Metadata enrichment
-
-Metadata continues to change after deposit. As Jason Portenoy, Data Scientist, explained, 80% of works deposited between 2013 and 2021 have been updated at least once. We differentiate five layers of possible enrichments that may result in such changes. At the first two of those layers, members act in their role as stewards and make changes – they may add and update information, maintain links, and help keep DOIs resolving thanks to new information or technical ability to do so, or act in response to community feedback.
-
-![Slide showing how Crossref members update records, with 80% of works deposited from 2013–2021 updated at least once, plus charts of commonly added and updated metadata fields.](https://www.crossref.org/images/blog/2026/metadata-keep-records-alive.jpeg)
-
-One way in which we’re strengthening the scholarly record is by making more meaningful connections between research objects. At #Crossref2026, Program Manager for Contributing to the Research Nexus, Martyn Rittman, demonstrated how [metadata matching](https://www.crossref.org/community/special-programs/metadata-matching/) helps “reduce ambiguities around what is connected and eliminate the guesswork.” We consider this automated process of metadata matching to be a third layer of enrichment.
-
-[Funder matching](https://doi.org/10.64000/rg83r-2ft15) is now making around 15,000 matches each week, and work is underway on grant matching, connecting grant award numbers to the DOIs registered by funders, while our long-standing reference matching process contributed half of the 2 billion citation links present in our metadata corpus.
-
-![Slide showing how Crossref members update records, with 80% of works deposited from 2013–2021 updated at least once, plus charts of commonly added and updated metadata fields.](https://www.crossref.org/images/blog/2026/building-and-rebuilding-matching.png)
-
-Finally, we also enrich metadata with an external dataset. This year we made the data coming from RetractionWatch available in our REST API. In case of any changes to metadata records, we insist on clear provenance information that allows the community to scrutinise the changes and decide whether to trust the added information.
-
-These developments contribute to our vision of the [Research Nexus](https://doi.org/10.3233/ISU-220170).
-
-### In summary
-
-Thank you to everyone who joined us, to our community speakers, and to our interpreters, who made it possible for more people to take part in the meeting in a language they felt comfortable with.
-
-This year we focused on the core value we strive to deliver for and with our community: good infrastructure.
-
-Good infrastructure is patient work: interconnected, long-term, and producing something of real and lasting value, made possible through sustained collective effort. You are part of that.
-
-The conversation continues with #Crossref2026 and on our [community forum](https://community.crossref.org), where the community highlights presentations are posted, and you can reach the speakers directly.
 

@@ -1,14 +1,198 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Fri, 11 Dec 2026 14:27:05 GMT
+pubDate: Sat, 12 Dec 2026 08:33:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Fri, 11 Dec 2026 14:52:12 GMT
-itemCount: 634
+dateModified: Sat, 12 Dec 2026 14:48:58 GMT
+itemCount: 625
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Rustifarians or cRustacean? Rust grows ever more important in Linux](https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030)
+
+via The Register (UK I.T. News) · 2026-12-12
+
+Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version
+
+## [APOD: 2026 December 12 – Phaethon’s Brood](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/)
+
+via NASA breaking news · 2026-12-12
+
+APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: \[…\]
+
+## [Visually Antiquated Graphical User Environment: a new CDE fork](https://www.osnews.com/story/146604/visually-antiquated-graphical-user-environment-a-new-cde-fork/)
+
+via OS News · 2026-12-11
+
+My love for CDE is not a secret, and to this day I’ve been hoping for the ancient desktop to be properly modernised – within reason – to make it easier to use in a modern environment, and perhaps entice some people to write new Motif applications again. Motif has been getting some renewed attention lately, and now it’s CDE’s turn. VAGUE is a fork of the Common Desktop Environment (CDE) that is explicitly no-AI. It is a desktop environment that has been dragged, kicking and screaming, into the modern Linux/UNIX landscape. As such, it has a visual style that some may call “dated”, and its use of technology like X.org may be seen as “obsolete”, but for us, this is comfort and it is home. ↫ VAGUE’s website VAGUE – the Visually Antiquated Graphical User Environment – is barely out the door at this point, but it’s already seen some worthwhile contributions. It comes from the same general circles as the Motif news I linked to above, so I have faith this project will be more than just an abandoned repository and a stale website. CDE is still being developed, somewhat, but the pace is slow and it doesn’t seem the project is particularly interested in making any potentially breaking changes. I hope VAGUE can move beyond that, because I desperately want a CDE and Motif environment that can make use of some of the niceties of modern computing, like support for modern icon formats and various useful FreeDesktop standards, like .desktop files and menu standards to make managing applications easier. Beyond that, it’d be great to get some affordances for things like HiDPI displays. That’s all dreams for now, though, but one may hope.
+
+## [Hiren’s BootCD PE 2.0 released](https://www.osnews.com/story/146601/hirens-bootcd-pe-2-0-released/)
+
+via OS News · 2026-12-11
+
+Apparently, Hiren’s BootCD is still being actively developed, and the project just released a a major new version. The new version, 2.0.0, released this week and is said to be a complete rebuild that moves the project to a newer Windows 11 PE foundation. Alongside that there’s a redesigned desktop UX, improved hardware compatibility, and several new diagnostic and recovery utilities. It brings a Taskbar, a classic Start menu, File Explorer and Control Panel, making it feel more like a traditional Windows installation. It should also automatically pick up regional settings, keyboard layout, display resolution and scaling from the installed Windows environment. ↫ Sayan Sen at Neowin Version 2.0 also brings vastly improved hardware support for things like networking devices, storage drivers, and more, that you really want working in a recovery environment. It also contain a ton of additional utilities, like tools to manage the Windows bootloader, examine crash dumps, remote desktops, and more. Of course, it contains various diagnostic tools, Sysinternals applications, and more. I seem to remember Hiren’s BootCD was a favourite among system administrators in Windows environments, so it’s great to see a new release after almost ten years. I like that it just boots to a desktop now, which is kind of neat for the PE environment it’s based on.
+
+## [Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan](https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/)
+
+via Smithsonian Magazine · 2026-12-11
+
+The government put the system in place to protect both the pinniped and the public
+
+## [Meta, Nvidia team up to juice PyTorch training performance for Muse](https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs
+
+## [Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan](https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/)
+
+via Smithsonian Magazine · 2026-12-11
+
+Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection
+
+## [The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival](https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/)
+
+via Smithsonian Magazine · 2026-12-11
+
+Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable
+
+## [Crypto-wizards beg OpenAI and Anthropic for access to latest super-models](https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter
+
+## [These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator](https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/)
+
+via Smithsonian Magazine · 2026-12-11
+
+Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean
+
+## [Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike](https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/)
+
+via Smithsonian Magazine · 2026-12-11
+
+While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians
+
+## [Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS](https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg
+
+## [Historical Wind Tunnel Gallery](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of \[…\]
+
+## [GitLab caught prompt-injecting its users with instructions to use its tools, follow rules](https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+Repo slinger softens prompt language but leaves admins without an opt-out
+
+## [GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers](https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+A rounding error for Microsoft. A big deal for open source developers
+
+## [Basic Object Motion](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves \[…\]
+
+## [Motion of Free Falling Object](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of \[…\]
+
+## [Free Fall without Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\\[\\LARGE W=m\\cdot g\ \\\] Free Falling the value of g is 9.8 \[…\]
+
+## [Falling Object with Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational \[…\]
+
+## [Aircraft Motion – Newton’s first law](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the \[…\]
+
+## [Aircraft Translations](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object \[…\]
+
+## [Airplane Parts and Function](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a \[…\]
+
+## [Fuselage](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/)
+
+via NASA breaking news · 2026-12-11, updated 2026-12-12
+
+BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body \[…\]
+
+## [Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike](https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+'Your system is failing, and yet you're getting more money'
+
+## [Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network](https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/)
+
+via Smithsonian Magazine · 2026-12-11
+
+The Byzantine landmark in Turkey dates back 1,500 years, but some of the newly excavated passages may be older. Workers have so far removed debris from six chambers and nine tunnels
+
+## [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/)
+
+via Quanta Magazine · 2026-12-11
+
+Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.
+
+The post [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
+
+## [Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle](https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.
+
+## [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct
+
+## [Scheduling to go: Designing a mobile calendar experience](https://blog.thunderbird.net/2026/12/scheduling-to-go-designing-a-mobile-calendar-experience/)
+
+via Thunderbird Pro · 2026-12-11
+
+Hello friends of Thunderbird and users of Android mobile devices! We know Android users are ready for a mobile calendar that provides the autonomy and quality they expect from Thunderbird. Over the last quarter, we’ve taken up this task by designing the first form of an Android calendar offering. In this post I’ll be sharing \[…\]
+
+The post [Scheduling to go: Designing a mobile calendar experience](https://blog.thunderbird.net/2026/12/scheduling-to-go-designing-a-mobile-calendar-experience/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
+
+## [This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ](https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/)
+
+via Smithsonian Magazine · 2026-12-11
+
+Scientists have long wondered how baby cephalopods' brains balloon so much so quickly. Now, a team has found that in at least one squid species, new neurons form in an organ tucked behind the creatures' eyes, then travel to the brain
 
 ## [Isentropic Compression](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/isentropic-compression/)
 
@@ -69,6 +253,12 @@ BEGINNER’S GUIDE TO AERONAUTICS Subsonic Flows For subsonic flows, the air den
 via NASA breaking news · 2026-12-11
 
 BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Theory Equation Derivation In this section we derive the equations which explain and describe why a supersonic flow accelerates in the diffuser section of the tunnel while a subsonic flow decelerates in a divergent duct. We begin with the conservation of mass equation: \\\[\\LARGE \\dot{m}=\\rho VA=\\text{constant}\\\] where mdot (𝑚˙) is the \[…\]
+
+## [VIP passports exposed by Swiss cheese border security](https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083)
+
+via The Register (UK I.T. News) · 2026-12-11
+
+Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals
 
 ## [Server industry revenue nearly doubles as AI sucks the life out of everything else](https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095)
 
@@ -152,9 +342,9 @@ IX operator says Washington is splintering the internet in ways we used to imagi
 
 ## [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security](https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/)
 
-via Purism News · 2026-12-11, updated 2026-12-10
+via Purism News · 2026-12-11
 
-WHY DO WE DO WHAT WE DO Most of Purism’s business model relies on providing a variety of products and services focused on privacy and security. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This \[…\]
+Most of Purism’s business model relies on providing a variety of products and services focused on privacy and cybersecurity. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This includes letting the customers control how and when their devices are used; which is why the launch of the [Librem 5 v2 campaign](https://puri.sm/pages/the-best-linux-phone-librem-5-v2/) is significant in 2026.
 
 The post [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security](https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/) appeared first on [Purism](https://puri.sm/).
 
@@ -172,7 +362,7 @@ PyTorch is victorious
 
 ## [You can still install the Window 7 versions of Solitaire and Minesweeper on Windows 11](https://www.osnews.com/story/146580/you-can-still-install-the-window-7-versions-of-solitaire-and-minesweeper-on-windows-11/)
 
-via OS News · 2026-12-10
+via OS News · 2026-12-10, updated 2026-12-11
 
 Remember when Windows came with Solitaire and Minesweeper? These two, as well as a few other games and playthings, were an expected part of Windows for a very long time. Their (possibly apocryphal) goal was to help people get used to using a mouse, but they became such popular staples of Windows that the mainstream press even started writing articles worrying about the loss of productivity caused by these games. In Windows 8, Microsoft replaced the classic versions of their Windows games with the Microsoft Solitaire Collection, adding a ton of new modes and features, but most notably also adding advertising, microtransactions, and account support. This was not very well-received for obvious reasons, and it seems things have only gotten worse over time. Mattress ads while playing solitaire, and even when you do pay to get rid of the ads, they sometimes apparently still show up. Cool. Thankfully, there’s really zero reason to pay for any of this. Not only are there a trillion free ways to play card games like Solitaire or logic games like Minesweeper, the last proper Windows versions of these games can still be installed on Windows 11. It’s not even hard; someone packaged them up in an installer and maintains it to this very day. That same website also offers some other classic versions of Windows tools, in case that’s your thing. Of course, a very easy way for Microsoft to create some goodwill would be to package these up themselves and add the back into Windows, but I doubt there’s anyone left in Redmon who cares.
 
@@ -334,7 +524,7 @@ MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power pl
 
 ## [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://www.osnews.com/story/146568/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 
-via OS News · 2026-12-09, updated 2026-12-10
+via OS News · 2026-12-09, updated 2026-12-11
 
 There used to be a whole cottage industry of Windows CE-based palmtops, really tiny laptop-like devices with a keyboard and a display. The HP Jornada line is probably one of the better known product series from this old market segment, but old as they may be, they can still run modern operating systems. Case in point: the latest NetBSD release can be installed and run on an HP Jornada 680. I regret to say I found a working HP Jornada 680 (without charger) on eBay for a very reasonable price. So as soon as I took delivery of it I just had to try a NetBSD installation on it. I found this was not straightforward, or at least not AS straightforward as I thought it would be. But, unlike my first attempts at running hpcarm on the HP iPaq 36X0’s I have, eventually I succeeded. ↫ requiem at The BSD Cafe Journal This installation procedure is not for the faint-hearted, as it requires some serious work and quite a few steps. The Jornada 680 was released in 1998 and packs 133 MHz Hitachi SH3 processor with a mere 16MB of RAM, so it’s not exactly a powerhouse. As the article notes, you can theoretically even get networking and Wi-Fi support working, but chipset support is limited and it’ll be a hit-or-miss afair. Still, not bad for a 1998 palmtop to be able to run the latest NetBSD release.
 
@@ -346,7 +536,7 @@ NASA has selected a.i. solutions Inc. to provide engineering and mission operati
 
 ## [Redox gets Wayland support](https://www.osnews.com/story/146566/redox-gets-wayland-support/)
 
-via OS News · 2026-12-09, updated 2026-12-10
+via OS News · 2026-12-09, updated 2026-12-11
 
 Another monthly report from Redox, and once again they backdated their blog post, to 30 November. Anyway, this past month was a busy one for the Rust-based general purpose operating system, bringing Wayland support to Orbital, Redox’ desktop environment, allowing for Wayland applications to run alongside Orbital applications on the same display server. For now, this is limited to GTK 3, but will obviously expand to cover more toolkits in he future. There’s also improved handling of out-of-memory situations, various kernel deadlock fixes, POSIX poll performance improvements, and much more. Tor is now also available on Redox, thanks to a port of Arti, and package management was improved in several ways, including the ability for ongoing transactions to recover from interruptions. Of course, there’s also the usual long list of kernel, driver, and relibc fixes and changes.
 
@@ -370,7 +560,7 @@ NASA’s newly upgraded modeling system uses satellite observations and a cuttin
 
 ## [HTC’s bootloader unlocking service to shut down](https://www.osnews.com/story/146564/htcs-bootloader-unlocking-service-to-shut-down/)
 
-via OS News · 2026-12-09, updated 2026-12-10
+via OS News · 2026-12-09, updated 2026-12-11
 
 Remember when HTC made smartphones? They also had a website dedicated to kernel source code, developer information, and most notably, a bootloader unlocking service. Sadly, after 15 years, HTC will be shutting this website, and this the unlocking service, down at the end of the year. A note on the website reads: Service Termination Notice: HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact Customer Support. ↫ Notice on HTCDev.com With bootloader unlocking being under continuous, unrelenting assault for years now, this sadly another loss for consumers the world over. The fact we needed a website to unlock a bootloader is absolutely bonkers in the first place – it should be a toggle in the settings application, at most – but now that this is going the way of the dodo too, users re going to be left in the lurch unless someone sets up a third-party service. What hell has this timeline wrought.
 
@@ -436,7 +626,7 @@ Investment platform says funds are safe, but won't say how many clients were aff
 
 ## [Meet the 2027 Thunderbird Community Council](https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/)
 
-via Thunderbird Pro · 2026-12-09
+via Thunderbird Pro · 2026-12-09, updated 2026-12-11
 
 The Thunderbird Community Council is made up of kind people that care a lot about the Thunderbird project. Its members include a campsite owner in France, a translator who has been with Thunderbird since version 0.1, and an open source developer who maintains many projects on donations. Each of them chose to spend their spare \[…\]
 
@@ -450,7 +640,7 @@ EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, 
 
 ## [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
 
-via Quanta Magazine · 2026-12-09
+via Quanta Magazine · 2026-12-09, updated 2026-12-11
 
 A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.
 
@@ -620,13 +810,13 @@ The math police / They live inside of my head / The math police / They come to m
 
 ## [Microsoft grants relief to Outlook users: no forced migration to the web version](https://www.osnews.com/story/146554/microsoft-grants-relief-to-outlook-users-no-forced-migration-to-the-web-version/)
 
-via OS News · 2026-12-08, updated 2026-12-10
+via OS News · 2026-12-08, updated 2026-12-11
 
 Quite a few people use Microsoft’s Outlook email client, either willingly or – more likely – because they have to. One thing looming over many Outlook users’ heads is the 2028 deadline when the classic version of Outlook would be retired, forcing everyone onto the new web-based Outlook client. Well, good news: depending on the generosity of your administrator, you can keep using the classic Outlook even after 2028, as Microsoft has removed the deadline. In its documentation covering the migration, the company has changed the wording to make it clear it won’t force anyone to the new Outlook. You control when and how your organization adopts the opt-out experience. Microsoft won’t automatically migrate users or change your organization’s configuration as part of this phase. Users can still switch back to classic Outlook during this stage if needed. ↫ Microsoft’s documentation It remains to be seen how much this will really mean in reality, though, as the company only commits to supporting classic outlook until 2029. What happens after that remains anyone’s guess, but I have a feeling this is merely a stay of execution.
 
 ## [WPA3 support lands in OpenBSD -current](https://www.osnews.com/story/146552/wpa3-support-lands-in-openbsd-current/)
 
-via OS News · 2026-12-08, updated 2026-12-10
+via OS News · 2026-12-08, updated 2026-12-11
 
 OpenBSD has been working on adding WPA3 support for a while now, with the first code being offered for testing earlier this year. The patches have been properly tested now, and added to -current. WPA3 support in OpenBSD only supports the secure variant of the standard, and not the outdated insecure one. You can download the latest OpenBSD 8.0 snapshot from any mirror to test it out.
 
@@ -644,13 +834,13 @@ Your challenge is to tell us the location of the satellite image and why it is i
 
 ## [Inside the Intel 8087 chip: logarithm algorithms](https://www.osnews.com/story/146550/inside-the-intel-8087-chip-logarithm-algorithms/)
 
-via OS News · 2026-12-08, updated 2026-12-10
+via OS News · 2026-12-08, updated 2026-12-11
 
 A few moths ago, Ken Shirriff detailed the Intel 8087’s floating-point addition and subtraction capabilities, and in today’s follow-up he moves on to its logarithm algorithms. The 8087 provides two logarithm instructions, the slowest and most complicated of all its instructions. The difficulty is that the logarithm is a transcendental function, so it can’t be computed with elementary functions, but must be approximated. The challenge for the 8087’s designers was to develop a highly accurate algorithm that was as fast as possible given the hardware at the time. They developed a complicated hybrid algorithm based on an efficient technique called CORDIC, combined with a rational polynomial approximation that dramatically improves the accuracy. ↫ Ken Shirriff Those die shots never get old.
 
 ## [Solaris 11.4 SRU97 released](https://www.osnews.com/story/146548/solaris-11-4-sru97-released/)
 
-via OS News · 2026-12-08, updated 2026-12-10
+via OS News · 2026-12-08, updated 2026-12-11
 
 The Solaris branch for paying customers has been updated to SRU 97, and as you can imagine, this latest update focuses quite clearly on security and compliance. OpenSSL and OpenSSH have been updated to versions 3.5 and 10.6 respectively, which both come with a number of post-quantum cryptography updates, a topic that this release focuses on as Oracle is upgrading Solaris across its stack to support post-quantum cryptography. Solaris SRU 97 also adds even more granularity to libucrypto, so that administrators can enable or disable specific cryptographic algorithms for specific actions. This update also brings configurable SMB TCP keepalive intervals, improvements to Stateless Address Autoconfiguration for IPv6, updated timezone information, and more. Of course, a whole slew of open source package have also ben updated to their latest or at the least more recent versions.
 
@@ -764,7 +954,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-11
+via Public AI blog · 2026-12-08, updated 2026-12-12
 
 Rethinking AI “progress” on our own terms
 
@@ -876,7 +1066,7 @@ When asked to write legalese, Anthropic's models are more likely to treat a spec
 
 ## [DropQbsd: compartmentalization without virtualisation, for BSD](https://www.osnews.com/story/146535/dropqbsd-compartmentalization-without-virtualisation-for-bsd/)
 
-via OS News · 2026-12-07, updated 2026-12-10
+via OS News · 2026-12-07, updated 2026-12-11
 
 Qubes OS is a rather paranoid – in a good way – Linux distribution in which applications run inside xen virtual machines for strong isolation. However, what if you want to run BSD instead, but still get at least some of the benefits of the approach Qubes OS takes? Take the core insight of Qubes OS — security through compartmentalization — and strip away the hypervisor. dropQbsd uses native BSD user separation instead of heavy virtualization. Each domain — web, mail, documents — runs as a dedicated user. They share nothing except a single policed exchange directory. A handful of ksh scripts, a declarative firewall policy, and standard Unix permissions do the rest. ↫ dropQbsd git page It’s very important to note that dropQbsd does not offer the same level of protection as Qubes OS does, and the project is very clear and upfront about that. Most notably, it does not offer protection against kernel exploits or state-level adversaries, for which you’re going to need something even stricter, with more isolation. DropQbsd works on both OpenBSD 7.5 or newer and FreeBSD 14 and newer, and supports running an X11-based desktop (including the security issues inherent in running X11).
 
@@ -888,7 +1078,7 @@ NASA administrator Jared Isaacman presents one of the first images from NASA’s
 
 ## [µFork: a pure actor-based concurrent machine architecture](https://www.osnews.com/story/146533/%c2%b5fork-a-pure-actor-based-concurrent-machine-architecture/)
 
-via OS News · 2026-12-07, updated 2026-12-10
+via OS News · 2026-12-07, updated 2026-12-11
 
 uFork is a novel machine architecture based on the Actor Model of computation. Actors are stateful objects that react to message-events. Each actor has a unique address and manages its own private state. All computation occurs in the context of an actor’s message-handler. This tutorial assumes you are familiar with the conceptual foundations explained on the home page, so those details are not repeated here. uFork is a stack-machine. When an actor begins processing a message, it starts with an empty stack. Instructions generally remove arguments from the stack and leave results on the stack for subsequent instructions. Many instructions also have an immediate argument that influences the operation. Let’s take a look at the code for a simple actor (following the “service” pattern). You may find it useful to have the uFork Assembly Language manual open for reference. ↫ µFork Tutorial Look, I’m not going to pretend to understand any of this, but I’m fairly sure some of you will find this absolutely fascinating.
 
@@ -900,7 +1090,7 @@ In many ways, the new industrial revolution underway can seem like something fro
 
 ## [IceWM 4.2 released](https://www.osnews.com/story/146531/icewm-4-2-released/)
 
-via OS News · 2026-12-07, updated 2026-12-10
+via OS News · 2026-12-07, updated 2026-12-11
 
 IceWM, the venerable, no-nonsense window manager, has another release for us. IceWM 4.2 seems to be a bugfix release, and doesn’t bring a ton of changes or new features. A few icons have been updated, drag-and-drop has been added to the scrollbars in the window list, and that’s probably all of the changes you might actively notice. For the rest, it’s bugfixes, translation updates, and manpage updates.
 
@@ -1038,7 +1228,7 @@ FireWire joins legacy USB controller software on deprecated list, without disabl
 
 ## [User feedback on the new Thunderbird Desktop Settings prototype](https://blog.thunderbird.net/2026/12/user-feedback-on-the-new-thunderbird-desktop-settings-prototype/)
 
-via Thunderbird Pro · 2026-12-07, updated 2026-12-09
+via Thunderbird Pro · 2026-12-07, updated 2026-12-11
 
 Over the past few months we’ve spoken with 400+ people from over 50 countries about Desktop Settings. We’ve heard what matters most to you and where Thunderbird could create the most impact. In our last round of research we tested an interactive prototype. The prototype was informed by community feedback on the new information architecture. \[…\]
 
@@ -1058,7 +1248,7 @@ Protection blocks calendar printing, may disrupt inline images, and leaves Inter
 
 ## [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/)
 
-via Purism News · 2026-12-07, updated 2026-12-10
+via Purism News · 2026-12-07, updated 2026-12-11
 
 Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.
 
@@ -1084,7 +1274,7 @@ Carbon and Argon launch discounts expire, with Flash users facing the same jump 
 
 ## [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/)
 
-via Quanta Magazine · 2026-12-07, updated 2026-12-09
+via Quanta Magazine · 2026-12-07, updated 2026-12-11
 
 Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.
 
@@ -1220,13 +1410,13 @@ PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake per
 
 ## [The cabinet of keyboard curiosities](https://www.osnews.com/story/146526/the-cabinet-of-keyboard-curiosities/)
 
-via OS News · 2026-12-06, updated 2026-12-10
+via OS News · 2026-12-06, updated 2026-12-11
 
 We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we’re all still using that more or less unchanged. This hasn’t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I’m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there’s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It’s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I’m messing around with my Sun Ultra 45 I quickly get used to having them – which then means I will miss them again when moving back to a modern computer.
 
 ## [“I can’t type Hindustani into my terminal emulator, and that makes me very sad”](https://www.osnews.com/story/146524/i-cant-type-hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad/)
 
-via OS News · 2026-12-06, updated 2026-12-10
+via OS News · 2026-12-06, updated 2026-12-11
 
 I’ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script – and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone’s native language and native script, it’s a broken tool.
 
@@ -1336,7 +1526,7 @@ Although the environment is new, some of the components have been in the works f
 
 via Smithsonian Magazine · 2026-12-04, updated 2026-12-11
 
-A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today
+A set of reprinted 19th-century card designs shows that in Victorian England, season's greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today
 
 ## [Latest brain-reading LLM can see into your mind's eye with startling accuracy](https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721)
 
@@ -1364,7 +1554,7 @@ Gaia retired in early 2025, but researchers have just released half the data it 
 
 ## [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
 
-via Thunderbird Pro · 2026-12-04, updated 2026-12-09
+via Thunderbird Pro · 2026-12-04, updated 2026-12-11
 
 Thunderbird’s story has always been shaped by the people who believe in it.  Several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project within the Mozilla Foundation. Millions relied on it, but its future was far from secure. So, \[…\]
 
@@ -1396,7 +1586,7 @@ NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Wa
 
 ## [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)
 
-via Quanta Magazine · 2026-12-04, updated 2026-12-09
+via Quanta Magazine · 2026-12-04, updated 2026-12-11
 
 Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.
 
@@ -1558,7 +1748,7 @@ When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all 
 
 ## [Windows XP had an experimental Candy theme that mimicked Mac OS X’s Aqua](https://www.osnews.com/story/146516/windows-xp-had-an-experimental-candy-theme-that-mimicked-mac-os-xs-aqua/)
 
-via OS News · 2026-12-03, updated 2026-12-10
+via OS News · 2026-12-03, updated 2026-12-11
 
 I completely missed this bit of news over six years ago, but it turns out that during development of Windows XP, Microsoft was working on an experimental theme that mimicked Mac OS X’s Aqua user interface quite closely. It was called “Candy”, and was intended to test out Windows XP’s new theme engine. Candy is an unfinished experimental visual style that aims to replicate the Aqua theme used by Mac OS X. It was found in the leaked Windows XP source code and is speculated to further test the visual style engine first seen in build 2223. The date of the theme suggests that it was made between build 2250 and build 2257. The unmodified theme can run on the latter build, albeit with bugs due to commented-out code and its unfinished state. ↫ BetaWiki.net From comments from people who claimed to have worked on the theme, it was never intended to be shipped, either as default or an alternative, and was merely intended to test the limits of the new theme engine in Windows XP. It seems to have been created shortly after Apple unveiled Mac OS X, but obviously never made its way into any official Windows XP builds or releases. Neat trivia.
 
@@ -1624,7 +1814,7 @@ When water is scarce, knowing exactly how it’s been used can make all the diff
 
 ## [Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost](https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/)
 
-via Purism News · 2026-12-03, updated 2026-12-10
+via Purism News · 2026-12-03, updated 2026-12-11
 
 Purism today announced a partnership with SpacemiT that gives Purism advanced access to the SpacemiT K3 processor for the upcoming Librem 5 v2.
 
@@ -1734,7 +1924,7 @@ Researchers say the findings shed light on the evolutionary origins of human fri
 
 ## [The Best PQC Solution Available Now: A Practical Step for Government Agencies](https://puri.sm/posts/the-best-pqc-solution-available-now-a-practical-step-for-government-agencies/)
 
-via Purism News · 2026-12-03, updated 2026-12-10
+via Purism News · 2026-12-03, updated 2026-12-11
 
 Explore the Best PQC Solution Available Now for government agencies evaluating post-quantum network encryption, with practical guidance on Purism’s Librem PQC Encryptor.
 
@@ -2012,7 +2202,7 @@ The naturally occurring climate swing is extremely strong this season, and our w
 
 ## [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/)
 
-via Quanta Magazine · 2026-12-02, updated 2026-12-09
+via Quanta Magazine · 2026-12-02, updated 2026-12-11
 
 A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.
 
@@ -2492,7 +2682,7 @@ A pill developed by biotech company Revolution Medicines, plus standard chemothe
 
 ## [Making the Librem 5 v2 Video](https://puri.sm/posts/making-the-librem-5-v2-video/)
 
-via Purism News · 2026-11-30, updated 2026-12-10
+via Purism News · 2026-11-30, updated 2026-12-11
 
 The previous video by Purism was made to advertise the Librem 16. The new one, for the Librem 5 v2 crowdfunding campaign, was made with the Librem 16 itself, running PureOS and using software like Krita, Blender, and Kdenlive.
 
@@ -2990,7 +3180,7 @@ It's not our fault if you've implemented it wrong
 
 ## [10 Reasons to back the Librem 5 v2 campaign](https://puri.sm/posts/10-reasons-to-back-the-librem-5-v2-campaign/)
 
-via Purism News · 2026-11-25, updated 2026-12-10
+via Purism News · 2026-11-25, updated 2026-12-11
 
 Your phone should help you live your life—not make decisions for you. At Purism, we’re developing the Librem 5 v2 for people who want more say over their technology: what it runs, what it shares, and how long it lasts.
 
@@ -3210,7 +3400,7 @@ Nothing to see here…
 
 ## [Desktop Add-ons Spotlight: Identity Chooser Helps You Send From the Right Address](https://blog.thunderbird.net/2026/11/desktop-add-ons-spotlight-identity-chooser-helps-you-send-from-the-right-address/)
 
-via Thunderbird Pro · 2026-11-24, updated 2026-12-09
+via Thunderbird Pro · 2026-11-24, updated 2026-12-11
 
 This spotlight was created as a collaboration between the Thunderbird Team and the Thunderbird Council. Our new series is focused on something many Thunderbird users can’t do without: add-ons. Customizing your set up is a great way to boost your productivity and make managing your inboxes more manageable. So starting with this article, we’re going \[…\]
 
@@ -3272,7 +3462,7 @@ NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopei
 
 ## [All the Unsung Awesomeness Purism Has Brought to Market](https://puri.sm/posts/all-the-unsung-awesomeness-purism-has-brought-to-market/)
 
-via Purism News · 2026-11-24, updated 2026-12-10
+via Purism News · 2026-11-24, updated 2026-12-11
 
 From a phone-sized Linux experience to hardware kill switches, Purism’s biggest contribution may be proving that a more user-controlled digital world can be built—and shared.
 
@@ -3492,7 +3682,7 @@ Minister says intruders downloaded more than 130 GB of data as political churn l
 
 ## [Why We Need a Revolutionary Phone Now: The Librem 5 v2](https://puri.sm/posts/why-we-need-a-revolutionary-phone-now-the-librem-5-v2/)
 
-via Purism News · 2026-11-23, updated 2026-12-10
+via Purism News · 2026-11-23, updated 2026-12-11
 
 Recent mobile security flaws, Android’s update gaps, and new app-verification rules show why user control matters. Meet the Purism Librem 5 v2.
 
@@ -3676,7 +3866,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-11
+via Public AI blog · 2026-11-22, updated 2026-12-12
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -3739,254 +3929,4 @@ It isn't only systems on Earth suffering technical problems
 via NASA breaking news · 2026-11-21, updated 2026-11-24
 
 APODScienceAPODAPOD: 2026 November 21 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager’s Neptune Explanation: Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach \[…\]
-
-## [Amazon's split personality: AWS embraces bot commerce while main site enforces bans](https://www.theregister.com/ai-and-ml/2026/11/20/amazons-split-personality-aws-embraces-bot-commerce-while-main-site-enforces-bans/5311493)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Bot-based buying is here or not, depending on where you stand in the Amazon empire
-
-## [PHP 8.6: Things are gonna get a lot more strict around here](https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Like a parent disciplining a misbehaving child, PHP’s annual update clamps down on loose default behaviors to curb malicious hacker horseplay.
-
-## [Purism Differentiator Series, Part 20: Releasing Source Code to the Public](https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/)
-
-via Purism News · 2026-11-20, updated 2026-12-10
-
-When we use a computer, we trust software to make decisions on our behalf. It stores our work, carries our messages, and helps run the services we depend on.
-
-The post [Purism Differentiator Series, Part 20: Releasing Source Code to the Public](https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/) appeared first on [Purism](https://puri.sm/).
-
-## [Curiosity Spots Drifting Twilight Clouds](https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-23
-
-Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds, called twilight clouds, which appear for only a short time each fall over Gale Crater, which it has been exploring for more than \[…\]
-
-## [Visa, Mastercard theft included info useful for phishing, but not draining bank accounts, say researchers](https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-No financial details, but plenty of other clues
-
-## [One of Hilma af Klint's Amazingly Rare Abstract Paintings Sold for a Record $12.7 Million at Auction. But Should It Have Been on Sale at All?](https://www.smithsonianmag.com/smart-news/one-of-hilma-al-klint-amazingly-rare-abstract-painting-sold-for-a-record-12-million-at-auctionbut-should-it-have-been-on-sale-at-all-180989922/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-After "Ser III No. 5," painted in 1920, sold for nearly 16 times its pre-sale estimate, critics charged that af Klint wanted to keep her "holy body of work" together in a temple, not spread across private collections
-
-## [New NASA Seed Funding Primes Small Businesses for Innovation](https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-23
-
-Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects, for a total investment of up to $171 million in seed \[…\]
-
-## [Signal slams door on prying AI agents to protect privacy](https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls
-
-## [A Roman Cup and Hundreds of Other Treasures Unearthed in This 2,000-Year-Old Tomb Reveal the Rich Exchange Network of an Ancient Asian Empire](https://www.smithsonianmag.com/smart-news/a-roman-cup-and-hundreds-other-treasures-unearthed-in-this-2000-year-old-tomb-reveal-the-rich-exchange-network-of-an-ancient-asian-empire-180989920/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-The Xiongnu people dominated Central Asia for some 300 years. Now, a grave discovered in Mongolia has revealed the pastoral culture’s links to the Roman Empire, Han China and the Lelang Commandery
-
-## [Rembrandt's 'Night Watch' Is Teeming With Life. Researchers Reveal a Hidden World of Microbes All Over the Masterpiece](https://www.smithsonianmag.com/smart-news/rembrandt-night-watch-is-teeming-with-life-researchers-reveal-a-hidden-world-of-microbes-all-over-the-masterpiece-180989917/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-Samples swabbed from the 17th-century painting reveal myriad microorganisms, including one perplexing bacterium that was first discovered at a Japanese sugar refinery in 2013
-
-## [For the First Time, Astronomers Witnessed a Giant Star Gobble Up Its Smaller Stellar Companion](https://www.smithsonianmag.com/smart-news/for-the-first-time-astronomers-witnessed-a-giant-star-gobble-up-its-smaller-stellar-companion-180989905/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-The merger caused an eruption in late 2025, which researchers rushed to document using several ground- and space-based telescopes. With older data and the help of computer simulations, the team reconstructed the entire astrophysical process
-
-## [Nvidia’s journey to forge the one CPU SKU to rule them all](https://www.theregister.com/systems/2026/11/20/nvidias-journey-to-forge-the-one-cpu-sku-to-rule-them-all/5311438)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-A deeper look at Vera
-
-## [China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server](https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-'Agents kept adapting for nearly a full day without human direction,' Amazon CISO said
-
-## [An Isolated Group of Amazonian Hunter-Gatherers Made a Rare Request for Help From Outsiders, Raising Concerns About Forest Degradation](https://www.smithsonianmag.com/smart-news/an-isolated-group-of-amazonian-hunter-gatherers-made-a-rare-request-for-help-from-outsiders-raising-concerns-about-forest-degradation-180989909/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-Around 20 members of the Indigenous Awá tribe emerged from the rainforest and received food from neighboring villagers. The group has not made contact with the outside world in decades, so experts say deforestation may have left these individuals with no other option
-
-## [Dutch data watchdog highlights safety issues with AI glasses](https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Devices found to misinterpret medication instructions and other scenarios impacting human safety
-
-## [NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center](https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-23
-
-Employees contributing to NASA’s mission at the agency’s Stennis Space Center near Bay St. Louis, Mississippi, were recognized during the center’s Honor Awards ceremony on Nov. 18.   Presenting the awards were Christine Powell, NASA Stennis center director, and Jeremy Parsons, the agency’s Artemis program manager responsible for management and oversight of NASA’s initiative to return \[…\]
-
-## [AI boom threatens circuit board crunch to rival pandemic-era chip shortage](https://www.theregister.com/systems/2026/11/20/ai-boom-threatens-circuit-board-crunch-to-rival-pandemic-era-chip-shortage/5311335)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Trade body warns automotive, medical, and defense orders are being crowded out, with relief unlikely before mid-2028
-
-## [NASA’s Curiosity Mars Rover Collects Samples](https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-23
-
-This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. Learn more \[…\]
-
-## [Librem 5 v2 Campaign Builds Early Momentum at 100 Orders](https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/)
-
-via Purism News · 2026-11-20, updated 2026-12-10
-
-A new smartphone campaign has reached a memorable early milestone. Following its public launch on November 17, Purism’s Librem 5 v2 crowdfunding campaign has the first 100 of its 2,500-order goal. That early progress signals interest in a different vision for mobile technology: one built around user control, open software, and digital independence.
-
-The post [Librem 5 v2 Campaign Builds Early Momentum at 100 Orders](https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/) appeared first on [Purism](https://puri.sm/).
-
-## ['Critical' 1970s-era Fujitsu UK police system could remain unsupported for three years](https://www.theregister.com/public-sector/2026/11/20/critical-1970s-era-fujitsu-uk-police-system-could-remain-unsupported-for-three-years/5311322)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Home Office needs more time with the PNC, which began life more than 50 years ago
-
-## [Nine-Pound Eagles Seem to Be Hunting 60-Pound Baboons in Africa—Hinting the Predators May Have Gone After Our Ancestors, Too](https://www.smithsonianmag.com/smart-news/nine-pound-eagles-seem-to-be-hunting-60-pound-baboons-in-africa-hinting-the-predators-may-have-gone-after-our-ancestors-too-180989906/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-In northeastern Chad, researchers found evidence of Verreaux's eagles attacking full-grown olive baboons weighing as much as a small human. The findings suggest early hominins had to watch out for ambushes from the sky, which may have shaped their evolution
-
-## [Network Researchers Nail Down Theory of ‘Perfect Resilience’](https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/)
-
-via Quanta Magazine · 2026-11-20, updated 2026-12-04
-
-When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame.
-
-The post [Network Researchers Nail Down Theory of ‘Perfect Resilience’](https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [Microsoft's last non-security preview of 2026 packs a punch](https://www.theregister.com/os-platforms/2026/11/20/microsofts-last-non-security-preview-of-2026-packs-a-punch/5311300)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Windows Search gets a makeover, while Hello lights up dim rooms
-
-## [Microsoft suggests Registry hack to work around hotpatch woes](https://www.theregister.com/os-platforms/2026/11/20/microsoft-suggests-registry-hack-to-work-around-hotpatch-woes/5311279)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-App problems in Windows after default hotpatching? Who could have foreseen that?
-
-## [Teeth Discovered in Two Chinese Caves Are Rewriting the Story of Homo Erectus, an Ancient Human Ancestor That May Have Been More Capable Than We Thought](https://www.smithsonianmag.com/smart-news/teeth-discovered-in-two-chinese-caves-are-rewriting-the-story-of-homo-erectus-an-ancient-human-ancestor-that-may-have-been-more-capable-than-we-thought-180989913/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-One new study suggests that the species persisted in mainland Asia for 216,000 years longer than previously thought. Another says Homo erectus was capable of living in a tropical rainforest, a discovery that turns a common extinction theory "on its head," according to one researcher
-
-## [AI could open wallets where ERP upgrade pitches can't, says PwC](https://www.theregister.com/ai-and-ml/2026/11/20/ai-could-open-wallets-where-erp-upgrade-pitches-cant-says-pwc/5311221)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Consultancy argues a 'clean core' makes agents easier to deploy – but Kingfisher is taking a different route
-
-## [Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand](https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Notice's existence can be acknowledged without harming national security, but its precise demands remain under wraps
-
-## [Georgia O'Keeffe Is Famous for Painting Flowers and Deserts. Why Have We Forgotten Her Obsession With American Architecture?](https://www.smithsonianmag.com/smart-news/georgia-okeeffe-is-famous-for-painting-flowers-and-deserts-why-have-we-forgotten-her-obsession-with-american-architecture-180989911/)
-
-via Smithsonian Magazine · 2026-11-20, updated 2026-12-11
-
-Featuring nearly 40 artworks, a new exhibition at the Detroit Institute of Arts spotlights the artist's mesmerizing portrayals of the built environment, from rural farmhouses to city skyscrapers
-
-## [Windows 11 passkey bug cries failure after successful sign-in](https://www.theregister.com/security/2026/11/20/windows-11-passkey-bug-cries-failure-after-successful-sign-in/5311263)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Optional update fixes misleading Android error for versions 25H2 and 26H2
-
-## [The history behind the x86 CPU: from 4004 to 486](https://www.osnews.com/story/146445/the-history-behind-the-x86-cpu-from-4004-to-486/)
-
-via OS News · 2026-11-20, updated 2026-12-06
-
-Why is x86 little-endian? Why are the registers called AX, BX, CX, and DX? Why do DOS programmers write addresses like A000:0000, and why does a modern PC still wake up pretending to be a chip from 1978? The answers are not in the datasheets. They are in the story of how each chip was born. ↫ Gustavo Pezzi The x86 is like an archaeological dig site that’s been dug in the 1800, before modern standards of dig sites were established to preserve context.
-
-## [FreeBSD GUS: RCU’s cool cousin](https://www.osnews.com/story/146443/freebsd-gus-rcus-cool-cousin/)
-
-via OS News · 2026-11-20, updated 2026-12-06
-
-FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that’s also been adopted by XNU that hasn’t really been well-documented outside of code comments, and I thought it would’ve been interesting to write about it. ↫ Loïc Grégoire Some light reading for the weekend.
-
-## [Ubuntu Core Desktop targets 28.04 debut, with default status in its sights](https://www.theregister.com/os-platforms/2026/11/20/ubuntu-core-desktop-targets-2804-debut-with-default-status-in-its-sights/5310837)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Canonical's stretch goal is to make the immutable OS standard in 30.04 – without retiring the traditional distro
-
-## [This gas station drug acts like opioids. It’s getting harder to buy](https://www.npr.org/2026/11/20/nx-s1-6045648/kratom-opioid-addiction-7-oh)
-
-via NPR Short Wave · 2026-11-20, updated 2026-12-11
-
-Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [Support tech fixed malware by charging client less for their services](https://www.theregister.com/personal-tech/2026/11/20/support-tech-fixed-malware-by-charging-client-less-for-their-services/5310959)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-‘I gave up at least $6,000 and I’d do it again’
-
-## [APOD: 2026 November 20 – V-G-R](https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-23
-
-APODScienceAPODAPOD: 2026 November…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. V-G-R Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into \[…\]
-
-## [The Stormy Southwest Pacific](https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/)
-
-via NASA breaking news · 2026-11-20, updated 2026-11-22
-
-Tropical Cyclone Xavier launched the basin’s storm season with a bang.
-
-## [Big Tech's compliance with EU market rules is performative, consumer group says](https://www.theregister.com/legal/2026/11/20/big-techs-compliance-with-eu-market-rules-is-performative-consumer-group-says/5311066)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-BEUC urges Brussels to impose tougher penalties over alleged barriers to switching services and controlling personal data
-
-## [US let Nvidia and AMD sell bucketloads of chips to military-linked Chinese companies](https://www.theregister.com/legal/2026/11/20/us-let-nvidia-and-amd-sell-bucketloads-of-chips-to-military-linked-chinese-companies/5311200)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Not many of the deals went through, but Chinese clouds no longer care about importing GPUs
-
-## [Flaws in VMware and KVM need attention, if you have time while fixing Java, PHP, and everything else](https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Critical Virtzilla bugs allow authentication bypass, as a nested virtualization issue got Digital Ocean ducking
-
-## [Germ Network infects Android, but in a good way](https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186)
-
-via The Register (UK I.T. News) · 2026-11-20
-
-Bluesky's preferred encrypted messaging app allows multiple identities without tying you to a phone number
 

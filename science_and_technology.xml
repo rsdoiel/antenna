@@ -5,10 +5,357 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>11 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>12 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Rustifarians or cRustacean? Rust grows ever more important in Linux</title>
+      <link>https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030</link>
+      <description>
+        <![CDATA[Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version]]>
+      </description>
+      <source:markdown>Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version</source:markdown>
+      <dc:creator>Steven J. Vaughan-Nichols</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316057&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316030</guid>
+      <category>columnists</category>
+      <pubDate>Sat, 12 Dec 2026 08:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 12 – Phaethon’s Brood</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon&#8217;s Brood Explanation: [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/</guid>
+      <category>APOD</category>
+      <pubDate>Sat, 12 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Visually Antiquated Graphical User Environment: a new CDE fork</title>
+      <link>https://www.osnews.com/story/146604/visually-antiquated-graphical-user-environment-a-new-cde-fork/</link>
+      <description>
+        <![CDATA[My love for CDE is not a secret, and to this day I&#8217;ve been hoping for the ancient desktop to be properly modernised &#8211; within reason &#8211; to make it easier to use in a modern environment, and perhaps entice some people to write new Motif applications again. Motif has been getting some renewed attention lately, and now it&#8217;s CDE&#8217;s turn. VAGUE is a fork of the Common Desktop Environment (CDE) that is explicitly no-AI. It is a desktop environment that has been dragged, kicking and screaming, into the modern Linux/UNIX landscape. As such, it has a visual style that some may call &#8220;dated&#8221;, and its use of technology like X.org may be seen as &#8220;obsolete&#8221;, but for us, this is comfort and it is home. ↫ VAGUE&#8217;s website VAGUE &#8211; the Visually Antiquated Graphical User Environment &#8211; is barely out the door at this point, but it&#8217;s already seen some worthwhile contributions. It comes from the same general circles as the Motif news I linked to above, so I have faith this project will be more than just an abandoned repository and a stale website. CDE is still being developed, somewhat, but the pace is slow and it doesn&#8217;t seem the project is particularly interested in making any potentially breaking changes. I hope VAGUE can move beyond that, because I desperately want a CDE and Motif environment that can make use of some of the niceties of modern computing, like support for modern icon formats and various useful FreeDesktop standards, like .desktop files and menu standards to make managing applications easier. Beyond that, it&#8217;d be great to get some affordances for things like HiDPI displays. That&#8217;s all dreams for now, though, but one may hope.]]>
+      </description>
+      <source:markdown>My love for CDE is not a secret, and to this day I’ve been hoping for the ancient desktop to be properly modernised – within reason – to make it easier to use in a modern environment, and perhaps entice some people to write new Motif applications again. Motif has been getting some renewed attention lately, and now it’s CDE’s turn. VAGUE is a fork of the Common Desktop Environment (CDE) that is explicitly no-AI. It is a desktop environment that has been dragged, kicking and screaming, into the modern Linux/UNIX landscape. As such, it has a visual style that some may call “dated”, and its use of technology like X.org may be seen as “obsolete”, but for us, this is comfort and it is home. ↫ VAGUE’s website VAGUE – the Visually Antiquated Graphical User Environment – is barely out the door at this point, but it’s already seen some worthwhile contributions. It comes from the same general circles as the Motif news I linked to above, so I have faith this project will be more than just an abandoned repository and a stale website. CDE is still being developed, somewhat, but the pace is slow and it doesn’t seem the project is particularly interested in making any potentially breaking changes. I hope VAGUE can move beyond that, because I desperately want a CDE and Motif environment that can make use of some of the niceties of modern computing, like support for modern icon formats and various useful FreeDesktop standards, like .desktop files and menu standards to make managing applications easier. Beyond that, it’d be great to get some affordances for things like HiDPI displays. That’s all dreams for now, though, but one may hope.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146604</guid>
+      <category>Desktop environments</category>
+      <pubDate>Fri, 11 Dec 2026 23:23:05 +0000</pubDate>
+    </item>    <item>
+      <title>Hiren’s BootCD PE 2.0 released</title>
+      <link>https://www.osnews.com/story/146601/hirens-bootcd-pe-2-0-released/</link>
+      <description>
+        <![CDATA[Apparently, Hiren&#8217;s BootCD is still being actively developed, and the project just released a a major new version. The new version, 2.0.0, released this week and is said to be a complete rebuild that moves the project to a newer Windows 11 PE foundation. Alongside that there&#8217;s a redesigned desktop UX, improved hardware compatibility, and several new diagnostic and recovery utilities. It brings a Taskbar, a classic Start menu, File Explorer and Control Panel, making it feel more like a traditional Windows installation. It should also automatically pick up regional settings, keyboard layout, display resolution and scaling from the installed Windows environment. ↫ Sayan Sen at Neowin Version 2.0 also brings vastly improved hardware support for things like networking devices, storage drivers, and more, that you really want working in a recovery environment. It also contain a ton of additional utilities, like tools to manage the Windows bootloader, examine crash dumps, remote desktops, and more. Of course, it contains various diagnostic tools, Sysinternals applications, and more. I seem to remember Hiren&#8217;s BootCD was a favourite among system administrators in Windows environments, so it&#8217;s great to see a new release after almost ten years. I like that it just boots to a desktop now, which is kind of neat for the PE environment it&#8217;s based on.]]>
+      </description>
+      <source:markdown>Apparently, Hiren’s BootCD is still being actively developed, and the project just released a a major new version. The new version, 2.0.0, released this week and is said to be a complete rebuild that moves the project to a newer Windows 11 PE foundation. Alongside that there’s a redesigned desktop UX, improved hardware compatibility, and several new diagnostic and recovery utilities. It brings a Taskbar, a classic Start menu, File Explorer and Control Panel, making it feel more like a traditional Windows installation. It should also automatically pick up regional settings, keyboard layout, display resolution and scaling from the installed Windows environment. ↫ Sayan Sen at Neowin Version 2.0 also brings vastly improved hardware support for things like networking devices, storage drivers, and more, that you really want working in a recovery environment. It also contain a ton of additional utilities, like tools to manage the Windows bootloader, examine crash dumps, remote desktops, and more. Of course, it contains various diagnostic tools, Sysinternals applications, and more. I seem to remember Hiren’s BootCD was a favourite among system administrators in Windows environments, so it’s great to see a new release after almost ten years. I like that it just boots to a desktop now, which is kind of neat for the PE environment it’s based on.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146601</guid>
+      <category>Windows</category>
+      <pubDate>Fri, 11 Dec 2026 23:12:08 +0000</pubDate>
+    </item>    <item>
+      <title>Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan</title>
+      <link>https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/</link>
+      <description>
+        <![CDATA[The government put the system in place to protect both the pinniped and the public]]>
+      </description>
+      <source:markdown>The government put the system in place to protect both the pinniped and the public</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/gCSD8GDaKYBDkYlQy_gd9UJM_hM=/420x240/filters:focal(778x459:779x460)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3c/e7/3ce713f7-cd09-49db-a6f5-40d87c37a3d9/screenshot_2026-12-09_at_124740pm.png" length="2526738" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:30:01 +0000</pubDate>
+    </item>    <item>
+      <title>Meta, Nvidia team up to juice PyTorch training performance for Muse</title>
+      <link>https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245</link>
+      <description>
+        <![CDATA[Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs]]>
+      </description>
+      <source:markdown>Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5298012&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316245</guid>
+      <category>systems</category>
+      <pubDate>Fri, 11 Dec 2026 21:56:04 +0000</pubDate>
+    </item>    <item>
+      <title>Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan</title>
+      <link>https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/</link>
+      <description>
+        <![CDATA[Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection]]>
+      </description>
+      <source:markdown>Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque&#39;s feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Xc2TU03IdvOR2CzmXFllIo14pSE=/420x240/filters:focal(1400x933:1401x934)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/78/77/78778ea3-51d7-4b92-89ef-70853f82fa97/punch.jpg" length="2470255" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:53:29 +0000</pubDate>
+    </item>    <item>
+      <title>The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival</title>
+      <link>https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/</link>
+      <description>
+        <![CDATA[Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable]]>
+      </description>
+      <source:markdown>Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/JsrUeFGaapygM9Zjtq2kPGPRfq4=/420x240/filters:focal(640x424:641x425)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/06/bf/06bf7500-2422-4f8c-9384-20ee78c41ef3/1280px-poste_de_montage_de_microfilms_338-4-004.jpg" length="143906" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:51:53 +0000</pubDate>
+    </item>    <item>
+      <title>Crypto-wizards beg OpenAI and Anthropic for access to latest super-models</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
+      <description>
+        <![CDATA[New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter]]>
+      </description>
+      <source:markdown>New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316242&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316228</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 11 Dec 2026 21:14:28 +0000</pubDate>
+    </item>    <item>
+      <title>These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator</title>
+      <link>https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/</link>
+      <description>
+        <![CDATA[Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean]]>
+      </description>
+      <source:markdown>Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth&#39;s midline in the Indian Ocean</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/mi0iYHrCOZ3zw5CkMBxHFNbFFhM=/420x240/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg" length="3704190" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:37 +0000</pubDate>
+    </item>    <item>
+      <title>Philadelphia&#39;s Penn Museum Overhauls Its Ancient Egyptian Gallery to &#39;Humanize the Ancient Egyptians,&#39; Pharaohs and Fishermen Alike</title>
+      <link>https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/</link>
+      <description>
+        <![CDATA[While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians]]>
+      </description>
+      <source:markdown>While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/ma6HgjSj6eeAObrPI9HTk4sJOjU=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/ce/89ce57ae-842a-44b7-aa55-b8faee9bf1f3/893113e8-c06a-4b17-b8c3-c9cb1064852a.jpeg" length="760542" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:37:26 +0000</pubDate>
+    </item>    <item>
+      <title>Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS</title>
+      <link>https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222</link>
+      <description>
+        <![CDATA['One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells <span data-lab-italic_desktop="italic" class="italic m-italic">The Reg</span>]]>
+      </description>
+      <source:markdown>&#39;One of the most dangerous vulnerabilities I’ve seen in my career,&#39; ThreatLocker CEO tells The Reg</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314340&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316222</guid>
+      <category>security</category>
+      <pubDate>Fri, 11 Dec 2026 19:31:02 +0000</pubDate>
+    </item>    <item>
+      <title>Historical Wind Tunnel Gallery</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1072639</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <pubDate>Fri, 11 Dec 2026 19:22:28 +0000</pubDate>
+    </item>    <item>
+      <title>GitLab caught prompt-injecting its users with instructions to use its tools, follow rules</title>
+      <link>https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189</link>
+      <description>
+        <![CDATA[Repo slinger softens prompt language but leaves admins without an opt-out]]>
+      </description>
+      <source:markdown>Repo slinger softens prompt language but leaves admins without an opt-out</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=4093858&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316189</guid>
+      <category>security</category>
+      <pubDate>Fri, 11 Dec 2026 17:56:49 +0000</pubDate>
+    </item>    <item>
+      <title>GitHub &#39;deeply sorry&#39; after &#39;billing bug&#39; slices large fees from one-time donations to open source maintainers</title>
+      <link>https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149</link>
+      <description>
+        <![CDATA[A rounding error for Microsoft. A big deal for open source developers]]>
+      </description>
+      <source:markdown>A rounding error for Microsoft. A big deal for open source developers</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5309512&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316149</guid>
+      <category>saas</category>
+      <pubDate>Fri, 11 Dec 2026 17:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Basic Object Motion</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&#160;translates, or changes&#160;location, from one point to another. And an object&#160;rotates, or changes its&#160;attitude. In general, the motion of any object involves [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=947203</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:05:34 +0000</pubDate>
+    </item>    <item>
+      <title>Motion of Free Falling Object</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as the&#160;weight&#160;of the object. An object that is moving only because of the action of gravity is said to be&#160;free falling&#160;and its motion is described by Newton’s&#160;second law&#160;of [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=949010</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:04:57 +0000</pubDate>
+    </item>    <item>
+      <title>Free Fall without Air Resistance</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#160;g: \[\LARGE W=m\cdot g\ \] Free Falling the value of&#160;g&#160;is 9.8 [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\\[\\LARGE W=m\\cdot g\ \\\] Free Falling the value of g is 9.8 \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=949377</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:04:40 +0000</pubDate>
+    </item>    <item>
+      <title>Falling Object with Air Resistance</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the&#160;atmosphere&#160;is subjected to two external&#160;forces.&#160;The first force is the gravitational force, expressed as the&#160;weight&#160;of the object, and the second force is the aerodynamic&#160;drag&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass&#160;m&#160;of the object times the gravitational [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=949385</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:04:24 +0000</pubDate>
+    </item>    <item>
+      <title>Aircraft Motion – Newton’s first law</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion –&#160;Newton&#8217;s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three&#160;laws of motion&#160;in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=949403</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:03:30 +0000</pubDate>
+    </item>    <item>
+      <title>Aircraft Translations</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can&#160;translate, or change&#160;location, from one point to another. And an object can&#160;rotate, or change its&#160;attitude. In general, the motion of an object [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=949435</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:03:11 +0000</pubDate>
+    </item>    <item>
+      <title>Airplane Parts and Function</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another. Airplanes come in many&#160;different&#160;shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=950442</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:02:03 +0000</pubDate>
+    </item>    <item>
+      <title>Fuselage</title>
+      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/</link>
+      <description>
+        <![CDATA[BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another. Airplanes come in many&#160;different&#160;shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The&#160;fuselage, or body [&#8230;]]]>
+      </description>
+      <source:markdown>BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body \[…\]</source:markdown>
+      <dc:creator>Nancy Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=950457</guid>
+      <category>Beginners Guide to Aeronautics</category>
+      <category>Aeronautics STEM</category>
+      <pubDate>Fri, 11 Dec 2026 17:01:46 +0000</pubDate>
+    </item>    <item>
+      <title>Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike</title>
+      <link>https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155</link>
+      <description>
+        <![CDATA['Your system is failing, and yet you're getting more money']]>
+      </description>
+      <source:markdown>&#39;Your system is failing, and yet you&#39;re getting more money&#39;</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316184&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316155</guid>
+      <category>public sector</category>
+      <pubDate>Fri, 11 Dec 2026 16:25:00 +0000</pubDate>
+    </item>    <item>
+      <title>Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network</title>
+      <link>https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/</link>
+      <description>
+        <![CDATA[The Byzantine landmark in Turkey dates back 1,500 years, but some of the newly excavated passages may be older. Workers have so far removed debris from six chambers and nine tunnels]]>
+      </description>
+      <source:markdown>The Byzantine landmark in Turkey dates back 1,500 years, but some of the newly excavated passages may be older. Workers have so far removed debris from six chambers and nine tunnels</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/zn7vb6hjb4wviCS-WH2FmnpoJ74=/420x240/filters:focal(2696x1797:2697x1798)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bf/ccbfa0d4-1656-4039-b7e2-f646927957d8/gettyimages-2305432368.jpg" length="7058023" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:19:43 +0000</pubDate>
+    </item>    <item>
+      <title>The AI Avalanche Continues to Sweep Over Math</title>
+      <link>https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/</link>
+      <description>
+        <![CDATA[Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.            <p>The post <a href="https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/" target="_blank">The AI Avalanche Continues to Sweep Over Math</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
+      </description>
+      <source:markdown>Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.
+
+The post [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
+      <dc:creator>Konstantin Kakaes</dc:creator>
+      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169930</guid>
+      <category>Mathematics</category>
+      <pubDate>Fri, 11 Dec 2026 16:15:03 +0000</pubDate>
+    </item>    <item>
+      <title>Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit&#39;s SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.</source:markdown>
+      <dc:creator>Cath Everett</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316035&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316033</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>ShinyHunters FBI data raid affected 100,000+ people, congressman reveals</title>
+      <link>https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143</link>
+      <description>
+        <![CDATA[Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct]]>
+      </description>
+      <source:markdown>Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316165&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316143</guid>
+      <category>security</category>
+      <pubDate>Fri, 11 Dec 2026 15:48:14 +0000</pubDate>
+    </item>    <item>
+      <title>Scheduling to go: Designing a mobile calendar experience</title>
+      <link>https://blog.thunderbird.net/2026/12/scheduling-to-go-designing-a-mobile-calendar-experience/</link>
+      <description>
+        <![CDATA[<p>Hello friends of Thunderbird and users of Android mobile devices! We know Android users are ready for a mobile calendar that provides the autonomy and quality they expect from Thunderbird. Over the last quarter, we’ve taken up this task by designing the first form of an Android calendar offering. In this post I’ll be sharing [&#8230;]</p>
+        <p>The post <a href="https://blog.thunderbird.net/2026/12/scheduling-to-go-designing-a-mobile-calendar-experience/">Scheduling to go: Designing a mobile calendar experience</a> appeared first on <a href="https://blog.thunderbird.net">The Thunderbird Blog</a>.</p>]]>
+      </description>
+      <source:markdown>Hello friends of Thunderbird and users of Android mobile devices! We know Android users are ready for a mobile calendar that provides the autonomy and quality they expect from Thunderbird. Over the last quarter, we’ve taken up this task by designing the first form of an Android calendar offering. In this post I’ll be sharing \[…\]
+
+The post [Scheduling to go: Designing a mobile calendar experience](https://blog.thunderbird.net/2026/12/scheduling-to-go-designing-a-mobile-calendar-experience/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).</source:markdown>
+      <dc:creator>Jesse M</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.thunderbird.net/?p=4867</guid>
+      <category>Mobile</category>
+      <category>Thunderbird</category>
+      <category>Android</category>
+      <category>Calendar</category>
+      <pubDate>Fri, 11 Dec 2026 15:16:16 +0000</pubDate>
+    </item>    <item>
+      <title>This Squid&#39;s Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ</title>
+      <link>https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/</link>
+      <description>
+        <![CDATA[Scientists have long wondered how baby cephalopods' brains balloon so much so quickly. Now, a team has found that in at least one squid species, new neurons form in an organ tucked behind the creatures' eyes, then travel to the brain]]>
+      </description>
+      <source:markdown>Scientists have long wondered how baby cephalopods&#39; brains balloon so much so quickly. Now, a team has found that in at least one squid species, new neurons form in an organ tucked behind the creatures&#39; eyes, then travel to the brain</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/aeNKxg6Ts5DuMVLDsx5v5HVcHwc=/420x240/filters:focal(3600x2400:3601x2401)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/ee/13ee4939-6bd7-4a8d-8ad6-c1256c9c3958/squid-brain.jpg" length="5501272" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Isentropic Compression</title>
       <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/isentropic-compression/</link>
       <description>
@@ -128,6 +475,18 @@
       <category>Beginners Guide to Aeronautics</category>
       <category>Aeronautics STEM</category>
       <pubDate>Fri, 11 Dec 2026 14:18:25 +0000</pubDate>
+    </item>    <item>
+      <title>VIP passports exposed by Swiss cheese border security</title>
+      <link>https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083</link>
+      <description>
+        <![CDATA[Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals]]>
+      </description>
+      <source:markdown>Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=253170&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316083</guid>
+      <category>security</category>
+      <pubDate>Fri, 11 Dec 2026 14:01:00 +0000</pubDate>
     </item>    <item>
       <title>Server industry revenue nearly doubles as AI sucks the life out of everything else</title>
       <link>https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095</link>
@@ -280,18 +639,19 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <title>How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security</title>
       <link>https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/</link>
       <description>
-        <![CDATA[<p>WHY DO WE DO WHAT WE DO Most of Purism’s business model relies on providing a variety of products and services focused on privacy and security. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This [&#8230;]</p>
+        <![CDATA[<p>Most of Purism’s business model relies on providing a variety of products and services focused on privacy and cybersecurity. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This includes letting the customers control how and when their devices are used; which is why the launch of the <a href="https://puri.sm/pages/the-best-linux-phone-librem-5-v2/">Librem 5 v2 campaign</a> is significant in 2026.</p>
         <p>The post <a href="https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/">How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
       </description>
-      <source:markdown>WHY DO WE DO WHAT WE DO Most of Purism’s business model relies on providing a variety of products and services focused on privacy and security. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This \[…\]
+      <source:markdown>Most of Purism’s business model relies on providing a variety of products and services focused on privacy and cybersecurity. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This includes letting the customers control how and when their devices are used; which is why the launch of the [Librem 5 v2 campaign](https://puri.sm/pages/the-best-linux-phone-librem-5-v2/) is significant in 2026.
 
 The post [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security](https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/) appeared first on [Purism](https://puri.sm/).</source:markdown>
-      <dc:creator>Yavnika Khanna</dc:creator>
+      <dc:creator>Purism</dc:creator>
       <guid isPermaLink="false">cid://https://puri.sm/?p=87597</guid>
       <category>Civil Liberties</category>
       <category>Librem 5 v2</category>
-      <category>Miscellaneous</category>
       <category>Social Purpose</category>
+      <category>Privacy</category>
+      <category>Security</category>
       <pubDate>Fri, 11 Dec 2026 00:15:53 +0000</pubDate>
     </item>    <item>
       <title>Acorn Computers co-founder Chris Curry ushered in the Arm processor</title>
@@ -982,7 +1342,7 @@ The post [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millen
       </description>
       <source:markdown>Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify</source:markdown>
       <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=1683582&#38;width=800" length="0" type="image/jpeg" />
+      <enclosure url="https://image.theregister.com/?imageId=5316204&#38;width=800" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5315575</guid>
       <category>offbeat</category>
       <pubDate>Wed, 09 Dec 2026 14:45:00 +0000</pubDate>
@@ -2622,9 +2982,9 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <title>Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats</title>
       <link>https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/</link>
       <description>
-        <![CDATA[A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today]]>
+        <![CDATA[A set of reprinted 19th-century card designs shows that in Victorian England, season's greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today]]>
       </description>
-      <source:markdown>A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today</source:markdown>
+      <source:markdown>A set of reprinted 19th-century card designs shows that in Victorian England, season&#39;s greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today</source:markdown>
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/m7dz36rn6GMCni0hzGK6ZkoFunE=/420x240/filters:focal(540x391:541x392)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/03/2403bfe4-d24c-43cc-b9f8-d52920f3181f/froggy-crime-14087070-mary-evans-picture-library.jpg" length="91054" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/</guid>
       <pubDate>Fri, 04 Dec 2026 18:25:52 +0000</pubDate>
@@ -7367,474 +7727,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/</guid>
       <category>APOD</category>
       <pubDate>Sat, 21 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Amazon&#39;s split personality: AWS embraces bot commerce while main site enforces bans</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/20/amazons-split-personality-aws-embraces-bot-commerce-while-main-site-enforces-bans/5311493</link>
-      <description>
-        <![CDATA[Bot-based buying is here or not, depending on where you stand in the Amazon empire]]>
-      </description>
-      <source:markdown>Bot-based buying is here or not, depending on where you stand in the Amazon empire</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311499&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311493</guid>
-      <category>ai and ml</category>
-      <pubDate>Fri, 20 Nov 2026 23:41:14 +0000</pubDate>
-    </item>    <item>
-      <title>PHP 8.6: Things are gonna get a lot more strict around here</title>
-      <link>https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486</link>
-      <description>
-        <![CDATA[Like a parent disciplining a misbehaving child, PHP’s annual update clamps down on loose default behaviors to curb malicious hacker horseplay.]]>
-      </description>
-      <source:markdown>Like a parent disciplining a misbehaving child, PHP’s annual update clamps down on loose default behaviors to curb malicious hacker horseplay.</source:markdown>
-      <dc:creator>Joab Jackson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5247128&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311486</guid>
-      <category>devops</category>
-      <pubDate>Fri, 20 Nov 2026 23:28:47 +0000</pubDate>
-    </item>    <item>
-      <title>Purism Differentiator Series, Part 20: Releasing Source Code to the Public</title>
-      <link>https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/</link>
-      <description>
-        <![CDATA[<p>When we use a computer, we trust software to make decisions on our behalf. It stores our work, carries our messages, and helps run the services we depend on.</p>
-        <p>The post <a href="https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/">Purism Differentiator Series, Part 20: Releasing Source Code to the Public</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
-      </description>
-      <source:markdown>When we use a computer, we trust software to make decisions on our behalf. It stores our work, carries our messages, and helps run the services we depend on.
-
-The post [Purism Differentiator Series, Part 20: Releasing Source Code to the Public](https://puri.sm/posts/purism-differentiator-series-part-20-releasing-source-code-to-the-public/) appeared first on [Purism](https://puri.sm/).</source:markdown>
-      <dc:creator>Todd Weaver</dc:creator>
-      <guid isPermaLink="false">cid://https://puri.sm/?p=81207</guid>
-      <category>Differentiator Series</category>
-      <pubDate>Fri, 20 Nov 2026 22:45:57 +0000</pubDate>
-    </item>    <item>
-      <title>Curiosity Spots Drifting Twilight Clouds</title>
-      <link>https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/</link>
-      <description>
-        <![CDATA[Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds, called twilight clouds, which appear for only a short time each fall over Gale Crater, which it has been exploring for more than […]]]>
-      </description>
-      <source:markdown>Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds, called twilight clouds, which appear for only a short time each fall over Gale Crater, which it has been exploring for more than \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/</guid>
-      <category>Curiosity (Rover)</category>
-      <category>Mars Science Laboratory (MSL)</category>
-      <category>Photojournal</category>
-      <pubDate>Fri, 20 Nov 2026 22:27:05 +0000</pubDate>
-    </item>    <item>
-      <title>Visa, Mastercard theft included info useful for phishing, but not draining bank accounts, say researchers</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478</link>
-      <description>
-        <![CDATA[No financial details, but plenty of other clues]]>
-      </description>
-      <source:markdown>No financial details, but plenty of other clues</source:markdown>
-      <dc:creator>Jessica Lyons</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311482&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311478</guid>
-      <category>cyber-crime</category>
-      <pubDate>Fri, 20 Nov 2026 21:27:56 +0000</pubDate>
-    </item>    <item>
-      <title>One of Hilma af Klint&#39;s Amazingly Rare Abstract Paintings Sold for a Record $12.7 Million at Auction. But Should It Have Been on Sale at All?</title>
-      <link>https://www.smithsonianmag.com/smart-news/one-of-hilma-al-klint-amazingly-rare-abstract-painting-sold-for-a-record-12-million-at-auctionbut-should-it-have-been-on-sale-at-all-180989922/</link>
-      <description>
-        <![CDATA[After "Ser III No. 5," painted in 1920, sold for nearly 16 times its pre-sale estimate, critics charged that af Klint wanted to keep her "holy body of work" together in a temple, not spread across private collections]]>
-      </description>
-      <source:markdown>After &#34;Ser III No. 5,&#34; painted in 1920, sold for nearly 16 times its pre-sale estimate, critics charged that af Klint wanted to keep her &#34;holy body of work&#34; together in a temple, not spread across private collections</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/k0mFHtUC52-6Tn7q6wYYeseL4rY=/420x240/filters:focal(797x668:798x669)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2a/38/2a386351-72e8-4e11-9423-744c00f7e56e/hak_xlarge.jpeg" length="401441" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/one-of-hilma-al-klint-amazingly-rare-abstract-painting-sold-for-a-record-12-million-at-auctionbut-should-it-have-been-on-sale-at-all-180989922/</guid>
-      <pubDate>Fri, 20 Nov 2026 21:23:48 +0000</pubDate>
-    </item>    <item>
-      <title>New NASA Seed Funding Primes Small Businesses for Innovation</title>
-      <link>https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/</link>
-      <description>
-        <![CDATA[Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects, for a total investment of up to $171 million in seed [&#8230;]]]>
-      </description>
-      <source:markdown>Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects, for a total investment of up to $171 million in seed \[…\]</source:markdown>
-      <dc:creator>Abby Tabor</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1064187</guid>
-      <category>Research and Technology Mission Directorate</category>
-      <category>Ames Research Center</category>
-      <category>General</category>
-      <category>NASA Centers &#38; Facilities</category>
-      <category>Space Technology Mission Directorate</category>
-      <pubDate>Fri, 20 Nov 2026 20:46:14 +0000</pubDate>
-    </item>    <item>
-      <title>Signal slams door on prying AI agents to protect privacy</title>
-      <link>https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466</link>
-      <description>
-        <![CDATA[Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls]]>
-      </description>
-      <source:markdown>Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=227546&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311466</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 20:42:04 +0000</pubDate>
-    </item>    <item>
-      <title>A Roman Cup and Hundreds of Other Treasures Unearthed in This 2,000-Year-Old Tomb Reveal the Rich Exchange Network of an Ancient Asian Empire</title>
-      <link>https://www.smithsonianmag.com/smart-news/a-roman-cup-and-hundreds-other-treasures-unearthed-in-this-2000-year-old-tomb-reveal-the-rich-exchange-network-of-an-ancient-asian-empire-180989920/</link>
-      <description>
-        <![CDATA[The Xiongnu people dominated Central Asia for some 300 years. Now, a grave discovered in Mongolia has revealed the pastoral culture’s links to the Roman Empire, Han China and the Lelang Commandery]]>
-      </description>
-      <source:markdown>The Xiongnu people dominated Central Asia for some 300 years. Now, a grave discovered in Mongolia has revealed the pastoral culture’s links to the Roman Empire, Han China and the Lelang Commandery</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/6HW9hyM6eA86QAYKaGhv-sZxxKQ=/420x240/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a7/ab/a7aba059-db30-4732-9a53-4e3e9a6a4738/aerial-view-of-tomb.png" length="2428187" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-roman-cup-and-hundreds-other-treasures-unearthed-in-this-2000-year-old-tomb-reveal-the-rich-exchange-network-of-an-ancient-asian-empire-180989920/</guid>
-      <pubDate>Fri, 20 Nov 2026 20:22:42 +0000</pubDate>
-    </item>    <item>
-      <title>Rembrandt&#39;s &#39;Night Watch&#39; Is Teeming With Life. Researchers Reveal a Hidden World of Microbes All Over the Masterpiece</title>
-      <link>https://www.smithsonianmag.com/smart-news/rembrandt-night-watch-is-teeming-with-life-researchers-reveal-a-hidden-world-of-microbes-all-over-the-masterpiece-180989917/</link>
-      <description>
-        <![CDATA[Samples swabbed from the 17th-century painting reveal myriad microorganisms, including one perplexing bacterium that was first discovered at a Japanese sugar refinery in 2013]]>
-      </description>
-      <source:markdown>Samples swabbed from the 17th-century painting reveal myriad microorganisms, including one perplexing bacterium that was first discovered at a Japanese sugar refinery in 2013</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/FNOBHiMAtG0MFS1fzvZh4bMCXkU=/420x240/filters:focal(943x575:944x576)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/72/ea/72ea9a01-babf-4508-8e33-cbcd0fce540f/r1.jpg" length="334331" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/rembrandt-night-watch-is-teeming-with-life-researchers-reveal-a-hidden-world-of-microbes-all-over-the-masterpiece-180989917/</guid>
-      <pubDate>Fri, 20 Nov 2026 19:21:53 +0000</pubDate>
-    </item>    <item>
-      <title>For the First Time, Astronomers Witnessed a Giant Star Gobble Up Its Smaller Stellar Companion</title>
-      <link>https://www.smithsonianmag.com/smart-news/for-the-first-time-astronomers-witnessed-a-giant-star-gobble-up-its-smaller-stellar-companion-180989905/</link>
-      <description>
-        <![CDATA[The merger caused an eruption in late 2025, which researchers rushed to document using several ground- and space-based telescopes. With older data and the help of computer simulations, the team reconstructed the entire astrophysical process]]>
-      </description>
-      <source:markdown>The merger caused an eruption in late 2025, which researchers rushed to document using several ground- and space-based telescopes. With older data and the help of computer simulations, the team reconstructed the entire astrophysical process</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Fqi1_IsesKH1-ehXBcIwMw86SwI=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d4/ae/d4ae9780-62b1-4a07-a549-2e0b1b938e7f/smithsonian_feature_images_33.png" length="1458291" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/for-the-first-time-astronomers-witnessed-a-giant-star-gobble-up-its-smaller-stellar-companion-180989905/</guid>
-      <pubDate>Fri, 20 Nov 2026 19:21:50 +0000</pubDate>
-    </item>    <item>
-      <title>Nvidia’s journey to forge the one CPU SKU to rule them all</title>
-      <link>https://www.theregister.com/systems/2026/11/20/nvidias-journey-to-forge-the-one-cpu-sku-to-rule-them-all/5311438</link>
-      <description>
-        <![CDATA[A deeper look at Vera]]>
-      </description>
-      <source:markdown>A deeper look at Vera</source:markdown>
-      <dc:creator>Tobias Mann</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5228929&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311438</guid>
-      <category>systems</category>
-      <pubDate>Fri, 20 Nov 2026 18:45:50 +0000</pubDate>
-    </item>    <item>
-      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</title>
-      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
-      <description>
-        <![CDATA['Agents kept adapting for nearly a full day without human direction,' Amazon CISO said]]>
-      </description>
-      <source:markdown>&#39;Agents kept adapting for nearly a full day without human direction,&#39; Amazon CISO said</source:markdown>
-      <dc:creator>Jessica Lyons</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311400&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311382</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 17:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>An Isolated Group of Amazonian Hunter-Gatherers Made a Rare Request for Help From Outsiders, Raising Concerns About Forest Degradation</title>
-      <link>https://www.smithsonianmag.com/smart-news/an-isolated-group-of-amazonian-hunter-gatherers-made-a-rare-request-for-help-from-outsiders-raising-concerns-about-forest-degradation-180989909/</link>
-      <description>
-        <![CDATA[Around 20 members of the Indigenous Awá tribe emerged from the rainforest and received food from neighboring villagers. The group has not made contact with the outside world in decades, so experts say deforestation may have left these individuals with no other option]]>
-      </description>
-      <source:markdown>Around 20 members of the Indigenous Awá tribe emerged from the rainforest and received food from neighboring villagers. The group has not made contact with the outside world in decades, so experts say deforestation may have left these individuals with no other option</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/fuidE1CEcxEADrC1YQhRldcFDxU=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cb/0b/cb0ba54b-8d6d-464a-b0a7-0f08a5a564b7/awa-main.png" length="1879935" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/an-isolated-group-of-amazonian-hunter-gatherers-made-a-rare-request-for-help-from-outsiders-raising-concerns-about-forest-degradation-180989909/</guid>
-      <pubDate>Fri, 20 Nov 2026 17:08:26 +0000</pubDate>
-    </item>    <item>
-      <title>Dutch data watchdog highlights safety issues with AI glasses</title>
-      <link>https://www.theregister.com/security/2026/11/20/dutch-data-watchdog-highlights-safety-issues-with-ai-glasses/5311345</link>
-      <description>
-        <![CDATA[Devices found to misinterpret medication instructions and other scenarios impacting human safety]]>
-      </description>
-      <source:markdown>Devices found to misinterpret medication instructions and other scenarios impacting human safety</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5308699&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311345</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 16:44:00 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center</title>
-      <link>https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/</link>
-      <description>
-        <![CDATA[Employees contributing to NASA’s mission at the agency’s Stennis Space Center near Bay St. Louis, Mississippi, were recognized during the center’s Honor Awards ceremony on Nov. 18.&#160;&#160; Presenting the awards were Christine Powell, NASA Stennis center director, and Jeremy Parsons, the agency’s Artemis program manager responsible for management and oversight of NASA’s initiative to return [&#8230;]]]>
-      </description>
-      <source:markdown>Employees contributing to NASA’s mission at the agency’s Stennis Space Center near Bay St. Louis, Mississippi, were recognized during the center’s Honor Awards ceremony on Nov. 18.   Presenting the awards were Christine Powell, NASA Stennis center director, and Jeremy Parsons, the agency’s Artemis program manager responsible for management and oversight of NASA’s initiative to return \[…\]</source:markdown>
-      <dc:creator>LaToya Dean</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1066962</guid>
-      <category>Stennis Space Center</category>
-      <pubDate>Fri, 20 Nov 2026 16:27:46 +0000</pubDate>
-    </item>    <item>
-      <title>AI boom threatens circuit board crunch to rival pandemic-era chip shortage</title>
-      <link>https://www.theregister.com/systems/2026/11/20/ai-boom-threatens-circuit-board-crunch-to-rival-pandemic-era-chip-shortage/5311335</link>
-      <description>
-        <![CDATA[Trade body warns automotive, medical, and defense orders are being crowded out, with relief unlikely before mid-2028]]>
-      </description>
-      <source:markdown>Trade body warns automotive, medical, and defense orders are being crowded out, with relief unlikely before mid-2028</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=247172&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311335</guid>
-      <category>systems</category>
-      <pubDate>Fri, 20 Nov 2026 16:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Curiosity Mars Rover Collects Samples</title>
-      <link>https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/</link>
-      <description>
-        <![CDATA[This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. Learn more [&#8230;]]]>
-      </description>
-      <source:markdown>This Nov. 16 collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. Learn more \[…\]</source:markdown>
-      <dc:creator>HQ Web Team</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1066844</guid>
-      <pubDate>Fri, 20 Nov 2026 15:53:24 +0000</pubDate>
-    </item>    <item>
-      <title>Librem 5 v2 Campaign Builds Early Momentum at 100 Orders</title>
-      <link>https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/</link>
-      <description>
-        <![CDATA[<p>A new smartphone campaign has reached a memorable early milestone. Following its public launch on November 17, Purism’s Librem 5 v2 crowdfunding campaign has the first 100 of its 2,500-order goal. That early progress signals interest in a different vision for mobile technology: one built around user control, open software, and digital independence. </p>
-        <p>The post <a href="https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/">Librem 5 v2 Campaign Builds Early Momentum at 100 Orders</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
-      </description>
-      <source:markdown>A new smartphone campaign has reached a memorable early milestone. Following its public launch on November 17, Purism’s Librem 5 v2 crowdfunding campaign has the first 100 of its 2,500-order goal. That early progress signals interest in a different vision for mobile technology: one built around user control, open software, and digital independence.
-
-The post [Librem 5 v2 Campaign Builds Early Momentum at 100 Orders](https://puri.sm/posts/librem-5-v2-campaign-builds-early-momentum-at-100-orders/) appeared first on [Purism](https://puri.sm/).</source:markdown>
-      <dc:creator>Purism</dc:creator>
-      <guid isPermaLink="false">cid://https://puri.sm/?p=87390</guid>
-      <category>Librem 5 v2</category>
-      <category>Crowdfunding</category>
-      <pubDate>Fri, 20 Nov 2026 15:16:47 +0000</pubDate>
-    </item>    <item>
-      <title>&#39;Critical&#39; 1970s-era Fujitsu UK police system could remain unsupported for three years</title>
-      <link>https://www.theregister.com/public-sector/2026/11/20/critical-1970s-era-fujitsu-uk-police-system-could-remain-unsupported-for-three-years/5311322</link>
-      <description>
-        <![CDATA[Home Office needs more time with the PNC, which began life more than 50 years ago]]>
-      </description>
-      <source:markdown>Home Office needs more time with the PNC, which began life more than 50 years ago</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311357&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311322</guid>
-      <category>public sector</category>
-      <pubDate>Fri, 20 Nov 2026 15:12:00 +0000</pubDate>
-    </item>    <item>
-      <title>Nine-Pound Eagles Seem to Be Hunting 60-Pound Baboons in Africa—Hinting the Predators May Have Gone After Our Ancestors, Too</title>
-      <link>https://www.smithsonianmag.com/smart-news/nine-pound-eagles-seem-to-be-hunting-60-pound-baboons-in-africa-hinting-the-predators-may-have-gone-after-our-ancestors-too-180989906/</link>
-      <description>
-        <![CDATA[In northeastern Chad, researchers found evidence of Verreaux's eagles attacking full-grown olive baboons weighing as much as a small human. The findings suggest early hominins had to watch out for ambushes from the sky, which may have shaped their evolution]]>
-      </description>
-      <source:markdown>In northeastern Chad, researchers found evidence of Verreaux&#39;s eagles attacking full-grown olive baboons weighing as much as a small human. The findings suggest early hominins had to watch out for ambushes from the sky, which may have shaped their evolution</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/ptPuoxW8dU3mOK_y1B-HD4jEsq4=/420x240/filters:focal(937x794:938x795)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/59/de/59dea551-30c4-4712-8fcb-7345cf5bb84e/1-eagles_hobaiter_baboons.jpg" length="828196" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/nine-pound-eagles-seem-to-be-hunting-60-pound-baboons-in-africa-hinting-the-predators-may-have-gone-after-our-ancestors-too-180989906/</guid>
-      <pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Network Researchers Nail Down Theory of ‘Perfect Resilience’</title>
-      <link>https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/</link>
-      <description>
-        <![CDATA[When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame.            <p>The post <a href="https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/" target="_blank">Network Researchers Nail Down Theory of ‘Perfect Resilience’</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
-      </description>
-      <source:markdown>When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame.
-
-The post [Network Researchers Nail Down Theory of ‘Perfect Resilience’](https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
-      <dc:creator>Ben Brubaker</dc:creator>
-      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169214</guid>
-      <category>Computer Science</category>
-      <pubDate>Fri, 20 Nov 2026 14:50:41 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft&#39;s last non-security preview of 2026 packs a punch</title>
-      <link>https://www.theregister.com/os-platforms/2026/11/20/microsofts-last-non-security-preview-of-2026-packs-a-punch/5311300</link>
-      <description>
-        <![CDATA[Windows Search gets a makeover, while Hello lights up dim rooms]]>
-      </description>
-      <source:markdown>Windows Search gets a makeover, while Hello lights up dim rooms</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5238981&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311300</guid>
-      <category>os platforms</category>
-      <pubDate>Fri, 20 Nov 2026 14:28:00 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft suggests Registry hack to work around hotpatch woes</title>
-      <link>https://www.theregister.com/os-platforms/2026/11/20/microsoft-suggests-registry-hack-to-work-around-hotpatch-woes/5311279</link>
-      <description>
-        <![CDATA[App problems in Windows after default hotpatching? Who could have foreseen that?]]>
-      </description>
-      <source:markdown>App problems in Windows after default hotpatching? Who could have foreseen that?</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311310&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311279</guid>
-      <category>os platforms</category>
-      <pubDate>Fri, 20 Nov 2026 13:39:00 +0000</pubDate>
-    </item>    <item>
-      <title>Teeth Discovered in Two Chinese Caves Are Rewriting the Story of Homo Erectus, an Ancient Human Ancestor That May Have Been More Capable Than We Thought</title>
-      <link>https://www.smithsonianmag.com/smart-news/teeth-discovered-in-two-chinese-caves-are-rewriting-the-story-of-homo-erectus-an-ancient-human-ancestor-that-may-have-been-more-capable-than-we-thought-180989913/</link>
-      <description>
-        <![CDATA[One new study suggests that the species persisted in mainland Asia for 216,000 years longer than previously thought. Another says Homo erectus was capable of living in a tropical rainforest, a discovery that turns a common extinction theory "on its head," according to one researcher]]>
-      </description>
-      <source:markdown>One new study suggests that the species persisted in mainland Asia for 216,000 years longer than previously thought. Another says Homo erectus was capable of living in a tropical rainforest, a discovery that turns a common extinction theory &#34;on its head,&#34; according to one researcher</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/50R6dZlfhE9gLxXSjGF-9TKF6fE=/420x240/filters:focal(2592x1728:2593x1729)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/09/e4/09e4beed-edb1-4b6d-87ae-97771d6e8d21/img9-excavating_in_baxian.jpg" length="8198564" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/teeth-discovered-in-two-chinese-caves-are-rewriting-the-story-of-homo-erectus-an-ancient-human-ancestor-that-may-have-been-more-capable-than-we-thought-180989913/</guid>
-      <pubDate>Fri, 20 Nov 2026 13:10:00 +0000</pubDate>
-    </item>    <item>
-      <title>AI could open wallets where ERP upgrade pitches can&#39;t, says PwC</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/20/ai-could-open-wallets-where-erp-upgrade-pitches-cant-says-pwc/5311221</link>
-      <description>
-        <![CDATA[Consultancy argues a 'clean core' makes agents easier to deploy – but Kingfisher is taking a different route]]>
-      </description>
-      <source:markdown>Consultancy argues a &#39;clean core&#39; makes agents easier to deploy – but Kingfisher is taking a different route</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311243&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311221</guid>
-      <category>ai and ml</category>
-      <pubDate>Fri, 20 Nov 2026 12:47:00 +0000</pubDate>
-    </item>    <item>
-      <title>Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand</title>
-      <link>https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292</link>
-      <description>
-        <![CDATA[Notice's existence can be acknowledged without harming national security, but its precise demands remain under wraps]]>
-      </description>
-      <source:markdown>Notice&#39;s existence can be acknowledged without harming national security, but its precise demands remain under wraps</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5220278&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311292</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 12:18:19 +0000</pubDate>
-    </item>    <item>
-      <title>Georgia O&#39;Keeffe Is Famous for Painting Flowers and Deserts. Why Have We Forgotten Her Obsession With American Architecture?</title>
-      <link>https://www.smithsonianmag.com/smart-news/georgia-okeeffe-is-famous-for-painting-flowers-and-deserts-why-have-we-forgotten-her-obsession-with-american-architecture-180989911/</link>
-      <description>
-        <![CDATA[Featuring nearly 40 artworks, a new exhibition at the Detroit Institute of Arts spotlights the artist's mesmerizing portrayals of the built environment, from rural farmhouses to city skyscrapers]]>
-      </description>
-      <source:markdown>Featuring nearly 40 artworks, a new exhibition at the Detroit Institute of Arts spotlights the artist&#39;s mesmerizing portrayals of the built environment, from rural farmhouses to city skyscrapers</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/S5Jxmelf8CJ9-FKTXr-PS2kUkjc=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/82/4d/824d8de7-37a5-442b-bffe-668027a7007c/okeeffe.jpg" length="393296" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/georgia-okeeffe-is-famous-for-painting-flowers-and-deserts-why-have-we-forgotten-her-obsession-with-american-architecture-180989911/</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Windows 11 passkey bug cries failure after successful sign-in</title>
-      <link>https://www.theregister.com/security/2026/11/20/windows-11-passkey-bug-cries-failure-after-successful-sign-in/5311263</link>
-      <description>
-        <![CDATA[Optional update fixes misleading Android error for versions 25H2 and 26H2]]>
-      </description>
-      <source:markdown>Optional update fixes misleading Android error for versions 25H2 and 26H2</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5289791&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311263</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 11:09:44 +0000</pubDate>
-    </item>    <item>
-      <title>The history behind the x86 CPU: from 4004 to 486</title>
-      <link>https://www.osnews.com/story/146445/the-history-behind-the-x86-cpu-from-4004-to-486/</link>
-      <description>
-        <![CDATA[Why is x86 little-endian? Why are the registers called AX, BX, CX, and DX? Why do DOS programmers write addresses like A000:0000, and why does a modern PC still wake up pretending to be a chip from 1978? The answers are not in the datasheets. They are in the story of how each chip was born. ↫ Gustavo Pezzi The x86 is like an archaeological dig site that&#8217;s been dug in the 1800, before modern standards of dig sites were established to preserve context.]]>
-      </description>
-      <source:markdown>Why is x86 little-endian? Why are the registers called AX, BX, CX, and DX? Why do DOS programmers write addresses like A000:0000, and why does a modern PC still wake up pretending to be a chip from 1978? The answers are not in the datasheets. They are in the story of how each chip was born. ↫ Gustavo Pezzi The x86 is like an archaeological dig site that’s been dug in the 1800, before modern standards of dig sites were established to preserve context.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146445</guid>
-      <category>Intel</category>
-      <pubDate>Fri, 20 Nov 2026 10:20:32 +0000</pubDate>
-    </item>    <item>
-      <title>FreeBSD GUS: RCU’s cool cousin</title>
-      <link>https://www.osnews.com/story/146443/freebsd-gus-rcus-cool-cousin/</link>
-      <description>
-        <![CDATA[FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that&#8217;s also been adopted by XNU that hasn&#8217;t really been well-documented outside of code comments, and I thought it would&#8217;ve been interesting to write about it. ↫ Loïc Grégoire Some light reading for the weekend.]]>
-      </description>
-      <source:markdown>FreeBSD has a pretty neat safe memory reclamation scheme (something akin to RCU), that’s also been adopted by XNU that hasn’t really been well-documented outside of code comments, and I thought it would’ve been interesting to write about it. ↫ Loïc Grégoire Some light reading for the weekend.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146443</guid>
-      <category>FreeBSD</category>
-      <pubDate>Fri, 20 Nov 2026 10:09:17 +0000</pubDate>
-    </item>    <item>
-      <title>Ubuntu Core Desktop targets 28.04 debut, with default status in its sights</title>
-      <link>https://www.theregister.com/os-platforms/2026/11/20/ubuntu-core-desktop-targets-2804-debut-with-default-status-in-its-sights/5310837</link>
-      <description>
-        <![CDATA[Canonical's stretch goal is to make the immutable OS standard in 30.04 – without retiring the traditional distro]]>
-      </description>
-      <source:markdown>Canonical&#39;s stretch goal is to make the immutable OS standard in 30.04 – without retiring the traditional distro</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5252431&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5310837</guid>
-      <category>os platforms</category>
-      <pubDate>Fri, 20 Nov 2026 09:29:00 +0000</pubDate>
-    </item>    <item>
-      <title>This gas station drug acts like opioids. It’s getting harder to buy</title>
-      <link>https://www.npr.org/2026/11/20/nx-s1-6045648/kratom-opioid-addiction-7-oh</link>
-      <description>
-        <![CDATA[Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0ed0c538-f450-4a92-9098-3795550ed618/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=0ed0c538-f450-4a92-9098-3795550ed618&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6045648&#38;p=510351&#38;d=854&#38;size=13669817" length="13669817" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://418e65da-a190-4639-8188-62907ff41159</guid>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Support tech fixed malware by charging client less for their services</title>
-      <link>https://www.theregister.com/personal-tech/2026/11/20/support-tech-fixed-malware-by-charging-client-less-for-their-services/5310959</link>
-      <description>
-        <![CDATA[‘I gave up at least $6,000 and I’d do it again’]]>
-      </description>
-      <source:markdown>‘I gave up at least $6,000 and I’d do it again’</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=252539&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5310959</guid>
-      <category>personal tech</category>
-      <pubDate>Fri, 20 Nov 2026 06:29:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 20 – V-G-R</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/</link>
-      <description>
-        <![CDATA[APODScienceAPODAPOD: 2026 November…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. V-G-R Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into [&#8230;]]]>
-      </description>
-      <source:markdown>APODScienceAPODAPOD: 2026 November…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. V-G-R Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/</guid>
-      <category>APOD</category>
-      <pubDate>Fri, 20 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Stormy Southwest Pacific</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/</link>
-      <description>
-        <![CDATA[Tropical Cyclone Xavier launched the basin’s storm season with a bang.]]>
-      </description>
-      <source:markdown>Tropical Cyclone Xavier launched the basin’s storm season with a bang.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/</guid>
-      <category>Earth Observatory</category>
-      <category>Extreme Weather Events</category>
-      <category>Moderate Resolution Imaging Spectroradiometer (MODIS)</category>
-      <pubDate>Fri, 20 Nov 2026 05:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>Big Tech&#39;s compliance with EU market rules is performative, consumer group says</title>
-      <link>https://www.theregister.com/legal/2026/11/20/big-techs-compliance-with-eu-market-rules-is-performative-consumer-group-says/5311066</link>
-      <description>
-        <![CDATA[BEUC urges Brussels to impose tougher penalties over alleged barriers to switching services and controlling personal data]]>
-      </description>
-      <source:markdown>BEUC urges Brussels to impose tougher penalties over alleged barriers to switching services and controlling personal data</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311087&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311066</guid>
-      <category>legal</category>
-      <pubDate>Fri, 20 Nov 2026 04:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>US let Nvidia and AMD sell bucketloads of chips to military-linked Chinese companies</title>
-      <link>https://www.theregister.com/legal/2026/11/20/us-let-nvidia-and-amd-sell-bucketloads-of-chips-to-military-linked-chinese-companies/5311200</link>
-      <description>
-        <![CDATA[Not many of the deals went through, but Chinese clouds no longer care about importing GPUs]]>
-      </description>
-      <source:markdown>Not many of the deals went through, but Chinese clouds no longer care about importing GPUs</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=236466&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311200</guid>
-      <category>legal</category>
-      <pubDate>Fri, 20 Nov 2026 04:04:56 +0000</pubDate>
-    </item>    <item>
-      <title>Flaws in VMware and KVM need attention, if you have time while fixing Java, PHP, and everything else</title>
-      <link>https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193</link>
-      <description>
-        <![CDATA[Critical Virtzilla bugs allow authentication bypass, as a nested virtualization issue got Digital Ocean ducking]]>
-      </description>
-      <source:markdown>Critical Virtzilla bugs allow authentication bypass, as a nested virtualization issue got Digital Ocean ducking</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=262623&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311193</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 00:57:45 +0000</pubDate>
-    </item>    <item>
-      <title>Germ Network infects Android, but in a good way</title>
-      <link>https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186</link>
-      <description>
-        <![CDATA[Bluesky's preferred encrypted messaging app allows multiple identities without tying you to a phone number]]>
-      </description>
-      <source:markdown>Bluesky&#39;s preferred encrypted messaging app allows multiple identities without tying you to a phone number</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311190&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311186</guid>
-      <category>security</category>
-      <pubDate>Fri, 20 Nov 2026 00:06:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

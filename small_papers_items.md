@@ -1,14 +1,34 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Fri, 11 Dec 2026 13:00:00 GMT
+pubDate: Fri, 11 Dec 2026 23:31:41 GMT
 aggregateOf: "small_papers.md"
-dateModified: Fri, 11 Dec 2026 14:52:16 GMT
-itemCount: 88
+dateModified: Sat, 12 Dec 2026 14:49:01 GMT
+itemCount: 86
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year)
+
+via Long Beach Post · 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
+
+Long Beach has been struggling to stop a stubborn rise in deadly crashes.
+
+The post [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [El Niño remains dangerous, but meteorologists are now split on whether it’s strongest on record](https://lbpost.com/news/el-nino/el-nino-strongest-on-record-dangerous)
+
+via Long Beach Post · 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114344/king-tide-011-077156-q1en57oc-906484-UeeiK0tQ-1024x648.jpg)
+
+Meteorologists agree this El Niño could power up even more and will continue to supercharge extreme weather globally for months to come.
+
+The post [El Niño remains dangerous, but meteorologists are now split on whether it’s strongest on record](https://lbpost.com/news/el-nino/el-nino-strongest-on-record-dangerous) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses](https://lbpost.com/news/city/divest-companies-genocide-ice-or-labor-environmental-abuses)
 
@@ -823,44 +843,4 @@ via Long Beach Post · 2026-11-22, updated 2026-11-25
 Neighbors rallied on Saturday, hoping to protect their homes from this year's supercharged tides. The worst are expected right around the holidays.
 
 The post [Ahead of extreme Thanksgiving tides, Naples fortifies its aging seawall with thousands of sandbags](https://lbpost.com/news/el-nino/thanksgiving-king-tides-naples-sandbages-flooding) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Thieves stole hundreds of thousands of Nikes, Crocs and tools in train heists, prosecutors say](https://lbpost.com/news/crime/thieves-stole-hundreds-of-thousands-of-nikes-crocs-and-tools-in-train-heists-prosecutors-say)
-
-via Long Beach Post · 2026-11-20, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/20134059/screenshot-2026-11-20-at-14016-pm-237506-curjrhva-185763-5rBw4Jmp.png)
-
-An indictment alleged that the group would disable the trains at a planned location by cutting the brake lines, then offload the goods onto rental trucks.
-
-The post [Thieves stole hundreds of thousands of Nikes, Crocs and tools in train heists, prosecutors say](https://lbpost.com/news/crime/thieves-stole-hundreds-of-thousands-of-nikes-crocs-and-tools-in-train-heists-prosecutors-say) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Experts Urge Travelers to Get a Flu Shot Before Thanksgiving](https://sanfernandosun.com/2026/11/20/experts-urge-travelers-to-get-a-flu-shot-before-thanksgiving/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-20, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/500_jonathan-weiner-md-cedars-sinai.jpg?fit=285%2C400&ssl=1)
-
-By Marni Usheroff Cedars-Sinai With flu activity increasing early this year in the U.S., particularly in the West and South, physicians are urging holiday travelers to get vaccinated before their \[…\]
-
-The post [Experts Urge Travelers to Get a Flu Shot Before Thanksgiving](https://sanfernandosun.com/2026/11/20/experts-urge-travelers-to-get-a-flu-shot-before-thanksgiving/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [They voted to replace César Chavez’s name on their school and chose a symbol of rebirth](https://lbpost.com/news/education/cesar-chavez-new-name-school-monarca)
-
-via Long Beach Post · 2026-11-20, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/20082847/6-15-26-walls-7-929829-wnhgbadk-241618-6bsdcqmh-055214-gpcynryk-504484-mKrkArjS-1024x485.jpg)
-
-The disgraced labor leader was replaced with a name that evokes resilience and strength and tells a story of movement across borders and language.
-
-The post [They voted to replace César Chavez’s name on their school and chose a symbol of rebirth](https://lbpost.com/news/education/cesar-chavez-new-name-school-monarca) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Body camera footage shows how police responded when ICE called for help in North Long Beach](https://lbpost.com/news/immigration/ice-police-help-broke-arm-north-long-beach)
-
-via Long Beach Post · 2026-11-20, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/19193029/oct-17ice-nlb-screenshot-2026-11-19-at-55553-pm-899592-vupgpl5y-893747-ovhjlq9u-2048x820-236608-xi7bg9bb-074942-zonrhvgz-995975-8b3c6ytm-291132-5wIENUXr-1024x410.jpg)
-
-The footage gives a new, close-up look at a viral incident where ICE agents are accused of breaking a U.S. citizens arm before neighbors surrounded them.
-
-The post [Body camera footage shows how police responded when ICE called for help in North Long Beach](https://lbpost.com/news/immigration/ice-police-help-broke-arm-north-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

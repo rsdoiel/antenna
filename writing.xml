@@ -5,7 +5,7 @@
     <title><![CDATA[Writing]]></title>
     <description><![CDATA[Writing and writing tools.]]></description>
     <link>https://rsdoiel.github.io/antenna/writing.xml</link>
-    <lastBuildDate>11 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>12 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -156,46 +156,6 @@ The post [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/
       <source:markdown>You can now set a game filter on your [profile](https://ifdb.org/editprofile) to hide games you don&#39;t want to see, using IFDB&#39;s [search prefixes](https://ifdb.org/search). For example, **-tag:horror language:en** hides games tagged &#34;horror&#34; and shows only games in English. While you&#39;re logged in, the filter applies to the home page, the &#34;New on IFDB&#34; lists, and search results, and each of those pages links to the same results without it.</source:markdown>
       <guid isPermaLink="false">cid://https://ifdb.org/news?item=170</guid>
       <pubDate>Sat, 21 Nov 2026 19:58:29 +0000</pubDate>
-    </item>    <item>
-      <title>Are changes coming to Section 121?</title>
-      <link>https://www.authorsalliance.org/2026/11/20/are-changes-coming-to-section-121/</link>
-      <description>
-        <![CDATA[Clarifying copyright law to explicitly permit remediation and cross-border lending of copyrighted works is necessary and important. But remediation is a workaround for a publishing system that wasn't built with accessibility in mind. What if U.S. law could compel the production of works in accessible formats from the start?]]>
-      </description>
-      <source:markdown>Clarifying copyright law to explicitly permit remediation and cross-border lending of copyrighted works is necessary and important. But remediation is a workaround for a publishing system that wasn&#39;t built with accessibility in mind. What if U.S. law could compel the production of works in accessible formats from the start?</source:markdown>
-      <dc:creator>Authors Alliance</dc:creator>
-      <guid isPermaLink="false">cid://https://www.authorsalliance.org/?p=13187</guid>
-      <category>Blog</category>
-      <category>Copyright Act at 50</category>
-      <category>Law and Policy</category>
-      <category>News</category>
-      <category>Access to Justice</category>
-      <category>Accessibility</category>
-      <category>ADA</category>
-      <category>ARL</category>
-      <category>Chafee Amendment</category>
-      <category>International law</category>
-      <category>Limitations and Exceptions</category>
-      <category>Marrakesh Treaty</category>
-      <category>SCCR</category>
-      <category>Section 121</category>
-      <category>WIPO</category>
-      <pubDate>Fri, 20 Nov 2026 19:13:49 +0000</pubDate>
-    </item>    <item>
-      <title>The Big Amici Party in the OpenAI Copyright Infringement Litigation</title>
-      <link>https://www.authorsalliance.org/2026/11/20/the-big-amici-party-in-the-openai-copyright-infringement-litigation/</link>
-      <description>
-        <![CDATA[Recently, we filed an amicus brief in In re OpenAI Copyright Infringement Litigation, explaining why “market dilution,” a novel theory [&#8230;]]]>
-      </description>
-      <source:markdown>Recently, we filed an amicus brief in In re OpenAI Copyright Infringement Litigation, explaining why “market dilution,” a novel theory \[…\]</source:markdown>
-      <dc:creator>Anna Kang</dc:creator>
-      <guid isPermaLink="false">cid://https://www.authorsalliance.org/?p=13182</guid>
-      <category>Blog</category>
-      <category>Artificial Intelligence</category>
-      <category>Copyright</category>
-      <category>Fair Use</category>
-      <category>openai</category>
-      <pubDate>Fri, 20 Nov 2026 16:18:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

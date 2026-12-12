@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Columns</title>
-        <dateCreated>11 Dec 26 06:50 -0800</dateCreated>
+        <dateCreated>12 Dec 26 06:47 -0800</dateCreated>
     </head>
     <body>
         <outline text="404 Media Group" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/,https://www.404media.co/rss/" description="404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox." url="https://www.404media.co/rss/"></outline>
@@ -190,7 +190,7 @@
         <outline text="Johan Brandhorst blog" type="rss" xmlUrl="https://jbrandhorst.com/post/index.xml" htmlUrl="https://jbrandhorst.com/post/,https://jbrandhorst.com/post/index.xml" description="Recent content in Blog on Go Ahead" url="https://jbrandhorst.com/post/index.xml"></outline>
         <outline text="John Naughton&#39;s online diary" type="rss" xmlUrl="https://memex.naughtons.org/feed/" htmlUrl="https://memex.naughtons.org,https://memex.naughtons.org/feed/" description="John Naughton&#39;s online diary" url="https://memex.naughtons.org/feed/"></outline>
         <outline text="John Osterhout" type="rss" xmlUrl="http://johnosterhout.com/feed/" htmlUrl="http://johnosterhout.com,http://johnosterhout.com/feed/" description="Photography, Books, and Flipped Chemistry" url="http://johnosterhout.com/feed/"></outline>
-        <outline text="John&#39;s World Wide Wall Display" type="rss" category="Education,Educational Technology" xmlUrl="http://feeds.feedburner.com/johnjohnston" htmlUrl="https://johnjohnston.info/blog,https://johnjohnston.info/blog/category/wwwd/feed/" description="Teaching, ict, and suchlike" url="https://johnjohnston.info/blog/category/wwwd/feed/"></outline>
+        <outline text="John&#39;s World Wide Wall Display" type="rss" xmlUrl="http://feeds.feedburner.com/johnjohnston" htmlUrl="https://johnjohnston.info/blog,https://johnjohnston.info/blog/category/wwwd/feed/" description="Teaching, ict, and suchlike" url="https://johnjohnston.info/blog/category/wwwd/feed/"></outline>
         <outline text="Jonathon Cheung" type="rss" xmlUrl="https://medium.com/feed/@jacheung415" htmlUrl="https://medium.com/@jacheung415?source=rss-8229a3dad301------2,https://medium.com/@jacheung415/feed" description="Stories by Jonathan Cheung on Medium" url="https://medium.com/@jacheung415/feed"></outline>
         <outline text="Joseph Fieber blog" type="rss" xmlUrl="https://josephfieber.com/blog" htmlUrl="https://josephfieber.com/blog,https://josephfieber.com/blog.rss" description="Blog posts by Joseph Fieber" url="https://josephfieber.com/blog.rss"></outline>
         <outline text="Joss Whittle, The rantings of a mad scientist" type="rss" xmlUrl="http://l2program.co.uk/feed" htmlUrl="http://l2program.co.uk,http://l2program.co.uk/feed" description="The rantings of a lunatic Scientist" url="http://l2program.co.uk/feed"></outline>

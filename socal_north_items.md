@@ -1,14 +1,98 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Fri, 11 Dec 2026 13:00:00 GMT
+pubDate: Sat, 12 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Fri, 11 Dec 2026 14:52:18 GMT
-itemCount: 278
+dateModified: Sat, 12 Dec 2026 14:49:02 GMT
+itemCount: 275
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [That TikTok trend if playing music with animals? This guy did that decades ago](https://laist.com/news/los-angeles-activities/playing-music-with-orcas)
+
+via The LAist · 2026-12-12
+
+And you can meet Jim Nollman in Glassell Park for a talk and listening session Monday.
+
+## [The World Famous Crochet Museum started with 2 poodles. Now it's a Joshua Tree roadside icon](https://laist.com/news/los-angeles-activities/world-famous-crochet-museum-joshua-tree-art-queen)
+
+via The LAist · 2026-12-12
+
+Artist Shari Elf's collection of nearly 1,000 handmade characters lives in an old photo kiosk on Highway 62, and a nonprofit just made sure it's staying put.
+
+## [KROQ's Almost Acoustic Christmas hits 35. We talk to Kevin Ryder of 'Kevin & Bean'](https://laist.com/news/los-angeles-activities/kevin-ryder-kroq-almost-acoustic-christmas)
+
+via The LAist · 2026-12-12
+
+Kevin Ryder is KROQ’s afternoon host. He takes us the behind-the-scenes of the annual benefit show, which hits the Kia Forum on Saturday.
+
+## [Senate passes stopgap bill to extend government funding, averting a shutdown](https://laist.com/news/politics/senate-passes-government-funding-avoiding-shutdown)
+
+via The LAist · 2026-12-12
+
+The legislation extends most government funding at current levels for three months.
+
+## [Orange County Supervisor asks for help to keep John Wayne Airport name](https://laist.com/news/politics/orange-county-supervisor-asks-for-help-to-keep-john-wayne-airport-name)
+
+via The LAist · 2026-12-12
+
+Earlier this month, the board voted to remove John Wayne’s name from the airport. An uproar followed.
+
+## [Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90](https://laist.com/news/education/robert-singleton-a-freedom-rider-who-shaped-african-american-studies-at-ucla-dies-at-90)
+
+via The LAist · 2026-12-12
+
+Robert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student, has died.
+
+## [Inglewood officials say the 'Bermuda Triangle of accidents' doesn't have a speeding problem](https://laist.com/news/transportation/inglewood-officials-bermuda-triangle-of-accidents-speeding)
+
+via The LAist · 2026-12-12
+
+Study finds that most motorists travel within the posted speed limit at 8th Avenue and 79th Street but residents disagree.
+
+## [LA Mayor-elect Nithya Raman announces first hires. And they’re all women](https://laist.com/news/politics/nithya-raman-los-angeles-mayor-first-hires)
+
+via The LAist · 2026-12-11
+
+The incoming mayor announced seven members of her senior leadership team on Friday.
+
+## [Cannabis owners in LA look to Mayor-elect Raman for help to keep legal shops operating](https://laist.com/news/politics/mayor-nithya-raman-cannabis-shops-help-los-angeles)
+
+via The LAist · 2026-12-11
+
+Raman shared plans during her campaign that included cutting city cannabis taxes and cracking down on unlicensed shops.
+
+## [California schools still rely heavily on underprepared teachers despite $1.7B investment](https://laist.com/news/education/california-schools-rely-heavily-on-underprepared-teachers-despite-investment)
+
+via The LAist · 2026-12-11
+
+Nearly 1 in 6 students in California were taught by a teacher who lacked the appropriate credentials and training to teach that class in 2024-25.
+
+## [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Flights](https://lataco.com/ice-watch-california-city-retaliation)
+
+via L. A. Taco · 2026-12-11
+
+On December 21, actions will take place at airports in the following cities: Seattle, Portland, San Francisco, San Jose, Denver, Sacramento, Los Angeles, Burbank, San Diego, and Stockton. Details are still being finalized.
+
+The post [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Flights](https://lataco.com/ice-watch-california-city-retaliation) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Available At Whittier’s First Official Cheese Shop](https://lataco.com/kurobuta-jambon-beurre-and-burrata-smothered-disco-fries-now-available-at-whittiers-first-official-cheese-shop)
+
+via L. A. Taco · 2026-12-11
+
+The couple behind Uptown Provisions just soft-opened a new stand stocked with cheeses, charcuterie, and a few surprises. It's located inside a brewery, too.
+
+The post [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Available At Whittier’s First Official Cheese Shop](https://lataco.com/kurobuta-jambon-beurre-and-burrata-smothered-disco-fries-now-available-at-whittiers-first-official-cheese-shop) appeared first on [L.A. TACO](https://lataco.com).
+
+## [What Mexico’s Claudia Sheinbaum Can Teach L.A.’s Nithya Raman About Governing](https://lataco.com/sheinbaum-raman-reform)
+
+via L. A. Taco · 2026-12-11
+
+The people who elected Raman do not simply want a different mayor. They want a different city.
+
+The post [What Mexico’s Claudia Sheinbaum Can Teach L.A.’s Nithya Raman About Governing](https://lataco.com/sheinbaum-raman-reform) appeared first on [L.A. TACO](https://lataco.com).
 
 ## [Long Beach’s first permitted backyard restaurant is a Filipino burger stand on the Westside](https://laist.com/news/food/long-beachs-first-permitted-backyard-restaurant-is-a-filipino-burger-stand-on-the-westside)
 
@@ -30,7 +114,7 @@ Environmental justice groups and community advocates have denounced oil companie
 
 ## [Angelenos whose bodies went unclaimed were laid to rest. These neighbors honored them](https://laist.com/news/los-angeles-activities/los-angeles-unclaimed-dead-burial-ceremony-public-participation)
 
-via The LAist · 2026-12-10
+via The LAist · 2026-12-10, updated 2026-12-11
 
 It’s among the highest number laid to rest during the annual Ceremony of the Unclaimed Dead over at least the past 45 years.
 
@@ -82,6 +166,12 @@ via The LAist · 2026-12-10
 
 The temporary ordinance blocks building, rebuilding or expanding large cold-storage facilities for 45 days.
 
+## [How to watch, listen, attend the inauguration for LA's Mayor-elect Nithya Raman](https://laist.com/news/politics/how-to-watch-listen-attend-the-inauguration-for-las-mayor-elect-nithya-raman)
+
+via The LAist · 2026-12-10, updated 2026-12-12
+
+Raman win is one for the history books — she becomes the first South Asian mayor of the nation’s second-most populous city.
+
 ## [How to watch, listen, attend the inauguration for LA's Mayor-elect Nithya Raman](https://laist.com/how-to-watch-listen-attend-the-inauguration-for-las-mayor-elect-nithya-raman)
 
 via The LAist · 2026-12-10
@@ -90,19 +180,19 @@ Raman win is one for the history books — she becomes the first South Asian may
 
 ## [Is hojicha the next matcha? I went looking across LA to find out](https://laist.com/news/food/is-hojicha-the-next-matcha-los-angeles)
 
-via The LAist · 2026-12-10
+via The LAist · 2026-12-10, updated 2026-12-11
 
 Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on the same trajectory?
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-11
+via Vandenberg Base News · 2026-12-10, updated 2026-12-12
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
 ## [The End of L.A.’s Roscoe’s Era](https://lataco.com/roscoes-chicken-n-waffles-closes)
 
-via L. A. Taco · 2026-12-10
+via L. A. Taco · 2026-12-10, updated 2026-12-11
 
 Once an era-defining magnet for stars like Stevie Wonder, Kendrick, and Obama, the L.A. icon seemed to stagger after the tragic shooting of PnB Rock, higher prices, declining quality, and allegations of being in Trump’s corner.
 
@@ -118,7 +208,7 @@ The post [Cheers to 39 Years! Santa Clarita is Getting Ready for the Big 4-0!](h
 
 ## [Did UCLA end childcare over simple budget issues? In private, sex abuse problems also caused concern](https://laist.com/news/education/early-childhood-education-pre-k/ucla-childcare-closure-parents-faculty-sex-abuse-chancellor-frenk)
 
-via The LAist · 2026-12-10
+via The LAist · 2026-12-10, updated 2026-12-11
 
 Childcare advocates say that even as the university emphasized budget issues, its leader said behind closed doors that liability costs mattered too.
 
@@ -318,7 +408,7 @@ AI could displace 10 to 15 percent of labor hours over the next 10 to 15 years. 
 
 ## [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-10
+via L. A. Taco · 2026-12-08, updated 2026-12-11
 
 At least two deaths have occurred at this facility under the second Trump administration.
 
@@ -332,7 +422,7 @@ This year's Arctic Report Card finds climate change continues to warm the region
 
 ## [L.A.’s Six Most Legendary and Forgotten Punk Venues](https://lataco.com/old-los-angeles-punk-venues)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-10
+via L. A. Taco · 2026-12-08, updated 2026-12-11
 
 L.A. punk's early practitioners tell L.A. TACO their craziest tales about Darby Crash, Johnny Thunders, violent pits, and psycho cops at the legendary places that nurtured the scene.
 
@@ -358,7 +448,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-11
+via Vandenberg Base News · 2026-12-08, updated 2026-12-12
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -372,7 +462,7 @@ A new study finds that without new funding, about 10,500 units for chronically u
 
 ## [Investigations Newsletter: 11 Press Freedom Orgs Demand LAPD Drop Charges Against L.A. TACO Reporter](https://lataco.com/press-freedom-letter-charges)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-10
+via L. A. Taco · 2026-12-08, updated 2026-12-11
 
 This isn’t the first time the LAPD has been put on notice. Or the second. Or the third. But hopefully this is the first time that they make things right.
 
@@ -418,7 +508,7 @@ The judge appears only on screen in a tiny courtroom where no observers are allo
 
 ## [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide)
 
-via L. A. Taco · 2026-12-07, updated 2026-12-10
+via L. A. Taco · 2026-12-07, updated 2026-12-11
 
 Our city's independent vino merchants dish on their favorite picks to bring to a party or pair with your holiday meals, including California's "ACAB"-stamped white, a spiced Spanish vermouth, and a bottle of sparkling blueberry wine from Maine.
 
@@ -440,7 +530,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-11
+via Vandenberg Base News · 2026-12-07, updated 2026-12-12
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -516,7 +606,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-11
+via Vandenberg Base News · 2026-12-05, updated 2026-12-12
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -556,7 +646,7 @@ And here's what to watch for in their new terms.
 
 ## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-10
+via L. A. Taco · 2026-12-04, updated 2026-12-11
 
 For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
 
@@ -576,7 +666,7 @@ As an LA County resident, you should have a say in where transit dollars are spe
 
 ## [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-10
+via L. A. Taco · 2026-12-04, updated 2026-12-11
 
 Plus fish and chips with a nori twist, Armenian shawarma in the Valley, and a new European-Californian restaurant by a Guatemalan, Grammy-winning sound-man.
 
@@ -636,7 +726,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-11
+via Vandenberg Base News · 2026-12-03, updated 2026-12-12
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -864,7 +954,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-11
+via Vandenberg Base News · 2026-12-02, updated 2026-12-12
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -872,7 +962,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-11
+via Vandenberg Base News · 2026-12-02, updated 2026-12-12
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1175,7 +1265,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-11
+via Vandenberg Base News · 2026-11-28, updated 2026-12-12
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -1215,7 +1305,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-11
+via Vandenberg Base News · 2026-11-27, updated 2026-12-12
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1573,7 +1663,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-11
+via Vandenberg Base News · 2026-11-24, updated 2026-12-12
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1838,116 +1928,4 @@ Even Republican incumbents in the state legislature weren’t safe.
 via The LAist · 2026-11-21
 
 The changes would allow the Los Angeles City Council to override executive directives and remove general managers with a two-thirds vote.
-
-## [After mistrial, jury convicts man of starting the deadly 2025 Palisades Fire](https://laist.com/news/criminal-justice/after-mistrial-jury-convicts-man-of-starting-the-deadly-2025-palisades-fire)
-
-via The LAist · 2026-11-20
-
-His first federal case earlier this year ended in a mistrial.
-
-## [LA County study weighs keeping, shrinking or closing Whiteman Airport](https://laist.com/news/transportation/whiteman-airport-study-closure-la-county)
-
-via The LAist · 2026-11-20
-
-The study did not recommend a specific approach, but said safety improvements are needed now and that operating the airport the way it has been is losing money.
-
-## [CSU faculty could soon go on strike](https://laist.com/news/education/csu-faculty-could-soon-go-on-strike)
-
-via The LAist · 2026-11-20, updated 2026-11-21
-
-Around 97% of California Faculty Association members vote to authorize a strike.
-
-## [LA used to have 14 toilets on sidewalks across the city, now it's down to four. What happened?](https://laist.com/news/politics/la-used-to-have-14-toilets-on-sidewalks-across-the-city-now-its-down-to-four-what-happened)
-
-via The LAist · 2026-11-20
-
-City Councilmember Ysabel Jurado and Mayor-elect Nithya Raman have introduced a motion calling on the city to fix the problem.
-
-## [Our Nine Favorite Punk Movie Moments Filmed in L.A., Ranked](https://lataco.com/punk-movie-scenes-filmed-in-la)
-
-via L. A. Taco · 2026-11-20, updated 2026-11-28
-
-Spoilers ahead! From South L.A. to the Valley, from Downtown to the Westside, here's our guide to the locations of nine punk movie moments filmed in L.A.
-
-The post [Our Nine Favorite Punk Movie Moments Filmed in L.A., Ranked](https://lataco.com/punk-movie-scenes-filmed-in-la) appeared first on [L.A. TACO](https://lataco.com).
-
-## [LA has designated Nov. 22 as Kimchi Day. An entire festival is celebrating the dish this weekend](https://laist.com/news/los-angeles-activities/kimchi-festival-2026-arboretum-la-county)
-
-via The LAist · 2026-11-20, updated 2026-11-21
-
-The L.A. County Arboretum hosts its first-ever Kimchi Festival to celebrate California Kimchi Day.
-
-## [California budget analyst warns stock market crash poses risk of ballooning deficit](https://laist.com/news/politics/california-budget-analyst-warns-stock-market-crash-poses-risk-of-ballooning-deficit)
-
-via The LAist · 2026-11-20
-
-The state faces a projected $2 billion shortfall next year, but if the Nvidia slide signals a broader economic downturn to come, the effects would be far greater.
-
-## [Experts Urge Travelers to Get a Flu Shot Before Thanksgiving](https://sanfernandosun.com/2026/11/20/experts-urge-travelers-to-get-a-flu-shot-before-thanksgiving/)
-
-via San Fernando Sun · 2026-11-20, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/500_jonathan-weiner-md-cedars-sinai.jpg?fit=285%2C400&ssl=1)
-
-By Marni Usheroff Cedars-Sinai With flu activity increasing early this year in the U.S., particularly in the West and South, physicians are urging holiday travelers to get vaccinated before their \[…\]
-
-The post [Experts Urge Travelers to Get a Flu Shot Before Thanksgiving](https://sanfernandosun.com/2026/11/20/experts-urge-travelers-to-get-a-flu-shot-before-thanksgiving/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Experience An Ethiopian Coffee Ceremony On Pico and a Sexy Space For Ghanaian-Japanese Fusion On Sunset](https://lataco.com/ethiopian-coffee-ceremony)
-
-via L. A. Taco · 2026-11-20, updated 2026-11-26
-
-The beans are pan-roasted in the kitchen and brewed in a traditional clay jebena before being served to you and your friends.
-
-The post [Experience An Ethiopian Coffee Ceremony On Pico and a Sexy Space For Ghanaian-Japanese Fusion On Sunset](https://lataco.com/ethiopian-coffee-ceremony) appeared first on [L.A. TACO](https://lataco.com).
-
-## [A quake with a 4.2 magnitude struck near Commerce, rattling LA overnight](https://laist.com/news/climate-environment/earthquake-commerce-4-2)
-
-via The LAist · 2026-11-20
-
-We have the details on the shaking you just felt
-
-## [Suspects charged in brazen train heist ring that netted $22 million in cargo from major retailers](https://laist.com/news/criminal-justice/suspects-charged-in-brazen-train-heist-ring-that-netted-22-million-in-cargo-from-major-retailers)
-
-via The LAist · 2026-11-20
-
-More than a dozen people were charged Thursday with allegedly orchestrating a massive train heist operation to steal over $22 million in cargo.
-
-## [Why students might lose access to financial aid because of ‘low-quality’ online courses](https://laist.com/news/education/students-might-lose-access-to-financial-aid-because-of-low-quality-online-courses)
-
-via The LAist · 2026-11-20
-
-After a report on the heavy course loads of some part-time faculty, the community college chancellor is reviewing whether online professors are providing a quality education.
-
-## [Jose Ugarte gains slightly in tight race to represent South LA’s CD-9](https://laist.com/news/politics/jose-ugarte-gains-slightly-election-south-la-cd-9)
-
-via The LAist · 2026-11-20
-
-The new councilmember for Council District 9 will come down to a narrow number of ballots.
-
-## [California attorney general subpoenas Nvidia over chips, former CEO’s affair](https://laist.com/news/criminal-justice/california-attorney-general-subpoenas-nvidia-over-chips-former-ceos-affair)
-
-via The LAist · 2026-11-20
-
-California Attorney General Rob Bonta has issued an investigative subpoena to Nvidia related to former CEO Jensen Huang’s affair with a suspected Chinese spy.
-
-## [LA, OC counted ballots faster this year. Will it last?](https://laist.com/news/politics/voter-guides/2026-election-la-county-vote-counting-rate-voter-turnout)
-
-via The LAist · 2026-11-20
-
-The state gave $29 million to county registrars to speed up ballot-counting this year. Did it work?
-
-## [ICE Watch: Remembering the Summer ICE Took the Parents of Two San Diego Teens](https://lataco.com/ice-watch-san-diego-parents-taken)
-
-via L. A. Taco · 2026-11-20, updated 2026-11-26
-
-"I hope every family stays together, and I hope none of this happens to you guys how this happened to me,” said Kevin Robles, a U.S. Citizen who was 17 years old at the time.
-
-The post [ICE Watch: Remembering the Summer ICE Took the Parents of Two San Diego Teens](https://lataco.com/ice-watch-san-diego-parents-taken) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Go Metro to the LA Auto Show and the best fall events in Los Angeles: November 20-22](https://thesource.metro.net/go-metro-to-the-la-auto-show-and-the-best-fall-events-in-los-angeles-november-20-22/)
-
-via The Source MTA blog · 2026-11-20, updated 2026-12-10
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/2G3A3068-copy-scaled.jpg?fit=1200%2C800&ssl=1)The LA Auto Show rolls into the Convention Center, USC hosts Maryland at the Coliseum, and women’s college hoops makes its Intuit Dome debut. The Lakers and Chargers are home too, and Long Beach keeps its monthly party going on The Promenade. Skip the parking hunt and let Metro drive. Here’s what’s happening. All Weekend \[…\]
 
