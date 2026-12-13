@@ -3,8 +3,8 @@ title: "Writing"
 description: "Writing and writing tools."
 pubDate: Thu, 10 Dec 2026 19:59:21 GMT
 aggregateOf: "writing.md"
-dateModified: Sat, 12 Dec 2026 14:49:04 GMT
-itemCount: 11
+dateModified: Sun, 13 Dec 2026 14:50:38 GMT
+itemCount: 10
 generator: antenna/0.2.3
 ---
 
@@ -93,10 +93,4 @@ via John August blog · 2026-11-24, updated 2026-12-08
 John is joined by national security strategist Laura Holgate and writer-director Nicholas Meyer (The Day After) for a candid discussion about nuclear disasters as depicted on screen. In a world where geopolitical tensions are very much a reality, how can we tell effective and honest stories about nuclear weapons? This episode was recorded live at \[…\]
 
 The post [Nuclear Storytelling with Outrider Foundation](https://johnaugust.com/2026/nuclear-storytelling-with-outrider-foundation) first appeared on [John August](https://johnaugust.com).
-
-## [Hide games with a game filter](https://ifdb.org/news?item=170)
-
-via IF Database News · 2026-11-21
-
-You can now set a game filter on your [profile](https://ifdb.org/editprofile) to hide games you don't want to see, using IFDB's [search prefixes](https://ifdb.org/search). For example, **-tag:horror language:en** hides games tagged "horror" and shows only games in English. While you're logged in, the filter applies to the home page, the "New on IFDB" lists, and search results, and each of those pages links to the same results without it.
 

@@ -5,7 +5,7 @@
     <title><![CDATA[Columns]]></title>
     <description><![CDATA[Blogs, columns and snapshots from around the web.]]></description>
     <link>https://rsdoiel.github.io/antenna/columns.xml</link>
-    <lastBuildDate>12 Dec 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>13 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -37,6 +37,94 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <guid isPermaLink="false">cid://https://notes.peter-baumgartner.net/event/example/</guid>
       <pubDate>Sat, 01 Jun 2030 13:00:00 +0000</pubDate>
     </item>    <item>
+      <title>Sinatra’s Sleigh Bells</title>
+      <link>https://steady.substack.com/p/sinatras-sleigh-bells</link>
+      <description>
+        <![CDATA[A Reason To Smile]]>
+      </description>
+      <source:markdown>A Reason To Smile</source:markdown>
+      <dc:creator>Dan Rather</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!1i_d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb928fced-7dad-4d41-ab3d-0a60dcb77d45_4064x5161.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://steady.substack.com/p/sinatras-sleigh-bells</guid>
+      <pubDate>Sun, 13 Dec 2026 13:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>Who’s the Dumbest of Them All?</title>
+      <link>https://www.borowitzreport.com/p/whos-the-dumbest-of-them-all</link>
+      <description>
+        <![CDATA[TBR Sunday Read]]>
+      </description>
+      <source:markdown>TBR Sunday Read</source:markdown>
+      <dc:creator>Andy Borowitz</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!PUFJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff085fc99-1f17-44e6-8161-d3c7ec29c626_1310x1168.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/whos-the-dumbest-of-them-all</guid>
+      <pubDate>Sun, 13 Dec 2026 11:32:37 +0000</pubDate>
+    </item>    <item>
+      <title>The World is Moatless</title>
+      <link>https://paulkrugman.substack.com/p/the-world-is-moatless</link>
+      <description>
+        <![CDATA[Why AI won&#8217;t produce monopolies like Microsoft/Google/Facebook]]>
+      </description>
+      <source:markdown>Why AI won’t produce monopolies like Microsoft/Google/Facebook</source:markdown>
+      <dc:creator>Paul Krugman</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!5tso!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8223da7a-da95-45c1-920f-14a392deaac6_640x480.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/the-world-is-moatless</guid>
+      <pubDate>Sun, 13 Dec 2026 11:29:10 +0000</pubDate>
+    </item>    <item>
+      <title>Democrats vs. Republicans: Which party Americans trust on 13 issues</title>
+      <link>https://www.gelliottmorris.com/p/poll-party-trust</link>
+      <description>
+        <![CDATA[Which party Americans trust on 13 issues, and which they think is on their side.]]>
+      </description>
+      <source:markdown>Which party Americans trust on 13 issues, and which they think is on their side.</source:markdown>
+      <dc:creator>G. Elliott Morris</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/480018d5-8cdc-4633-b183-dd370cbddfca_1200x630.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/poll-party-trust</guid>
+      <pubDate>Sun, 13 Dec 2026 11:01:10 +0000</pubDate>
+    </item>    <item>
+      <title>The national mood: Where the country is headed and what worries Americans</title>
+      <link>https://www.gelliottmorris.com/p/poll-national-mood</link>
+      <description>
+        <![CDATA[Tracking how voters feel about the the direction the country is headed and the problems Americans rank as the most urgent for Congress to solve]]>
+      </description>
+      <source:markdown>Tracking how voters feel about the the direction the country is headed and the problems Americans rank as the most urgent for Congress to solve</source:markdown>
+      <dc:creator>G. Elliott Morris</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/7a67c3f4-8494-4dc8-9c78-0543eedf0008_1200x630.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/poll-national-mood</guid>
+      <pubDate>Sun, 13 Dec 2026 11:01:10 +0000</pubDate>
+    </item>    <item>
+      <title>Issue by issue: How Americans rate Trump and the parties on immigration, prices, and more</title>
+      <link>https://www.gelliottmorris.com/p/poll-issues</link>
+      <description>
+        <![CDATA[Trump&#8217;s approval and the parties&#8217; standing on each of 13 issues, side by side.]]>
+      </description>
+      <source:markdown>Trump’s approval and the parties’ standing on each of 13 issues, side by side.</source:markdown>
+      <dc:creator>G. Elliott Morris</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/d9a61b03-6970-4068-9f1b-9a23e7e36db0_1200x630.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/poll-issues</guid>
+      <pubDate>Sun, 13 Dec 2026 11:01:10 +0000</pubDate>
+    </item>    <item>
+      <title>Strength In Numbers Poll Trends: Tracking Trump, the parties, the issues, and the national mood</title>
+      <link>https://www.gelliottmorris.com/p/poll-trends</link>
+      <description>
+        <![CDATA[Tracking what Americans think, over time, according to our independent polling project]]>
+      </description>
+      <source:markdown>Tracking what Americans think, over time, according to our independent polling project</source:markdown>
+      <dc:creator>G. Elliott Morris</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/f62aaca5-540d-4e44-a80f-98e0d9ca5c28_1200x630.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/poll-trends</guid>
+      <pubDate>Sun, 13 Dec 2026 11:01:09 +0000</pubDate>
+    </item>    <item>
+      <title>Trump approval rating tracker: Overall, by issue, and by group</title>
+      <link>https://www.gelliottmorris.com/p/poll-president-approval</link>
+      <description>
+        <![CDATA[Trump&#8217;s job approval overall, on 13 issues, and by party and demographic group.]]>
+      </description>
+      <source:markdown>Trump’s job approval overall, on 13 issues, and by party and demographic group.</source:markdown>
+      <dc:creator>G. Elliott Morris</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/886335bf-bfcd-4d38-bb62-f5084f5c7425_1200x630.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/poll-president-approval</guid>
+      <pubDate>Sun, 13 Dec 2026 11:01:08 +0000</pubDate>
+    </item>    <item>
       <title>Interesting links December 13 - Inflight simulator</title>
       <link>https://christianheilmann.com/2026/12/13/interesting-links-december-13/</link>
       <description>
@@ -45,6 +133,857 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <dc:creator>Chris Heilmann</dc:creator>
       <category>General</category>
       <pubDate>Sun, 13 Dec 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Our top 20 stories of the year</title>
+      <link>https://substack.fixthenews.com/p/our-top-20-stories-of-the-year</link>
+      <description>
+        <![CDATA[As voted by you.]]>
+      </description>
+      <source:markdown>As voted by you.</source:markdown>
+      <dc:creator>Angus Hervey</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!wPmK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff386e4aa-d624-428b-bd09-f513aeda3fb5_1200x469.avif" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://substack.fixthenews.com/p/our-top-20-stories-of-the-year</guid>
+      <pubDate>Sun, 13 Dec 2026 10:27:30 +0000</pubDate>
+    </item>    <item>
+      <title>Sunday Thought: The War Ahead</title>
+      <link>https://robertreich.substack.com/p/sunday-thought-the-war-ahead</link>
+      <description>
+        <![CDATA[How to support our officials on the front line]]>
+      </description>
+      <source:markdown>How to support our officials on the front line</source:markdown>
+      <dc:creator>Robert Reich</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!EQAg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbd90994-732c-4508-b725-6d50694d5b5a_3500x2612.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-thought-the-war-ahead</guid>
+      <pubDate>Sun, 13 Dec 2026 09:02:05 +0000</pubDate>
+    </item>    <item>
+      <title>December 12, 2026</title>
+      <link>https://heathercoxrichardson.substack.com/p/december-12-2026</link>
+      <description>
+        <![CDATA[Tonight Trump posted an AI-generated image of himself wielding a giant stamp to ink the stack of paper beneath it with a red &#8220;VETO.&#8221; This is the fourth time he has posted this image or one like it.]]>
+      </description>
+      <source:markdown>Tonight Trump posted an AI-generated image of himself wielding a giant stamp to ink the stack of paper beneath it with a red “VETO.” This is the fourth time he has posted this image or one like it.</source:markdown>
+      <dc:creator>Heather Cox Richardson</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!yKDv!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b47f775-3df7-41dd-8bc9-a64cdd72d948_600x600.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/december-12-2026</guid>
+      <pubDate>Sun, 13 Dec 2026 06:58:15 +0000</pubDate>
+    </item>    <item>
+      <link>https://mastodon.social/@Migueldeicaza/117777418370889204</link>
+      <description>
+        <![CDATA[<p class="quote-inline">RE: <a href="https://mathstodon.xyz/@johncarlosbaez/117775727679201073" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">mathstodon.xyz/@johncarlosbaez</span><span class="invisible">/117775727679201073</span></a></p><p>e + pi being irrational didn’t need a proof - we all felt it in our gut.</p>]]>
+      </description>
+      <source:markdown>RE: [https://mathstodon.xyz/@johncarlosbaez/117775727679201073](https://mathstodon.xyz/@johncarlosbaez/117775727679201073)
+
+e + pi being irrational didn’t need a proof - we all felt it in our gut.</source:markdown>
+      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117777418370889204</guid>
+      <pubDate>Sun, 13 Dec 2026 05:46:23 +0000</pubDate>
+    </item>    <item>
+      <title>Bookmarks - manifestos, music, movies, anarchism</title>
+      <link>https://inkdroid.org/2026/12/13/bookmarks/</link>
+      <description>
+        <![CDATA[These are some things I’ve wandered across on the web this week.
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/">
+        Bedroom datacentres, Chinese models: Can co-ops save AI from our tech
+        overlords? </a>
+        </h2>
+        <section class="p-summary">
+        Many of the open-source AI models these co-ops run can support an
+        extraordinary range of functions for coding, communication, logistics,
+        design and much more. These are plausibly sufficient to power most of
+        the productivity gains being used to justify the costly and unpopular
+        data centre rollout across many countries.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/coop/">coop</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.upress.umn.edu/9781517918828/the-little-database/">
+        The Little Database: A Poetics of Media Formats </a>
+        </h2>
+        <section class="p-summary">
+        Bespoke online archives like PennSound and Eclipse host an astounding
+        array of “old media” artifacts, posing a handcrafted counterpoint to the
+        immense databases aggregated by digital titans like Google and Facebook.
+        In The Little Database, Daniel Scott Snelson argues for the significance
+        of these comparatively “small” collections, exploring how digital
+        archives dramatically transform the artifacts they host and how they
+        might help us better understand our own private collections in turn.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/arhives/">arhives</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/books/">books</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://github.com/tledoux/preservation-container">
+        Conteneur d’outils de préservation numérique en ligne de commandes </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Ce projet fournit un environnement Linux conteneurisé destiné à
+        l’identification, à la caractérisation et à l’inventaire de fichiers
+        dans le cadre d’opérations de préservation numérique.
+        </p>
+        L’image repose sur Debian et regroupe les utilitaires Unix classiques,
+        les outils d’extraction de métadonnées et les outils de traitement de
+        données structurées.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/data/">data</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/docker/">docker</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/linux/">linux</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/preservation/">preservation</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/tools/">tools</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">
+        Formal Methods Theater </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Formal methods is suddenly really hot, what with the AI labs proving
+        lots of C code and changing mathematics as we know it. Now that agents
+        can handle the most hard-boring parts of formalization, everybody is
+        trying to jump on the bandwagon and claim that they’re now using formal
+        methods to make their code correct.
+        </p>
+        <p>
+        I’m rapidly seeing the appearance of what I call formal methods theater.
+        Much like security theater is performative security without making
+        software any more secure, formal methods theater is performative
+        verification without making software any safer.
+        </p>
+        In no particular order, some signs you might be doing formal methods
+        theater…
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/computing/">computing</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/logic/">logic</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://buttondown.com/thingslearned/archive/things-i-learned-while-looking-up-other-things-4890/">
+        Things I learned while looking up other things, 2026.12.11 </a>
+        </h2>
+        <section class="p-summary">
+        Here are eleven of the words saved this past year using the Hypothes.is
+        annotation tool (if hunting example sentences in the wild for display at
+        Wordnik sounds like your idea of a great time, follow the instructions
+        here). If that sounds like too much work, but you use the Libby e-reader
+        and want to share sentences from books with Wordnik, just reply and I’ll
+        get you set up.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/news/">news</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/words/">words</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://paperairplane.pub/"> Paper Airplanes
+        Magazine </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Paper Airplane magazine is the grown-up mashup of the magazines you
+        loved as a kid. Writing, games, comics, photos, art, and activities.
+        </p>
+        <p>
+        No ads. No A.I. All human creativity.
+        </p>
+        The exact opposite of doomscrolling. Available in digital and print.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/gifts/">gifts</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/magazines/">magazines</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://www.slopmanifesto.com/"> No AI Slop:
+        A Manifesto </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        In 2001, 17 software engineers and leaders got together at a ski lodge
+        in Snowbird, Utah to understand the biggest challenge of their time:
+        heavyweight, documentation-driven software development processes.
+        </p>
+        <p>
+        Out of this we got the Agile Manifesto, four values and twelve
+        principles that changed how most of the industry builds software.
+        </p>
+        Today we convene to build our own manifesto - the No AI Slop manifesto.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/manifestos/">manifestos</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/programming/">programming</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://artifacts.movie/john-cale/"> John
+        Cale - Artifacts </a>
+        </h2>
+        <section class="p-summary">
+        With a career spanning over 50 years, John Cale (born 1942 in Gernant,
+        Wales) has spent half a century weaving his creative output between the
+        worlds of avant-garde and pop music. From his time as a key member in
+        LaMonte Young’s Theatre of Eternal Music, to his work as a founding
+        member of The Velvet Underground, as well as a prolific career as a
+        boundary pushing solo artist and producer with over fifty albums to his
+        name, Cale has produced and collaborated with some of the most important
+        figures in contemporary music from Patti Smith and Brian Eno, to
+        Siouxsie and the Banshees, The Modern Lovers, Nick Drake and The Happy
+        Mondays.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/interviews/">interviews</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/music/">music</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://en.wikipedia.org/wiki/Everytime_%28film%29">
+        Everytime </a>
+        </h2>
+        <section class="p-summary">
+        Everytime is a 2026 psychological drama film written and directed by
+        Sandra Wollner. It stars Birgit Minichmayr, Tristán López, Lotte Shirin
+        Keiling, and Carla Hüttermann. The story follows a small family holiday
+        trip in Tenerife.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/movies/">movies</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him">
+        La Monte Young’s Musical Vision Won’t Die with Him </a>
+        </h2>
+        <section class="p-summary">
+        Young is often considered the founder of musical minimalism, a mode of
+        composition based on building grand sonic textures from simple harmonies
+        and repetitive melodies. The hypnotically shimmering music of Terry
+        Riley, Steve Reich, and Philip Glass would have been impossible without
+        him. The drones of the Velvet Underground emerged from his world. Brian
+        Eno once called him “the daddy of us all.” But Young’s music, for much
+        of his life, was more talked about than heard: though he was among the
+        most consequential American composers of the twentieth century, his
+        uncompromising stance kept him mostly out of the spotlight.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/drone/">drone</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/music/">music</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://en.wikipedia.org/wiki/All_of_a_Sudden_(2026_film)">
+        All of a Sudden </a>
+        </h2>
+        <section class="p-summary">
+        A co-production between France, Japan, Germany and Belgium, it stars
+        Virginie Efira as Marie-Lou, the director of a nursing home in the
+        Parisian suburbs who attempts to introduce a humane care technique known
+        as Humanitude, in spite of resistance of her own crew. Her life is
+        changed when she meets a terminally ill Japanese playwright Mari
+        Morisaki (Tao Okamoto).[4] The supporting cast includes Kyōzō Nagatsuka,
+        Kodai Kurosaki, Jean-Charles Clichet, Marie Bunel, Romain Cottard, and
+        Marie Denarnaud.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/movies/">movies</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://foghornmag.com/"> Foghorn Magazine
+        </a>
+        </h2>
+        <section class="p-summary">
+        FOGHORN MAG is an semiannual print journal, an anarchist record of
+        marginal living. It is for the squatters, oﬀ-grid freaks, land
+        defenders, woods dwellers, tramps, communal weirdos, and all those
+        living out of bounds, beyond the grasp of the landlords, the county, the
+        state. Those who have lived this way for generations, and those who are
+        just beginning. Foghorn is published from traditional Twana &amp;
+        S’klallam territory on the so-called Olympic Peninsula.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/anarchism/">anarchism</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/zines/">zines</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://timdevin.com/impractical.html"> A
+        reasonable manifesto on impractical labor </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Tired of unreasonable manifestos? We’ve got you.
+        </p>
+        <p>
+        In this short zine, Tim explores why it’s important to take a break from
+        socially-engaged projects in order to create oddball, weirdo things.
+        </p>
+        Because sometimes there’s nothing more practical than being impractical.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/anarchism/">anarchism</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/labour/">labour</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/manifestos/">manifestos</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/zines/">zines</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖
+        <a class="h-name" href="https://waterwaymap.org/#map=10.17/38.9284/-">
+        WaterwayMap.org | OSM River Basins </a>
+        </h2>
+        <section class="p-summary">
+        A unique, topological, view on rivers &amp; waterways in OpenStreetMap,
+        showing how they are connected. Find mistakes and make better maps.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/maps/">maps</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/openstreetmap/">openstreetmap</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/rivers/">rivers</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/waters/">waters</a>
+        </p>
+        </article>
+        <article class="bookmark h-entry">
+        <h2>
+        🔖 <a class="h-name" href="https://deflock.org/"> deflock </a>
+        </h2>
+        <section class="p-summary">
+        <p>
+        Welcome to DeFlock, your go-to resource for understanding and addressing
+        the growing presence of Automated License Plate Readers (ALPRs) in our
+        communities. Our Mission
+        </p>
+        Our mission is simple: to shine a light on the widespread use of ALPR
+        technology, raise awareness about the threats it poses to personal
+        privacy and civil liberties, and empower the public to take action.
+        ALPRs are increasingly being deployed by law enforcement and private
+        companies without the public’s full understanding or consent, and they
+        collect vast amounts of data on our movements, often without any real
+        oversight.
+        </section>
+        <p class="tags">
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/maps/">maps</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/osm/">osm</a>
+        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/surveillance/">surveillance</a>
+        </p>
+        </article>]]>
+      </description>
+      <source:markdown>These are some things I’ve wandered across on the web this week.
+
+## 🔖 [Bedroom datacentres, Chinese models: Can co-ops save AI from our tech\ overlords?](https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/)
+
+Many of the open-source AI models these co-ops run can support an
+extraordinary range of functions for coding, communication, logistics,
+design and much more. These are plausibly sufficient to power most of
+the productivity gains being used to justify the costly and unpopular
+data centre rollout across many countries.
+
+[ai](https://inkdroid.org/tag/ai/) [coop](https://inkdroid.org/tag/coop/) [llm](https://inkdroid.org/tag/llm/)
+
+## 🔖 [The Little Database: A Poetics of Media Formats](https://www.upress.umn.edu/9781517918828/the-little-database/)
+
+Bespoke online archives like PennSound and Eclipse host an astounding
+array of “old media” artifacts, posing a handcrafted counterpoint to the
+immense databases aggregated by digital titans like Google and Facebook.
+In The Little Database, Daniel Scott Snelson argues for the significance
+of these comparatively “small” collections, exploring how digital
+archives dramatically transform the artifacts they host and how they
+might help us better understand our own private collections in turn.
+
+[arhives](https://inkdroid.org/tag/arhives/) [books](https://inkdroid.org/tag/books/)
+
+## 🔖 [Conteneur d’outils de préservation numérique en ligne de commandes](https://github.com/tledoux/preservation-container)
+
+Ce projet fournit un environnement Linux conteneurisé destiné à
+l’identification, à la caractérisation et à l’inventaire de fichiers
+dans le cadre d’opérations de préservation numérique.
+
+L’image repose sur Debian et regroupe les utilitaires Unix classiques,
+les outils d’extraction de métadonnées et les outils de traitement de
+données structurées.
+
+[data](https://inkdroid.org/tag/data/) [docker](https://inkdroid.org/tag/docker/) [linux](https://inkdroid.org/tag/linux/) [preservation](https://inkdroid.org/tag/preservation/) [tools](https://inkdroid.org/tag/tools/)
+
+## 🔖 [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
+
+Formal methods is suddenly really hot, what with the AI labs proving
+lots of C code and changing mathematics as we know it. Now that agents
+can handle the most hard-boring parts of formalization, everybody is
+trying to jump on the bandwagon and claim that they’re now using formal
+methods to make their code correct.
+
+I’m rapidly seeing the appearance of what I call formal methods theater.
+Much like security theater is performative security without making
+software any more secure, formal methods theater is performative
+verification without making software any safer.
+
+In no particular order, some signs you might be doing formal methods
+theater…
+
+[computing](https://inkdroid.org/tag/computing/) [logic](https://inkdroid.org/tag/logic/)
+
+## 🔖 [Things I learned while looking up other things, 2026.12.11](https://buttondown.com/thingslearned/archive/things-i-learned-while-looking-up-other-things-4890/)
+
+Here are eleven of the words saved this past year using the Hypothes.is
+annotation tool (if hunting example sentences in the wild for display at
+Wordnik sounds like your idea of a great time, follow the instructions
+here). If that sounds like too much work, but you use the Libby e-reader
+and want to share sentences from books with Wordnik, just reply and I’ll
+get you set up.
+
+[news](https://inkdroid.org/tag/news/) [words](https://inkdroid.org/tag/words/)
+
+## 🔖 [Paper Airplanes\ Magazine](https://paperairplane.pub/)
+
+Paper Airplane magazine is the grown-up mashup of the magazines you
+loved as a kid. Writing, games, comics, photos, art, and activities.
+
+No ads. No A.I. All human creativity.
+
+The exact opposite of doomscrolling. Available in digital and print.
+
+[gifts](https://inkdroid.org/tag/gifts/) [magazines](https://inkdroid.org/tag/magazines/)
+
+## 🔖 [No AI Slop:\ A Manifesto](https://www.slopmanifesto.com/)
+
+In 2001, 17 software engineers and leaders got together at a ski lodge
+in Snowbird, Utah to understand the biggest challenge of their time:
+heavyweight, documentation-driven software development processes.
+
+Out of this we got the Agile Manifesto, four values and twelve
+principles that changed how most of the industry builds software.
+
+Today we convene to build our own manifesto - the No AI Slop manifesto.
+
+[ai](https://inkdroid.org/tag/ai/) [llm](https://inkdroid.org/tag/llm/) [manifestos](https://inkdroid.org/tag/manifestos/) [programming](https://inkdroid.org/tag/programming/)
+
+## 🔖 [John\ Cale - Artifacts](https://artifacts.movie/john-cale/)
+
+With a career spanning over 50 years, John Cale (born 1942 in Gernant,
+Wales) has spent half a century weaving his creative output between the
+worlds of avant-garde and pop music. From his time as a key member in
+LaMonte Young’s Theatre of Eternal Music, to his work as a founding
+member of The Velvet Underground, as well as a prolific career as a
+boundary pushing solo artist and producer with over fifty albums to his
+name, Cale has produced and collaborated with some of the most important
+figures in contemporary music from Patti Smith and Brian Eno, to
+Siouxsie and the Banshees, The Modern Lovers, Nick Drake and The Happy
+Mondays.
+
+[interviews](https://inkdroid.org/tag/interviews/) [music](https://inkdroid.org/tag/music/)
+
+## 🔖 [Everytime](https://en.wikipedia.org/wiki/Everytime_%28film%29)
+
+Everytime is a 2026 psychological drama film written and directed by
+Sandra Wollner. It stars Birgit Minichmayr, Tristán López, Lotte Shirin
+Keiling, and Carla Hüttermann. The story follows a small family holiday
+trip in Tenerife.
+
+[movies](https://inkdroid.org/tag/movies/)
+
+## 🔖 [La Monte Young’s Musical Vision Won’t Die with Him](https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him)
+
+Young is often considered the founder of musical minimalism, a mode of
+composition based on building grand sonic textures from simple harmonies
+and repetitive melodies. The hypnotically shimmering music of Terry
+Riley, Steve Reich, and Philip Glass would have been impossible without
+him. The drones of the Velvet Underground emerged from his world. Brian
+Eno once called him “the daddy of us all.” But Young’s music, for much
+of his life, was more talked about than heard: though he was among the
+most consequential American composers of the twentieth century, his
+uncompromising stance kept him mostly out of the spotlight.
+
+[drone](https://inkdroid.org/tag/drone/) [music](https://inkdroid.org/tag/music/)
+
+## 🔖 [All of a Sudden](https://en.wikipedia.org/wiki/All_of_a_Sudden_(2026_film))
+
+A co-production between France, Japan, Germany and Belgium, it stars
+Virginie Efira as Marie-Lou, the director of a nursing home in the
+Parisian suburbs who attempts to introduce a humane care technique known
+as Humanitude, in spite of resistance of her own crew. Her life is
+changed when she meets a terminally ill Japanese playwright Mari
+Morisaki (Tao Okamoto).\[4\] The supporting cast includes Kyōzō Nagatsuka,
+Kodai Kurosaki, Jean-Charles Clichet, Marie Bunel, Romain Cottard, and
+Marie Denarnaud.
+
+[movies](https://inkdroid.org/tag/movies/)
+
+## 🔖 [Foghorn Magazine](https://foghornmag.com/)
+
+FOGHORN MAG is an semiannual print journal, an anarchist record of
+marginal living. It is for the squatters, oﬀ-grid freaks, land
+defenders, woods dwellers, tramps, communal weirdos, and all those
+living out of bounds, beyond the grasp of the landlords, the county, the
+state. Those who have lived this way for generations, and those who are
+just beginning. Foghorn is published from traditional Twana &#38;
+S’klallam territory on the so-called Olympic Peninsula.
+
+[anarchism](https://inkdroid.org/tag/anarchism/) [zines](https://inkdroid.org/tag/zines/)
+
+## 🔖 [A\ reasonable manifesto on impractical labor](https://timdevin.com/impractical.html)
+
+Tired of unreasonable manifestos? We’ve got you.
+
+In this short zine, Tim explores why it’s important to take a break from
+socially-engaged projects in order to create oddball, weirdo things.
+
+Because sometimes there’s nothing more practical than being impractical.
+
+[anarchism](https://inkdroid.org/tag/anarchism/) [labour](https://inkdroid.org/tag/labour/) [manifestos](https://inkdroid.org/tag/manifestos/) [zines](https://inkdroid.org/tag/zines/)
+
+## 🔖 [WaterwayMap.org \| OSM River Basins](https://waterwaymap.org/\#map=10.17/38.9284/-)
+
+A unique, topological, view on rivers &#38; waterways in OpenStreetMap,
+showing how they are connected. Find mistakes and make better maps.
+
+[maps](https://inkdroid.org/tag/maps/) [openstreetmap](https://inkdroid.org/tag/openstreetmap/) [rivers](https://inkdroid.org/tag/rivers/) [waters](https://inkdroid.org/tag/waters/)
+
+## 🔖 [deflock](https://deflock.org/)
+
+Welcome to DeFlock, your go-to resource for understanding and addressing
+the growing presence of Automated License Plate Readers (ALPRs) in our
+communities. Our Mission
+
+Our mission is simple: to shine a light on the widespread use of ALPR
+technology, raise awareness about the threats it poses to personal
+privacy and civil liberties, and empower the public to take action.
+ALPRs are increasingly being deployed by law enforcement and private
+companies without the public’s full understanding or consent, and they
+collect vast amounts of data on our movements, often without any real
+oversight.
+
+[maps](https://inkdroid.org/tag/maps/) [osm](https://inkdroid.org/tag/osm/) [surveillance](https://inkdroid.org/tag/surveillance/)</source:markdown>
+      <guid isPermaLink="false">cid://https://inkdroid.org/2026/12/13/bookmarks/</guid>
+      <category>ai</category>
+      <category>anarchism</category>
+      <category>arhives</category>
+      <category>bookmarks</category>
+      <category>books</category>
+      <category>computing</category>
+      <category>coop</category>
+      <category>data</category>
+      <category>docker</category>
+      <category>drone</category>
+      <category>gifts</category>
+      <category>interviews</category>
+      <category>labour</category>
+      <category>linux</category>
+      <category>llm</category>
+      <category>logic</category>
+      <category>magazines</category>
+      <category>manifestos</category>
+      <category>maps</category>
+      <category>movies</category>
+      <category>music</category>
+      <category>news</category>
+      <category>openstreetmap</category>
+      <category>osm</category>
+      <category>preservation</category>
+      <category>programming</category>
+      <category>rivers</category>
+      <category>surveillance</category>
+      <category>tools</category>
+      <category>waters</category>
+      <category>words</category>
+      <category>zines</category>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Should China become poor again to make us happy?</title>
+      <link>https://branko2f7.substack.com/p/should-china-become-poor-again-to</link>
+      <description>
+        <![CDATA[The culprit: Domestic political rigidity or China&#8217;s low consumption]]>
+      </description>
+      <source:markdown>The culprit: Domestic political rigidity or China’s low consumption</source:markdown>
+      <dc:creator>Branko Milanovic</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/364e3426-914d-4743-9a53-f663ed6e1936_745x420.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://branko2f7.substack.com/p/should-china-become-poor-again-to</guid>
+      <pubDate>Sun, 13 Dec 2026 04:06:48 +0000</pubDate>
+    </item>    <item>
+      <title>Looking at timeline generator tools</title>
+      <link>https://andysylvester.com/2026/12/12/looking-at-timeline-generator-tools/</link>
+      <description>
+        <![CDATA[When I created the KamalaCampaignTimeline.com site, I used Molly White&#8217;s static timeline generator. I am thinking of creating a timeline for the history of podcasting, and thought briefly about just starting up Claude Code to create something, but I decided to look for prior art first. Here are some items I came up with:]]>
+      </description>
+      <source:markdown>When I created the KamalaCampaignTimeline.com site, I used Molly White’s static timeline generator. I am thinking of creating a timeline for the history of podcasting, and thought briefly about just starting up Claude Code to create something, but I decided to look for prior art first. Here are some items I came up with:</source:markdown>
+      <dc:creator>Andy</dc:creator>
+      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4886</guid>
+      <category>History</category>
+      <category>Micro.Blog</category>
+      <category>Web Development</category>
+      <pubDate>Sun, 13 Dec 2026 00:41:54 +0000</pubDate>
+    </item>    <item>
+      <title>Mechanical Skill</title>
+      <link>https://deadsimpletech.com/blog/mechanical-skill</link>
+      <description>
+        <![CDATA[The idea that software engineering could be learned by deliberate practice is seldom seen, and often considered downright dubious. Nonetheless, a very large part of being a good engineer is being able to perform fairly simple tasks almost automatically: writing a loop or a conditional should be a process so easy that you have it at your fingertips, you should be able to do basic command-line operations with similar fluency and you should, all told, be able to spend almost all of your time thinking about the problem rather than the individual steps undertaken to solve it.]]>
+      </description>
+      <source:markdown>The idea that software engineering could be learned by deliberate practice is seldom seen, and often considered downright dubious. Nonetheless, a very large part of being a good engineer is being able to perform fairly simple tasks almost automatically: writing a loop or a conditional should be a process so easy that you have it at your fingertips, you should be able to do basic command-line operations with similar fluency and you should, all told, be able to spend almost all of your time thinking about the problem rather than the individual steps undertaken to solve it.</source:markdown>
+      <guid isPermaLink="false">cid://https://deadsimpletech.com/blog/mechanical-skill</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Shifting Momentum</title>
+      <link>https://heathercoxrichardson.substack.com/p/shifting-momentum</link>
+      <description>
+        <![CDATA[To read this letter, click here:]]>
+      </description>
+      <source:markdown>To read this letter, click here:</source:markdown>
+      <dc:creator>Heather Cox Richardson</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/229070859/9c1dc79957620752502357694246cde7.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/shifting-momentum</guid>
+      <pubDate>Sat, 12 Dec 2026 23:37:52 +0000</pubDate>
+    </item>    <item>
+      <title>Doing more work in the digital garden</title>
+      <link>https://andysylvester.com/2026/12/12/doing-more-work-in-the-digital-garden/</link>
+      <description>
+        <![CDATA[I got a note from Chuck Grimmett that he made some updates to his Digital Garden theme in WordPress, adding a new home page template that looks like his site. I downloaded the latest version and updated my install, my home page now looks more like Chuck&#8217;s home page. I took the content from the [&#8230;]]]>
+      </description>
+      <source:markdown>I got a note from Chuck Grimmett that he made some updates to his Digital Garden theme in WordPress, adding a new home page template that looks like his site. I downloaded the latest version and updated my install, my home page now looks more like Chuck’s home page. I took the content from the \[…\]</source:markdown>
+      <dc:creator>Andy</dc:creator>
+      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4883</guid>
+      <category>Digital Gardens</category>
+      <category>Knowledge Management</category>
+      <category>Micro.Blog</category>
+      <category>WordPress</category>
+      <pubDate>Sat, 12 Dec 2026 22:53:13 +0000</pubDate>
+    </item>    <item>
+      <link>https://mastodon.social/@Migueldeicaza/117775699668175589</link>
+      <description>
+        <![CDATA[<p>In AI’s defense, it was trained on human papers and behavior:</p>]]>
+      </description>
+      <source:markdown>In AI’s defense, it was trained on human papers and behavior:</source:markdown>
+      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117775699668175589</guid>
+      <pubDate>Sat, 12 Dec 2026 22:29:17 +0000</pubDate>
+    </item>    <item>
+      <link>https://hcommons.social/@pleiades_gazetteer/117775688101598189</link>
+      <description>
+        <![CDATA[<p>Pleiades QA Dashboard updated 2026-12-12 22:20 UTC : <a href="https://atlantides.org/qa-dashboard/" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="">atlantides.org/qa-dashboard/</span><span class="invisible"></span></a></p>]]>
+      </description>
+      <source:markdown>Pleiades QA Dashboard updated 2026-12-12 22:20 UTC : [https://atlantides.org/qa-dashboard/](https://atlantides.org/qa-dashboard/)</source:markdown>
+      <guid isPermaLink="false">cid://https://hcommons.social/@pleiades_gazetteer/117775688101598189</guid>
+      <pubDate>Sat, 12 Dec 2026 22:26:21 +0000</pubDate>
+    </item>    <item>
+      <link>https://hcommons.social/@pleiades_gazetteer/117775650128685431</link>
+      <description>
+        <![CDATA[<p>Export Updates 2026-12-12:<br />Pleiades gazetteer of ancient places</p><p>2 new and 156 updated places. 5 new and 22 updated linked data sidebars.</p><p>1. Downloads: <a href="https://pleiades.stoa.org/downloads" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="">pleiades.stoa.org/downloads</span><span class="invisible"></span></a></p><p>2. pleiades.datasets: <a href="https://github.com/isawnyu/pleiades.datasets" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">github.com/isawnyu/pleiades.da</span><span class="invisible">tasets</span></a>:</p><p>&quot;main&quot; branch:</p><p>7b234567 - updated json<br />no change: rdf/ttl<br />f9af6e4e - updated gis package<br />dabbefbb - updated data quality<br />84edaecf - updated bibliography<br />6642cdae - updated indexes<br />ae4880b5 - updated sidebar</p><p>3. pleiades-geojson: <a href="https://github.com/ryanfb/pleiades-geojson" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">github.com/ryanfb/pleiades-geo</span><span class="invisible">json</span></a>:</p><p>44682e35 - updated geojson and names index</p><p>4. pleiades_wikidata: <a href="https://github.com/isawnyu/pleiades_wikidata/" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">github.com/isawnyu/pleiades_wi</span><span class="invisible">kidata/</span></a>:</p><p>f6229a03 - updated pleiades wikidata</p>]]>
+      </description>
+      <source:markdown>Export Updates 2026-12-12:
+
+Pleiades gazetteer of ancient places
+
+2 new and 156 updated places. 5 new and 22 updated linked data sidebars.
+
+1\. Downloads: [https://pleiades.stoa.org/downloads](https://pleiades.stoa.org/downloads)
+
+2\. pleiades.datasets: [https://github.com/isawnyu/pleiades.datasets](https://github.com/isawnyu/pleiades.datasets):
+
+&#34;main&#34; branch:
+
+7b234567 - updated json
+
+no change: rdf/ttl
+
+f9af6e4e - updated gis package
+
+dabbefbb - updated data quality
+
+84edaecf - updated bibliography
+
+6642cdae - updated indexes
+
+ae4880b5 - updated sidebar
+
+3\. pleiades-geojson: [https://github.com/ryanfb/pleiades-geojson](https://github.com/ryanfb/pleiades-geojson):
+
+44682e35 - updated geojson and names index
+
+4\. pleiades\_wikidata: [https://github.com/isawnyu/pleiades\_wikidata/](https://github.com/isawnyu/pleiades_wikidata/):
+
+f6229a03 - updated pleiades wikidata</source:markdown>
+      <guid isPermaLink="false">cid://https://hcommons.social/@pleiades_gazetteer/117775650128685431</guid>
+      <pubDate>Sat, 12 Dec 2026 22:16:42 +0000</pubDate>
+    </item>    <item>
+      <link>https://andysylvester.com/2026/12/12/4877/</link>
+      <description>
+        <![CDATA[As a followup to my earlier post showing where the output of Dave Winer&#8217;s new Markdown hosting service goes, here is the editor that drives it&#8230;rss.chat&#8230;]]>
+      </description>
+      <source:markdown>As a followup to my earlier post showing where the output of Dave Winer’s new Markdown hosting service goes, here is the editor that drives it…rss.chat…</source:markdown>
+      <dc:creator>Andy</dc:creator>
+      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4877</guid>
+      <category>Blogging</category>
+      <category>BonBon</category>
+      <category>Markdown</category>
+      <category>Micro.Blog</category>
+      <pubDate>Sat, 12 Dec 2026 21:45:53 +0000</pubDate>
+    </item>    <item>
+      <title>Live with Paul Krugman: Reposted with transcript</title>
+      <link>https://paulkrugman.substack.com/p/live-with-paul-krugman</link>
+      <description>
+        <![CDATA[For those who missed it]]>
+      </description>
+      <source:markdown>For those who missed it</source:markdown>
+      <dc:creator>Paul Krugman</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/228727361/277a72ffeb3a564c7dc644185b47ac72.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/live-with-paul-krugman</guid>
+      <pubDate>Sat, 12 Dec 2026 21:16:46 +0000</pubDate>
+    </item>    <item>
+      <title>BREAKING: Howard Lutnick Blew Up At Mark Carney In China With Trump In The Room. This Week He Has To Explain How He Made Billions Selling Blackmarket Nvidia Chips To China</title>
+      <link>https://deanblundell.substack.com/p/breaking-howard-lutnick-blew-up-at</link>
+      <description>
+        <![CDATA[The billionaire running Trump&#8217;s steel tariffs berated Canada&#8217;s Prime Minister in China, and Carney may just wait him out before he goes to jail. LOL.]]>
+      </description>
+      <source:markdown>The billionaire running Trump’s steel tariffs berated Canada’s Prime Minister in China, and Carney may just wait him out before he goes to jail. LOL.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/da117105-8ce1-4aba-900f-ebae1ac0a03b_904x588.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/breaking-howard-lutnick-blew-up-at</guid>
+      <pubDate>Sat, 12 Dec 2026 21:14:02 +0000</pubDate>
+    </item>    <item>
+      <title>Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/12/vaderism/</link>
+      <description>
+        <![CDATA[Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding "biological hazard"; SCOTUS on patents for practicing medicine; Google Groups rescues Usenet's early years; Blindsight; Tory MP x Nazi stag party; Ten types of people; Instacart takes a third off your bank balance. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. The Darth Vader MBA enshittified Windows Solitaire (permalink) It's been a quarter-century since a team from Microsoft came to EFF to tell us about their plan to introduce "trusted computing" to the PC, a plan that would, among other things, allow Microsoft to decide which software you could run on your computer: https://pluralistic.net/2024/01/18/descartes-delenda-est/#self-destruct-sequence-initiated This has since become a ubiquitous feature of computing. Apple's most popular devices &#8211; the iOS ecosystem of phones, tablets, watches, etc &#8211; all work this way. So does Microsoft's Xbox, as well as the versions of its desktop operating systems that it sells to large companies. Google is switching all Google-based Android devices to this model in three weeks' time: https://keepandroidopen.org/en/ To a one, these companies claim that they do this for your benefit. You, after all, are an inattentive, sloppy dolt, and if you are allowed to install any old software you want, someone will steal all your money, take and publish nude photos of you, and impersonate you to your friends and relatives in order to steal their money, too. Whereas these companies are all made up of Very Serious Grownups Who Take Their Jobs Seriously, and so if they have a veto over your software choices, they will combine that veto with their really top-notch judgment and skill and Keep You Very Very Safe Indeed. I don't doubt for a moment that many people in these companies really do want to protect you, and I will also stipulate that I am an inattentive, sloppy dolt. The problem is that once a company puts a gun on the mantelpiece in Act One of its product roadmap, they invite the company's worst, greediest, most shameless executives to take that gun and riddle you with bullets: https://pluralistic.net/2025/02/25/sneak-and-peek/#pavel-chekov You see, corporations are people, just like you and me! And like you and me, they have warring noble and venal impulses. The angels on the CEO's right shoulder are forever wrestling with the devils on the CEO's left shoulder. When the company can make more money by cheating &#8211; because it has bought out its competitors, locked in its users, captured its regulators, broken its workers' spirit and harnessed IP law to criminalize modifications to its products &#8211; then it will cheat: https://pluralistic.net/2024/04/24/naming-names/#prabhakar-raghavan This is called "enshittification," and it's the result of a system in which the evil go unpunished, and thus go on to seize control of every part of our lives. Earlier, I alluded to the way that IP law makes it a crime to modify a company's products. If that seems mysterious and technical to you, consider this: it means that a company can reach into your home and alter your own property to take away the features you value, but you can't ask someone to restore those features to your property, and if you do, you commit a felony: https://pluralistic.net/2026/01/14/sole-and-despotic/#world-turned-upside-down I call this the Darth Vader MBA, as in "I am altering the deal. Pray I don't alter it any further": https://pluralistic.net/2023/10/26/hit-with-a-brick/#graceful-failure The Darth Vader MBA is the reason Trusted Computing can't be trusted. Once the rules say a company can snatch features from the products you buy after the fact, leaving you with no legal recourse but to pay them to put those features back, then the kind of sadistic, greedy creep who loves that kind of thing will capture control of every important firm, and they will vanquish any corporate rivals with a shred of ethics or a hint of conscience. Now, consider that this whole thing was dreamt up by Microsoft, after the company was convicted of operating an illegal monopoly. Microsoft, a company that was officially, legally, totally untrustworthy, wanted us to trust it with total control over our computers. Microsoft had always operated a corporate culture of cheating and lying and sadistic, gleeful abuse of its customers, and then it invented a technology that would let it overrule your own decisions about how your computer worked, designed so that it would be a felony for you to disagree with them. It was pretty rich. So here we are, a quarter-century on, and Microsoft is cutting a quarter of its workforce, even though it can't keep its cloud platforms from catastrophically failing for days at a time: https://pluralistic.net/2026/11/13/outlookpocalypse/#bright-line-test But forget about multi-day Outlook outages. Let's talk about what Microsoft did to Solitaire. Back in 1990, Microsoft included a free version of Klondike solitaire in Windows 3.0. In the decades since, that simple little card game has provided a small respite to hundreds of millions of office workers stuck on conference calls. It's arguably the best thing Microsoft ever made. Or it was. Starting in 2013, Microsoft stuck ads into Solitaire, and then added a "premium" version that let you pay to remove them. Soon after that, "Premium" solitaire went from a product to a subscription that you had to pay for every month. Since then, Microsoft has steadily increased the price of a premium subscription: today, it's $2.99/month or $19.99/year. That price is per device: your PC solitaire may be ad-free, but you can still expect ads on your Xbox and phone: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ But even "ad-free" doesn't mean ad-free. Many players report seeing ads on their "Premium" solitaire. It's not clear if this is a glitch or a strategy, but it doesn't matter: either Microsoft is so incompetent (or indifferent) that they can't keep track of who has paid them not to see ads, or they're so smugly crooked that they'll show you ads after promising not to. Remember, this is the company that tries to get you to use its products instead of Google's because they don't spy on you: https://venturebeat.com/business/microsoft-ie-do-not-track-ad-campaign Not only do they spy on you to run ads in your solitaire, they also spy on you so they can rat you out to your boss for playing solitaire: https://pluralistic.net/2021/02/24/gwb-rumsfeld-monsters/#bossware I may be an inattentive, sloppy dolt, but it's obvious to me that any time a company can force you to use its products in the way it prefers (rather than having to convince you that it wants to look out for you), they will end up abusing that power, either to make more money, or out of sheer arrogance. Take HSBC: I've had an account with their UK subsidiary Firstdirect for decades. In that time, the company has imposed a fantastic and surreal variety of passwords, passphrases, PINs, hardware login tokens and other "security" technology on me. This is all the more galling because the company makes so many stupid, unforced security errors, like severe limits on how long your password can be and which special characters you are allowed to use. A company that can't do simple form validation to prevent code-injections by people who put curly-braces and backslashes in their passwords has no business imposing "security" measures on its customers. I've been with Firstdirect for a couple decades, but I'm about to leave them. Earlier this year, I switched to Graphene, a more open, more secure version of Android. I was moved to do this by Google's decision to block Android users from installing apps without its approval. As soon as Firstdirect noticed that I was no longer using a Google device, they blocked me from using their app (and you need their app to log in to their website). When I called them about this, the support rep told me that the company "does not consider open source to be secure." No one there has been able to explain this absolute nonsense to me, nor why they don't use a standard, interoperable authenticator app to protect logins to their site. I get it: why explain when you can dictate? Companies can give you advice that will keep you secure. They have a bird's eye view of their operation that provides insight into attacks that a customer might miss due to our worm's eye view. But a company that can give you orders &#8211; rather than securing your cooperation by winning your trust &#8211; quickly turns into a petty, sadistic tyrant who'll shove ads and apps down your throat. Hey look at this (permalink) The Passport Data of World Leaders Was Exposed by Flaws in Border Systems https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/ The Internet Needs New Locks. Don't Let NSA Pick Them https://soghoian.net/blog/internet-needs-new-locks/ The Crypt of Covers: The Complete EC Covers Compendium https://www.fantagraphics.com/products/the-crypt-of-covers-the-complete-ec-covers-compendium AI as “Normal Capitalism” https://www.unpopularfront.news/p/ai-as-normal-capitalism Former Mütter Museum curator auctions 'whimsical' office trinkets to fund disease research https://www.phillyvoice.com/mutter-museum-curator-auction-anna-dhody-disease-reserach/ Object permanence (permalink) #25yrsago Google Groups adds Usenet's first 20 years https://web.archive.org/web/20011212191924/https://www.google.com/googlegroups/archive_announce_20.html #20yrsago Peter Watt’s Blindsight – breakout novel under CC https://web.archive.org/web/20061213095233/http://www.rifters.com/real/Blindsight.htm #15yrsago Tory MP regrets attending Nazi stag party https://www.theguardian.com/politics/2011/dec/11/tory-mp-regrets-nazi-slogans #15yrsago Congressional staffers behind SOPA get shiny new jobs as entertainment industry lobbyists https://www.politico.com/story/2011/12/gop-aides-head-to-k-st-for-tech-war-070149 #15yrsago CNet’s Download.com secretly installs adware with open/free downloads https://www.eff.org/deeplinks/2011/12/downloadcom-debacle-what-cnet-needs-do-make-it-right #15yrsago TCF bank penalizes kid with $4.85 in his account by charging him $234.95 in fees in two weeks https://web.archive.org/web/20111209003132/http://www.chicagotribune.com/business/problemsolver/ct-biz-1208-problem-ganziano-20111208,0,7226121.column #15yrsago HP: cat hair is a “biological hazard,” voids your warranty https://web.archive.org/web/20111210143130/http://consumerist.com/2011/12/cat-hair-in-hp-computer-means-no-repair-for-you.html #15yrsago US Supreme Court to rule on whether practicing medicine is patentable https://www.forbes.com/sites/erikkain/2011/12/08/supreme-court-takes-a-look-at-medical-patents/ #10yrsago Climate purge: Trump demands list of Department of Energy climate negotiators https://www.csmonitor.com/USA/Politics/2016/1210/Trump-team-s-intrusive-memo-alarms-federal-climate-scientists #10yrsago America: a welcome home for corrupt foreign politicians and businesspeople https://www.propublica.org/article/corrupt-foreign-officials-find-refuge-in-united-states #10yrsago America’s largest chain of psych hospitals kidnaps people seeking care, drugs and holds them until they’re out of insurance https://www.buzzfeednews.com/article/rosalindadams/intake#.ad3OA3wb #5yrsago The Ten Types of People https://pluralistic.net/2021/12/11/the-ten-types-of-people/ #1yrago Instacart reaches into your pocket and lops a third off your dollars https://pluralistic.net/2025/12/11/nothing-personal/#instacartography Upcoming appearances (permalink) San Francisco: Reverse Centaurs with Wendy Liu (Internet Archive), Feb 5 https://booksmith.com/event/2027-02-05/internet-archive-presents-cory-doctorow-and-wendy-liu Alameda: When Enshittification Meets AI (EFF), Feb 9 https://join.eff.org/Payment/?readableEventId=2027_Roadshow_Bay_Area_3181300352 Santa Barbara: UCSB Reads, Apr 29 https://www.library.ucsb.edu/events-exhibitions/ucsb-reads-2027-presents-author-cory-doctorow Montreal: World Science Fiction Convention, Sep 2-6 https://montreal2027.ca/en Bath: Post-American Internet (Topping &#38; Company), Sep 27 https://www.toppingbooks.co.uk/events/bath/cory-doctorow-bath-2027/ Recent appearances (permalink) Money Talks: We’re All Paying for the AI Hype Bubble (Slate) https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai Enshittification (Edinburgh International Book Festival) https://www.edbookfest.co.uk/on-demand/cory-doctorow-enshittification Beyond the robot apocalypse &#8211; who really wins in a world of AI? (ABC Conversations) https://www.abc.net.au/listen/programs/conversations/cory-doctorow-artificial-intelligence/107388236 How AI is Breaking the Internet (and Everything Else) (Blood in the Machine) https://www.youtube.com/watch?v=mXRaPjFRyT0 Clint Eastwood (No Gods No Mayors) https://www.patreon.com/NoGodsNoMayors/posts/clint-eastwood-173008088 Latest books (permalink) "The Reverse-Centaur's Guide to AI," a short book about being a better AI critic, Farrar, Straus and Giroux, June 2026 https://us.macmillan.com/books/9780374621568/thereversecentaursguidetolifeafterai/ "Canny Valley": A limited edition collection of the collages I create for Pluralistic, self-published, September 2025 https://pluralistic.net/2025/09/04/illustrious/#chairman-bruce "Enshittification: Why Everything Suddenly Got Worse and What to Do About It," Farrar, Straus, Giroux, October 7 2025 https://us.macmillan.com/books/9780374619329/enshittification/ "Picks and Shovels": a sequel to "Red Team Blues," about the heroic era of the PC, Tor Books (US), Head of Zeus (UK), February 2025 (https://us.macmillan.com/books/9781250865908/picksandshovels). "The Bezzle": a sequel to "Red Team Blues," about prison-tech and other grifts, Tor Books (US), Head of Zeus (UK), February 2024 (thebezzle.org). "The Lost Cause:" a solarpunk novel of hope in the climate emergency, Tor Books (US), Head of Zeus (UK), November 2023 (http://lost-cause.org). "The Internet Con": A nonfiction book about interoperability and Big Tech (Verso) September 2023 (http://seizethemeansofcomputation.org). Signed copies at Book Soup (https://www.booksoup.com/book/9781804291245). "Red Team Blues": "A grabby, compulsive thriller that will leave you knowing more about how the world works than you did before." Tor Books http://redteamblues.com. "Chokepoint Capitalism: How to Beat Big Tech, Tame Big Content, and Get Artists Paid, with Rebecca Giblin", on how to unrig the markets for creative labor, Beacon Press/Scribe 2022 https://chokepointcapitalism.com Upcoming books (permalink) "The Post-American Internet," a geopolitical sequel of sorts to Enshittification, Farrar, Straus and Giroux, 2027 "Unauthorized Bread": a middle-grades graphic novel adapted from my novella about refugees, toasters and DRM, FirstSecond, April 20, 2027 "Enshittification, Why Everything Suddenly Got Worse and What to Do About It" (the graphic novel), Firstsecond, 2027 "The Memex Method," Farrar, Straus, Giroux, 2027 Colophon (permalink) Today's top sources: Currently writing: “Once Is Enemy Action,” a science fiction novel about the origins of modern technofascism. Today's words: 524 (46067 total). "The Post-American Internet," a sequel to "Enshittification," about the better world the rest of us get to have now that Trump has torched America. Fourth draft completed. Submitted to editor. A Little Brother short story about DIY insulin PLANNING This work &#8211; excluding any serialized fiction &#8211; is licensed under a Creative Commons Attribution 4.0 license. That means you can use it any way you like, including commercially, provided that you attribute it to me, Cory Doctorow, and include a link to pluralistic.net. https://creativecommons.org/licenses/by/4.0/ Quotations and images are not included in this license; they are included either under a limitation or exception to copyright, or on the basis of a separate license. Please exercise caution. How to get Pluralistic: Blog (no ads, tracking, or data-collection): Pluralistic.net Newsletter (no ads, tracking, or data-collection): https://pluralistic.net/plura-list Mastodon (no ads, tracking, or data-collection): https://mamot.fr/@pluralistic Bluesky (no ads, possible tracking and data-collection): https://bsky.app/profile/doctorow.pluralistic.net Medium (no ads, paywalled): https://doctorow.medium.com/ Tumblr (mass-scale, unrestricted, third-party surveillance and advertising): https://mostlysignssomeportents.tumblr.com/tagged/pluralistic "When life gives you SARS, you make sarsaparilla" -Joey "Accordion Guy" DeVilla READ CAREFULLY: By reading this, you agree, on behalf of your employer, to release me from all obligations and waivers arising from any and all NON-NEGOTIATED agreements, licenses, terms-of-service, shrinkwrap, clickwrap, browsewrap, confidentiality, non-disclosure, non-compete and acceptable use policies ("BOGUS AGREEMENTS") that I have entered into with your employer, its partners, licensors, agents and assigns, in perpetuity, without prejudice to my ongoing rights and privileges. You further represent that you have the authority to release me from any BOGUS AGREEMENTS on behalf of your employer. ISSN: 3066-764X]]>
+      </description>
+      <source:markdown>Today&#39;s links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don&#39;t exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding &#34;biological hazard&#34;; SCOTUS on patents for practicing medicine; Google Groups rescues Usenet&#39;s early years; Blindsight; Tory MP x Nazi stag party; Ten types of people; Instacart takes a third off your bank balance. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I&#39;ve been. Latest books: You keep readin&#39; em, I&#39;ll keep writin&#39; &#39;em. Upcoming books: Like I said, I&#39;ll keep writin&#39; &#39;em. Colophon: All the rest. The Darth Vader MBA enshittified Windows Solitaire (permalink) It&#39;s been a quarter-century since a team from Microsoft came to EFF to tell us about their plan to introduce &#34;trusted computing&#34; to the PC, a plan that would, among other things, allow Microsoft to decide which software you could run on your computer: https://pluralistic.net/2024/01/18/descartes-delenda-est/#self-destruct-sequence-initiated This has since become a ubiquitous feature of computing. Apple&#39;s most popular devices – the iOS ecosystem of phones, tablets, watches, etc – all work this way. So does Microsoft&#39;s Xbox, as well as the versions of its desktop operating systems that it sells to large companies. Google is switching all Google-based Android devices to this model in three weeks&#39; time: https://keepandroidopen.org/en/ To a one, these companies claim that they do this for your benefit. You, after all, are an inattentive, sloppy dolt, and if you are allowed to install any old software you want, someone will steal all your money, take and publish nude photos of you, and impersonate you to your friends and relatives in order to steal their money, too. Whereas these companies are all made up of Very Serious Grownups Who Take Their Jobs Seriously, and so if they have a veto over your software choices, they will combine that veto with their really top-notch judgment and skill and Keep You Very Very Safe Indeed. I don&#39;t doubt for a moment that many people in these companies really do want to protect you, and I will also stipulate that I am an inattentive, sloppy dolt. The problem is that once a company puts a gun on the mantelpiece in Act One of its product roadmap, they invite the company&#39;s worst, greediest, most shameless executives to take that gun and riddle you with bullets: https://pluralistic.net/2025/02/25/sneak-and-peek/#pavel-chekov You see, corporations are people, just like you and me! And like you and me, they have warring noble and venal impulses. The angels on the CEO&#39;s right shoulder are forever wrestling with the devils on the CEO&#39;s left shoulder. When the company can make more money by cheating – because it has bought out its competitors, locked in its users, captured its regulators, broken its workers&#39; spirit and harnessed IP law to criminalize modifications to its products – then it will cheat: https://pluralistic.net/2024/04/24/naming-names/#prabhakar-raghavan This is called &#34;enshittification,&#34; and it&#39;s the result of a system in which the evil go unpunished, and thus go on to seize control of every part of our lives. Earlier, I alluded to the way that IP law makes it a crime to modify a company&#39;s products. If that seems mysterious and technical to you, consider this: it means that a company can reach into your home and alter your own property to take away the features you value, but you can&#39;t ask someone to restore those features to your property, and if you do, you commit a felony: https://pluralistic.net/2026/01/14/sole-and-despotic/#world-turned-upside-down I call this the Darth Vader MBA, as in &#34;I am altering the deal. Pray I don&#39;t alter it any further&#34;: https://pluralistic.net/2023/10/26/hit-with-a-brick/#graceful-failure The Darth Vader MBA is the reason Trusted Computing can&#39;t be trusted. Once the rules say a company can snatch features from the products you buy after the fact, leaving you with no legal recourse but to pay them to put those features back, then the kind of sadistic, greedy creep who loves that kind of thing will capture control of every important firm, and they will vanquish any corporate rivals with a shred of ethics or a hint of conscience. Now, consider that this whole thing was dreamt up by Microsoft, after the company was convicted of operating an illegal monopoly. Microsoft, a company that was officially, legally, totally untrustworthy, wanted us to trust it with total control over our computers. Microsoft had always operated a corporate culture of cheating and lying and sadistic, gleeful abuse of its customers, and then it invented a technology that would let it overrule your own decisions about how your computer worked, designed so that it would be a felony for you to disagree with them. It was pretty rich. So here we are, a quarter-century on, and Microsoft is cutting a quarter of its workforce, even though it can&#39;t keep its cloud platforms from catastrophically failing for days at a time: https://pluralistic.net/2026/11/13/outlookpocalypse/#bright-line-test But forget about multi-day Outlook outages. Let&#39;s talk about what Microsoft did to Solitaire. Back in 1990, Microsoft included a free version of Klondike solitaire in Windows 3.0. In the decades since, that simple little card game has provided a small respite to hundreds of millions of office workers stuck on conference calls. It&#39;s arguably the best thing Microsoft ever made. Or it was. Starting in 2013, Microsoft stuck ads into Solitaire, and then added a &#34;premium&#34; version that let you pay to remove them. Soon after that, &#34;Premium&#34; solitaire went from a product to a subscription that you had to pay for every month. Since then, Microsoft has steadily increased the price of a premium subscription: today, it&#39;s $2.99/month or $19.99/year. That price is per device: your PC solitaire may be ad-free, but you can still expect ads on your Xbox and phone: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ But even &#34;ad-free&#34; doesn&#39;t mean ad-free. Many players report seeing ads on their &#34;Premium&#34; solitaire. It&#39;s not clear if this is a glitch or a strategy, but it doesn&#39;t matter: either Microsoft is so incompetent (or indifferent) that they can&#39;t keep track of who has paid them not to see ads, or they&#39;re so smugly crooked that they&#39;ll show you ads after promising not to. Remember, this is the company that tries to get you to use its products instead of Google&#39;s because they don&#39;t spy on you: https://venturebeat.com/business/microsoft-ie-do-not-track-ad-campaign Not only do they spy on you to run ads in your solitaire, they also spy on you so they can rat you out to your boss for playing solitaire: https://pluralistic.net/2021/02/24/gwb-rumsfeld-monsters/#bossware I may be an inattentive, sloppy dolt, but it&#39;s obvious to me that any time a company can force you to use its products in the way it prefers (rather than having to convince you that it wants to look out for you), they will end up abusing that power, either to make more money, or out of sheer arrogance. Take HSBC: I&#39;ve had an account with their UK subsidiary Firstdirect for decades. In that time, the company has imposed a fantastic and surreal variety of passwords, passphrases, PINs, hardware login tokens and other &#34;security&#34; technology on me. This is all the more galling because the company makes so many stupid, unforced security errors, like severe limits on how long your password can be and which special characters you are allowed to use. A company that can&#39;t do simple form validation to prevent code-injections by people who put curly-braces and backslashes in their passwords has no business imposing &#34;security&#34; measures on its customers. I&#39;ve been with Firstdirect for a couple decades, but I&#39;m about to leave them. Earlier this year, I switched to Graphene, a more open, more secure version of Android. I was moved to do this by Google&#39;s decision to block Android users from installing apps without its approval. As soon as Firstdirect noticed that I was no longer using a Google device, they blocked me from using their app (and you need their app to log in to their website). When I called them about this, the support rep told me that the company &#34;does not consider open source to be secure.&#34; No one there has been able to explain this absolute nonsense to me, nor why they don&#39;t use a standard, interoperable authenticator app to protect logins to their site. I get it: why explain when you can dictate? Companies can give you advice that will keep you secure. They have a bird&#39;s eye view of their operation that provides insight into attacks that a customer might miss due to our worm&#39;s eye view. But a company that can give you orders – rather than securing your cooperation by winning your trust – quickly turns into a petty, sadistic tyrant who&#39;ll shove ads and apps down your throat. Hey look at this (permalink) The Passport Data of World Leaders Was Exposed by Flaws in Border Systems https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/ The Internet Needs New Locks. Don&#39;t Let NSA Pick Them https://soghoian.net/blog/internet-needs-new-locks/ The Crypt of Covers: The Complete EC Covers Compendium https://www.fantagraphics.com/products/the-crypt-of-covers-the-complete-ec-covers-compendium AI as “Normal Capitalism” https://www.unpopularfront.news/p/ai-as-normal-capitalism Former Mütter Museum curator auctions &#39;whimsical&#39; office trinkets to fund disease research https://www.phillyvoice.com/mutter-museum-curator-auction-anna-dhody-disease-reserach/ Object permanence (permalink) #25yrsago Google Groups adds Usenet&#39;s first 20 years https://web.archive.org/web/20011212191924/https://www.google.com/googlegroups/archive\_announce\_20.html #20yrsago Peter Watt’s Blindsight – breakout novel under CC https://web.archive.org/web/20061213095233/http://www.rifters.com/real/Blindsight.htm #15yrsago Tory MP regrets attending Nazi stag party https://www.theguardian.com/politics/2011/dec/11/tory-mp-regrets-nazi-slogans #15yrsago Congressional staffers behind SOPA get shiny new jobs as entertainment industry lobbyists https://www.politico.com/story/2011/12/gop-aides-head-to-k-st-for-tech-war-070149 #15yrsago CNet’s Download.com secretly installs adware with open/free downloads https://www.eff.org/deeplinks/2011/12/downloadcom-debacle-what-cnet-needs-do-make-it-right #15yrsago TCF bank penalizes kid with $4.85 in his account by charging him $234.95 in fees in two weeks https://web.archive.org/web/20111209003132/http://www.chicagotribune.com/business/problemsolver/ct-biz-1208-problem-ganziano-20111208,0,7226121.column #15yrsago HP: cat hair is a “biological hazard,” voids your warranty https://web.archive.org/web/20111210143130/http://consumerist.com/2011/12/cat-hair-in-hp-computer-means-no-repair-for-you.html #15yrsago US Supreme Court to rule on whether practicing medicine is patentable https://www.forbes.com/sites/erikkain/2011/12/08/supreme-court-takes-a-look-at-medical-patents/ #10yrsago Climate purge: Trump demands list of Department of Energy climate negotiators https://www.csmonitor.com/USA/Politics/2016/1210/Trump-team-s-intrusive-memo-alarms-federal-climate-scientists #10yrsago America: a welcome home for corrupt foreign politicians and businesspeople https://www.propublica.org/article/corrupt-foreign-officials-find-refuge-in-united-states #10yrsago America’s largest chain of psych hospitals kidnaps people seeking care, drugs and holds them until they’re out of insurance https://www.buzzfeednews.com/article/rosalindadams/intake#.ad3OA3wb #5yrsago The Ten Types of People https://pluralistic.net/2021/12/11/the-ten-types-of-people/ #1yrago Instacart reaches into your pocket and lops a third off your dollars https://pluralistic.net/2025/12/11/nothing-personal/#instacartography Upcoming appearances (permalink) San Francisco: Reverse Centaurs with Wendy Liu (Internet Archive), Feb 5 https://booksmith.com/event/2027-02-05/internet-archive-presents-cory-doctorow-and-wendy-liu Alameda: When Enshittification Meets AI (EFF), Feb 9 https://join.eff.org/Payment/?readableEventId=2027\_Roadshow\_Bay\_Area\_3181300352 Santa Barbara: UCSB Reads, Apr 29 https://www.library.ucsb.edu/events-exhibitions/ucsb-reads-2027-presents-author-cory-doctorow Montreal: World Science Fiction Convention, Sep 2-6 https://montreal2027.ca/en Bath: Post-American Internet (Topping &#38; Company), Sep 27 https://www.toppingbooks.co.uk/events/bath/cory-doctorow-bath-2027/ Recent appearances (permalink) Money Talks: We’re All Paying for the AI Hype Bubble (Slate) https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai Enshittification (Edinburgh International Book Festival) https://www.edbookfest.co.uk/on-demand/cory-doctorow-enshittification Beyond the robot apocalypse – who really wins in a world of AI? (ABC Conversations) https://www.abc.net.au/listen/programs/conversations/cory-doctorow-artificial-intelligence/107388236 How AI is Breaking the Internet (and Everything Else) (Blood in the Machine) https://www.youtube.com/watch?v=mXRaPjFRyT0 Clint Eastwood (No Gods No Mayors) https://www.patreon.com/NoGodsNoMayors/posts/clint-eastwood-173008088 Latest books (permalink) &#34;The Reverse-Centaur&#39;s Guide to AI,&#34; a short book about being a better AI critic, Farrar, Straus and Giroux, June 2026 https://us.macmillan.com/books/9780374621568/thereversecentaursguidetolifeafterai/ &#34;Canny Valley&#34;: A limited edition collection of the collages I create for Pluralistic, self-published, September 2025 https://pluralistic.net/2025/09/04/illustrious/#chairman-bruce &#34;Enshittification: Why Everything Suddenly Got Worse and What to Do About It,&#34; Farrar, Straus, Giroux, October 7 2025 https://us.macmillan.com/books/9780374619329/enshittification/ &#34;Picks and Shovels&#34;: a sequel to &#34;Red Team Blues,&#34; about the heroic era of the PC, Tor Books (US), Head of Zeus (UK), February 2025 (https://us.macmillan.com/books/9781250865908/picksandshovels). &#34;The Bezzle&#34;: a sequel to &#34;Red Team Blues,&#34; about prison-tech and other grifts, Tor Books (US), Head of Zeus (UK), February 2024 (thebezzle.org). &#34;The Lost Cause:&#34; a solarpunk novel of hope in the climate emergency, Tor Books (US), Head of Zeus (UK), November 2023 (http://lost-cause.org). &#34;The Internet Con&#34;: A nonfiction book about interoperability and Big Tech (Verso) September 2023 (http://seizethemeansofcomputation.org). Signed copies at Book Soup (https://www.booksoup.com/book/9781804291245). &#34;Red Team Blues&#34;: &#34;A grabby, compulsive thriller that will leave you knowing more about how the world works than you did before.&#34; Tor Books http://redteamblues.com. &#34;Chokepoint Capitalism: How to Beat Big Tech, Tame Big Content, and Get Artists Paid, with Rebecca Giblin&#34;, on how to unrig the markets for creative labor, Beacon Press/Scribe 2022 https://chokepointcapitalism.com Upcoming books (permalink) &#34;The Post-American Internet,&#34; a geopolitical sequel of sorts to Enshittification, Farrar, Straus and Giroux, 2027 &#34;Unauthorized Bread&#34;: a middle-grades graphic novel adapted from my novella about refugees, toasters and DRM, FirstSecond, April 20, 2027 &#34;Enshittification, Why Everything Suddenly Got Worse and What to Do About It&#34; (the graphic novel), Firstsecond, 2027 &#34;The Memex Method,&#34; Farrar, Straus, Giroux, 2027 Colophon (permalink) Today&#39;s top sources: Currently writing: “Once Is Enemy Action,” a science fiction novel about the origins of modern technofascism. Today&#39;s words: 524 (46067 total). &#34;The Post-American Internet,&#34; a sequel to &#34;Enshittification,&#34; about the better world the rest of us get to have now that Trump has torched America. Fourth draft completed. Submitted to editor. A Little Brother short story about DIY insulin PLANNING This work – excluding any serialized fiction – is licensed under a Creative Commons Attribution 4.0 license. That means you can use it any way you like, including commercially, provided that you attribute it to me, Cory Doctorow, and include a link to pluralistic.net. https://creativecommons.org/licenses/by/4.0/ Quotations and images are not included in this license; they are included either under a limitation or exception to copyright, or on the basis of a separate license. Please exercise caution. How to get Pluralistic: Blog (no ads, tracking, or data-collection): Pluralistic.net Newsletter (no ads, tracking, or data-collection): https://pluralistic.net/plura-list Mastodon (no ads, tracking, or data-collection): https://mamot.fr/@pluralistic Bluesky (no ads, possible tracking and data-collection): https://bsky.app/profile/doctorow.pluralistic.net Medium (no ads, paywalled): https://doctorow.medium.com/ Tumblr (mass-scale, unrestricted, third-party surveillance and advertising): https://mostlysignssomeportents.tumblr.com/tagged/pluralistic &#34;When life gives you SARS, you make sarsaparilla&#34; -Joey &#34;Accordion Guy&#34; DeVilla READ CAREFULLY: By reading this, you agree, on behalf of your employer, to release me from all obligations and waivers arising from any and all NON-NEGOTIATED agreements, licenses, terms-of-service, shrinkwrap, clickwrap, browsewrap, confidentiality, non-disclosure, non-compete and acceptable use policies (&#34;BOGUS AGREEMENTS&#34;) that I have entered into with your employer, its partners, licensors, agents and assigns, in perpetuity, without prejudice to my ongoing rights and privileges. You further represent that you have the authority to release me from any BOGUS AGREEMENTS on behalf of your employer. ISSN: 3066-764X</source:markdown>
+      <dc:creator>Cory Doctorow</dc:creator>
+      <guid isPermaLink="false">cid://https://pluralistic.net/?p=13655</guid>
+      <category>Uncategorized</category>
+      <category>ads</category>
+      <category>enshittification</category>
+      <category>games</category>
+      <category>micros~1</category>
+      <category>microsoft</category>
+      <category>platforms</category>
+      <category>solitaire</category>
+      <category>windows</category>
+      <pubDate>Sat, 12 Dec 2026 19:01:54 +0000</pubDate>
+    </item>    <item>
+      <title>Scientific instrument followup; interesting Substacks</title>
+      <link>https://nealstephenson.substack.com/p/scientific-instrument-followup-interesting</link>
+      <description>
+        <![CDATA[During my visit to Harvard&#8217;s collection of Historical Scientific Instruments back in October I was accompanied by two old buddies from college days, Marco Kaltofen and James Taaffe.]]>
+      </description>
+      <source:markdown>During my visit to Harvard’s collection of Historical Scientific Instruments back in October I was accompanied by two old buddies from college days, Marco Kaltofen and James Taaffe.</source:markdown>
+      <dc:creator>Neal Stephenson</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!Wd1r!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F736402c1-1398-4fd1-af3a-564b37ef88e4_393x445.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://nealstephenson.substack.com/p/scientific-instrument-followup-interesting</guid>
+      <pubDate>Sat, 12 Dec 2026 18:39:02 +0000</pubDate>
+    </item>    <item>
+      <title>Whamageddoned on December 12th. A good innings.</title>
+      <link>https://adactio.com/notes/22877</link>
+      <description>
+        <![CDATA[<p>Whamageddoned on December 12th. A good innings.</p>]]>
+      </description>
+      <source:markdown>Whamageddoned on December 12th. A good innings.</source:markdown>
+      <guid isPermaLink="false">cid://https://adactio.com/notes/22877</guid>
+      <pubDate>Sat, 12 Dec 2026 18:21:22 +0000</pubDate>
+    </item>    <item>
+      <title>Premios Óscar 2027: panorama diciembre – mejor actor</title>
+      <link>https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actor/?utm_source=rss&#38;utm_medium=rss&#38;utm_campaign=premios-oscar-2027-panorama-diciembre-mejor-actor</link>
+      <description>
+        <![CDATA[<p>¿Damon, Scott o Malkovich? Tal y como lo hicimos en octubre, para predecir las nominaciones a los Premios Óscar 2027 en la categoría de mejor actor, tenemos que saber qué va a llegar hasta la etapa final. Para eso, visualizamos a cada precursor importante: &#160; NATIONAL BOARD REVIEW John Malkovich – Wild Horse Nine &#160; [&#8230;]</p>
+        <p>La entrada <a href="https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actor/">Premios Óscar 2027: panorama diciembre – mejor actor</a> se publicó primero en <a href="https://www.palomitademaiz.net">Palomita de maíz</a>.</p>]]>
+      </description>
+      <source:markdown>¿Damon, Scott o Malkovich? Tal y como lo hicimos en octubre, para predecir las nominaciones a los Premios Óscar 2027 en la categoría de mejor actor, tenemos que saber qué va a llegar hasta la etapa final. Para eso, visualizamos a cada precursor importante:   NATIONAL BOARD REVIEW John Malkovich – Wild Horse Nine   \[…\]
+
+La entrada [Premios Óscar 2027: panorama diciembre – mejor actor](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actor/) se publicó primero en [Palomita de maíz](https://www.palomitademaiz.net).</source:markdown>
+      <dc:creator>Julia Andrade</dc:creator>
+      <guid isPermaLink="false">cid://https://www.palomitademaiz.net/?p=27432</guid>
+      <category>Cine</category>
+      <category>Predicciones</category>
+      <category>Premiaciones</category>
+      <category>Oscars 2027</category>
+      <category>Panorama diciembre</category>
+      <category>Premios Óscar</category>
+      <category>Premios Óscar 2027</category>
+      <pubDate>Sat, 12 Dec 2026 18:00:27 +0000</pubDate>
+    </item>    <item>
+      <title>“The World Observes, Hopeful But Watchful”</title>
+      <link>https://www.hopiumchronicles.com/p/the-world-observes-hopeful-but-watchful</link>
+      <description>
+        <![CDATA[Sat, Dec 19th 10am - Join me and NCDP Chair Anderson Clayton in Raleigh, NC]]>
+      </description>
+      <source:markdown>Sat, Dec 19th 10am - Join me and NCDP Chair Anderson Clayton in Raleigh, NC</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/0834d2c9-59b0-43f9-b659-0b926aabe792_1200x900.webp" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/the-world-observes-hopeful-but-watchful</guid>
+      <pubDate>Sat, 12 Dec 2026 17:10:30 +0000</pubDate>
+    </item>    <item>
+      <title>Premios Óscar 2027: panorama diciembre – mejor actriz</title>
+      <link>https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actriz/?utm_source=rss&#38;utm_medium=rss&#38;utm_campaign=premios-oscar-2027-panorama-diciembre-mejor-actriz</link>
+      <description>
+        <![CDATA[<p>¿Alguien arruinará la fiesta de Julianne Moore? Tal y como lo hicimos en octubre, para predecir las nominaciones a los Premios Óscar 2027 en la categoría de mejor actriz, tenemos que saber qué va a llegar hasta la etapa final. Para eso, visualizamos a cada precursor importante:   NATIONAL BOARD REVIEW Sandra Hüller – Rose [&#8230;]</p>
+        <p>La entrada <a href="https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actriz/">Premios Óscar 2027: panorama diciembre – mejor actriz</a> se publicó primero en <a href="https://www.palomitademaiz.net">Palomita de maíz</a>.</p>]]>
+      </description>
+      <source:markdown>¿Alguien arruinará la fiesta de Julianne Moore? Tal y como lo hicimos en octubre, para predecir las nominaciones a los Premios Óscar 2027 en la categoría de mejor actriz, tenemos que saber qué va a llegar hasta la etapa final. Para eso, visualizamos a cada precursor importante:   NATIONAL BOARD REVIEW Sandra Hüller – Rose \[…\]
+
+La entrada [Premios Óscar 2027: panorama diciembre – mejor actriz](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-actriz/) se publicó primero en [Palomita de maíz](https://www.palomitademaiz.net).</source:markdown>
+      <dc:creator>Julia Andrade</dc:creator>
+      <guid isPermaLink="false">cid://https://www.palomitademaiz.net/?p=27428</guid>
+      <category>Cine</category>
+      <category>Predicciones</category>
+      <category>Premiaciones</category>
+      <category>Oscars 2027</category>
+      <category>Panorama diciembre</category>
+      <category>Premios Óscar</category>
+      <category>Premios Óscar 2027</category>
+      <pubDate>Sat, 12 Dec 2026 16:00:23 +0000</pubDate>
+    </item>    <item>
+      <title>Edit this Page in 2026</title>
+      <link>http://scripting.com/2026/12/12/154328.html?title=editThisPageIn2026</link>
+      <description>
+        <![CDATA[<p>Yesterday we started testing, with a group of friends, a new feature for BonBon and the Markdown web, the ability to write while browsing the web, as TBL described in his 2005 interview. Everything in the current release works, including the Edit this Page button, patterned after the one in Manila in 1999.  </p>
+        <p>Jay Rosen, my former <a href="https://rebootnews.com/">podcast partner</a> 15 years ago (gulp) wrote an insightful post which you can read <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fjayrosen.bonbon.md%2F2026%2F12%2F11.md">here</a>. </p>
+        <p>If you have a burning desire to try this now, let me know. But you have to bring your creative mind with you, this is partially developed but mostly designed new paradigm for the web, borrowing ideas from Manila in 1999. A good mix of the old and the new and the new since the last time we worked here. </p>
+        <p>Also, if you have an editor that generates Markdown, or can generate Markdown, and it you'd like to play the same role that RSS.chat plays here, we will have docs that show how it works, so you can plug in your editor in place of mine. "All parts replaceable."</p>]]>
+      </description>
+      <source:markdown>Yesterday we started testing, with a group of friends, a new feature for BonBon and the Markdown web, the ability to write while browsing the web, as TBL described in his 2005 interview. Everything in the current release works, including the Edit this Page button, patterned after the one in Manila in 1999.
+
+Jay Rosen, my former [podcast partner](https://rebootnews.com/) 15 years ago (gulp) wrote an insightful post which you can read [here](https://demo.bonbonweb.org/?url=https%3A%2F%2Fjayrosen.bonbon.md%2F2026%2F12%2F11.md).
+
+If you have a burning desire to try this now, let me know. But you have to bring your creative mind with you, this is partially developed but mostly designed new paradigm for the web, borrowing ideas from Manila in 1999. A good mix of the old and the new and the new since the last time we worked here.
+
+Also, if you have an editor that generates Markdown, or can generate Markdown, and it you&#39;d like to play the same role that RSS.chat plays here, we will have docs that show how it works, so you can plug in your editor in place of mine. &#34;All parts replaceable.&#34;</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/12/154328.html</guid>
+      <pubDate>Sat, 12 Dec 2026 15:43:28 +0000</pubDate>
+    </item>    <item>
+      <title>Advent of Code 2026</title>
+      <link>https://dbushell.com/2026/12/12/advent-of-code-2026/</link>
+      <description>
+        <![CDATA[Advent of Code has ended with another cracking set of puzzles! It was a struggle but I earned all 24 stars. The difficulty was well balanced for me and I learned a new trick or two. Daily notes I’ve been keeping daily notes for each puzzle. Day one Day two Day three Day four Day five Day six Day […]]]>
+      </description>
+      <source:markdown>Advent of Code has ended with another cracking set of puzzles! It was a struggle but I earned all 24 stars. The difficulty was well balanced for me and I learned a new trick or two. Daily notes I’ve been keeping daily notes for each puzzle. Day one Day two Day three Day four Day five Day six Day \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://dbushell.com/2026/12/12/advent-of-code-2026/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
     </item>    <item>
       <title>SATURDAY SCOREBOARD: The Strongman Club Is Closing. Netanyahu Lost, Putin Bled, Hegseth Tweeted An Execution And Carney Went Shopping For Spies</title>
       <link>https://deanblundell.substack.com/p/saturday-scoreboard-the-strongman</link>
@@ -2964,12 +3903,12 @@ La entrada [Premios Óscar 2027: panorama diciembre – mejor película](https:/
       <guid isPermaLink="false">cid://https://news.lettersofnote.com/p/you-write-the-worst-letters</guid>
       <pubDate>Thu, 10 Dec 2026 21:25:04 +0000</pubDate>
     </item>    <item>
-      <title>Seriously? More heresy and irreverence with Anne Mitchell, Mitch Jackson, and Guy Kawasaki</title>
+      <title>Seriously?</title>
       <link>https://guykawasaki.substack.com/p/seriously-more-heresy-and-irreverance</link>
       <description>
-        <![CDATA[A recording from Guy Kawasaki's live video]]>
+        <![CDATA[More heresy and irreverence with Anne Mitchell, Mitch Jackson, and Guy Kawasaki]]>
       </description>
-      <source:markdown>A recording from Guy Kawasaki&#39;s live video</source:markdown>
+      <source:markdown>More heresy and irreverence with Anne Mitchell, Mitch Jackson, and Guy Kawasaki</source:markdown>
       <dc:creator>Guy Kawasaki</dc:creator>
       <enclosure url="https://api.substack.com/feed/podcast/228452324/61bce49c5bc6bc5958eb7217a749d808.mp3" length="0" type="audio/mpeg" />
       <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/seriously-more-heresy-and-irreverance</guid>
@@ -3992,6 +4931,19 @@ Was it _perfect_? No. Especially once the app started blending categories togeth
       <guid isPermaLink="false">cid://http://scripting.com/2026/12/09.html#a000036</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:36 +0000</pubDate>
     </item>    <item>
+      <title>ZAP! Maintaining stable context size through forgetting</title>
+      <link>https://timkellogg.me/blog/2026/12/10/zap</link>
+      <description>
+        <![CDATA[I hacked inkling-2-mini and added a zap function that deletes memory. Then I trained a LoRA to learn how
+        to work with it. Now I have a Dots/Muse/GrokBot that uses any normal coding agent UI. Each session can live for 
+        months or years.]]>
+      </description>
+      <source:markdown>I hacked inkling-2-mini and added a zap function that deletes memory. Then I trained a LoRA to learn how
+to work with it. Now I have a Dots/Muse/GrokBot that uses any normal coding agent UI. Each session can live for
+months or years.</source:markdown>
+      <guid isPermaLink="false">cid://https://timkellogg.me/blog/2026/12/10/zap</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Browsertrix 1.26-27: Improvements to archived item review features</title>
       <link>https://webrecorder.net/blog/2026-12-10-browsertrix-1-26-27-improvements-to-archived-item-review-features/</link>
       <description>
@@ -4233,10 +5185,10 @@ Inside of OpenAI, the company&#39;s Performance Factory has automated...</source
       <description>
         <![CDATA[<p><small>Header image: The <em>Salle Ovale</em> at the Richelieu site of the French National Library. Image: <a rel="noopener external" target="_blank" href="https://unsplash.com/@kevingachie">Kévin Gachie, Unsplash</a></small></p>
         <p>When we think of libraries and archives, we tend to mostly think of written texts instead of maps: Shelves full of printed books, neatly organised next to reading rooms. Or maybe of the archives with stacks of old magazines and newspapers (and maybe even microfiche reels) that are waiting to be used by researchers. But just as digitization has changed how the written word is archived and preserved, it has changed how people consume – and archive – maps as well.</p>
-        <p>Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.</p>
+        <p>Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly rely on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.</p>
         <p>As printed paper maps have mostly been replaced by interactive maps delivered via web platforms, the same problems apply to them creating a challenge of how to preserve for the long-term how people interacted with digital maps in the past. As part of wanting to overcome this problem, the French National Library, <em><a rel="noopener external" target="_blank" href="https://www.bnf.fr/fr">Bibliothèque nationale de France</a></em> or <em>BnF</em>, has been archiving CoMaps and the corresponding map files since November 2025.</p>
         <p>A couple of times a year, the CoMaps team submits the APK files along with the then-current map files to the BnF, to preserve them in a way that will be accessible and useful for people, allowing them to not just view the older map files, but also experience them in a CoMaps version as was used at this time point.</p>
-        <p>To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:</p>
+        <p>To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau, who is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:</p>
         <p><strong>CoMaps: Why is the BnF interested in archiving CoMaps and its map files?</strong></p>
         <p>Pierre Bonneau: CoMaps is very interesting to the BnF because it is a rare opportunity to archive a complete interactive map in a context where digital interactive mapping is now dominant but hard to preserve. Indeed, over the past 10 years, printed map publishing has dropped sharply. Slippy, interactive and mobile maps are now the dominant form of cartography in everyday use. As the BnF’s mission is to archive present as well as past maps, preserving interactive cartography is now of central interest to us, even though we do not neglect spatial databases or the remaining printed production.</p>
         <p>In the 1990s and early 2000s, interactive maps were published on physical media (floppy disks, CD-ROMs) for standalone use. This meant that the BnF could ingest the whole map’s data and software and render it with full autonomy in its reading rooms. The difficulty in the long run is to recreate the computer environment by emulation, but the BnF masters this technique.</p>
@@ -4271,13 +5223,13 @@ Inside of OpenAI, the company&#39;s Performance Factory has automated...</source
 
 When we think of libraries and archives, we tend to mostly think of written texts instead of maps: Shelves full of printed books, neatly organised next to reading rooms. Or maybe of the archives with stacks of old magazines and newspapers (and maybe even microfiche reels) that are waiting to be used by researchers. But just as digitization has changed how the written word is archived and preserved, it has changed how people consume – and archive – maps as well.
 
-Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.
+Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly rely on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.
 
 As printed paper maps have mostly been replaced by interactive maps delivered via web platforms, the same problems apply to them creating a challenge of how to preserve for the long-term how people interacted with digital maps in the past. As part of wanting to overcome this problem, the French National Library, _[Bibliothèque nationale de France](https://www.bnf.fr/fr)_ or _BnF_, has been archiving CoMaps and the corresponding map files since November 2025.
 
 A couple of times a year, the CoMaps team submits the APK files along with the then-current map files to the BnF, to preserve them in a way that will be accessible and useful for people, allowing them to not just view the older map files, but also experience them in a CoMaps version as was used at this time point.
 
-To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:
+To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau, who is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:
 
 **CoMaps: Why is the BnF interested in archiving CoMaps and its map files?**
 
@@ -4473,9 +5425,9 @@ no change
       <title>The Knight Who Shined My Shoes</title>
       <link>https://guykawasaki.substack.com/p/the-knight-who-shined-my-shoes</link>
       <description>
-        <![CDATA[In 2008, Richard Branson and I spoke at a conference in Moscow, Russia.]]>
+        <![CDATA[Why Richard Branson Is Richard Branson]]>
       </description>
-      <source:markdown>In 2008, Richard Branson and I spoke at a conference in Moscow, Russia.</source:markdown>
+      <source:markdown>Why Richard Branson Is Richard Branson</source:markdown>
       <dc:creator>Guy Kawasaki</dc:creator>
       <enclosure url="https://substackcdn.com/image/fetch/$s_!wotC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4717dc14-0973-476e-90c5-bd926b102081_1539x1022.png" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/the-knight-who-shined-my-shoes</guid>
@@ -4841,6 +5793,17 @@ See [omnystudio.com/listener](https://omnystudio.com/listener) for privacy infor
       <category>Fullwidth Slider</category>
       <category>Reading Lists</category>
       <pubDate>Wed, 09 Dec 2026 09:00:21 +0000</pubDate>
+    </item>    <item>
+      <title>What Beauty, Freedom, and Aging Can Teach Us About Being Human with Elise Hu</title>
+      <link>https://guykawasaki.substack.com/p/what-beauty-freedom-and-aging-can-8aaa748b</link>
+      <description>
+        <![CDATA[What does it mean to be beautiful, free, and truly fulfilled?]]>
+      </description>
+      <source:markdown>What does it mean to be beautiful, free, and truly fulfilled?</source:markdown>
+      <dc:creator>Guy Kawasaki</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/229078000/302aa214535a9f9be5e9b53b6001796d.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/what-beauty-freedom-and-aging-can-8aaa748b</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
     </item>    <item>
       <title>Do You Know Ancient Rome’s Filthiest Poem?</title>
       <link>https://lithub.com/do-you-know-ancient-romes-filthiest-poem/</link>
@@ -5974,7 +6937,16 @@ La entrada [The Hummingbird Paints Fragrant Songs: enfoque en la artista que se 
         8. Open-source models are gaining share, which raises questions about the durability of hyperscaler and neocloud profit margins, and the buildout is priced on those margins.<br />
         </blockquote>
         Finally, a tip of the hat to Joel Wallenberg for alerting me to Tracy Alloway's post and helping me understand Zoltan Pozsar's analysis.<br />
-        <br />]]>
+        <h3>Update 12<sup>th</sup> December 2026</h3>
+        <table cellpadding="0" cellspacing="0" class="tr-caption-container" style="float: right;"><tbody><tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/s1091/europe.jpg" style="clear: right; margin-bottom: 1em; margin-left: auto; margin-right: auto;"><img border="0" data-original-height="597" data-original-width="1091" height="109" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/w200-h109/europe.jpg" width="200" /></a></td></tr><tr><td class="tr-caption" style="text-align: center;"><a href="https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/">Source</a></td></tr></tbody></table>
+        I couldn't resist adding Paul Kedrosky's <a href="https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/"><i>Chart of the Day: Europe as Surging Stealth Financier of the U.S. AI Bubble</i></a> and this quote:<br />
+        <blockquote>
+        One of our general rules concerning U.S. financial bubbles is that they're never truly peaking <b>until European investment banks, insurers, and pension funds show up en masse</b>. That was true in <b>fiber, housing, and dot-com</b>.<br />
+        <br />
+        And it is happening again in AI.<br />
+        <br />
+        As the following figure shows, European investments in hyperscalers and the other flotsam of the U.S. AI moment are surging, from equity stakes to Euro-denominated bonds. It has mostly happened without much attention, making Europe a growing late-cycle stealth financier of the AI paroxysm.
+        </blockquote>]]>
       </description>
       <source:markdown>[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEMJbFNs7ZjRpeHaHvb3r8SbMz0RSKvEsT9BvTRL7Cv7_H14H-M6FNzLLBr8u3Xw47f3-FtYh-6EnDEWdG5vqd0HoFe3tgV0EpYPVotJjuwZm6Asr2cfe_6o2jt7Bp83getLWgQDvxBw0DOhooNTepAtEaxkC-XZZ56PeomcizNfc-K8uVIEEg7NzHDCwe/w200-h160/Headline.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEMJbFNs7ZjRpeHaHvb3r8SbMz0RSKvEsT9BvTRL7Cv7_H14H-M6FNzLLBr8u3Xw47f3-FtYh-6EnDEWdG5vqd0HoFe3tgV0EpYPVotJjuwZm6Asr2cfe_6o2jt7Bp83getLWgQDvxBw0DOhooNTepAtEaxkC-XZZ56PeomcizNfc-K8uVIEEg7NzHDCwe/s1296/Headline.png)
 The December 1st edition of Bloomberg&#39;s _Odd Lots_ newsletter was by Tracy Alloway and entitled [_Zoltan Pozsar Says the AI Trade Is Getting Tapered_](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered). Zoltan Pozsar was at Credit Suisse before starting his own research shop [_Ex Uno Plures_](https://exunoplures.hu/). Alloway&#39;s post summarizes Pozsar&#39;s latest note.
@@ -6137,7 +7109,18 @@ I will close with another economist sharing a gloomy view of the prospects for A
 &#62;
 &#62; 8\. Open-source models are gaining share, which raises questions about the durability of hyperscaler and neocloud profit margins, and the buildout is priced on those margins.
 
-Finally, a tip of the hat to Joel Wallenberg for alerting me to Tracy Alloway&#39;s post and helping me understand Zoltan Pozsar&#39;s analysis.</source:markdown>
+Finally, a tip of the hat to Joel Wallenberg for alerting me to Tracy Alloway&#39;s post and helping me understand Zoltan Pozsar&#39;s analysis.
+
+### Update 12th December 2026
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/w200-h109/europe.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/s1091/europe.jpg)[Source](https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/)
+I couldn&#39;t resist adding Paul Kedrosky&#39;s [_Chart of the Day: Europe as Surging Stealth Financier of the U.S. AI Bubble_](https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/) and this quote:
+
+&#62; One of our general rules concerning U.S. financial bubbles is that they&#39;re never truly peaking **until European investment banks, insurers, and pension funds show up en masse**. That was true in **fiber, housing, and dot-com**.
+&#62;
+&#62; And it is happening again in AI.
+&#62;
+&#62; As the following figure shows, European investments in hyperscalers and the other flotsam of the U.S. AI moment are surging, from equity stakes to Euro-denominated bonds. It has mostly happened without much attention, making Europe a growing late-cycle stealth financier of the AI paroxysm.</source:markdown>
       <author>noreply@blogger.com (David.)</author>
       <guid isPermaLink="false">cid://tag:blogger.com,1999:blog-4503292949532760618.post-3242979103080931100</guid>
       <category>ai</category>
@@ -7212,7 +8195,7 @@ Reply via:
           <p>President Volodymyr Zelenskyy of Ukraine visited Chatham House on Monday 7 December to discuss the war with Russia, European support for Ukraine, the use of frozen Russian assets held in Europe, and his recent comments about US relations with Russia.&nbsp;</p><p>The president was introduced by UK Foreign Secretary Ed Miliband, following his meeting at 10 Downing Street with UK Prime Minister Andy Burnham.</p><p>Addressing US relations, President Zelenskyy urged the new US Congress, convening in January with a new Democratic Party majority, not to ‘be afraid’ in its support for Ukraine.</p><p>He said he thought the coming year was ‘very important’. ‘The next year has to be the year of quick, strong decisions to be more clear, more direct, decide quicker, decide against the war. Not to balance with Putin.’</p><p>Asked by Maddox who needed to make those decisions, and which countries, Zelenskyy said:&nbsp;</p><p>‘Leaders, United States, have to make decisions. Have to change their attitude to Putin.’</p><p>Asked if he could win without arms and money from the US, he said it wasn’t all about weapons. ‘It’s also about sanctions, and not even about sanctions. More about pressure on Putin. We need pressure from the United States.’</p><p>He added:</p><p>‘When EU gives such huge financial support for Ukraine…I think it’s time…of quick decisions of the United States, of Congress, of the United States to support Ukraine. Support, not be afraid.’<br><br>The day before the Chatham House event, on 6 December, President Zelenskyy posted on X asking: ‘<a href="https://x.com/ZelenskyyUa/status/2129554358308048912">Who is the boss, Trump or Putin?</a>’ Asked by Maddox how he would answer that question himself, Zelenskyy replied, to laughter from the audience: ‘Maybe I asked because I didn’t want to answer.’</p><p>Maddox also asked about the forthcoming French presidential election in which Marine Le Pen, of the far-right Rassemblement National party, currently leads polls. She has said a government led by her would <a href="https://www.reuters.com/world/frances-le-pen-says-debt-risk-leaves-no-room-billions-ukraine-aid-2026-12-03/">end aid to Ukraine</a> beyond the commitment already made.</p><p>‘It’s up to France, of course, to decide, to vote,’ said Zelenskyy, adding that France was currently a strong partner under President Emmanuel Macron. ‘Of course, the message is if they want not to help Ukraine, and try to build something with Russia and etcetera and etcetera, of course it’s dangerous for us. But I think that to be very pragmatic, France need us also.’</p><p>Addressing his UK visit, and whether he was satisfied with the level of support <a href="https://www.chathamhouse.org/about-us/our-departments-and-programmes/russia-and-eurasia-programme/russias-war-ukraine" data-entity-type="node" data-entity-uuid="4e179ac2-26b6-4bc3-95f7-9b71b583eb0d" data-entity-substitution="canonical" title="Russia’s war on Ukraine ">Ukraine</a> is getting from <a href="https://www.chathamhouse.org/regions/europe/united-kingdom" data-entity-type="node" data-entity-uuid="c767f514-2d85-498a-bea5-ee3a193d3684" data-entity-substitution="canonical" title="United Kingdom">the UK</a>, Zelenskyy said he had received ‘95 per cent’ of what he hoped for but that there were ‘never enough Storm Shadows’ - referring to the UK-manufactured cruise missile that Ukraine has used against Russian targets.</p><p>This was President Zelenskyy’s second visit to the London headquarters of the Royal Institute of International Affairs in 18 months. In the room were former UK prime minister, Theresa May, and MI6 chief Blaise Metreweli.</p><p>Watch the event in full:</p><div data-entity-type="media" data-entity-uuid="d044db0c-025d-4878-a0d1-13e4b93f4c09" data-embed-button="media" data-entity-embed-display="view_mode:media.embed" data-langcode="en" data-entity-embed-display-settings="[]" class="embedded-entity embed">
         <figure class="media media-embed media-video">
           
-                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Volodymyr Zelenskyy, President of Ukraine, speaks at Chatham House&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-37&quot; src=&quot;https://www.youtube.com/embed/Y56VNSn5PRg?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
+                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Volodymyr Zelenskyy, President of Ukraine, speaks at Chatham House&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-38&quot; src=&quot;https://www.youtube.com/embed/Y56VNSn5PRg?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
         &lt;/div&gt;
         " class="video-embed-field-lazy"><img src="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/video_thumbnails/Y56VNSn5PRg.jpg?itok=0T4y0uZ9" width="750" height="422" alt loading="lazy">
         
@@ -10506,7 +11489,7 @@ You want the idea? It&#39;s yours. You can put ads on it and make a buck. Please
       <guid isPermaLink="false">cid://https://passo.uno/protecting-docs-taste-wtd-australia-2026/</guid>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
     </item>    <item>
-      <title>Live with Guy Kawasaki</title>
+      <title>Ask Me Anything</title>
       <link>https://guykawasaki.substack.com/p/live-with-guy-kawasaki-801</link>
       <description>
         <![CDATA[Ask me anything!]]>
@@ -15274,12 +16257,12 @@ They help you [sell your product](https://drummernews.substack.com/), good work,
       <guid isPermaLink="false">cid://https://www.gelliottmorris.com/p/2026-12-03-everybody-loves-the-democrats-again</guid>
       <pubDate>Thu, 03 Dec 2026 21:58:40 +0000</pubDate>
     </item>    <item>
-      <title>Seriously? Anne P. Mitchell, Mitch Jackson, and Guy Kawasaki take no prisoners</title>
+      <title>Seriously?</title>
       <link>https://guykawasaki.substack.com/p/seriously-anne-p-mitchell-mitch-jackson</link>
       <description>
-        <![CDATA[A recording from Guy Kawasaki's live video]]>
+        <![CDATA[Anne P. Mitchell, Mitch Jackson, and Guy Kawasaki take no prisoners]]>
       </description>
-      <source:markdown>A recording from Guy Kawasaki&#39;s live video</source:markdown>
+      <source:markdown>Anne P. Mitchell, Mitch Jackson, and Guy Kawasaki take no prisoners</source:markdown>
       <dc:creator>Guy Kawasaki</dc:creator>
       <enclosure url="https://api.substack.com/feed/podcast/227390462/d2167c4fb05f7f236452d50adc1bd1eb.mp3" length="0" type="audio/mpeg" />
       <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/seriously-anne-p-mitchell-mitch-jackson</guid>
@@ -22210,6 +23193,17 @@ a6b22176 - updated sidebar
       <guid isPermaLink="false">cid://http://www.thesunmagazine.org/articles/29094</guid>
       <pubDate>Mon, 30 Nov 2026 15:30:00 +0000</pubDate>
     </item>    <item>
+      <title>Taking On the Justice Department and Turning Outrage Into Action with Katie Phang</title>
+      <link>https://guykawasaki.substack.com/p/taking-on-the-justice-department-dac9b74b</link>
+      <description>
+        <![CDATA[What does it take for one person to hold the Department of Justice accountable?]]>
+      </description>
+      <source:markdown>What does it take for one person to hold the Department of Justice accountable?</source:markdown>
+      <dc:creator>Guy Kawasaki</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/229078001/7876dee4636b5a969eb7faa4eb0fe375.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/taking-on-the-justice-department-dac9b74b</guid>
+      <pubDate>Mon, 30 Nov 2026 15:15:00 +0000</pubDate>
+    </item>    <item>
       <title>Five Good News Stories About Climate Change in 2026</title>
       <link>https://www.clf.org/blog/five-good-news-stories-about-climate-change/</link>
       <description>
@@ -25292,12 +26286,12 @@ Thursday session</source:markdown>
       <guid isPermaLink="false">cid://https://adactio.com/notes/22851</guid>
       <pubDate>Thu, 26 Nov 2026 20:34:52 +0000</pubDate>
     </item>    <item>
-      <title>Seriously? We were going to take the day off, but there&#39;s too much stupidity to cover.</title>
+      <title>Seriously?</title>
       <link>https://guykawasaki.substack.com/p/seriously-we-were-going-to-take-the</link>
       <description>
-        <![CDATA[A recording from Guy Kawasaki's live video]]>
+        <![CDATA[We were going to take the day off, but there's too much stupidity to cover.]]>
       </description>
-      <source:markdown>A recording from Guy Kawasaki&#39;s live video</source:markdown>
+      <source:markdown>We were going to take the day off, but there&#39;s too much stupidity to cover.</source:markdown>
       <dc:creator>Guy Kawasaki</dc:creator>
       <enclosure url="https://api.substack.com/feed/podcast/226280027/785066145ab3a30ead47d7d45eef0c87.mp3" length="0" type="audio/mpeg" />
       <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/seriously-we-were-going-to-take-the</guid>
@@ -27276,6 +28270,17 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <category>Simon and Schuster</category>
       <category>The Life and Legacy of Eugene V. Debs</category>
       <pubDate>Wed, 25 Nov 2026 09:00:25 +0000</pubDate>
+    </item>    <item>
+      <title>The Future of Food Starts Beneath Our Feet with Josh Tickell</title>
+      <link>https://guykawasaki.substack.com/p/the-future-of-food-starts-beneath-e5aa966e</link>
+      <description>
+        <![CDATA[Filmmaker, author, and environmental advocate Josh Tickell joins Guy Kawasaki to explore regenerative agriculture, soil health, and the surprising connections between food, human health, and climate change.]]>
+      </description>
+      <source:markdown>Filmmaker, author, and environmental advocate Josh Tickell joins Guy Kawasaki to explore regenerative agriculture, soil health, and the surprising connections between food, human health, and climate change.</source:markdown>
+      <dc:creator>Guy Kawasaki</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/229078002/d395ce742ae462a3e4fc47c523c1ce22.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/the-future-of-food-starts-beneath-e5aa966e</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
     </item>    <item>
       <title>1918 or 2014? On Russia’s Cyclical Aggression Against Ukraine</title>
       <link>https://lithub.com/1918-or-2014-on-russias-cyclical-aggression-against-ukraine/</link>
@@ -31186,442 +32191,6 @@ https://github.com/scripting/bonBon</source:markdown>
       <category>release</category>
       <category>android</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Still counting votes in Oregon</title>
-      <link>https://andysylvester.com/2026/11/21/still-counting-votes-in-oregon/</link>
-      <description>
-        <![CDATA[Oregon is a &#8220;vote-by-mail&#8221; state, so getting to final election counts can take a while. First, mail ballots can arrive up to one week after Election Day and still be counted if the postmark is by Election Day. Second, there is a group of ballots which are set aside for issues (missing signature, signature does [&#8230;]]]>
-      </description>
-      <source:markdown>Oregon is a “vote-by-mail” state, so getting to final election counts can take a while. First, mail ballots can arrive up to one week after Election Day and still be counted if the postmark is by Election Day. Second, there is a group of ballots which are set aside for issues (missing signature, signature does \[…\]</source:markdown>
-      <dc:creator>Andy</dc:creator>
-      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4796</guid>
-      <category>Elections</category>
-      <category>Micro.Blog</category>
-      <category>Politics</category>
-      <pubDate>Sat, 21 Nov 2026 21:46:19 +0000</pubDate>
-    </item>    <item>
-      <title>New Markdown sites</title>
-      <link>http://scripting.com/2026/11/21/213240.html?title=newMarkdownSites</link>
-      <description>
-        <![CDATA[<p>New and notable Markdown sites.</p>
-        <ul>
-        <li><a href="https://evdemon.org/blog/">John Evdemon's blog</a>, as <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fevdemon.org%2Fblog%2F">viewed</a> in BonBon. Runs on <a href="https://withknown.com/">Known</a>, with a small script that serves each post as Markdown.</li>
-        <li><a href="https://josephfieber.com/">Joseph Fieber's site</a>, as <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fjosephfieber.com%2F">viewed</a> in BonBon. Converted from WordPress. Written in Obsidian, served by Grav.</li>
-        <li><a href="https://rsdoiel.github.io/index.md">R. S. Doiel's blog</a>, as <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Frsdoiel.github.io%2Findex.md">viewed</a> in BonBon. Built with his own antennaApp, hosted on GitHub Pages.</li>
-        </ul>
-        <p>We learned about these sites in the <a href="https://github.com/scripting/bonBon/issues">Issues section</a> of the BonBon repo. If you do something nice with Markdown sites, send us a link, and be sure to use the <a href="https://demo.bonbonweb.org/">demo app</a> to test your sites. </p>]]>
-      </description>
-      <source:markdown>New and notable Markdown sites.
-
-*   [John Evdemon&#39;s blog](https://evdemon.org/blog/), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Fevdemon.org%2Fblog%2F) in BonBon. Runs on [Known](https://withknown.com/), with a small script that serves each post as Markdown.
-*   [Joseph Fieber&#39;s site](https://josephfieber.com/), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Fjosephfieber.com%2F) in BonBon. Converted from WordPress. Written in Obsidian, served by Grav.
-*   [R. S. Doiel&#39;s blog](https://rsdoiel.github.io/index.md), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Frsdoiel.github.io%2Findex.md) in BonBon. Built with his own antennaApp, hosted on GitHub Pages.
-
-We learned about these sites in the [Issues section](https://github.com/scripting/bonBon/issues) of the BonBon repo. If you do something nice with Markdown sites, send us a link, and be sure to use the [demo app](https://demo.bonbonweb.org/) to test your sites.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/21/213240.html</guid>
-      <pubDate>Sat, 21 Nov 2026 21:32:40 +0000</pubDate>
-    </item>    <item>
-      <link>https://mastodon.social/@Migueldeicaza/117656329305758151</link>
-      <description>
-        <![CDATA[<p>A common disconnect in AI discussions are the perceptions based on early descriptions on how GPT worked (&quot;autocomplete&quot;) and have not been exposed to the trick that makes modern models so effective - but also that this is highly proprietary data (I mentioned this on a longer thread yesterday).</p><p>This piece is a good introduction to the subject:</p><p><a href="https://openathena.ai/blog/there-is-no-posttraining-data-commons/" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">openathena.ai/blog/there-is-no</span><span class="invisible">-posttraining-data-commons/</span></a></p>]]>
-      </description>
-      <source:markdown>A common disconnect in AI discussions are the perceptions based on early descriptions on how GPT worked (&#34;autocomplete&#34;) and have not been exposed to the trick that makes modern models so effective - but also that this is highly proprietary data (I mentioned this on a longer thread yesterday).
-
-This piece is a good introduction to the subject:
-
-[https://openathena.ai/blog/there-is-no-posttraining-data-commons/](https://openathena.ai/blog/there-is-no-posttraining-data-commons/)</source:markdown>
-      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117656329305758151</guid>
-      <pubDate>Sat, 21 Nov 2026 20:31:50 +0000</pubDate>
-    </item>    <item>
-      <title>A Week With the New Privacy Controls in MacOS 27.3 Beta 2</title>
-      <link>https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273</link>
-      <description>
-        <![CDATA[<p>On Monday, when the second betas of the v27.3 OSes came out, <a href="https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access">I posted about Apple adding the new privacy controls</a> they had <a href="https://daringfireball.net/2026/10/apple_full_disk_access">promised a month prior</a>, in the wake of Meta’s Muse app <a href="https://daringfireball.net/linked/2026/09/22/aten-muse">surprising some users</a> with what information it had access to (e.g., incoming iMessages) after being granted Full Disk Access — which authorization some users just clicked right through. I also posted a link to Apple’s <a href="https://daringfireball.net/linked/2026/11/16/apple-support-full-disk-access">corresponding new support documents</a>. My initial take on Monday: </p>
-        
-        <blockquote>
-          <p>I’m installing it now, but from what I’ve seen so far, these
-        changes not only alleviate my concerns that Apple might
-        over-tighten the screws, I actually think they add clarity and
-        give users <em>more</em>, not less, control over their Macs.</p>
-        </blockquote>
-        
-        <p>After a week, I’m willing to call it: this overhaul of these settings and permissions is a win. I really like the way that, for apps asking for Full Disk Access, users can now grant access to a list of folders instead. That’s what I mean about these new settings giving users <em>more</em> control.</p>
-        
-        <p>Are these new dialog boxes “scarier”? Yes, and the point is, they should be. You should be slightly jolted into attention when an app prompts for any of these permissions. The question is whether they are unnecessarily scary. I would say no, not at all. The descriptions are fair and accurate. Is it unnecessarily scary to show you thumbnails of your personal photos before permitting Full Disk Access that would grant an application unfettered access to your personal photos? No! It’s a bit of a jolt to see them, but that’s just reducing the abstraction. The words “full disk access” feel different than actually <em>seeing</em> a snapshot of what full disk access entails.</p>
-        
-        <p>Might this discourage some Mac users from granting Full Disk Access to AI agent apps? Yes. And it should! Users who actually understand the stakes will not be dissuaded by these new permissions — when granting them is what they know they want to do. Additionally, I think these new dialog boxes represent very good UI design. <a href="https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/">They look like a new modern take on MacOS “system chrome” design</a> — not skinny iPhone-sized alerts.</p>
-        
-        <p>My only gripe about the new stuff is the prominent menu bar indicator that now appears when one app is controlling another. You can’t turn it off (except via an undocumented hidden <code>defaults</code> setting), and it’s distracting on most Macs, and <em>extra</em> distracting on the new MacBook Pros with PROLED displays because on those Macs, it appears in the Dynamic Island! <a href="https://www.threads.com/@chancehmiller/post/Df0aHZQoIVJ">Chance Miller, on Threads</a> (with screenshots):</p>
-        
-        <blockquote>
-          <p>Most of the changes in macOS 27.3 are reasonable, but this Live
-        Activity thing for system access has got to go. It’s way too
-        aggressive.</p>
-        
-        <p>It takes over the Dynamic Island on the new MacBook Pro!</p>
-        </blockquote>
-        
-        <p>As I write this article on a new MacBook Pro review unit, I have 8 of these indicators in my Dynamic Island: <a href="https://daringfireball.net/linked/2024/06/18/scroll-reverser">Scroll Reverser</a>, <a href="https://www.keyboardmaestro.com/main/">Keyboard Maestro Engine</a>, <a href="https://daringfireball.net/2026/03/hazeover">HazeOver</a>, <a href="https://daringfireball.net/linked/2024/05/06/hackett-logitech-mouse-driver">SteerMouse Manager</a>, <a href="https://daringfireball.net/linked/2024/10/09/moom-4-app-store">Moom</a>, <a href="https://chest.boringbar.app/">Chest</a> (a promising new utility for managing menu bar icons), <a href="https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/HowMacScriptingWorks.html">System Events</a>, and a new text snippet expansion utility I’m beta testing.</p>
-        
-        <p>Every one of these apps is running all of the time for me. This indicator being on, all the time, for every one of them isn’t helping me notice unusual activity. If anything, if Apple doesn’t rethink this idea, it’s going to make me <em>miss</em> the indication if an app is taking advantage of access permissions in an unwanted or unexpected way.</p>
-        
-        <p>Zac Hall, Miller’s colleague at 9to5Mac, published an article on Tuesday <a href="https://9to5mac.com/2026/11/17/how-to-hide-the-new-macos-27-3-menu-bar-indicator/">showing the command-line <code>defaults</code> incantation to disable this</a>. That’s better than not being able to disable it at all, but I expect Apple to revisit this based on feedback. It seems like a well-intentioned feature that was designed by people who didn’t realize how many always-on utilities “control other apps”.</p>]]>
-      </description>
-      <source:markdown>On Monday, when the second betas of the v27.3 OSes came out, [I posted about Apple adding the new privacy controls](https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access) they had [promised a month prior](https://daringfireball.net/2026/10/apple_full_disk_access), in the wake of Meta’s Muse app [surprising some users](https://daringfireball.net/linked/2026/09/22/aten-muse) with what information it had access to (e.g., incoming iMessages) after being granted Full Disk Access — which authorization some users just clicked right through. I also posted a link to Apple’s [corresponding new support documents](https://daringfireball.net/linked/2026/11/16/apple-support-full-disk-access). My initial take on Monday:
-
-&#62; I’m installing it now, but from what I’ve seen so far, these
-&#62; changes not only alleviate my concerns that Apple might
-&#62; over-tighten the screws, I actually think they add clarity and
-&#62; give users _more_, not less, control over their Macs.
-
-After a week, I’m willing to call it: this overhaul of these settings and permissions is a win. I really like the way that, for apps asking for Full Disk Access, users can now grant access to a list of folders instead. That’s what I mean about these new settings giving users _more_ control.
-
-Are these new dialog boxes “scarier”? Yes, and the point is, they should be. You should be slightly jolted into attention when an app prompts for any of these permissions. The question is whether they are unnecessarily scary. I would say no, not at all. The descriptions are fair and accurate. Is it unnecessarily scary to show you thumbnails of your personal photos before permitting Full Disk Access that would grant an application unfettered access to your personal photos? No! It’s a bit of a jolt to see them, but that’s just reducing the abstraction. The words “full disk access” feel different than actually _seeing_ a snapshot of what full disk access entails.
-
-Might this discourage some Mac users from granting Full Disk Access to AI agent apps? Yes. And it should! Users who actually understand the stakes will not be dissuaded by these new permissions — when granting them is what they know they want to do. Additionally, I think these new dialog boxes represent very good UI design. [They look like a new modern take on MacOS “system chrome” design](https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/) — not skinny iPhone-sized alerts.
-
-My only gripe about the new stuff is the prominent menu bar indicator that now appears when one app is controlling another. You can’t turn it off (except via an undocumented hidden `defaults` setting), and it’s distracting on most Macs, and _extra_ distracting on the new MacBook Pros with PROLED displays because on those Macs, it appears in the Dynamic Island! [Chance Miller, on Threads](https://www.threads.com/@chancehmiller/post/Df0aHZQoIVJ) (with screenshots):
-
-&#62; Most of the changes in macOS 27.3 are reasonable, but this Live
-&#62; Activity thing for system access has got to go. It’s way too
-&#62; aggressive.
-&#62;
-&#62; It takes over the Dynamic Island on the new MacBook Pro!
-
-As I write this article on a new MacBook Pro review unit, I have 8 of these indicators in my Dynamic Island: [Scroll Reverser](https://daringfireball.net/linked/2024/06/18/scroll-reverser), [Keyboard Maestro Engine](https://www.keyboardmaestro.com/main/), [HazeOver](https://daringfireball.net/2026/03/hazeover), [SteerMouse Manager](https://daringfireball.net/linked/2024/05/06/hackett-logitech-mouse-driver), [Moom](https://daringfireball.net/linked/2024/10/09/moom-4-app-store), [Chest](https://chest.boringbar.app/) (a promising new utility for managing menu bar icons), [System Events](https://developer.apple.com/library/archive/documentation/LanguagesUtilities/Conceptual/MacAutomationScriptingGuide/HowMacScriptingWorks.html), and a new text snippet expansion utility I’m beta testing.
-
-Every one of these apps is running all of the time for me. This indicator being on, all the time, for every one of them isn’t helping me notice unusual activity. If anything, if Apple doesn’t rethink this idea, it’s going to make me _miss_ the indication if an app is taking advantage of access permissions in an unwanted or unexpected way.
-
-Zac Hall, Miller’s colleague at 9to5Mac, published an article on Tuesday [showing the command-line `defaults` incantation to disable this](https://9to5mac.com/2026/11/17/how-to-hide-the-new-macos-27-3-menu-bar-indicator/). That’s better than not being able to disable it at all, but I expect Apple to revisit this based on feedback. It seems like a well-intentioned feature that was designed by people who didn’t realize how many always-on utilities “control other apps”.</source:markdown>
-      <dc:creator>John Gruber</dc:creator>
-      <guid isPermaLink="false">cid://https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273</guid>
-      <pubDate>Sat, 21 Nov 2026 20:09:57 +0000</pubDate>
-    </item>    <item>
-      <title>DEAD AIR LIVE With Steve Schmidt: Elon Is Panicking, Homeland Security Is Babbling and Trump Just Begged Putin and Xi for Immunity</title>
-      <link>https://deanblundell.substack.com/p/dead-air-live-with-steve-schmidt-e4e</link>
-      <description>
-        <![CDATA[Steve Schmidt and Ken Harbaugh on Musk&#8217;s $500M faceplant, 13 cyber breaches and Trump&#8217;s Shenzhen humiliation.]]>
-      </description>
-      <source:markdown>Steve Schmidt and Ken Harbaugh on Musk’s $500M faceplant, 13 cyber breaches and Trump’s Shenzhen humiliation.</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/225834376/fab86a3f693da88324363850d67398d0.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/dead-air-live-with-steve-schmidt-e4e</guid>
-      <pubDate>Sat, 21 Nov 2026 18:32:44 +0000</pubDate>
-    </item>    <item>
-      <title>The FBI Got Hacked (Again) and Trump Spent The Morning On Fox News Cheering for the Hackers</title>
-      <link>https://deanblundell.substack.com/p/the-fbi-got-hacked-again-and-trump</link>
-      <description>
-        <![CDATA[Second FBI breach in two months, a fired cyber czar, a dead NSA network, and the President hopes the thieves find voter fraud that helps exonerate him and all of his treason. I shit you not.]]>
-      </description>
-      <source:markdown>Second FBI breach in two months, a fired cyber czar, a dead NSA network, and the President hopes the thieves find voter fraud that helps exonerate him and all of his treason. I shit you not.</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/00a99b42-ddf4-4bd3-b135-3ed53cf08e6a_2564x1450.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/the-fbi-got-hacked-again-and-trump</guid>
-      <pubDate>Sat, 21 Nov 2026 18:21:00 +0000</pubDate>
-    </item>    <item>
-      <title>SATURDAY SCOREBOARD, EPISODE THIRTEEN: Hackers Have Your Bank’s Data, Vance Vanished, Trump Surrendered To Russia And China, Farted, Then Threatened Canada. Again.</title>
-      <link>https://deanblundell.substack.com/p/saturday-scoreboard-episode-thirteen</link>
-      <description>
-        <![CDATA[Everything in America broke this week except the threats. Carney now runs the free world. Trump ran his mouth, surrendered, shit his pants, then blamed you for him, in his worst week yet, BY FAR.]]>
-      </description>
-      <source:markdown>Everything in America broke this week except the threats. Carney now runs the free world. Trump ran his mouth, surrendered, shit his pants, then blamed you for him, in his worst week yet, BY FAR.</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/76609e7e-bfbd-4eb2-a35d-d33d8cd24d13_1792x1008.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/saturday-scoreboard-episode-thirteen</guid>
-      <pubDate>Sat, 21 Nov 2026 17:41:56 +0000</pubDate>
-    </item>    <item>
-      <link>https://mastodon.social/@Migueldeicaza/117655647934579235</link>
-      <description>
-        <![CDATA[<p>How do we as a society absorb labor shocks?</p><p>James Galbraith expands on the work of Pavlina Tcherneva:</p><p><a href="https://www.ineteconomics.org/perspectives/blog/what-can-the-last-great-crash-say-about-the-next-one-oil-ai-and-the-perils-of-technological-revolution" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://www.</span><span class="ellipsis">ineteconomics.org/perspectives</span><span class="invisible">/blog/what-can-the-last-great-crash-say-about-the-next-one-oil-ai-and-the-perils-of-technological-revolution</span></a></p><p><a href="https://pavlina-tcherneva.net/the-case-for-a-job-guarantee/" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">pavlina-tcherneva.net/the-case</span><span class="invisible">-for-a-job-guarantee/</span></a></p>]]>
-      </description>
-      <source:markdown>How do we as a society absorb labor shocks?
-
-James Galbraith expands on the work of Pavlina Tcherneva:
-
-[https://www.ineteconomics.org/perspectives/blog/what-can-the-last-great-crash-say-about-the-next-one-oil-ai-and-the-perils-of-technological-revolution](https://www.ineteconomics.org/perspectives/blog/what-can-the-last-great-crash-say-about-the-next-one-oil-ai-and-the-perils-of-technological-revolution)
-
-[https://pavlina-tcherneva.net/the-case-for-a-job-guarantee/](https://pavlina-tcherneva.net/the-case-for-a-job-guarantee/)</source:markdown>
-      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117655647934579235</guid>
-      <pubDate>Sat, 21 Nov 2026 17:38:33 +0000</pubDate>
-    </item>    <item>
-      <title>Encouraging Nuggets From Polls This Week, Trump’s Unraveling May Be Accelerating</title>
-      <link>https://www.hopiumchronicles.com/p/encouraging-nuggets-from-polls-this</link>
-      <description>
-        <![CDATA[Happy Saturday all!]]>
-      </description>
-      <source:markdown>Happy Saturday all!</source:markdown>
-      <dc:creator>Simon Rosenberg</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!d72R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43f142de-5f05-490e-a17d-3e83a711c2bb_1080x1350.webp" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/encouraging-nuggets-from-polls-this</guid>
-      <pubDate>Sat, 21 Nov 2026 16:06:04 +0000</pubDate>
-    </item>    <item>
-      <title>Plants and Snow</title>
-      <link>https://thebrowser.com/free/plants-and-snow/</link>
-      <description>
-        <![CDATA[Today, enjoy our audio and video picks]]>
-      </description>
-      <source:markdown>Today, enjoy our audio and video picks</source:markdown>
-      <dc:creator>Caroline Crampton</dc:creator>
-      <guid isPermaLink="false">cid://6b00e84016b93c000146efa5</guid>
-      <pubDate>Sat, 21 Nov 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>How to follow BonBon</title>
-      <link>https://drummernews.substack.com/p/how-to-follow-bonbon</link>
-      <description>
-        <![CDATA[We&#8217;re moving really quickly, and this channel isn&#8217;t working for what we&#8217;re actually doing.]]>
-      </description>
-      <source:markdown>We’re moving really quickly, and this channel isn’t working for what we’re actually doing.</source:markdown>
-      <dc:creator>Dave Winer</dc:creator>
-      <guid isPermaLink="false">cid://https://drummernews.substack.com/p/how-to-follow-bonbon</guid>
-      <pubDate>Sat, 21 Nov 2026 15:58:22 +0000</pubDate>
-    </item>    <item>
-      <title>BREAKING: Pete Hegseth Restricted Military Ties With Canada Because We Won’t Buy Their F-35’s And The Threat Is As “Useless As He Is.”</title>
-      <link>https://deanblundell.substack.com/p/breaking-pete-hegseth-restricted</link>
-      <description>
-        <![CDATA[The Pentagon&#8217;s secret Canada crackdown exempts NORAD, NATO and intelligence. So what exactly did Pete restrict?]]>
-      </description>
-      <source:markdown>The Pentagon’s secret Canada crackdown exempts NORAD, NATO and intelligence. So what exactly did Pete restrict?</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/db5be537-d418-4140-bb75-402369f9cbc1_1030x644.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/breaking-pete-hegseth-restricted</guid>
-      <pubDate>Sat, 21 Nov 2026 15:49:31 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/21.html#a154524</link>
-      <description>
-        <![CDATA[For developers, a <a href="https://github.com/scripting/bonBon/blob/main/demos/brentbloginmarkdown/readme.md">snapshot</a> of the Brent Simmons' site, ported to Markdown.]]>
-      </description>
-      <source:markdown>For developers, a [snapshot](https://github.com/scripting/bonBon/blob/main/demos/brentbloginmarkdown/readme.md) of the Brent Simmons&#39; site, ported to Markdown.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/21.html#a154524</guid>
-      <pubDate>Sat, 21 Nov 2026 15:45:24 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/21.html#a153347</link>
-      <description>
-        <![CDATA[Introducing <a href="https://brent.writersweb.org/">brent.writersweb.org</a>, as <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fbrent.writersweb.org%2F">viewed</a> in BonBon. <i>Massive.</i>]]>
-      </description>
-      <source:markdown>Introducing [brent.writersweb.org](https://brent.writersweb.org/), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Fbrent.writersweb.org%2F) in BonBon. _Massive._</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/21.html#a153347</guid>
-      <pubDate>Sat, 21 Nov 2026 15:33:47 +0000</pubDate>
-    </item>    <item>
-      <title>TBR Emergency Alert</title>
-      <link>https://www.borowitzreport.com/p/tbr-emergency-alert</link>
-      <description>
-        <![CDATA[Remain calm.]]>
-      </description>
-      <source:markdown>Remain calm.</source:markdown>
-      <dc:creator>Andy Borowitz</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!BTv3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0597ed1-ace4-46a1-8716-05cb0e3227a1_3600x4500.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/tbr-emergency-alert</guid>
-      <pubDate>Sat, 21 Nov 2026 13:37:06 +0000</pubDate>
-    </item>    <item>
-      <title>Wryday</title>
-      <link>https://doc.searls.com/2026/11/21/wryday-2/</link>
-      <description>
-        <![CDATA[It (not she) is right &#34;Working as intended.&#34; Best line: &#34;a superhuman obfuscating sophistry machine.&#34; Let them eat bits For anyone (such as I) who hates restaurant menus you can only see with a QR code.]]>
-      </description>
-      <source:markdown>It (not she) is right &#34;Working as intended.&#34; Best line: &#34;a superhuman obfuscating sophistry machine.&#34; Let them eat bits For anyone (such as I) who hates restaurant menus you can only see with a QR code.</source:markdown>
-      <dc:creator>Doc Searls</dc:creator>
-      <guid isPermaLink="false">cid://https://doc.searls.com/2026/11/21/wryday-2/</guid>
-      <category>Business</category>
-      <pubDate>Sat, 21 Nov 2026 13:11:59 +0000</pubDate>
-    </item>    <item>
-      <title>Probabilistic data structures in Go, part 2</title>
-      <link>https://antonz.org/probabilistic-data-structures-2/</link>
-      <description>
-        <![CDATA[Binary fuse filter, UltraLogLog, Log-linear histogram, and MinHash.]]>
-      </description>
-      <source:markdown>Binary fuse filter, UltraLogLog, Log-linear histogram, and MinHash.</source:markdown>
-      <guid isPermaLink="false">cid://https://antonz.org/probabilistic-data-structures-2/</guid>
-      <pubDate>Sat, 21 Nov 2026 12:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Powerful and the Pitiful</title>
-      <link>https://paulkrugman.substack.com/p/the-powerful-and-the-pitiful</link>
-      <description>
-        <![CDATA[Scenes from a Potemkin Yalta]]>
-      </description>
-      <source:markdown>Scenes from a Potemkin Yalta</source:markdown>
-      <dc:creator>Paul Krugman</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!xF8m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F625b54c8-365f-4a17-8e0d-71b665f46af9_1085x609.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/the-powerful-and-the-pitiful</guid>
-      <pubDate>Sat, 21 Nov 2026 11:30:47 +0000</pubDate>
-    </item>    <item>
-      <title>Lit Hub Weekly: November 16 – 20, 2026</title>
-      <link>https://lithub.com/lit-hub-weekly-november-16-20-2026/</link>
-      <description>
-        <![CDATA[It’s the moment you’ve all been waiting for: Meet this year’s National Book Award finalists. &#124; Lit Hub “Fear of the defiling power of Roman fantasy ran so deep that the entrance to the room was, at one point, bricked]]>
-      </description>
-      <source:markdown>It’s the moment you’ve all been waiting for: Meet this year’s National Book Award finalists. \| Lit Hub “Fear of the defiling power of Roman fantasy ran so deep that the entrance to the room was, at one point, bricked</source:markdown>
-      <dc:creator>Lit Hub Daily</dc:creator>
-      <guid isPermaLink="false">cid://https://lithub.com/?p=280449</guid>
-      <category>Lit Hub Daily</category>
-      <pubDate>Sat, 21 Nov 2026 11:30:14 +0000</pubDate>
-    </item>    <item>
-      <title>Trump is turning us all into conspiracy nuts</title>
-      <link>https://www.publicnotice.co/p/trump-conspiracy-theories</link>
-      <description>
-        <![CDATA[And the damage will be long-lasting.]]>
-      </description>
-      <source:markdown>And the damage will be long-lasting.</source:markdown>
-      <dc:creator>Brynn Tannehill</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!ytC5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a9f1888-fa66-48c8-9b53-3117c64cfa93_6000x4000.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.publicnotice.co/p/trump-conspiracy-theories</guid>
-      <pubDate>Sat, 21 Nov 2026 11:17:58 +0000</pubDate>
-    </item>    <item>
-      <title>See you later, Amsterdam!</title>
-      <link>https://adactio.com/notes/22842</link>
-      <description>
-        <![CDATA[<img src="https://adactio.com/images/uploaded/22842/small.jpg" srcset="https://adactio.com/images/uploaded/22842/medium.jpg 1.5x, https://adactio.com/images/uploaded/22842/large.jpg 2.5x" alt="See you later, Amsterdam!" />
-        <p>See you later, Amsterdam!</p>]]>
-      </description>
-      <source:markdown>![See you later, Amsterdam!](https://adactio.com/images/uploaded/22842/small.jpg)
-
-See you later, Amsterdam!</source:markdown>
-      <guid isPermaLink="false">cid://https://adactio.com/notes/22842</guid>
-      <pubDate>Sat, 21 Nov 2026 11:13:48 +0000</pubDate>
-    </item>    <item>
-      <title>Grand Theft Autocrat | The Coffee Klatch for Saturday, November 21, 2026</title>
-      <link>https://robertreich.substack.com/p/the-bursting-of-the-ai-bubble-and</link>
-      <description>
-        <![CDATA[With Heather Lofthouse and yours truly, Robert Reich]]>
-      </description>
-      <source:markdown>With Heather Lofthouse and yours truly, Robert Reich</source:markdown>
-      <dc:creator>Robert Reich</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/225863848/4ef5489759986624256bf621fe577d34.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/the-bursting-of-the-ai-bubble-and</guid>
-      <pubDate>Sat, 21 Nov 2026 09:02:41 +0000</pubDate>
-    </item>    <item>
-      <title>November 20, 2026</title>
-      <link>https://heathercoxrichardson.substack.com/p/november-20-2026</link>
-      <description>
-        <![CDATA[On November 19&#8212;yesterday&#8212;the United States president, Donald J. Trump, met with Chinese president Xi Jinping and Russia&#8217;s president Vladimir Putin in Shenzhen, China, on the sidelines of the summit of economic leaders from the Asia-Pacific Economic Cooperation (APEC) forum.]]>
-      </description>
-      <source:markdown>On November 19—yesterday—the United States president, Donald J. Trump, met with Chinese president Xi Jinping and Russia’s president Vladimir Putin in Shenzhen, China, on the sidelines of the summit of economic leaders from the Asia-Pacific Economic Cooperation (APEC) forum.</source:markdown>
-      <dc:creator>Heather Cox Richardson</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!yKDv!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b47f775-3df7-41dd-8bc9-a64cdd72d948_600x600.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/november-20-2026</guid>
-      <pubDate>Sat, 21 Nov 2026 06:59:51 +0000</pubDate>
-    </item>    <item>
-      <title>Photobooth</title>
-      <link>https://inkdroid.org/2026/11/21/photobooth/</link>
-      <description>
-        <![CDATA[<figure>
-        <a href="https://www.flickr.com/photos/inkdroid/55665625893/">
-        <img class="img-fluid" src="https://live.staticflickr.com/65535/55665625893_7687e32830_c.jpg">
-        </a>
-        <figcaption>
-        Photobooth
-        </figcaption>
-        </figure>
-        <p>
-        Kesa and I took got some photos taken in the Howard Theater photobooth.
-        </p>]]>
-      </description>
-      <source:markdown>[![](https://live.staticflickr.com/65535/55665625893_7687e32830_c.jpg)](https://www.flickr.com/photos/inkdroid/55665625893/)
-Photobooth
-
-Kesa and I took got some photos taken in the Howard Theater photobooth.</source:markdown>
-      <guid isPermaLink="false">cid://https://inkdroid.org/2026/11/21/photobooth/</guid>
-      <category>photographs</category>
-      <category>flickr</category>
-      <pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Dark blue</title>
-      <link>https://inkdroid.org/2026/11/21/dark-blue/</link>
-      <description>
-        <![CDATA[<figure>
-        <a href="https://www.flickr.com/photos/inkdroid/55665634108/">
-        <img class="img-fluid" src="https://live.staticflickr.com/31337/55665634108_faf3e63338_c.jpg">
-        </a>
-        <figcaption>
-        Dark blue
-        </figcaption>
-        </figure>
-        <p>
-        Caroline performing Dark Blue at the Howard Theater. It was startling
-        how they played effectively in the audience, facing each other.
-        </p>]]>
-      </description>
-      <source:markdown>[![](https://live.staticflickr.com/31337/55665634108_faf3e63338_c.jpg)](https://www.flickr.com/photos/inkdroid/55665634108/)
-Dark blue
-
-Caroline performing Dark Blue at the Howard Theater. It was startling
-how they played effectively in the audience, facing each other.</source:markdown>
-      <guid isPermaLink="false">cid://https://inkdroid.org/2026/11/21/dark-blue/</guid>
-      <category>photographs</category>
-      <category>flickr</category>
-      <pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <link>https://bsky.app/profile/rsdoiel.bsky.social/post/3n2sbre2kvs22</link>
-      <description>
-        <![CDATA[I am enjoying @scripting.com's BonBon, https://github.com/scripting/bonBon/releases. The Markdown Web is cool. I mostly use a Raspberry Pi so I built cmarkbrowser, rsdoiel.github.io/cmarkbrowser/, for the terminal. BonBon sites bring joy back to web surfing.]]>
-      </description>
-      <source:markdown>I am enjoying @scripting.com&#39;s BonBon, https://github.com/scripting/bonBon/releases. The Markdown Web is cool. I mostly use a Raspberry Pi so I built cmarkbrowser, rsdoiel.github.io/cmarkbrowser/, for the terminal. BonBon sites bring joy back to web surfing.</source:markdown>
-      <guid isPermaLink="false">cid://at://did:plc:nbdlhw2imk2m2yqhwxb5ycgy/app.bsky.feed.post/3n2sbre2kvs22</guid>
-      <pubDate>Sat, 21 Nov 2026 04:38:00 +0000</pubDate>
-    </item>    <item>
-      <title>Weeknotes: Nov. 14-20, 2026</title>
-      <link>https://tracydurnell.com/2026/11/20/weeknotes-nov-14-20-2026/</link>
-      <description>
-        <![CDATA[Win of the week: 1.5 hours business development &#8212; probably the most valuable hour and a half of my whole year 🙌 developed new positioning for my consulting work Looking forward to: I came up with a Thanksgiving activity for me and my husband I&#8217;m actually excited for!* Gonna have fancy snack dinner, make popcorn [&#8230;]]]>
-      </description>
-      <source:markdown>Win of the week: 1.5 hours business development — probably the most valuable hour and a half of my whole year 🙌 developed new positioning for my consulting work Looking forward to: I came up with a Thanksgiving activity for me and my husband I’m actually excited for!\* Gonna have fancy snack dinner, make popcorn \[…\]</source:markdown>
-      <dc:creator>Tracy Durnell</dc:creator>
-      <guid isPermaLink="false">cid://https://tracydurnell.com/?p=43459</guid>
-      <category>Weeknotes</category>
-      <category>personal</category>
-      <pubDate>Sat, 21 Nov 2026 04:21:06 +0000</pubDate>
-    </item>    <item>
-      <link>https://mastodon.social/@Migueldeicaza/117651755577209843</link>
-      <description>
-        <![CDATA[<p class="quote-inline">RE: <a href="https://mastodon.social/@prozak/117651718067597888" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">mastodon.social/@prozak/117651</span><span class="invisible">718067597888</span></a></p><p>We have broken through the barrier of sound! User #7!</p>]]>
-      </description>
-      <source:markdown>RE: [https://mastodon.social/@prozak/117651718067597888](https://mastodon.social/@prozak/117651718067597888)
-
-We have broken through the barrier of sound! User #7!</source:markdown>
-      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117651755577209843</guid>
-      <pubDate>Sat, 21 Nov 2026 01:08:41 +0000</pubDate>
-    </item>    <item>
-      <title>Some examples of search output from FeedNewsArchive.com</title>
-      <link>https://andysylvester.com/2026/11/20/some-examples-of-search-output-from-feednewsarchive-com/</link>
-      <description>
-        <![CDATA[Earlier this year, I created my first application with Claude Code &#8211; a RSS feed archiver with a search interface. The interface is available at https://feednewsarchive.com/ . Since May 2026, the archiver has been collected feed items from the New York Times, a number of other newspapers, and several network news sites. With six months [&#8230;]]]>
-      </description>
-      <source:markdown>Earlier this year, I created my first application with Claude Code – a RSS feed archiver with a search interface. The interface is available at https://feednewsarchive.com/ . Since May 2026, the archiver has been collected feed items from the New York Times, a number of other newspapers, and several network news sites. With six months \[…\]</source:markdown>
-      <dc:creator>Andy</dc:creator>
-      <guid isPermaLink="false">cid://https://andysylvester.com/?p=4792</guid>
-      <category>Feed Readers</category>
-      <category>Feeds</category>
-      <category>Micro.Blog</category>
-      <pubDate>Sat, 21 Nov 2026 01:04:40 +0000</pubDate>
-    </item>    <item>
-      <link>https://mastodon.social/@Migueldeicaza/117651697858245247</link>
-      <description>
-        <![CDATA[<p class="quote-inline">RE: <a href="https://icosahedron.website/@nifta/117651691023830809" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="ellipsis">icosahedron.website/@nifta/117</span><span class="invisible">651691023830809</span></a></p><p>User #6 found in the wild!</p>]]>
-      </description>
-      <source:markdown>RE: [https://icosahedron.website/@nifta/117651691023830809](https://icosahedron.website/@nifta/117651691023830809)
-
-User #6 found in the wild!</source:markdown>
-      <guid isPermaLink="false">cid://https://mastodon.social/@Migueldeicaza/117651697858245247</guid>
-      <pubDate>Sat, 21 Nov 2026 00:54:00 +0000</pubDate>
-    </item>    <item>
-      <title>Open Season at Our Kitchen Table</title>
-      <link>https://danismart.substack.com/p/open-season-at-our-kitchen-table</link>
-      <description>
-        <![CDATA[Eighteen months after the Big Beautiful Bill passed, the impacts saved for after the midterms are about to arrive.]]>
-      </description>
-      <source:markdown>Eighteen months after the Big Beautiful Bill passed, the impacts saved for after the midterms are about to arrive.</source:markdown>
-      <dc:creator>Dani Smart</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!VIbH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86dcee7c-3134-4592-9d0f-1e029c496f64_1000x588.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://danismart.substack.com/p/open-season-at-our-kitchen-table</guid>
-      <pubDate>Sat, 21 Nov 2026 00:07:15 +0000</pubDate>
-    </item>    <item>
-      <title>Retiring the Arbus theme</title>
-      <link>https://buttondown.com/blog/retiring-arbus</link>
-      <description>
-        <![CDATA[Arbus is now part of the Modern theme, as an image gallery layout for your archive.]]>
-      </description>
-      <source:markdown>Arbus is now part of the Modern theme, as an image gallery layout for your archive.</source:markdown>
-      <category>changelog</category>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

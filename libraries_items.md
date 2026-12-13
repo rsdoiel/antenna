@@ -1,14 +1,28 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Fri, 11 Dec 2026 17:00:42 GMT
+pubDate: Sat, 12 Dec 2026 19:11:52 GMT
 aggregateOf: "libraries.md"
-dateModified: Sat, 12 Dec 2026 14:47:37 GMT
-itemCount: 76
+dateModified: Sun, 13 Dec 2026 14:49:17 GMT
+itemCount: 77
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
+
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-13
+
+Constitutional authority, institutional separation, and the stewardship of America’s cultural record
+
+## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
+
+via Library Jounral · 2026-12-11, updated 2026-12-12
+
+From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
+
+The post [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
 ## [Seeking a new model for scientific article peer review: some proposals](https://blog.scielo.org/en/2026/12/11/seeking-a-new-model-for-scientific-article-peer-review-some-proposals/)
 
@@ -22,7 +36,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11
+via Library Jounral · 2026-12-11, updated 2026-12-12
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -66,7 +80,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-12
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-13
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -148,7 +162,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-11
+via Library Jounral · 2026-12-09, updated 2026-12-12
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -172,7 +186,7 @@ The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scient
 
 ## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-11
+via Library Jounral · 2026-12-09, updated 2026-12-12
 
 The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
 
@@ -303,7 +317,7 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
 
 ## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-11
+via Library Jounral · 2026-12-08, updated 2026-12-12
 
 From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
 
@@ -319,7 +333,7 @@ The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit
 
 ## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-11
+via Library Jounral · 2026-12-08, updated 2026-12-12
 
 New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
 
@@ -401,7 +415,7 @@ The post [AI-conducted peer review surpasses the best human reviews](https://blo
 
 ## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-11
+via Library Jounral · 2026-12-07, updated 2026-12-12
 
 Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
 
@@ -409,7 +423,7 @@ The post [Musicians: The New York Public Library for the Performing Arts Acquire
 
 ## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-11
+via Library Jounral · 2026-12-07, updated 2026-12-12
 
 Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
 
@@ -431,7 +445,7 @@ The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitc
 
 ## [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-11
+via Library Jounral · 2026-12-04, updated 2026-12-12
 
 Direct to Primary Source: Sans AI Info Page (via RMIT) Media Reports From The Register Australia’s RMIT University has created a “machine resistant” font it claims AI scrapers can’t read. Launched in collaboration with ad agency TBWA and the Australian Writers’ Guild, SANS AI relies on a Chrome extension that swaps each on-screen character for \[…\]
 
@@ -439,7 +453,7 @@ The post [Report: ‘AI-Proof’ Font Launched by Australian University](https:/
 
 ## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
 
-via Library Jounral · 2026-12-04, updated 2026-12-11
+via Library Jounral · 2026-12-04, updated 2026-12-12
 
 From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
 
@@ -969,12 +983,4 @@ via Library Jounral · 2026-11-22, updated 2026-12-03
 The Proceedings of the ALISE Annual Conference, 2026 are now available online. Juried Papers (41) A Survey of North American Librarians’ Perceptions of and Experience with Artificial IntelligenceWilhelm Peekhaus (University of Wisconsin-Milwaukee)PDF Dwelling in the Threshold: Productive Liminality in the Design of Inquiry in Libraries and ArchivesDr. Laurie Bonnici (University of Alabama); Rebekah Cowell (University \[…\]
 
 The post [Now Available Online: Proceedings of the Association for Library and Information Science Education (ALISE) Annual Conference, 2026](https://www.infodocket.com/2026/11/22/proceedings-of-the-association-for-library-and-information-science-education-alise-annual-conference-2026-now-available-online/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research](https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/)
-
-via Library Jounral · 2026-11-21, updated 2026-12-03
-
-From the University of Richmond: University of Richmond’s Distant Viewing Lab has released DataReel, a new open access, AI-powered tool that helps researchers analyze films. DataReel uses AI models to automatically capture data from over 2,000 films, presenting it in an interactive, visual format. It measures descriptions of scenes, the characters onscreen, shot length, framing \[…\]
-
-The post [Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research](https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 

@@ -1,14 +1,24 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Fri, 11 Dec 2026 23:31:41 GMT
+pubDate: Sat, 12 Dec 2026 15:05:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sat, 12 Dec 2026 14:49:01 GMT
-itemCount: 86
+dateModified: Sun, 13 Dec 2026 14:50:35 GMT
+itemCount: 87
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Medi-Cal is changing in 2027. 5 things you need to know about the new rules](https://lbpost.com/news/health/medi-cal-new-rules-elegibility-2027-work-requirements)
+
+via Long Beach Post · 2026-12-12, updated 2026-12-11
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/11095331/121026-central-california-food-bank-lv-cm-05-715373-ly2a38cq-114146-VlkSrEsJ-1024x682.webp)
+
+Starting Jan. 1, many adults on Medi-Cal will have to report work or volunteer hours to keep their coverage.
+
+The post [Medi-Cal is changing in 2027. 5 things you need to know about the new rules](https://lbpost.com/news/health/medi-cal-new-rules-elegibility-2027-work-requirements) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year)
 

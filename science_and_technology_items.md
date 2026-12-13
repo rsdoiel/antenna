@@ -1,14 +1,26 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sat, 12 Dec 2026 08:33:00 GMT
+pubDate: Sun, 13 Dec 2026 08:33:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 12 Dec 2026 14:48:58 GMT
-itemCount: 625
+dateModified: Sun, 13 Dec 2026 14:50:32 GMT
+itemCount: 622
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Voyager 1 resumes talking to engineers after a computer reset](https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115)
+
+via The Register (UK I.T. News) · 2026-12-13
+
+Have you tried turning it off and on again? Allow two days for a reply
+
+## [APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes](https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/)
+
+via NASA breaking news · 2026-12-13
+
+APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over \[…\]
 
 ## [Rustifarians or cRustacean? Rust grows ever more important in Linux](https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030)
 
@@ -18,7 +30,7 @@ Rust in peace – Linux completely replaces its C Binder driver with a safer Rus
 
 ## [APOD: 2026 December 12 – Phaethon’s Brood](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/)
 
-via NASA breaking news · 2026-12-12
+via NASA breaking news · 2026-12-12, updated 2026-12-13
 
 APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: \[…\]
 
@@ -84,7 +96,7 @@ via The Register (UK I.T. News) · 2026-12-11
 
 ## [Historical Wind Tunnel Gallery](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of \[…\]
 
@@ -102,43 +114,43 @@ A rounding error for Microsoft. A big deal for open source developers
 
 ## [Basic Object Motion](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves \[…\]
 
 ## [Motion of Free Falling Object](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of \[…\]
 
 ## [Free Fall without Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\\[\\LARGE W=m\\cdot g\ \\\] Free Falling the value of g is 9.8 \[…\]
 
 ## [Falling Object with Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational \[…\]
 
 ## [Aircraft Motion – Newton’s first law](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the \[…\]
 
 ## [Aircraft Translations](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object \[…\]
 
 ## [Airplane Parts and Function](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-12
+via NASA breaking news · 2026-12-11, updated 2026-12-13
 
 BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a \[…\]
 
@@ -954,7 +966,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-12
+via Public AI blog · 2026-12-08, updated 2026-12-13
 
 Rethinking AI “progress” on our own terms
 
@@ -3866,7 +3878,7 @@ PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are 
 
 ## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
 
-via Public AI blog · 2026-11-22, updated 2026-12-12
+via Public AI blog · 2026-11-22, updated 2026-12-13
 
 On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
 
@@ -3899,34 +3911,4 @@ From the dotcom bubble to 200,00 cores of raw power
 via NASA breaking news · 2026-11-22, updated 2026-11-24
 
 APODScienceAPODAPOD: 2026 November 22 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Swirls and Colors on Jupiter from Juno Explanation: What creates the colors in Jupiter’s clouds? No one \[…\]
-
-## [Dual boot NetBSD 11.1 and Debian 13 on a ThinkPad T14 G1](https://www.osnews.com/story/146447/dual-boot-netbsd-11-1-and-debian-13-on-a-thinkpad-t14-g1/)
-
-via OS News · 2026-11-21, updated 2026-12-06
-
-Sometimes, all you need is a well-written guide on dual-booting NetBSD and Linux. After gaining some confidence from installing NetBSD on my Raspberry Pi, I started wondering, what if I installed it on my daily-driver ThinkPad and set it up to dual-boot? I could use NetBSD for whatever I felt like and fall back to Linux whenever I needed to. ↫ neongod So that’s exactly what you’re getting.
-
-## [AWS got hit by an outage too. Here's why you didn't hear about it](https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511)
-
-via The Register (UK I.T. News) · 2026-11-21
-
-If a service falls in the forest and nobody hears it...
-
-## [ChatGPT shrunk down to run on a Super Nintendo](https://www.theregister.com/offbeat/2026/11/21/chatgpt-shrunk-down-to-run-on-a-super-nintendo/5311418)
-
-via The Register (UK I.T. News) · 2026-11-21
-
-Just don't expect complex, coherent, or always correct answers
-
-## [NASA Mars rover and orbiter suffer glitches](https://www.theregister.com/science/2026/11/21/nasa-mars-rover-and-orbiter-suffer-glitches/5311360)
-
-via The Register (UK I.T. News) · 2026-11-21
-
-It isn't only systems on Earth suffering technical problems
-
-## [APOD: 2026 November 21 – Voyager’s Neptune](https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/)
-
-via NASA breaking news · 2026-11-21, updated 2026-11-24
-
-APODScienceAPODAPOD: 2026 November 21 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager’s Neptune Explanation: Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach \[…\]
 

@@ -1,14 +1,46 @@
 ---
 title: "North America"
 description: "News from across North America."
-pubDate: Sat, 12 Dec 2026 13:47:24 GMT
+pubDate: Sun, 13 Dec 2026 13:10:46 GMT
 aggregateOf: "north_america.md"
-dateModified: Sat, 12 Dec 2026 14:47:49 GMT
-itemCount: 540
+dateModified: Sun, 13 Dec 2026 14:49:29 GMT
+itemCount: 533
 generator: antenna/0.2.3
 ---
 
 # North America
+
+## [Judge Blocks the Trump Administration From Closing East Potomac Park](https://www.washingtonsun.com/metro/dc/judge-blocks-east-potomac-park-closure)
+
+via Washington Sun · 2026-12-13
+
+U.S. District Judge Ana Reyes issued a preliminary injunction late Saturday, in another roadblock against the president's efforts to transform the park’s golf course.
+
+## [Crypto and private equity could come to your 401(k) under new Labor Department rule](https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule)
+
+via NPR Economic · 2026-12-13
+
+The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.
+
+## [Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks](https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/)
+
+via Electrek Feed · 2026-12-12
+
+![](https://electrek.co/wp-content/uploads/sites/3/2026/12/IVECO_S_banner.jpg?quality=82&strip=all&w=1600)
+
+Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric semi trucks from IVECO – each packing more than 1,100 peak hp from its zero-emission motors!
+
+ [more…](https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/#more-500873)
+
+## [Zeekr celebrates 1 MILLION deliveries as it plans South American expansion](https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/)
+
+via Electrek Feed · 2026-12-12
+
+![](https://electrek.co/wp-content/uploads/sites/3/2026/12/brazil_main.png?w=1600)
+
+This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – [and that success is fueling a global expansion of the startup EV brand as it eyes its next million](https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/)!
+
+ [more…](https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/#more-500845)
 
 ## [This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR](https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/)
 
@@ -38,7 +70,7 @@ Also Amy gets in on the action and places a weather bet herself with the guidanc
 
 ## [Agenda not most important part of meeting with financial advisor](https://www.sdstandardnow.com/home/the-agenda-not-most-important-part-of-a-meeting-with-financial-advisor)
 
-via South Dakota Standard · 2026-12-12, updated 2026-12-11
+via South Dakota Standard · 2026-12-12
 
 A client of mine, a rancher, once drove seven hours for an appointment. As I usually did, I opened the meeting by asking, “What’s on your agenda?” He talked for 55 minutes about the ranch, his ancestors who had worked it, and what it meant to him.
 
@@ -66,11 +98,11 @@ _The information provided is for educational purposes only and should not be con
 
 _Grapic: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki/File:Meeting_(888677)_-_The_Noun_Project.svg)
 
-## [Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump](https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/)
+## [Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature](https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/)
 
 via Federal News Network · 2026-12-12
 
-The Senate voted 82-14 to adopt the House's version of the continuing resolution just a few hours before funding was set to expire.
+The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19. It will now go to President Donald Trump’s desk. He has indicated he will sign it, saying in a post Friday afternoon that he wanted the Senate to “keep focus” on making sure the government stays open. The legislation sets up another debate over spending ahead of the March deadline, when Democrats will be in charge of both chambers.
 
 ## [Trump directs agencies to take fast action on cyber gaps in response to AI threats](https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/)
 
@@ -370,13 +402,13 @@ Built to showcases how AI, electrification, and digital connectivity can work to
 
 ## [Will this law lower your electricity bill?](https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill)
 
-via NPR Economic · 2026-12-11, updated 2026-12-12
+via NPR Economic · 2026-12-11, updated 2026-12-13
 
 For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?
 
 ## [Economist discusses latest Consumer Price Index report](https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report)
 
-via NPR Economic · 2026-12-11, updated 2026-12-12
+via NPR Economic · 2026-12-11, updated 2026-12-13
 
 NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.
 
@@ -400,7 +432,7 @@ Here to help us break down the week's tech news is Anita Ramaswamy, columnist at
 
 ## [A multiple-choice quiz for South Dakota political junkies](https://www.sdstandardnow.com/home/a-multiple-choice-test-for-sd-political-junkies)
 
-via South Dakota Standard · 2026-12-11
+via South Dakota Standard · 2026-12-11, updated 2026-12-12
 
 _Author’s note: Esteemed political columnist Gail Collins writes a “tongue-in-cheek” multiple-choice political quiz for the New York Times every year. Here’s a South Dakota imitation. Each question has one answer that most closely represents either a known factual truth, or a reasonably perceived truth. Other answers are provably incorrect … or, accurate - but not honestly and openly admitted to in public._
 
@@ -512,7 +544,7 @@ _Photo: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki
 
 ## [Can the lessons of 1929 help us avert another economic crisis?](https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis)
 
-via NPR Economic · 2026-12-11, updated 2026-12-12
+via NPR Economic · 2026-12-11, updated 2026-12-13
 
 _The New York Times_ financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. _Originally broadcast Dec. 10, 2025._
 
@@ -761,7 +793,7 @@ On this episode, career coach and former fed himself, Armand Curet, lays out the
 
 ## [Inflation stays high at 3.7% in November even as gas prices fall](https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve)
 
-via NPR Economic · 2026-12-10, updated 2026-12-12
+via NPR Economic · 2026-12-10, updated 2026-12-13
 
 While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.
 
@@ -813,7 +845,7 @@ Uber EV drivers in Los Angeles, San Francisco, and San Diego can now find a DC f
 
 ## [Fed to Trump: Take a hike – interest rates are going up, like it or not](https://www.sdstandardnow.com/home/fed-to-trump-take-a-hike-interest-rates-are-going-up-like-it-or-not)
 
-via South Dakota Standard · 2026-12-10, updated 2026-12-11
+via South Dakota Standard · 2026-12-10, updated 2026-12-12
 
 Despite President Trump’s [pressure and posturing](https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting), the Federal Reserve Board disregarded his entreaties to leave interet rates alone and yesterday raised them by a quarter of a point.
 
@@ -853,7 +885,7 @@ So, Stacey offered to be her AI's "human intelligence" to answer any questions i
 
 ## [Labor Department releases cost-of-living report](https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report)
 
-via NPR Economic · 2026-12-10, updated 2026-12-12
+via NPR Economic · 2026-12-10, updated 2026-12-13
 
 The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.
 
@@ -865,7 +897,7 @@ A cost-of-living report from the Labor Department Thursday is expected to show p
 
 ## [How the Fed's interest rate hike could affect consumer prices](https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices)
 
-via NPR Economic · 2026-12-10, updated 2026-12-12
+via NPR Economic · 2026-12-10, updated 2026-12-13
 
 NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.
 
@@ -984,7 +1016,7 @@ via Electrek Feed · 2026-12-09, updated 2026-12-12
 
 ## [The Federal Reserve raises key interest rate despite pressure from Trump to cut](https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation)
 
-via NPR Economic · 2026-12-09, updated 2026-12-12
+via NPR Economic · 2026-12-09, updated 2026-12-13
 
 The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.
 
@@ -1080,7 +1112,7 @@ _Marketplace Morning Report is more than a radio show. Check out our original re
 
 ## [IMPACT: Dow will pay to test Louisiana tap water for likely cancer-causing toxin after Floodlight investigation](https://floodlightnews.org/dow-pay-test-louisiana-tap-water-dioxane/)
 
-via Floodlight · 2026-12-09, updated 2026-12-11
+via Floodlight · 2026-12-09, updated 2026-12-12
 
 The move follows public outcry over news that Dow released tons of 1,4-dioxane into the Mississippi River in the country's largest-such discharge in nearly 30 years.
 
@@ -1156,7 +1188,7 @@ A White House official said the central bank is “totally political” and need
 
 ## [Rhoden’s budget doesn’t offset inflation’s effect on schools](https://www.sdstandardnow.com/home/rhodens-budget-proposal-keeps-sd-school-districts-short-of-money)
 
-via South Dakota Standard · 2026-12-09, updated 2026-12-11
+via South Dakota Standard · 2026-12-09, updated 2026-12-12
 
 Gov. Rhoden’s budget address yesterday continued to keep our state’s public schools in a [financial pinch](https://app.publicnewsservice.org/story/sd-educators-urge-state-to-keep-pace-with-school-costs-and-inflation-1/4b8b3057-fa33-472f-87d9-a281812f712f). Costs have been running higher than revenues during the past two years.
 
@@ -1235,13 +1267,13 @@ And new research from the nonprofit Common Sense Media’s Youth AI Safety Insti
 
 ## [Federal Reserve expected to raise interest rates](https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates)
 
-via NPR Economic · 2026-12-09, updated 2026-12-12
+via NPR Economic · 2026-12-09, updated 2026-12-13
 
 The Federal Reserve is expected to raise interest rates Wednesday in an effort to combat inflation. The move could make borrowing money for a car or carrying a balance on a credit card more expensive.
 
 ## [How the Fed raising rates might affect the economy](https://www.npr.org/2026/12/09/nx-s1-6069525/how-the-fed-raising-rates-might-affect-the-economy)
 
-via NPR Economic · 2026-12-09, updated 2026-12-12
+via NPR Economic · 2026-12-09, updated 2026-12-13
 
 NPR's A Martinez speaks with Jason Furman, former chairman of the Council of Economic Advisers, about potential repercussions if the Federal Reserve raises its benchmark interest rate.
 
@@ -1467,7 +1499,7 @@ It’s a fun idea. But neither company has announced anything, and the Tesla it 
 
 ## [Hoping Gov. Rhoden addresses child care crisis in today’s budget talk](https://www.sdstandardnow.com/home/hoping-gov-rhoden-addresses-child-care-crisis-in-todays-budget-talk)
 
-via South Dakota Standard · 2026-12-08, updated 2026-12-11
+via South Dakota Standard · 2026-12-08, updated 2026-12-12
 
 South Dakota’s [child care crisis](https://www.ffyf.org/states/south-dakota/) continues, affecting [thousands of families](https://www.sdafterschoolnetwork.org/_files/ugd/f8c636_e55cff051c924ad8b42e514271a86d55.pdf?ref=sfsimplified.com) directly and the state’s overall economy more generally, to the tune of $516 million annually in lost wages and productivity [according to one study](https://www.ffyf.org/states/south-dakota/), and more than $700 million annually [according to another](https://childcaregap.org/).
 
@@ -1808,7 +1840,7 @@ You’ve committed to being healthier, but will your wellness plan survive any g
 
 ## [Trump’s ‘roaring’ economy shed 6,000 jobs last month. Some roar](https://www.sdstandardnow.com/home/trumps-soaring-economy-shed-6000-jobs-last-month-continuing-trend-of-meager-job-growth)
 
-via South Dakota Standard · 2026-12-07, updated 2026-12-11
+via South Dakota Standard · 2026-12-07, updated 2026-12-12
 
 Despite President Trump [constantly crowing](https://fortune.com/2026/02/23/trump-economy-boasts-vs-negative-consumer-sentiment/) about how great this [“roaring”](https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html) economy is, reality continues to contradict him. Last week his stream of self-adoration was showered with cold water by a [Labor Department report](https://www.cnn.com/2026/12/04/economy/us-jobs-report-november) that shows the economy shed 6,000 jobs in November. What’s more the Labor Dept.'s October jobs report was revised downward from 165,000 new jobs to 144,000 — and September’s numbers went down by 57,000, from 60,000 new jobs to just 3,000.  Ugh.
 
@@ -1845,7 +1877,7 @@ _Photo: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki
 
 ## [REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
 
-via Floodlight · 2026-12-07, updated 2026-12-11
+via Floodlight · 2026-12-07, updated 2026-12-12
 
 Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water.
 
@@ -1979,7 +2011,7 @@ WattEV celebrated the grand opening of its eighth heavy-duty electric truck char
 
 ## [Merry Hanukah, sahib. This year, can we all just get along?](https://www.sdstandardnow.com/home/merry-hanukah-sahib-this-year-can-we-all-just-get-along)
 
-via South Dakota Standard · 2026-12-05, updated 2026-12-11
+via South Dakota Standard · 2026-12-05, updated 2026-12-12
 
 _Editor’s note: In Arabic, “sahib”= “friend”_
 
@@ -2297,7 +2329,7 @@ The post [The Star of “La Bola Negra” Talks Queer Love, Fascism and Oscar Bu
 
 ## [Trump’s proposed tariffs are the same ol’, same ol’ for U.S. farmers](https://www.sdstandardnow.com/home/trumps-proposed-new-batch-of-tariffs-dont-look-like-a-good-deal-for-american-farmers)
 
-via South Dakota Standard · 2026-12-04, updated 2026-12-11
+via South Dakota Standard · 2026-12-04, updated 2026-12-12
 
 Not satisfied that its tariff policies have already done enough damage to the American economy, [generally](https://www.dailycardinal.com/article/2025/04/trumps-tariff-disaster-how-protectionism-has-crippled-americas-economy), and farmers, [specifically](https://blog.ucs.org/precious-tshabalala/the-trade-war-is-back-and-us-farmers-are-paying-the-price/), on Nov. 26 the Trump administration proposed a [new round of tariffs](https://www.jdsupra.com/legalnews/trump-administration-proposes-new-9734129/) aimed at 14 trading partners, including Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Malaysia, [Singapore](https://www.google.com/search?kgmid=%2Fg%2F119wdnv3_), South Korea, Switzerland, Taiwan, Thailand, and Vietnam .
 
@@ -2686,7 +2718,7 @@ If you drive a GM EV and get your electricity from Baltimore Gas and Electric (B
 
 ## [S.D. teachers are among the lowest paid in the nation. We can do better](https://www.sdstandardnow.com/home/south-dakota-ranks-way-down-the-national-list-on-teacher-pay-listening-gov-rhoden)
 
-via South Dakota Standard · 2026-12-03, updated 2026-12-11
+via South Dakota Standard · 2026-12-03, updated 2026-12-12
 
 The collective complacency of our state’s leadership when it comes to paying South Dakota’s teachers a competitive salary is chronic and frustrating. At $56.3k a year, we are [45th nationally](https://worldpopulationreview.com/state-rankings/teacher-pay-by-state) in teacher pay.
 
@@ -3000,7 +3032,7 @@ Read the stories from this podcast:
 
 ## [When it comes to grief, loss, and money decisions, ask, don't assume](https://www.sdstandardnow.com/home/grief-loss-and-money-decisions-ask-dont-assume)
 
-via South Dakota Standard · 2026-12-02, updated 2026-12-11
+via South Dakota Standard · 2026-12-02, updated 2026-12-12
 
 When a parent dies, a spouse dies, or a marriage ends in divorce, coping with the loss means dealing with deep emotions and complex money decisions at the same time. It’s no wonder that fights over inheritances or dividing property can be so bitter.
 
@@ -3289,7 +3321,7 @@ In an interview with Federal News Network’s Justin Doubleday, Janes' Randy Nix
 
 ## [Should S.D. uranium mines fuel nuclear plants? The risks aren't worth it](https://www.sdstandardnow.com/home/should-black-hills-uranium-deposits-fuel-nuclear-plants-its-risky-business)
 
-via South Dakota Standard · 2026-12-01, updated 2026-12-11
+via South Dakota Standard · 2026-12-01, updated 2026-12-12
 
 Edgemont, the small railroad town at the southwest edge of the Black Hills, was the home of a uranium mill from 1956 until 1972. South Dakota uranium fueled nuclear power plants sponsored by the Tennessee Valley Authority (TVA) and other faraway destinations. When that uranium mill closed, it left [5.4 million tons](https://docs.google.com/document/d/15WP7cMosIcVWp6HDqAiTP-msl2pczfMaTXlMYpgAdN4/edit?tab=t.0) of tailings and contaminated material along [Cottonwood Creek](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=94008A28.TXT), near its confluence with the Cheyenne River, which feeds into Angostura Reservoir and ultimately flows into Oahe Reservoir, northwest of Pierre. [Those tailings](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101MKON.TXT) were used under new homes and at the local school at a time when few residents were concerned about the long-term consequences. [In 1962, a mill tailings dam broke](https://www.wise-uranium.org/mdafu.html), dumping 150 tons of radioactive tailings into the Cheyenne. Fall River County began to experience an [elevated rate of cancer](https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/db_ej_analysis_nov_24_2020_with_map.pdf). As for Edgemont, the town has experienced economic booms and busts over the years, and some local residents have yearned for a return to its radioactive heyday. Nonetheless, the voters of Fall River County [passed an initiated ordinance in 2022](https://www.sdpb.org/politics/2022-11-10/uranium-mining-declared-a-nuisance-in-fall-river-county) which declared uranium mining a "nuisance." It has been challenging to get state officials, and even the Fall River County Commission, to respect that countywide vote, but clearly a majority of local residents want to consign the uranium industry to its past.
 
@@ -3568,7 +3600,7 @@ via Electrek Feed · 2026-11-30, updated 2026-12-12
 
 ## [A “conversation” between attorney David Ganje and S.D. government](https://www.sdstandardnow.com/home/a-conversation-between-attorney-david-ganje-and-south-dakota)
 
-via South Dakota Standard · 2026-11-30, updated 2026-12-11
+via South Dakota Standard · 2026-11-30, updated 2026-12-12
 
 _Author’s note: This is a conversation between me and the government of South Dakota. This conversation is mostly a product of my imagination. The message may be considered my depiction of the government’s state of mind – David Ganje_
 
@@ -3765,7 +3797,7 @@ In this holiday special, host Kristin Schwab explores the business and economics
 
 ## [Ukraine war rattles farmers, puts world food supply at risk](https://www.sdstandardnow.com/home/69i1v799a3em2kcytkiqestpsexkg3)
 
-via South Dakota Standard · 2026-11-28, updated 2026-12-11
+via South Dakota Standard · 2026-11-28, updated 2026-12-12
 
 In the past week, Ukraine blew up a [Russian warship docked in Libya](https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/) and hit a [Russian cargo ship with drones](https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/) in the Gulf of Finland, escalating and extending their war with Russia into the Baltic and Mediterranean seas.
 
@@ -4064,7 +4096,7 @@ If there's one thing we know about AI, it’s that it uses a lot of energy. But 
 
 ## [Under Trump, select people avoid being held responsible](https://www.sdstandardnow.com/home/under-trump-select-people-avoid-being-held-responsible)
 
-via South Dakota Standard · 2026-11-27, updated 2026-12-11
+via South Dakota Standard · 2026-11-27, updated 2026-12-12
 
 Big mistakes, bad acts, and ethical failures - when exposed - should lead to legal consequences. Historically that has been generally true, but we are living in a different time.
 
@@ -4302,7 +4334,7 @@ Permitting takes too long. But Tom Jorling says the Clean Water Act isn’t the 
 
 ## [Linda M. Hasselstrom: “Those Thanksgiving Day Pie-Makers”](https://www.sdstandardnow.com/home/those-thanksgiving-day-pie-makers)
 
-via South Dakota Standard · 2026-11-26, updated 2026-12-11
+via South Dakota Standard · 2026-11-26, updated 2026-12-12
 
 _Editor’s note: Linda M. Hasselstrom’s evocation of holiday pie-making was first published in “Empty Bowls 2006” by the United Church of Christ, Brookings, SD. In 2011 it was published by The Backwaters Press in a collection titled_ [_Dirt Songs: A Plains Duet_](https://www.amazon.com/Dirt-Songs-Twyla-M-Hansen/dp/1935218247) _, with Twyla M. Hansen. I thank Ms. Hasselstrom for her permission to post it here._
 
@@ -4724,7 +4756,7 @@ That mythology has long been foundational to the culture of the tech industry, s
 
 ## [Tom Lawrence asked: What are you thankful for? Still a good question](https://www.sdstandardnow.com/home/an-ode-to-thanksgiving-by-the-late-tom-lawrence)
 
-via South Dakota Standard · 2026-11-25, updated 2026-12-11
+via South Dakota Standard · 2026-11-25, updated 2026-12-12
 
 _Editor’s note:_ _The Standard’s co-founder, -publisher and -editor Tom Lawrence, who died last August, wrote this in 2024._
 
@@ -5102,7 +5134,7 @@ Rachel Steratore, a senior researcher at RAND, says now is the time to prepare.
 
 ## [Money and food, the two things in life that we cannot quit](https://www.sdstandardnow.com/home/money-and-food-the-two-things-we-cannot-quit)
 
-via South Dakota Standard · 2026-11-24, updated 2026-12-11
+via South Dakota Standard · 2026-11-24, updated 2026-12-12
 
 Someone recovering from an addiction to alcohol or drugs can stop drinking or using. But none of us get to stop eating or spending. Whatever difficult relationships we may have with food or money, we need to recover and make behavioral changes while still using them every day.
 
@@ -5409,7 +5441,7 @@ NPR's Michel Martin speaks with Mark Zandi, chief economist for Moody's Analytic
 
 ## [Sioux Falls city council rezoning for data center is premature](https://www.sdstandardnow.com/home/after-sioux-falls-rezoning-raises-questions-data-center-approvals-should-be-paused)
 
-via South Dakota Standard · 2026-11-23, updated 2026-12-11
+via South Dakota Standard · 2026-11-23, updated 2026-12-12
 
 Upon further review:
 
@@ -5546,154 +5578,4 @@ via Electrek Feed · 2026-11-22, updated 2026-12-07
 As a red wave of Chinese-built electric vehicles breaks over Europe and Canada, Xiaomi is selling its electric cars outside of China for the first time ever – and its starting its push for global growth with the UAE in 2027.
 
  [more…](https://electrek.co/2026/11/21/red-wave-xiaomi-goes-global-with-first-overseas-ev-sales/#more-495165)
-
-## [Here are 7 great reasons rural drivers SHOULD embrace EVs in 2027](https://electrek.co/2026/11/21/here-are-6-great-reasons-rural-drivers-should-embrace-evs-in-2026/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-07
-
-![](https://electrek.co/wp-content/uploads/sites/3/2025/10/2024-chevrolet-silverado-ev-work-truck-towing-a-tractor.jpg?quality=82&strip=all&w=1600)
-
-America’s heartland is full of rural communities that are miles away from its major cities, both geographically and culturally – but that doesn’t mean these more sparsely populated regions can’t reap the benefits of electrification. In fact, EVs offer rural drivers even _more_ benefits than they do to city-dwellers!
-
- [more…](https://electrek.co/2026/11/21/here-are-6-great-reasons-rural-drivers-should-embrace-evs-in-2026/#more-439884)
-
-## [What's next after a brutal stock plunge we might have seen coming](https://www.npr.org/2026/11/21/nx-s1-6049146/whats-next-after-a-brutal-stock-plunge-we-might-have-seen-coming)
-
-via NPR Economic · 2026-11-21, updated 2026-11-26
-
-Stocks tanked this week as investors grew wary of tech investments that have seen years of growth. NPR's Rob Schmitz speaks with Katie Martin of the Financial Times about the global ripple effects.
-
-## [Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes](https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-07
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-FSD-v15-update.jpeg?quality=82&strip=all&w=1600)
-
-Tesla has started rolling out “Full Self-Driving” v15, and its list of improvements reads like a list of FSD’s biggest current weaknesses: sign detection, potholes, and speed handling in school zones.
-
-Tesla also claims “25x better handling of safety critical cases” and is adding a new live visualization that looks seriously impressive. If the driving improvements are as real as the visuals, this is a big update.
-
- [more…](https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/#more-495146)
-
-## [How much does charging an EV really cost? This Redditor says $7 per month](https://electrek.co/2026/11/21/how-much-does-charging-an-ev-really-cost-this-redditor-says-7-per-month/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/hyundai-ioniq-5-7dollars.jpg?quality=82&strip=all&w=1600)
-
-One of the most common questions asked by first-time EV buyers is about the cost of electricity. Whether they plan to charge at home or find charging in the wild, everyone wants to know what to expect when it comes time to top off their batteries. One EV owner did the math after two months of EV ownership and came up with a surprising number: **$7 a month.**
-
- [more…](https://electrek.co/2026/11/21/how-much-does-charging-an-ev-really-cost-this-redditor-says-7-per-month/#more-495109)
-
-## [Tesla Cybertruck’s already impressive turning radius gets even tighter](https://electrek.co/2026/11/21/tesla-cybertruck-tighter-turning-radius-update/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybertruck-imroves-its-already-impressive-turning-radius.png?w=1600)
-
-Tesla is rolling out an update that makes the Cybertruck turn even tighter, improving on what was already one of the best turning radiuses you can get in a full-size pickup.
-
-But there’s a catch. It only works on 2027 model year Cybertrucks, and Tesla plans to stop building the truck by the end of next summer.
-
- [more…](https://electrek.co/2026/11/21/tesla-cybertruck-tighter-turning-radius-update/#more-495135)
-
-## [Toyota just built a tiny folding electric bike to fit in your trunk](https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/toyotabke-1.jpg?quality=82&strip=all&w=1600)
-
-Toyota is getting into electric bikes. Well, sort of.
-
-The Japanese automotive giant has unveiled the BKE Concept, a tiny folding electric two-wheeler designed to serve as a compact companion vehicle for short trips, outdoor adventures, and last-mile transportation.
-
- [more…](https://electrek.co/2026/11/21/toyota-just-built-a-tiny-folding-electric-bike-to-fit-in-your-trunk/#more-495108)
-
-## [E-quipment highlight: Mantsinen 200 material handler has tank treads](https://electrek.co/2026/11/21/e-quipment-highlight-mantsinen-200-material-handler-has-tank-treads/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/mantsinen_200_MAIN.jpg?quality=82&strip=all&w=1600)
-
-Are you a port or rail terminal operator looking for a new electric material handler that can move serious cargo without sacrificing maneuverability? Do you wish it had tank treads? If that’s you, the Mantsinen 200 might be just the thing.
-
- [more…](https://electrek.co/2026/11/21/e-quipment-highlight-mantsinen-200-material-handler-has-tank-treads/#more-495068)
-
-## [I ride e-bikes for a living. This is the real gear I actually use](https://electrek.co/2026/11/21/i-ride-e-bikes-for-a-living-this-is-the-real-gear-i-actually-use/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2025/11/priority-current-plus-Micah-Toll-header.jpg?quality=82&strip=all&w=1600)
-
-I’m in the somewhat unusual position of basically riding electric bicycles for a living. I’ve been working with e-bikes for nearly two decades, professionally covering the e-bike industry for most of that time, testing hundreds of different models and traveling around the world to ride new e-bikes in some pretty incredible places. Yeah, it’s a tough job – but someone’s got to suffer it.
-
- [more…](https://electrek.co/2026/11/21/i-ride-e-bikes-for-a-living-this-is-the-real-gear-i-actually-use/#more-493081)
-
-## [Electric cars are finally mainstream in GTA 6, and Vice City is full of them](https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/GTA6-electric-cars.jpeg?quality=82&strip=all&w=1600)
-
-Electric vehicles have finally gone mainstream in Grand Theft Auto. In GTA 6, EVs are just part of everyday traffic in Vice City, from Tesla and Porsche lookalikes to a parody of Electrify America’s charging network.
-
-It’s a big change for a series that spent over a decade treating EVs as a Tesla joke. After a few days of playing, I’d say Rockstar nailed the vibe.
-
- [more…](https://electrek.co/2026/11/21/gta-6-electric-vehicles-mainstream-vice-city/#more-495057)
-
-## [Elon Musk freezes at awkward Tesla Argentina launch: ‘I don’t know what to say’](https://electrek.co/2026/11/21/elon-musk-tesla-argentina-launch-awkward-video-milei/)
-
-via Electrek Feed · 2026-11-21, updated 2026-12-06
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Elon-Musk-awkward-Tesla-Argentina-launch.jpeg?quality=82&strip=all&w=1600)
-
-Tesla officially launched in Argentina on Friday with President Javier Milei on stage in Buenos Aires, and Elon Musk joined by video from his plane to welcome the brand’s newest market. It didn’t go well.
-
-Musk got through one line about Tesla before stalling out: “Sorry, I don’t really know what I want to say.” The call ended about two minutes in, without any real pitch for the Model 3 or Model Y that Tesla had just put on sale.
-
- [more…](https://electrek.co/2026/11/21/elon-musk-tesla-argentina-launch-awkward-video-milei/#more-495051)
-
-## [Rounds, Thune split on bill that speeds up project permitting process](https://www.sdstandardnow.com/home/rounds-thune-split-on-permitting-reform-bill-that-trump-supports)
-
-via South Dakota Standard · 2026-11-21, updated 2026-12-11
-
-Our newly re-elected U.S. Sen. Mike Rounds just showed some willingness to buck his party by voting against a major permitting reform bill. It’s called the [Bipartisan American Affordability and Jobs Act of 2026](https://www.energy.senate.gov/press/dem/heinrich-lee-capito-and-whitehouse-introduce-bipartisan-american-affordability-and-jobs-act-of-2026/) (BAAJA) and it's about 500 pages long. You can read a 2-page summation [here](https://www.energy.senate.gov/press/dem/heinrich-lee-capito-and-whitehouse-introduce-bipartisan-american-affordability-and-jobs-act-of-2026/).
-
-Basically, BAAJA streamlines the permitting process for energy projects. [Time savings](https://www.energypolicy.columbia.edu/how-the-senate-permitting-reform-bill-could-impact-energy-project-timelines/) are significant. Depending on the project, years of permitting could be reduced to just months if BAAJA passes.
-
-Anybody familiar with governmental red tape understands the appeal of a law like this. In fact, the bill just passed the senate 62-33. Sen. Thune voted aye.
-
-Rounds explained his nay by [claiming](https://www.sdpb.org/politics/2026-11-20/rounds-votes-no-thune-votes-yes-as-senate-passes-permitting-reform-bill) that the bill infringes on state and local rights and gives developers a built-in advantage by transferring contested cases to federal regulators if they haven’t been settled locally after 12 months.
-
-Thune [supports the bill](https://www.youtube.com/watch?v=dDy2Rw3D3l8) because it eliminates bureaucratic delays, spurs the economy and creates jobs.
-
-I haven’t seen environmental issues being addressed by either senator.
-
-Reflexively – and as it turned out, incorrectly – I thought environmental interests would be uniformly opposed to legislation that speeded up energy-related projects. Turns out, there’s some ambivalence among environmentalists when it comes to this bill. An AI overview concludes that “environmental groups are divided over the [Bipartisan American Affordability and Jobs Act](https://www.energy.senate.gov/wp-content/uploads/2026/09/FACT-SHEET-Bipartisan-American-Affordability-and-Jobs-Act3.pdf) (BAAJA), with many major organizations opposing the bill while some clean energy and climate advocates support it.”
-
-As to opponents:
-
-- The [National Resources Defense Council](https://www.nrdc.org/media/nrdc-assessment-baaja-2026-permitting-transmission-bill) says the bill weakens environmental safeguards and public participation.
-
-- [The Climate Justice Alliance](https://climatejusticealliance.org/100ej-groups-letter-opposing-baaja/) says it expands fossil fuel infrastructure and harms frontline communities
-
-
-As to supportive environmental groups:
-
-- The [Citizens Climate Lobby](https://yaleclimateconnections.org/2026/11/baaja-whos-in-favor-and-whos-opposed/) says permitting bottlenecks slow down environmentally friendly projects.
-
-- The [Solar Energy and Industries Association](https://seia.org/media/18668/baaja-industry-letter-11-9-2026.pdf/) says it will put downward pressure on energy prices, and deploy more affordable, reliable solar and storage for American families and businesses.
-
-
-As to me, what do I know? Only this:
-
-Those generalized arguments, pro and con, are plenty relevant, of course, but nowadays the compelling question is how this legislation will affect the development of data centers. Much as I appreciate Thune’s economic development approach, I lean toward Rounds’s local control argument. I don’t like that after a year, disputes over energy development, including data centers, will automatically move from local to federal regulation if BAAJA passes the House of Representatives.
-
-The prospect of a vote in the current House [seems iffy](https://heatmap.news/politics/baaja-house), but we’ll find out soon enough. My hope is that it will stall and get an intra-party test in the next Democratically-weighted congress, which is a fresh representation of how the voting public leans on a matter as significant as this one.
-
-_John Tsitrian is a businessman and writer from the Black Hills. He was a weekly columnist for the Rapid City Journal for 20 years. His articles and commentary have also appeared in The Los Angeles Times, The Denver Post and The Omaha World-Herald. Tsitrian served in the Marines for three years (1966-69), including a 13-month tour of duty as a radioman in Vietnam. Republish with permission._
-
-_Graphic: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki/File:Data_center_infrastructure_in_the_United_States.jpg)
-
-**_The South Dakota Standard is offered freely and is supported by our readers. We have no political or commercial sponsorship. If you'd like to help us continue our mission to advance independent political and social commentary, you can do so by clicking on the "Donate" button that's on the sidebar to your right._**
 

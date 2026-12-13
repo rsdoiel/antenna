@@ -1,14 +1,122 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sat, 12 Dec 2026 01:14:43 GMT
+pubDate: Sat, 12 Dec 2026 22:51:14 GMT
 aggregateOf: "home.md"
-dateModified: Sat, 12 Dec 2026 14:47:28 GMT
-itemCount: 344
+dateModified: Sun, 13 Dec 2026 14:49:07 GMT
+itemCount: 336
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What New Hampshire Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-new-hampshire-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels moving through New Hampshire backyards can look perfectly healthy one week and surprisingly different the next. A rounded lump ...
+
+[Read more](https://ownyardlife.com/what-new-hampshire-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71286 "What New Hampshire Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What New Hampshire Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-new-hampshire-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Growths on Virginia Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-growths-on-virginia-squirrels-actually-reveal-about-hidden-parasites/)
+
+via Yard Life blog · 2026-12-12
+
+A squirrel pauses on a wooden fence, its tail flicking as it watches activity in a Virginia backyard. At first, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-growths-on-virginia-squirrels-actually-reveal-about-hidden-parasites/#more-71279 "What Those Strange Growths on Virginia Squirrels Actually Reveal About Hidden Parasites")
+
+The post [What Those Strange Growths on Virginia Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-growths-on-virginia-squirrels-actually-reveal-about-hidden-parasites/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Ohio Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-ohio-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-12
+
+September can bring an unusual sight to Ohio backyards. Gray squirrels that have spent the summer racing along fences and ...
+
+[Read more](https://ownyardlife.com/what-ohio-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71272 "What Ohio Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What Ohio Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-ohio-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Growths on New York Squirrels Actually Reveal About a Hidden Parasite](https://ownyardlife.com/what-those-strange-growths-on-new-york-squirrels-actually-reveal-about-a-hidden-parasite/)
+
+via Yard Life blog · 2026-12-12
+
+Across New York, squirrels move through oak branches, cross wooden fences, raid bird feeders, and disappear beneath decks as the ...
+
+[Read more](https://ownyardlife.com/what-those-strange-growths-on-new-york-squirrels-actually-reveal-about-a-hidden-parasite/#more-71265 "What Those Strange Growths on New York Squirrels Actually Reveal About a Hidden Parasite")
+
+The post [What Those Strange Growths on New York Squirrels Actually Reveal About a Hidden Parasite](https://ownyardlife.com/what-those-strange-growths-on-new-york-squirrels-actually-reveal-about-a-hidden-parasite/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Illinois Homeowners Don’t Know About the Strange Parasites Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-the-strange-parasites-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels are among the most recognizable animals in Illinois neighborhoods. Eastern gray squirrels race through mature oak trees, fox squirrels ...
+
+[Read more](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-the-strange-parasites-hiding-under-squirrels-skin/#more-71258 "What Most Illinois Homeowners Don’t Know About the Strange Parasites Hiding Under Squirrels’ Skin")
+
+The post [What Most Illinois Homeowners Don’t Know About the Strange Parasites Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-the-strange-parasites-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Lumps on Indiana Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-lumps-on-indiana-squirrels-actually-reveal-about-hidden-parasites/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels are familiar sights throughout Indiana, from the mature trees surrounding Indianapolis homes to the wooded edges of farms, parks, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-lumps-on-indiana-squirrels-actually-reveal-about-hidden-parasites/#more-71251 "What Those Strange Lumps on Indiana Squirrels Actually Reveal About Hidden Parasites")
+
+The post [What Those Strange Lumps on Indiana Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-lumps-on-indiana-squirrels-actually-reveal-about-hidden-parasites/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Growths on Massachusetts Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-growths-on-massachusetts-squirrels-actually-reveal-about-hidden-parasites/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels are such familiar residents of Massachusetts that most homeowners barely notice them anymore. Eastern gray squirrels race across fences, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-growths-on-massachusetts-squirrels-actually-reveal-about-hidden-parasites/#more-71244 "What Those Strange Growths on Massachusetts Squirrels Actually Reveal About Hidden Parasites")
+
+The post [What Those Strange Growths on Massachusetts Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-growths-on-massachusetts-squirrels-actually-reveal-about-hidden-parasites/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Alabama Homeowners Don’t Know About the Strange Parasites Living on Squirrels](https://ownyardlife.com/what-most-alabama-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels are constant visitors in Alabama neighborhoods, where they leap between oak branches, search for acorns beneath trees, and investigate ...
+
+[Read more](https://ownyardlife.com/what-most-alabama-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/#more-71237 "What Most Alabama Homeowners Don’t Know About the Strange Parasites Living on Squirrels")
+
+The post [What Most Alabama Homeowners Don’t Know About the Strange Parasites Living on Squirrels](https://ownyardlife.com/what-most-alabama-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Iowa Residents Don’t Know About the Hidden Parasites That Use Squirrels as Hosts](https://ownyardlife.com/what-most-iowa-residents-dont-know-about-the-hidden-parasites-that-use-squirrels-as-hosts/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels are among the most familiar animals in Iowa neighborhoods. They race along fences, climb mature oak trees, dig through ...
+
+[Read more](https://ownyardlife.com/what-most-iowa-residents-dont-know-about-the-hidden-parasites-that-use-squirrels-as-hosts/#more-71230 "What Most Iowa Residents Don’t Know About the Hidden Parasites That Use Squirrels as Hosts")
+
+The post [What Most Iowa Residents Don’t Know About the Hidden Parasites That Use Squirrels as Hosts](https://ownyardlife.com/what-most-iowa-residents-dont-know-about-the-hidden-parasites-that-use-squirrels-as-hosts/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-wisconsin-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-12
+
+Squirrels spend much of their time moving through Wisconsin’s trees, gardens, and wooded neighborhoods, searching for food and building nests. ...
+
+[Read more](https://ownyardlife.com/what-wisconsin-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71223 "What Wisconsin Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-wisconsin-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
+
+via The Gardener's Path · 2026-12-12, updated 2026-12-09
+
+Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
+
+The post [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/) appeared first on [Gardener's Path](https://gardenerspath.com).
 
 ## [What Those Strange Armored Larvae Crawling Across Your Louisiana Patio Actually Are](https://ownyardlife.com/what-those-strange-armored-larvae-crawling-across-your-louisiana-patio-actually-are/)
 
@@ -92,13 +200,13 @@ The post [What Most Pennsylvania Homeowners Don’t Know About the Strange Paras
 
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-13
 
 Culinary Travel, Food & Drink, Holidays, Restaurants, Travel, Travel Tips 8 New Ski Town Restaurants Worth Planning a Trip Around Elevate your aprés with these… [Read More](https://sunset.com/)
 
 ## [These Unexpected Last-Minute Hostess Gifts are the Perfect Holiday Treat](https://sunset.com/food-wine/best-hostess-gifts-for-food-lovers-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-13
 
 These are the best hostess gifts to bring to your next holiday party, including artisan sesame oil, garlic-scape salt, and more.
 
@@ -232,13 +340,13 @@ The post [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gard
 
 ## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-13
 
 From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
 
 ## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-13
 
 This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
@@ -342,31 +450,31 @@ The post [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspat
 
 ## [5 Holiday Decorating Hacks Designers Swear by](https://sunset.com/home-garden/design/holiday-decorating-hacks)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 Two designers share the holiday decorating hacks they swear by year after year. Use their tips for an effortless, festive space..
 
 ## [These Wellness Gift Ideas Will Supercharge Their Daily Routines](https://sunset.com/lifestyle/shopping/wellness-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 We've come a long way when it comes to wellness products. There are so many high-tech devices that can help you live a healthier life.
 
 ## [The Best Gifts for Gardeners, According to Sunset’s Garden Editor](https://sunset.com/home/gifts-for-gardeners)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 No matter your budget, these gifts will make your favorite green thumb's holiday merry and bright. Tools, gear, and other gifts for gardeners.
 
 ## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
 
 ## [The Gifts Even the Most Discerning Design Enthusiast Will Appreciate](https://sunset.com/lifestyle/shopping/design-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 Get the design enthusiast in your life these stylish and useful design gifts, from kitchen goods to accessories.
 
@@ -380,25 +488,25 @@ The post [Does the Number of Blades on a Fan Actually Make a Difference?](https:
 
 ## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
 
 ## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
 
 ## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
 
 ## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
 
 There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
 
@@ -512,19 +620,19 @@ The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Egg
 
 ## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 Pottery Barn just launched a collaboration with the Four Sixes Ranch, the Texas ranch co-owned by Yellowstone creator Taylor Sheridan.
 
 ## [The Food Trends Chefs Are Ready to Leave Behind in 2026](https://sunset.com/food-wine/outdated-food-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 Chefs share the outdated food trends they want to leave behind in 2027, like Dubai chocolate and caviar on everything. Plus, they share what's in.
 
 ## [How America Fell for Sushi, One California Roll at a Time](https://sunset.com/food-wine/history-of-sushi-in-us)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 The California roll helped make sushi a popular food in the U.S. We look at how sushi was introduced to American palates.
 
@@ -538,19 +646,19 @@ The post [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.f
 
 ## [What Is Fifth Season Gardening? How to Prepare Your Garden for the Season Ahead](https://sunset.com/home-garden/garden-basics/fifth-season-gardening)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 Fifth season gardening isn't tied to a particular month or date on the calendar. It's that transitional window when you should do forgotten tasks.
 
 ## [Alex Trebek’s Historic 577-Acre California Ranch Is Going to Auction](https://sunset.com/home-garden/real-estate/alex-trebek-california-ranch-auction)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 Late Jeopardy! host Alex Trebek’s California Ranch went on the market earlier in 2026, and at the end of 2026, it’s going to auction
 
 ## [This 1920s Spanish-Style Brentwood House Was Completely Overhauled Without Changing Its Square Footage](https://sunset.com/home-garden/home-tours/spanish-style-brentwood-house-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 The homeowners of this Brentwood house wanted a comprehensive remodel, but didn’t want to add any square footage.
 
@@ -588,7 +696,7 @@ The post [California Peony Company: A Flower Farm with Breathtaking Views](https
 
 ## [Why Is Everyone Drinking Their Dessert Now?](https://sunset.com/food-wine/wine-pairings/sweet-cocktails-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-12
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
 
 Sweet cocktails are the latest drink trend. Bartenders share why they're crafting dessert-inspired drinks right now.
 
@@ -2833,178 +2941,4 @@ via The Gardener's Path · 2026-11-22, updated 2026-12-02
 Do you live in Zones 5 to 7 and would like to overwinter rosemary? This pungent, warm-weather herb from the Mediterranean is commonly used to season savory dishes and provides interest in the garden. Learn about the different cold-hardy varieties that can withstand brutally cold weather. Read more now.
 
 The post [The Best Cold Hardy Rosemary Varieties](https://gardenerspath.com/plants/herbs/cold-hardy-rosemary/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [7 Things You Must Do Before a Big Move, According to an Organizing Expert](https://sunset.com/home-garden/what-to-do-before-move)
-
-via Sunset Magazine - Living in the West · 2026-11-21, updated 2026-11-25
-
-Preparation before a big move is key. An organizing expert shares the tasks you need to do before you move out.
-
-## [A Central Oregon Home Was Designed to Connect to the Land, Water, and Sky](https://sunset.com/home-garden/home-tours/central-oregon-riverfront-home)
-
-via Sunset Magazine - Living in the West · 2026-11-21, updated 2026-11-25
-
-Set along a downtown stretch of river rapids in central Oregon, this 6,500-square-foot new build is equal parts urban and wild.
-
-## [This Mill Valley Home Was Designed Around the Owners’ Art Collection](https://sunset.com/home-garden/home-tours/colorful-mill-valley-house)
-
-via Sunset Magazine - Living in the West · 2026-11-21, updated 2026-11-25
-
-The homeowners of this 1948 Mill Valley house collect black and white photography, which was heavily incorporated into the renovation.
-
-## [A Retired Couple Had a Dream of Waterfront Living—Tour Their Stunning Biophilic-Inspired Home](https://sunset.com/home-garden/home-tours/anacortes-biophilic-house)
-
-via Sunset Magazine - Living in the West · 2026-11-21, updated 2026-11-25
-
-A newly retired couple finally fulfilled their dream of living by the water; see how they designed their Anacortes, Washington home.
-
-## [What Those Creepy White Maggots in Tennessee Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-tennessee-homes-actually-are/)
-
-via Yard Life blog · 2026-11-21, updated 2026-11-22
-
-It can be an unsettling discovery in a Tennessee home: a handful of tiny, pale creatures moving across the laundry ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-white-maggots-in-tennessee-homes-actually-are/#more-69867 "What Those Creepy White Maggots in Tennessee Homes Actually Are")
-
-The post [What Those Creepy White Maggots in Tennessee Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-tennessee-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy White Maggots in Kentucky Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-kentucky-homes-actually-are/)
-
-via Yard Life blog · 2026-11-21, updated 2026-11-22
-
-In Kentucky, a homeowner might notice something unusual while sweeping a back porch, opening a basement door, or moving a ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-white-maggots-in-kentucky-homes-actually-are/#more-69860 "What Those Creepy White Maggots in Kentucky Homes Actually Are")
-
-The post [What Those Creepy White Maggots in Kentucky Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-kentucky-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy White Maggots in Michigan Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-michigan-homes-actually-are/)
-
-via Yard Life blog · 2026-11-21, updated 2026-11-22
-
-Finding a trail of pale, wriggling larvae near a basement wall or beneath a kitchen cabinet can make an ordinary ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-white-maggots-in-michigan-homes-actually-are/#more-69853 "What Those Creepy White Maggots in Michigan Homes Actually Are")
-
-The post [What Those Creepy White Maggots in Michigan Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-michigan-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy White Maggots in Illinois Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-illinois-homes-actually-are/)
-
-via Yard Life blog · 2026-11-21, updated 2026-11-22
-
-The first sign may be a handful of pale, wriggling creatures beneath a basement window. A few days later, more ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-white-maggots-in-illinois-homes-actually-are/#more-69846 "What Those Creepy White Maggots in Illinois Homes Actually Are")
-
-The post [What Those Creepy White Maggots in Illinois Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-illinois-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy White Maggots in Indiana Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-indiana-homes-actually-are/)
-
-via Yard Life blog · 2026-11-21, updated 2026-11-22
-
-Finding small white worms crawling across a kitchen floor, gathering near a pantry wall, or wriggling beside a doorway can ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-white-maggots-in-indiana-homes-actually-are/#more-69837 "What Those Creepy White Maggots in Indiana Homes Actually Are")
-
-The post [What Those Creepy White Maggots in Indiana Homes Actually Are](https://ownyardlife.com/what-those-creepy-white-maggots-in-indiana-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Idaho Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-idaho-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Finding tiny, wormlike creatures crawling across a bathroom floor is an unpleasant surprise, especially when they appear beside a sink ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-idaho-bathroom-drains-actually-are/#more-69831 "What Those Creepy Larvae Crawling Around Idaho Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Idaho Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-idaho-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Nevada Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-nevada-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Nevada is known for its dry air, long stretches of sunshine, and landscapes where water can seem surprisingly scarce. That ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-nevada-bathroom-drains-actually-are/#more-69825 "What Those Creepy Larvae Crawling Around Nevada Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Nevada Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-nevada-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Oregon Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-oregon-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-In Oregon, a bathroom can become a place where small household problems remain unnoticed for surprisingly long periods. During stretches ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-oregon-bathroom-drains-actually-are/#more-69818 "What Those Creepy Larvae Crawling Around Oregon Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Oregon Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-oregon-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Washington Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-washington-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Washington homeowners may notice something unusual near a bathroom drain after several days of rainy weather. Tiny, dark creatures begin ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-washington-bathroom-drains-actually-are/#more-69811 "What Those Creepy Larvae Crawling Around Washington Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Washington Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-washington-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around New Mexico Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-new-mexico-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-New Mexico homes often deal with a different set of household conditions than properties in humid parts of the country. ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-new-mexico-bathroom-drains-actually-are/#more-69804 "What Those Creepy Larvae Crawling Around New Mexico Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around New Mexico Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-new-mexico-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Minnesota Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-minnesota-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-The first sign of an unusual bathroom insect problem in a Minnesota home may have nothing to do with a ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-minnesota-bathroom-drains-actually-are/#more-69797 "What Those Creepy Larvae Crawling Around Minnesota Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Minnesota Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-minnesota-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Wisconsin Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-wisconsin-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Wisconsin homeowners are familiar with the seasonal changes that affect their houses. Windows stay closed during long stretches of winter, ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-wisconsin-bathroom-drains-actually-are/#more-69790 "What Those Creepy Larvae Crawling Around Wisconsin Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Wisconsin Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-wisconsin-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around West Virginia Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-west-virginia-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-A bathroom can look perfectly ordinary until something unusual appears near the plumbing. In some West Virginia homes, residents notice ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-west-virginia-bathroom-drains-actually-are/#more-69783 "What Those Creepy Larvae Crawling Around West Virginia Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around West Virginia Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-west-virginia-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around South Carolina Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-south-carolina-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Bathroom drains are easy to overlook when everything appears to be working normally. Water disappears, sinks remain usable, and showers ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-south-carolina-bathroom-drains-actually-are/#more-69776 "What Those Creepy Larvae Crawling Around South Carolina Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around South Carolina Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-south-carolina-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Creepy Larvae Crawling Around Colorado Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-colorado-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-21
-
-Colorado homeowners may expect to find insects around outdoor lights, basement windows, or garden beds, but discovering tiny larvae crawling ...
-
-[Read more](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-colorado-bathroom-drains-actually-are/#more-69769 "What Those Creepy Larvae Crawling Around Colorado Bathroom Drains Actually Are")
-
-The post [What Those Creepy Larvae Crawling Around Colorado Bathroom Drains Actually Are](https://ownyardlife.com/what-those-creepy-larvae-crawling-around-colorado-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

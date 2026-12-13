@@ -1,18 +1,24 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Fri, 11 Dec 2026 19:20:20 GMT
+pubDate: Sat, 12 Dec 2026 17:12:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sat, 12 Dec 2026 14:48:54 GMT
-itemCount: 52
+dateModified: Sun, 13 Dec 2026 14:50:28 GMT
+itemCount: 50
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
+
+via Richard Murray's blog · 2026-12-12
+
+Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
+
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11
+via Richard Murray's blog · 2026-12-11, updated 2026-12-12
 
 TeaBASIC v0.11.
 
@@ -42,7 +48,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-12
+via Linux Magazine · 2026-12-09, updated 2026-12-13
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -78,7 +84,7 @@ If you are involved in software development in any way on or for RISC OS, your n
 
 ## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
 
-via Richard Murray's blog · 2026-12-07, updated 2026-12-11
+via Richard Murray's blog · 2026-12-07, updated 2026-12-12
 
 Last night did not go as planned, You couldn't make this up.
 
@@ -96,13 +102,13 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06, updated 2026-12-11
+via Richard Murray's blog · 2026-12-06, updated 2026-12-12
 
 TeaBASIC v0.10, Winter cold.
 
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05, updated 2026-12-11
+via Richard Murray's blog · 2026-12-05, updated 2026-12-12
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -114,7 +120,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-12
+via Linux Magazine · 2026-12-04, updated 2026-12-13
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -132,7 +138,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-12
+via Linux Magazine · 2026-12-03, updated 2026-12-13
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -162,13 +168,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-12
+via Linux Magazine · 2026-12-02, updated 2026-12-13
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-12
+via Linux Magazine · 2026-12-02, updated 2026-12-13
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -186,7 +192,7 @@ If you are a WROCC subscriber, you should have received the December edition of 
 
 ## [b.log 2026/12/01 - Another bug splattered on the wall.](https://heyrick.eu/blog/entry/20261201)
 
-via Richard Murray's blog · 2026-12-01, updated 2026-12-11
+via Richard Murray's blog · 2026-12-01, updated 2026-12-12
 
 Another bug splattered on the wall.
 
@@ -1229,7 +1235,7 @@ McKenna's singular brief was to restore positive cashflow at any cost. The compa
 
 ## [b.log 2026/11/29 - Fixing and extending TeaBASIC (v0.07), Other stuff.](https://heyrick.eu/blog/entry/20261129)
 
-via Richard Murray's blog · 2026-11-29, updated 2026-12-11
+via Richard Murray's blog · 2026-11-29, updated 2026-12-12
 
 Fixing and extending TeaBASIC (v0.07), Other stuff.
 
@@ -1247,7 +1253,7 @@ It’s the final weekend of November, which means it’s time to take a quick lo
 
 ## [b.log 2026/11/28 - Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.](https://heyrick.eu/blog/entry/20261128)
 
-via Richard Murray's blog · 2026-11-28, updated 2026-12-11
+via Richard Murray's blog · 2026-11-28, updated 2026-12-12
 
 Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
@@ -1271,7 +1277,7 @@ Some things we noticed this month. What did you see?
 
 ## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
 
-via Richard Murray's blog · 2026-11-27, updated 2026-12-11
+via Richard Murray's blog · 2026-11-27, updated 2026-12-12
 
 Expression evaluation, Cheeseburger, Mars madness.
 
@@ -1289,7 +1295,7 @@ RISC OS developers who use Desk for their projects can now update their bookmark
 
 ## [b.log 2026/11/26 - Dear oh dear...](https://heyrick.eu/blog/entry/20261126)
 
-via Richard Murray's blog · 2026-11-26, updated 2026-12-11
+via Richard Murray's blog · 2026-11-26, updated 2026-12-12
 
 Dear oh dear...
 
@@ -1309,7 +1315,7 @@ via C64 OS Blog · 2026-11-24
 
 ## [b.log 2026/11/22 - Windy and rainy, Tea v0.04.](https://heyrick.eu/blog/entry/20261122)
 
-via Richard Murray's blog · 2026-11-22, updated 2026-12-11
+via Richard Murray's blog · 2026-11-22, updated 2026-12-12
 
 Windy and rainy, Tea v0.04.
 
@@ -1318,22 +1324,4 @@ Windy and rainy, Tea v0.04.
 via Icon Bar, RISC OS News · 2026-11-22
 
 For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...
-
-## [mTCP NetCD](https://sourceforge.net/p/freedos/news/2026/11/mtcp-netcd/)
-
-via FreeDOS News · 2026-11-21, updated 2026-12-10
-
-NetCD is a DOS device driver that simulates a CD-ROM or a DVD-ROM. This makes it possible to install software from CD-ROM on a machine that doesn't have a CD-ROM, by using the network. Mike Brutman writes: "Although I think the code is solid, I'd like to get some more varied testing on it. I've packaged up a test release - the details and download links can be found at [NetCD website](http://www.brutman.com/mTCP/NetCD)." Please have a look and test if you can. Mike will incorporate feedback and figure out the next steps.
-
-## [b.log 2026/11/21 - Not working, TeaBASIC v0.03, A Time War doesn't make sense.](https://heyrick.eu/blog/entry/20261121)
-
-via Richard Murray's blog · 2026-11-21, updated 2026-12-11
-
-Not working, TeaBASIC v0.03, A Time War doesn't make sense.
-
-## [RISC OS open source developments weekly update (21st November 2026)](http://www.iconbar.com/comments/rss/news2428.html)
-
-via Icon Bar, RISC OS News · 2026-11-21
-
-Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 

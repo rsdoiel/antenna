@@ -3,7 +3,7 @@ title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
 pubDate: Sat, 12 Dec 2026 13:00:00 GMT
 aggregateOf: "craft.md"
-dateModified: Sat, 12 Dec 2026 14:47:25 GMT
+dateModified: Sun, 13 Dec 2026 14:49:03 GMT
 itemCount: 36
 generator: antenna/0.2.3
 ---
@@ -12,9 +12,9 @@ generator: antenna/0.2.3
 
 ## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
 
-via Lost Arg Press blog · 2026-12-12, updated 2026-12-10
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-13
 
-Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions in the comment section below, then Chris and I, along with your fellow readers if they wish, will answer, in between our dovetails, mortises and tenons. This is our final Open Wire post of the year. Mark...
+The comments are now closed. Thanks for all your questions! And any that didn’t get answered, we will get to this evening or in the next day or so. See you back here on February 20, 2027! Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions...
 
 ## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
 
@@ -34,7 +34,7 @@ via Popular Woodworking · 2026-12-11
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
-via Lost Arg Press blog · 2026-12-11, updated 2026-12-10
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-13
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
 
@@ -80,7 +80,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-11
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-10
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-13
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
@@ -118,7 +118,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-10
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-13
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 
@@ -222,13 +222,13 @@ via Popular Woodworking · 2026-11-27, updated 2026-12-03
 
 ## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
 
-via Lost Arg Press blog · 2026-11-27, updated 2026-12-10
+via Lost Arg Press blog · 2026-11-27, updated 2026-12-13
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
 ## [‘Thanksgiving Day and a Day to Celebrate’](https://blog.lostartpress.com/2026/11/26/thanksgiving-day-and-a-day-to-celebrate/)
 
-via Lost Arg Press blog · 2026-11-26, updated 2026-12-10
+via Lost Arg Press blog · 2026-11-26, updated 2026-12-13
 
 The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
 
@@ -250,7 +250,7 @@ via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ## [Mind Upon Mind: Wedge Setter](https://blog.lostartpress.com/2026/11/25/mind-upon-mind-wedge-setter/)
 
-via Lost Arg Press blog · 2026-11-25, updated 2026-12-10
+via Lost Arg Press blog · 2026-11-25, updated 2026-12-13
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 

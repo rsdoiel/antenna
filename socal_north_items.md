@@ -1,16 +1,44 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sat, 12 Dec 2026 13:00:00 GMT
+pubDate: Sat, 12 Dec 2026 20:03:34 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 12 Dec 2026 14:49:02 GMT
-itemCount: 275
+dateModified: Sun, 13 Dec 2026 14:50:36 GMT
+itemCount: 271
 generator: antenna/0.2.3
 ---
 
 # SoCal North
 
-## [That TikTok trend if playing music with animals? This guy did that decades ago](https://laist.com/news/los-angeles-activities/playing-music-with-orcas)
+## [Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway](https://laist.com/news/nationwide-rallies-to-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway)
+
+via The LAist · 2026-12-12
+
+Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky.
+
+## [How The Pan Afrikan Peoples Arkestra Built the Arts Community in Leimert Park](https://lataco.com/pan-afrikan-peoples-arkestra-leimert-park)
+
+via L. A. Taco · 2026-12-12
+
+Two books highlight the jazz, poetry, and art scene in Leimert Park led by Horace Tapscott and the PAPA, which has influenced contemporary jazz musicians such as Kamasi Washington and Miguel Atwood-Ferguson, and poets like author Mike Sonksen.
+
+The post [How The Pan Afrikan Peoples Arkestra Built the Arts Community in Leimert Park](https://lataco.com/pan-afrikan-peoples-arkestra-leimert-park) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Drivers sue Uber, saying it’s overcharging them for insurance](https://laist.com/news/transportation/drivers-sue-uber-saying-its-overcharging-them-for-insurance)
+
+via The LAist · 2026-12-12
+
+Uber, which has its own insurance company, is accused of requiring drivers to shoulder high and variable insurance fees.
+
+## [A Safe and Happy Holiday Season in Santa Clarita](https://santaclarita.gov/blog/2026/12/12/a-safe-and-happy-holiday-season-in-santa-clarita/)
+
+via City of Santa Clarita · 2026-12-12, updated 2026-12-09
+
+By City Manager Ken Striplin The holiday season is here, which means spending time with family and friends, celebrating annual traditions and giving back to those around us. As our City gets ready for the festivities, I encourage everyone to take a few extra precautions to make sure the holidays are as safe as they \[…\]
+
+The post [A Safe and Happy Holiday Season in Santa Clarita](https://santaclarita.gov/blog/2026/12/12/a-safe-and-happy-holiday-season-in-santa-clarita/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [That TikTok trend of playing music with animals? This guy did that decades ago](https://laist.com/news/los-angeles-activities/playing-music-with-orcas)
 
 via The LAist · 2026-12-12
 
@@ -27,6 +55,12 @@ Artist Shari Elf's collection of nearly 1,000 handmade characters lives in an ol
 via The LAist · 2026-12-12
 
 Kevin Ryder is KROQ’s afternoon host. He takes us the behind-the-scenes of the annual benefit show, which hits the Kia Forum on Saturday.
+
+## [Bubblegum, pineapple and sage: Winter scents fill this Claremont garden](https://laist.com/news/los-angeles-activities/claremont-california-botanic-garden-guided-tours)
+
+via The LAist · 2026-12-12
+
+The 86-acre California Botanic Garden is the state's largest dedicated to native plants. It's a sensory feast now.
 
 ## [Senate passes stopgap bill to extend government funding, averting a shutdown](https://laist.com/news/politics/senate-passes-government-funding-avoiding-shutdown)
 
@@ -72,7 +106,7 @@ Nearly 1 in 6 students in California were taught by a teacher who lacked the app
 
 ## [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Flights](https://lataco.com/ice-watch-california-city-retaliation)
 
-via L. A. Taco · 2026-12-11
+via L. A. Taco · 2026-12-11, updated 2026-12-12
 
 On December 21, actions will take place at airports in the following cities: Seattle, Portland, San Francisco, San Jose, Denver, Sacramento, Los Angeles, Burbank, San Diego, and Stockton. Details are still being finalized.
 
@@ -80,7 +114,7 @@ The post [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Fl
 
 ## [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Available At Whittier’s First Official Cheese Shop](https://lataco.com/kurobuta-jambon-beurre-and-burrata-smothered-disco-fries-now-available-at-whittiers-first-official-cheese-shop)
 
-via L. A. Taco · 2026-12-11
+via L. A. Taco · 2026-12-11, updated 2026-12-12
 
 The couple behind Uptown Provisions just soft-opened a new stand stocked with cheeses, charcuterie, and a few surprises. It's located inside a brewery, too.
 
@@ -88,7 +122,7 @@ The post [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Ava
 
 ## [What Mexico’s Claudia Sheinbaum Can Teach L.A.’s Nithya Raman About Governing](https://lataco.com/sheinbaum-raman-reform)
 
-via L. A. Taco · 2026-12-11
+via L. A. Taco · 2026-12-11, updated 2026-12-12
 
 The people who elected Raman do not simply want a different mayor. They want a different city.
 
@@ -186,13 +220,13 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-12
+via Vandenberg Base News · 2026-12-10, updated 2026-12-13
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
 ## [The End of L.A.’s Roscoe’s Era](https://lataco.com/roscoes-chicken-n-waffles-closes)
 
-via L. A. Taco · 2026-12-10, updated 2026-12-11
+via L. A. Taco · 2026-12-10, updated 2026-12-12
 
 Once an era-defining magnet for stars like Stevie Wonder, Kendrick, and Obama, the L.A. icon seemed to stagger after the tragic shooting of PnB Rock, higher prices, declining quality, and allegations of being in Trump’s corner.
 
@@ -408,7 +442,7 @@ AI could displace 10 to 15 percent of labor hours over the next 10 to 15 years. 
 
 ## [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-11
+via L. A. Taco · 2026-12-08, updated 2026-12-12
 
 At least two deaths have occurred at this facility under the second Trump administration.
 
@@ -422,7 +456,7 @@ This year's Arctic Report Card finds climate change continues to warm the region
 
 ## [L.A.’s Six Most Legendary and Forgotten Punk Venues](https://lataco.com/old-los-angeles-punk-venues)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-11
+via L. A. Taco · 2026-12-08, updated 2026-12-12
 
 L.A. punk's early practitioners tell L.A. TACO their craziest tales about Darby Crash, Johnny Thunders, violent pits, and psycho cops at the legendary places that nurtured the scene.
 
@@ -448,7 +482,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-12
+via Vandenberg Base News · 2026-12-08, updated 2026-12-13
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -462,7 +496,7 @@ A new study finds that without new funding, about 10,500 units for chronically u
 
 ## [Investigations Newsletter: 11 Press Freedom Orgs Demand LAPD Drop Charges Against L.A. TACO Reporter](https://lataco.com/press-freedom-letter-charges)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-11
+via L. A. Taco · 2026-12-08, updated 2026-12-12
 
 This isn’t the first time the LAPD has been put on notice. Or the second. Or the third. But hopefully this is the first time that they make things right.
 
@@ -508,7 +542,7 @@ The judge appears only on screen in a tiny courtroom where no observers are allo
 
 ## [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide)
 
-via L. A. Taco · 2026-12-07, updated 2026-12-11
+via L. A. Taco · 2026-12-07, updated 2026-12-12
 
 Our city's independent vino merchants dish on their favorite picks to bring to a party or pair with your holiday meals, including California's "ACAB"-stamped white, a spiced Spanish vermouth, and a bottle of sparkling blueberry wine from Maine.
 
@@ -530,7 +564,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-12
+via Vandenberg Base News · 2026-12-07, updated 2026-12-13
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -606,7 +640,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-12
+via Vandenberg Base News · 2026-12-05, updated 2026-12-13
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -646,7 +680,7 @@ And here's what to watch for in their new terms.
 
 ## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
 
-via L. A. Taco · 2026-12-04, updated 2026-12-11
+via L. A. Taco · 2026-12-04, updated 2026-12-12
 
 For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
 
@@ -726,7 +760,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-12
+via Vandenberg Base News · 2026-12-03, updated 2026-12-13
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -954,7 +988,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-12
+via Vandenberg Base News · 2026-12-02, updated 2026-12-13
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -962,7 +996,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-12
+via Vandenberg Base News · 2026-12-02, updated 2026-12-13
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1265,7 +1299,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-12
+via Vandenberg Base News · 2026-11-28, updated 2026-12-13
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -1305,7 +1339,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-12
+via Vandenberg Base News · 2026-11-27, updated 2026-12-13
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1663,7 +1697,7 @@ The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to Wor
 
 ## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
 
-via Vandenberg Base News · 2026-11-24, updated 2026-12-12
+via Vandenberg Base News · 2026-11-24, updated 2026-12-13
 
 During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
 
@@ -1872,60 +1906,4 @@ via The Source MTA blog · 2026-11-23, updated 2026-12-10
 via The LAist · 2026-11-22
 
 International tour groups drive the length of Route 66 every year. NPR joined one from New Zealand and Australia as they visited for the road's 100th anniversary.
-
-## [Thousands of mixed-status California families to lose housing under Trump HUD rule](https://laist.com/news/housing-homelessness/thousands-of-mixed-status-california-families-to-lose-housing-under-trump-hud-rule)
-
-via The LAist · 2026-11-21
-
-A new rule barring mixed immigration status families from federally funded housing will hit California harder than any other state.
-
-## [Inglewood City Council rejects effort to audit billboard revenue](https://laist.com/news/gloria-grays-effort-to-audit-inglewoods-billboard-revenue-dies-in-city-council)
-
-via The LAist · 2026-11-21, updated 2026-11-22
-
-Councilmember Gloria Gray first floated the audit proposal in October when the Inglewood City Council launched a separate stadium tax audit.
-
-## [An Arcadia restorer is reviving Bob Hope’s nativity set. Here's where to see it](https://laist.com/news/los-angeles-activities/bob-hope-nativity-restoration)
-
-via The LAist · 2026-11-21, updated 2026-11-22
-
-After spending decades outdoors, the 17 figures had dry rot, faded paint and a moldy donkey. They return to downtown L.A. in December.
-
-## [Born after the Eaton Fire, Backyard Party opens a permanent music venue for teens in Pasadena](https://laist.com/news/los-angeles-activities/backyard-party-pasadena-permanent-home-2026)
-
-via The LAist · 2026-11-21
-
-The all-ages, alcohol-free space is committed to keeping ticket prices low and making sure the young bands are paid.
-
-## [Grammy-winning musician Silvana Estrada to program Latin music at the LA Phil](https://laist.com/news/arts-and-entertainment/grammy-winning-musician-silvana-estrada-to-program-latin-music-at-the-la-phil)
-
-via The LAist · 2026-11-21
-
-Estrada will be the newly created creative chair for Latin music.
-
-## [ICE Agents Smash Car Windows, Pepper Spray Community Patroller in Santa Clarita](https://lataco.com/ice-smash-windows-pepper-spray-santa-clarita)
-
-via L. A. Taco · 2026-11-21, updated 2026-12-01
-
-Community patrollers at a sheriff's station offered a ride to a man leaving the station. Video shared with L.A. TACO shows that ICE agents surrounded their vehicle, then threatened and sprayed various people at the parking lot.
-
-The post [ICE Agents Smash Car Windows, Pepper Spray Community Patroller in Santa Clarita](https://lataco.com/ice-smash-windows-pepper-spray-santa-clarita) appeared first on [L.A. TACO](https://lataco.com).
-
-## [In coastal Orange County, a flood of anxiety ahead of November king tides](https://laist.com/news/climate-environment/orange-county-coastal-flooding-king-tides)
-
-via The LAist · 2026-11-21
-
-The sea level is expected to reach close to 9 feet above average, likely flooding low-lying areas around Huntington Harbour in Orange County.
-
-## [Even Orange County couldn’t escape the ‘bluenami’ this election season](https://laist.com/news/politics/voter-guides/2026-election-california-general-orange-county-bluenami-results)
-
-via The LAist · 2026-11-21
-
-Even Republican incumbents in the state legislature weren’t safe.
-
-## [Two proposed charter changes would roll back LA mayor's power](https://laist.com/news/politics/two-proposed-charter-changes-would-roll-back-la-mayors-power)
-
-via The LAist · 2026-11-21
-
-The changes would allow the Los Angeles City Council to override executive directives and remove general managers with a two-thirds vote.
 

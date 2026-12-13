@@ -5,10 +5,40 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>12 Dec 26 06:47 -0800</lastBuildDate>
+    <lastBuildDate>13 Dec 26 06:49 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Reclaiming the Library of Congress</title>
+      <link>https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress</link>
+      <description>
+        <![CDATA[Constitutional authority, institutional separation, and the stewardship of America&#8217;s cultural record]]>
+      </description>
+      <source:markdown>Constitutional authority, institutional separation, and the stewardship of America’s cultural record</source:markdown>
+      <dc:creator>Andrew Potter</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!clCd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6e1d894-13a9-4f90-b11d-b2715890e716_1536x1024.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress</guid>
+      <pubDate>Sat, 12 Dec 2026 19:11:52 +0000</pubDate>
+    </item>    <item>
+      <title>Public Data Project Announces Launch of EPA Archive Mirror</title>
+      <link>https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/</link>
+      <description>
+        <![CDATA[<p>From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, [&#8230;]</p>
+        <p>The post <a href="https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/">Public Data Project Announces Launch of EPA Archive Mirror</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
+      </description>
+      <source:markdown>From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
+
+The post [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
+      <dc:creator>Gary Price</dc:creator>
+      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169388</guid>
+      <category>Associations and Organizations</category>
+      <category>Data Files</category>
+      <category>Libraries</category>
+      <category>News</category>
+      <category>Patrons and Users</category>
+      <category>Preservation</category>
+      <pubDate>Fri, 11 Dec 2026 18:28:00 +0000</pubDate>
+    </item>    <item>
       <title>Seeking a new model for scientific article peer review: some proposals</title>
       <link>https://blog.scielo.org/en/2026/12/11/seeking-a-new-model-for-scientific-article-peer-review-some-proposals/</link>
       <description>
@@ -1986,22 +2016,6 @@ The post [Now Available Online: Proceedings of the Association for Library and I
       <category>Public Libraries</category>
       <category>Reports</category>
       <pubDate>Sun, 22 Nov 2026 16:08:53 +0000</pubDate>
-    </item>    <item>
-      <title>Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research</title>
-      <link>https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/</link>
-      <description>
-        <![CDATA[<p>From the University of Richmond: University of Richmond’s Distant Viewing Lab has released DataReel, a new open access, AI-powered tool that helps researchers analyze films. DataReel uses AI models to automatically capture data from over 2,000 films, presenting it in an interactive, visual format. It measures descriptions of scenes, the characters onscreen, shot length, framing [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/">Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>From the University of Richmond: University of Richmond’s Distant Viewing Lab has released DataReel, a new open access, AI-powered tool that helps researchers analyze films. DataReel uses AI models to automatically capture data from over 2,000 films, presenting it in an interactive, visual format. It measures descriptions of scenes, the characters onscreen, shot length, framing \[…\]
-
-The post [Research Tools: University of Richmond Distant Viewing Lab Releases DataReel, a New AI Tool for Film Research](https://www.infodocket.com/2026/11/21/research-tools-university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169225</guid>
-      <category>Data Files</category>
-      <category>News</category>
-      <category>Open Access</category>
-      <pubDate>Sat, 21 Nov 2026 17:48:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,14 +1,70 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sat, 12 Dec 2026 13:57:36 GMT
+pubDate: Sun, 13 Dec 2026 13:00:17 GMT
 aggregateOf: "food.md"
-dateModified: Sat, 12 Dec 2026 14:47:26 GMT
-itemCount: 331
+dateModified: Sun, 13 Dec 2026 14:49:05 GMT
+itemCount: 337
 generator: antenna/0.2.3
 ---
 
 # Healthy Eats
+
+## [Forget Milk & Cookies, This Year Santa Wants A Curated Selection Of Coffees](https://sprudge.com/forget-milk-cookies-this-year-santa-wants-a-curated-selection-of-coffees-1772330.html)
+
+via The Sprudge · 2026-12-13, updated 2026-12-11
+
+**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
+
+## [5 Easy Ways Our Editors Turn a Jar of Marinara Into Dinner](https://www.bonappetit.com/story/easy-dinners-our-editors-make-with-marinara)
+
+via Bon Appetet · 2026-12-13
+
+Like shortcut weeknight ragù and gochujang chicken parm.
+
+## [Holiday Food Gifts](https://www.closetcooking.com/9-homemade-holiday-gift-ideas/)
+
+via Closet Cooking · 2026-12-13
+
+![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Gift-Recipes.jpg)
+
+The best homemade Holiday food gift ideas! The holidays are nearly upon us and that means that it is time get cracking and finish up those homemade food gifts! Nothing says I love you like the gift of homemade food products! Top on my list this year has to be the Maple Bourbon Bacon Jam...
+
+[Read On →](https://www.closetcooking.com/9-homemade-holiday-gift-ideas/)
+
+The post [Holiday Food Gifts](https://www.closetcooking.com/9-homemade-holiday-gift-ideas/) appeared first on [Closet Cooking](https://www.closetcooking.com).
+
+## [How Do Italians Actually Use Balsamic Vinegar?](https://www.tasteofhome.com/article/how-do-italians-actually-use-balsamic-vinegar/)
+
+via Taste of Home · 2026-12-12
+
+Can’t decide what to do with that pricy bottle of traditional balsamic vinegar? Here are some ideas I brought back from a recent trip to Italy that go beyond simple salad dressing.
+
+The post [How Do Italians Actually Use Balsamic Vinegar?](https://www.tasteofhome.com/article/how-do-italians-actually-use-balsamic-vinegar/) appeared first on [Taste of Home](https://www.tasteofhome.com).
+
+## [The Habanada Pepper Planting Guide](https://pepperscale.com/habanada-pepper-planting/)
+
+via Pepper Scale · 2026-12-12
+
+How to grow Habanada peppers, the heatless habanero: starting the slow seeds, when to plant out where you live, spacing, light feeding, containers, when to pick and how to save seed.
+
+## [The Purple Beauty Pepper Planting Guide](https://pepperscale.com/purple-beauty-pepper-planting/)
+
+via Pepper Scale · 2026-12-12
+
+How to grow Purple Beauty bell peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick for purple or red and how to save seed.
+
+## [Fig and Boursin Cheese Dip](https://www.tasteofhome.com/recipes/fig-and-boursin-cheese-dip/)
+
+via Taste of Home · 2026-12-12
+
+Everyone hovers over this fig and Boursin cheese dip when it's fresh from the oven.
+
+## [The Aleppo Pepper Planting Guide](https://pepperscale.com/aleppo-pepper-planting/)
+
+via Pepper Scale · 2026-12-12
+
+How to grow Aleppo (Halaby) peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick and how to dry the pods into flakes.
 
 ## [Terms of Service](https://www.chilipeppermadness.com/general-content/terms-of-service/)
 
@@ -26,7 +82,7 @@ via The Sprudge · 2026-12-12, updated 2026-12-11
 
 ## [2026 Was the Year of Hot Honey Yet Again](https://www.bonappetit.com/story/hot-honey-trend-2026)
 
-via Bon Appetet · 2026-12-12
+via Bon Appetet · 2026-12-12, updated 2026-12-13
 
 After becoming popular, then even more popular, will this “swicy” flavor ever reach its peak?
 
@@ -56,7 +112,7 @@ How to grow datil peppers: starting seeds early, when to plant out where you liv
 
 ## [This ‘Bob Cratchit’ Cocktail Is So Good, Even Scrooge Himself Would Approve](https://www.tasteofhome.com/article/bob-cratchit-cocktail/)
 
-via Taste of Home · 2026-12-11
+via Taste of Home · 2026-12-11, updated 2026-12-12
 
 I've loved A Christmas Carol for decades, but somehow, I'd been overlooking one of its more delicious details.
 
@@ -64,13 +120,13 @@ The post [This ‘Bob Cratchit’ Cocktail Is So Good, Even Scrooge Himself Woul
 
 ## [The Best Snacks We Ate In 2026](https://www.bonappetit.com/story/snack-drop-2026)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 Snack Drop (un)wrapped.
 
 ## [A 90-Year-Old Ice Cream Brand Is Making a Major Change to Its Recipe—Here’s What’s Behind the Move](https://www.tasteofhome.com/article/blue-bunny-ice-cream-new-recipe/)
 
-via Taste of Home · 2026-12-11
+via Taste of Home · 2026-12-11, updated 2026-12-12
 
 A grocery-store ice cream brand is overhauling the recipe for 10 of its most popular flavors. Here's why its making the change.
 
@@ -78,7 +134,7 @@ The post [A 90-Year-Old Ice Cream Brand Is Making a Major Change to Its Recipe�
 
 ## [Cacio e Pepe Stuffing](https://www.tasteofhome.com/recipes/cacio-e-pepe-stuffing/)
 
-via Taste of Home · 2026-12-11
+via Taste of Home · 2026-12-11, updated 2026-12-12
 
 Cacio e pepe is a favorite pasta dish of mine, so I put those same cheesy, peppery flavors into stuffing! Soft Italian bread makes this stuffing tender and luscious, and a layer of Parmesan cheese bakes into a golden, crisp topping. This twist on the classic side dish is a delicious change at Thanksgiving, but it can be served alongside roast chicken, pork chops or baked ham any time of year. —Tina Mirilovich, Johnstown, Pennsylvania
 
@@ -90,13 +146,13 @@ In my family, we have never been big fans of pumpkin pie. While we love the seas
 
 ## [Nicky Hilton’s Lobster Salad Story Hit a Nerve](https://www.bonappetit.com/story/let-the-nanny-have-the-lobster-salad)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 Plus, another round of lesbian bar discourse, Uncle Nearest’s fraud case, and more.
 
 ## [Taco Bell’s Butter Chicken Chalupa Is the Best New Menu Item in Years](https://www.tasteofhome.com/article/taco-bell-butter-chicken-chalupa-review/)
 
-via Taste of Home · 2026-12-11
+via Taste of Home · 2026-12-11, updated 2026-12-12
 
 Taco Bell's new butter chicken Chalupa puts an Indian twist on a fan-favorite. I tried it, and it'll be my go-to order until it's taken off the menu.
 
@@ -104,7 +160,7 @@ The post [Taco Bell’s Butter Chicken Chalupa Is the Best New Menu Item in Year
 
 ## [Brown Butter Crunch Cookies](https://www.tasteofhome.com/recipes/brown-butter-crunch-cookies/)
 
-via Taste of Home · 2026-12-11
+via Taste of Home · 2026-12-11, updated 2026-12-12
 
 Save room for dessert! These brown butter crunch cookies have crisp edges and chewy centers with plenty of toffee bits for crunch.
 
@@ -116,7 +172,7 @@ via The Sprudge · 2026-12-11
 
 ## [Everything You Need to Get Into Bread Baking From One of the Internet’s Foremost Breadheads](https://www.bonappetit.com/story/breaducation-baking-tools)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 Andrew Janjigian’s new book Breaducation geeks out on the finer points of dough chemistry and a rundown of the tools that will make your loaves better and more consistent.
 
@@ -154,19 +210,19 @@ The post [Hojicha’s Cafe Takeover Is Just Getting Started](https://freshcup.co
 
 ## [The Nine Best Jamaican Patties in New York](https://www.bonappetit.com/story/best-jamaican-patties-nyc)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 From old-school bakeries to upscale restaurants, NYC’s Jamaican patty scene is more vibrant than ever.
 
 ## [“Blew My Mind” Salmon Bowl and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 Like sticky toffee pudding and coconut tempeh larb.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-11, updated 2026-12-12
+via Bon Appetet · 2026-12-11, updated 2026-12-13
 
 Like gingerbread swirls and curried lentil soup.
 
@@ -178,7 +234,7 @@ A slice of this rich, indulgent lasagna on Christmas Eve will make your holiday 
 
 ## [This Is Why We Eat Cookies at Christmas](https://www.tasteofhome.com/article/history-of-christmas-cookies/)
 
-via Taste of Home · 2026-12-10, updated 2026-12-11
+via Taste of Home · 2026-12-10, updated 2026-12-12
 
 Your Christmas cookie platter holds more history than you might think.
 
@@ -186,7 +242,7 @@ The post [This Is Why We Eat Cookies at Christmas](https://www.tasteofhome.com/a
 
 ## [Krispy Kreme’s Fan-Favorite $1 Doughnut Deal Is Back Just in Time for the Holidays](https://www.tasteofhome.com/article/krispy-kreme-doughnut-deal-2026/)
 
-via Taste of Home · 2026-12-10, updated 2026-12-11
+via Taste of Home · 2026-12-10, updated 2026-12-12
 
 Between a Rudolph-inspired menu and two holiday giveaways and deals, December will be a treat for doughnut lovers.
 
@@ -194,7 +250,7 @@ The post [Krispy Kreme’s Fan-Favorite $1 Doughnut Deal Is Back Just in Time fo
 
 ## [This Is the Most Popular Christmas Candy in Every State](https://www.tasteofhome.com/article/most-popular-christmas-candy-by-state-2026/)
 
-via Taste of Home · 2026-12-10, updated 2026-12-11
+via Taste of Home · 2026-12-10, updated 2026-12-12
 
 One classic holiday treat is winning more states than any other. Find out if your favorite candy made the list!
 
@@ -202,7 +258,7 @@ The post [This Is the Most Popular Christmas Candy in Every State](https://www.t
 
 ## [The Best Boning Knife Will Have You Butchering Meat Like a Pro (2027)](https://www.bonappetit.com/story/best-boning-knife)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 If you regularly break down chickens or fillet fish, you need one in your life.
 
@@ -230,31 +286,31 @@ via The Sprudge · 2026-12-10, updated 2026-12-11
 
 ## [A Food Newsletter Downturn Is Looming](https://www.bonappetit.com/story/a-food-newsletter-downturn-is-looming)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 After recipe developers and food writers pivoted to  newsletters, the platforms they use are facing AI headwinds.
 
 ## [Another Slightly Cursed White Elephant Gift Guide](https://www.bonappetit.com/story/white-elephant-gifts-2026)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 Because novelty socks simply aren't uncanny enough.
 
 ## [English Sparkling Wine Has Never Been Better](https://www.bonappetit.com/story/english-sparkling-wine-has-never-been-better)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 English winemakers are producing exceptional bottles—and tastemakers the world over are catching on.
 
 ## [The 20 Best Trader Joe’s Products of 2026](https://www.bonappetit.com/story/best-trader-joes-products-2026)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 Seriously crisp dumplings, salty snacks galore, and cookie dough ice cream bites.
 
 ## [This Santal Soap That Gets Garlic Smells Off My Hands Is Permanently on My Sink](https://www.bonappetit.com/story/naomi-santal-soap-highly-recommend)
 
-via Bon Appetet · 2026-12-10, updated 2026-12-12
+via Bon Appetet · 2026-12-10, updated 2026-12-13
 
 The latest formulation from the innovators at Naomi has fresh packaging and a super-luxe scent.
 
@@ -294,7 +350,7 @@ What’s the best lemon drop pepper substitute? Aji amarillo is the closest rela
 
 ## [Peanut Butter Blossoms](https://www.closetcooking.com/peanut-butter-blossoms/)
 
-via Closet Cooking · 2026-12-10, updated 2026-12-06
+via Closet Cooking · 2026-12-10, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Peanut-Butter-Blossoms-1200-6613.jpg)
 
@@ -324,7 +380,7 @@ What’s the best chocolate habanero substitute? The Red Savina matches the heat
 
 ## [This Is Every Dish You Need for a Midwestern Christmas](https://www.tasteofhome.com/collection/this-is-every-dish-you-need-for-a-midwestern-christmas/)
 
-via Taste of Home · 2026-12-10, updated 2026-12-11
+via Taste of Home · 2026-12-10, updated 2026-12-12
 
 Throw a party like a true Midwesterner with these homey Christmas recipes (vintage Pyrex and '90s CorningWare optional).
 
@@ -332,7 +388,7 @@ The post [This Is Every Dish You Need for a Midwestern Christmas](https://www.ta
 
 ## [Ketchup on Tamales? Eva Longoria Says Yes, and She Has a Very Specific Brand in Mind](https://www.tasteofhome.com/article/eva-longoria-ketchup-on-tamales/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 What some people consider a culinary crime is a beloved holiday tradition in certain corners of the Lone Star State.
 
@@ -340,7 +396,7 @@ The post [Ketchup on Tamales? Eva Longoria Says Yes, and She Has a Very Specific
 
 ## [Mini Cinnamon Rolls](https://www.tasteofhome.com/recipes/mini-cinnamon-rolls/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 These mini cinnamon rolls are great for brunch get-togethers, giving everyone a bite-sized sweet without the sugar crash.
 
@@ -352,7 +408,7 @@ via The Sprudge · 2026-12-09, updated 2026-12-11
 
 ## [Lobster Salad, Anyone? The Ivy Just Showed Off the Dish Behind the Nicky Hilton Drama](https://www.tasteofhome.com/article/nicky-hilton-lobster-salad/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 Two kinds of beets, one tableside pour and a whole lot of opinions.
 
@@ -360,19 +416,19 @@ The post [Lobster Salad, Anyone? The Ivy Just Showed Off the Dish Behind the Nic
 
 ## [Spumoni Drop Cookies](https://www.tasteofhome.com/recipes/spumoni-drop-cookies/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 These spumoni drop cookies are made from a simple cookie dough that's divided into three portions and flavored with pistachio, cherry and chocolate.
 
 ## [The 25 Best Recipes of 2026](https://www.bonappetit.com/gallery/best-recipes-2026)
 
-via Bon Appetet · 2026-12-09, updated 2026-12-12
+via Bon Appetet · 2026-12-09, updated 2026-12-13
 
 Sticky miso chicken, cottage cheese meatballs, “damn good” biscuits, and more hits of the year.
 
 ## [British Foods to Nosh on While Watching ‘Only Murders in the Building’ Season 6](https://www.tasteofhome.com/collection/british-foods-only-murders-in-the-building-season-6/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 Here's everything we're eating and hoping to see on screen during season six of Only Murders in the Building.
 
@@ -388,7 +444,7 @@ Biotechnology startup Caffree has raised $6 million in Series A funding to comme
 
 ## [You Can Wrap Your Christmas Presents Like Subs with Jersey Mike’s Wrapping Paper—And It’s Available for Just 56 Cents](https://www.tasteofhome.com/article/jersey-mikes-wrapping-paper/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 For just 56 cents and free shipping, you can snag Jersey Mike's holiday gift wrap and gift bag set.
 
@@ -396,13 +452,13 @@ The post [You Can Wrap Your Christmas Presents Like Subs with Jersey Mike’s Wr
 
 ## [The Highly Curated and Actually Useful Cleaning Gift Guide (2026)](https://www.bonappetit.com/story/cleaning-gift-guide)
 
-via Bon Appetet · 2026-12-09, updated 2026-12-12
+via Bon Appetet · 2026-12-09, updated 2026-12-13
 
 A luxe hand scrub for cooks and Flamingo Estate dish soap top this year’s shortlist of the best cleaning gifts.
 
 ## [Yule Log Sheet Cake](https://www.tasteofhome.com/recipes/yule-log-sheet-cake/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 This Yule log sheet cake skips the fussy rolling and tricky decorating, yet still makes a festive Christmas centerpiece.
 
@@ -454,19 +510,19 @@ With coffees by multiple roasters coming in and out of its orbit, Third Planet C
 
 ## [Happy Birthday to the BA Bake Club!](https://www.bonappetit.com/story/bake-club-second-anniversary)
 
-via Bon Appetet · 2026-12-09, updated 2026-12-12
+via Bon Appetet · 2026-12-09, updated 2026-12-13
 
 Two years of monkey bread, homemade bagels, and so (so) much cake.
 
 ## [This Year's Biggest Food Trend Is Watching a Stranger Eat Alone](https://www.bonappetit.com/story/asian-cozy-content-food-trend)
 
-via Bon Appetet · 2026-12-09, updated 2026-12-12
+via Bon Appetet · 2026-12-09, updated 2026-12-13
 
 Burned-out viewers treat quiet vlogs like digital Xanax, enticing them into a fantasy of serenity in a chaotic world.
 
 ## [The Top 10 Most Viral Recipes of the Year, According to Google](https://www.tasteofhome.com/collection/most-viral-recipes-2026-google/)
 
-via Taste of Home · 2026-12-09, updated 2026-12-11
+via Taste of Home · 2026-12-09, updated 2026-12-12
 
 From Japanese cheesecake to pickle dip, these are the recipes everyone wanted to make this year.
 
@@ -486,25 +542,25 @@ How to grow tabasco peppers: when to start seeds, when to plant out where you li
 
 ## [Dish by Blue Apron Review 2026](https://www.bonappetit.com/story/dish-by-blue-apron-review)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 The meal kit company’s newest offering packs in the protein—but does it triumph with taste?
 
 ## [The Alta Is the First Keurig Machine We Recommend](https://www.bonappetit.com/story/keurig-alta-review)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 Keurig pods have always been a sticking point in our reviews, but the Alta is out here trying to change that.
 
 ## [Which Vodka Is Best? A Taste Test of Svedka, Stoli, Grey Goose, and More](https://www.bonappetit.com/story/best-vodka-taste-test)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 We sipped 11 brands (send help), all so you can reach peak martini.
 
 ## [This Is How Peppermint Became a Christmas Flavor](https://www.tasteofhome.com/article/how-peppermint-became-a-christmas-flavor/)
 
-via Taste of Home · 2026-12-08, updated 2026-12-11
+via Taste of Home · 2026-12-08, updated 2026-12-12
 
 In a season dominated by warm, fragrant spices, how did such a cool flavor become a Christmas staple?
 
@@ -518,7 +574,7 @@ via The Sprudge · 2026-12-08, updated 2026-12-11
 
 ## [Naked Wines December Sale: $100 Off Your First Order](https://www.bonappetit.com/story/naked-wines-december-sale)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 Save a Benjamin on your first case of Naked Wine.
 
@@ -540,7 +596,7 @@ via The Sprudge · 2026-12-08, updated 2026-12-11
 
 ## [I Travel to Milwaukee Just for This Pancake-Flat, Tea-Brined Chicken](https://www.bonappetit.com/story/tea-brined-chicken-is-my-ideal-comfort-food)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 The Diplomat’s signature Knife & Fork chicken proves simple Midwestern cooking rewards obsessive prep.
 
@@ -578,13 +634,13 @@ The post [After Workers Walk Out Over ICE Allegations, Chicago’s Tasa Coffee R
 
 ## [Sheet-Pan Sausage, Greens, and Croutons](https://www.bonappetit.com/recipe/sheet-pan-sausage-greens-croutons)
 
-via Bon Appetet · 2026-12-08, updated 2026-12-12
+via Bon Appetet · 2026-12-08, updated 2026-12-13
 
 If you like Italian wedding soup, you’ll love this.
 
 ## [Starbucks Just Gave Us a Sneak Peek at Its 2027 Winter Menu—and We’re Here for the Blueberry Cold Foam](https://www.tasteofhome.com/article/starbucks-2027-winter-menu/)
 
-via Taste of Home · 2026-12-07, updated 2026-12-11
+via Taste of Home · 2026-12-07, updated 2026-12-12
 
 Starbucks is following up its festive holiday lineup with some unexpected flavor combinations in the new year.
 
@@ -592,7 +648,7 @@ The post [Starbucks Just Gave Us a Sneak Peek at Its 2027 Winter Menu—and We�
 
 ## [Hostess Is Collaborating with Crumbl to Turn Nostalgic Favorites into Cookies](https://www.tasteofhome.com/article/hostess-collaboration-crumbl-cookies-holiday/)
 
-via Taste of Home · 2026-12-07, updated 2026-12-11
+via Taste of Home · 2026-12-07, updated 2026-12-12
 
 Crumbl is breaking its usual collaboration tradition with four weeks of sweet surprises inspired by some of America's most beloved snacks.
 
@@ -606,13 +662,13 @@ via The Sprudge · 2026-12-07, updated 2026-12-11
 
 ## [Made In's Steak Knives Will Let You Pretend You Live in Paris](https://www.bonappetit.com/story/made-in-steak-knives-highly-recommend)
 
-via Bon Appetet · 2026-12-07, updated 2026-12-12
+via Bon Appetet · 2026-12-07, updated 2026-12-13
 
 They’re sleek and cut through steak like it’s butter.
 
 ## [Coca-Cola Debuts 5 New Exclusive Sodas in Theaters for ‘Avengers: Doomsday’](https://www.tasteofhome.com/article/coca-cola-avengers-doomsday/)
 
-via Taste of Home · 2026-12-07, updated 2026-12-11
+via Taste of Home · 2026-12-07, updated 2026-12-12
 
 Coca-Cola is rolling out five creative flavor combinations through the holiday season, including one you can only find at AMC theaters.
 
@@ -620,7 +676,7 @@ The post [Coca-Cola Debuts 5 New Exclusive Sodas in Theaters for ‘Avengers: Do
 
 ## [Cracker Barrel Is Selling a $350 Christmas Stocking for Just $75—and It Includes a $200 Gift Card](https://www.tasteofhome.com/article/cracker-barrel-christmas-stocking-gift-card/)
 
-via Taste of Home · 2026-12-07, updated 2026-12-11
+via Taste of Home · 2026-12-07, updated 2026-12-12
 
 The stocking includes a $200 Cracker Barrel gift card on top of other goodies, so it's quite a deal.
 
@@ -658,7 +714,7 @@ The post [Coffee News Club: December 7](https://freshcup.com/coffee-news-club-de
 
 ## [The New Popeyes Sandwich Is Made for Gravy Lovers](https://www.tasteofhome.com/article/popeyes-cajun-dip-sandwich-gravy-pint/)
 
-via Taste of Home · 2026-12-07, updated 2026-12-11
+via Taste of Home · 2026-12-07, updated 2026-12-12
 
 Popeyes is celebrating gravy season with a new chicken sandwich made for dipping and a first-ever pint of its famous Cajun Gravy.
 
@@ -666,19 +722,19 @@ The post [The New Popeyes Sandwich Is Made for Gravy Lovers](https://www.tasteof
 
 ## [Hot Pot for One](https://www.bonappetit.com/recipe/hot-pot-for-one)
 
-via Bon Appetet · 2026-12-07, updated 2026-12-12
+via Bon Appetet · 2026-12-07, updated 2026-12-13
 
 Spicy broth, leafy greens, chewy noodles, all for you—in 15 minutes flat.
 
 ## [Hot Pot Is the Fast Dinner That Helps Me Slow Down](https://www.bonappetit.com/story/me-myself-and-dinner-hot-pot)
 
-via Bon Appetet · 2026-12-07, updated 2026-12-12
+via Bon Appetet · 2026-12-07, updated 2026-12-13
 
 It turns a handful of freezer staples into a meal I actually want to linger over.
 
 ## [Cajun Beef and Cabbage Soup](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/)
 
-via Closet Cooking · 2026-12-07, updated 2026-12-06
+via Closet Cooking · 2026-12-07, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Cajun-Beef-and-Cabbage-Soup-1200-1383.jpg)
 
@@ -696,19 +752,19 @@ via The Sprudge · 2026-12-06, updated 2026-12-10
 
 ## [This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert](https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert)
 
-via Bon Appetet · 2026-12-06, updated 2026-12-12
+via Bon Appetet · 2026-12-06, updated 2026-12-13
 
 No double boiler needed—just a few pantry staples and a zap in the microwave.
 
 ## [3-Ingredient Olive Oil Fudge](https://www.bonappetit.com/recipe/olive-oil-fudge)
 
-via Bon Appetet · 2026-12-06, updated 2026-12-12
+via Bon Appetet · 2026-12-06, updated 2026-12-13
 
 It’s fancy, fuss-free, and supremely chocolaty.
 
 ## [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/)
 
-via Closet Cooking · 2026-12-06
+via Closet Cooking · 2026-12-06, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2018/02/The-Best-Pasta-Recipes.jpg)
 
@@ -756,13 +812,13 @@ How to grow scotch bonnet peppers: when to start seeds, when to plant out where 
 
 ## [41 Winter Recipes to Distract You From 4:30 Sunsets](https://www.bonappetit.com/recipes/slideshow/winter-recipes)
 
-via Bon Appetet · 2026-12-05, updated 2026-12-12
+via Bon Appetet · 2026-12-05, updated 2026-12-13
 
 Beef and barley stew, creamy polenta with roasted mushrooms, a really big chicken parm, and more recipes on our winter bucket list.
 
 ## [Salted Caramel Spritz Cookies](https://www.tasteofhome.com/recipes/salted-caramel-spritz-cookies/)
 
-via Taste of Home · 2026-12-05, updated 2026-12-11
+via Taste of Home · 2026-12-05, updated 2026-12-12
 
 Time to break out your cookie press! These delectable spritz cookies are perfect for salted caramel lovers. I like to make them with Carnation caramel evaporated milk and [Whipzi salted caramel confectioners' sugar](https://www.tasteofhome.com/article/whipzi-flavored-powdered-sugar/) to amp up the caramel flavor, but you can use the regular varieties of both ingredients to make cookies that are just as delicious. —Sarah Farmer, Waukesha, Wisconsin
 
@@ -774,7 +830,7 @@ We tried Boarderie’s holiday charcuterie boards, which are delivered to your d
 
 ## [I Tried Every Holiday Creamer I Could Find, and These Are the 6 I’d Fill My Cart With](https://www.tasteofhome.com/collection/best-holiday-coffee-creamers/)
 
-via Taste of Home · 2026-12-04, updated 2026-12-11
+via Taste of Home · 2026-12-04, updated 2026-12-12
 
 Holiday coffee creamers are filling up our grocery store displays and all the flavors are making it hard to pick! Here are our favorites and why we'd choose them.
 
@@ -782,7 +838,7 @@ The post [I Tried Every Holiday Creamer I Could Find, and These Are the 6 I’d 
 
 ## [Taco Bell Is Bringing an Overseas Favorite to American Menus—But Not for Long](https://www.tasteofhome.com/article/taco-bell-india-butter-chicken-chalupa/)
 
-via Taste of Home · 2026-12-04, updated 2026-12-11
+via Taste of Home · 2026-12-04, updated 2026-12-12
 
 Thanks to a nationwide fan vote, American Taco Bell customers are getting a taste of an Indian menu favorite.
 
@@ -790,7 +846,7 @@ The post [Taco Bell Is Bringing an Overseas Favorite to American Menus—But Not
 
 ## [This Is the Christmas Cookie That Earned a 9.1 From Patriots’ QB Drake Maye](https://www.tasteofhome.com/article/ann-michael-maye-christmas-cookie-recipe/)
 
-via Taste of Home · 2026-12-04, updated 2026-12-11
+via Taste of Home · 2026-12-04, updated 2026-12-12
 
 Even a sidelined quarterback couldn't resist this sweet-and-salty Bakemas cookie.
 
@@ -798,7 +854,7 @@ The post [This Is the Christmas Cookie That Earned a 9.1 From Patriots’ QB Dra
 
 ## [Dunkin’ Is Giving Away a Free Holiday Tote Bag—Here’s How to Get Yours](https://www.tasteofhome.com/article/dunkin-free-tote-2026/)
 
-via Taste of Home · 2026-12-04, updated 2026-12-11
+via Taste of Home · 2026-12-04, updated 2026-12-12
 
 Dunkin' is giving away a free tote in December, and it's simple to get one, but the festive freebie is only available while supplies last.
 
@@ -1048,7 +1104,7 @@ The classic cozy soup gets a squashy upgrade with canned pumpkin.
 
 ## [Marshmallow Crispy Cookies](https://www.closetcooking.com/marshmallow-crispy-cookies/)
 
-via Closet Cooking · 2026-12-03, updated 2026-12-06
+via Closet Cooking · 2026-12-03, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Marshmallow-Crispy-Cookies-1200-0467.jpg)
 
@@ -1534,7 +1590,7 @@ Discounts on brewers, espresso machines, grinders, and all the other caffeinated
 
 ## [Skillet Creamy Tuscan Chicken Sandwiches](https://www.closetcooking.com/skillet-creamy-tuscan-chicken-sandwiches/)
 
-via Closet Cooking · 2026-11-30, updated 2026-12-06
+via Closet Cooking · 2026-11-30, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Skillet-Creamy-Tuscan-Chicken-Sandwiches-1200-3905.jpg)
 
@@ -1618,7 +1674,7 @@ In the words of Chris Morocco, “It’s gingerbread you actually want to eat.�
 
 ## [Holiday Cookie Guide](https://www.closetcooking.com/21-cookies-for-holidays/)
 
-via Closet Cooking · 2026-11-29, updated 2026-12-06
+via Closet Cooking · 2026-11-29, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Cookie-Recipes.jpg)
 
@@ -1758,7 +1814,7 @@ These garden-­inspired scones are a hit year round, but extra special in the sp
 
 ## [Black Friday eCookbook Sale](https://www.closetcooking.com/black-friday-ecookbook-bundle-deal/)
 
-via Closet Cooking · 2026-11-27, updated 2026-12-06
+via Closet Cooking · 2026-11-27, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2022/11/Bundle-SALE.png)
 
@@ -1814,7 +1870,7 @@ Madeleines are small sponge cakes baked in molds shaped like seashells with the 
 
 ## [Thanksgiving Leftover Recipes](https://www.closetcooking.com/thanksgving-leftovers-ideas/)
 
-via Closet Cooking · 2026-11-26, updated 2026-12-06
+via Closet Cooking · 2026-11-26, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Leftovers-Recipes.jpg)
 
@@ -2120,7 +2176,7 @@ Never in your life have you had such an exemplary vegetable.
 
 ## [Thanksgiving Dessert Recipes](https://www.closetcooking.com/thanksgiving-desserts/)
 
-via Closet Cooking · 2026-11-24, updated 2026-12-06
+via Closet Cooking · 2026-11-24, updated 2026-12-13
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Dessert-Recipes.jpg)
 
@@ -2299,26 +2355,4 @@ The best Thanksgiving side dish recipes! A collection of essential and easy to m
 [Read On →](https://www.closetcooking.com/thanksgiving-side-dishes/)
 
 The post [Thanksgiving Side Dish Recipes](https://www.closetcooking.com/thanksgiving-side-dishes/) appeared first on [Closet Cooking](https://www.closetcooking.com).
-
-## [Aji de Gallina (Creamy Peruvian Chicken Stew)](https://www.chilipeppermadness.com/recipes/aji-de-gallina/)
-
-via Chili Pepper Madness · 2026-11-21, updated 2026-12-12
-
-[![Aji de Gallina (Peruvian Chicken Stew) served in a bowl over rice, garnished with sliced hard boiled egg, sliced boiled potatoes, black olives, and parsley](https://www.chilipeppermadness.com/wp-content/uploads/2026/11/Aji-de-Gallina-Recipe2-683x1024.jpg)](https://www.chilipeppermadness.com/recipes/aji-de-gallina/ "Aji de Gallina (Creamy Peruvian Chicken Stew)")
-
-Aji de gallina is Peru's creamy chicken stew: shredded chicken in a golden aji amarillo sauce with walnuts and parmesan. Mild, rich, and great made ahead.
-
-The post [Aji de Gallina (Creamy Peruvian Chicken Stew)](https://www.chilipeppermadness.com/recipes/aji-de-gallina/) appeared first on [Chili Pepper Madness](https://www.chilipeppermadness.com).
-
-## [Thanksgiving Main Course Recipes](https://www.closetcooking.com/thanksgiving-mains-turkey/)
-
-via Closet Cooking · 2026-11-21, updated 2026-12-06
-
-![](https://www.closetcooking.com/wp-content/uploads/2026/11/Thanksgiving-Main-Course-Recipes.jpg)
-
-The best Thanksgiving main course/dish recipes from the classic roast turkey to non-traditional recipes like ham, pot roast skillet chicken, etc. With Thanksgiving quickly approaching I thought that it was about time that I dusted off and updated the roundups of all of my favourite Thanksgiving dishes starting with the main course. I have to...
-
-[Read On →](https://www.closetcooking.com/thanksgiving-mains-turkey/)
-
-The post [Thanksgiving Main Course Recipes](https://www.closetcooking.com/thanksgiving-mains-turkey/) appeared first on [Closet Cooking](https://www.closetcooking.com).
 

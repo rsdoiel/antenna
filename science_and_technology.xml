@@ -5,10 +5,32 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>12 Dec 26 06:49 -0800</lastBuildDate>
+    <lastBuildDate>13 Dec 26 06:50 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Voyager 1 resumes talking to engineers after a computer reset</title>
+      <link>https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115</link>
+      <description>
+        <![CDATA[Have you tried turning it off and on again? Allow two days for a reply]]>
+      </description>
+      <source:markdown>Have you tried turning it off and on again? Allow two days for a reply</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=249462&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316115</guid>
+      <category>offbeat</category>
+      <pubDate>Sun, 13 Dec 2026 08:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/</guid>
+      <category>APOD</category>
+      <pubDate>Sun, 13 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
       <title>Rustifarians or cRustacean? Rust grows ever more important in Linux</title>
       <link>https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030</link>
       <description>
@@ -7670,63 +7692,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/</guid>
       <category>APOD</category>
       <pubDate>Sun, 22 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Dual boot NetBSD 11.1 and Debian 13 on a ThinkPad T14 G1</title>
-      <link>https://www.osnews.com/story/146447/dual-boot-netbsd-11-1-and-debian-13-on-a-thinkpad-t14-g1/</link>
-      <description>
-        <![CDATA[Sometimes, all you need is a well-written guide on dual-booting NetBSD and Linux. After gaining some confidence from installing NetBSD on my Raspberry Pi, I started wondering, what if I installed it on my daily-driver ThinkPad and set it up to dual-boot? I could use NetBSD for whatever I felt like and fall back to Linux whenever I needed to. ↫ neongod So that&#8217;s exactly what you&#8217;re getting.]]>
-      </description>
-      <source:markdown>Sometimes, all you need is a well-written guide on dual-booting NetBSD and Linux. After gaining some confidence from installing NetBSD on my Raspberry Pi, I started wondering, what if I installed it on my daily-driver ThinkPad and set it up to dual-boot? I could use NetBSD for whatever I felt like and fall back to Linux whenever I needed to. ↫ neongod So that’s exactly what you’re getting.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146447</guid>
-      <category>NetBSD</category>
-      <pubDate>Sat, 21 Nov 2026 23:52:41 +0000</pubDate>
-    </item>    <item>
-      <title>AWS got hit by an outage too. Here&#39;s why you didn&#39;t hear about it</title>
-      <link>https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511</link>
-      <description>
-        <![CDATA[If a service falls in the forest and nobody hears it...]]>
-      </description>
-      <source:markdown>If a service falls in the forest and nobody hears it...</source:markdown>
-      <dc:creator>Corey Quinn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311515&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311511</guid>
-      <category>columnists</category>
-      <pubDate>Sat, 21 Nov 2026 14:35:00 +0000</pubDate>
-    </item>    <item>
-      <title>ChatGPT shrunk down to run on a Super Nintendo</title>
-      <link>https://www.theregister.com/offbeat/2026/11/21/chatgpt-shrunk-down-to-run-on-a-super-nintendo/5311418</link>
-      <description>
-        <![CDATA[Just don't expect complex, coherent, or always correct answers]]>
-      </description>
-      <source:markdown>Just don&#39;t expect complex, coherent, or always correct answers</source:markdown>
-      <dc:creator>Brandon Vigliarolo</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311423&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311418</guid>
-      <category>offbeat</category>
-      <pubDate>Sat, 21 Nov 2026 11:46:00 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Mars rover and orbiter suffer glitches</title>
-      <link>https://www.theregister.com/science/2026/11/21/nasa-mars-rover-and-orbiter-suffer-glitches/5311360</link>
-      <description>
-        <![CDATA[It isn't only systems on Earth suffering technical problems]]>
-      </description>
-      <source:markdown>It isn&#39;t only systems on Earth suffering technical problems</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=226873&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311360</guid>
-      <category>science</category>
-      <pubDate>Sat, 21 Nov 2026 07:47:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 21 – Voyager’s Neptune</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/</link>
-      <description>
-        <![CDATA[APODScienceAPODAPOD: 2026 November 21 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager&#8217;s Neptune Explanation: Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach [&#8230;]]]>
-      </description>
-      <source:markdown>APODScienceAPODAPOD: 2026 November 21 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager’s Neptune Explanation: Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/</guid>
-      <category>APOD</category>
-      <pubDate>Sat, 21 Nov 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
