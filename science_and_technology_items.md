@@ -1,14 +1,114 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sun, 13 Dec 2026 08:33:00 GMT
+pubDate: Mon, 14 Dec 2026 14:31:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sun, 13 Dec 2026 14:50:32 GMT
-itemCount: 622
+dateModified: Mon, 14 Dec 2026 14:54:40 GMT
+itemCount: 631
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Microsoft's NemesIIS nightmare deepens as ransomware crews pile in](https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
+
+## [UK watchdog pulls the plug on £2B Netomnia takeover](https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition
+
+## [UK nuclear fusion agency pulls plug on Microsoft services after cyberattack](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
+
+## [Remember Gumtree? Time to change that password](https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations
+
+## [Travelodge checks in with customers after booking system breach](https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu
+
+## [Custom AI chips could teach Broadcom's customers to cut it out](https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+AI does Apple better than Apple does AI
+
+## [What's wrong with the carbon cycle?](https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel)
+
+via NPR Short Wave · 2026-12-14
+
+Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist [Emily Zakem](https://carnegiescience.edu/dr-emily-zakem) introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that.
+
+**If you liked this episode, check out the first episode of our series with Carnegie Science, on** [**the origin of carbon**](https://lnk.to/1HeeOp) **.**
+
+_Interested in more earth and environmental science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [Consultant replaced flying toasters screensaver with flying password humiliation](https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity
+
+## [AI tripled our hardware bills in a year, wails Wikimedia Foundation](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’
+
+## [APOD: 2026 December 14 – Wings of the Seagull Nebula](https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/)
+
+via NASA breaking news · 2026-12-14
+
+APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the \[…\]
+
+## [Record Heat in California’s Coastal Waters](https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/)
+
+via NASA breaking news · 2026-12-14
+
+El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.
+
+## [Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17](https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+ICANN officer points out that European courts are weakening DNS resilience
+
+## [Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks](https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291)
+
+via The Register (UK I.T. News) · 2026-12-14
+
+PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
+
+## [Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services](https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267)
+
+via The Register (UK I.T. News) · 2026-12-13
+
+Bad update, not a cyberattack, was the cause of 11-hour SNAFU
+
+## [Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/)
+
+via NASA breaking news · 2026-12-13, updated 2026-12-14
+
+The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan \[…\]
 
 ## [Voyager 1 resumes talking to engineers after a computer reset](https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115)
 
@@ -18,7 +118,7 @@ Have you tried turning it off and on again? Allow two days for a reply
 
 ## [APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes](https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/)
 
-via NASA breaking news · 2026-12-13
+via NASA breaking news · 2026-12-13, updated 2026-12-14
 
 APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over \[…\]
 
@@ -30,7 +130,7 @@ Rust in peace – Linux completely replaces its C Binder driver with a safer Rus
 
 ## [APOD: 2026 December 12 – Phaethon’s Brood](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/)
 
-via NASA breaking news · 2026-12-12, updated 2026-12-13
+via NASA breaking news · 2026-12-12, updated 2026-12-14
 
 APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: \[…\]
 
@@ -96,7 +196,7 @@ via The Register (UK I.T. News) · 2026-12-11
 
 ## [Historical Wind Tunnel Gallery](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-13
+via NASA breaking news · 2026-12-11, updated 2026-12-14
 
 BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of \[…\]
 
@@ -114,25 +214,25 @@ A rounding error for Microsoft. A big deal for open source developers
 
 ## [Basic Object Motion](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-13
+via NASA breaking news · 2026-12-11, updated 2026-12-14
 
 BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves \[…\]
 
 ## [Motion of Free Falling Object](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-13
+via NASA breaking news · 2026-12-11, updated 2026-12-14
 
 BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of \[…\]
 
 ## [Free Fall without Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-13
+via NASA breaking news · 2026-12-11, updated 2026-12-14
 
 BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\\[\\LARGE W=m\\cdot g\ \\\] Free Falling the value of g is 9.8 \[…\]
 
 ## [Falling Object with Air Resistance](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/)
 
-via NASA breaking news · 2026-12-11, updated 2026-12-13
+via NASA breaking news · 2026-12-11, updated 2026-12-14
 
 BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational \[…\]
 
@@ -322,7 +422,7 @@ They ran CD-ROMs backwards, too
 
 ## [Two surprising ways your sleep changes your health](https://www.npr.org/2026/12/11/nx-s1-6069765/health-sleep-weight-loss)
 
-via NPR Short Wave · 2026-12-11
+via NPR Short Wave · 2026-12-11, updated 2026-12-14
 
 Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regularity. NPR health correspondent Will Stone shares more on why that may be a powerful predictor of health. Plus, we hear from health correspondent Maria Godoy on how sleep can change what we eat.
 
@@ -756,7 +856,7 @@ Data stuck in application silos holds up everything. And it really holds up AI s
 
 ## [The big problem with using AI in science](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt)
 
-via NPR Short Wave · 2026-12-09, updated 2026-12-11
+via NPR Short Wave · 2026-12-09, updated 2026-12-14
 
 In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
 
@@ -966,7 +1066,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-13
+via Public AI blog · 2026-12-08, updated 2026-12-14
 
 Rethinking AI “progress” on our own terms
 
@@ -1038,7 +1138,7 @@ APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submission
 
 ## [Trouble hearing in a crowd? You might have ‘hidden’ hearing loss](https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise)
 
-via NPR Short Wave · 2026-12-08, updated 2026-12-11
+via NPR Short Wave · 2026-12-08, updated 2026-12-14
 
 Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
 
@@ -1366,7 +1466,7 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 ## [Fluffy stars, space rainbows, and the origin of carbon](https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa)
 
-via NPR Short Wave · 2026-12-07, updated 2026-12-11
+via NPR Short Wave · 2026-12-07, updated 2026-12-14
 
 Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
 
@@ -1464,7 +1564,7 @@ Parliamentary committee wants to know what supersized bit barns will mean for en
 
 ## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
 
-via NPR Short Wave · 2026-12-05, updated 2026-12-11
+via NPR Short Wave · 2026-12-05, updated 2026-12-14
 
 _Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
 
@@ -1690,7 +1790,7 @@ The reinstated Nvidia CEO's amnesia over important details did not sit well with
 
 ## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
 
-via NPR Short Wave · 2026-12-04, updated 2026-12-11
+via NPR Short Wave · 2026-12-04, updated 2026-12-14
 
 The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
 
@@ -2264,7 +2364,7 @@ AI-generated propaganda joins brain rot and rage bait in the linguistic hall of 
 
 ## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
 
-via NPR Short Wave · 2026-12-02, updated 2026-12-11
+via NPR Short Wave · 2026-12-02, updated 2026-12-14
 
 It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
 
@@ -2566,7 +2666,7 @@ Free firmware update adds aircraft tracking, while airport listings and larger r
 
 ## [Are mushroom supplements legit?](https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science)
 
-via NPR Short Wave · 2026-12-01, updated 2026-12-11
+via NPR Short Wave · 2026-12-01, updated 2026-12-14
 
 Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
 
@@ -2806,7 +2906,7 @@ Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some u
 
 ## [Use your dreams to get unstuck \| Your Turn](https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious)
 
-via NPR Short Wave · 2026-11-30, updated 2026-12-11
+via NPR Short Wave · 2026-11-30, updated 2026-12-14
 
 Recently, we’ve been listening to NPR’s newest podcast, [Your Turn](https://www.npr.org/podcasts/g-s1-143389/your-turn-with-allison-aubrey). Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.
 
@@ -2978,7 +3078,7 @@ Huntington Ingalls Industries lands deal despite MoD pledge to buy British where
 
 ## [Feeling more anxious? Researchers may know what’s driving it](https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz)
 
-via NPR Short Wave · 2026-11-27, updated 2026-12-11
+via NPR Short Wave · 2026-11-27, updated 2026-12-14
 
 Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
 
@@ -3322,7 +3422,7 @@ Controversial move could save the BBC by bringing in more than a billion in extr
 
 ## [Want a better winter workout? Train your muscle clocks](https://www.npr.org/2026/11/25/nx-s1-6034942/winter-exercise-circadian-rhythm-arc)
 
-via NPR Short Wave · 2026-11-25, updated 2026-12-11
+via NPR Short Wave · 2026-11-25, updated 2026-12-14
 
 TikTok has another trend: the winter arc. It’s a self-improvement challenge where people try to be their best self in the 3 months leading up to New Year – often, through exercise. We at _Short Wave_ wanted to know if the science really holds up: Is ramping up your exercise routine when your circadian rhythm may be struggling with less light really a good idea? So we called up NPR health correspondent, [Will Stone](https://www.npr.org/people/919093243/will-stone). He’s done a deep dive on what scientists do and don’t know about exercise and our circadian rhythms.
 
@@ -3578,7 +3678,7 @@ Have I Been Pwned puts a number on September's attack on Bromcom
 
 ## [Wild turkeys are in peril again — can researchers save them?](https://www.npr.org/2026/11/24/nx-s1-6042518/thanksgiving-american-wild-turkey-science)
 
-via NPR Short Wave · 2026-11-24, updated 2026-12-11
+via NPR Short Wave · 2026-11-24, updated 2026-12-14
 
 As a teen, [Mike Chamberlain](https://wildturkeylab.com/about/) spent all his free time hunting turkeys. Now, his job is researching everything about them – the birds’ behavior, their genetics and more. And for the past decade, he’s focused on their concerning decline in the American southeast. Today on the show, Emily chats with Mike about what could be driving the loss of turkey territory – and what conservationists – including hunters – are doing about it.
 
@@ -3830,7 +3930,7 @@ Outage after outage after outage is a syndrome that needs radical treatment
 
 ## [Your favorite apple is a cloned ovary – and other apple facts](https://www.npr.org/2026/11/23/nx-s1-6050315/apple-orchard-harvest-ovary-clone)
 
-via NPR Short Wave · 2026-11-23, updated 2026-12-11
+via NPR Short Wave · 2026-11-23, updated 2026-12-14
 
 What’s your favorite apple? Whether it’s classic Gala, tart Granny Smith, the crowd-pleasing Honeycrisp or the infamous Red Delicious – before your favorite apple made it to your local orchard or your neighborhood grocery store, it had to be invented – by a _scientist_. So in this _Short Wave_ episode, we’re going straight to the source. Host Emily Kwong and producer Hannah Chinn dive into how apples are selected, bred and grown, and discuss the discoveries that could change that process. Plus: What’s a spitter?
 
@@ -3875,40 +3975,4 @@ China-linked ARMORY CASTLE knew about it weeks before it unleashed five custom m
 via The Register (UK I.T. News) · 2026-11-23
 
 PLUS: Lenovo's infra group finally makes big profit; Indonesia’s glaciers are gone; Australian bank releases its AI bug-finder; and more!
-
-## [An ordinary evening on the Brooklyn Bridge](https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn)
-
-via Public AI blog · 2026-11-22, updated 2026-12-13
-
-On Levent Alpöge and Claude's announced proof of the Riemann Hypothesis.
-
-## [65 Years of Human Spaceflight at NASA Johnson](https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/)
-
-via NASA breaking news · 2026-11-22, updated 2026-11-24
-
-For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the International Space Station, which has supported a continuous human presence for more than 26 years. Today, Johnson teams are preparing crews and \[…\]
-
-## [As cars go digital, US consumers pay an extra $12 billion a year for repairs](https://www.theregister.com/personal-tech/2026/11/22/as-cars-go-digital-us-consumers-pay-an-extra-12-billion-a-year-for-repairs/5311412)
-
-via The Register (UK I.T. News) · 2026-11-22
-
-Today's vehicles need software tools to make repairs, and the subscriptions inflate insurance fees
-
-## [Passive 'ghost' radar can detect airborne threats without revealing its own position](https://www.theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023)
-
-via The Register (UK I.T. News) · 2026-11-22
-
-Kit piggybacks off TV and mobile signals and can be neatly stuffed into an SUV
-
-## [Come for the science, stay for the big iron: Supercomputer admin on why he loves the job](https://www.theregister.com/hpc/2026/11/22/come-for-the-science-stay-for-the-big-iron-supercomputer-admin-on-why-he-loves-the-job/5311247)
-
-via The Register (UK I.T. News) · 2026-11-22
-
-From the dotcom bubble to 200,00 cores of raw power
-
-## [APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno](https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/)
-
-via NASA breaking news · 2026-11-22, updated 2026-11-24
-
-APODScienceAPODAPOD: 2026 November 22 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Swirls and Colors on Jupiter from Juno Explanation: What creates the colors in Jupiter’s clouds? No one \[…\]
 

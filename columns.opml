@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Columns</title>
-        <dateCreated>13 Dec 26 06:49 -0800</dateCreated>
+        <dateCreated>14 Dec 26 06:52 -0800</dateCreated>
     </head>
     <body>
         <outline text="404 Media Group" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/,https://www.404media.co/rss/" description="404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox." url="https://www.404media.co/rss/"></outline>
@@ -357,6 +357,7 @@
         <outline text="Scott Jensen" type="rss" xmlUrl="https://jenson.org/feed/" htmlUrl="https://jenson.org,https://jenson.org/feed/" description="Exploring the world beyond mobile" url="https://jenson.org/feed/"></outline>
         <outline text="Sean H blog" type="atom" xmlUrl="https://www.seanh.cc/feed.xml" htmlUrl="https://www.seanh.cc/,https://www.seanh.cc/feed.xml" description="I blog, you blog, weblog." url="https://www.seanh.cc/feed.xml"></outline>
         <outline text="Sean Hinchee blog" type="rss" xmlUrl="https://seh.dev/index.xml" htmlUrl="https://seh.dev/,https://seh.dev/index.xml" description="Recent content on seh.dev" url="https://seh.dev/index.xml"></outline>
+        <outline text="Sean Reisner blog" type="rss" xmlUrl="https://seanreiser.com/feed.xml" htmlUrl="https://seanreiser.com/,https://seanreiser.com/feed.xml" description="~ is where the &lt;3 is" url="https://seanreiser.com/feed.xml"></outline>
         <outline text="Seth Erickson&#39;s Mastodon feed" type="rss" xmlUrl="https://hachyderm.io/@serickson.rss" htmlUrl="https://hachyderm.io/@serickson" description="Public posts from @serickson@hachyderm.io"></outline>
         <outline text="Seth Frey at Mastodon.social" type="rss" xmlUrl="https://mastodon.social/@enfascination.rss" htmlUrl="https://mastodon.social/@enfascination" description="Public posts from @enfascination@mastodon.social"></outline>
         <outline text="Seth Frey at Medium" type="rss" xmlUrl="https://medium.com/feed/@enfascination" htmlUrl="https://medium.com/@enfascination?source=rss-4766173764d8------2,https://medium.com/@enfascination/feed" description="Stories by Seth Frey on Medium" url="https://medium.com/@enfascination/feed"></outline>
@@ -372,7 +373,7 @@
         <outline text="Stephen Smith&#39;s blog" type="rss" xmlUrl="https://smist08.wordpress.com/feed/" htmlUrl="https://smist08.wordpress.com,https://smist08.wordpress.com/feed/" description="Musings on Machine Learning..." url="https://smist08.wordpress.com/feed/"></outline>
         <outline text="Steve Francia (spf13) blog" type="rss" xmlUrl="https://spf13.com/index.xml" htmlUrl="https://spf13.com/,https://spf13.com/index.xml" description="Recent content on spf13" url="https://spf13.com/index.xml"></outline>
         <outline text="Steve Sounders blog" type="rss" xmlUrl="https://www.stevesouders.com/blog/feed/" htmlUrl="https://www.stevesouders.com/blog,https://www.stevesouders.com/blog/feed/" description="Essential knowledge for making your web pages faster." url="https://www.stevesouders.com/blog/feed/"></outline>
-        <outline text="Strength in Numbere" type="rss" xmlUrl="https://www.gelliottmorris.com/feed" htmlUrl="https://www.gelliottmorris.com,https://www.gelliottmorris.com/feed" description="A newsletter and podcast for independent, data-driven analysis of politics, public opinion, and elections. From author, journalist, and pollster G. Elliott Morris." url="https://www.gelliottmorris.com/feed"></outline>
+        <outline text="Strength in Numbere" type="rss" xmlUrl="https://www.gelliottmorris.com/feed" htmlUrl="https://www.gelliottmorris.com,https://www.gelliottmorris.com/feed" description="Independent political analysis backed by original polling and data, from author and pollster G. Elliott Morris." url="https://www.gelliottmorris.com/feed"></outline>
         <outline text="Stu Maschwitz blog" type="rss" xmlUrl="https://prolost.com/blog?format=rss" htmlUrl="https://prolost.com/" description="&lt;p&gt;Filmmaking with your nerd out.&lt;/p&gt;"></outline>
         <outline text="Stubbornella Blog" type="rss" xmlUrl="https://www.stubbornella.org/feed/" htmlUrl="https://www.stubbornella.org,https://www.stubbornella.org/feed/" description="Nicole Sullivan" url="https://www.stubbornella.org/feed/"></outline>
         <outline text="Swiss Storage" type="rss" xmlUrl="https://storageswiss.com/feed/" htmlUrl="https://storageswiss.com,https://storageswiss.com/feed/" description="Storage and data center insights" url="https://storageswiss.com/feed/"></outline>

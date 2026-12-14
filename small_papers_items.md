@@ -3,8 +3,8 @@ title: "Small Papers"
 description: "Small regional papers, blogs and news."
 pubDate: Sat, 12 Dec 2026 15:05:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sun, 13 Dec 2026 14:50:35 GMT
-itemCount: 87
+dateModified: Mon, 14 Dec 2026 14:54:43 GMT
+itemCount: 86
 generator: antenna/0.2.3
 ---
 
@@ -843,14 +843,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-23, upda
 By David Weiner City News Service LOS ANGELES (CNS) – Thanksgiving is the best day of the year for those who enjoy eating turkey, but for those who prefer the \[…\]
 
 The post [LA’s Vegan Community Seeks Thanksgiving Alternatives](https://sanfernandosun.com/2026/11/23/las-vegan-community-seeks-thanksgiving-alternatives-2/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Ahead of extreme Thanksgiving tides, Naples fortifies its aging seawall with thousands of sandbags](https://lbpost.com/news/el-nino/thanksgiving-king-tides-naples-sandbages-flooding)
-
-via Long Beach Post · 2026-11-22, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140706/21nov26-sandbag-7941-476257-mciab0of-154106-8TTvEbIB-1024x651.jpg)
-
-Neighbors rallied on Saturday, hoping to protect their homes from this year's supercharged tides. The worst are expected right around the holidays.
-
-The post [Ahead of extreme Thanksgiving tides, Naples fortifies its aging seawall with thousands of sandbags](https://lbpost.com/news/el-nino/thanksgiving-king-tides-naples-sandbages-flooding) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

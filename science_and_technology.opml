@@ -2,12 +2,12 @@
 <opml version="2.0">
     <head>
         <title>STEM</title>
-        <dateCreated>05 Dec 26 06:46 -0800</dateCreated>
+        <dateCreated>14 Dec 26 06:54 -0800</dateCreated>
     </head>
     <body>
         <outline text="Caltech Magazine" type="rss" xmlUrl="https://magazine.caltech.edu/index?format=rss" htmlUrl="https://magazine.caltech.edu/"></outline>
         <outline text="Codeberg.org" type="atom" xmlUrl="https://blog.codeberg.org/feeds/all.atom.xml" htmlUrl="https://blog.codeberg.org/,https://blog.codeberg.org/feeds/all.atom.xml" url="https://blog.codeberg.org/feeds/all.atom.xml"></outline>
-        <outline text="ELeuther AI blog" type="rss" xmlUrl="https://blog.eleuther.ai/index.xml" htmlUrl="https://blog.eleuther.ai/,https://blog.eleuther.ai/index.xml" description="Recent content in Blog on EleutherAI Blog" url="https://blog.eleuther.ai/index.xml"></outline>
+        <outline text="ELeuther AI blog" type="rss" xmlUrl="https://blog.eleuther.ai/index.xml" htmlUrl="https://blog.eleuther.ai/,https://blog.eleuther.ai/index.xml" description="Research notes, announcements, and technical essays from EleutherAI." url="https://blog.eleuther.ai/index.xml"></outline>
         <outline text="ETH Globe" type="atom" xmlUrl="https://ethz.ch/en/news-und-veranstaltungen/eth-news/news/_jcr_content.feed.html?tag=news:dossiers/globe" htmlUrl="https://ethz.ch/en/news-and-events/eth-news/news/_jcr_content.feed,https://ethz.ch/en/news-and-events/eth-news/news.html" url="https://ethz.ch/en/news-and-events/eth-news/news/_jcr_content.feed"></outline>
         <outline text="ETH News" type="atom" xmlUrl="https://ethz.ch/en/news-und-veranstaltungen/eth-news/news/_jcr_content.feed.html" htmlUrl="https://ethz.ch/en/news-and-events/eth-news/news/_jcr_content.feed,https://ethz.ch/en/news-and-events/eth-news/news.html" url="https://ethz.ch/en/news-and-events/eth-news/news/_jcr_content.feed"></outline>
         <outline text="Forgejo" type="rss" xmlUrl="https://forgejo.org/rss.xml" htmlUrl="https://forgejo.org/" description="Forgejo is a self-hosted lightweight software forge. Easy to install and low maintenance, it just does the job."></outline>

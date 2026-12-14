@@ -1,18 +1,55 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Sun, 13 Dec 2026 04:55:38 GMT
+pubDate: Mon, 14 Dec 2026 06:13:20 GMT
 aggregateOf: "journalism.md"
-dateModified: Sun, 13 Dec 2026 14:49:09 GMT
-itemCount: 383
+dateModified: Mon, 14 Dec 2026 14:53:01 GMT
+itemCount: 380
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Recent LA earthquake should serve as a reminder to prepare, experts say](https://dailybruin.com/2026/12/13/recent-la-earthquake-should-serve-as-a-reminder-to-prepare-experts-say/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14
+
+The biggest earthquake in the past 10 years impacted Los Angeles in late November, spurring more than 230 aftershocks since.
+A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.
+
+## [Trent Perry’s career high leads UCLA men’s basketball to road win over Washington](https://dailybruin.com/2026/12/13/trent-perrys-career-high-leads-ucla-mens-basketball-to-road-win-over-washington/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14
+
+_This post was updated Dec. 13 at 9:11 p.m._
+A week out of game action did little to stifle the Bruins.
+For junior guard Trent Perry, perhaps it did the opposite of create rust.
+
+## [John Summit means business on closing leg of ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/13/john-summit-means-business-on-closing-leg-of-ctrl-escape-north-america-tour/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+
+Three booths, two string sextets, six special guests and three-and-a-half outfit changes.
+With his nonstop, energy-filled set, John Summit kept Los Angeles moving all night.
+The DJ and producer performed at the LA Memorial Coliseum for night one of the final leg of his “CTRL ESCAPE North America Tour” on Friday.
+
+## [UCLA men’s basketball heads north to face Washington in second Big Ten game](https://dailybruin.com/2026/12/13/ucla-mens-basketball-heads-north-to-face-washington-in-second-big-ten-game/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+
+The end of finals week marks the beginning of relaxation and the holiday season for most Bruins.
+But the blue and gold on the court are continuing to ramp up their workload.
+
+## [Trump is targeting Living Learning Communities. Here’s what they mean to residents](https://dailybruin.com/2026/12/13/trump-is-targeting-living-learning-communities-heres-what-they-mean-to-residents/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+
+UCLA alumnus Jaquesha Scott initially wanted to go to a historically Black college or university for her undergraduate studies.
+But instead, to save money, Scott came to UCLA, where she eventually lived in the Afrikan Diaspora Living Learning Community during her second year.
+
 ## [Chap’s Wrap: Let’s talk about the dynasty that is UCLA men’s water polo](https://dailybruin.com/2026/12/12/chaps-wrap-lets-talk-about-the-dynasty-that-is-ucla-mens-water-polo/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
 
 I am going to start a dialogue.
 Three months ago, I wrote that “We could be witnessing a dynasty in the making.”
@@ -39,20 +76,20 @@ The post [From book to screen: ‘Love Hypothesis’ and rom-com fever](https://
 
 ## [Tree lighting illuminates Westwood for the holidays](https://dailybruin.com/2026/12/12/tree-lighting-illuminates-westwood-for-the-holidays/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
 
 On Nov. 14, The Westwood Village Improvement Association kicked off the holiday season with a tree lighting ceremony in Broxton Plaza. Filmed and edited by James Sisson Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
 
 ## [Eating these 7 foods can help manage chronic pain, according to UCLA Health event](https://dailybruin.com/2026/12/12/eating-these-7-foods-can-help-manage-chronic-pain-according-to-ucla-health-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
 
 A clinical nutrition expert and physician brought his book about dietary fixes for chronic pain to UCLA clinicians Wednesday.
 Dr. Michael Greger, an advocate for whole-food and plant-based diets, presented highlights from his book “How Not to Hurt” to attendees at Ronald Reagan UCLA Medical Center.
 
 ## [Five players down, 41 wins up: Bruins outrun Roadrunners in 85-40 victory](https://dailybruin.com/2026/12/11/five-players-down-41-wins-up-bruins-outrun-roadrunners-in-85-40-victory/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
 
 _This post was updated Dec. 11 at 11:08 p.m._
 There’s shorthanded, and then there’s the Bruins on Friday night.
@@ -60,13 +97,13 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) had 10 hands wrapped behind
 
 ## [Gallery: HOOLIGAN Theatre Company brings back the early 2000s with ‘Mean Girls’ production](https://dailybruin.com/2026/12/11/gallery-hooligan-theatre-company-brings-back-the-early-2000s-with-mean-girls-production/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
 
 HOOLIGAN Theatre Company kicked off its student-run show with a production of “Mean Girls.” Inspired by the 2004 movie and based on the 2018 Broadway musical, this musical comedy follows Cady Heron, a new student at North Shore High, as she navigates the terrain of the school’s most popular clique: The Plastics.
 
 ## [North Westwood Neighborhood Council recap – Dec. 11](https://dailybruin.com/2026/12/11/north-westwood-neighborhood-council-recap-dec-11/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
 
 The North Westwood Neighborhood Council debated the potential resignation of a council member at its December meeting.
 The council, which represents UCLA and Westwood Village, meets on the first Wednesday of every month at UCLA’s Weyburn Terrace.
@@ -79,14 +116,14 @@ After the Major League Baseball Players Association (MLBPA) failed to reach a ne
 
 ## [Westwood residents celebrate Hanukkah at Broxton Plaza event](https://dailybruin.com/2026/12/11/westwood-residents-celebrate-hanukkah-at-broxton-plaza-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
 
 Klezmer music and dancing filled Broxton Plaza at Westwood’s “Chanukah LIVE!” event Sunday.
 The event, hosted by synagogue and community center Chabad Wilshire Corridor and the Westwood Village Improvement Association, featured live music, arts and crafts, latkes and sufganiyot – donuts eaten on Hanukkah.
 
 ## [UCLA women’s volleyball names former Bruin Megan Moenoa as first female head coach](https://dailybruin.com/2026/12/11/ucla-womens-volleyball-names-former-bruin-megan-moenoa-as-first-female-head-coach/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
 
 Welcome back to Westwood.
 UCLA women’s volleyball announced Megan Moenoa as the program’s new head coach Friday afternoon. Moenoa will become the first female to helm the Bruins.
@@ -94,7 +131,7 @@ A former Bruin herself, Moenoa played with the squad from 2011 to 2014, helping 
 
 ## [‘Institutionally irresponsible’: Faculty, students share concerns on UC’s OpenAI deal](https://dailybruin.com/2026/12/11/institutionally-irresponsible-faculty-students-share-concerns-on-ucs-openai-deal/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
 
 UC faculty and students said they oppose the UC’s $1.2 million deal with OpenAI, citing concerns that it could threaten academic integrity and user safety.
 The University announced its one-year systemwide agreement with OpenAI on Nov.
@@ -181,20 +218,20 @@ The post [USC ends three-year operating deficit](https://dailytrojan.com/2026/12
 
 ## [UCLA women’s basketball to face Cal State Bakersfield, hopes to keep win streak](https://dailybruin.com/2026/12/10/ucla-womens-basketball-to-face-cal-state-bakersfield-hopes-to-keep-win-streak/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
 
 Coach Cori Close wants her players focused on two things this week: final exams and Friday night.
 What comes after that – three top-15 opponents in a row, the rest of the Big Ten slate – is a problem for the coaching staff.
 
 ## [Top 10 Low-Effort Ways to Stay Close With Friends](https://dailybruin.com/2026/12/10/top-10-low-effort-ways-to-stay-close-with-friends/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-14
 
 Big gestures aren’t necessary for friendship. It must be addressed and attention is less costly than some people realize. A recent Survey Center on American Life report from 2021 showed that the percentage of Americans who had no close friends increased from 3% to 12% in a 30 year span.
 
 ## [The Digital Shift: How Cryptocurrency is Reshaping Sports Entertainment](https://dailybruin.com/2026/12/10/the-digital-shift-how-cryptocurrency-is-reshaping-sports-entertainment/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-14
 
 The Intersection of Digital Finance and Sports
 Over the past several years, the sports entertainment sector has undergone a significant transformation, driven largely by advancements in financial technology.
@@ -465,21 +502,21 @@ In an over-digitized society, some may feel inclined to break the cycle of algor
 
 ## [El Niño rainfall could increase pollution at LA beaches, experts warn](https://dailybruin.com/2026/12/08/el-nio-rainfall-could-increase-pollution-at-la-beaches-experts-warn/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-09, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-09, updated 2026-12-14
 
 UCLA students visiting nearby beaches may face increased exposure to bacteria and other pollutants as Southern California enters a super El Niño season, experts said.
 El Niño, a naturally occurring weather pattern, causes nine to 12 months of wetter conditions in Southern California because of higher sea surface temperatures.
 
 ## [UC Regents can release investigative report on UCLA vice chancellor, judge rules](https://dailybruin.com/2026/12/08/uc-regents-can-release-investigative-report-on-ucla-vice-chancellor-judge-rules/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-09, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-09, updated 2026-12-14
 
 A judge denied a request Tuesday made by a UCLA administrator accused of mismanaging money and bullying colleagues to block the UC Board of Regents from releasing a redacted investigation she said would damage her reputation.
 Mary Osako, UCLA’s vice chancellor for strategic communications, sued the regents on Aug.
 
 ## [Students organize walkout for Nolan Wells](https://dailybruin.com/2026/12/08/students-organize-walkout-for-nolan-wells/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08, updated 2026-12-13
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08, updated 2026-12-14
 
 On Tuesday Nov. 17, more than 80 people attended a walkout outside Kerckhoff Hall to call for an investigation into the death of Nolan Wells. Filmed and edited by Max Davis-Housefield Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
 
@@ -2550,59 +2587,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23
 _This post was updated Nov. 22 at 9:58 p.m._
 On the road, again.
 Coming off an undefeated season-start at home, No. 10 UCLA women’s basketball (6-0) defeated Tennessee (6-1) 90-80 in its first away game of the season at The Summitt in Knoxville, Tennessee.
-
-## [Becerra needs a concrete plan for higher education, starting with his UC Regent role](https://dailybruin.com/2026/11/22/becerra-needs-a-concrete-plan-for-higher-education-starting-with-his-uc-regent-role/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22, updated 2026-11-23
-
-Governor-elect Xavier Becerra’s campaign website outlines his policy plans for healthcare, housing and California’s film industry.
-But there’s no mention of a formal higher education policy agenda – or of his upcoming role as an ex officio member of the UC Board of Regents.
-
-## [UCLA men’s soccer 2026 NCAA tournament predictions](https://dailybruin.com/2026/11/22/ucla-mens-soccer-2026-ncaa-tournament-predictions/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22, updated 2026-11-23
-
-No. 4 seed UCLA men’s soccer (9-4-5, 4-3-3 Big Ten) is set to open the NCAA tournament Sunday. After failing to reach the semifinals of the Big Ten Tournament, the Bruins are looking for redemption.
-
-## [UCLA Dining’s To-Go Lunch program fits students’ schedules, one swipe at a time](https://dailybruin.com/2026/11/22/ucla-dinings-to-go-lunch-program-fits-students-schedules-one-swipe-at-a-time/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22
-
-UCLA has received Niche’s No. 1 college dining ranking for the past eight years. Now, it’s giving students the option to take that food to go.
-
-## [UCLA women’s soccer shuts out Quinnipiac 4-0, moves on to NCAA tournament round 2](https://dailybruin.com/2026/11/21/ucla-womens-soccer-shuts-out-quinnipiac-4-0-moves-on-to-ncaa-tournament-round-2/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22
-
-_The post was updated Nov. 22 at 1:18 a.m._
-Despite the weather favoring a Connecticut-based Bobcat squad, the Bruins were able to capture a win – with long sleeves under their jerseys.
-No.
-
-## [Dizon’s Disposition: UCLA football is rolling. Why is the Rose Bowl half empty heading into the USC game?](https://dailybruin.com/2026/11/21/dizons-disposition-ucla-football-is-rolling-why-is-the-rose-bowl-half-empty-heading-into-the-usc-game/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22
-
-There seemed to be a real chance that the Bruins’ game against the Huskies on Nov. 22, 2025, would be their last at the Rose Bowl.
-
-## [USC erupts after slow start to pull away with 35-21 win over Maryland](https://dailytrojan.com/2026/11/21/usc-erupts-after-slow-start-to-pull-away-with-35-21-win-over-maryland/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-22, updated 2026-12-13
-
-The No. 18 Trojans kept their faint College Football Playoff hopes alive.
-
-The post [USC erupts after slow start to pull away with 35-21 win over Maryland](https://dailytrojan.com/2026/11/21/usc-erupts-after-slow-start-to-pull-away-with-35-21-win-over-maryland/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA football falls to Michigan 18-16 in triple overtime, ending undefeated run](https://dailybruin.com/2026/11/21/ucla-football-falls-to-18-16-michigan-in-triple-overtime-ending-undefeated-run/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22
-
-_This post was updated Nov. 21 at 6:11 p.m._
-ANN ARBOR — With UCLA down seven with fewer than 15 seconds left in regulation, a direct snap to fifth-year running back Anthony Woods ended with a trick float pass to fifth-year tight end Brayden Loftin, forcing overtime.
-
-## [UCLA men’s water polo defeats Cal, advances to MPSF championship](https://dailybruin.com/2026/11/21/ucla-mens-water-polo-defeats-cal-advances-to-mpsf-championship/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-22
-
-Throughout the entire regular season, the Bruins succumbed to just two opponents.
-And, heading into Saturday’s match, those same two opponents now stood in their path toward capturing the conference title.
 

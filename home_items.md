@@ -1,18 +1,110 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sat, 12 Dec 2026 22:51:14 GMT
+pubDate: Mon, 14 Dec 2026 01:07:26 GMT
 aggregateOf: "home.md"
-dateModified: Sun, 13 Dec 2026 14:49:07 GMT
-itemCount: 336
+dateModified: Mon, 14 Dec 2026 14:52:59 GMT
+itemCount: 339
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
 
+## [What Those Strange Worm-Like Masses Crawling Across Mississippi Driveways Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-mississippi-driveways-actually-are/)
+
+via Yard Life blog · 2026-12-14
+
+Something strange can happen on a Mississippi driveway after a period of wet weather. A long, dark, wriggling shape suddenly ...
+
+[Read more](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-mississippi-driveways-actually-are/#more-71329 "What Those Strange Worm-Like Masses Crawling Across Mississippi Driveways Actually Are")
+
+The post [What Those Strange Worm-Like Masses Crawling Across Mississippi Driveways Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-mississippi-driveways-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Kentucky Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-kentucky-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-14
+
+Under the spreading branches of Kentucky’s oak and hickory trees, squirrels spend much of the year searching for food, defending ...
+
+[Read more](https://ownyardlife.com/what-kentucky-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71322 "What Kentucky Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What Kentucky Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-kentucky-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Missouri Homeowners Don’t Know About the Strange Parasites Living on Squirrels](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/)
+
+via Yard Life blog · 2026-12-14
+
+Missouri backyards can become busy wildlife corridors when squirrels move between mature oak trees, wooded fence lines, gardens, and nearby ...
+
+[Read more](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/#more-71315 "What Most Missouri Homeowners Don’t Know About the Strange Parasites Living on Squirrels")
+
+The post [What Most Missouri Homeowners Don’t Know About the Strange Parasites Living on Squirrels](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Vermont Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-vermont-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-14
+
+Stone walls, mature maple trees, and thick layers of fallen leaves create familiar hiding places for squirrels across Vermont. Gray ...
+
+[Read more](https://ownyardlife.com/what-vermont-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71308 "What Vermont Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What Vermont Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-vermont-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Growths on Connecticut Squirrels Actually Reveal About a Hidden Parasite](https://ownyardlife.com/what-those-strange-growths-on-connecticut-squirrels-actually-reveal-about-a-hidden-parasite/)
+
+via Yard Life blog · 2026-12-14
+
+Connecticut homeowners are accustomed to seeing gray squirrels dart between oak trees, disappear beneath shrubs, and dig through fallen leaves ...
+
+[Read more](https://ownyardlife.com/what-those-strange-growths-on-connecticut-squirrels-actually-reveal-about-a-hidden-parasite/#more-71301 "What Those Strange Growths on Connecticut Squirrels Actually Reveal About a Hidden Parasite")
+
+The post [What Those Strange Growths on Connecticut Squirrels Actually Reveal About a Hidden Parasite](https://ownyardlife.com/what-those-strange-growths-on-connecticut-squirrels-actually-reveal-about-a-hidden-parasite/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What West Virginia Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-west-virginia-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
+
+via Yard Life blog · 2026-12-14
+
+A squirrel races across a fallen branch in a West Virginia backyard, pauses near a tree trunk, and begins searching ...
+
+[Read more](https://ownyardlife.com/what-west-virginia-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/#more-71293 "What West Virginia Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin")
+
+The post [What West Virginia Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-west-virginia-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Crab Pot Christmas Trees and Boat Parades Make These Secret Coastal Towns Worth a Holiday Trip](https://sunset.com/travel/best-coastal-christmas-towns-lighted-boat-parade)
+
+via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-14
+
+Swap the snow for seaside cheer this season in these Western towns that celebrate Christmas with lighted boat parades and more.
+
+## [6 Ways to Be a Good Tourist in Mountain Towns](https://sunset.com/travel/outdoor-adventure/mindful-ski-town-tourism)
+
+via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-14
+
+Being a good visitor means understanding that your presence has real impact. Here's how to be a good tourist in mountain towns.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-14
+
+Home Tours, Decorating & Design A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven Maximizing space and light was crucial in its redesign. Read more: A… [Read More](https://sunset.com/)
+
+## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
+
+via The Gardener's Path · 2026-12-13
+
+Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
+
+The post [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [3 Things You Need to Do to Prepare for the Super El Niño](https://sunset.com/lifestyle/el-nino-prep)
+
+via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-14
+
+Experts share how to protect your property, car, and self for the super El Nino coming in late 2026 and early 2027.
+
 ## [What New Hampshire Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-new-hampshire-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
 
-via Yard Life blog · 2026-12-12
+via Yard Life blog · 2026-12-12, updated 2026-12-14
 
 Squirrels moving through New Hampshire backyards can look perfectly healthy one week and surprisingly different the next. A rounded lump ...
 
@@ -22,7 +114,7 @@ The post [What New Hampshire Homeowners Should Know About the Strange Grubs Hidi
 
 ## [What Those Strange Growths on Virginia Squirrels Actually Reveal About Hidden Parasites](https://ownyardlife.com/what-those-strange-growths-on-virginia-squirrels-actually-reveal-about-hidden-parasites/)
 
-via Yard Life blog · 2026-12-12
+via Yard Life blog · 2026-12-12, updated 2026-12-14
 
 A squirrel pauses on a wooden fence, its tail flicking as it watches activity in a Virginia backyard. At first, ...
 
@@ -32,7 +124,7 @@ The post [What Those Strange Growths on Virginia Squirrels Actually Reveal About
 
 ## [What Ohio Homeowners Should Know About the Strange Grubs Hiding Under Squirrels’ Skin](https://ownyardlife.com/what-ohio-homeowners-should-know-about-the-strange-grubs-hiding-under-squirrels-skin/)
 
-via Yard Life blog · 2026-12-12
+via Yard Life blog · 2026-12-12, updated 2026-12-14
 
 September can bring an unusual sight to Ohio backyards. Gray squirrels that have spent the summer racing along fences and ...
 
@@ -42,7 +134,7 @@ The post [What Ohio Homeowners Should Know About the Strange Grubs Hiding Under 
 
 ## [What Those Strange Growths on New York Squirrels Actually Reveal About a Hidden Parasite](https://ownyardlife.com/what-those-strange-growths-on-new-york-squirrels-actually-reveal-about-a-hidden-parasite/)
 
-via Yard Life blog · 2026-12-12
+via Yard Life blog · 2026-12-12, updated 2026-12-14
 
 Across New York, squirrels move through oak branches, cross wooden fences, raid bird feeders, and disappear beneath decks as the ...
 
@@ -112,7 +204,7 @@ The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding U
 
 ## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
 
-via The Gardener's Path · 2026-12-12, updated 2026-12-09
+via The Gardener's Path · 2026-12-12, updated 2026-12-13
 
 Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
 
@@ -198,17 +290,17 @@ Pennsylvania homeowners are used to seeing squirrels carrying acorns, climbing p
 
 The post [What Most Pennsylvania Homeowners Don’t Know About the Strange Parasites Living on Squirrels](https://ownyardlife.com/what-most-pennsylvania-homeowners-dont-know-about-the-strange-parasites-living-on-squirrels/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-13
-
-Culinary Travel, Food & Drink, Holidays, Restaurants, Travel, Travel Tips 8 New Ski Town Restaurants Worth Planning a Trip Around Elevate your aprés with these… [Read More](https://sunset.com/)
-
 ## [These Unexpected Last-Minute Hostess Gifts are the Perfect Holiday Treat](https://sunset.com/food-wine/best-hostess-gifts-for-food-lovers-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-14
 
 These are the best hostess gifts to bring to your next holiday party, including artisan sesame oil, garlic-scape salt, and more.
+
+## [After 20 Years as a Professional Traveler, This Is My New Uniform (It’s a Great Gift!)](https://sunset.com/travel/travel-tips/best-sweats-sets-for-travel-and-planes-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-14
+
+I've spent my life as a professional traveler, and this go-to travel set is the one I reach for every time.
 
 ## [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a Personal Rockefeller Center](https://www.familyhandyman.com/article/joanna-gaines-christmas-tree-lighting-hack/)
 
@@ -332,7 +424,7 @@ The post [The Real Reasons People Switch From iPhone to Android, and How Common 
 
 ## [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gardenerspath.com/plants/flowers/stinzen-garden/)
 
-via The Gardener's Path · 2026-12-10, updated 2026-12-09
+via The Gardener's Path · 2026-12-10, updated 2026-12-13
 
 Dutch stinzen gardening dates to the days of castles and country estates, when a showy display of imported spring bulbs was an enviable sign of wealth. You can continue the tradition by naturalizing vigorous bulbs for a succession of blooms from late winter to late spring. Learn about 13 of our favorite heirloom bulbs.
 
@@ -340,13 +432,13 @@ The post [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gard
 
 ## [From Cooking Tools to Unique Meal Kits, Foodies Will Appreciate These Holiday Gifts](https://sunset.com/lifestyle/shopping/best-food-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-14
 
 From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
 
 ## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-14
 
 This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
@@ -442,7 +534,7 @@ The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actuall
 
 ## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
 
-via The Gardener's Path · 2026-12-09
+via The Gardener's Path · 2026-12-09, updated 2026-12-13
 
 Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
 
@@ -450,31 +542,31 @@ The post [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspat
 
 ## [5 Holiday Decorating Hacks Designers Swear by](https://sunset.com/home-garden/design/holiday-decorating-hacks)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 Two designers share the holiday decorating hacks they swear by year after year. Use their tips for an effortless, festive space..
 
 ## [These Wellness Gift Ideas Will Supercharge Their Daily Routines](https://sunset.com/lifestyle/shopping/wellness-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 We've come a long way when it comes to wellness products. There are so many high-tech devices that can help you live a healthier life.
 
 ## [The Best Gifts for Gardeners, According to Sunset’s Garden Editor](https://sunset.com/home/gifts-for-gardeners)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 No matter your budget, these gifts will make your favorite green thumb's holiday merry and bright. Tools, gear, and other gifts for gardeners.
 
 ## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
 
 ## [The Gifts Even the Most Discerning Design Enthusiast Will Appreciate](https://sunset.com/lifestyle/shopping/design-gifts)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 Get the design enthusiast in your life these stylish and useful design gifts, from kitchen goods to accessories.
 
@@ -488,25 +580,25 @@ The post [Does the Number of Blades on a Fan Actually Make a Difference?](https:
 
 ## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
 
 ## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
 
 ## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
 
 ## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
 
 There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
 
@@ -572,7 +664,7 @@ The post [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods]
 
 ## [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/)
 
-via The Gardener's Path · 2026-12-09
+via The Gardener's Path · 2026-12-09, updated 2026-12-13
 
 Arranging fresh flowers for the table is easy when you follow these instructions for our festive holiday sparkle centerpiece. Choose flowers from your local market, make a container from an everyday item, and use your garden’s off-season treasures to craft glittering accents. Learn how to create your own in this tutorial.
 
@@ -620,19 +712,19 @@ The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Egg
 
 ## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-14
 
 Pottery Barn just launched a collaboration with the Four Sixes Ranch, the Texas ranch co-owned by Yellowstone creator Taylor Sheridan.
 
 ## [The Food Trends Chefs Are Ready to Leave Behind in 2026](https://sunset.com/food-wine/outdated-food-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-14
 
 Chefs share the outdated food trends they want to leave behind in 2027, like Dubai chocolate and caviar on everything. Plus, they share what's in.
 
 ## [How America Fell for Sushi, One California Roll at a Time](https://sunset.com/food-wine/history-of-sushi-in-us)
 
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
+via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-14
 
 The California roll helped make sushi a popular food in the U.S. We look at how sushi was introduced to American palates.
 
@@ -822,17 +914,11 @@ Tips for a stress-free visit to Legoland plus best places to see and stay when y
 
 ## [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/)
 
-via The Gardener's Path · 2026-12-07, updated 2026-12-09
+via The Gardener's Path · 2026-12-07, updated 2026-12-13
 
 Some of the most frequently grown houseplants, as well as some less common ones, thrive when allowed to go somewhat potbound between repottings. For these types of houseplants, you may only need to repot every three to four years or more. Learn about 17 houseplants that don’t mind being rootbound in this guide. Read more.
 
 The post [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [Crab Pot Christmas Trees and Boat Parades Make These Secret Coastal Towns Worth a Holiday Trip](https://sunset.com/travel/best-coastal-christmas-towns-lighted-boat-parade)
-
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-10
-
-Swap the snow for seaside cheer this season in these Western towns that celebrate Christmas with lighted boat parades and more.
 
 ## [6 Holiday Card Tips You Should Know Before Mailing Yours Out](https://sunset.com/lifestyle/holiday-card-etiquette-tips)
 
@@ -842,7 +928,7 @@ There are a few holiday card etiquette tips to keep in mind to make the mailing 
 
 ## [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/)
 
-via The Gardener's Path · 2026-12-07, updated 2026-12-09
+via The Gardener's Path · 2026-12-07, updated 2026-12-13
 
 Properly watering houseplants is an essential skill to have for growing healthy specimens indoors – and it's easy to get it wrong. It can be a challenge to figure out, and overwatering is a common mistake even experienced people make. Learn how often to water, how much to add, and what type of water to use in this guide.
 
@@ -1144,7 +1230,7 @@ Designers share simple ways to create a comfortable sleeping space, carve out pr
 
 ## [How to Use a Light Meter for Houseplants](https://gardenerspath.com/gear/tools-and-supplies/light-meter-houseplants/)
 
-via The Gardener's Path · 2026-12-04, updated 2026-12-09
+via The Gardener's Path · 2026-12-04, updated 2026-12-13
 
 If your houseplant is failing to thrive, it could be that the two of you aren’t on the same page when it comes to light exposure. But with a quick wave of a magic wand – er, light meter – you’ll know whether your light is low, medium, or bright. Keep reading to learn more about using a light meter for houseplants.
 
@@ -1292,7 +1378,7 @@ From old-school saloons and glamorous hotel lounges to tropical oases and roofto
 
 ## [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/)
 
-via The Gardener's Path · 2026-12-03, updated 2026-12-09
+via The Gardener's Path · 2026-12-03, updated 2026-12-13
 
 Forget shade- and sun-loving plants – are you looking for houseplants that do best in medium light? Discover 23 of the best plants to grow in moderate light exposure indoors, from striking African violets and orchids to elegant weeping figs and satin pothos. We’ll also explain exactly what “medium light” means!
 
@@ -1500,7 +1586,7 @@ The post [What Every Driver Should Know About Sharing the Road With Oversized Lo
 
 ## [How to Grow Kale in Containers](https://gardenerspath.com/plants/vegetables/grow-kale-containers/)
 
-via The Gardener's Path · 2026-12-02, updated 2026-12-09
+via The Gardener's Path · 2026-12-02, updated 2026-12-13
 
 Will kale grow in containers? Yes, it’s easy to grow in pots and you can enjoy its sweet, green flavor right into winter. With fantastic colors and spectacular leaves, this robust veggie adds beauty and health benefits to your container kitchen garden. Learn how to plant and grow kale in pots and planters in this guide.
 
@@ -2875,70 +2961,4 @@ By late November, many Michigan yards have taken on a very different appearance.
 [Read more](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-stink-bugs-in-winter/#more-69909 "What Most Michigan Homeowners Don’t Know About Stink Bugs in Winter")
 
 The post [What Most Michigan Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How to Grow Butterfly Pea (Blue Tea Flower)](https://gardenerspath.com/plants/flowers/grow-butterfly-pea/)
-
-via The Gardener's Path · 2026-11-22, updated 2026-12-03
-
-Butterfly peas have bright, bold blue flowers and can be used as fodder. They also give back to the garden by fixing nitrogen in the soil. The blossoms are edible and they even change color from vibrant blue to brilliant purple when you put them in water and add lemon juice. Learn how to grow butterfly pea in this guide.
-
-The post [How to Grow Butterfly Pea (Blue Tea Flower)](https://gardenerspath.com/plants/flowers/grow-butterfly-pea/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [What Those Tiny Worms Hiding in California Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-california-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-22
-
-Finding a tiny, pale worm crawling across a kitchen shelf can be an unpleasant surprise, especially when the surrounding area ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-california-pantry-shelves-actually-are/#more-69902 "What Those Tiny Worms Hiding in California Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in California Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-california-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Florida](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-florida/)
-
-via Yard Life blog · 2026-11-22
-
-A house cat sitting on a backyard fence may look completely comfortable watching the activity below, but the scene can ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-florida/#more-69895 "What Happens When Bobcats and Domestic Cats Meet in Florida")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Florida](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-florida/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Leopard-Looking Cats Showing Up Around Arizona Homes Actually Are](https://ownyardlife.com/what-those-leopard-looking-cats-showing-up-around-arizona-homes-actually-are/)
-
-via Yard Life blog · 2026-11-22
-
-Arizona residents who spot a spotted cat moving along a backyard wall, crossing a patio, or slipping between desert landscaping ...
-
-[Read more](https://ownyardlife.com/what-those-leopard-looking-cats-showing-up-around-arizona-homes-actually-are/#more-69888 "What Those Leopard-Looking Cats Showing Up Around Arizona Homes Actually Are")
-
-The post [What Those Leopard-Looking Cats Showing Up Around Arizona Homes Actually Are](https://ownyardlife.com/what-those-leopard-looking-cats-showing-up-around-arizona-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Wild Wolves Breed With Domestic Dogs in Minnesota](https://ownyardlife.com/what-happens-when-wild-wolves-breed-with-domestic-dogs-in-minnesota/)
-
-via Yard Life blog · 2026-11-22
-
-A large, gray canid moving along the edge of a northern Minnesota woodlot can leave a homeowner wondering what they ...
-
-[Read more](https://ownyardlife.com/what-happens-when-wild-wolves-breed-with-domestic-dogs-in-minnesota/#more-69881 "What Happens When Wild Wolves Breed With Domestic Dogs in Minnesota")
-
-The post [What Happens When Wild Wolves Breed With Domestic Dogs in Minnesota](https://ownyardlife.com/what-happens-when-wild-wolves-breed-with-domestic-dogs-in-minnesota/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Coyotes and Domestic Dogs Breed in Texas](https://ownyardlife.com/what-happens-when-coyotes-and-domestic-dogs-breed-in-texas/)
-
-via Yard Life blog · 2026-11-22
-
-A coyote moving along a fence line outside a Texas neighborhood may look remarkably similar to a lean, medium-sized dog. ...
-
-[Read more](https://ownyardlife.com/what-happens-when-coyotes-and-domestic-dogs-breed-in-texas/#more-69874 "What Happens When Coyotes and Domestic Dogs Breed in Texas")
-
-The post [What Happens When Coyotes and Domestic Dogs Breed in Texas](https://ownyardlife.com/what-happens-when-coyotes-and-domestic-dogs-breed-in-texas/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [The Best Cold Hardy Rosemary Varieties](https://gardenerspath.com/plants/herbs/cold-hardy-rosemary/)
-
-via The Gardener's Path · 2026-11-22, updated 2026-12-02
-
-Do you live in Zones 5 to 7 and would like to overwinter rosemary? This pungent, warm-weather herb from the Mediterranean is commonly used to season savory dishes and provides interest in the garden. Learn about the different cold-hardy varieties that can withstand brutally cold weather. Read more now.
-
-The post [The Best Cold Hardy Rosemary Varieties](https://gardenerspath.com/plants/herbs/cold-hardy-rosemary/) appeared first on [Gardener's Path](https://gardenerspath.com).
 

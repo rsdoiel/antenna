@@ -5,10 +5,196 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>13 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>14 Dec 26 06:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Microsoft&#39;s NemesIIS nightmare deepens as ransomware crews pile in</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408</link>
+      <description>
+        <![CDATA[Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw]]>
+      </description>
+      <source:markdown>Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5315749&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316408</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 14 Dec 2026 14:31:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK watchdog pulls the plug on £2B Netomnia takeover</title>
+      <link>https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362</link>
+      <description>
+        <![CDATA[CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition]]>
+      </description>
+      <source:markdown>CMA rejects nexfibre&#39;s stronger Openreach challenger pitch, warning of higher prices and weaker competition</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=226090&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316362</guid>
+      <category>networks</category>
+      <pubDate>Mon, 14 Dec 2026 13:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>UK nuclear fusion agency pulls plug on Microsoft services after cyberattack</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366</link>
+      <description>
+        <![CDATA[Britain's national fusion lab says incident is contained, but full extent of breach remains unclear]]>
+      </description>
+      <source:markdown>Britain&#39;s national fusion lab says incident is contained, but full extent of breach remains unclear</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316372&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316366</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 14 Dec 2026 12:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>Remember Gumtree? Time to change that password</title>
+      <link>https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351</link>
+      <description>
+        <![CDATA[Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations]]>
+      </description>
+      <source:markdown>Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5303188&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316351</guid>
+      <category>security</category>
+      <pubDate>Mon, 14 Dec 2026 11:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>Travelodge checks in with customers after booking system breach</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320</link>
+      <description>
+        <![CDATA[Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu]]>
+      </description>
+      <source:markdown>Hotel chain disables online cancellations and amendments days after Premier Inn &#39;fessed up to security snafu</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316337&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316320</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 14 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Custom AI chips could teach Broadcom&#39;s customers to cut it out</title>
+      <link>https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068</link>
+      <description>
+        <![CDATA[AI does Apple better than Apple does AI]]>
+      </description>
+      <source:markdown>AI does Apple better than Apple does AI</source:markdown>
+      <dc:creator>Rupert Goodwins</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1685778&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316068</guid>
+      <category>columnists</category>
+      <pubDate>Mon, 14 Dec 2026 09:31:00 +0000</pubDate>
+    </item>    <item>
+      <title>What&#39;s wrong with the carbon cycle?</title>
+      <link>https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel</link>
+      <description>
+        <![CDATA[Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist <a href="https://carnegiescience.edu/dr-emily-zakem"target="_blank"   >Emily Zakem</a> introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that.<br/><br/><strong>If you liked this episode, check out the first episode of our series with Carnegie Science, on </strong><a href="https://lnk.to/1HeeOp"target="_blank"   ><strong>the origin of carbon</strong></a><strong>.</strong><br/><br/><br><em>Interested in more earth and environmental science? Email us at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist [Emily Zakem](https://carnegiescience.edu/dr-emily-zakem) introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that.
+
+**If you liked this episode, check out the first episode of our series with Carnegie Science, on** [**the origin of carbon**](https://lnk.to/1HeeOp) **.**
+
+_Interested in more earth and environmental science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0a4dcc0b-70c2-4d58-886e-eddd658a79e4/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=0a4dcc0b-70c2-4d58-886e-eddd658a79e4&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6050979&#38;p=510351&#38;d=800&#38;size=12805059" length="12805059" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://590a8ef0-1319-4273-a51c-35955bc5699f</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Consultant replaced flying toasters screensaver with flying password humiliation</title>
+      <link>https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010</link>
+      <description>
+        <![CDATA[Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity]]>
+      </description>
+      <source:markdown>Microsoft&#39;s shabby security and a manager’s outsized ego added up to an irresistible opportunity</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=247949&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316010</guid>
+      <category>software</category>
+      <pubDate>Mon, 14 Dec 2026 06:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>AI tripled our hardware bills in a year, wails Wikimedia Foundation</title>
+      <link>https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307</link>
+      <description>
+        <![CDATA[Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’]]>
+      </description>
+      <source:markdown>Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316312&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316307</guid>
+      <category>on-prem</category>
+      <pubDate>Mon, 14 Dec 2026 06:12:56 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 14 – Wings of the Seagull Nebula</title>
+      <link>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</guid>
+      <category>APOD</category>
+      <pubDate>Mon, 14 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Record Heat in California’s Coastal Waters</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</link>
+      <description>
+        <![CDATA[El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.]]>
+      </description>
+      <source:markdown>El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</guid>
+      <category>Earth Observatory</category>
+      <category>El Niño - Southern Oscillation</category>
+      <category>Ocean Temperature</category>
+      <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17</title>
+      <link>https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299</link>
+      <description>
+        <![CDATA[ICANN officer points out that European courts are weakening DNS resilience]]>
+      </description>
+      <source:markdown>ICANN officer points out that European courts are weakening DNS resilience</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316304&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316299</guid>
+      <category>networks</category>
+      <pubDate>Mon, 14 Dec 2026 04:50:21 +0000</pubDate>
+    </item>    <item>
+      <title>Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks</title>
+      <link>https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291</link>
+      <description>
+        <![CDATA[PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more]]>
+      </description>
+      <source:markdown>PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316296&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316291</guid>
+      <category>security</category>
+      <pubDate>Mon, 14 Dec 2026 01:08:39 +0000</pubDate>
+    </item>    <item>
+      <title>Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services</title>
+      <link>https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267</link>
+      <description>
+        <![CDATA[Bad update, not a cyberattack, was the cause of 11-hour SNAFU]]>
+      </description>
+      <source:markdown>Bad update, not a cyberattack, was the cause of 11-hour SNAFU</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=257741&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316267</guid>
+      <category>off-prem</category>
+      <pubDate>Sun, 13 Dec 2026 22:22:10 +0000</pubDate>
+    </item>    <item>
+      <title>Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year</title>
+      <link>https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/</link>
+      <description>
+        <![CDATA[The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]]]>
+      </description>
+      <source:markdown>The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan \[…\]</source:markdown>
+      <dc:creator>Elizabeth Shaw</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1072836</guid>
+      <category>Artemis Accords</category>
+      <category>Office of International and Interagency Relations (OIIR)</category>
+      <pubDate>Sun, 13 Dec 2026 16:59:26 +0000</pubDate>
+    </item>    <item>
       <title>Voyager 1 resumes talking to engineers after a computer reset</title>
       <link>https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115</link>
       <description>
@@ -7624,74 +7810,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5311532</guid>
       <category>security</category>
       <pubDate>Mon, 23 Nov 2026 00:23:31 +0000</pubDate>
-    </item>    <item>
-      <title>An ordinary evening on the Brooklyn Bridge</title>
-      <link>https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn</link>
-      <description>
-        <![CDATA[On Levent Alp&#246;ge and Claude's announced proof of the Riemann Hypothesis.]]>
-      </description>
-      <source:markdown>On Levent Alpöge and Claude&#39;s announced proof of the Riemann Hypothesis.</source:markdown>
-      <dc:creator>Joshua Tan</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!HNwb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae8f82f9-bb49-4c19-bf07-6a3ced8c6fe4_5712x4284.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://publicai.substack.com/p/an-ordinary-evening-on-the-brooklyn</guid>
-      <pubDate>Sun, 22 Nov 2026 21:00:48 +0000</pubDate>
-    </item>    <item>
-      <title>65 Years of Human Spaceflight at NASA Johnson</title>
-      <link>https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/</link>
-      <description>
-        <![CDATA[For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the International Space Station, which has supported a continuous human presence for more than 26 years. Today, Johnson teams are preparing crews and [&#8230;]]]>
-      </description>
-      <source:markdown>For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the International Space Station, which has supported a continuous human presence for more than 26 years. Today, Johnson teams are preparing crews and \[…\]</source:markdown>
-      <dc:creator>Sumer Loggins</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1066805</guid>
-      <category>Johnson Space Center</category>
-      <pubDate>Sun, 22 Nov 2026 19:13:25 +0000</pubDate>
-    </item>    <item>
-      <title>As cars go digital, US consumers pay an extra $12 billion a year for repairs</title>
-      <link>https://www.theregister.com/personal-tech/2026/11/22/as-cars-go-digital-us-consumers-pay-an-extra-12-billion-a-year-for-repairs/5311412</link>
-      <description>
-        <![CDATA[Today's vehicles need software tools to make repairs, and the subscriptions inflate insurance fees]]>
-      </description>
-      <source:markdown>Today&#39;s vehicles need software tools to make repairs, and the subscriptions inflate insurance fees</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311508&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311412</guid>
-      <category>personal tech</category>
-      <pubDate>Sun, 22 Nov 2026 16:08:00 +0000</pubDate>
-    </item>    <item>
-      <title>Passive &#39;ghost&#39; radar can detect airborne threats without revealing its own position</title>
-      <link>https://www.theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023</link>
-      <description>
-        <![CDATA[Kit piggybacks off TV and mobile signals and can be neatly stuffed into an SUV]]>
-      </description>
-      <source:markdown>Kit piggybacks off TV and mobile signals and can be neatly stuffed into an SUV</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311030&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311023</guid>
-      <category>offbeat</category>
-      <pubDate>Sun, 22 Nov 2026 09:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Come for the science, stay for the big iron: Supercomputer admin on why he loves the job</title>
-      <link>https://www.theregister.com/hpc/2026/11/22/come-for-the-science-stay-for-the-big-iron-supercomputer-admin-on-why-he-loves-the-job/5311247</link>
-      <description>
-        <![CDATA[From the dotcom bubble to 200,00 cores of raw power]]>
-      </description>
-      <source:markdown>From the dotcom bubble to 200,00 cores of raw power</source:markdown>
-      <dc:creator>Joshua Gliddon</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311252&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311247</guid>
-      <category>hpc</category>
-      <pubDate>Sun, 22 Nov 2026 08:48:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/</link>
-      <description>
-        <![CDATA[APODScienceAPODAPOD: 2026 November 22 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Swirls and Colors on Jupiter from Juno Explanation: What creates the colors in Jupiter’s clouds? No one [&#8230;]]]>
-      </description>
-      <source:markdown>APODScienceAPODAPOD: 2026 November 22 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Swirls and Colors on Jupiter from Juno Explanation: What creates the colors in Jupiter’s clouds? No one \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/</guid>
-      <category>APOD</category>
-      <pubDate>Sun, 22 Nov 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

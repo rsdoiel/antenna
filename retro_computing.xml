@@ -5,10 +5,19 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>13 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>14 Dec 26 06:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Anton Reiser gets rRaw</title>
+      <link>http://www.iconbar.com/comments/rss/news2444.html</link>
+      <description>
+        <![CDATA[Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).]]>
+      </description>
+      <source:markdown>Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It&#39;s not too late to send us yours).</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2444.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:50:00 +0000</pubDate>
+    </item>    <item>
       <title>b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.</title>
       <link>https://heyrick.eu/blog/entry/20261212</link>
       <description>
@@ -2527,24 +2536,6 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
       <guid isPermaLink="false">cid://https://www.c64os.com/post?p=139</guid>
       <category>Software</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/11/22 - Windy and rainy, Tea v0.04.</title>
-      <link>https://heyrick.eu/blog/entry/20261122</link>
-      <description>
-        <![CDATA[Windy and rainy, Tea v0.04.]]>
-      </description>
-      <source:markdown>Windy and rainy, Tea v0.04.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261122</guid>
-      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
-    </item>    <item>
-      <title>Announcing the TIB 2026 Advent Calendar</title>
-      <link>http://www.iconbar.com/comments/rss/news2429.html</link>
-      <description>
-        <![CDATA[For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...]]>
-      </description>
-      <source:markdown>For the last few years, TIB has run an advent calender over the festive season. It&#39;s shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2429.html</guid>
-      <pubDate>Sun, 22 Nov 2026 10:13:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

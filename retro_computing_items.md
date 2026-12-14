@@ -1,14 +1,20 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sat, 12 Dec 2026 17:12:00 GMT
+pubDate: Mon, 14 Dec 2026 08:50:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sun, 13 Dec 2026 14:50:28 GMT
-itemCount: 50
+dateModified: Mon, 14 Dec 2026 14:54:36 GMT
+itemCount: 49
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
+
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-03
+
+Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
@@ -48,7 +54,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-13
+via Linux Magazine · 2026-12-09, updated 2026-12-14
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -120,7 +126,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-13
+via Linux Magazine · 2026-12-04, updated 2026-12-14
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -138,7 +144,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-13
+via Linux Magazine · 2026-12-03, updated 2026-12-14
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -168,13 +174,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-13
+via Linux Magazine · 2026-12-02, updated 2026-12-14
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-13
+via Linux Magazine · 2026-12-02, updated 2026-12-14
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -1312,16 +1318,4 @@ Some regular readers have alerted me to the fact that the Blogger lightbox for i
 via C64 OS Blog · 2026-11-24
 
 ![](https://s3.amazonaws.com/com.c64os.resources/weblog/sitereader/icon-sitereader.jpg) The web is a tough nut to crack for a Commodore 64. Back in the late 90s Maurice Randall from Click Here Software1 worked on a native C64 web browser called "The Wave." It required a SuperCPU with SuperRAM, so exactly how native to the C64 it really was can be disputed. But it was certainly an ambitious undertaking. Despite having the 20MHz 65816 SuperCPU to work with, plus up to 16MB of SuperRAM, it is my contention that this was always a fool's errand. The SuperCPU, in one fell swoop, made a C64 run 20X faster than the original, and gave the CPU (more or less) direct access to 256 times the amount of RAM in a stock C64. This is an impressive leap in relative terms. Rarely does any computing platform—in one step or one year—increase in raw computational power by such an extraordinary factor. But PC and Mac computers were continually doubling in power period-over-period, and the web was correspondingly undergoing a tremendous increase in complexity. As fraught as this is, let's try. . .
-
-## [b.log 2026/11/22 - Windy and rainy, Tea v0.04.](https://heyrick.eu/blog/entry/20261122)
-
-via Richard Murray's blog · 2026-11-22, updated 2026-12-12
-
-Windy and rainy, Tea v0.04.
-
-## [Announcing the TIB 2026 Advent Calendar](http://www.iconbar.com/comments/rss/news2429.html)
-
-via Icon Bar, RISC OS News · 2026-11-22
-
-For the last few years, TIB has run an advent calender over the festive season. It's shown up lots of exciting things going on in the RISC OS world and even managed a few exclusive reveals...
 

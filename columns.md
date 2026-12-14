@@ -447,4 +447,5 @@ description: Blogs, columns and snapshots from around the web.
 - [Intellegent Machine](https://feeds.twit.tv/twig.xml)
 - [The Deep View](https://www.thedeepview.com/feed.xml)
 - [Dave Winer's Substack](https://drummernews.substack.com/feed/)
+- [Sean Reisner blog](https://seanreiser.com/feed.xml)
 

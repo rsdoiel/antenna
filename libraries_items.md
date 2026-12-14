@@ -1,18 +1,32 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Sat, 12 Dec 2026 19:11:52 GMT
+pubDate: Mon, 14 Dec 2026 14:08:01 GMT
 aggregateOf: "libraries.md"
-dateModified: Sun, 13 Dec 2026 14:49:17 GMT
-itemCount: 77
+dateModified: Mon, 14 Dec 2026 14:53:09 GMT
+itemCount: 78
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
+
+via Invest In Open · 2026-12-14
+
+Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
+
+## [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/)
+
+via Scholarly Kitchen · 2026-12-14, updated 2026-12-13
+
+The SSP EPIC Awards are now accepting submissions to honor the dedication and innovation advancing the industry. With the January 15th deadline for submissions quickly approaching, we checked in with past winners to share what winning the EPIC awards meant to their teams.
+
+The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-13
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-14
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -44,7 +58,7 @@ The post [Library of Congress Announces Creation of Library of Congress Subject 
 
 ## [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/)
 
-via Scholarly Kitchen · 2026-12-11, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-11, updated 2026-12-13
 
 What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers.
 
@@ -52,7 +66,7 @@ The post [Conversations with Early Career Researchers: Victoria Buckland and Roy
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-12
+via Front Matter Blog · 2026-12-10, updated 2026-12-14
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -80,13 +94,13 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-13
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-14
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
 ## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
 
-via Scholarly Kitchen · 2026-12-10, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-10, updated 2026-12-13
 
 SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
 
@@ -194,7 +208,7 @@ The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “R
 
 ## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
 
-via Scholarly Kitchen · 2026-12-09
+via Scholarly Kitchen · 2026-12-09, updated 2026-12-13
 
 Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
 
@@ -341,7 +355,7 @@ The post [New Higher Education Report From PEN America Finds Deeper Censorship o
 
 ## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
 
-via Scholarly Kitchen · 2026-12-08, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-08, updated 2026-12-13
 
 AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
 
@@ -437,7 +451,7 @@ In this guest post by Digital Collection Specialist Amanda Lehman, learn about e
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-13
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -461,7 +475,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-13
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -501,7 +515,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-13
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -567,15 +581,17 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-12
+via Front Matter Blog · 2026-12-02, updated 2026-12-14
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
-The preliminary agenda is as follows:
+The agenda is as follows:
 
 Times (CET)
 
 Topic
+
+10
 
 ## [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/)
 
@@ -593,7 +609,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-11
+via Invest In Open · 2026-12-02, updated 2026-12-14
 
 Status
 Active
@@ -610,13 +626,13 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-11
+via Invest In Open · 2026-12-02, updated 2026-12-14
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-13
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -678,7 +694,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-09
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-13
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -766,7 +782,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-09
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-13
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -794,7 +810,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-12
+via Front Matter Blog · 2026-11-26, updated 2026-12-14
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -970,17 +986,9 @@ The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-i
 
 ## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
 
-via Scholarly Kitchen · 2026-11-23, updated 2026-12-09
+via Scholarly Kitchen · 2026-11-23, updated 2026-12-13
 
 We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
 
 The post [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Now Available Online: Proceedings of the Association for Library and Information Science Education (ALISE) Annual Conference, 2026](https://www.infodocket.com/2026/11/22/proceedings-of-the-association-for-library-and-information-science-education-alise-annual-conference-2026-now-available-online/)
-
-via Library Jounral · 2026-11-22, updated 2026-12-03
-
-The Proceedings of the ALISE Annual Conference, 2026 are now available online. Juried Papers (41) A Survey of North American Librarians’ Perceptions of and Experience with Artificial IntelligenceWilhelm Peekhaus (University of Wisconsin-Milwaukee)PDF Dwelling in the Threshold: Productive Liminality in the Design of Inquiry in Libraries and ArchivesDr. Laurie Bonnici (University of Alabama); Rebekah Cowell (University \[…\]
-
-The post [Now Available Online: Proceedings of the Association for Library and Information Science Education (ALISE) Annual Conference, 2026](https://www.infodocket.com/2026/11/22/proceedings-of-the-association-for-library-and-information-science-education-alise-annual-conference-2026-now-available-online/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
