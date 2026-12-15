@@ -24,6 +24,11 @@ title: Getting Things Done
 
 ## GitHub
 
+- [ ] issue #? User selectable dark or light mode
+      For the antenna Website the user should be able to select
+      dark or light mode, set font size, etc. Similar to BonBon
+      settings but for the HTML Web. Those settings should be remembered
+      if possible.
 - [ ] issue #? Better support the Markdown-Web
       the page themes for the website need to include the link with a rel="alternative" pointing at the 
       Markdown version of the HTML pages.
