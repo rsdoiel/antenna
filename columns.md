@@ -448,4 +448,4 @@ description: Blogs, columns and snapshots from around the web.
 - [The Deep View](https://www.thedeepview.com/feed.xml)
 - [Dave Winer's Substack](https://drummernews.substack.com/feed/)
 - [Sean Reisner blog](https://seanreiser.com/feed.xml)
-
+- [Phil Windley blog](https://www.windley.com/rss.xml)

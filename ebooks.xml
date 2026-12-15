@@ -5,10 +5,35 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>12 Dec 26 06:49 -0800</lastBuildDate>
+    <lastBuildDate>15 Dec 26 05:48 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>A Narrative of the Life and Travels of Mrs. Nancy Prince</title>
+      <link>https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince</link>
+      <description>
+        <![CDATA[Nancy Prince, a free Black woman from Boston, narrates her experiences traveling and living in Tsarist Russia, post-emancipation Jamaica, and the United States.]]>
+      </description>
+      <source:markdown>Nancy Prince, a free Black woman from Boston, narrates her experiences traveling and living in Tsarist Russia, post-emancipation Jamaica, and the United States.</source:markdown>
+      <dc:creator>Nancy Prince</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince.epub?source=feed" length="535329" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince_advanced.epub?source=feed" length="625862" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince.kepub.epub?source=feed" length="377815" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince.azw3?source=feed" length="465960" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/text/single-page" length="190021" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince</guid>
+      <category>African Americans--Biography</category>
+      <category>Russia--Description and travel</category>
+      <category>Russia--Social life and customs--1533-1917</category>
+      <category>Jamaica--Description and travel</category>
+      <category>Prince, Nancy, 1799---Travel</category>
+      <category>West Indies--Description and travel</category>
+      <category>Slavery</category>
+      <category>Autobiography</category>
+      <category>Nonfiction</category>
+      <category>Travel</category>
+      <pubDate>Mon, 14 Dec 2026 20:35:53 +0000</pubDate>
+    </item>    <item>
       <title>Overshadowed</title>
       <link>https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed</link>
       <description>

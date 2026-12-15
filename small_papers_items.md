@@ -1,18 +1,38 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Sat, 12 Dec 2026 15:05:00 GMT
+pubDate: Tue, 15 Dec 2026 14:09:13 GMT
 aggregateOf: "small_papers.md"
-dateModified: Mon, 14 Dec 2026 14:54:43 GMT
+dateModified: Tue, 15 Dec 2026 14:55:11 GMT
 itemCount: 86
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [California Supreme Court hands Newsom a setback in death penalty commutations](https://lbpost.com/news/state/newsom-death-penalty-commutation-supreme-court)
+
+via Long Beach Post · 2026-12-15
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/15060420/121426-death-penalty-court-hearing-ap-cm-01-208109-kqybtkuv-707522-fAStZiQA-1024x682.jpg)
+
+Gov. Gavin Newsom’s attempt to commute the sentence of every condemned California prisoner is facing a challenge from victims rights groups. He argues his office has the power to issue a blanket commutation.
+
+The post [California Supreme Court hands Newsom a setback in death penalty commutations](https://lbpost.com/news/state/newsom-death-penalty-commutation-supreme-court) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Prosecutors file murder charge against driver accused of going 63 in 25 zone](https://lbpost.com/news/traffic-safety/murder-hit-run-crash-lor-ann-carreon-second-street)
+
+via Long Beach Post · 2026-12-15
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/02/13103218/2-12-26-crosswalk-6-659801-ms7zihia-604814-bw4K6f3p-1024x637.jpg)
+
+Lori Ann Carreon was riding her bike when she was killed on Second Street in February. Her brother called the upgraded charge a “prelude to justice.”
+
+The post [Prosecutors file murder charge against driver accused of going 63 in 25 zone](https://lbpost.com/news/traffic-safety/murder-hit-run-crash-lor-ann-carreon-second-street) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Medi-Cal is changing in 2027. 5 things you need to know about the new rules](https://lbpost.com/news/health/medi-cal-new-rules-elegibility-2027-work-requirements)
 
-via Long Beach Post · 2026-12-12, updated 2026-12-11
+via Long Beach Post · 2026-12-12, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/11095331/121026-central-california-food-bank-lv-cm-05-715373-ly2a38cq-114146-VlkSrEsJ-1024x682.webp)
 
@@ -22,7 +42,7 @@ The post [Medi-Cal is changing in 2027. 5 things you need to know about the new 
 
 ## [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year)
 
-via Long Beach Post · 2026-12-11
+via Long Beach Post · 2026-12-11, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -32,7 +52,7 @@ The post [Man killed while crossing street in North Long Beach, the city’s 43r
 
 ## [El Niño remains dangerous, but meteorologists are now split on whether it’s strongest on record](https://lbpost.com/news/el-nino/el-nino-strongest-on-record-dangerous)
 
-via Long Beach Post · 2026-12-11
+via Long Beach Post · 2026-12-11, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114344/king-tide-011-077156-q1en57oc-906484-UeeiK0tQ-1024x648.jpg)
 
@@ -42,7 +62,7 @@ The post [El Niño remains dangerous, but meteorologists are now split on whethe
 
 ## [Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses](https://lbpost.com/news/city/divest-companies-genocide-ice-or-labor-environmental-abuses)
 
-via Long Beach Post · 2026-12-11
+via Long Beach Post · 2026-12-11, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/07154819/07feb24-after-5-673079-c47rnssi-823419-aJH6xoWB-1024x690.jpg)
 
@@ -52,7 +72,7 @@ The post [Long Beach says it won’t invest in companies tied to genocide, ICE o
 
 ## [LA County residents whose bodies went unclaimed were laid to rest. These neighbors honored them](https://lbpost.com/news/la-county-unclaimed-dead-burial-ceremony-2026)
 
-via Long Beach Post · 2026-12-11
+via Long Beach Post · 2026-12-11, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/10162555/burial0-036036-jg9nc7h2-307551-FeUiROOI-1024x768.webp)
 
@@ -62,7 +82,7 @@ The post [LA County residents whose bodies went unclaimed were laid to rest. The
 
 ## [Police arrest driver suspected of killing local grandma who was an anchor in her neighborhood](https://lbpost.com/news/crime/song-tate-hit-run-arrest-neighborhood)
 
-via Long Beach Post · 2026-12-10, updated 2026-12-11
+via Long Beach Post · 2026-12-10, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155250/img-4945-313308-g7d2fjzq-892500-PHTVfP6v-scaled-e1790031512324-1024x810.jpeg)
 
@@ -72,7 +92,7 @@ The post [Police arrest driver suspected of killing local grandma who was an anc
 
 ## [Port says it will hit record 10 million containers moved this year](https://lbpost.com/news/ports/port-says-it-will-hit-record-10-million-containers-moved-this-year)
 
-via Long Beach Post · 2026-12-10, updated 2026-12-11
+via Long Beach Post · 2026-12-10, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/09/25134141/10sep25-9-10-25-port-4519-904892-tmioz6rx-119175-O9f92ugA-1024x565.jpg)
 
@@ -172,7 +192,7 @@ The post [UCLA: investigaciones resaltan el papel latino en la economía de Cali
 
 ## [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment)
 
-via Long Beach Post · 2026-12-09, updated 2026-12-11
+via Long Beach Post · 2026-12-09, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/19125725/19oct26-garcia-119-255296-jzql7uyt-883911-hqkN4Cka-1024x665.jpg)
 
@@ -182,7 +202,7 @@ The post [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to und
 
 ## [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach)
 
-via Long Beach Post · 2026-12-09, updated 2026-12-11
+via Long Beach Post · 2026-12-09, updated 2026-12-15
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/03/24180411/1212-Chase-199-1.jpg)
 
@@ -823,24 +843,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-24, upda
 ARIES (March 21-April 19) This is a good weekend for kicking back and relaxing, Aries. If you feel like hosting, open your home to some guests for even more fun. \[…\]
 
 The post [HOROSCOPE](https://sanfernandosun.com/2026/11/23/horoscope-291/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [California sues to block Trump rule denying aid to families with mixed immigration statuses](https://lbpost.com/news/public-housing-immigration-status-trump)
-
-via Long Beach Post · 2026-11-23, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/23134846/022326-for-sale-rent-lv-cm-06-693604-8n15vqi1-149082-M76AJNGv-1024x683.webp)
-
-About 7,000 California families stand to lose subsidized housing under a Trump administration policy denying HUD assistance to households with mixed immigration status.
-
-The post [California sues to block Trump rule denying aid to families with mixed immigration statuses](https://lbpost.com/news/public-housing-immigration-status-trump) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [LA’s Vegan Community Seeks Thanksgiving Alternatives](https://sanfernandosun.com/2026/11/23/las-vegan-community-seeks-thanksgiving-alternatives-2/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-23, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2025/11/CA-Sun-turkey-hug-kid-EDIT-scaled.jpg?fit=768%2C1024&ssl=1)
-
-By David Weiner City News Service LOS ANGELES (CNS) – Thanksgiving is the best day of the year for those who enjoy eating turkey, but for those who prefer the \[…\]
-
-The post [LA’s Vegan Community Seeks Thanksgiving Alternatives](https://sanfernandosun.com/2026/11/23/las-vegan-community-seeks-thanksgiving-alternatives-2/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

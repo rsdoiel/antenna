@@ -5,10 +5,20 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>14 Dec 26 06:54 -0800</lastBuildDate>
+    <lastBuildDate>15 Dec 26 05:48 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Owl OS 1.0 Officially Released</title>
+      <link>http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released</link>
+      <description>
+        <![CDATA[<p>Owl OS &quot;Athena&quot; is officially available as a security-focused, pen-testing Linux distribution, three years in the making.</p>]]>
+      </description>
+      <source:markdown>Owl OS &#34;Athena&#34; is officially available as a security-focused, pen-testing Linux distribution, three years in the making.</source:markdown>
+      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
+      <guid isPermaLink="false">cid://08a3376eb90e39cba98618b64e8debd5</guid>
+      <pubDate>Mon, 14 Dec 2026 15:08:16 +0000</pubDate>
+    </item>    <item>
       <title>RISC OS &#39;Advent&#39; Calendar 2026 - Anton Reiser gets rRaw</title>
       <link>http://www.iconbar.com/comments/rss/news2444.html</link>
       <description>

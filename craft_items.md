@@ -1,24 +1,54 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Sat, 12 Dec 2026 13:00:00 GMT
+pubDate: Mon, 14 Dec 2026 18:36:29 GMT
 aggregateOf: "craft.md"
-dateModified: Sun, 13 Dec 2026 14:49:03 GMT
-itemCount: 36
+dateModified: Tue, 15 Dec 2026 13:47:21 GMT
+itemCount: 38
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [Kick the Can](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
+
+via Popular Woodworking · 2026-12-14
+
+![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_15619_001-1024x652.jpg)Kick the Can When I was a boy, my dad taught me a great way to re-seal a can of stain. He would place the open can on the floor...
+
+[Source](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
+
+## [The Making of the Cover of ‘Axis Mundi’](https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/)
+
+via Lost Arg Press blog · 2026-12-14
+
+Usually a Lost Art Press book takes a couple years of work to make it from the idea stage to a finished product. We probably should streamline the process and make it easier and faster to get to books to market. Instead, we usually make things harder. Jarrod Dahl’s new book “Axis Mundi: A Guide...
+
+## [Model 2 Mandolin update](https://guitar-maker.blogspot.com/2026/12/model-2-mandolin-update.html)
+
+via A Luthier's blog · 2026-12-14
+
+Here's the latest video update on the new mandolin.
+
+Cheers Gary
+
+## [ShopNotes Podcast Episode 295 — Stick Your Finger In the Doghole](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-295-stick-your-finger-in-the-doghole/)
+
+via Popular Woodworking · 2026-12-14
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/14100504/screenshot-2026-12-14-at-9.04.36am-1024x1024.png)Are expensive Forstner bits worth the money? Can you improve the performance of inexpensive bits by sharpening them? And what does it take to get your woodworking project featured in...
+
+[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-295-stick-your-finger-in-the-doghole/)
+
 ## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
 
-via Lost Arg Press blog · 2026-12-12, updated 2026-12-13
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-14
 
 The comments are now closed. Thanks for all your questions! And any that didn’t get answered, we will get to this evening or in the next day or so. See you back here on February 20, 2027! Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions...
 
 ## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
 
-via Popular Woodworking · 2026-12-11
+via Popular Woodworking · 2026-12-11, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11162809/splinter-report-12-11-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved bear, some new...
 
@@ -26,7 +56,7 @@ via Popular Woodworking · 2026-12-11
 
 ## [All good things…](https://www.popularwoodworking.com/editors-blog/all-good-things/)
 
-via Popular Woodworking · 2026-12-11
+via Popular Woodworking · 2026-12-11, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11113052/ajblog-1279-image-copy-1024x633.jpg)All power tools wear out, but some of them last a very, very long time I just bought a new dust extractor. I already had two very good Fein vacuums —...
 
@@ -34,13 +64,13 @@ via Popular Woodworking · 2026-12-11
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
-via Lost Arg Press blog · 2026-12-11, updated 2026-12-13
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-14
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
 
 ## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-11
+via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
 
@@ -48,7 +78,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-11
+via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
 
@@ -56,7 +86,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ## [Band Saw Dust Collection](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-11
+via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
 
@@ -64,7 +94,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-11
 
 ## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
 
-via Popular Woodworking · 2026-12-09, updated 2026-12-11
+via Popular Woodworking · 2026-12-09, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
 
@@ -72,7 +102,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-11
 
 ## [Close-Quarters Clamping](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
 
-via Popular Woodworking · 2026-12-09, updated 2026-12-11
+via Popular Woodworking · 2026-12-09, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_16012_009-1024x768.jpg)An F-style clamp works well for getting into tight spaces, but how do you turn the handle? The answer: Just drill a couple of holes through it and insert a...
 
@@ -80,13 +110,13 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-11
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-13
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-14
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
 ## [Spilling the Tea](https://www.popularwoodworking.com/editors-blog/spilling-the-tea/)
 
-via Popular Woodworking · 2026-12-08, updated 2026-12-11
+via Popular Woodworking · 2026-12-08, updated 2026-12-14
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17102949/5e8fa8c9-b597-4fe2-b675-030d2d048cce_2016x1512-768x1024.jpg)Sassafras tea. When I was a child my mother would take us on walks in the woods. These were not ordinary strolls but nature immersion walks. My mother was an...
 
@@ -118,7 +148,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-13
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-14
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 
@@ -222,13 +252,13 @@ via Popular Woodworking · 2026-11-27, updated 2026-12-03
 
 ## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
 
-via Lost Arg Press blog · 2026-11-27, updated 2026-12-13
+via Lost Arg Press blog · 2026-11-27, updated 2026-12-14
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
 ## [‘Thanksgiving Day and a Day to Celebrate’](https://blog.lostartpress.com/2026/11/26/thanksgiving-day-and-a-day-to-celebrate/)
 
-via Lost Arg Press blog · 2026-11-26, updated 2026-12-13
+via Lost Arg Press blog · 2026-11-26, updated 2026-12-14
 
 The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
 
@@ -250,7 +280,7 @@ via Popular Woodworking · 2026-11-25, updated 2026-12-01
 
 ## [Mind Upon Mind: Wedge Setter](https://blog.lostartpress.com/2026/11/25/mind-upon-mind-wedge-setter/)
 
-via Lost Arg Press blog · 2026-11-25, updated 2026-12-13
+via Lost Arg Press blog · 2026-11-25, updated 2026-12-14
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 
@@ -269,20 +299,4 @@ via Popular Woodworking · 2026-11-24, updated 2026-12-01
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/24102325/feb01-set-up-gauges-save-time-photo-copy-1024x768.jpg)Setting the bit on a router table by trial and error requires a lot of time-consuming futzing around. Simplify your life by making gauges for the setups you use most...
 
 [Source](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
-
-## [Turned Christmas Tree](https://www.popularwoodworking.com/projects/turned-christmas-tree/)
-
-via Popular Woodworking · 2026-11-23, updated 2026-11-30
-
-![](https://media.popularwoodworking.com/app/uploads/2020/12/23095158/aw_16317_-013-1024x768.jpg)Create controlled, curled shavings with a modified skew chisel. These trees come all the way from the Erzgebirge (’erts-gә-bir-gә). Actually, I made them in Wisconsin, but the unique curl-turning technique...
-
-[Source](https://www.popularwoodworking.com/projects/turned-christmas-tree/)
-
-## [ShopNotes Podcast Episode 293 — Personality: ACTIVATED](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-293-personality-activated/)
-
-via Popular Woodworking · 2026-11-23, updated 2026-11-30
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/23093202/screenshot-2026-11-23-at-8.22.17am-1024x1024.png)What’s the secret to finding great vintage woodworking tools at antique stores? In ShopNotes Podcast Episode 293, Phil Huber, Logan Wittmer, and John Doyle talk about hunting for old hand...
-
-[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-293-personality-activated/)
 

@@ -1,14 +1,20 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 14 Dec 2026 08:50:00 GMT
+pubDate: Mon, 14 Dec 2026 15:08:16 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Mon, 14 Dec 2026 14:54:36 GMT
-itemCount: 49
+dateModified: Tue, 15 Dec 2026 13:48:46 GMT
+itemCount: 50
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
+
+via Linux Magazine · 2026-12-14, updated 2026-12-15
+
+Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
@@ -54,7 +60,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-14
+via Linux Magazine · 2026-12-09, updated 2026-12-15
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -126,7 +132,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-14
+via Linux Magazine · 2026-12-04, updated 2026-12-15
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -144,7 +150,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-14
+via Linux Magazine · 2026-12-03, updated 2026-12-15
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -174,13 +180,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-14
+via Linux Magazine · 2026-12-02, updated 2026-12-15
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-14
+via Linux Magazine · 2026-12-02, updated 2026-12-15
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 

@@ -1,14 +1,68 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Mon, 14 Dec 2026 14:08:01 GMT
+pubDate: Tue, 15 Dec 2026 10:30:32 GMT
 aggregateOf: "libraries.md"
-dateModified: Mon, 14 Dec 2026 14:53:09 GMT
-itemCount: 78
+dateModified: Tue, 15 Dec 2026 13:47:30 GMT
+itemCount: 83
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Guest Post — What Should Research Assessment Reward in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/)
+
+via Scholarly Kitchen · 2026-12-15, updated 2026-12-14
+
+AI will continue to change how research is conducted and assessed. Responsible assessment can help determine whether checking its outputs becomes valued scientific work or an additional burden undertaken at a researcher’s own expense.
+
+The post [Guest Post — What Should Research Assessment Reward in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
+
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-15
+
+From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
+
+## [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/)
+
+via Association of Research Libraries News · 2026-12-14
+
+Last Updated on December 14, 2026, 5:49 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+
+The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
+
+via Internet Archive Blog · 2026-12-14
+
+When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
+
+The post [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
+
+via Library Jounral · 2026-12-14
+
+The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
+
+The post [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-contested-work-of-ai-literacy/)
+
+via Ithaka S+R · 2026-12-14
+
+What does AI literacy mean—and does the term imply that students and faculty should use AI? In a new report, Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System, we examine how faculty and students interviewed across the California State University system understand AI, how it is shaping teaching and learning, and what guidance and support they want from their institutions.
+
+The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-contested-work-of-ai-literacy/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
+
+## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
+
+via Library Jounral · 2026-12-14
+
+From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
+
+The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
@@ -18,7 +72,7 @@ Our 2026 Impact Report is out. Here's what we learned, what we built with our pa
 
 ## [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/)
 
-via Scholarly Kitchen · 2026-12-14, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-14
 
 The SSP EPIC Awards are now accepting submissions to honor the dedication and innovation advancing the industry. With the January 15th deadline for submissions quickly approaching, we checked in with past winners to share what winning the EPIC awards meant to their teams.
 
@@ -26,13 +80,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-14
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-15
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-12
+via Library Jounral · 2026-12-11, updated 2026-12-14
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -50,7 +104,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-12
+via Library Jounral · 2026-12-11, updated 2026-12-14
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -58,193 +112,15 @@ The post [Library of Congress Announces Creation of Library of Congress Subject 
 
 ## [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/)
 
-via Scholarly Kitchen · 2026-12-11, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-11, updated 2026-12-14
 
 What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers.
 
 The post [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 
-## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
-
-via Front Matter Blog · 2026-12-10, updated 2026-12-14
-
-Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
-
-## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
-
-via Ithaka S+R · 2026-12-10
-
-As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
-
-The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
-
-via Library of Congress · 2026-12-10
-
-Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
-
-## [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
-
-via SciELO in Perspective · 2026-12-10, updated 2026-12-11
-
-Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
-
-The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
-
-## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
-
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-14
-
-A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
-
-## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
-
-via Scholarly Kitchen · 2026-12-10, updated 2026-12-13
-
-SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
-
-The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [November 2026 board meeting summary](https://www.crossref.org/blog/november-2026-board-meeting-summary/)
-
-via Crossref Blog · 2026-12-10
-
-We’re providing a summary of the board’s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.
-
-The [resolutions are available](https://www.crossref.org/board-and-governance#motions) on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.
-
-### Board business
-
-### November board meeting agenda
-
-The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.
-
-### July board minutes
-
-The board voted unanimously to approve the minutes of the July 2026 board meeting.
-
-### Recapping the recent board election
-
-This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.
-
-We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.
-
-### 2026 in review
-
-Ed Pentz provided a review of the [progress made in 2026](https://doi.org/10.64000/5g8bf-zfy62). We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the [Principles of Open Scholarly Infrastructure](https://doi.org/10.64000/xv7gs-dsx34). Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.
-
-### Financial report & annual budget
-
-Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.
-
-Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited [system redesign project](https://doi.org/10.64000/enn8e-31771) the board previously approved in July.
-
-The board voted unanimously to approve the 2027 budget.
-
-### Nominating Committee review and remit
-
-Each year in November, the board reviews the recommendations from the [Nominating Committee](https://www.crossref.org/committees/nominating) in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.
-
-The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.
-
-### Member practices
-
-The board reviewed a [set of recommended member practices](https://doi.org/10.64000/1y3ve-3pw05) developed through extensive consultation with the community and a dedicated ad-hoc [working group](https://www.crossref.org/working-groups/member-practices/). The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.
-
-### Any other business & executive session
-
-We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.
-
-There being no other business, the meeting was adjourned.
-
-Please see the [formal motions](https://www.crossref.org/board-and-governance/#motions) from the meeting.
-
-## [Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
-
-via CORE blog · 2026-12-09
-
-Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 … [Continue reading Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
-
-## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
-
-via Internet Archive Blog · 2026-12-09
-
-Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
-
-The post [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
-
-via Library Jounral · 2026-12-09, updated 2026-12-12
-
-From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
-
-The post [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/)
-
-via Ithaka S+R · 2026-12-09, updated 2026-12-10
-
-Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses \[…\]
-
-The post [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
-
-via SciELO in Perspective · 2026-12-09, updated 2026-12-11
-
-How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. …[Read More →](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
-
-The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
-
-## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
-
-via Library Jounral · 2026-12-09, updated 2026-12-12
-
-The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
-
-The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
-
-via Scholarly Kitchen · 2026-12-09, updated 2026-12-13
-
-Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
-
-The post [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [ANR joins Crossref to steward its funding metadata in the open](https://www.crossref.org/blog/anr-joins-crossref-to-steward-its-funding-metadata-in-the-open/)
-
-via Crossref Blog · 2026-12-09
-
-France’s [Agence Nationale de la Recherche (ANR)](https://anr.fr/) has joined Crossref as a member and is registering its grants through the Grant Linking System (GLS), assigning each award a Crossref grant DOI and contributing open funding metadata to the research ecosystem. Read [ANR’s announcement](https://anr.fr/fr/actus/details/news/attribution-dun-identifiant-unique-persistant-et-international-le-doi-crossref-pour-les-projets-f/) (in French).
-
-The move marks a significant step for funding transparency and open funding metadata in France. By registering grants with [Crossref GLS](https://www.crossref.org/services/grant-linking-system), ANR is making possible automatic, machine-readable links between its awards, the outputs, people, and institutions related to that grant. This means that French publicly funded research projects and their related outputs become part of a globally accessible, persistent, and open record that any platform or tool downstream can reuse. This helps build the foundation for a more accountable and transparent research landscape, in line with [ANR’s Open Science policy](https://anr.fr/en/anrs-role-in-research/commitments/open-science/).
-
-The significance of ANR’s membership extends beyond France. As one of Europe’s largest research funders, ANR’s participation brings weight to a [growing movement of funders](https://www.crossref.org/categories/grant-linking-system/) committing to open research information. Each new funder that joins the GLS strengthens the [Research Nexus](https://www.crossref.org/documentation/research-nexus/) and the global network of linked funding metadata, making it easier to trace the public investment behind scientific knowledge across borders, disciplines, and institutions.
-
-A signatory of the [Barcelona Declaration on Open Research Information](https://barcelona-declaration.org/), ANR’s decision to join Crossref is rooted in principle, allowing it to take responsibility for stewarding their own metadata and make openness the default for their funding activity. It also advances the Research Nexus vision, the shared ambition to build a comprehensive, open map of the connections underpinning the scholarly record: between funders, researchers, institutions, outputs, data, and more. Every Crossref grant DOI registered by ANR becomes a node in that network, increasing the transparency and integrity of the knowledge graph as a whole.
-
-> In line with the strategic orientations of the French Ministry of Higher Education, Research and Space, ANR is fully committed to contribute to a more transparent and accountable research ecosystem with open funding metadata. The adoption of Crossref Grant DOIs is a key milestone to move forward.
-
-— Claire Giry, Chief Executive Officer · ANR
-
-> ANR joining the Grant Linking System is the kind of commitment that moves open research information from aspiration to reality. When major funders like ANR make their funding metadata open and persistently linked, they strengthen the entire global infrastructure that research depends on.
-
-— Kora Korzec, Director of Community · Crossref
-
-### About ANR
-
-The Agence Nationale de la Recherche (ANR, French National Research Agency) is the funding agency for project-based research in France, under the supervision of the Ministry of Higher Education Research and Space. The ANR’s mission is to support and promote the development of basic and applied research in all disciplines at national, European and international level.
-
-### About Crossref
-
-Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.
-
 ## [Développer la culture des métadonnées grâce à des ateliers sur la science ouverte au Maroc](https://www.crossref.org/blog/d%C3%A9velopper-la-culture-des-m%C3%A9tadonn%C3%A9es-gr%C3%A2ce-%C3%A0-des-ateliers-sur-la-science-ouverte-au-maroc/)
 
-via Crossref Blog · 2026-12-09
+via Crossref Blog · 2026-12-11
 
 _**Version en anglais** –– [Version in English](#version-in-english)_
 
@@ -329,9 +205,187 @@ The workshop also benefited from being part of a multidisciplinary scientific co
 
 The Casablanca workshop demonstrated the value of making scholarly infrastructure visible and understandable to the people who use, create, and benefit from scholarly communication. Building metadata literacy is about helping researchers and institutions understand how their work can be connected, discovered, recognised, and reused within an increasingly interconnected global research ecosystem.
 
+## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
+
+via Front Matter Blog · 2026-12-10, updated 2026-12-14
+
+Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
+
+## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
+
+via Ithaka S+R · 2026-12-10, updated 2026-12-14
+
+As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
+
+The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
+
+## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
+
+via Library of Congress · 2026-12-10
+
+Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
+
+## [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
+
+via SciELO in Perspective · 2026-12-10, updated 2026-12-11
+
+Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
+
+The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
+
+## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
+
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-15
+
+A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
+
+## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
+
+via Scholarly Kitchen · 2026-12-10, updated 2026-12-14
+
+SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
+
+The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [November 2026 board meeting summary](https://www.crossref.org/blog/november-2026-board-meeting-summary/)
+
+via Crossref Blog · 2026-12-10
+
+We’re providing a summary of the board’s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.
+
+The [resolutions are available](https://www.crossref.org/board-and-governance#motions) on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.
+
+### Board business
+
+### November board meeting agenda
+
+The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.
+
+### July board minutes
+
+The board voted unanimously to approve the minutes of the July 2026 board meeting.
+
+### Recapping the recent board election
+
+This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.
+
+We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.
+
+### 2026 in review
+
+Ed Pentz provided a review of the [progress made in 2026](https://doi.org/10.64000/5g8bf-zfy62). We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the [Principles of Open Scholarly Infrastructure](https://doi.org/10.64000/xv7gs-dsx34). Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.
+
+### Financial report & annual budget
+
+Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.
+
+Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited [system redesign project](https://doi.org/10.64000/enn8e-31771) the board previously approved in July.
+
+The board voted unanimously to approve the 2027 budget.
+
+### Nominating Committee review and remit
+
+Each year in November, the board reviews the recommendations from the [Nominating Committee](https://www.crossref.org/committees/nominating) in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.
+
+The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.
+
+### Member practices
+
+The board reviewed a [set of recommended member practices](https://doi.org/10.64000/1y3ve-3pw05) developed through extensive consultation with the community and a dedicated ad-hoc [working group](https://www.crossref.org/working-groups/member-practices/). The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.
+
+### Any other business & executive session
+
+We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.
+
+There being no other business, the meeting was adjourned.
+
+Please see the [formal motions](https://www.crossref.org/board-and-governance/#motions) from the meeting.
+
+## [Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
+
+via CORE blog · 2026-12-09
+
+Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 … [Continue reading Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
+
+## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
+
+via Internet Archive Blog · 2026-12-09, updated 2026-12-14
+
+Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
+
+The post [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
+
+via Library Jounral · 2026-12-09, updated 2026-12-14
+
+From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
+
+The post [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/)
+
+via Ithaka S+R · 2026-12-09, updated 2026-12-14
+
+Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses \[…\]
+
+The post [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
+
+## [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
+
+via SciELO in Perspective · 2026-12-09, updated 2026-12-11
+
+How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. …[Read More →](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
+
+The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
+
+## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
+
+via Library Jounral · 2026-12-09, updated 2026-12-14
+
+The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
+
+The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
+
+via Scholarly Kitchen · 2026-12-09, updated 2026-12-14
+
+Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
+
+The post [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [ANR joins Crossref to steward its funding metadata in the open](https://www.crossref.org/blog/anr-joins-crossref-to-steward-its-funding-metadata-in-the-open/)
+
+via Crossref Blog · 2026-12-09
+
+France’s [Agence Nationale de la Recherche (ANR)](https://anr.fr/) has joined Crossref as a member and is registering its grants through the Grant Linking System (GLS), assigning each award a Crossref grant DOI and contributing open funding metadata to the research ecosystem. Read [ANR’s announcement](https://anr.fr/fr/actus/details/news/attribution-dun-identifiant-unique-persistant-et-international-le-doi-crossref-pour-les-projets-f/) (in French).
+
+The move marks a significant step for funding transparency and open funding metadata in France. By registering grants with [Crossref GLS](https://www.crossref.org/services/grant-linking-system), ANR is making possible automatic, machine-readable links between its awards, the outputs, people, and institutions related to that grant. This means that French publicly funded research projects and their related outputs become part of a globally accessible, persistent, and open record that any platform or tool downstream can reuse. This helps build the foundation for a more accountable and transparent research landscape, in line with [ANR’s Open Science policy](https://anr.fr/en/anrs-role-in-research/commitments/open-science/).
+
+The significance of ANR’s membership extends beyond France. As one of Europe’s largest research funders, ANR’s participation brings weight to a [growing movement of funders](https://www.crossref.org/categories/grant-linking-system/) committing to open research information. Each new funder that joins the GLS strengthens the [Research Nexus](https://www.crossref.org/documentation/research-nexus/) and the global network of linked funding metadata, making it easier to trace the public investment behind scientific knowledge across borders, disciplines, and institutions.
+
+A signatory of the [Barcelona Declaration on Open Research Information](https://barcelona-declaration.org/), ANR’s decision to join Crossref is rooted in principle, allowing it to take responsibility for stewarding their own metadata and make openness the default for their funding activity. It also advances the Research Nexus vision, the shared ambition to build a comprehensive, open map of the connections underpinning the scholarly record: between funders, researchers, institutions, outputs, data, and more. Every Crossref grant DOI registered by ANR becomes a node in that network, increasing the transparency and integrity of the knowledge graph as a whole.
+
+> In line with the strategic orientations of the French Ministry of Higher Education, Research and Space, ANR is fully committed to contribute to a more transparent and accountable research ecosystem with open funding metadata. The adoption of Crossref Grant DOIs is a key milestone to move forward.
+
+— Claire Giry, Chief Executive Officer · ANR
+
+> ANR joining the Grant Linking System is the kind of commitment that moves open research information from aspiration to reality. When major funders like ANR make their funding metadata open and persistently linked, they strengthen the entire global infrastructure that research depends on.
+
+— Kora Korzec, Director of Community · Crossref
+
+### About ANR
+
+The Agence Nationale de la Recherche (ANR, French National Research Agency) is the funding agency for project-based research in France, under the supervision of the Ministry of Higher Education Research and Space. The ANR’s mission is to support and promote the development of basic and applied research in all disciplines at national, European and international level.
+
+### About Crossref
+
+Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.
+
 ## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-12
+via Library Jounral · 2026-12-08, updated 2026-12-14
 
 From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
 
@@ -339,7 +393,7 @@ The post [Cleveland Public Library Launches Publishing Imprint For Local Writers
 
 ## [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/)
 
-via Ithaka S+R · 2026-12-08, updated 2026-12-10
+via Ithaka S+R · 2026-12-08, updated 2026-12-14
 
 For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.
 
@@ -347,7 +401,7 @@ The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit
 
 ## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-12
+via Library Jounral · 2026-12-08, updated 2026-12-14
 
 New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
 
@@ -355,7 +409,7 @@ The post [New Higher Education Report From PEN America Finds Deeper Censorship o
 
 ## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
 
-via Scholarly Kitchen · 2026-12-08, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-08, updated 2026-12-14
 
 AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
 
@@ -397,7 +451,7 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-11
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-14
 
 Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -405,7 +459,7 @@ The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-in
 
 ## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
 
-via Internet Archive Blog · 2026-12-07, updated 2026-12-09
+via Internet Archive Blog · 2026-12-07, updated 2026-12-14
 
 In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
 
@@ -413,7 +467,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-11
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-14
 
 Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -429,7 +483,7 @@ The post [AI-conducted peer review surpasses the best human reviews](https://blo
 
 ## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-12
+via Library Jounral · 2026-12-07, updated 2026-12-14
 
 Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
 
@@ -437,7 +491,7 @@ The post [Musicians: The New York Public Library for the Performing Arts Acquire
 
 ## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-12
+via Library Jounral · 2026-12-07, updated 2026-12-14
 
 Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
 
@@ -451,7 +505,7 @@ In this guest post by Digital Collection Specialist Amanda Lehman, learn about e
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-14
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -475,7 +529,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-14
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -515,7 +569,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-14
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -632,7 +686,7 @@ Wellcome-commissioned report dives deeply into 48 new data resources in expanded
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-14
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -650,7 +704,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-11
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-14
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -666,7 +720,7 @@ The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)
 
 ## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-09
+via Internet Archive Blog · 2026-12-01, updated 2026-12-14
 
 Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
 
@@ -694,7 +748,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-13
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-14
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -702,7 +756,7 @@ The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0
 
 ## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-09
+via Internet Archive Blog · 2026-12-01, updated 2026-12-14
 
 The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
 
@@ -766,7 +820,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-11
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-14
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -782,7 +836,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-13
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-14
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -970,25 +1024,9 @@ Today’s guest post is from Barak Stussman, an IT Specialist at the Library of 
 
 ## [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/)
 
-via Internet Archive Blog · 2026-11-24, updated 2026-12-09
+via Internet Archive Blog · 2026-11-24, updated 2026-12-14
 
 Simon Close says The Public Song Project invites people to think of the public domain as a free archive. It’s a place where creative works from the past can be \[…\]
 
 The post [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/)
-
-via Association of Research Libraries News · 2026-11-23, updated 2026-12-11
-
-Last Updated on November 24, 2026, 4:48 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (November 23–24)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-23-24/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/)
-
-via Scholarly Kitchen · 2026-11-23, updated 2026-12-13
-
-We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song.
-
-The post [Be Thankful for What You’ve Got](https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 

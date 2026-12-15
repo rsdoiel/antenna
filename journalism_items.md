@@ -1,25 +1,236 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Mon, 14 Dec 2026 06:13:20 GMT
+pubDate: Tue, 15 Dec 2026 10:36:19 GMT
 aggregateOf: "journalism.md"
-dateModified: Mon, 14 Dec 2026 14:53:01 GMT
-itemCount: 380
+dateModified: Tue, 15 Dec 2026 13:47:26 GMT
+itemCount: 372
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [The attention economy will break](https://www.niemanlab.org/2026/12/the-attention-economy-will-break/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore. Ella Langley’s “Choosin’ Texas” being stuck at No. 1 for nearly a full calendar year even though huge swaths of the country claim to have never heard it. The Republicans getting swept in...
+
+## [An independent creator will host a primary presidential debate](https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+In 2027, independent creators will shape how voters follow the next presidential race, setting the stage for 2028 to become the content creator election. This past November’s U.S. midterms showed us how quickly political news is shifting to digital-first platforms. More independent voices and distributors delivered record-breaking coverage and analysis with millions of views on...
+
+## [Pity the poor reader](https://www.niemanlab.org/2026/12/pity-the-poor-reader/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+You ask me about the future, and I speak about the past. I speak about the past because that’s where I find the things that matter for the future. And because I’m bad at predictions. But because you keep asking me every year (and I’m honored), I will give you an answer, as best I...
+
+## [The year vulture capital gets bored with journalism](https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Around the country, hedge-fund-owned newsrooms are withering away through insolvency, irrelevance, or both. Often both. That isn’t a critique of the local journalism still produced by those newsrooms. But journalism and the communities it is meant to serve have never mattered to the hedge funds. And with no real estate left to sell and fewer...
+
+## [The most valuable newsroom AI skill in 2027? Knowing when to push back](https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+In 2026, as I conducted prompt engineering workshops for a variety of groups across five continents, from editors and journalists to bishops and cardinals of the Catholic Church to philosophy majors at a university, I was always fascinated by how curious everyone is about AI, but also how skeptical they are about using it. As...
+
+## [AI money will put newsroom independence to the test](https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+In 2027, newsrooms will be challenged to disclose the exact nature of their relationships with the AI industry as more money flows in through content deals and philanthropy. AI’s social impact is one of the biggest accountability stories of the moment, and journalists should be positioned to report it with utmost rigor. But journalism itself...
+
+## [Newsrooms lean into choice in the face of AI](https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+In the AI era, news organizations must organize themselves around three categories of work: information gathering, information architecture, and distribution. In 2027, we will learn to lean into choice at every point in that process. These categories have always existed, but the roles that fall into each bucket will change. People across the news-business spectrum,...
+
+## [Philanthropy will start treating news orgs more like the ballet](https://www.niemanlab.org/2026/12/philanthropy-will-start-treating-news-orgs-more-like-the-ballet/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Timothée Chalamet caused much consternation when he said, “I don’t want to be working in ballet, or opera, or things where it’s like, ‘Hey, keep this thing alive, even though like no one cares about this anymore.’” While his comments offended many, they underscored the downward trend of attendance for these art forms, trends that...
+
+## [The danger of anthropomorphizing “AI”](https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+2027 should be the year journalism stops anthropomorphizing “AI.” It won’t be, but it really should. We had our fun pretending Large Language Models (LLMs) are more than that: they are artificial intelligence. Just browsing the “AI” headlines on Google News gives plenty of examples: “Goldman Sachs is seeing the first signs of AI taking...
+
+## [A make-or-break year for European public service media](https://www.niemanlab.org/2026/12/a-make-or-break-year-for-european-public-service-media/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+France, Germany, and the United Kingdom, home to three of the largest and most important public service media systems, illustrate the existential challenges ahead. In France, Marine Le Pen and her National Rally are leading the polls ahead of the presidential elections in April. She has just reaffirmed her intention to privatize much of France’s...
+
+## [The prediction to end all predictions](https://www.niemanlab.org/2026/12/the-prediction-to-end-all-predictions/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+I wish to predict the end of predictions and to outlaw soothsaying of any sort as a journalistic practice. In particular, I hope to do away with political pundits forecasting the outcome of elections — and banish the opinion polls that allegedly educate their guesses. It is not the journalist’s job to predict. Prediction does...
+
+## [AI has its COVID moment](https://www.niemanlab.org/2026/12/ai-has-its-covid-moment/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+In 2027, AI will be more disruptive than ever, causing widespread chaos and uncertainty across all aspects of society. That, in turn, will hit newsrooms, creating a COVID-level shock that journalists will struggle to keep up with. Cast your mind back to the spring of 2020. In newsrooms, everything felt on fire. Developments were trickling...
+
+## [Local news research needs to get even more local](https://www.niemanlab.org/2026/12/local-news-research-needs-to-get-even-more-local/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+I’ve lived in Philadelphia for the past decade, and I now lead a center focused on community engagement at Temple University. I’ve also done a lot of work in Pittsburgh. But another place in Pennsylvania — Chambersburg — is where I was raised. And it’s out of my experience in Chambersburg that my philosophy on...
+
+## [Local newsrooms will need to hire climate reporters](https://www.niemanlab.org/2026/12/local-newsrooms-will-need-to-hire-climate-reporters/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+American communities are under assault. On the West Coast, a “godzilla” El Niño is battering shorelines and dropping devastating amounts of rain. In the South, extreme heat is threatening outdoor workers and student athletes. Wildfires rage across the country, disease-carrying tick populations are surging, and devastating cycles of drought and flooding are destroying crop yields....
+
+## [News influencer aspirational labor finally pays off](https://www.niemanlab.org/2026/12/news-influencer-aspirational-labor-finally-pays-off/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Pundits and researchers in the creator economy frequently speak of creator professionalization — or the expansion of one’s content off of social media and into legacy media industries. Summer 2026 saw this with some of the season’s biggest movies, Obsession and Backrooms, with the films’ directors getting their start on YouTube before moving to the...
+
+## [Want to understand America’s working class? Start with immigrant newsrooms](https://www.niemanlab.org/2026/12/want-to-understand-americas-working-class-start-with-immigrant-newsrooms/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+After every major election, political operatives, journalists, and pundits alike pore over exit polls, focus groups, and more to measure exactly what animated the electorate in the hopes of finding a silver bullet that explains how best to communicate with voters and act on issues they care about. And since the onset of the first...
+
+## [We’ll stop chasing the algorithm](https://www.niemanlab.org/2026/12/well-stop-chasing-the-algorithm/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Practicing journalism in Latin America today is almost an act of faith. Nearly everything is working against news organizations, whether legacy or digital-native: the rise of authoritarian governments, the growing number of people who get their news exclusively from content creators, the difficulty of making subscription models work at scale, and, above all, the decline...
+
+## [Brands trade control for creator credibility](https://www.niemanlab.org/2026/12/brands-trade-control-for-creator-credibility/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Last year, I predicted more companies would start buying creators instead of publishers. OpenAI bought TBPN. Netflix started licensing video podcasts from popular creators. Plaid acquired This Week in Fintech. HubSpot did a few deals ourselves (Starter Story and Futurepedia). The 2027 sequel will be bigger, but different. In 2027, more creators will stop grinding...
+
+## [We accept there’s no end date for philanthropy in local news](https://www.niemanlab.org/2026/12/we-accept-theres-no-end-date-for-philanthropy-in-local-news/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+Expanding the role of philanthropy in the local news business is among the smartest bets our industry has made in recent years. Since 2019, when the American Journalism Project first launched, the nonprofit local news industry has tripled in size. At AJP, we’ve now invested in more than 50 local outlets, serving over 100 communities...
+
+## [People will discover that media businesses are the best businesses](https://www.niemanlab.org/2026/12/people-will-discover-that-media-businesses-are-the-best-businesses/)
+
+via Nieman Journalism Lab · 2026-12-15
+
+The first rule of Breaker is don’t be boring. The second is know your punters (Breaker shorthand for subscribers). I spend an inordinate amount of time thinking about what my 45,000 subscribers are interested in. What yarns will move the needle? Which will be the talkers? How can Breaker be prescient? In an age when...
+
+## [UCLA gymnastics introduces new members, routines at energy-filled Meet the Bruins](https://dailybruin.com/2026/12/14/ucla-gymnastics-introduces-new-members-routines-at-energy-filled-meet-the-bruins/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+
+The crowd roared again and again Saturday afternoon in Westwood.
+The occasion felt like a March Madness showdown, not a friendly gymnastics showcase.
+And the Bruin faithful brought the energy.
+
+## [UCLA administrators dispute DOJ claims of campus antisemitism in court filing](https://dailybruin.com/2026/12/14/ucla-administrators-dispute-doj-claims-of-campus-antisemitism-in-court-filing/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+
+UCLA administrators filed a motion Monday disputing several claims made by the Department of Justice in a lawsuit alleging the university allowed discrimination against Jewish and Israeli students.
+The motion asked a judge to dismiss the lawsuit, which the DOJ brought against the University in May.
+
+## [Sinclairity: UCLA men’s soccer’s fighting mentality may be the assist it needs next year](https://dailybruin.com/2026/12/14/sinclairity-ucla-mens-soccers-fighting-mentality-may-be-the-assist-it-needs-next-year/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+
+“The team that wants it most will win.”
+I used to hate it when my coach said that.
+It never made sense to me – both teams want to win, so that can never truly be the determinant.
+
+## [Sinclairity: With tough matches ahead, now is the time for UCLA women’s basketball to make mistakes](https://dailybruin.com/2026/12/14/sinclairity-with-tough-matches-ahead-now-is-the-time-for-ucla-womens-basketball-to-make-mistakes/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+
+_This post was updated Dec. 14 at 7:40 p.m._
+Facing three top-16 opponents in a row is a challenging task on its own.
+But with a shortened bench, the Bruins’ task looks even more daunting.
+
+## [The fractional news leader is coming](https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+There was a recurring sketch on the ’90s comedy show “In Living Color” featuring a family of Caribbean immigrants whose patriarch routinely scoffed at his lazy children for holding just one or two gigs. “When I was your age, I had ten jobs!” he exclaimed in a West Indian lilt. That’s my life, more or...
+
+## [Those in power will say journalists are a threat to security. The opposite is true](https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+Across the world, we have seen a troubling trend take hold that we only expect to intensify in 2027: journalists branded as threats to national security. The playbook looks astonishingly similar in democracies and autocracies alike. Label a journalist a terrorist or a spy, and the discrediting effect is immediate. Charge a reporter with a...
+
+## [Protect what your neighborhood knows, for whoever comes next](https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+Picture your neighborhood. The old greenhouse by the cemetery. Neighbors unloading vegetables in a church basement. The teacher who’s taught generations of kids to play the piano. Think about everything people know about these kinds of places and one another. Ask your neighbors where their neighborhood begins and ends, and you might get different answers....
+
+## [The year journalism builds its own tech stack](https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience. For the past two decades newsrooms have rented their infrastructure, distribution, and relationship with audiences from the same handful of tech companies that strip-mined the public sphere to build the new generation...
+
+## [Once upon a paywall: A fairy tale of AI, fair use, and journalism](https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+The year is 2026, and the scraper agent spawned by Black Hole 5.8, the latest frontier model from the AI tech giant, Free Agent, was making its routine rounds of cyberspace. Black Hole 5.8 prides itself on being a massive leap towards the AGI dream and singularity. Not unlike an Ivy League alumnus, Black Hole...
+
+## [Mainstream culture journalism embraces the microdrama](https://www.niemanlab.org/2026/12/mainstream-culture-journalism-embraces-the-microdrama/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+Somewhere tonight, someone will climb into bed and reach for their phone to watch the latest developments in the life of a woman who has unwittingly married a billionaire. The episode they watch will be brief, usually no more than two minutes long, and it will end on a small revelation that motivates the viewer...
+
+## [Journalism is forced to reckon with its institutional ego](https://www.niemanlab.org/2026/12/journalism-is-forced-to-reckon-with-its-institutional-ego/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+In 2027, the audience will stop subsidizing our ego. Outlets that cling to prestige and assume readers owe them attention because of their public-interest mission will keep asking why readers leave, while those that know how to build genuine relationships with their audiences will pull ahead. Since I started journalism school in 2019, the industry...
+
+## [The return of the direct relationship](https://www.niemanlab.org/2026/12/the-return-of-the-direct-relationship/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+For the last 25 years, digital media has invested heavily in differentiated journalism while relying on intermediaries for its two most important growth engines: acquiring new readers and attracting new advertisers. In 2027, the best publishers will fully reclaim direct relationships with readers and advertisers. This shift will be driven by both strategy and necessity....
+
+## [Measure demand, not supply](https://www.niemanlab.org/2026/12/measure-demand-not-supply/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+Typically available analytics suffer from selection bias: they can only show the reaction to what’s been offered. Journalists also need to know how big an audience a story might have before reporting starts. Ever since online newspapers first learned to measure web traffic in the mid-1990s with hit counters and log analysis, we’ve been tracking...
+
+## [The year we move from insight to intelligence](https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence/)
+
+via Nieman Journalism Lab · 2026-12-14, updated 2026-12-15
+
+The last fifteen years have seen an admirable progression in newsrooms from paying lip service to ‘data’ to forming, growing, and embedding audience teams tasked with turning metrics into action. But it is an imperfect practice and one that is very dependent on the individuals involved at any given moment. Editors are still too often...
+
 ## [Recent LA earthquake should serve as a reminder to prepare, experts say](https://dailybruin.com/2026/12/13/recent-la-earthquake-should-serve-as-a-reminder-to-prepare-experts-say/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-15
 
 The biggest earthquake in the past 10 years impacted Los Angeles in late November, spurring more than 230 aftershocks since.
 A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.
 
 ## [Trent Perry’s career high leads UCLA men’s basketball to road win over Washington](https://dailybruin.com/2026/12/13/trent-perrys-career-high-leads-ucla-mens-basketball-to-road-win-over-washington/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-15
 
 _This post was updated Dec. 13 at 9:11 p.m._
 A week out of game action did little to stifle the Bruins.
@@ -27,7 +238,7 @@ For junior guard Trent Perry, perhaps it did the opposite of create rust.
 
 ## [John Summit means business on closing leg of ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/13/john-summit-means-business-on-closing-leg-of-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
 
 Three booths, two string sextets, six special guests and three-and-a-half outfit changes.
 With his nonstop, energy-filled set, John Summit kept Los Angeles moving all night.
@@ -35,21 +246,21 @@ The DJ and producer performed at the LA Memorial Coliseum for night one of the f
 
 ## [UCLA men’s basketball heads north to face Washington in second Big Ten game](https://dailybruin.com/2026/12/13/ucla-mens-basketball-heads-north-to-face-washington-in-second-big-ten-game/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
 
 The end of finals week marks the beginning of relaxation and the holiday season for most Bruins.
 But the blue and gold on the court are continuing to ramp up their workload.
 
 ## [Trump is targeting Living Learning Communities. Here’s what they mean to residents](https://dailybruin.com/2026/12/13/trump-is-targeting-living-learning-communities-heres-what-they-mean-to-residents/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
 
 UCLA alumnus Jaquesha Scott initially wanted to go to a historically Black college or university for her undergraduate studies.
 But instead, to save money, Scott came to UCLA, where she eventually lived in the Afrikan Diaspora Living Learning Community during her second year.
 
 ## [Chap’s Wrap: Let’s talk about the dynasty that is UCLA men’s water polo](https://dailybruin.com/2026/12/12/chaps-wrap-lets-talk-about-the-dynasty-that-is-ucla-mens-water-polo/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
 
 I am going to start a dialogue.
 Three months ago, I wrote that “We could be witnessing a dynasty in the making.”
@@ -76,20 +287,20 @@ The post [From book to screen: ‘Love Hypothesis’ and rom-com fever](https://
 
 ## [Tree lighting illuminates Westwood for the holidays](https://dailybruin.com/2026/12/12/tree-lighting-illuminates-westwood-for-the-holidays/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
 
 On Nov. 14, The Westwood Village Improvement Association kicked off the holiday season with a tree lighting ceremony in Broxton Plaza. Filmed and edited by James Sisson Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
 
 ## [Eating these 7 foods can help manage chronic pain, according to UCLA Health event](https://dailybruin.com/2026/12/12/eating-these-7-foods-can-help-manage-chronic-pain-according-to-ucla-health-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
 
 A clinical nutrition expert and physician brought his book about dietary fixes for chronic pain to UCLA clinicians Wednesday.
 Dr. Michael Greger, an advocate for whole-food and plant-based diets, presented highlights from his book “How Not to Hurt” to attendees at Ronald Reagan UCLA Medical Center.
 
 ## [Five players down, 41 wins up: Bruins outrun Roadrunners in 85-40 victory](https://dailybruin.com/2026/12/11/five-players-down-41-wins-up-bruins-outrun-roadrunners-in-85-40-victory/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
 
 _This post was updated Dec. 11 at 11:08 p.m._
 There’s shorthanded, and then there’s the Bruins on Friday night.
@@ -97,13 +308,13 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) had 10 hands wrapped behind
 
 ## [Gallery: HOOLIGAN Theatre Company brings back the early 2000s with ‘Mean Girls’ production](https://dailybruin.com/2026/12/11/gallery-hooligan-theatre-company-brings-back-the-early-2000s-with-mean-girls-production/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
 
 HOOLIGAN Theatre Company kicked off its student-run show with a production of “Mean Girls.” Inspired by the 2004 movie and based on the 2018 Broadway musical, this musical comedy follows Cady Heron, a new student at North Shore High, as she navigates the terrain of the school’s most popular clique: The Plastics.
 
 ## [North Westwood Neighborhood Council recap – Dec. 11](https://dailybruin.com/2026/12/11/north-westwood-neighborhood-council-recap-dec-11/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
 
 The North Westwood Neighborhood Council debated the potential resignation of a council member at its December meeting.
 The council, which represents UCLA and Westwood Village, meets on the first Wednesday of every month at UCLA’s Weyburn Terrace.
@@ -116,14 +327,14 @@ After the Major League Baseball Players Association (MLBPA) failed to reach a ne
 
 ## [Westwood residents celebrate Hanukkah at Broxton Plaza event](https://dailybruin.com/2026/12/11/westwood-residents-celebrate-hanukkah-at-broxton-plaza-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
 
 Klezmer music and dancing filled Broxton Plaza at Westwood’s “Chanukah LIVE!” event Sunday.
 The event, hosted by synagogue and community center Chabad Wilshire Corridor and the Westwood Village Improvement Association, featured live music, arts and crafts, latkes and sufganiyot – donuts eaten on Hanukkah.
 
 ## [UCLA women’s volleyball names former Bruin Megan Moenoa as first female head coach](https://dailybruin.com/2026/12/11/ucla-womens-volleyball-names-former-bruin-megan-moenoa-as-first-female-head-coach/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
 
 Welcome back to Westwood.
 UCLA women’s volleyball announced Megan Moenoa as the program’s new head coach Friday afternoon. Moenoa will become the first female to helm the Bruins.
@@ -131,7 +342,7 @@ A former Bruin herself, Moenoa played with the squad from 2011 to 2014, helping 
 
 ## [‘Institutionally irresponsible’: Faculty, students share concerns on UC’s OpenAI deal](https://dailybruin.com/2026/12/11/institutionally-irresponsible-faculty-students-share-concerns-on-ucs-openai-deal/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
 
 UC faculty and students said they oppose the UC’s $1.2 million deal with OpenAI, citing concerns that it could threaten academic integrity and user safety.
 The University announced its one-year systemwide agreement with OpenAI on Nov.
@@ -218,14 +429,14 @@ The post [USC ends three-year operating deficit](https://dailytrojan.com/2026/12
 
 ## [UCLA women’s basketball to face Cal State Bakersfield, hopes to keep win streak](https://dailybruin.com/2026/12/10/ucla-womens-basketball-to-face-cal-state-bakersfield-hopes-to-keep-win-streak/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
 
 Coach Cori Close wants her players focused on two things this week: final exams and Friday night.
 What comes after that – three top-15 opponents in a row, the rest of the Big Ten slate – is a problem for the coaching staff.
 
 ## [Top 10 Low-Effort Ways to Stay Close With Friends](https://dailybruin.com/2026/12/10/top-10-low-effort-ways-to-stay-close-with-friends/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-14
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-10, updated 2026-12-15
 
 Big gestures aren’t necessary for friendship. It must be addressed and attention is less costly than some people realize. A recent Survey Center on American Life report from 2021 showed that the percentage of Americans who had no close friends increased from 3% to 12% in a 30 year span.
 
@@ -2280,311 +2491,4 @@ She will become the fourth Bruin in the league, joining libero Zoe Jarvis, sette
 via The Sundail (CSUN Student Newspaper) · 2026-11-24, updated 2026-12-06
 
 Después de dos derrotas consecutivas, una contra la Universidad de Wichita y otra contra la Universidad Estatal de Kansas, el equipo masculino de baloncesto de la Universidad Estatal de California...
-
-## [USC soccer names LMU’s Chris Chamides as new head coach](https://dailytrojan.com/2026/11/23/usc-soccer-names-lmus-chris-chamides-as-new-head-coach/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-Chamides brings over 20 years of collegiate experience, including a Division II title.
-
-The post [USC soccer names LMU’s Chris Chamides as new head coach](https://dailytrojan.com/2026/11/23/usc-soccer-names-lmus-chris-chamides-as-new-head-coach/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Editorial Cartoon: “Sleepless Nights”](https://dailybruin.com/2026/11/23/editorial-cartoon-sleepless-nights/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-25
-
-## [Editorial Cartoon: “Unfed and Fed Up”](https://dailybruin.com/2026/11/23/editorial-cartoon-unfed-and-fed-up/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-25
-
-## [Newsletters, obits, and the world’s longest yard sale: How some local news sites saw their traffic spike](https://www.niemanlab.org/2026/11/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike/)
-
-via Nieman Journalism Lab · 2026-11-23, updated 2026-12-02
-
-It’s time for our latest look at which newsrooms are having success increasing their web traffic. We bring you four of these each quarter, looking at four different market segments: local newspapers, nonprofit news outlets, public media stations, and for-profit local news sites. Rankings are based on estimates from Similarweb. Today’s edition looks at local...
-
-## [An open laptop, a crowded Orange Line train, and a tipster](https://www.niemanlab.org/2026/11/an-open-laptop-a-crowded-orange-line-train-and-a-tipster/)
-
-via Nieman Journalism Lab · 2026-11-23, updated 2026-12-02
-
-Is “seen on the Orange Line” the new “overheard on the Acela”? ProPublica reported on potential plans to overhaul the Smithsonian on Monday. Alec MacGillis and Andy Kroll wrote that the plans, if enacted, “would represent an unprecedented assertion of White House control over the Smithsonian, which is structured to be independent.” But how did...
-
-## [Classifieds – November 23, 2026](https://dailytrojan.com/2026/11/23/classifieds-november-23-2026/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The Daily Trojan features Classified advertising in each day's edition. Here you can read, search, and even print out each day's edition of the Classifieds.
-
-The post [Classifieds – November 23, 2026](https://dailytrojan.com/2026/11/23/classifieds-november-23-2026/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Daily Bruin Print Issue – Nov. 23, 2026](https://dailybruin.com/2026/11/23/daily-bruin-print-issue-nov-23-2026/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-25
-
-_The Daily Bruin publishes print issues every Monday, Wednesday and Friday during the school year. You can view the online version of The Bruin here._
-﻿
-
-## [Panelists discuss midterm elections at Warschaw Conference](https://dailytrojan.com/2026/11/23/panelists-discuss-midterm-elections-at-warschaw-conference/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The annual event brought together political experts for a civil discussion.
-
-The post [Panelists discuss midterm elections at Warschaw Conference](https://dailytrojan.com/2026/11/23/panelists-discuss-midterm-elections-at-warschaw-conference/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC students reflect on the 2026 midterm results](https://dailytrojan.com/2026/11/23/usc-students-reflect-on-midterms/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The recent midterm elections gave students hope amid chaos in the political sphere.
-
-The post [USC students reflect on the 2026 midterm results](https://dailytrojan.com/2026/11/23/usc-students-reflect-on-midterms/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [An artist’s spin on still lifes creates connection on campus](https://dailytrojan.com/2026/11/23/an-artists-spin-on-still-lifes/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-An anonymous artist captures brief student moments on their social media accounts.
-
-The post [An artist’s spin on still lifes creates connection on campus](https://dailytrojan.com/2026/11/23/an-artists-spin-on-still-lifes/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Pacific Asia Museum’s courtyard came to life with art](https://dailytrojan.com/2026/11/23/pacific-asia-museums-courtyard-came-to-life-with-art/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-Visions and Voices displayed South Asian culture through poetry, music and dance.
-
-The post [Pacific Asia Museum’s courtyard came to life with art](https://dailytrojan.com/2026/11/23/pacific-asia-museums-courtyard-came-to-life-with-art/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC seniors are still ‘figuring it out’](https://dailytrojan.com/2026/11/23/usc-seniors-are-still-figuring-it-out/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-Seniors reflect on their undergraduate experiences and look toward the future.
-
-The post [USC seniors are still ‘figuring it out’](https://dailytrojan.com/2026/11/23/usc-seniors-are-still-figuring-it-out/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC president spotlights faculty expertise through new podcast](https://dailytrojan.com/2026/11/23/usc-president-spotlights-faculty-expertise-through-new-podcast/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-“Trojan Talks” discusses research, innovation and higher education issues.
-
-The post [USC president spotlights faculty expertise through new podcast](https://dailytrojan.com/2026/11/23/usc-president-spotlights-faculty-expertise-through-new-podcast/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Modern Black Friday is a recession indicator](https://dailytrojan.com/2026/11/23/modern-black-friday-is-a-recession-indicator/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-This year’s Black Friday sale discounts aggravate existing economic class disparities.
-
-The post [Modern Black Friday is a recession indicator](https://dailytrojan.com/2026/11/23/modern-black-friday-is-a-recession-indicator/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC football rides second-half rally to victory over Maryland](https://dailytrojan.com/2026/11/23/usc-football-rides-second-half-rally-to-victory-over-maryland/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The No. 18 Trojans scored 22 points in five minutes after a lackluster first half.
-
-The post [USC football rides second-half rally to victory over Maryland](https://dailytrojan.com/2026/11/23/usc-football-rides-second-half-rally-to-victory-over-maryland/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC reconsidering SAT requirement for undergraduate admissions](https://dailytrojan.com/2026/11/23/usc-reconsidering-sat-requirement-for-undergraduate-admissions/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The University is reviewing its test-optional policy with potential implications for future undergraduate applicants.
-
-The post [USC reconsidering SAT requirement for undergraduate admissions](https://dailytrojan.com/2026/11/23/usc-reconsidering-sat-requirement-for-undergraduate-admissions/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [JuJu Watkins leads USC to victory in Hollywood Hardwood Classic](https://dailytrojan.com/2026/11/23/juju-watkins-leads-usc-to-victory-in-hollywood-hardwood-classic/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The senior guard posted 36 points in the 78-69 win over Baylor at Intuit Dome.
-
-The post [JuJu Watkins leads USC to victory in Hollywood Hardwood Classic](https://dailytrojan.com/2026/11/23/juju-watkins-leads-usc-to-victory-in-hollywood-hardwood-classic/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [‘Lectures on Tap’ attracts USC students, professors](https://dailytrojan.com/2026/11/23/lectures-on-tap-attracts-usc-students-and-professors/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The event series has become wildly popular for Los Angeles residents.
-
-The post [‘Lectures on Tap’ attracts USC students, professors](https://dailytrojan.com/2026/11/23/lectures-on-tap-attracts-usc-students-and-professors/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterpiece](https://dailytrojan.com/2026/11/23/the-hunger-games-sunrise-on-the-reaping-is-an-emotional-masterpiece/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The film showcases Haymitch’s devastating backstory and what drives his determination to take the Games down.
-
-The post [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterpiece](https://dailytrojan.com/2026/11/23/the-hunger-games-sunrise-on-the-reaping-is-an-emotional-masterpiece/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterpiece](https://dailytrojan.com/2026/11/23/clayface-is-an-uninspired-underbaked-story-2/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-11-30
-
-The film showcases Haymitch’s devastating backstory and what drives his determination to take the Games down.
-
-The post [‘The Hunger Games: Sunrise on the Reaping’ is an emotional masterpiece](https://dailytrojan.com/2026/11/23/clayface-is-an-uninspired-underbaked-story-2/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Is the future of dating through family?](https://dailytrojan.com/2026/11/23/is-the-future-of-dating-through-family/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-KNOWSBEST founders Kristi and Lexi Brandt speak on their solution to dating app troubles.
-
-The post [Is the future of dating through family?](https://dailytrojan.com/2026/11/23/is-the-future-of-dating-through-family/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Where campus life meets family life](https://dailytrojan.com/2026/11/23/where-campus-life-meets-family-life/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-USC’s Students with Dependents Program connects student caregivers and their families.
-
-The post [Where campus life meets family life](https://dailytrojan.com/2026/11/23/where-campus-life-meets-family-life/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC students are becoming increasingly concerned about fraternities’ safety](https://dailytrojan.com/2026/11/23/usc-students-concerned-with-fraternity-safety/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-Students reveal their perceptions of fraternities following rising controversy.
-
-The post [USC students are becoming increasingly concerned about fraternities’ safety](https://dailytrojan.com/2026/11/23/usc-students-concerned-with-fraternity-safety/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Movements must abandon theory to move](https://dailytrojan.com/2026/11/23/movements-must-abandon-theory-to-move/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-When we get caught up in intellectualizing inequality, we do nothing for progress.
-
-The post [Movements must abandon theory to move](https://dailytrojan.com/2026/11/23/movements-must-abandon-theory-to-move/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC women’s basketball is going to win it all](https://dailytrojan.com/2026/11/23/usc-womens-basketball-is-going-to-win-it-all/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-23, updated 2026-12-13
-
-The Trojans are by far the best team in the NCAA, and their trio of stars is not the only reason why.
-
-The post [USC women’s basketball is going to win it all](https://dailytrojan.com/2026/11/23/usc-womens-basketball-is-going-to-win-it-all/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Scouting Report: UCLA football vs. USC](https://dailybruin.com/2026/11/22/scouting-report-ucla-football-vs-usc-6/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-25
-
-No. 10 UCLA football (10-1, 7-1 Big Ten) has its final regular-season match Saturday afternoon against No. 15 USC (8-3, 5-3). After losing their first game of the season against Michigan on Nov.
-
-## [Matadors erase 14-point deficit to remain undefeated at home](https://sundial.csun.edu/226072/sports/matadors-erase-14-point-deficit-to-remain-undefeated-at-home/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-23, updated 2026-12-04
-
-While down 14, the CSUN women’s basketball players rallied to beat the San Diego State Aztecs 70-66 on Thursday, Nov. 19, at Premier America Credit Union Arena. The win ended...
-
-## [End Overdose: Informing CSUN students about prevention and resources](https://sundial.csun.edu/226067/news/end-overdose-informing-csun-students-about-prevention-and-resources/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-23, updated 2026-12-04
-
-End Overdose at CSUN is a student-run organization that informs students on what to do in the event of an opioid overdose. Members hand out naloxone and fentanyl strips to...
-
-## [The historic path UCLA football has blazed to this year’s Battle for the Bell](https://dailybruin.com/2026/11/22/the-historic-path-ucla-football-has-blazed-to-this-years-battle-for-the-bell/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-25
-
-_This post was updated Nov. 22 at 1:35 a.m._
-The 2026 season has been anything but mundane for No. 4 UCLA football. After achieving the program’s best single-season turnaround under coach Bob Chesney in his first year in Westwood, the Bruins have found themselves in postseason contention after going just 3-9 in 2025.
-
-## [UCLA coaches unite under shared championship standard across sports](https://dailybruin.com/2026/11/22/ucla-coaches-unite-under-shared-championship-standard-across-sports/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-Standing outside Pauley Pavilion is a statue of 10-time NCAA championship-winning men’s basketball coach John Wooden, who has been memorialized in the storied history of UCLA Athletics.
-
-## [Jacob’s Wake-Up Call: With fewer LA locals on the roster, UCLA’s rivalry with USC may not hit the same](https://dailybruin.com/2026/11/22/jacobs-wake-up-call-with-fewer-la-locals-on-the-roster-uclas-rivalry-with-usc-may-not-hit-the-same/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-The Battle for the Victory Bell has long meant a jostle over the right to claim they run Los Angeles.
-While LA will always wear gold, the question every late November is whether that fancy yellow is joined by blue or cardinal.
-
-## [Daily Bruin and Daily Trojan discuss players to watch in the Battle for the Bell](https://dailybruin.com/2026/11/22/daily-bruin-and-daily-trojan-discuss-players-to-watch-in-the-battle-for-the-bell/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-No. 4 UCLA football (10-1, 7-1 Big Ten) closes out its regular season against No. 18 USC (8-3, 5-3) Saturday afternoon at the Rose Bowl. The Trojans have captured the last two iterations of the Battle for the Victory Bell.
-
-## [Jacob’s Wake-Up Call: UCLA football’s quarterback crisis leaves Bruins’ playoff hopes at risk](https://dailybruin.com/2026/11/22/jacobs-wake-up-call-ucla-footballs-quarterback-crisis-leaves-bruins-playoff-hopes-at-risk/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-_This post was updated Nov. 22 at 9:54 p.m._
-A meatball sub.
-Starbucks’ new braised short rib grilled cheese.
-Heck, even a mobile order from the Study at Hedrick.
-
-## [A grrrl’s world: Kaia Lobato brings feminist edge to rock with Mad Hunny](https://dailybruin.com/2026/11/22/a-grrrls-world-kaia-lobato-brings-feminist-edge-to-rock-with-mad-hunny/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-_This post was updated Nov. 23 at 11:34 a.m._
-At a backyard show in Los Angeles, Kaia Lobato paused Mad Hunny’s cover of No Doubt’s “Just a Girl.”
-The singer asked the men in the crowd to move back and invited the women towards the front.
-
-## [UCLA football fans are ready to beat USC ahead of rivalry game](https://dailybruin.com/2026/11/22/ucla-football-fans-are-ready-to-beat-usc-ahead-of-rivalry-game/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-_This post was updated Nov. 22 at 11:10 p.m._
-The countdown has begun.
-The battle of Los Angeles approaches, and rivalry week is in full swing.
-
-## [Steve Lacy and friends revisit heartbreak at ‘Oh yeah? Tour’ Hollywood Bowl homecoming](https://dailybruin.com/2026/11/22/steve-lacy-and-friends-revisit-heartbreak-at-oh-yeah-tour-hollywood-bowl-homecoming/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-Steve Lacy’s Hollywood Bowl homecoming felt like the end-credit sequence of a coming-of-age movie.
-Golden fireworks illuminated the stage as the Compton local closed out his two-and-a-half hour set with a reprise of “oh yeah?,” transforming the song from an introduction to a fitting finale.
-
-## [Rivalry game predictions: UCLA football vs. USC](https://dailybruin.com/2026/11/22/rivalry-game-predictions-ucla-football-vs-usc/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-_This post was updated Nov. 22 at 8:26 p.m._
-No. 4 UCLA football (10-1, 7-1 Big Ten) closes out its 2026 season in its annual crosstown showdown against rival No.
-
-## [UCLA men’s soccer pulls off last-minute second-round NCAA tournament win against Omaha](https://dailybruin.com/2026/11/22/ucla-mens-soccer-pulls-off-last-minute-ncaa-tournament-win-against-omaha/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-_This post was updated Nov. 22 at 7:34 p.m._
-Ninety minutes.
-But the Bruins just needed the last three.
-No. 4 seed UCLA men’s soccer (10-4-5, 4-3-3 Big Ten) came back to capture a 2-1 victory over Omaha (12-5-3, 3-1-1 Summit League) in the second round of the NCAA tournament.
-
-## [Filip Jovic scores 17 in season debut as UCLA men’s basketball routs Delaware 85-48](https://dailybruin.com/2026/11/22/filip-jovic-scores-17-in-season-debut-as-ucla-mens-basketball-routs-delaware-85-48/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23, updated 2026-11-24
-
-Freshman guard/forward Nikola Kusturica opened the game decisively, dunking the ball and swinging off the rim as students behind him threw makeshift confetti into the air.
-
-## [69th Grammy Awards nominations set stage for night of familiar faces, fresh talent](https://dailybruin.com/2026/11/22/69th-grammy-awards-nominations-set-stage-for-night-of-familiar-faces-fresh-talent/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23
-
-The Recording Academy officially announced the nominations for the 69th annual Grammy Awards on Monday.
-The ceremony will take place Feb. 7 at the Crypto.com Arena and will stream on ABC, Hulu and Disney+.
-
-## [UCLA men’s water polo surges past Stanford 10-7 to claim MPSF championship title](https://dailybruin.com/2026/11/22/ucla-mens-water-polo-surges-past-stanford-10-7-to-claim-mpsf-championship-title/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23
-
-After five years, the MPSF crown has returned to the other side of town.
-No. 3 seed UCLA men’s water polo (22-3, 3-3 MPSF) captured its seventh MPSF championship Sunday afternoon at Uytengsu Aquatics Center, overpowering No.
-
-## [UCLA women’s basketball takes down Tennessee in first road game, stays undefeated](https://dailybruin.com/2026/11/22/ucla-womens-basketball-takes-down-tennessee-in-first-road-game-stays-undefeated/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-23
-
-_This post was updated Nov. 22 at 9:58 p.m._
-On the road, again.
-Coming off an undefeated season-start at home, No. 10 UCLA women’s basketball (6-0) defeated Tennessee (6-1) 90-80 in its first away game of the season at The Summitt in Knoxville, Tennessee.
 
