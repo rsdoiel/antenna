@@ -5,10 +5,57 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>15 Dec 26 05:47 -0800</lastBuildDate>
+    <lastBuildDate>16 Dec 26 06:56 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds</title>
+      <link>https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/</link>
+      <description>
+        <![CDATA[Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.&#160;
+        Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.]]>
+      </description>
+      <source:markdown>Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
+Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.</source:markdown>
+      <dc:creator>Nicholas Mouchawar</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522020</guid>
+      <category>Campus</category>
+      <category>Higher Education</category>
+      <category>News</category>
+      <category>breaking</category>
+      <category>db-story-c1</category>
+      <pubDate>Wed, 16 Dec 2026 12:23:23 +0000</pubDate>
+    </item>    <item>
+      <title>Scouting Report: UCLA’s women’s basketball vs. Duke</title>
+      <link>https://dailybruin.com/2026/12/15/scouting-report-uclas-womens-basketball-vs-duke/</link>
+      <description>
+        <![CDATA[No. 10 UCLA women&#8217;s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women&#8217;s Basketball Showcase.]]>
+      </description>
+      <source:markdown>No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women’s Basketball Showcase.</source:markdown>
+      <dc:creator>Sinclair Richman</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522011</guid>
+      <category>Sports</category>
+      <category>Sports Columns</category>
+      <category>Women&#39;s Basketball</category>
+      <pubDate>Wed, 16 Dec 2026 05:44:21 +0000</pubDate>
+    </item>    <item>
+      <title>UCLA women’s basketball’s 41-game win streak meets Duke’s 3-game skid</title>
+      <link>https://dailybruin.com/2026/12/15/ucla-womens-basketballs-41-game-win-streak-meets-dukes-3-game-skid/</link>
+      <description>
+        <![CDATA[A top 10 team with a year-long win streak. 
+        A top 20 team trying to bounce back from three straight losses. 
+        No. 10 UCLA women&#8217;s basketball (10-0, 1-0 Big Ten) is set to face No.]]>
+      </description>
+      <source:markdown>A top 10 team with a year-long win streak.
+A top 20 team trying to bounce back from three straight losses.
+No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) is set to face No.</source:markdown>
+      <dc:creator>Sinclair Richman</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522005</guid>
+      <category>Sports</category>
+      <category>Women&#39;s Basketball</category>
+      <category>db-story-a</category>
+      <pubDate>Wed, 16 Dec 2026 02:31:53 +0000</pubDate>
+    </item>    <item>
       <title>The attention economy will break</title>
       <link>https://www.niemanlab.org/2026/12/the-attention-economy-will-break/</link>
       <description>
@@ -263,6 +310,7 @@ And the Bruin faithful brought the energy.</source:markdown>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=521984</guid>
       <category>Gymnastics</category>
       <category>Sports</category>
+      <category>db-story-g</category>
       <pubDate>Tue, 15 Dec 2026 07:41:59 +0000</pubDate>
     </item>    <item>
       <title>UCLA administrators dispute DOJ claims of campus antisemitism in court filing</title>
@@ -280,7 +328,7 @@ The motion asked a judge to dismiss the lawsuit, which the DOJ brought against t
       <category>National</category>
       <category>News</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-b</category>
       <pubDate>Tue, 15 Dec 2026 06:57:01 +0000</pubDate>
     </item>    <item>
       <title>Sinclairity: UCLA men’s soccer’s fighting mentality may be the assist it needs next year</title>
@@ -298,6 +346,7 @@ It never made sense to me – both teams want to win, so that can never truly be
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>Sports Columns</category>
+      <category>db-story-c2</category>
       <pubDate>Tue, 15 Dec 2026 04:35:52 +0000</pubDate>
     </item>    <item>
       <title>Sinclairity: With tough matches ahead, now is the time for UCLA women’s basketball to make mistakes</title>
@@ -315,6 +364,7 @@ But with a shortened bench, the Bruins’ task looks even more daunting.</source
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
+      <category>db-story-f2</category>
       <pubDate>Tue, 15 Dec 2026 03:29:47 +0000</pubDate>
     </item>    <item>
       <title>The fractional news leader is coming</title>
@@ -450,7 +500,7 @@ A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.</sour
       <category>Los Angeles</category>
       <category>News</category>
       <category>Science &#38; Health</category>
-      <category>db-story-a</category>
+      <category>db-story-d1</category>
       <pubDate>Mon, 14 Dec 2026 06:13:20 +0000</pubDate>
     </item>    <item>
       <title>Trent Perry’s career high leads UCLA men’s basketball to road win over Washington</title>
@@ -468,7 +518,7 @@ For junior guard Trent Perry, perhaps it did the opposite of create rust.</sourc
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-c1</category>
+      <category>db-story-f1</category>
       <pubDate>Mon, 14 Dec 2026 03:40:54 +0000</pubDate>
     </item>    <item>
       <title>John Summit means business on closing leg of ‘CTRL ESCAPE North America Tour’</title>
@@ -486,7 +536,7 @@ The DJ and producer performed at the LA Memorial Coliseum for night one of the f
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Music</category>
-      <category>db-story-b</category>
+      <category>db-story-i</category>
       <pubDate>Sun, 13 Dec 2026 22:25:13 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball heads north to face Washington in second Big Ten game</title>
@@ -517,7 +567,7 @@ But instead, to save money, Scott came to UCLA, where she eventually lived in th
       <category>Campus</category>
       <category>National</category>
       <category>News</category>
-      <category>db-story-g</category>
+      <category>db-story-h</category>
       <pubDate>Sun, 13 Dec 2026 18:08:10 +0000</pubDate>
     </item>    <item>
       <title>Chap’s Wrap: Let’s talk about the dynasty that is UCLA men’s water polo</title>
@@ -537,7 +587,7 @@ Fast forward 25 wins, an undefeated postseason and the first three-peat in progr
       <category>Men&#39;s Water Polo</category>
       <category>Sports</category>
       <category>Sports Columns</category>
-      <category>db-story-c2</category>
+      <category>db-story-j</category>
       <pubDate>Sun, 13 Dec 2026 04:55:38 +0000</pubDate>
     </item>    <item>
       <title>Chaminade Students Showcase Acting Skills in ‘IHOP After Hours’</title>
@@ -607,7 +657,7 @@ Dr. Michael Greger, an advocate for whole-food and plant-based diets, presented 
       <category>Campus</category>
       <category>News</category>
       <category>Science &#38; Health</category>
-      <category>db-story-f2</category>
+      <category>db-story-g</category>
       <pubDate>Sat, 12 Dec 2026 08:18:01 +0000</pubDate>
     </item>    <item>
       <title>Five players down, 41 wins up: Bruins outrun Roadrunners in 85-40 victory</title>
@@ -625,7 +675,7 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) had 10 hands wrapped behind
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-f1</category>
+      <category>db-story-g</category>
       <pubDate>Sat, 12 Dec 2026 06:48:00 +0000</pubDate>
     </item>    <item>
       <title>Gallery: HOOLIGAN Theatre Company brings back the early 2000s with ‘Mean Girls’ production</title>
@@ -697,7 +747,7 @@ A former Bruin herself, Moenoa played with the squad from 2011 to 2014, helping 
       <category>Sports</category>
       <category>Women&#39;s Volleyball</category>
       <category>breaking</category>
-      <category>db-story-d1</category>
+      <category>db-story-l</category>
       <pubDate>Fri, 11 Dec 2026 22:00:22 +0000</pubDate>
     </item>    <item>
       <title>‘Institutionally irresponsible’: Faculty, students share concerns on UC’s OpenAI deal</title>
@@ -5377,186 +5427,6 @@ If the Bruins could have quit while ahead, they probably would have – right a
       <category>breaking</category>
       <category>db-story-f2</category>
       <pubDate>Wed, 25 Nov 2026 00:23:46 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA must prioritize students’ safety, help fund crosswalk at Gayley and Landfair</title>
-      <link>https://dailybruin.com/2026/11/24/ucla-must-prioritize-students-safety-help-fund-crosswalk-at-gayley-and-landfair/</link>
-      <description>
-        <![CDATA[At the north intersection of Landfair Avenue and Gayley Avenue, students choose between an inconvenient detour and a real-life game of Crossy Road.
-        This path for students walking from apartments to De Neve Holly is one of few connection points between the North Westwood Village and campus.]]>
-      </description>
-      <source:markdown>At the north intersection of Landfair Avenue and Gayley Avenue, students choose between an inconvenient detour and a real-life game of Crossy Road.
-This path for students walking from apartments to De Neve Holly is one of few connection points between the North Westwood Village and campus.</source:markdown>
-      <dc:creator>Brady Mullan</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520942</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-d1</category>
-      <category>db-story-op</category>
-      <pubDate>Tue, 24 Nov 2026 19:51:48 +0000</pubDate>
-    </item>    <item>
-      <title>The Wall Street Journal joins a growing list of publishers disallowing bots by default</title>
-      <link>https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/</link>
-      <description>
-        <![CDATA[One of the world&#8217;s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now disallows all bots by default, the company told Nieman Lab. The new bot permissions apply to all of its free and paid consumer news sites, including The Wall Street Journal, Barron&#8217;s,...]]>
-      </description>
-      <source:markdown>One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now disallows all bots by default, the company told Nieman Lab. The new bot permissions apply to all of its free and paid consumer news sites, including The Wall Street Journal, Barron’s,...</source:markdown>
-      <dc:creator>Andrew Deck</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/32745943965_21ae708a27_o-990x743.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255502</guid>
-      <category>Featured Art</category>
-      <category>Regular post</category>
-      <category>AI</category>
-      <category>bots</category>
-      <category>crawling</category>
-      <category>Dow Jones</category>
-      <category>Greg Lavallee</category>
-      <category>Known Agents</category>
-      <category>News Corp.</category>
-      <category>robots.txt</category>
-      <category>Slate</category>
-      <category>Wall Street Journal</category>
-      <category>WSJ</category>
-      <pubDate>Tue, 24 Nov 2026 19:27:08 +0000</pubDate>
-    </item>    <item>
-      <title>Confident kids, cautious elders: What we get wrong (and right) about who really understands social media algorithms</title>
-      <link>https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms/</link>
-      <description>
-        <![CDATA[Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the algorithm just gets me.” Ask their grandmother, and you’re more likely to get a shrug. The scene fits a story we’ve been telling for years: Young people are &#8220;digital natives&#8221;...]]>
-      </description>
-      <source:markdown>Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the algorithm just gets me.” Ask their grandmother, and you’re more likely to get a shrug. The scene fits a story we’ve been telling for years: Young people are “digital natives”...</source:markdown>
-      <dc:creator>Myojung Chung</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/DeborahLupton-PopChips-CC-990x524.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255488</guid>
-      <category>Regular post</category>
-      <category>algorithms</category>
-      <pubDate>Tue, 24 Nov 2026 15:06:36 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA women’s basketball looks to continue season-high records against St. John’s</title>
-      <link>https://dailybruin.com/2026/11/24/ucla-womens-basketball-looks-to-continue-season-high-records-against-st-johns/</link>
-      <description>
-        <![CDATA[Remaining undefeated is easier when your roster is playing up to its potential.
-        This season, the Bruins have continued to set new ceilings for what their potential is and how high their win streak can reach.]]>
-      </description>
-      <source:markdown>Remaining undefeated is easier when your roster is playing up to its potential.
-This season, the Bruins have continued to set new ceilings for what their potential is and how high their win streak can reach.</source:markdown>
-      <dc:creator>Willa Campion</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520933</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Basketball</category>
-      <category>db-story-b</category>
-      <pubDate>Tue, 24 Nov 2026 08:28:09 +0000</pubDate>
-    </item>    <item>
-      <title>Dress to impress this winter with throwback styles and trendy new pieces</title>
-      <link>https://dailybruin.com/2026/11/23/dress-to-impress-this-winter-with-throwback-styles-and-trendy-new-pieces/</link>
-      <description>
-        <![CDATA[The holiday season is a time for renewal: new traditions, new resolutions and, for many fashion enthusiasts, a new wardrobe.
-        As the curtains close on the muted neutrals of fall, winter will offer a chance to reimagine familiar staples and experiment with new trends.]]>
-      </description>
-      <source:markdown>The holiday season is a time for renewal: new traditions, new resolutions and, for many fashion enthusiasts, a new wardrobe.
-As the curtains close on the muted neutrals of fall, winter will offer a chance to reimagine familiar staples and experiment with new trends.</source:markdown>
-      <dc:creator>Lola Troiano</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520929</guid>
-      <category>Arts</category>
-      <category>Arts Columns</category>
-      <category>Lifestyle</category>
-      <category>db-story-d2</category>
-      <pubDate>Tue, 24 Nov 2026 07:38:29 +0000</pubDate>
-    </item>    <item>
-      <title>They can see everything: UCLA club hosts Elizabeth Holmes, Nathan Fielder lookalike competition</title>
-      <link>https://dailybruin.com/2026/11/23/they-can-see-everything-ucla-club-hosts-elizabeth-holmes-nathan-fielder-lookalike-competition/</link>
-      <description>
-        <![CDATA[<em>This post was updated Nov. 24 at 10:46 p.m.</em>
-        Nathan Fielder spent nearly three hours in A24’s “You Can See Everything” trying to determine whether Elizabeth Holmes was putting on a performance.]]>
-      </description>
-      <source:markdown>_This post was updated Nov. 24 at 10:46 p.m._
-Nathan Fielder spent nearly three hours in A24’s “You Can See Everything” trying to determine whether Elizabeth Holmes was putting on a performance.</source:markdown>
-      <dc:creator>Cheska Dizon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520921</guid>
-      <category>A Closer Look</category>
-      <category>Campus</category>
-      <category>News</category>
-      <category>db-story-j</category>
-      <pubDate>Tue, 24 Nov 2026 07:02:39 +0000</pubDate>
-    </item>    <item>
-      <title>Winner Takes All: The reel rivalry: Film’s fiercest foes face off on the big screen</title>
-      <link>https://dailybruin.com/2026/11/23/winner-takes-all-the-reel-rivalry-films-fiercest-foes-face-off-on-the-big-screen/</link>
-      <description>
-        <![CDATA[Few things bring out a person&#8217;s competitive side quite like a rivalry.
-        Whether it&#8217;s UCLA and the University of Southern California fighting for the Victory Bell or two fictional foes battling on the big screen, the stakes are rarely just about winning.]]>
-      </description>
-      <source:markdown>Few things bring out a person’s competitive side quite like a rivalry.
-Whether it’s UCLA and the University of Southern California fighting for the Victory Bell or two fictional foes battling on the big screen, the stakes are rarely just about winning.</source:markdown>
-      <dc:creator>Audrey Nguyenhuu</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520913</guid>
-      <category>Arts</category>
-      <category>Arts Columns</category>
-      <category>Film &#38; TV</category>
-      <category>db-story-c2</category>
-      <pubDate>Tue, 24 Nov 2026 05:43:15 +0000</pubDate>
-    </item>    <item>
-      <title>Immigration raids, rising costs shape Latino political attitudes</title>
-      <link>https://dailybruin.com/2026/11/23/immigration-raids-rising-costs-shape-latino-political-attitudes/</link>
-      <description>
-        <![CDATA[<em>This post was updated Nov. 24 at 9:32 a.m.</em>
-        Young Latino voters will shape political outcomes in the United States’ future, political experts said at a Tuesday event.]]>
-      </description>
-      <source:markdown>_This post was updated Nov. 24 at 9:32 a.m._
-Young Latino voters will shape political outcomes in the United States’ future, political experts said at a Tuesday event.</source:markdown>
-      <dc:creator>Matthew Firouzi</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520908</guid>
-      <category>National</category>
-      <category>News</category>
-      <category>db-story-i</category>
-      <pubDate>Tue, 24 Nov 2026 03:16:13 +0000</pubDate>
-    </item>    <item>
-      <title>The climate crisis is not gender-blind. California’s lawmakers shouldn’t be either.</title>
-      <link>https://dailybruin.com/2026/11/23/the-climate-crisis-is-not-gender-blind-californias-lawmakers-shouldnt-be-either/</link>
-      <description>
-        <![CDATA[<em>This post was updated Nov. 23 at 7:13 p.m.</em>
-        Lab coat-donning scholars often dominate climate debates.
-        But if recently elected Democrats – especially those in environmentally conscious California – want climate justice when Congress turns blue in January, they should rethink whose perspectives they prioritize when penning climate reform.]]>
-      </description>
-      <source:markdown>_This post was updated Nov. 23 at 7:13 p.m._
-Lab coat-donning scholars often dominate climate debates.
-But if recently elected Democrats – especially those in environmentally conscious California – want climate justice when Congress turns blue in January, they should rethink whose perspectives they prioritize when penning climate reform.</source:markdown>
-      <dc:creator>Nora Gallagher</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520902</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-h</category>
-      <category>db-story-op</category>
-      <pubDate>Tue, 24 Nov 2026 02:56:12 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA women’s volleyball’s Marianna Singletary picked 10th overall in MLV draft</title>
-      <link>https://dailybruin.com/2026/11/23/ucla-womens-volleyballs-marianna-singletary-picked-10th-overall-in-mlv-draft/</link>
-      <description>
-        <![CDATA[Marianna Singletary is going pro.
-        The fifth-year middle blocker was selected 10th overall by the Omaha Supernovas in the Major League Volleyball draft Monday evening.&#160;
-        She will become the fourth Bruin in the league, joining libero Zoe Jarvis, setter Marlie Monserez – who was on the UCLA beach team in 2022 and 2023 – and outside hitter Cheridyn Leverette, who was the first UCLA athlete to be drafted into the league last year.]]>
-      </description>
-      <source:markdown>Marianna Singletary is going pro.
-The fifth-year middle blocker was selected 10th overall by the Omaha Supernovas in the Major League Volleyball draft Monday evening.
-She will become the fourth Bruin in the league, joining libero Zoe Jarvis, setter Marlie Monserez – who was on the UCLA beach team in 2022 and 2023 – and outside hitter Cheridyn Leverette, who was the first UCLA athlete to be drafted into the league last year.</source:markdown>
-      <dc:creator>Kate Bergfeld</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520896</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Volleyball</category>
-      <category>breaking</category>
-      <category>db-story-f2</category>
-      <pubDate>Tue, 24 Nov 2026 02:31:41 +0000</pubDate>
-    </item>    <item>
-      <title>Los Matadores consiguen su primera victoria de la temporada contra la Universidad de Grace</title>
-      <link>https://sundial.csun.edu/226123/sports/los-matadores-consiguen-su-primera-victoria-de-la-temporada-contra-la-universidad-de-grace/</link>
-      <description>
-        <![CDATA[Después de dos derrotas consecutivas, una contra la Universidad de Wichita y otra contra la Universidad Estatal de Kansas, el equipo masculino de baloncesto de la Universidad Estatal de California...]]>
-      </description>
-      <source:markdown>Después de dos derrotas consecutivas, una contra la Universidad de Wichita y otra contra la Universidad Estatal de Kansas, el equipo masculino de baloncesto de la Universidad Estatal de California...</source:markdown>
-      <dc:creator>Matthew Gonzalez, Contributor</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=226123</guid>
-      <category>Featured</category>
-      <category>Sports</category>
-      <category>Sundial En Español</category>
-      <pubDate>Tue, 24 Nov 2026 01:13:30 +0000</pubDate>
     </item>
   </channel>
 </rss>

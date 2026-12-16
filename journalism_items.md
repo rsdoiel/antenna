@@ -1,14 +1,35 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Tue, 15 Dec 2026 10:36:19 GMT
+pubDate: Wed, 16 Dec 2026 12:23:23 GMT
 aggregateOf: "journalism.md"
-dateModified: Tue, 15 Dec 2026 13:47:26 GMT
-itemCount: 372
+dateModified: Wed, 16 Dec 2026 14:56:32 GMT
+itemCount: 364
 generator: antenna/0.2.3
 ---
 
 # Student Paper
+
+## [‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds](https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+
+Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
+Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.
+
+## [Scouting Report: UCLA’s women’s basketball vs. Duke](https://dailybruin.com/2026/12/15/scouting-report-uclas-womens-basketball-vs-duke/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+
+No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women’s Basketball Showcase.
+
+## [UCLA women’s basketball’s 41-game win streak meets Duke’s 3-game skid](https://dailybruin.com/2026/12/15/ucla-womens-basketballs-41-game-win-streak-meets-dukes-3-game-skid/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+
+A top 10 team with a year-long win streak.
+A top 20 team trying to bounce back from three straight losses.
+No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) is set to face No.
 
 ## [The attention economy will break](https://www.niemanlab.org/2026/12/the-attention-economy-will-break/)
 
@@ -132,7 +153,7 @@ The first rule of Breaker is don’t be boring. The second is know your punters 
 
 ## [UCLA gymnastics introduces new members, routines at energy-filled Meet the Bruins](https://dailybruin.com/2026/12/14/ucla-gymnastics-introduces-new-members-routines-at-energy-filled-meet-the-bruins/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
 
 The crowd roared again and again Saturday afternoon in Westwood.
 The occasion felt like a March Madness showdown, not a friendly gymnastics showcase.
@@ -140,14 +161,14 @@ And the Bruin faithful brought the energy.
 
 ## [UCLA administrators dispute DOJ claims of campus antisemitism in court filing](https://dailybruin.com/2026/12/14/ucla-administrators-dispute-doj-claims-of-campus-antisemitism-in-court-filing/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
 
 UCLA administrators filed a motion Monday disputing several claims made by the Department of Justice in a lawsuit alleging the university allowed discrimination against Jewish and Israeli students.
 The motion asked a judge to dismiss the lawsuit, which the DOJ brought against the University in May.
 
 ## [Sinclairity: UCLA men’s soccer’s fighting mentality may be the assist it needs next year](https://dailybruin.com/2026/12/14/sinclairity-ucla-mens-soccers-fighting-mentality-may-be-the-assist-it-needs-next-year/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
 
 “The team that wants it most will win.”
 I used to hate it when my coach said that.
@@ -155,7 +176,7 @@ It never made sense to me – both teams want to win, so that can never truly be
 
 ## [Sinclairity: With tough matches ahead, now is the time for UCLA women’s basketball to make mistakes](https://dailybruin.com/2026/12/14/sinclairity-with-tough-matches-ahead-now-is-the-time-for-ucla-womens-basketball-to-make-mistakes/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
 
 _This post was updated Dec. 14 at 7:40 p.m._
 Facing three top-16 opponents in a row is a challenging task on its own.
@@ -223,14 +244,14 @@ The last fifteen years have seen an admirable progression in newsrooms from payi
 
 ## [Recent LA earthquake should serve as a reminder to prepare, experts say](https://dailybruin.com/2026/12/13/recent-la-earthquake-should-serve-as-a-reminder-to-prepare-experts-say/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-16
 
 The biggest earthquake in the past 10 years impacted Los Angeles in late November, spurring more than 230 aftershocks since.
 A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.
 
 ## [Trent Perry’s career high leads UCLA men’s basketball to road win over Washington](https://dailybruin.com/2026/12/13/trent-perrys-career-high-leads-ucla-mens-basketball-to-road-win-over-washington/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-16
 
 _This post was updated Dec. 13 at 9:11 p.m._
 A week out of game action did little to stifle the Bruins.
@@ -238,7 +259,7 @@ For junior guard Trent Perry, perhaps it did the opposite of create rust.
 
 ## [John Summit means business on closing leg of ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/13/john-summit-means-business-on-closing-leg-of-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
 
 Three booths, two string sextets, six special guests and three-and-a-half outfit changes.
 With his nonstop, energy-filled set, John Summit kept Los Angeles moving all night.
@@ -246,21 +267,21 @@ The DJ and producer performed at the LA Memorial Coliseum for night one of the f
 
 ## [UCLA men’s basketball heads north to face Washington in second Big Ten game](https://dailybruin.com/2026/12/13/ucla-mens-basketball-heads-north-to-face-washington-in-second-big-ten-game/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
 
 The end of finals week marks the beginning of relaxation and the holiday season for most Bruins.
 But the blue and gold on the court are continuing to ramp up their workload.
 
 ## [Trump is targeting Living Learning Communities. Here’s what they mean to residents](https://dailybruin.com/2026/12/13/trump-is-targeting-living-learning-communities-heres-what-they-mean-to-residents/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
 
 UCLA alumnus Jaquesha Scott initially wanted to go to a historically Black college or university for her undergraduate studies.
 But instead, to save money, Scott came to UCLA, where she eventually lived in the Afrikan Diaspora Living Learning Community during her second year.
 
 ## [Chap’s Wrap: Let’s talk about the dynasty that is UCLA men’s water polo](https://dailybruin.com/2026/12/12/chaps-wrap-lets-talk-about-the-dynasty-that-is-ucla-mens-water-polo/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
 
 I am going to start a dialogue.
 Three months ago, I wrote that “We could be witnessing a dynasty in the making.”
@@ -287,20 +308,20 @@ The post [From book to screen: ‘Love Hypothesis’ and rom-com fever](https://
 
 ## [Tree lighting illuminates Westwood for the holidays](https://dailybruin.com/2026/12/12/tree-lighting-illuminates-westwood-for-the-holidays/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
 
 On Nov. 14, The Westwood Village Improvement Association kicked off the holiday season with a tree lighting ceremony in Broxton Plaza. Filmed and edited by James Sisson Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
 
 ## [Eating these 7 foods can help manage chronic pain, according to UCLA Health event](https://dailybruin.com/2026/12/12/eating-these-7-foods-can-help-manage-chronic-pain-according-to-ucla-health-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
 
 A clinical nutrition expert and physician brought his book about dietary fixes for chronic pain to UCLA clinicians Wednesday.
 Dr. Michael Greger, an advocate for whole-food and plant-based diets, presented highlights from his book “How Not to Hurt” to attendees at Ronald Reagan UCLA Medical Center.
 
 ## [Five players down, 41 wins up: Bruins outrun Roadrunners in 85-40 victory](https://dailybruin.com/2026/12/11/five-players-down-41-wins-up-bruins-outrun-roadrunners-in-85-40-victory/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
 
 _This post was updated Dec. 11 at 11:08 p.m._
 There’s shorthanded, and then there’s the Bruins on Friday night.
@@ -308,13 +329,13 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) had 10 hands wrapped behind
 
 ## [Gallery: HOOLIGAN Theatre Company brings back the early 2000s with ‘Mean Girls’ production](https://dailybruin.com/2026/12/11/gallery-hooligan-theatre-company-brings-back-the-early-2000s-with-mean-girls-production/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
 
 HOOLIGAN Theatre Company kicked off its student-run show with a production of “Mean Girls.” Inspired by the 2004 movie and based on the 2018 Broadway musical, this musical comedy follows Cady Heron, a new student at North Shore High, as she navigates the terrain of the school’s most popular clique: The Plastics.
 
 ## [North Westwood Neighborhood Council recap – Dec. 11](https://dailybruin.com/2026/12/11/north-westwood-neighborhood-council-recap-dec-11/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
 
 The North Westwood Neighborhood Council debated the potential resignation of a council member at its December meeting.
 The council, which represents UCLA and Westwood Village, meets on the first Wednesday of every month at UCLA’s Weyburn Terrace.
@@ -327,14 +348,14 @@ After the Major League Baseball Players Association (MLBPA) failed to reach a ne
 
 ## [Westwood residents celebrate Hanukkah at Broxton Plaza event](https://dailybruin.com/2026/12/11/westwood-residents-celebrate-hanukkah-at-broxton-plaza-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-16
 
 Klezmer music and dancing filled Broxton Plaza at Westwood’s “Chanukah LIVE!” event Sunday.
 The event, hosted by synagogue and community center Chabad Wilshire Corridor and the Westwood Village Improvement Association, featured live music, arts and crafts, latkes and sufganiyot – donuts eaten on Hanukkah.
 
 ## [UCLA women’s volleyball names former Bruin Megan Moenoa as first female head coach](https://dailybruin.com/2026/12/11/ucla-womens-volleyball-names-former-bruin-megan-moenoa-as-first-female-head-coach/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-15
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-16
 
 Welcome back to Westwood.
 UCLA women’s volleyball announced Megan Moenoa as the program’s new head coach Friday afternoon. Moenoa will become the first female to helm the Bruins.
@@ -2415,80 +2436,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-27
 
 _This post was updated Nov. 25 at 12:36 a.m._
 If the Bruins could have quit while ahead, they probably would have – right around the start of the third quarter when they led by 22.
-
-## [UCLA must prioritize students’ safety, help fund crosswalk at Gayley and Landfair](https://dailybruin.com/2026/11/24/ucla-must-prioritize-students-safety-help-fund-crosswalk-at-gayley-and-landfair/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-27
-
-At the north intersection of Landfair Avenue and Gayley Avenue, students choose between an inconvenient detour and a real-life game of Crossy Road.
-This path for students walking from apartments to De Neve Holly is one of few connection points between the North Westwood Village and campus.
-
-## [The Wall Street Journal joins a growing list of publishers disallowing bots by default](https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/)
-
-via Nieman Journalism Lab · 2026-11-24, updated 2026-12-03
-
-One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now disallows all bots by default, the company told Nieman Lab. The new bot permissions apply to all of its free and paid consumer news sites, including The Wall Street Journal, Barron’s,...
-
-## [Confident kids, cautious elders: What we get wrong (and right) about who really understands social media algorithms](https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms/)
-
-via Nieman Journalism Lab · 2026-11-24, updated 2026-12-03
-
-Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the algorithm just gets me.” Ask their grandmother, and you’re more likely to get a shrug. The scene fits a story we’ve been telling for years: Young people are “digital natives”...
-
-## [UCLA women’s basketball looks to continue season-high records against St. John’s](https://dailybruin.com/2026/11/24/ucla-womens-basketball-looks-to-continue-season-high-records-against-st-johns/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-27
-
-Remaining undefeated is easier when your roster is playing up to its potential.
-This season, the Bruins have continued to set new ceilings for what their potential is and how high their win streak can reach.
-
-## [Dress to impress this winter with throwback styles and trendy new pieces](https://dailybruin.com/2026/11/23/dress-to-impress-this-winter-with-throwback-styles-and-trendy-new-pieces/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-27
-
-The holiday season is a time for renewal: new traditions, new resolutions and, for many fashion enthusiasts, a new wardrobe.
-As the curtains close on the muted neutrals of fall, winter will offer a chance to reimagine familiar staples and experiment with new trends.
-
-## [They can see everything: UCLA club hosts Elizabeth Holmes, Nathan Fielder lookalike competition](https://dailybruin.com/2026/11/23/they-can-see-everything-ucla-club-hosts-elizabeth-holmes-nathan-fielder-lookalike-competition/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-27
-
-_This post was updated Nov. 24 at 10:46 p.m._
-Nathan Fielder spent nearly three hours in A24’s “You Can See Everything” trying to determine whether Elizabeth Holmes was putting on a performance.
-
-## [Winner Takes All: The reel rivalry: Film’s fiercest foes face off on the big screen](https://dailybruin.com/2026/11/23/winner-takes-all-the-reel-rivalry-films-fiercest-foes-face-off-on-the-big-screen/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-26
-
-Few things bring out a person’s competitive side quite like a rivalry.
-Whether it’s UCLA and the University of Southern California fighting for the Victory Bell or two fictional foes battling on the big screen, the stakes are rarely just about winning.
-
-## [Immigration raids, rising costs shape Latino political attitudes](https://dailybruin.com/2026/11/23/immigration-raids-rising-costs-shape-latino-political-attitudes/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-26
-
-_This post was updated Nov. 24 at 9:32 a.m._
-Young Latino voters will shape political outcomes in the United States’ future, political experts said at a Tuesday event.
-
-## [The climate crisis is not gender-blind. California’s lawmakers shouldn’t be either.](https://dailybruin.com/2026/11/23/the-climate-crisis-is-not-gender-blind-californias-lawmakers-shouldnt-be-either/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-26
-
-_This post was updated Nov. 23 at 7:13 p.m._
-Lab coat-donning scholars often dominate climate debates.
-But if recently elected Democrats – especially those in environmentally conscious California – want climate justice when Congress turns blue in January, they should rethink whose perspectives they prioritize when penning climate reform.
-
-## [UCLA women’s volleyball’s Marianna Singletary picked 10th overall in MLV draft](https://dailybruin.com/2026/11/23/ucla-womens-volleyballs-marianna-singletary-picked-10th-overall-in-mlv-draft/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-24, updated 2026-11-25
-
-Marianna Singletary is going pro.
-The fifth-year middle blocker was selected 10th overall by the Omaha Supernovas in the Major League Volleyball draft Monday evening.
-She will become the fourth Bruin in the league, joining libero Zoe Jarvis, setter Marlie Monserez – who was on the UCLA beach team in 2022 and 2023 – and outside hitter Cheridyn Leverette, who was the first UCLA athlete to be drafted into the league last year.
-
-## [Los Matadores consiguen su primera victoria de la temporada contra la Universidad de Grace](https://sundial.csun.edu/226123/sports/los-matadores-consiguen-su-primera-victoria-de-la-temporada-contra-la-universidad-de-grace/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-24, updated 2026-12-06
-
-Después de dos derrotas consecutivas, una contra la Universidad de Wichita y otra contra la Universidad Estatal de Kansas, el equipo masculino de baloncesto de la Universidad Estatal de California...
 

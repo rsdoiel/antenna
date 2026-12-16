@@ -1,18 +1,48 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Tue, 15 Dec 2026 14:09:13 GMT
+pubDate: Wed, 16 Dec 2026 14:33:35 GMT
 aggregateOf: "small_papers.md"
-dateModified: Tue, 15 Dec 2026 14:55:11 GMT
-itemCount: 86
+dateModified: Wed, 16 Dec 2026 14:58:17 GMT
+itemCount: 81
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://lbpost.com/news/public-defenders-workload-overwhelemed-la-county)
+
+via Long Beach Post · 2026-12-16
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16062416/pub-def-scprbrightspotcdn-931846-wcpxkgdl-945081-XkRLDwRK-1024x676.webp)
+
+Attorneys say they’re juggling dozens — even hundreds — of cases. They say the resulting delays are subverting defendants' rights to a speedy trial.
+
+The post [LA County deputy public defenders say crushing workloads are denying their clients justice](https://lbpost.com/news/public-defenders-workload-overwhelemed-la-county) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [New California law bans 4 ingredients used in common candies. It’s setting a national trend](https://lbpost.com/news/state/red-dye-ban-california-candy-trend)
+
+via Long Beach Post · 2026-12-16
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16060934/032423-peeps-ab418-ap-cm-01-246310-fjk6i0ja-463316-UM26UsiL-1024x682.webp)
+
+Candy makers have already changed recipes to comply with a California law taking effect prohibiting the use of certain additives, including red dye No. 3.
+
+The post [New California law bans 4 ingredients used in common candies. It’s setting a national trend](https://lbpost.com/news/state/red-dye-ban-california-candy-trend) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Pacific Avenue has a deadly reputation. Here’s how it looks since speed cameras went in](https://lbpost.com/news/traffic-safety/speed-cameras/pacific-avenue-speed-cameras-deadly-slow-down-drivers)
+
+via Long Beach Post · 2026-12-15, updated 2026-12-16
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/15143427/15dec26-speed-9121-859078-mx3kg7rh-444495-2nLo5ivu-1024x570.jpg)
+
+If you’ve driven down Pacific Avenue recently, you’ve probably noticed brake lights suddenly start lighting up right around 23rd Street.
+
+The post [Pacific Avenue has a deadly reputation. Here’s how it looks since speed cameras went in](https://lbpost.com/news/traffic-safety/speed-cameras/pacific-avenue-speed-cameras-deadly-slow-down-drivers) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [California Supreme Court hands Newsom a setback in death penalty commutations](https://lbpost.com/news/state/newsom-death-penalty-commutation-supreme-court)
 
-via Long Beach Post · 2026-12-15
+via Long Beach Post · 2026-12-15, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/15060420/121426-death-penalty-court-hearing-ap-cm-01-208109-kqybtkuv-707522-fAStZiQA-1024x682.jpg)
 
@@ -22,7 +52,7 @@ The post [California Supreme Court hands Newsom a setback in death penalty commu
 
 ## [Prosecutors file murder charge against driver accused of going 63 in 25 zone](https://lbpost.com/news/traffic-safety/murder-hit-run-crash-lor-ann-carreon-second-street)
 
-via Long Beach Post · 2026-12-15
+via Long Beach Post · 2026-12-15, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/02/13103218/2-12-26-crosswalk-6-659801-ms7zihia-604814-bw4K6f3p-1024x637.jpg)
 
@@ -32,7 +62,7 @@ The post [Prosecutors file murder charge against driver accused of going 63 in 2
 
 ## [Medi-Cal is changing in 2027. 5 things you need to know about the new rules](https://lbpost.com/news/health/medi-cal-new-rules-elegibility-2027-work-requirements)
 
-via Long Beach Post · 2026-12-12, updated 2026-12-15
+via Long Beach Post · 2026-12-12, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/11095331/121026-central-california-food-bank-lv-cm-05-715373-ly2a38cq-114146-VlkSrEsJ-1024x682.webp)
 
@@ -42,7 +72,7 @@ The post [Medi-Cal is changing in 2027. 5 things you need to know about the new 
 
 ## [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year)
 
-via Long Beach Post · 2026-12-11, updated 2026-12-15
+via Long Beach Post · 2026-12-11, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -52,7 +82,7 @@ The post [Man killed while crossing street in North Long Beach, the city’s 43r
 
 ## [El Niño remains dangerous, but meteorologists are now split on whether it’s strongest on record](https://lbpost.com/news/el-nino/el-nino-strongest-on-record-dangerous)
 
-via Long Beach Post · 2026-12-11, updated 2026-12-15
+via Long Beach Post · 2026-12-11, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114344/king-tide-011-077156-q1en57oc-906484-UeeiK0tQ-1024x648.jpg)
 
@@ -62,7 +92,7 @@ The post [El Niño remains dangerous, but meteorologists are now split on whethe
 
 ## [Long Beach says it won’t invest in companies tied to genocide, ICE or labor and environmental abuses](https://lbpost.com/news/city/divest-companies-genocide-ice-or-labor-environmental-abuses)
 
-via Long Beach Post · 2026-12-11, updated 2026-12-15
+via Long Beach Post · 2026-12-11, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/07154819/07feb24-after-5-673079-c47rnssi-823419-aJH6xoWB-1024x690.jpg)
 
@@ -72,7 +102,7 @@ The post [Long Beach says it won’t invest in companies tied to genocide, ICE o
 
 ## [LA County residents whose bodies went unclaimed were laid to rest. These neighbors honored them](https://lbpost.com/news/la-county-unclaimed-dead-burial-ceremony-2026)
 
-via Long Beach Post · 2026-12-11, updated 2026-12-15
+via Long Beach Post · 2026-12-11, updated 2026-12-16
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/10162555/burial0-036036-jg9nc7h2-307551-FeUiROOI-1024x768.webp)
 
@@ -765,82 +795,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
 San Fernando will face Marquez High School in the CIF Los Angeles City Section Division II championship game Friday, Nov. 27, at 7 p.m. at Birmingham High School. Marquez advanced \[…\]
 
 The post [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Takeaways from an Attempt to Identify Migrants Who Were Lost in the Atlantic](https://sanfernandosun.com/2026/11/24/takeaways-from-an-attempt-to-identify-migrants-who-were-lost-in-the-atlantic/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26323563594267-scaled.jpg?fit=1024%2C683&ssl=1)
-
-By Renata Brito Associated Press TACHOTT, Mauritania (AP) ‚Äî Alexandre Deitos has a grim job: identifying the dead. A criminal forensic investigator with Brazil’s federal police, he has helped put names \[…\]
-
-The post [Takeaways from an Attempt to Identify Migrants Who Were Lost in the Atlantic](https://sanfernandosun.com/2026/11/24/takeaways-from-an-attempt-to-identify-migrants-who-were-lost-in-the-atlantic/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to World’s Largest Wildlife Crossing](https://sanfernandosun.com/2026/11/24/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26315800585680.jpg?fit=1024%2C683&ssl=1)
-
-By Christopher Weber Associated Press AGOURA HILLS, Calif. (AP) — Touring the world’s largest wildlife crossing, Beth Pratt stepped carefully through freshly planted native vegetation and held up her hand for \[…\]
-
-The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to World’s Largest Wildlife Crossing](https://sanfernandosun.com/2026/11/24/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Gasoline prices may be inching down, but some have already canceled Thanksgiving travel plans](https://lbpost.com/news/business/trade-transportation/gas-prices-cancel-thanksgiving-travel)
-
-via Long Beach Post · 2026-11-24, updated 2026-12-01
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/24125836/travel-plans-gas-scprbrightspotcdn-333687-3dohjjkm-326845-UZNwAdCw-1024x768.webp)
-
-Some are canceling trips, some are eating the higher costs.
-
-The post [Gasoline prices may be inching down, but some have already canceled Thanksgiving travel plans](https://lbpost.com/news/business/trade-transportation/gas-prices-cancel-thanksgiving-travel) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Long Beach speed cameras send 130,000 warnings in their first month, city official says](https://lbpost.com/news/traffic-safety/speed-cameras/speed-cameras-130000-warnings-first-month-how-many)
-
-via Long Beach Post · 2026-11-24, updated 2026-12-01
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124859/friday-sept-112026-speed-7-095170-swv0ffns-395558-DbD9XOu9-1024x710.jpg)
-
-A lot of people are getting warnings in the mail from Long Beach's new speed cameras. They'll start sending citations Dec. 7.
-
-The post [Long Beach speed cameras send 130,000 warnings in their first month, city official says](https://lbpost.com/news/traffic-safety/speed-cameras/speed-cameras-130000-warnings-first-month-how-many) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [No foul play suspected after man’s body found floating in marina, Long Beach police say](https://lbpost.com/news/crime/body-marina-long-beach-shoreline-village)
-
-via Long Beach Post · 2026-11-24, updated 2026-12-01
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/07/28133644/0824-shoreline-176-970x489-821844-z9hyujb2-147241-a9Dc0uj2.jpg)
-
-The Los Angeles County Medical Examiner's Office was called to the scene to investigate how the man died and how he ended up in the water.
-
-The post [No foul play suspected after man’s body found floating in marina, Long Beach police say](https://lbpost.com/news/crime/body-marina-long-beach-shoreline-village) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [11th Annual Drumstick Dash Comes to NoHo on Thanksgiving Day](https://sanfernandosun.com/2026/11/24/11th-annual-drumstick-dash-comes-to-noho-on-thanksgiving-day/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/8c9cb005-4923-448d-9c72-83811ffa0793-bP8z3Q.jpg?fit=1024%2C576&ssl=1)
-
-The 11th Annual Drumstick Dash is coming to North Hollywood this Thanksgiving, with more than 8,000 runners and 250 volunteers expected to participate in the combined 5K and 10K event. \[…\]
-
-The post [11th Annual Drumstick Dash Comes to NoHo on Thanksgiving Day](https://sanfernandosun.com/2026/11/24/11th-annual-drumstick-dash-comes-to-noho-on-thanksgiving-day/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [This neon green barge is part of how California is cutting port pollution. Will Congress interfere?](https://lbpost.com/news/this-neon-green-barge-is-part-of-how-california-is-cutting-port-pollution-will-congress-interfere)
-
-via Long Beach Post · 2026-11-24, updated 2026-11-25
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/24085208/pollution-barge-lead-scprbrightspotcdn-741531-grst3nqc-138874-gTgd2gjU-1024x681.webp)
-
-The ports of L.A. and Long Beach are the single largest fixed source of smog in Southern California.
-
-The post [This neon green barge is part of how California is cutting port pollution. Will Congress interfere?](https://lbpost.com/news/this-neon-green-barge-is-part-of-how-california-is-cutting-port-pollution-will-congress-interfere) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/11/23/horoscope-291/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-24, updated 2026-11-25
-
-ARIES (March 21-April 19) This is a good weekend for kicking back and relaxing, Aries. If you feel like hosting, open your home to some guests for even more fun. \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/11/23/horoscope-291/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

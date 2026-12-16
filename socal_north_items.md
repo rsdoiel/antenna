@@ -1,26 +1,114 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Tue, 15 Dec 2026 14:00:00 GMT
+pubDate: Wed, 16 Dec 2026 14:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Tue, 15 Dec 2026 14:55:13 GMT
-itemCount: 276
+dateModified: Wed, 16 Dec 2026 14:58:19 GMT
+itemCount: 269
 generator: antenna/0.2.3
 ---
 
 # SoCal North
 
+## [The ‘First’ L.A. Jazz Festival Collapsed. The Real One Has Always Been Underground.](https://lataco.com/minaret-jazz-winter-festival)
+
+via L. A. Taco · 2026-12-16
+
+While the big L.A. Jazz Festival crashed and burned earlier this year, Yousef Hilmy’s Minaret crew has built the real thing. Its fourth annual Winter Jazz Festival is already underway.
+
+The post [The ‘First’ L.A. Jazz Festival Collapsed. The Real One Has Always Been Underground.](https://lataco.com/minaret-jazz-winter-festival) appeared first on [L.A. TACO](https://lataco.com).
+
+## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://laist.com/news/criminal-justice/la-county-public-defender-workloads-crushing)
+
+via The LAist · 2026-12-16
+
+Attorneys say they’re juggling dozens — even hundreds — of cases. They say the resulting delays are subverting defendants' rights to a speedy trial.
+
+## [US government presses forward with deportations to Iran amid ongoing war](https://laist.com/news/politics/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war)
+
+via The LAist · 2026-12-16
+
+A U.S. deportation flight bound for Iran carrying numerous Iranian immigrants took off in the pre-dawn hours Tuesday, despite the ongoing conflict.
+
+## [Bird poop is the main source of unhealthful bacteria at Santa Monica Pier, new research finds](https://laist.com/news/climate-environment/bird-poop-bacteria-santa-monica-pier-heal-the-bay-research)
+
+via The LAist · 2026-12-16
+
+The study by Heal the Bay makes recommendations for improvements. Experts say you should avoid swimming too close to the pier, though.
+
+## [LAUSD leaders say despite billions in planned cuts, more may be needed to balance budget](https://laist.com/news/education/los-angeles-unified-lausd-budget-update-december-2026)
+
+via The LAist · 2026-12-16
+
+The district is slated to eliminate at least 6,000 jobs, but leaders say more cuts may be coming.
+
+## [New LA City Councilmember Jose Ugarte proposes lottery for free childcare](https://laist.com/news/education/new-la-city-councilmember-jose-ugarte-proposes-lottery-for-free-childcare)
+
+via The LAist · 2026-12-16
+
+L.A. City Councilmember Jose Ugarte introduced a motion Tuesday that would fund a year of childcare for 40 kids in his district in South Los Angeles.
+
+## [Carrying The Dream Forward at the City’s Sixth Annual Dr. Martin Luther King, Jr. Day Unity Walk](https://santaclarita.gov/blog/2026/12/15/carrying-the-dream-forward-at-the-citys-sixth-annual-dr-martin-luther-king-jr-day-unity-walk/)
+
+via City of Santa Clarita · 2026-12-15
+
+Community Invited to Come Together for a Morning of Reflection and Service The City of Santa Clarita invites you to celebrate the life and work of Dr. Martin Luther King, Jr. at the sixth annual Dr. Martin Luther King, Jr. Day Unity Walk on Monday, January 18, 2027, at 9:00 a.m. at Central Park (27150 \[…\]
+
+The post [Carrying The Dream Forward at the City’s Sixth Annual Dr. Martin Luther King, Jr. Day Unity Walk](https://santaclarita.gov/blog/2026/12/15/carrying-the-dream-forward-at-the-citys-sixth-annual-dr-martin-luther-king-jr-day-unity-walk/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [OC Supervisors refuse to back down from John Wayne Airport name change](https://laist.com/news/politics/john-wayne-orange-county-airport-board-of-supervisors-stand-by-name-change)
+
+via The LAist · 2026-12-15, updated 2026-12-16
+
+The Orange County Board of Supervisors heard from some 70 speakers at its Tuesday meeting, most of them angry about the name change.
+
+## [The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?](https://laist.com/news/health/fda-approved-blood-test-for-cancer)
+
+via The LAist · 2026-12-15
+
+The Food and Drug Administration has approved a blood test that checks for signs of dozens of cancer types.
+
+## [From UC to community colleges, student math preparation was under scrutiny in 2026](https://laist.com/news/education/from-uc-to-community-colleges-student-math-preparation-was-under-scrutiny-in-2026)
+
+via The LAist · 2026-12-15
+
+Math, and first-year college students’ preparation for it, was a hot topic for students, professors and administrators in California’s higher education systems this year.
+
+## [Reps. Whitesides and Min Introduce Bill to Strengthen Wildfire Prevention by Combating Destructive Invasive Species](https://whitesides.house.gov/2026/12/15/reps-whitesides-and-min-introduce-bill-to-strengthen-wildfire-prevention-by-combating-destructive-invasive-species/)
+
+via Congressman George Whitesides, district 27 · 2026-12-15
+
+WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Dave Min (D-CA) introduced the Gold-Spotted Oak Borer Eradication and Control Act of 2026, legislation that would establish a federal grant program to help states combat the spread of the gold-spotted oak borer, an invasive beetle that is killing native oak trees, threatening local ecosystems, and \[…\]
+
+## [Raman announces plans for LA’s first city homelessness department](https://laist.com/news/housing-homelessness/raman-announces-plans-for-la-city-homelessness-department)
+
+via The LAist · 2026-12-15
+
+The announcement comes as L.A. prepares to transition away from the troubled Los Angeles Homeless Services Authority.
+
+## [Metro tests long-range electric bus as part of work toward zero-emission fleet](https://thesource.metro.net/metro-tests-long-range-electric-bus-as-part-of-work-toward-zero-emission-fleet/)
+
+via The Source MTA blog · 2026-12-15
+
+One of the biggest challenges in eventually transitioning Metro’s bus fleet to zero-emission vehicles is finding electric buses that can go the distance — literally. Los Angeles County is vast, and then some. Many of our buses travel hundreds of miles a day across very long routes compared to other large transit agencies. Metro needs \[…\]
+
+## [Sherrill Lingel Named Vice President and Director of RAND Project AIR FORCE](https://www.rand.org/news/press/2026/12/sherrill-lingel-named-vice-president-and-director-of.html)
+
+via RAND press releases · 2026-12-15
+
+Sherrill Lingel, a senior engineer with more than 27 years of experience at RAND, will oversee Project AIR FORCE's research agenda and operations, guiding work that informs Air Force and Space Force strategy, planning, and resource decisions.
+
 ## [Everything You Need to Know About the Arts District’s ‘Trans Fight Night’](https://lataco.com/t4t-fight-night)
 
-via L. A. Taco · 2026-12-15
+via L. A. Taco · 2026-12-15, updated 2026-12-16
 
 A demon from the ninth layer of Hell, the personification of Uncle Sam-level Americanism, and Penguin from "Batman" were just a few of the fighters in the ring.
 
 The post [Everything You Need to Know About the Arts District’s ‘Trans Fight Night’](https://lataco.com/t4t-fight-night) appeared first on [L.A. TACO](https://lataco.com).
 
-## [Why LAUSD educators plan to protest at hundreds of schools Tuesday](https://laist.com/news/education/lausd-utla-seiu-aala-protest-december-2026-budget-cuts)
+## [Why unions protested at hundreds of schools Tuesday](https://laist.com/news/education/lausd-utla-seiu-aala-protest-december-2026-budget-cuts)
 
-via The LAist · 2026-12-15
+via The LAist · 2026-12-15, updated 2026-12-16
 
 The district’s major labor unions want to stop an estimated 5,000 jobs from being cut next year.
 
@@ -38,7 +126,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15
+via Vandenberg Base News · 2026-12-15, updated 2026-12-16
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -58,7 +146,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-15
+via Vandenberg Base News · 2026-12-14, updated 2026-12-16
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -76,7 +164,7 @@ The 21-year-old becomes only the second figure skater to win the award in its 96
 
 ## [L.A. TACO’s 2026 ‘Taquero of the Year Award’ Goes To . . .](https://lataco.com/taquero-of-the-year-2026)
 
-via L. A. Taco · 2026-12-14, updated 2026-12-15
+via L. A. Taco · 2026-12-14, updated 2026-12-16
 
 We awarded our 2026 recipient at our first ever L.A. TACO Members Only Holiday Party. This year's favorite taquero humanitarian quietly feeds orphans in Tijuana and cooks free hot meals for residents in Boyle Heights.
 
@@ -90,7 +178,7 @@ Raman takes office in a historic year of king tides and a powerful El Niño.
 
 ## [Investigations Newsletter: Meeting An Attempted Murderer](https://lataco.com/tijuana-attempted-murder)
 
-via L. A. Taco · 2026-12-14, updated 2026-12-15
+via L. A. Taco · 2026-12-14, updated 2026-12-16
 
 This week I drove down to Tijuana in my 1984 Toyota pickup truck to interview a gang member who was arrested for attempted murder 21 years ago.
 
@@ -104,7 +192,7 @@ Trade unionists and activists from Los Angeles went to Olympic headquarters Mond
 
 ## [LAUSD faces a budget crisis. How did the finances get so bad?](https://laist.com/news/education/lausd-financial-budget-challenges-2026)
 
-via The LAist · 2026-12-14
+via The LAist · 2026-12-14, updated 2026-12-15
 
 The district’s planned budget cuts project thousands of job eliminations and potential school closures.
 
@@ -122,7 +210,7 @@ Los Angeles Mayor Nithya Raman released the following remarks, as prepared, afte
 
 ## [Skip the airport traffic: Ride Metro this holiday season](https://thesource.metro.net/skip-the-airport-traffic-ride-metro-this-holiday-season/)
 
-via The Source MTA blog · 2026-12-13
+via The Source MTA blog · 2026-12-13, updated 2026-12-15
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-6.56.22-PM.png?fit=1200%2C674&ssl=1)The holiday travel season is here and Metro is one of the easiest ways to skip the traffic and parking hassles. You can easily and affordably ride to Los Angeles International Airport (LAX), Hollywood Burbank Airport and even Long Beach Airport. Here’s how. How to get to LAX The LAX/Metro Transit Center makes getting to \[…\]
 
@@ -140,7 +228,7 @@ Community groups across the country will hold a 42-second moment of silence for 
 
 ## [How The Pan Afrikan Peoples Arkestra Built the Arts Community in Leimert Park](https://lataco.com/pan-afrikan-peoples-arkestra-leimert-park)
 
-via L. A. Taco · 2026-12-12, updated 2026-12-15
+via L. A. Taco · 2026-12-12, updated 2026-12-16
 
 Two books highlight the jazz, poetry, and art scene in Leimert Park led by Horace Tapscott and the PAPA, which has influenced contemporary jazz musicians such as Kamasi Washington and Miguel Atwood-Ferguson, and poets like author Mike Sonksen.
 
@@ -154,7 +242,7 @@ Uber, which has its own insurance company, is accused of requiring drivers to sh
 
 ## [A Safe and Happy Holiday Season in Santa Clarita](https://santaclarita.gov/blog/2026/12/12/a-safe-and-happy-holiday-season-in-santa-clarita/)
 
-via City of Santa Clarita · 2026-12-12, updated 2026-12-09
+via City of Santa Clarita · 2026-12-12, updated 2026-12-15
 
 By City Manager Ken Striplin The holiday season is here, which means spending time with family and friends, celebrating annual traditions and giving back to those around us. As our City gets ready for the festivities, I encourage everyone to take a few extra precautions to make sure the holidays are as safe as they \[…\]
 
@@ -228,7 +316,7 @@ Nearly 1 in 6 students in California were taught by a teacher who lacked the app
 
 ## [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Flights](https://lataco.com/ice-watch-california-city-retaliation)
 
-via L. A. Taco · 2026-12-11, updated 2026-12-15
+via L. A. Taco · 2026-12-11, updated 2026-12-16
 
 On December 21, actions will take place at airports in the following cities: Seattle, Portland, San Francisco, San Jose, Denver, Sacramento, Los Angeles, Burbank, San Diego, and Stockton. Details are still being finalized.
 
@@ -236,7 +324,7 @@ The post [ICE Watch: Activists Across the U.S. Will Protest ICE’s Secretive Fl
 
 ## [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Available At Whittier’s First Official Cheese Shop](https://lataco.com/kurobuta-jambon-beurre-and-burrata-smothered-disco-fries-now-available-at-whittiers-first-official-cheese-shop)
 
-via L. A. Taco · 2026-12-11, updated 2026-12-15
+via L. A. Taco · 2026-12-11, updated 2026-12-16
 
 The couple behind Uptown Provisions just soft-opened a new stand stocked with cheeses, charcuterie, and a few surprises. It's located inside a brewery, too.
 
@@ -244,7 +332,7 @@ The post [Kurobuta Jambon Beurre and Burrata-Smothered ‘Disco Fries’ Now Ava
 
 ## [What Mexico’s Claudia Sheinbaum Can Teach L.A.’s Nithya Raman About Governing](https://lataco.com/sheinbaum-raman-reform)
 
-via L. A. Taco · 2026-12-11, updated 2026-12-15
+via L. A. Taco · 2026-12-11, updated 2026-12-16
 
 The people who elected Raman do not simply want a different mayor. They want a different city.
 
@@ -288,7 +376,7 @@ The super-strong El Niño is already wreaking havoc worldwide.
 
 ## [5 Things to know about the artworks at Wilshire/La Brea Station](https://thesource.metro.net/5-things-to-know-about-the-artworks-at-wilshire-la-brea-station/)
 
-via The Source MTA blog · 2026-12-10, updated 2026-12-13
+via The Source MTA blog · 2026-12-10, updated 2026-12-15
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/The-Source-Avatar-35.png?fit=1080%2C1080&ssl=1)Your next arts adventure starts with a trip under Wilshire Boulevard! The Metro Art Culture Pass invites you to discover arts and culture destinations along Museum Row (including the new D Line stations), with reloadable TAP cards that unlock special perks at partnering museums. Make it a whole day of adventure to Museum Row by \[…\]
 
@@ -312,7 +400,7 @@ Gadi Eisenkot, a retired general, will be the next Israeli prime minister after 
 
 ## [Reps. George Whitesides and Carol Miller Introduce Bipartisan Bill to Accelerate Deployment of Affordable, Clean, and Reliable Electricity](https://whitesides.house.gov/2026/12/10/reps-george-whitesides-and-carol-miller-introduce-bipartisan-bill-to-accelerate-deployment-of-affordable-clean-and-reliable-electricity/)
 
-via Congressman George Whitesides, district 27 · 2026-12-10
+via Congressman George Whitesides, district 27 · 2026-12-10, updated 2026-12-15
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Carol Miller (R-WV) introduced the bipartisan Investment and Workforce for a Modernized Electrical Grid Act, legislation that lowers the cost of building new nuclear power plants, strengthens America’s energy supply, and trains the skilled workforce needed to build and operate them. Under current law, privately owned \[…\]
 
@@ -342,13 +430,13 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-15
+via Vandenberg Base News · 2026-12-10, updated 2026-12-16
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
 ## [The End of L.A.’s Roscoe’s Era](https://lataco.com/roscoes-chicken-n-waffles-closes)
 
-via L. A. Taco · 2026-12-10, updated 2026-12-15
+via L. A. Taco · 2026-12-10, updated 2026-12-16
 
 Once an era-defining magnet for stars like Stevie Wonder, Kendrick, and Obama, the L.A. icon seemed to stagger after the tragic shooting of PnB Rock, higher prices, declining quality, and allegations of being in Trump’s corner.
 
@@ -356,7 +444,7 @@ The post [The End of L.A.’s Roscoe’s Era](https://lataco.com/roscoes-chicken
 
 ## [Cheers to 39 Years! Santa Clarita is Getting Ready for the Big 4-0!](https://santaclarita.gov/blog/2026/12/10/cheers-to-39-years-santa-clarita-is-getting-ready-for-the-big-4-0/)
 
-via City of Santa Clarita · 2026-12-10, updated 2026-12-09
+via City of Santa Clarita · 2026-12-10, updated 2026-12-15
 
 By Mayor Patsy Ayala Happy Birthday, Santa Clarita! On December 15, our City turned 39-years-old, and while that is certainly something to celebrate, we have our sights set on an even bigger milestone. In 2027, Santa Clarita will celebrate 40 years of Cityhood, and we are planning a yearlong celebration of the people, places and \[…\]
 
@@ -496,7 +584,7 @@ Former Councilmember Jessie Lopez was elected to the California State Assembly i
 
 ## [Reps. Whitesides, Goodlander, Houlahan Introduce Bill to Stop Misuse of Military Housing by the Trump Administration](https://whitesides.house.gov/2026/12/09/reps-whitesides-goodlander-houlahan-introduce-bill-to-stop-misuse-of-military-housing-by-the-trump-administration/)
 
-via Congressman George Whitesides, district 27 · 2026-12-09, updated 2026-12-10
+via Congressman George Whitesides, district 27 · 2026-12-09, updated 2026-12-15
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27), Maggie Goodlander (NH-02), and Chrissy Houlahan (PA-06) introduced the Preventing Abuse of Military Housing Act to increase transparency around Trump Administration officials’ use of military housing intended for servicemembers and their families. While the Secretary of Defense is required by law to pay fair market value rent, \[…\]
 
@@ -564,7 +652,7 @@ AI could displace 10 to 15 percent of labor hours over the next 10 to 15 years. 
 
 ## [Disabled Detainees Subjected To Abuse and Neglect At Imperial Regional Detention Facility, Says New Report](https://lataco.com/disabled-ice-detainees-abused)
 
-via L. A. Taco · 2026-12-08, updated 2026-12-15
+via L. A. Taco · 2026-12-08, updated 2026-12-16
 
 At least two deaths have occurred at this facility under the second Trump administration.
 
@@ -604,7 +692,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-15
+via Vandenberg Base News · 2026-12-08, updated 2026-12-16
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -650,7 +738,7 @@ The Newbury Park-raised band's 'Sweater Weather' is the third song in Spotify hi
 
 ## [Santa Clarita Transit’s Holiday Light Tour is Rolling in the Spirit of the Season](https://santaclarita.gov/blog/2026/12/07/santa-clarita-transits-holiday-light-tour-is-rolling-in-the-spirit-of-the-season/)
 
-via City of Santa Clarita · 2026-12-08, updated 2026-12-09
+via City of Santa Clarita · 2026-12-08, updated 2026-12-15
 
 Experience Holiday Light Displays, Décor and Fun Across the City All aboard! The Santa Clarita Transit annual Holiday Light Tour is ready to transport passengers into a world of holiday wonder! Join us December 18, 19 or 20 for this unique journey across town aboard one of our decorated City buses. This family-friendly tradition showcases \[…\]
 
@@ -678,7 +766,7 @@ Several chemicals derived from the opioid-like plant kratom will be banned under
 
 ## [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santaclarita.gov/blog/2026/12/07/the-cube-brings-a-christmas-carol-to-life-on-ice/)
 
-via City of Santa Clarita · 2026-12-07, updated 2026-12-09
+via City of Santa Clarita · 2026-12-07, updated 2026-12-15
 
 Sixth Annual Holiday Ice Skating Show Returns December 11 and 12             Get ready to experience a beloved holiday classic like never before! The magic of “A Christmas Carol” is coming to The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint, for its Sixth Annual Holiday Skate Show. Watch as talented local \[…\]
 
@@ -686,7 +774,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-15
+via Vandenberg Base News · 2026-12-07, updated 2026-12-16
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -724,7 +812,7 @@ The chicken and waffles joint was founded in Long Beach in 1975.
 
 ## [Celebrating 39 Years of Santa Clarita](https://santaclarita.gov/blog/2026/12/05/celebrating-39-years-of-santa-clarita/)
 
-via City of Santa Clarita · 2026-12-05, updated 2026-12-09
+via City of Santa Clarita · 2026-12-05, updated 2026-12-15
 
 By City Manager Ken Striplin On December 15, 1987, Santa Clarita officially became a City, marking the beginning of a new chapter for our community. Our founders had a clear vision: local decisions should be made by the people who live here, with an emphasis on preserving our quality of life, protecting our neighborhoods and \[…\]
 
@@ -762,7 +850,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-15
+via Vandenberg Base News · 2026-12-05, updated 2026-12-16
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -782,7 +870,7 @@ The high-profile cases underscore persistent fraud in an industry that’s suppo
 
 ## [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/)
 
-via City of Santa Clarita · 2026-12-05, updated 2026-12-09
+via City of Santa Clarita · 2026-12-05, updated 2026-12-15
 
 City of Santa Clarita Processing Nine Applications The City of Santa Clarita received nine applications for the Bouquet Canyon Business Assistance Grant Program. The program was implemented to provide temporary, prospective financial assistance to eligible businesses operating within the designated Bouquet Canyon commercial corridor that experienced a measurable decline in revenue during the Bouquet Canyon \[…\]
 
@@ -816,7 +904,7 @@ Around 97% of the union voted to authorize a strike.
 
 ## [Back Again – Build your FY28 Metro Budget!](https://thesource.metro.net/back-again-build-your-fy28-metro-budget/)
 
-via The Source MTA blog · 2026-12-04, updated 2026-12-13
+via The Source MTA blog · 2026-12-04, updated 2026-12-15
 
 As an LA County resident, you should have a say in where transit dollars are spent. The  FY28 My Metro Budget Activity is back, giving you the opportunity to share your priorities for the upcoming fiscal year.   Safety and security?  Service?  Cleaning?  These spending priorities and more are on the Activity for you to decide. \[…\]
 
@@ -842,7 +930,7 @@ Unsanctioned dumpsites have fouled the Antelope Valley for decades. Officials ha
 
 ## [Go Metro to Botas y Rave in the Park and the best December events in Los Angeles: December 4-6](https://thesource.metro.net/go-metro-to-botas-y-rave-in-the-park-and-the-best-december-events-in-los-angeles-december-4-6/)
 
-via The Source MTA blog · 2026-12-04, updated 2026-12-13
+via The Source MTA blog · 2026-12-04, updated 2026-12-15
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/IMG_4352-scaled.jpg?fit=1200%2C900&ssl=1)Deorro turns Gloria Molina Grand Park into a dance floor, Latino Comics Expo fills MOLAA in Long Beach and Metro Art hosts an artist talk and a poster signing. Hanukkah celebrations and Kings hockey round out the weekend. Metro can get you to all of it. Here’s what’s happening. All Weekend Deorro mixes EDM and \[…\]
 
@@ -882,7 +970,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-15
+via Vandenberg Base News · 2026-12-03, updated 2026-12-16
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -914,7 +1002,7 @@ Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. No
 
 ## [Preserving a Passage Through History: Beale’s Cut](https://santaclarita.gov/blog/2026/12/03/preserving-a-passage-through-history-beales-cut/)
 
-via City of Santa Clarita · 2026-12-03, updated 2026-12-09
+via City of Santa Clarita · 2026-12-03, updated 2026-12-15
 
 By Mayor Laurene Weste There are places in Santa Clarita where history is not simply something we read about in books. It is something we can see, touch and experience firsthand. Tucked away in the rugged hills of Newhall Pass is one of our Valley’s most remarkable historical treasures, Beale’s Cut. This extraordinary passage through \[…\]
 
@@ -1110,7 +1198,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-15
+via Vandenberg Base News · 2026-12-02, updated 2026-12-16
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -1118,7 +1206,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-15
+via Vandenberg Base News · 2026-12-02, updated 2026-12-16
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1126,13 +1214,13 @@ Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
 ## [Following Sustained Pressure from Rep. Whitesides, EPA Issues Relocation Order for Families Near Chiquita Canyon Landfill](https://whitesides.house.gov/2026/12/02/following-sustained-pressure-from-rep-whitesides-epa-issues-relocation-order-for-families-near-chiquita-canyon-landfill/)
 
-via Congressman George Whitesides, district 27 · 2026-12-02, updated 2026-12-10
+via Congressman George Whitesides, district 27 · 2026-12-02, updated 2026-12-15
 
 CASTAIC, CA – Rep. George Whitesides (CA-27) issued the following statement in response to the U.S. Environmental Protection Agency (EPA) Region 9’s order requiring Chiquita Canyon, LLC (Waste Connections) to provide relocation assistance for at-risk residents and implement strict safety and gas collection upgrades following the November 16 pressurized gas and debris release: “Since coming \[…\]
 
 ## [Metro announces changes to Sepulveda Transit Corridor maintenance facility site selection process following community feedback](https://thesource.metro.net/metro-announces-changes-to-sepulveda-transit-corridor-maintenance-facility-site-selection-process-following-community-feedback/)
 
-via The Source MTA blog · 2026-12-02, updated 2026-12-13
+via The Source MTA blog · 2026-12-02, updated 2026-12-15
 
 On October 20, Metro initiated a scoping process for the Sepulveda Transit Corridor Project, which included identification of potential sites for a rail Maintenance and Storage Facility (MSF). The public comment period concluded November 23. Building on the work completed and in response to the more than 6,000 public comments received to date, Metro is changing \[…\]
 
@@ -1216,7 +1304,7 @@ Bob Chesney is staying put after guiding UCLA to a rapid first-year turnaround.
 
 ## [Reps. Whitesides, Harrigan Introduce Bipartisan Bill to Assess Defense Acquisition Reforms](https://whitesides.house.gov/2026/12/01/reps-whitesides-harrigan-introduce-bipartisan-bill-to-assess-defense-acquisition-reforms/)
 
-via Congressman George Whitesides, district 27 · 2026-12-01, updated 2026-12-10
+via Congressman George Whitesides, district 27 · 2026-12-01, updated 2026-12-15
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Pat Harrigan (R-NC) introduced the bipartisan Defense Innovation Act of 2026 to evaluate how the Department of Defense is implementing reforms to the acquisition process. Those reforms are the result of a years-long bipartisan push from Congress and within the Department. Last year, the Department released \[…\]
 
@@ -1260,7 +1348,7 @@ In the most L.A. fashion, there’s a drive to gather wet weather gear because a
 
 ## [How to ride the Metro in the rain this El Niño season](https://thesource.metro.net/how-to-ride-the-metro-in-the-rain-this-el-nino-season/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-13
+via The Source MTA blog · 2026-11-30, updated 2026-12-15
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/pexels-veeterzy-304875-scaled.jpg?fit=1200%2C801&ssl=1)Buses and trains keep rolling when it rains. And let’s be honest: Angelenos don’t exactly drive well in the rain. So, skip the stressful drive and let Metro take you there, dry and cozy. Before I share my Metro-Ologist rainy-day tips, let’s talk about El Niño and what it could mean for our winter. What \[…\]
 
@@ -1317,7 +1405,7 @@ The SAT administrator said hackers likely used AI tools to get into systems stud
 
 ## [New schedules for some Metro bus and rail lines begin Sunday, December 13](https://thesource.metro.net/new-schedules-for-some-metro-bus-and-rail-lines-begin-sunday-december-13/)
 
-via The Source MTA blog · 2026-11-30, updated 2026-12-13
+via The Source MTA blog · 2026-11-30, updated 2026-12-15
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/service-change-image-scaled.jpg?fit=1200%2C799&ssl=1)As part of our usual twice-yearly service updates, Metro is making changes to some bus and rail schedules beginning Sunday, Dec. 13, to improve reliability, better match service to ridership and make connections easier for riders.  The changes include more frequent early-morning B Line trains, revised bus routes to better connect to the K and \[…\]
 
@@ -1421,7 +1509,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-15
+via Vandenberg Base News · 2026-11-28, updated 2026-12-16
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -1461,7 +1549,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-15
+via Vandenberg Base News · 2026-11-27, updated 2026-12-16
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1788,152 +1876,4 @@ via San Fernando Sun · 2026-11-25
 San Fernando will face Marquez High School in the CIF Los Angeles City Section Division II championship game Friday, Nov. 27, at 7 p.m. at Birmingham High School. Marquez advanced \[…\]
 
 The post [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Chumash Artists’ Designs Fly on Banners During Native American Heritage Month](https://www.noozhawk.com/chumash-artists-designs-fly-on-banners-for-native-american-heritage-month/)
-
-via Chumash News · 2026-11-24, updated 2026-12-02
-
-Chumash-inspired artwork is on display throughout Buellton in November as
-part of Native American Heritage Month, with 35 banners installed along
-Highway 246 between Highway 101 and Buellton City Hall.
-
-## [Takeaways from an Attempt to Identify Migrants Who Were Lost in the Atlantic](https://sanfernandosun.com/2026/11/24/takeaways-from-an-attempt-to-identify-migrants-who-were-lost-in-the-atlantic/)
-
-via San Fernando Sun · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26323563594267-scaled.jpg?fit=1024%2C683&ssl=1)
-
-By Renata Brito Associated Press TACHOTT, Mauritania (AP) ‚Äî Alexandre Deitos has a grim job: identifying the dead. A criminal forensic investigator with Brazil’s federal police, he has helped put names \[…\]
-
-The post [Takeaways from an Attempt to Identify Migrants Who Were Lost in the Atlantic](https://sanfernandosun.com/2026/11/24/takeaways-from-an-attempt-to-identify-migrants-who-were-lost-in-the-atlantic/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to World’s Largest Wildlife Crossing](https://sanfernandosun.com/2026/11/24/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing/)
-
-via San Fernando Sun · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/AP26315800585680.jpg?fit=1024%2C683&ssl=1)
-
-By Christopher Weber Associated Press AGOURA HILLS, Calif. (AP) — Touring the world’s largest wildlife crossing, Beth Pratt stepped carefully through freshly planted native vegetation and held up her hand for \[…\]
-
-The post [Over a Freeway Near Los Angeles, Animals Can Roam Safely Thanks to World’s Largest Wildlife Crossing](https://sanfernandosun.com/2026/11/24/over-a-freeway-near-los-angeles-animals-can-roam-safely-thanks-to-worlds-largest-wildlife-crossing/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Chief of Space Gen. Douglas Schiess Visits Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4659692/chief-of-space-gen-douglas-schiess-visits-vandenberg-space-force-base/)
-
-via Vandenberg Base News · 2026-11-24, updated 2026-12-15
-
-During his first visit to Vandenberg Space Force Base, Nov. 20, 2026, the CSO highlighted the critical role every Guardian plays in mission success, the need to build a combat-ready and resilient force, and the importance of delivering advanced space capabilities to the Joint Force.
-
-![Four people stand at a flight line and salute](https://media.defense.gov/2026/Nov/24/2004037943/300/300/0/261120-X-DW038-1032.JPG)
-
-## [LA28 names Phillips 66 its official fuel partner. Critics want the deal canceled](https://laist.com/news/climate-environment/la28-names-phillips-66-its-official-fuel-partner-critics-want-the-deal-canceled)
-
-via The LAist · 2026-11-24
-
-L.A. City Councilmember Katy Yaroslavsky called the corporate sponsorship deal “embarrassing.”
-
-## [Letter From the Editor: The State of Tacos In L.A. In 2026 and Why We Will Stop Ranking Our Guides](https://lataco.com/stop-ranking-guides-2026)
-
-via L. A. Taco · 2026-11-24, updated 2026-12-03
-
-A year in review is a hell of a lot more exciting if measured in tacos.
-
-The post [Letter From the Editor: The State of Tacos In L.A. In 2026 and Why We Will Stop Ranking Our Guides](https://lataco.com/stop-ranking-guides-2026) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Here’s what’s next for businesses displaced by the Inglewood Transit Connector](https://laist.com/news/transportation/whats-next-for-businesses-displaced-by-inglewood-transit-connector)
-
-via The LAist · 2026-11-24
-
-Roughly half the businesses in the shopping center at the corner or Florence Avenue and Market Street are relocating nearby.
-
-## [The Legend of L.A.’s Labor-Inducing Salad, Explained](https://lataco.com/pregnancy-salad-studio-city)
-
-via L. A. Taco · 2026-11-24, updated 2026-12-03
-
-“We have about 5 to 10 pregnant women come in here a day," one server tells us.
-
-The post [The Legend of L.A.’s Labor-Inducing Salad, Explained](https://lataco.com/pregnancy-salad-studio-city) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Reps. Whitesides, Fong, Min Introduce Bill to Protect Federal Wildland Firefighters from Hazardous Smoke](https://whitesides.house.gov/2026/11/24/reps-whitesides-fong-min-introduce-bill-to-protect-federal-wildland-firefighters-from-hazardous-smoke/)
-
-via Congressman George Whitesides, district 27 · 2026-11-24, updated 2026-12-10
-
-WASHINGTON D.C. – Today, Reps. George Whitesides (D-CA), Vince Fong (R-CA), and Dave Min (D-CA) introduced the Healthy Lungs for Heroes Act to establish respiratory protection standards for federal wildland firefighters. Wildland firefighters are regularly exposed to hazardous smoke and airborne pollutants while protecting communities from wildfires, putting them at risk for serious long-term health \[…\]
-
-## [Trump administration rescinds mandatory pay hikes, benefits requirements for Head Start](https://laist.com/news/education/early-childhood-education-pre-k/trump-administration-rescinds-mandatory-pay-hikes-benefits-requirements-for-head-start)
-
-via The LAist · 2026-11-24
-
-The administration has rescinded a rule that required that Head Start staff be paid wages that cover the cost of living and gave them pay parity with public school teachers.
-
-## [11th Annual Drumstick Dash Comes to NoHo on Thanksgiving Day](https://sanfernandosun.com/2026/11/24/11th-annual-drumstick-dash-comes-to-noho-on-thanksgiving-day/)
-
-via San Fernando Sun · 2026-11-24, updated 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/8c9cb005-4923-448d-9c72-83811ffa0793-bP8z3Q.jpg?fit=1024%2C576&ssl=1)
-
-The 11th Annual Drumstick Dash is coming to North Hollywood this Thanksgiving, with more than 8,000 runners and 250 volunteers expected to participate in the combined 5K and 10K event. \[…\]
-
-The post [11th Annual Drumstick Dash Comes to NoHo on Thanksgiving Day](https://sanfernandosun.com/2026/11/24/11th-annual-drumstick-dash-comes-to-noho-on-thanksgiving-day/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [What the blue wave could mean for California’s economy](https://laist.com/news/politics/what-the-blue-wave-could-mean-for-california-economy)
-
-via The LAist · 2026-11-24
-
-A Democrat-controlled Congress could force policy changes that affect the state’s agriculture, wine, tech and other industries.
-
-## [This neon green barge is part of how California is cutting port pollution. Will Congress interfere?](https://laist.com/news/climate-environment/la-long-beach-port-pollution-capture-at-berth-clean-ship-waiver-congress)
-
-via The LAist · 2026-11-24, updated 2026-11-25
-
-Stax Engineering boats can suck nitrogen oxide directly out of ships' smokestacks, a key piece of the puzzle for reducing smog generated at the ports of L.A. and Long Beach.
-
-## [Judge sanctions outgoing LA city attorney, orders forensic search of her devices](https://laist.com/news/criminal-justice/la-city-attorney-hydee-feldstein-soto-sanctions-device-search)
-
-via The LAist · 2026-11-24, updated 2026-11-25
-
-A fired prosecutor has sued, saying Hydee Feldstein Soto punished her for speaking up against wrongdoing. A judge recently found the city's top lawyer dodged a court order.
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/11/23/horoscope-291/)
-
-via San Fernando Sun · 2026-11-24, updated 2026-11-25
-
-ARIES (March 21-April 19) This is a good weekend for kicking back and relaxing, Aries. If you feel like hosting, open your home to some guests for even more fun. \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/11/23/horoscope-291/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Trump targets Newsom and Democrats in Justice Department speech focused on violent crime](https://laist.com/news/criminal-justice/trump-targets-newsom-and-democrats-in-justice-department-speech-focused-on-violent-crime)
-
-via The LAist · 2026-11-24
-
-President Donald Trump condemned California Gov. Gavin Newsom’s decision to commute hundreds of death sentences in the state.
-
-## [UCLA: QB Ty Dieffenbach has a chance to play vs USC in regular-season finale](https://laist.com/news/arts-and-entertainment/ucla-qb-ty-dieffenbach-has-a-chance-to-play-vs-usc-in-regular-season-finale)
-
-via The LAist · 2026-11-24
-
-UCLA is optimistic quarterback Ty Dieffenbach could play when the 10th-ranked Bruins host No. 15 Southern California.
-
-## [Legal fight over 20,000 California ballots ends as appeals court OKs DOJ dismissal](https://laist.com/news/politics/legal-fight-over-20-000-california-ballots-ends-as-appeals-court-oks-doj-dismissal)
-
-via The LAist · 2026-11-24
-
-A federal appeals court on Monday approved the Justice Department’s bid to dismiss its own lawsuit that sought to pause California from counting roughly 20,000 ballots.
-
-## [Gasoline prices may be inching down, but some have already canceled Thanksgiving travel plans](https://laist.com/news/los-angeles-activities/gasoline-prices-may-be-inching-down-but-some-have-already-canceled-thanksgiving-travel-plans)
-
-via The LAist · 2026-11-24
-
-Some are canceling trips, some are eating the higher costs.
-
-## [LA considers taxpayer-funded rent freeze for some senior and disabled tenants](https://laist.com/news/housing-homelessness/los-angeles-city-council-housing-rent-freeze-proposal-senior-elderly-disabled-tenants-landlords)
-
-via The LAist · 2026-11-24
-
-Some LA leaders want the city to copy a program that shields many senior and disabled New Yorkers from rent hikes.
-
-## [California and other states sue to block Trump housing rule that could split up immigrant families](https://laist.com/news/housing-homelessness/california-states-sue-block-trump-housing-rule-immigrant-families)
-
-via The LAist · 2026-11-24
-
-The new rule barring mixed status families from federal housing aid is set to go into effect next month. Here's how to tell whether it applies to your household.
 

@@ -1,34 +1,213 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Tue, 15 Dec 2026 10:30:32 GMT
+pubDate: Wed, 16 Dec 2026 11:04:36 GMT
 aggregateOf: "libraries.md"
-dateModified: Tue, 15 Dec 2026 13:47:30 GMT
-itemCount: 83
+dateModified: Wed, 16 Dec 2026 14:56:42 GMT
+itemCount: 87
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
+
+via Library Jounral · 2026-12-16
+
+Note: The EPA’s archive site will be taken offline on December 31, 2026.  EPA Archive Search from the Internet Archive’s Wayback Labs provides access by page title, name, and web address to over 2.5 million EPA web pages. Additionally. over 2.4 million can also be searched by the text found on the web page or \[…\]
+
+The post [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [All Hands, No Judgment: Is AI Really a Team Member?](https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/)
+
+via Scholarly Kitchen · 2026-12-16
+
+Could thinking of AI as a team member help us deploy it, and delegate to it, more effectively as a resource? Or is anthropomorphism problematic and irresponsible?
+
+The post [All Hands, No Judgment: Is AI Really a Team Member?](https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Legal Risks in Web Preservation](https://archive.org/details/future-knowledge-episode-48)
+
+via Future Knowledge Podcast · 2026-12-16
+
+The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content is accessed and reused, libraries, archives, and researchers face growing legal and practical challenges to preserving the web.
+
+In this episode, we bring you a session from the Charleston Conference’s annual Long Arm of the Law series, focused on the legal risks of AI and web scraping. Moderated by Ann Okerson of the Offline Internet Consortium, the panel features Lila Bailey, Senior Policy Counsel at the Internet Archive; Jack Bernard, Associate General Counsel at the University of Michigan; and Dave Hansen, Future Knowledge co-host and executive director of Authors Alliance, exploring the legal landscape surrounding web preservation, automated access, and the reuse of online content.
+
+This conversation was recorded on 11/06/2026. Many thanks to the Charleston Conference organizers for letting us put the conversation out on the Future Knowledge podcast.
+
+Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
+
+## [November/December 2026](https://www.arl.org/our-priorities/advocacy-public-policy/public-policy-briefing/november-december-2026/)
+
+via Association of Research Libraries News · 2026-12-15
+
+Last Updated on December 15, 2026, 3:04 pm ET ARL Public Policy Briefing (November/December 2026) A continuing resolution (CR) signed by President Trump on Saturday will fund the US government...
+
+The post [November/December 2026](https://www.arl.org/our-priorities/advocacy-public-policy/public-policy-briefing/november-december-2026/) appeared first on [Association of Research Libraries](https://www.arl.org).
+
+## [OA Compliance: Metadata validator (RIOXX)](https://blog.core.ac.uk/2026/12/15/oa-compliance-metadata-validator-rioxx/)
+
+via CORE blog · 2026-12-15
+
+Aligning with established metadata practices is key for the interoperability of your repository with external systems and for meeting FAIR principles. Funders increasingly mandate the use of established metadata profiles. CORE gets information from repositories in a variety of standards. The standards that CORE supports include Dublincore, OpenAire Guidelines, and RIOXX. The point of the … [Continue reading OA Compliance: Metadata validator (RIOXX)](https://blog.core.ac.uk/2026/12/15/oa-compliance-metadata-validator-rioxx/)
+
+## [The One with the Hard to Say Acronyms: JUMBF, TOML and More Entries Join the Sustainability of Digital Formats](https://blogs.loc.gov/thesignal/2026/12/jumbf_toml_and_more/)
+
+via Library of Congress · 2026-12-15, updated 2026-12-16
+
+This post is the 10th in the File Format Friends series and highlights new entries in the Sustainability of Digital Formats resource throughout 2026. These include entries broadly supporting AI-documentation efforts as well as updates to some long time favorites.
+
 ## [Guest Post — What Should Research Assessment Reward in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/)
 
-via Scholarly Kitchen · 2026-12-15, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-15, updated 2026-12-16
 
 AI will continue to change how research is conducted and assessed. Responsible assessment can help determine whether checking its outputs becomes valued scientific work or an additional burden undertaken at a researcher’s own expense.
 
 The post [Guest Post — What Should Research Assessment Reward in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 
+## [Learning about editors’ interactions with scholarly metadata](https://www.crossref.org/blog/learning-about-editors-interactions-with-scholarly-metadata/)
+
+via Crossref Blog · 2026-12-15
+
+Last year, [we wrote about](https://doi.org/10.64000/5b55v-gp524) our interest in engaging with the editorial community to understand how and where this community interacts with scholarly metadata in their workflows. In the first half of this year, we conducted online workshops with participants who work in a variety of editorial and publishing roles, to explore this process. In this blog we present some of the key themes that emerged from our conversations.
+
+### Background
+
+Editorial teams have a central role in upholding research integrity with the quality-control they engender in the peer review and manuscript management process, which is also when metadata is collected and deposited. Previous conversations about our [role in research integrity](https://doi.org/10.64000/3b445-2zr32); and [the value of metadata for the integrity of the scholarly record](https://doi.org/10.64000/5b55v-gp524) have highlighted that not all types of editors may be completely tuned in to the benefits of metadata, especially pertaining to its role in preserving the integrity of the scholarly record.
+
+To gain a deeper understanding of editors’ perspectives on this topic, we wanted to understand:
+
+- What do different editorial workflows look like?
+- How and where do editors interact with scholarly metadata?
+
+Between March and June 2026, we conducted 14 online workshops whereby we engaged with 51 participants. 48 of those were affiliated with Crossref member organisations. 40 participants were affiliated with small Crossref members (defined here as organisations with less than USD 1 million in total publishing revenue or expenses) and therefore that group contributed to the majority of the insights. Participants held a diversity of roles, including being managing editors, linguistic editors, associate or assistant editors, technical editors, but also others, who were not in an editorial role but instead were involved in their organisation’s publishing workflow. Additionally, we also held in-person sessions at the [Crossref Bangkok](https://doi.org/10.64000/7v1d7-73f25) and [Crossref São Paolo](https://doi.org/10.64000/9mvqq-31278) events.
+
+In the workshops, we first introduced what scholarly metadata is and some examples of common metadata elements. Then we shared an example of an editorial workflow that illustrates the different stages that a journal article may pass through and the metadata elements that editors might interact with at each of those stages.
+
+![The editorial workflow diagram annotated in red with two added stages: editorial assessment before submission moves to peer review, and language editing between acceptance and production.](https://www.crossref.org/images/blog/2026/editorial1.png)
+
+An editorial workflow that illustrates the different stages that a journal article may pass through.
+
+The attendees were invited to compare their own workflow with this example by adding comments on how the workflow they are familiar with is similar to or different from the example we presented. They were asked to consider the following questions:
+
+- Does this look like the workflow that you are familiar with? What is missing or extra? Which part of the workflow do you interact with?
+- Do you see any of these metadata elements? In which part of the workflow?
+- Do you use any of the metadata for assessing the integrity of the work? In what way?
+
+### Summary of findings
+
+### Uniformity in workflows
+
+Most attendees reported being familiar with our schematic workflow and agreed that theirs was very similar. There were some nuances associated with workflows:
+
+- The tools that facilitate the editorial process can be quite varied, ranging from the use of set workflows in dedicated software (whether that’s in proprietary or open manuscript management and publishing platforms), to exchanging information over emails or being markdown-based.
+- An editorial assessment stage can be present before manuscripts are sent for peer review. During this stage an editor may assess the manuscript for its suitability to the journal before sending it on to the peer reviewers. In some cases, this can also involve sending the manuscript back to the authors to improve it based on the comments from the editors.
+- A language-editing stage after manuscript acceptance. This stage can variously involve checking the manuscript for linguistic aspects, polishing it per journal requirement, and sending it to the author for filling-in missing information.
+- Workflows for data-heavy journals can include a data-curation stage before the manuscript is sent for peer review.
+- Manuscripts may be occasionally rejected after acceptance in cases where malpractices or ethical concerns are found after the peer review process and cannot be resolved to the editor’s satisfaction.
+
+![Differences in workflow](https://www.crossref.org/images/blog/2026/editorial2.png)
+
+Participants additions to our exaple workflow.
+
+### Experience in different stages of editorial workflows
+
+The attendees in our workshops had experience with different aspects of that workflow.
+They fell into the below categories:
+
+1. Interaction with the entire workflow, from submission up to acceptance or production
+2. Interaction during the peer-review process
+3. Interaction during the post-acceptance stages (production and/or post-production stages)
+4. Interaction during the language-editing stage
+5. Interaction during the submission and peer-review stage
+
+Some participants did not have an editorial role themselves but had supervisory roles for multiple journals or portfolios.
+
+### Current engagement with metadata
+
+The metadata elements most commonly mentioned by participants as being collected during submission included titles, author names, abstracts, affiliations, and keywords. Out of these, keywords are currently not accepted in the Crossref schema. Our [metadata advisory group](https://www.crossref.org/working-groups/metadata-advisory/) is currently working on this and we will be seeking feedback from the community around this next year.
+
+[ORCID](https://orcid.org/) iDs, which are persistent identifiers for authors and other contributors, are often not mandatory for all authors and are generally captured for the corresponding and/or the first author. [References](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/references/) are another element that many attendees mentioned being collected in their workflows. It’s important to note that coverage of these metadata elements is still far from complete in our metadata corpus, with 13% of records including ORCID IDs and 44% including reference metadata. So while many editors are experienced in this area, we would like to work with them to advocate for more prolific registration of key metadata with Crossref records.
+
+Several attendees displayed familiarity with the license under which work in their journals is published, for example CC-BY, but it was not clear whether they were also registering this licensing information in their metadata.
+
+Some attendees mentioned interacting with metadata during the manuscript acceptance or production stage. This includes checking for key metadata that may be missing. If any information changes as a result of the peer-review process or after proofreading, for example, author names, affiliation information, or funding information, the metadata is then updated accordingly.
+
+While metadata can be important indicators of integrity, there are strong practical concerns leading to relatively late collection of those in the manuscript management process. The importance of sending up-to-date metadata to downstream services and minimising efforts for authors during submission were highlighted as reasons for checking and collecting metadata at the last step of the workflow.
+
+Editors working in the post-acceptance stages are often involved with assignment of DOI and deposition of metadata. This ties-in with what we know about working with metadata [being seen as part of the production workflow](https://doi.org/10.64000/3b445-2zr32).
+
+Experience with metadata on post-publication updates were varied. More participants had experience with processing corrections, and fewer experienced working with retractions.
+
+### Engagement with metadata for assessing integrity
+
+Many participants noted using plagiarism checking tools during their workflows. We also heard from some that they use author names and their ORCID iDs to check for varying pieces of information: publication history, correct affiliations, history of any sanctions, and for any relation with reviewers. Some editors check references for whether they have been cited correctly, whether they are genuine, whether they have a DOI.
+
+While some of our larger publisher members use metadata directly or tools that incorporate metadata for research integrity investigations, many participants reported no interaction with metadata for assessing integrity and expressed interest in learning more about how it can be leveraged in this context.
+
+### Common gaps
+
+#### ROR IDs
+
+A large segment of the attendees reported not collecting [Research Organization Registry (ROR)](https://ror.org/) IDs as part of metadata in their workflows. The reasons for this included less familiarity and awareness about ROR IDs in the community, less uptake of ROR IDs in their country, and the version of OJS being used by them not supporting the ROR plugin.
+
+ROR IDs can be crucial in disambiguating author affiliations, and credibly linking contributors with their research institutions, thereby providing a strong signal of trust (while supporting institutions in their research assessment and evaluation activities). We are aware that not all submission systems support ROR IDs yet, but it is possible to provide ROR IDs by [adding them to JATS XML](https://ror.readme.io/docs/jats) or depositing them via our helper tool, [Metadata Manager](https://www.crossref.org/documentation/register-maintain-records/metadata-manager/).
+
+#### Rarity of peer-review and related metadata
+
+Engagement with peer review metadata did not come up as much in these conversations. Interaction with reviewer information came up in the context of reviewer names and their ORCID iDs being used for recognition of reviewers for their services. So while reviewer names and their ORCID iDs might be captured internally for this purpose, this information is seldom registered with Crossref as metadata.
+
+Crossref schema allows peer reviews to be registered as a content type, and [supports elements related to peer review](https://www.crossref.org/documentation/schema-library/markup-guide-record-types/peer-reviews/) such as names and roles of reviewers, review date, type, recommendation, and relationship to link reviews with the work that was reviewed. This metadata [can be crucial for assessing integrity of work](https://doi.org/10.5281/zenodo.19695957) by transparently linking authors, reviewers, and the work that is reviewed.
+
+#### Relationships
+
+Relationship metadata is a combination of information about the work that allows to situate it in relation to other entities in the ecosystem. In the Crossref schema, it’s possible to link research outputs to their translations, versions, reviews, preprints, and more, via [relationship metadata](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/relationships). With the exception of references and affiliations which editors mentioned interacting with, other types of relationship metadata were less familiar to them.
+
+There was a mixed degree of awareness around how versions (e.g. translations) need a separate DOI and how and whether they should be linked to related works.
+
+The low interaction and awareness about this metadata amongst editors could be because these relationships are established during the metadata registration process so collecting it may by-pass the editorial stage entirely. However, this metadata is particularly [helpful when assessing the integrity of a research output](https://doi.org/10.5281/zenodo.19695957).
+
+#### Funding information
+
+Funding metadata is a type of relationship too. When it came to interaction with funding information, many participants stated that funding information is captured as part of the acknowledgement section of the manuscript and this is a way they interacted with it. A minority reported no interaction with funding information.
+
+Structured funding metadata can capture several features of financial support such as name of the funder, the funder identifier, the award number, and in an increasing number of cases – the grant DOI. Capturing and depositing such granular metadata helps establish links between research work and the financial support behind it, and acts as signals of transparency. In our upcoming schema, we will also include [statements where funding acknowledgements](https://doi.org/10.64000/5h9y8-d9z22) will be accepted.
+
+We also learnt of other interesting information editors are interacting with, such as additional acknowledgement roles, e.g. translation and proofreading, subject-specific classification
+systems, and information on ethics approval.
+
+### Looking ahead
+
+Our aim was to start a conversation with editors to explore their current level of engagement with and awareness of metadata. Most of the participants work with journals but a small proportion also worked on preprints or monographs. The information summarised in this blog mostly pertains to what we heard about journal workflows and in the future, we can look more closely at other workflows.
+
+As these and [some of the previous conversations](https://www.crossref.org/categories/metadata-awards) with the community reveal, larger publisher members appear to have integrated rich metadata into their workflows, actively leveraging it for research integrity tools and investigations. At the same time, it’s clear that not all of our members are using metadata as a tool for assessing integrity and there is potential there to better leverage its benefits.
+
+Editors and publishers also seem to be reliant on their submission systems for what can be captured as metadata, what is then passed on to Crossref, and what percolates downstream for use by the wider community – we will collaborate with [our accredited service providers](https://www.crossref.org/community/service-providers/) to ensure the value of rich metadata is more widely understood and that those platforms keep up with the needs of our community.
+
+Using what we have learnt from these conversations, we plan to continue our engagement with the editorial community. We will focus on spotlighting the metadata elements which are important trust signals but are not being leveraged fully in the editorial workflows yet.
+
+### Acknowledgements
+
+We are thankful to all the participants who shared their experiences in these workshops, Scott Edmunds for organising and leading some of these conversations, and Christine Ferguson for sharing initial insights on how editors use metadata.
+
+### References
+
+1. Amdekar, M., Ferguson C. (2025). Metadata in editorial workflows. Crossref. [https://doi.org/10.64000/5b55v-gp524](https://doi.org/10.64000/5b55v-gp524)
+2. Bartell, A. (2023). ISR part four: Working together as a community to preserve the integrity of the scholarly record. Crossref. [https://doi.org/10.64000/3b445-2zr32](https://doi.org/10.64000/3b445-2zr32)
+3. Amdekar, M., Chen, X., Cousijn, H., El-Gebali, S., Feeney, P., Hendricks, G., & Stathis, K. (2026). Why metadata matters for research integrity and how to contribute. Zenodo. [https://doi.org/10.5281/zenodo.19695957](https://doi.org/10.5281/zenodo.19695957)
+
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-15
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-16
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
 ## [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/)
 
-via Association of Research Libraries News · 2026-12-14
+via Association of Research Libraries News · 2026-12-14, updated 2026-12-15
 
-Last Updated on December 14, 2026, 5:49 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 15, 2026, 5:38 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -42,7 +221,7 @@ The post [Coming January 1: A Culinary Classic Enters the Public Domain](https:/
 
 ## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-14
+via Library Jounral · 2026-12-14, updated 2026-12-16
 
 The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
 
@@ -58,7 +237,7 @@ The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-cont
 
 ## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
 
-via Library Jounral · 2026-12-14
+via Library Jounral · 2026-12-14, updated 2026-12-16
 
 From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
 
@@ -66,13 +245,13 @@ The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
-via Invest In Open · 2026-12-14
+via Invest In Open · 2026-12-14, updated 2026-12-16
 
 Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
 
 ## [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/)
 
-via Scholarly Kitchen · 2026-12-14
+via Scholarly Kitchen · 2026-12-14, updated 2026-12-16
 
 The SSP EPIC Awards are now accepting submissions to honor the dedication and innovation advancing the industry. With the January 15th deadline for submissions quickly approaching, we checked in with past winners to share what winning the EPIC awards meant to their teams.
 
@@ -80,13 +259,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-15
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-16
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-14
+via Library Jounral · 2026-12-11, updated 2026-12-16
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -104,7 +283,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-14
+via Library Jounral · 2026-12-11, updated 2026-12-16
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -112,7 +291,7 @@ The post [Library of Congress Announces Creation of Library of Congress Subject 
 
 ## [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/)
 
-via Scholarly Kitchen · 2026-12-11, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-11, updated 2026-12-16
 
 What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers.
 
@@ -207,7 +386,7 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-14
+via Front Matter Blog · 2026-12-10, updated 2026-12-16
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -221,7 +400,7 @@ The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.or
 
 ## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
 
-via Library of Congress · 2026-12-10
+via Library of Congress · 2026-12-10, updated 2026-12-16
 
 Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
 
@@ -235,13 +414,13 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-15
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-16
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
 ## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
 
-via Scholarly Kitchen · 2026-12-10, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-10, updated 2026-12-16
 
 SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
 
@@ -303,7 +482,7 @@ Please see the [formal motions](https://www.crossref.org/board-and-governance/#m
 
 ## [Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
 
-via CORE blog · 2026-12-09
+via CORE blog · 2026-12-09, updated 2026-12-15
 
 Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 … [Continue reading Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)
 
@@ -317,7 +496,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-14
+via Library Jounral · 2026-12-09, updated 2026-12-16
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -341,7 +520,7 @@ The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scient
 
 ## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-14
+via Library Jounral · 2026-12-09, updated 2026-12-16
 
 The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
 
@@ -349,7 +528,7 @@ The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “R
 
 ## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
 
-via Scholarly Kitchen · 2026-12-09, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-09, updated 2026-12-16
 
 Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
 
@@ -385,7 +564,7 @@ Crossref is a not-for-profit membership organisation that runs open infrastructu
 
 ## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-14
+via Library Jounral · 2026-12-08, updated 2026-12-16
 
 From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
 
@@ -401,7 +580,7 @@ The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit
 
 ## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-14
+via Library Jounral · 2026-12-08, updated 2026-12-16
 
 New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
 
@@ -409,7 +588,7 @@ The post [New Higher Education Report From PEN America Finds Deeper Censorship o
 
 ## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
 
-via Scholarly Kitchen · 2026-12-08, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-08, updated 2026-12-16
 
 AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
 
@@ -451,7 +630,7 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-14
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-15
 
 Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -467,9 +646,9 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-14
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-15
 
-Last Updated on December 7, 2026, 2:50 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
+Last Updated on December 15, 2026, 12:35 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
 The post [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -483,7 +662,7 @@ The post [AI-conducted peer review surpasses the best human reviews](https://blo
 
 ## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
 
-via Library Jounral · 2026-12-07, updated 2026-12-14
+via Library Jounral · 2026-12-07, updated 2026-12-16
 
 Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
 
@@ -499,13 +678,13 @@ The post [Biden’s Presidential Center to Be Housed at Wilmington Public Librar
 
 ## [Surfacing Memories of the Early Internet In Our Web Archives](https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/)
 
-via Library of Congress · 2026-12-07, updated 2026-12-10
+via Library of Congress · 2026-12-07, updated 2026-12-16
 
 In this guest post by Digital Collection Specialist Amanda Lehman, learn about examples of National Book Festival attendees' early Internet memories found in the Library's web archives.
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-16
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -529,7 +708,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-16
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -569,7 +748,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-16
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -635,7 +814,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-14
+via Front Matter Blog · 2026-12-02, updated 2026-12-16
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
@@ -663,7 +842,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-14
+via Invest In Open · 2026-12-02, updated 2026-12-16
 
 Status
 Active
@@ -680,13 +859,13 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-14
+via Invest In Open · 2026-12-02, updated 2026-12-16
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-16
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -694,7 +873,7 @@ The post [Ask the Chefs: How Do You Stay Informed and Access Information Network
 
 ## [Public Domain Film Contest](https://archive.org/details/future-knowledge-episode-47)
 
-via Future Knowledge Podcast · 2026-12-02
+via Future Knowledge Podcast · 2026-12-02, updated 2026-12-16
 
 What happens when filmmakers take works from the public domain and transform them into something entirely new? The Internet Archive’s annual Public Domain Film Contest brings together creators who find unexpected inspiration in classic films, music, and art.
 
@@ -704,7 +883,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-14
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-15
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -728,13 +907,13 @@ The post [Democracy’s Library Enriched with Addition of Local Government Docum
 
 ## [On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern](https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/)
 
-via Library of Congress · 2026-12-01, updated 2026-12-10
+via Library of Congress · 2026-12-01, updated 2026-12-16
 
 In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.
 
 ## [CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
 
-via CORE blog · 2026-12-01, updated 2026-12-09
+via CORE blog · 2026-12-01, updated 2026-12-15
 
 From 14 to 16 October 2026, CORE’s Founder & CEO, Professor Petr Knoth, joined around 500 members of the European Open Science Cloud community at the EOSC Symposium 2026 in Florence, Italy. Organised by the EOSC Association with support from the EOSC Gravity project, the symposium brought together policymakers, funders, researchers, infrastructure leaders and data … [Continue reading CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
 
@@ -748,7 +927,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-14
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-16
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -820,7 +999,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-14
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-15
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -836,7 +1015,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-14
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-16
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -850,7 +1029,7 @@ via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
 
 ## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
 
-via Library of Congress · 2026-11-27, updated 2026-12-10
+via Library of Congress · 2026-11-27, updated 2026-12-16
 
 In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
 
@@ -864,7 +1043,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-14
+via Front Matter Blog · 2026-11-26, updated 2026-12-16
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -1006,27 +1185,7 @@ The post [New Report From Open Knowledge Foundation and Wikimedia Foundation: �
 
 ## [CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 
-via CORE blog · 2026-11-25, updated 2026-12-09
+via CORE blog · 2026-11-25, updated 2026-12-15
 
 CORE is one of 12 partners in EOSC AIssistant (Agentic GenAI Open Research Assistant), a three-year Horizon Europe project coordinated by TIB, the Leibniz Information Centre for Science and Technology. TIB is also a CORE Sustaining Member. The project officially launched on 1 September 2026. EOSC AIssistant will develop AI research agents for the European … [Continue reading CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
-
-## [A Journey from Librarian to Author](https://blog.openlibrary.org/2026/11/24/a-journey-from-librarian-to-author/)
-
-via Open Library (blog) · 2026-11-24, updated 2026-12-01
-
-For years, I carefully placed books in the right locations on library shelves — physically and digitally. This month, I get to add my own. Jordyn Frederick, Librarian & Author When I finally got that call I’ve been waiting to hear for at least 10 years (“We’re interested in publishing your book”), I couldn’t wait \[…\]
-
-## [“The job I eventually will have has not been invented yet”: Reflections on Being an IT Specialist and Librarian](https://blogs.loc.gov/thesignal/2026/11/barak-stussman/)
-
-via Library of Congress · 2026-11-24, updated 2026-12-10
-
-Today’s guest post is from Barak Stussman, an IT Specialist at the Library of Congress. Barak has worked at the Library of Congress for the past 28 years, supporting both information technology colleagues and librarians. As Barak nears his retirement, he reflects on his background, his unique path at the Library, and on what belonging means to him.
-
-## [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/)
-
-via Internet Archive Blog · 2026-11-24, updated 2026-12-14
-
-Simon Close says The Public Song Project invites people to think of the public domain as a free archive. It’s a place where creative works from the past can be \[…\]
-
-The post [How a Public Radio Project Turned the Public Domain Into a Creative Playground](https://blog.archive.org/2026/11/24/public-song-project/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
 

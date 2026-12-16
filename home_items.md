@@ -1,18 +1,260 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Tue, 15 Dec 2026 01:12:18 GMT
+pubDate: Wed, 16 Dec 2026 02:12:47 GMT
 aggregateOf: "home.md"
-dateModified: Tue, 15 Dec 2026 14:53:27 GMT
-itemCount: 334
+dateModified: Wed, 16 Dec 2026 14:56:30 GMT
+itemCount: 346
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
 
+## [“Winter is a lie”: San Diego organic farmer declares war on East Coast gardening advice](https://sandiegoseedcompany.com/cool-season/year-round-gardening/)
+
+via San Diego Seed Company · 2026-12-16
+
+San Diego Seed Company founder Brijette Peña releases ‘The Year-Round Garden’ to stop the rampant backyard carnage caused by out-of-state gardening books. SAN DIEGO, Calif. — October 2026 — If any crops in your Southern California garden failed this year, ... [Read More](https://sandiegoseedcompany.com/cool-season/year-round-gardening/)
+
+The post [“Winter is a lie”: San Diego organic farmer declares war on East Coast gardening advice](https://sandiegoseedcompany.com/cool-season/year-round-gardening/) appeared first on [San Diego Seed Company](https://sandiegoseedcompany.com).
+
+## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
+
+## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
+
+## [16 Festive Dishes for a Vegetarian Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/vegetarian-christmas-dinner)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+Feeding vegetarians at Christmas dinner? These special-occasion recipes will be big hits with omnivores, too. Try these tasty dishes out.
+
+## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
+
+## [25 Delectable Holiday Desserts You’ll Love Making (and Eating)](https://sunset.com/food-wine/holidays-occasions/holiday-dessert-recipes)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
+
+## [45 Holiday Main Dishes That Will Wow Your Guests](https://sunset.com/food-wine/kitchen-assistant/christmas-main-dishes)
+
+via Sunset Magazine - Living in the West · 2026-12-16
+
+Unlike Thanksgiving where turkey is a given, you have more leeway during Christmas. From prime rib to pasta to seafood, make these holiday main dishes.
+
+## [What Those Strange Grubs Hiding Inside Pennsylvania Goldenrod Galls Actually Are](https://ownyardlife.com/what-those-strange-grubs-hiding-inside-pennsylvania-goldenrod-galls-actually-are/)
+
+via Yard Life blog · 2026-12-16
+
+A strange discovery inside a goldenrod stem at Churchville Nature Center in Bucks County, Pennsylvania, revealed an unusual relationship between ...
+
+[Read more](https://ownyardlife.com/what-those-strange-grubs-hiding-inside-pennsylvania-goldenrod-galls-actually-are/#more-71445 "What Those Strange Grubs Hiding Inside Pennsylvania Goldenrod Galls Actually Are")
+
+The post [What Those Strange Grubs Hiding Inside Pennsylvania Goldenrod Galls Actually Are](https://ownyardlife.com/what-those-strange-grubs-hiding-inside-pennsylvania-goldenrod-galls-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Green Glowing Insects Found in Oregon Actually Are](https://ownyardlife.com/what-those-strange-green-glowing-insects-found-in-oregon-actually-are/)
+
+via Yard Life blog · 2026-12-16
+
+A strange green light appeared in the darkness of Lebanon, Oregon, on October 29, 2009. It was not coming from ...
+
+[Read more](https://ownyardlife.com/what-those-strange-green-glowing-insects-found-in-oregon-actually-are/#more-71438 "What Those Strange Green Glowing Insects Found in Oregon Actually Are")
+
+The post [What Those Strange Green Glowing Insects Found in Oregon Actually Are](https://ownyardlife.com/what-those-strange-green-glowing-insects-found-in-oregon-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Worm-Like Masses Suddenly Crawling Across North Carolina Driveways Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-suddenly-crawling-across-north-carolina-driveways-actually-are/)
+
+via Yard Life blog · 2026-12-16
+
+A strange sight appeared on a driveway in Parkwood, North Carolina, on the morning of June 17, 2025. After heavy ...
+
+[Read more](https://ownyardlife.com/what-those-strange-worm-like-masses-suddenly-crawling-across-north-carolina-driveways-actually-are/#more-71431 "What Those Strange Worm-Like Masses Suddenly Crawling Across North Carolina Driveways Actually Are")
+
+The post [What Those Strange Worm-Like Masses Suddenly Crawling Across North Carolina Driveways Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-suddenly-crawling-across-north-carolina-driveways-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Worm-Like Masses Crawling Across Maryland Paths Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-maryland-paths-actually-are/)
+
+via Yard Life blog · 2026-12-16
+
+Early one August morning in Maryland, a strange creature appeared to be crawling slowly across a country road. It looked ...
+
+[Read more](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-maryland-paths-actually-are/#more-71422 "What Those Strange Worm-Like Masses Crawling Across Maryland Paths Actually Are")
+
+The post [What Those Strange Worm-Like Masses Crawling Across Maryland Paths Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-maryland-paths-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Worm-Like Processions Once Seen in Ohio Actually Were](https://ownyardlife.com/what-those-strange-worm-like-processions-once-seen-in-ohio-actually-were/)
+
+via Yard Life blog · 2026-12-16
+
+Imagine walking through an Ohio landscape in the late nineteenth century and noticing something unusual moving across the ground. At ...
+
+[Read more](https://ownyardlife.com/what-those-strange-worm-like-processions-once-seen-in-ohio-actually-were/#more-71415 "What Those Strange Worm-Like Processions Once Seen in Ohio Actually Were")
+
+The post [What Those Strange Worm-Like Processions Once Seen in Ohio Actually Were](https://ownyardlife.com/what-those-strange-worm-like-processions-once-seen-in-ohio-actually-were/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Moving Masses of Tiny Worms Reported in Indiana Actually Were](https://ownyardlife.com/what-those-strange-moving-masses-of-tiny-worms-reported-in-indiana-actually-were/)
+
+via Yard Life blog · 2026-12-16
+
+More than a century ago, people in Indiana encountered something that looked almost impossible to explain. Instead of seeing a ...
+
+[Read more](https://ownyardlife.com/what-those-strange-moving-masses-of-tiny-worms-reported-in-indiana-actually-were/#more-71408 "What Those Strange Moving Masses of Tiny Worms Reported in Indiana Actually Were")
+
+The post [What Those Strange Moving Masses of Tiny Worms Reported in Indiana Actually Were](https://ownyardlife.com/what-those-strange-moving-masses-of-tiny-worms-reported-in-indiana-actually-were/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Worm-Like Masses Once Reported in New York Actually Were](https://ownyardlife.com/what-those-strange-worm-like-masses-once-reported-in-new-york-actually-were/)
+
+via Yard Life blog · 2026-12-16
+
+Long before strange snake-like larval formations became a curiosity on social media, people in New York were already encountering them ...
+
+[Read more](https://ownyardlife.com/what-those-strange-worm-like-masses-once-reported-in-new-york-actually-were/#more-71401 "What Those Strange Worm-Like Masses Once Reported in New York Actually Were")
+
+The post [What Those Strange Worm-Like Masses Once Reported in New York Actually Were](https://ownyardlife.com/what-those-strange-worm-like-masses-once-reported-in-new-york-actually-were/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actually Are](https://ownyardlife.com/what-those-strange-snake-like-larvae-moving-across-alaska-trails-actually-are/)
+
+via Yard Life blog · 2026-12-16
+
+Imagine hiking along a quiet trail in Alaska when something unusual catches your attention. A long, grayish shape is moving ...
+
+[Read more](https://ownyardlife.com/what-those-strange-snake-like-larvae-moving-across-alaska-trails-actually-are/#more-71394 "What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actually Are")
+
+The post [What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actually Are](https://ownyardlife.com/what-those-strange-snake-like-larvae-moving-across-alaska-trails-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
+
+## [Flight Attendants Reveal All the Places You Don’t Want to Touch on a Plane](https://sunset.com/syndication/flight-attendant-secret-tips)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Secrets you might not want to know about plane sanitation.
+
+## [Avoiding These Mistakes Could Save You Hundreds on Your Next Rental Car Booking](https://sunset.com/travel/how-to-save-money-on-rental-car)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+This summer road trips are trending. An expert from Hertz shares how to save money on rental car bookings for your next trip.
+
+## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
+
+via The Gardener's Path · 2026-12-15
+
+The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
+
+The post [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https://www.familyhandyman.com/article/meghan-markle-garland/)
+
+via Family Handyman Blog · 2026-12-15
+
+This celebrity Christmas decor is worth recreating this holiday season.
+
+The post [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https://www.familyhandyman.com/article/meghan-markle-garland/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [Here’s How to Have an Aesthetically Inspired Trip to Mexico City, According to a Local Interior Designer](https://sunset.com/travel/insider-guides/mexico-city-things-to-do)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Here's what to do in Mexico City, a creative hub in Latin America that local interior designer Pamela Lastiri knows well.
+
+## [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn’t.](https://www.familyhandyman.com/article/fixer-uppers-easier/)
+
+via Family Handyman Blog · 2026-12-15
+
+From inspections to renovation budgets, some parts of fixing up a house get easier with practice. Others can still catch you off guard.
+
+The post [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn’t.](https://www.familyhandyman.com/article/fixer-uppers-easier/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [Insider Guides: Places We Love](https://sunset.com/travel/insider-guides)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Use our Insider Guides to browse the hidden gems we love, as featured in Sunset magazine, plus exclusive recommendations from our editors.
+
+## [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/)
+
+via Family Handyman Blog · 2026-12-15
+
+Painting a brick house is a controversial home improvement. Here's why I chose to paint mine white and the pros and cons of doing so.
+
+The post [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [Gifts & Shopping](https://sunset.com/lifestyle/shopping)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+One-of-a-kind gifts to spread holiday cheer, including picks for everyone on your list, from gardeners and travelers to parents and pets.
+
+## [After 20 Years as a Professional Traveler, This Is My New Uniform (It’s a Great Gift!)](https://sunset.com/travel/travel-tips/best-sweats-sets-for-travel-and-planes-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+I've spent my life as a professional traveler, and this go-to travel set is the one I reach for every time.
+
+## [Holiday Travel Stress? A Color Walk Is the Free, No-Tech Way to Reset](https://sunset.com/travel/how-to-do-color-walk)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Color walks are a fun way to sink into presence, get outside, and connect with your surroundings. Here's how to do one this winter.
+
+## [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/)
+
+via Family Handyman Blog · 2026-12-15
+
+Frozen pipes, hidden leaks and holiday travel can spell trouble for homeowners. This clever smart water sensor helps you keep tabs on your plumbing, even when you're away.
+
+The post [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [Lifestyle](https://sunset.com/lifestyle)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Lifestyle ideas and inspiration for every life stage, from gift guides and gear recommendations to wedding planning, living with kids and pets, and saving for home remodels.
+
+## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Pottery Barn just launched a collaboration with the Four Sixes Ranch, the Texas ranch co-owned by Yellowstone creator Taylor Sheridan.
+
+## [5 Easy Ways to Wow Your Host with a Great Bottle of Wine](https://sunset.com/food-wine/wine-pairings/how-to-gift-wine)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+When bringing a wine to a party as hostess gift or gifting someone a bottle of wine, sommeliers say follow these wine gifting tips.
+
+## [How America Fell for Sushi, One California Roll at a Time](https://sunset.com/food-wine/history-of-sushi-in-us)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+The California roll helped make sushi a popular food in the U.S. We look at how sushi was introduced to American palates.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
+
+Outdoor Adventure, Travel Tips 6 Ways to Be a Good Tourist in Mountain Towns How to visit alpine communities thoughtfully. Read more: 6 Ways to Be a Good Tourist in Mountain Towns… [Read More](https://sunset.com/)
+
 ## [What Those Strange Worm-Like Masses Suddenly Appearing on Maine Lawns Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-suddenly-appearing-on-maine-lawns-actually-are/)
 
-via Yard Life blog · 2026-12-15
+via Yard Life blog · 2026-12-15, updated 2026-12-16
 
 A homeowner in Maine steps outside after a wet stretch of weather and notices something moving across the lawn. From ...
 
@@ -22,7 +264,7 @@ The post [What Those Strange Worm-Like Masses Suddenly Appearing on Maine Lawns 
 
 ## [What Those Strange Worm-Like Masses Crawling Across Tennessee Driveways Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-crawling-across-tennessee-driveways-actually-are/)
 
-via Yard Life blog · 2026-12-15
+via Yard Life blog · 2026-12-15, updated 2026-12-16
 
 Imagine walking outside after a night of heavy rain and noticing something unusual stretching across your driveway. At first, it ...
 
@@ -92,7 +334,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14
+via The Gardener's Path · 2026-12-14, updated 2026-12-15
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -148,7 +390,7 @@ The post [The Alchemists’ Garden in Paso Robles: A Must-Visit Downtown](https:
 
 ## [These Paint Colors Will Be Trending in 2027](https://sunset.com/home-garden/design/paint-colors-of-the-year-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-14, updated 2026-12-15
+via Sunset Magazine - Living in the West · 2026-12-14, updated 2026-12-16
 
 The paint companies have made their predictions for the 2027 Color of the Year and there are neutrals, blues, and even pink.
 
@@ -256,15 +498,9 @@ via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-15
 
 Being a good visitor means understanding that your presence has real impact. Here's how to be a good tourist in mountain towns.
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-13, updated 2026-12-15
-
-Home Tours, Decorating & Design A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven Maximizing space and light was crucial in its redesign. Read more: A… [Read More](https://sunset.com/)
-
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-14
+via The Gardener's Path · 2026-12-13, updated 2026-12-15
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -378,7 +614,7 @@ The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding U
 
 ## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
 
-via The Gardener's Path · 2026-12-12, updated 2026-12-14
+via The Gardener's Path · 2026-12-12, updated 2026-12-15
 
 Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
 
@@ -469,12 +705,6 @@ The post [What Most Pennsylvania Homeowners Don’t Know About the Strange Paras
 via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-15
 
 These are the best hostess gifts to bring to your next holiday party, including artisan sesame oil, garlic-scape salt, and more.
-
-## [After 20 Years as a Professional Traveler, This Is My New Uniform (It’s a Great Gift!)](https://sunset.com/travel/travel-tips/best-sweats-sets-for-travel-and-planes-2026)
-
-via Sunset Magazine - Living in the West · 2026-12-11, updated 2026-12-15
-
-I've spent my life as a professional traveler, and this go-to travel set is the one I reach for every time.
 
 ## [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a Personal Rockefeller Center](https://www.familyhandyman.com/article/joanna-gaines-christmas-tree-lighting-hack/)
 
@@ -598,7 +828,7 @@ The post [The Real Reasons People Switch From iPhone to Android, and How Common 
 
 ## [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gardenerspath.com/plants/flowers/stinzen-garden/)
 
-via The Gardener's Path · 2026-12-10, updated 2026-12-14
+via The Gardener's Path · 2026-12-10, updated 2026-12-15
 
 Dutch stinzen gardening dates to the days of castles and country estates, when a showy display of imported spring bulbs was an enviable sign of wealth. You can continue the tradition by naturalizing vigorous bulbs for a succession of blooms from late winter to late spring. Learn about 13 of our favorite heirloom bulbs.
 
@@ -708,7 +938,7 @@ The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actuall
 
 ## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-14
+via The Gardener's Path · 2026-12-09, updated 2026-12-15
 
 Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
 
@@ -838,7 +1068,7 @@ The post [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods]
 
 ## [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-14
+via The Gardener's Path · 2026-12-09, updated 2026-12-15
 
 Arranging fresh flowers for the table is easy when you follow these instructions for our festive holiday sparkle centerpiece. Choose flowers from your local market, make a container from an everyday item, and use your garden’s off-season treasures to craft glittering accents. Learn how to create your own in this tutorial.
 
@@ -883,18 +1113,6 @@ Across Ohio’s woodlands, gardens, and suburban neighborhoods, small songbirds 
 [Read more](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/#more-70978 "What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests")
 
 The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-14
-
-Pottery Barn just launched a collaboration with the Four Sixes Ranch, the Texas ranch co-owned by Yellowstone creator Taylor Sheridan.
-
-## [How America Fell for Sushi, One California Roll at a Time](https://sunset.com/food-wine/history-of-sushi-in-us)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-14
-
-The California roll helped make sushi a popular food in the U.S. We look at how sushi was introduced to American palates.
 
 ## [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/)
 
@@ -1082,7 +1300,7 @@ Tips for a stress-free visit to Legoland plus best places to see and stay when y
 
 ## [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/)
 
-via The Gardener's Path · 2026-12-07, updated 2026-12-14
+via The Gardener's Path · 2026-12-07, updated 2026-12-15
 
 Some of the most frequently grown houseplants, as well as some less common ones, thrive when allowed to go somewhat potbound between repottings. For these types of houseplants, you may only need to repot every three to four years or more. Learn about 17 houseplants that don’t mind being rootbound in this guide. Read more.
 
@@ -1096,7 +1314,7 @@ There are a few holiday card etiquette tips to keep in mind to make the mailing 
 
 ## [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/)
 
-via The Gardener's Path · 2026-12-07, updated 2026-12-14
+via The Gardener's Path · 2026-12-07, updated 2026-12-15
 
 Properly watering houseplants is an essential skill to have for growing healthy specimens indoors – and it's easy to get it wrong. It can be a challenge to figure out, and overwatering is a common mistake even experienced people make. Learn how often to water, how much to add, and what type of water to use in this guide.
 
@@ -1398,7 +1616,7 @@ Designers share simple ways to create a comfortable sleeping space, carve out pr
 
 ## [How to Use a Light Meter for Houseplants](https://gardenerspath.com/gear/tools-and-supplies/light-meter-houseplants/)
 
-via The Gardener's Path · 2026-12-04, updated 2026-12-14
+via The Gardener's Path · 2026-12-04, updated 2026-12-15
 
 If your houseplant is failing to thrive, it could be that the two of you aren’t on the same page when it comes to light exposure. But with a quick wave of a magic wand – er, light meter – you’ll know whether your light is low, medium, or bright. Keep reading to learn more about using a light meter for houseplants.
 
@@ -1537,12 +1755,6 @@ Velvet ants belong to the family Mutillidae, a group of solitary wasps found in 
 [Read more](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/#more-70685 "What Most Virginia Homeowners Don’t Know About Velvet Ant Venom")
 
 The post [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [The 27 Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-08
-
-From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
 
 ## [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/)
 
@@ -2751,148 +2963,4 @@ Even if you don't ski or snowboard, these iconic bars in the West offer the best
 via Sunset Magazine - Living in the West · 2026-11-25, updated 2026-11-29
 
 I got to visit Taylor River Lodge, which offers winter activities that allow guests to connect with the cold in new, meaningful ways.
-
-## [The West Shore Is Lake Tahoe’s Best-Kept Secret—Save This Itinerary for Your Next Visit](https://sunset.com/travel/outdoor-adventure/west-shore-lake-tahoe-things-to-do)
-
-via Sunset Magazine - Living in the West · 2026-11-24, updated 2026-11-28
-
-The West Shore has always offered a different pace in Lake Tahoe. Here's where to stay, drink, eat, and visit in Lake Tahoe's West Shore.
-
-## [What Happens When Bobcats and Domestic Cats Meet in South Carolina](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-carolina/)
-
-via Yard Life blog · 2026-11-24
-
-South Carolina has a landscape where wild and residential environments often sit much closer together than people realize. A wooded ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-carolina/#more-70114 "What Happens When Bobcats and Domestic Cats Meet in South Carolina")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in South Carolina](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-south-carolina/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Oregon](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oregon/)
-
-via Yard Life blog · 2026-11-24
-
-In Oregon, a domestic cat wandering near a wooded backyard may unknowingly enter the territory of one of the state’s ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oregon/#more-70107 "What Happens When Bobcats and Domestic Cats Meet in Oregon")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Oregon](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-oregon/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Georgia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-georgia/)
-
-via Yard Life blog · 2026-11-24
-
-A Georgia homeowner looking through a backyard window may occasionally see something unexpected: a wild bobcat moving quietly along a ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-georgia/#more-70096 "What Happens When Bobcats and Domestic Cats Meet in Georgia")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Georgia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-georgia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most North Carolina Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-24
-
-A North Carolina homeowner can be surprised to find a brown stink bug crawling across a kitchen window in January, ...
-
-[Read more](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-stink-bugs-in-winter/#more-70089 "What Most North Carolina Homeowners Don’t Know About Stink Bugs in Winter")
-
-The post [What Most North Carolina Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Virginia Residents Don’t Know About Western Conifer Seed Bugs in Winter](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-western-conifer-seed-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-24
-
-On a mild January afternoon in Virginia, a homeowner may notice a strange insect crawling across a south-facing window or ...
-
-[Read more](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-western-conifer-seed-bugs-in-winter/#more-70082 "What Most Virginia Residents Don’t Know About Western Conifer Seed Bugs in Winter")
-
-The post [What Most Virginia Residents Don’t Know About Western Conifer Seed Bugs in Winter](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-western-conifer-seed-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Illinois Homeowners Don’t Know About These Strange Winter Bugs](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-these-strange-winter-bugs/)
-
-via Yard Life blog · 2026-11-24
-
-An unfamiliar insect crawling across a living room ceiling in December can make an Illinois homeowner wonder how anything that ...
-
-[Read more](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-these-strange-winter-bugs/#more-70075 "What Most Illinois Homeowners Don’t Know About These Strange Winter Bugs")
-
-The post [What Most Illinois Homeowners Don’t Know About These Strange Winter Bugs](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-these-strange-winter-bugs/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Michigan Residents Don’t Know About Western Conifer Seed Bugs](https://ownyardlife.com/what-most-michigan-residents-dont-know-about-western-conifer-seed-bugs/)
-
-via Yard Life blog · 2026-11-24
-
-Michigan residents who notice a large brown insect crawling across a window in October may assume another stink bug has ...
-
-[Read more](https://ownyardlife.com/what-most-michigan-residents-dont-know-about-western-conifer-seed-bugs/#more-70068 "What Most Michigan Residents Don’t Know About Western Conifer Seed Bugs")
-
-The post [What Most Michigan Residents Don’t Know About Western Conifer Seed Bugs](https://ownyardlife.com/what-most-michigan-residents-dont-know-about-western-conifer-seed-bugs/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Pennsylvania Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-24
-
-Pennsylvania homeowners may notice something strange during the coldest months of the year. A brown, shield-shaped insect suddenly appears on ...
-
-[Read more](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-stink-bugs-in-winter/#more-70061 "What Most Pennsylvania Residents Don’t Know About Stink Bugs in Winter")
-
-The post [What Most Pennsylvania Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Ohio Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-24
-
-Finding a brown stink bug crawling across a living room window in February can be confusing for an Ohio homeowner. ...
-
-[Read more](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-stink-bugs-in-winter/#more-70054 "What Most Ohio Homeowners Don’t Know About Stink Bugs in Winter")
-
-The post [What Most Ohio Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most New York Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-24
-
-When temperatures drop across New York, many homeowners expect insects to disappear until spring. Yet a familiar sight can interrupt ...
-
-[Read more](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-stink-bugs-in-winter/#more-70047 "What Most New York Homeowners Don’t Know About Stink Bugs in Winter")
-
-The post [What Most New York Homeowners Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Waymo Is Banned From California Freeways, For Now — Here’s Why](https://www.familyhandyman.com/article/california-bans-waymos-freeway/)
-
-via Family Handyman Blog · 2026-11-24, updated 2026-12-15
-
-California banned Waymo from freeways after a series of safety incidents. Here's why regulators stepped in and what it means for riders.
-
-The post [Waymo Is Banned From California Freeways, For Now — Here’s Why](https://www.familyhandyman.com/article/california-bans-waymos-freeway/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [This Christmas Chimney Decor Is Cute—But Is It Dangerous? Experts Weigh In](https://www.familyhandyman.com/article/christmas-chimney-hack-safe/)
-
-via Family Handyman Blog · 2026-11-24, updated 2026-12-15
-
-This DIY Santa chimney decoration looks festive, but cardboard, winter weather, and fireplace heat can create serious safety concerns.
-
-The post [This Christmas Chimney Decor Is Cute—But Is It Dangerous? Experts Weigh In](https://www.familyhandyman.com/article/christmas-chimney-hack-safe/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Is Heat Escaping Your House? A RISION Thermal Imaging Camera Can Help](https://www.familyhandyman.com/article/rision-thermal-imaging-camera/)
-
-via Family Handyman Blog · 2026-11-24, updated 2026-12-15
-
-Drafty windows, cold walls and rising heating bills? The RISION Magic Series helps you spot potential trouble areas before they become expensive problems.
-
-The post [Is Heat Escaping Your House? A RISION Thermal Imaging Camera Can Help](https://www.familyhandyman.com/article/rision-thermal-imaging-camera/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [How to Overwinter Garden Geraniums](https://gardenerspath.com/plants/flowers/geranium-winter-care/)
-
-via The Gardener's Path · 2026-11-24, updated 2026-12-04
-
-Garden, or zonal geraniums are popular herbaceous perennials in Zones 10 and 11 that grow as annuals in colder regions. Instead of letting them die at season’s end, you can overwinter your plants indoors for planting out the following spring. Learn all you need to know to winter over garden geraniums in this guide.
-
-The post [How to Overwinter Garden Geraniums](https://gardenerspath.com/plants/flowers/geranium-winter-care/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [I Wanted to Spend Less Time on My Phone, So I Learned How to Crochet.](https://sunset.com/lifestyle/shopping/wobbles-crochet-kit-review)
-
-via Sunset Magazine - Living in the West · 2026-11-24, updated 2026-11-25
-
-A writer learned how to crochet using The Woobles crochet kits in an effort to stay off her phone and keep her hands busy.
 

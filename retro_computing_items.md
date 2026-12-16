@@ -1,24 +1,30 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 14 Dec 2026 15:08:16 GMT
+pubDate: Wed, 16 Dec 2026 08:45:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Tue, 15 Dec 2026 13:48:46 GMT
-itemCount: 50
+dateModified: Wed, 16 Dec 2026 14:58:09 GMT
+itemCount: 49
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [RISC OS 'Advent' Calendar 2026 - R-Comp updated MPro](http://www.iconbar.com/comments/rss/news2445.html)
+
+via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-04
+
+One of my personal highlights from 2026 has been MPro 10 (with support for Office365 which allows me to do email on RISC OS again). Here's some more of its features. (It's not too late to send us yours).
+
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-15
+via Linux Magazine · 2026-12-14, updated 2026-12-16
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
-via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-04
 
 Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
@@ -42,7 +48,7 @@ Opus 8: The Two Gentlemen of Verona
 
 ## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
 
-via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-04
 
 The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
 
@@ -54,25 +60,25 @@ DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can r
 
 ## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
 
-via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-04
 
 Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-15
+via Linux Magazine · 2026-12-09, updated 2026-12-16
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
 ## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-04
 
 Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
 
 ## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-04
 
 Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
 
@@ -84,7 +90,7 @@ via C64 OS Blog · 2026-12-09
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits brings some 'gadgets' to your Pi](http://www.iconbar.com/comments/rss/news2439.html)
 
-via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-04
 
 Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
 
@@ -102,7 +108,7 @@ Last night did not go as planned, You couldn't make this up.
 
 ## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
 
-via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-04
 
 Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -126,13 +132,13 @@ More bugs quashed, Church of England appointments, Big Town.
 
 ## [RISC OS open source developments weekly update (5th December 2026)](http://www.iconbar.com/comments/rss/news2442.html)
 
-via Icon Bar, RISC OS News · 2026-12-05, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-05, updated 2026-12-04
 
 Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-15
+via Linux Magazine · 2026-12-04, updated 2026-12-16
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -144,13 +150,13 @@ This article tells part of the story of the Infinity Engine games. Sometimes gam
 
 ## [RISC OS 'Advent' Calendar 2026 - 12 days of Christmas from RISCOSbits](http://www.iconbar.com/comments/rss/news2437.html)
 
-via Icon Bar, RISC OS News · 2026-12-04, updated 2026-12-03
+via Icon Bar, RISC OS News · 2026-12-04
 
 Christmas starts early for RISCOSbits customers with 12 days of special festive offers.
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-15
+via Linux Magazine · 2026-12-03, updated 2026-12-16
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -180,13 +186,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-15
+via Linux Magazine · 2026-12-02, updated 2026-12-16
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-15
+via Linux Magazine · 2026-12-02, updated 2026-12-16
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -1310,18 +1316,4 @@ RISC OS developers who use Desk for their projects can now update their bookmark
 via Richard Murray's blog · 2026-11-26, updated 2026-12-12
 
 Dear oh dear...
-
-## [Blogger broke the lightbox](https://oldvcr.blogspot.com/2026/11/blogger-broke-lightbox.html)
-
-via Old Ventage Computing Research · 2026-11-24
-
-_\[UPDATE: This has been [reported to Google](https://support.google.com/blogger/thread/478947697/image-lightbox-not-working) and now appears to be fixed.\]_
-
-Some regular readers have alerted me to the fact that the Blogger lightbox for images isn't working. This is a photo-heavy blog, so that's a problem. Although I use a lightly modified basic theme, I did a test post with a current theme and it still didn't work, on Edge, Firefox, Safari and Chrome, so I don't think it's something I did. The offender appears to be, in the minified JS, a couple instances of things like `var Zp={}.getUniqueId("photofactoryservice");` which is of course nonsense because you can't get blood a function from a turnip empty object and I don't see an obvious proto that would provide it. I also looked at a few other blogs and they seem to be similarly affected, so I think this is global and the whole thing feels like a flubbed deploy that didn't get enough testing. In the meantime, you can right click on an image and open it in a new tab to see the larger version, or you can use the mobile view (append `?m=1` to the URL) which doesn't use the lightbox at all. Happy Thanksgiving, I guess.
-
-## [Site Reader](https://www.c64os.com/post/sitereader)
-
-via C64 OS Blog · 2026-11-24
-
-![](https://s3.amazonaws.com/com.c64os.resources/weblog/sitereader/icon-sitereader.jpg) The web is a tough nut to crack for a Commodore 64. Back in the late 90s Maurice Randall from Click Here Software1 worked on a native C64 web browser called "The Wave." It required a SuperCPU with SuperRAM, so exactly how native to the C64 it really was can be disputed. But it was certainly an ambitious undertaking. Despite having the 20MHz 65816 SuperCPU to work with, plus up to 16MB of SuperRAM, it is my contention that this was always a fool's errand. The SuperCPU, in one fell swoop, made a C64 run 20X faster than the original, and gave the CPU (more or less) direct access to 256 times the amount of RAM in a stock C64. This is an impressive leap in relative terms. Rarely does any computing platform—in one step or one year—increase in raw computational power by such an extraordinary factor. But PC and Mac computers were continually doubling in power period-over-period, and the web was correspondingly undergoing a tremendous increase in complexity. As fraught as this is, let's try. . .
 

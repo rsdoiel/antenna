@@ -1,18 +1,49 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Mon, 14 Dec 2026 18:36:29 GMT
+pubDate: Tue, 15 Dec 2026 17:37:11 GMT
 aggregateOf: "craft.md"
-dateModified: Tue, 15 Dec 2026 13:47:21 GMT
+dateModified: Wed, 16 Dec 2026 14:56:27 GMT
 itemCount: 38
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [The Mystery Puzzle Mallet](https://www.popularwoodworking.com/projects/its-a-mystery/)
+
+via Popular Woodworking · 2026-12-15
+
+![](https://media.popularwoodworking.com/app/uploads/2020/01/10151156/1204-mallet-3-01-1-1024x768.jpg)_This puzzle mallet is seemingly made by magic._
+
+by Roy Underhill
+pages 44-49
+
+[From the April 2012 Issue, #196](http://www.shopwoodworking.com/popular-woodworking-magazine-april-2012-pw0412?lid=pwtnarticleindex)
+
+It can’t come apart, but, problem is, it can’t go together!
+
+Legend has it that Abraham Lincoln invented this mysterious mallet. The trouble with ordinary mallets, in his time as now, was that they kept “flying off the handle.” President Lincoln, having the same problem with his fractious Congress, created this presentation mallet with a head that could never come loose. The handle joins to the head with a central tenon and two shallow dovetails passing up the sides. The taper of the dovetails makes it clear that they can’t be retracted. Obviously then, they must have been sprung in from the sides – yet a quick look at their ends shows them dovetailed against that possibility as well! Not only can the head never come off – far worse, it can never go on! So proud of it was Lincoln, that he mentioned it in his second inaugural address, uttering his famous phrase: “With mallets towards none.”
+
+**Article:** [Read Roy Underhill’s article on cutting a single rising dovetail](https://www.popularwoodworking.com/article/the-impossitails-zone).
+**Web site:** Take a class with Roy Underhill at [The Woodwright’s School](http://www.woodwrightschool.com/).
+**Article:** Read woodworking historian [Stephen Shepherd’s 2001 article on making a puzzle mallet](http://www.fullchisel.com/woodworker.htm).
+**Videos:** The 2011-2012 season of “The Woodwright’s Shop” is [now available for online viewing](http://www.pbs.org/woodwrightsshop/video/3100/index.html).
+**In our store:** “ [The Woodwright’s Guide: Working Wood with Wedge and Edge](http://www.shopwoodworking.com/product/the-woodwright-s-guide--working-wood-with-wedge-and-edge-9780807859148/woodworking-books).”
+
+[Source](https://www.popularwoodworking.com/projects/its-a-mystery/)
+
+## [Grex P635L 23ga Headless Pinner Review](https://www.popularwoodworking.com/toolreviews/grex-p635l-23ga-headless-pinner-review/)
+
+via Popular Woodworking · 2026-12-15
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/15103643/newtools-copy-1024x768.jpg)Tool: P635L 23ga Headless Pinner Shop Now Manufacturer: Grex MSRP: $218 One of my favorite fasteners in the shop is the humble 23-gauge pin nail. They’re small, inconspicuous, and solve all...
+
+[Source](https://www.popularwoodworking.com/toolreviews/grex-p635l-23ga-headless-pinner-review/)
+
 ## [Kick the Can](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
 
-via Popular Woodworking · 2026-12-14
+via Popular Woodworking · 2026-12-14, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_15619_001-1024x652.jpg)Kick the Can When I was a boy, my dad taught me a great way to re-seal a can of stain. He would place the open can on the floor...
 
@@ -34,7 +65,7 @@ Cheers Gary
 
 ## [ShopNotes Podcast Episode 295 — Stick Your Finger In the Doghole](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-295-stick-your-finger-in-the-doghole/)
 
-via Popular Woodworking · 2026-12-14
+via Popular Woodworking · 2026-12-14, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/14100504/screenshot-2026-12-14-at-9.04.36am-1024x1024.png)Are expensive Forstner bits worth the money? Can you improve the performance of inexpensive bits by sharpening them? And what does it take to get your woodworking project featured in...
 
@@ -48,7 +79,7 @@ The comments are now closed. Thanks for all your questions! And any that didn’
 
 ## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
 
-via Popular Woodworking · 2026-12-11, updated 2026-12-14
+via Popular Woodworking · 2026-12-11, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11162809/splinter-report-12-11-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved bear, some new...
 
@@ -56,7 +87,7 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-14
 
 ## [All good things…](https://www.popularwoodworking.com/editors-blog/all-good-things/)
 
-via Popular Woodworking · 2026-12-11, updated 2026-12-14
+via Popular Woodworking · 2026-12-11, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11113052/ajblog-1279-image-copy-1024x633.jpg)All power tools wear out, but some of them last a very, very long time I just bought a new dust extractor. I already had two very good Fein vacuums —...
 
@@ -70,7 +101,7 @@ Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongsid
 
 ## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-14
+via Popular Woodworking · 2026-12-10, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
 
@@ -78,7 +109,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-14
+via Popular Woodworking · 2026-12-10, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
 
@@ -86,7 +117,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ## [Band Saw Dust Collection](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-14
+via Popular Woodworking · 2026-12-10, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
 
@@ -94,7 +125,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-14
 
 ## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
 
-via Popular Woodworking · 2026-12-09, updated 2026-12-14
+via Popular Woodworking · 2026-12-09, updated 2026-12-15
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
 
@@ -283,20 +314,4 @@ via Popular Woodworking · 2026-11-25, updated 2026-12-01
 via Lost Arg Press blog · 2026-11-25, updated 2026-12-14
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
-
-## [Why Ailanthus?](https://www.popularwoodworking.com/editors-blog/why-ailanthus/)
-
-via Popular Woodworking · 2026-11-24, updated 2026-12-01
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/17101731/4d47abed-e110-46b9-a4c2-fe27c7a6b247_2856x2142-768x1024.jpg)Challenging our perspective. The forests in the United States have suffered irreparable harm since their colonization a few hundred years ago. We (non-indigenous Americans) have altered entire landscapes and caused...
-
-[Source](https://www.popularwoodworking.com/editors-blog/why-ailanthus/)
-
-## [Set-Up Gauges Save Time](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
-
-via Popular Woodworking · 2026-11-24, updated 2026-12-01
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/24102325/feb01-set-up-gauges-save-time-photo-copy-1024x768.jpg)Setting the bit on a router table by trial and error requires a lot of time-consuming futzing around. Simplify your life by making gauges for the setups you use most...
-
-[Source](https://www.popularwoodworking.com/tricks/set-up-gauges-save-time/)
 
