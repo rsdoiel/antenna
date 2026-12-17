@@ -5,17 +5,277 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>16 Dec 26 06:56 -0800</lastBuildDate>
+    <lastBuildDate>17 Dec 26 06:50 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Offensive woes snap Bruins’ 41-game win streak in 65-56 loss to Blue Devils</title>
+      <link>https://dailybruin.com/2026/12/16/offensive-woes-snap-bruins-41-game-win-streak-in-65-56-loss-to-blue-devils/</link>
+      <description>
+        <![CDATA[<em>This post was updated Dec. 16 at 8:55 p.m.</em>
+        The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
+        So returning to the hardwood that had been covered in confetti in the not-so-distant past seemed like a good luck charm.]]>
+      </description>
+      <source:markdown>_This post was updated Dec. 16 at 8:55 p.m._
+The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
+So returning to the hardwood that had been covered in confetti in the not-so-distant past seemed like a good luck charm.</source:markdown>
+      <dc:creator>Willa Campion</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522024</guid>
+      <category>Sports</category>
+      <category>Women&#39;s Basketball</category>
+      <category>breaking</category>
+      <category>db-story-c1</category>
+      <pubDate>Thu, 17 Dec 2026 03:10:40 +0000</pubDate>
+    </item>    <item>
+      <title>You’ll know the news. But will you know who reported it?</title>
+      <link>https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it/</link>
+      <description>
+        <![CDATA[In 2027, more Americans will know the news without knowing who reported it. We already see hints of this. Seven in 10 Americans say they get news from search engines at least sometimes, and among those who do, just over half say they often notice the original source of the news they encounter. People also...]]>
+      </description>
+      <source:markdown>In 2027, more Americans will know the news without knowing who reported it. We already see hints of this. Seven in 10 Americans say they get news from search engines at least sometimes, and among those who do, just over half say they often notice the original source of the news they encounter. People also...</source:markdown>
+      <dc:creator>Katerina Eva Matsa</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/katerina-eva-matsa.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256473</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:59:03 +0000</pubDate>
+    </item>    <item>
+      <title>Readers will reject AI-pilled news orgs</title>
+      <link>https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/</link>
+      <description>
+        <![CDATA[Early in 2026, McClatchy began to publish AI-generated &#8220;stories&#8221; using the bylines of real reporters without their consent. The results, unsurprisingly, have been disastrous. In one horrible example, The Sacramento Bee published an article conflating experiences of different women who accused a gubernatorial candidate of sexual assault. McClatchy&#8217;s &#8220;tool&#8221; is one of a dozen the...]]>
+      </description>
+      <source:markdown>Early in 2026, McClatchy began to publish AI-generated “stories” using the bylines of real reporters without their consent. The results, unsurprisingly, have been disastrous. In one horrible example, The Sacramento Bee published an article conflating experiences of different women who accused a gubernatorial candidate of sexual assault. McClatchy’s “tool” is one of a dozen the...</source:markdown>
+      <dc:creator>Jon Schleuss</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/80th-CWA-Convention-Aug.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256026</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:56 +0000</pubDate>
+    </item>    <item>
+      <title>The best things can’t be summarized</title>
+      <link>https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized/</link>
+      <description>
+        <![CDATA[AI agents are becoming personal bouncers for our attention. They scan everything, summarizing it and deciding what gets through. For readers, that&#8217;s a gift. We all need better, personalized filters. For media organizations, going direct suddenly takes on a new meaning. In 2027, we&#8217;ll need to do two things at once: get on the bouncer&#8217;s...]]>
+      </description>
+      <source:markdown>AI agents are becoming personal bouncers for our attention. They scan everything, summarizing it and deciding what gets through. For readers, that’s a gift. We all need better, personalized filters. For media organizations, going direct suddenly takes on a new meaning. In 2027, we’ll need to do two things at once: get on the bouncer’s...</source:markdown>
+      <dc:creator>Millie Tran</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/0062_Millie-Tran-012-small.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255974</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:55 +0000</pubDate>
+    </item>    <item>
+      <title>Agentic wallets will open a new market for journalism</title>
+      <link>https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/</link>
+      <description>
+        <![CDATA[In 2027, we&#8217;ll see a new class of paying customers for journalism who may not be paying to &#8220;read&#8221; an article. Instead, the buyer will be an AI agent with a wallet purchasing reporting to answer its user&#8217;s queries or to complete a task. That is the new market for journalism that I predict will...]]>
+      </description>
+      <source:markdown>In 2027, we’ll see a new class of paying customers for journalism who may not be paying to “read” an article. Instead, the buyer will be an AI agent with a wallet purchasing reporting to answer its user’s queries or to complete a task. That is the new market for journalism that I predict will...</source:markdown>
+      <dc:creator>Nikita Roy</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/nikita-roy-1.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256392</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:51 +0000</pubDate>
+    </item>    <item>
+      <title>Journalists stop treating democratic backsliding as a spectator sport</title>
+      <link>https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport/</link>
+      <description>
+        <![CDATA[Scholars like me have long criticized the press&#8217; reliance on game-framing the news: pitting left against right, reducing policy debates to a zero-sum battle, a journalistic style that ignites partisan identities and undermines democracy. But a related framing device that has been on ample display in Trump&#8217;s second term is the spectacularization of politics: journalists...]]>
+      </description>
+      <source:markdown>Scholars like me have long criticized the press’ reliance on game-framing the news: pitting left against right, reducing policy debates to a zero-sum battle, a journalistic style that ignites partisan identities and undermines democracy. But a related framing device that has been on ample display in Trump’s second term is the spectacularization of politics: journalists...</source:markdown>
+      <dc:creator>Dannagal G. Young</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/Danna_Young_Hdsh__070_RT_BW-990x990.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255693</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:49 +0000</pubDate>
+    </item>    <item>
+      <title>The job AI can’t take: local reporter</title>
+      <link>https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter/</link>
+      <description>
+        <![CDATA[Journalists are professional skeptics. That&#8217;s what makes us good at our jobs — yet also what&#8217;s made us so bad at change. When the internet arrived, we treated digital as a threat to print. Then we resisted social media, belatedly handing our distribution to the platforms but leaving our traffic at the mercy of the...]]>
+      </description>
+      <source:markdown>Journalists are professional skeptics. That’s what makes us good at our jobs — yet also what’s made us so bad at change. When the internet arrived, we treated digital as a threat to print. Then we resisted social media, belatedly handing our distribution to the platforms but leaving our traffic at the mercy of the...</source:markdown>
+      <dc:creator>Laxmi Parthasarathy</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/Laxmi-Parthasarathy-1-990x991.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256148</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:49 +0000</pubDate>
+    </item>    <item>
+      <title>The market beyond media</title>
+      <link>https://www.niemanlab.org/2026/12/the-market-beyond-media/</link>
+      <description>
+        <![CDATA[Ask almost anyone in media how they&#8217;re feeling about business and you&#8217;ll hear a predominant narrative: we&#8217;re screwed. Yet I&#8217;m of the opinion that there are many untapped revenue sources and exciting opportunities where we have barely scratched the surface. I spent the first half of my career in B2B media, an industry that has...]]>
+      </description>
+      <source:markdown>Ask almost anyone in media how they’re feeling about business and you’ll hear a predominant narrative: we’re screwed. Yet I’m of the opinion that there are many untapped revenue sources and exciting opportunities where we have barely scratched the surface. I spent the first half of my career in B2B media, an industry that has...</source:markdown>
+      <dc:creator>Elizabeth Bramson</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/ElizabethBramson2027-990x990.png" length="0" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256172</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:47 +0000</pubDate>
+    </item>    <item>
+      <title>Publishers can band together in the AI-mediated information universe — and win</title>
+      <link>https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win/</link>
+      <description>
+        <![CDATA[This year, publishers watched helplessly as their user numbers leaked into the AI-mediated information universe. Next year, they&#8217;ll have a chance to get some real estate in that universe, but it&#8217;s by no means guaranteed. In other words, this is a future that can happen, not the future. The path to it requires unprecedented collective...]]>
+      </description>
+      <source:markdown>This year, publishers watched helplessly as their user numbers leaked into the AI-mediated information universe. Next year, they’ll have a chance to get some real estate in that universe, but it’s by no means guaranteed. In other words, this is a future that can happen, not the future. The path to it requires unprecedented collective...</source:markdown>
+      <dc:creator>Katya Gorchinskaya</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/katyagorchinskaya.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256973</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:43 +0000</pubDate>
+    </item>    <item>
+      <title>Journalists go from collaboration to collective action</title>
+      <link>https://www.niemanlab.org/2026/12/journalists-go-from-collaboration-to-collective-action/</link>
+      <description>
+        <![CDATA[Collaborative journalism, once considered radical, has become a mainstay of the global media landscape. The model of different newsrooms sharing reporting and resources and working together has been embraced by outlets of all sizes, all around the world, including my own. But in 2027, it&#8217;s time to go beyond the story and join forces to...]]>
+      </description>
+      <source:markdown>Collaborative journalism, once considered radical, has become a mainstay of the global media landscape. The model of different newsrooms sharing reporting and resources and working together has been embraced by outlets of all sizes, all around the world, including my own. But in 2027, it’s time to go beyond the story and join forces to...</source:markdown>
+      <dc:creator>Asraa Mustufa</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/asraa-mustufa-2026.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256902</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:42 +0000</pubDate>
+    </item>    <item>
+      <title>There will be big news about publishers and AI</title>
+      <link>https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai/</link>
+      <description>
+        <![CDATA[Set aside, for a moment, the rogue agents. The supercharged hackers. The hulking, humming data centers. The slop. The killer drones. The dependence of the entire world&#8217;s economy on a single man who can&#8217;t keep his pants zipped. All of that is part of the destruction that trillion-dollar AI companies have been wreaking, but right...]]>
+      </description>
+      <source:markdown>Set aside, for a moment, the rogue agents. The supercharged hackers. The hulking, humming data centers. The slop. The killer drones. The dependence of the entire world’s economy on a single man who can’t keep his pants zipped. All of that is part of the destruction that trillion-dollar AI companies have been wreaking, but right...</source:markdown>
+      <dc:creator>Monika Bauerlein</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/monika-bauerlein-jpg.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256963</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:40 +0000</pubDate>
+    </item>    <item>
+      <title>The next reckoning for journalism is platform labor</title>
+      <link>https://www.niemanlab.org/2026/12/the-next-reckoning-for-journalism-is-platform-labor/</link>
+      <description>
+        <![CDATA[In 2027, journalism will begin recognizing, supporting, and protecting news content creators and journalists working on social media who navigate the volatile, entrepreneurial conditions of platformized labor. In a study of news content creators, we found that coping has become an essential tool for survival, integrating the knowledge, practices, and dispositions journalists must possess. We...]]>
+      </description>
+      <source:markdown>In 2027, journalism will begin recognizing, supporting, and protecting news content creators and journalists working on social media who navigate the volatile, entrepreneurial conditions of platformized labor. In a study of news content creators, we found that coping has become an essential tool for survival, integrating the knowledge, practices, and dispositions journalists must possess. We...</source:markdown>
+      <dc:creator>Valérie Bélair-Gagnon</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/valerie-belair-gagnon-2026.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256592</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:35 +0000</pubDate>
+    </item>    <item>
+      <title>Journalists will become suppliers, not employers</title>
+      <link>https://www.niemanlab.org/2026/12/journalists-will-become-suppliers-not-employers/</link>
+      <description>
+        <![CDATA[Journalists will become production companies, not employees. Journalists used to aspire to climbing up this career ladder: you would start by working at a local newspaper, then jump to national, and then somewhere along the way, you might start making on-air appearances on radio and television. That path still exists in some capacity, but increasingly,...]]>
+      </description>
+      <source:markdown>Journalists will become production companies, not employees. Journalists used to aspire to climbing up this career ladder: you would start by working at a local newspaper, then jump to national, and then somewhere along the way, you might start making on-air appearances on radio and television. That path still exists in some capacity, but increasingly,...</source:markdown>
+      <dc:creator>Joon Lee</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/joon-lee.png" length="0" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256243</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:33 +0000</pubDate>
+    </item>    <item>
+      <title>AI can’t replace this</title>
+      <link>https://www.niemanlab.org/2026/12/ai-cant-replace-this/</link>
+      <description>
+        <![CDATA[Marathon day is one of my favorite days in New York City, even though I&#8217;m not a runner. This year, I joined the rest of The Times&#8217;s AI initiatives team to cheer on our colleague Duy Nguyen. I&#8217;d made a sign that said, &#8220;A.I. Can&#8217;t Replace This.&#8221; I meant it for the 61,000-plus runners pushing...]]>
+      </description>
+      <source:markdown>Marathon day is one of my favorite days in New York City, even though I’m not a runner. This year, I joined the rest of The Times’s AI initiatives team to cheer on our colleague Duy Nguyen. I’d made a sign that said, “A.I. Can’t Replace This.” I meant it for the 61,000-plus runners pushing...</source:markdown>
+      <dc:creator>Rubina Madan Fillion</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/RubinaFillion2026-990x990.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255675</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:30 +0000</pubDate>
+    </item>    <item>
+      <title>The protocol powers the medium. That is the message.</title>
+      <link>https://www.niemanlab.org/2026/12/the-protocol-powers-the-medium-that-is-the-message/</link>
+      <description>
+        <![CDATA[Do you know the difference between a website and an app? That&#8217;s a question I asked my daughter on December 1, 2026. She was on my phone trying to look up a fact, while I drove. Talking to Google voice, then Gemini, then voice search in the Google app. I humbly suggested the Chrome app....]]>
+      </description>
+      <source:markdown>Do you know the difference between a website and an app? That’s a question I asked my daughter on December 1, 2026. She was on my phone trying to look up a fact, while I drove. Talking to Google voice, then Gemini, then voice search in the Google app. I humbly suggested the Chrome app....</source:markdown>
+      <dc:creator>Justin Bank</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/justinbank.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256219</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:28 +0000</pubDate>
+    </item>    <item>
+      <title>Bots will decide what we see, but 2027 will reveal who’s willing to pay for the truth</title>
+      <link>https://www.niemanlab.org/2026/12/bots-will-decide-what-we-see-but-2027-will-reveal-whos-willing-to-pay-for-the-truth/</link>
+      <description>
+        <![CDATA[In the age of AI agents, the formats built for human eyes on the web for three decades are undergoing a major transformation. The news article, the podcast, the video, and the newsletter (the atomic units of journalism) are at risk of becoming obsolete. Chatbots now threaten to be more persuasive to news consumers than...]]>
+      </description>
+      <source:markdown>In the age of AI agents, the formats built for human eyes on the web for three decades are undergoing a major transformation. The news article, the podcast, the video, and the newsletter (the atomic units of journalism) are at risk of becoming obsolete. Chatbots now threaten to be more persuasive to news consumers than...</source:markdown>
+      <dc:creator>Franco Piccato</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/franco-piccato-fotoCHQ-990x990.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256520</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:24 +0000</pubDate>
+    </item>    <item>
+      <title>Collaborative AI is coming</title>
+      <link>https://www.niemanlab.org/2026/12/collaborative-ai-is-coming/</link>
+      <description>
+        <![CDATA[For now, AI is still mostly a &#8220;single-player technology,&#8221; as Ethan Mollick puts it. Alone with your bot, you research story ideas, brainstorm interview questions, vibecode shortcuts to your workflows, and increase your productivity, although it may not save you much time in the end. Now multiply that exclusive relationship by every AI license in...]]>
+      </description>
+      <source:markdown>For now, AI is still mostly a “single-player technology,” as Ethan Mollick puts it. Alone with your bot, you research story ideas, brainstorm interview questions, vibecode shortcuts to your workflows, and increase your productivity, although it may not save you much time in the end. Now multiply that exclusive relationship by every AI license in...</source:markdown>
+      <dc:creator>Marie Gilot</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/marie-gilot-2024.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256683</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:22 +0000</pubDate>
+    </item>    <item>
+      <title>Newsrooms become labs for serving their communities</title>
+      <link>https://www.niemanlab.org/2026/12/newsrooms-become-labs-for-serving-their-communities/</link>
+      <description>
+        <![CDATA[In 2027, newsrooms need to radically experiment with the existential nature of what they are and how they provide value to the communities they serve. There is no other option. Our existing models are broken and our industry is in decline. Too often, newsrooms design for a way of working, and a value exchange with...]]>
+      </description>
+      <source:markdown>In 2027, newsrooms need to radically experiment with the existential nature of what they are and how they provide value to the communities they serve. There is no other option. Our existing models are broken and our industry is in decline. Too often, newsrooms design for a way of working, and a value exchange with...</source:markdown>
+      <dc:creator>Ben Werdmuller</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/Ben-Werdmuller-2.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256045</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:19 +0000</pubDate>
+    </item>    <item>
+      <title>Zero-party data is the news industry’s saving grace</title>
+      <link>https://www.niemanlab.org/2026/12/zero-party-data-is-the-news-industrys-saving-grace/</link>
+      <description>
+        <![CDATA[These days, it&#8217;s a journalism trope to talk about how regaining public trust is essential for news media&#8217;s relevance and, ultimately, survival. That&#8217;s most often said in terms of editorial quality, but data privacy — especially among younger audiences — now plays an equally significant role when it comes to engendering trust in a news...]]>
+      </description>
+      <source:markdown>These days, it’s a journalism trope to talk about how regaining public trust is essential for news media’s relevance and, ultimately, survival. That’s most often said in terms of editorial quality, but data privacy — especially among younger audiences — now plays an equally significant role when it comes to engendering trust in a news...</source:markdown>
+      <dc:creator>Anita Li</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/anita-li.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256139</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:17 +0000</pubDate>
+    </item>    <item>
+      <title>Public media, local news, and AI regulation: the three streams should converge</title>
+      <link>https://www.niemanlab.org/2026/12/public-media-local-news-and-ai-regulation-the-three-streams-should-converge/</link>
+      <description>
+        <![CDATA[With Democrats retaking power in Congress, expect new policy discussion about how Americans get their information. Three important questions will be at the center: What federal legislation could help revive local news? How should public media (formerly known as public broadcasting) be reimagined? What responsibility do AI companies have to ensure that communities get the...]]>
+      </description>
+      <source:markdown>With Democrats retaking power in Congress, expect new policy discussion about how Americans get their information. Three important questions will be at the center: What federal legislation could help revive local news? How should public media (formerly known as public broadcasting) be reimagined? What responsibility do AI companies have to ensure that communities get the...</source:markdown>
+      <dc:creator>Steven Waldman</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/steven_david_waldman_photo_for_passport.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256046</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:15 +0000</pubDate>
+    </item>    <item>
+      <title>News orgs prioritize building direct audience relationships</title>
+      <link>https://www.niemanlab.org/2026/12/news-orgs-prioritize-building-direct-audience-relationships/</link>
+      <description>
+        <![CDATA[In 2027, the news organizations with the biggest advantage will be the ones that listen to their audiences, understand their needs, and use that to build direct relationships with them — not the ones that produce the most content or adopt the most AI the fastest. People now discover and use news through fragmented platforms,...]]>
+      </description>
+      <source:markdown>In 2027, the news organizations with the biggest advantage will be the ones that listen to their audiences, understand their needs, and use that to build direct relationships with them — not the ones that produce the most content or adopt the most AI the fastest. People now discover and use news through fragmented platforms,...</source:markdown>
+      <dc:creator>Madalina Ciobanu</dc:creator>
+      <enclosure url="https://www.niemanlab.org/images/Madalina-Ciobanu--990x990.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256514</guid>
+      <category>Regular post</category>
+      <pubDate>Wed, 16 Dec 2026 16:58:12 +0000</pubDate>
+    </item>    <item>
       <title>‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds</title>
       <link>https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/</link>
       <description>
-        <![CDATA[Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.&#160;
+        <![CDATA[<em>This post was updated Dec. 16 at 6:14 p.m.</em>
+        Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.&#160;
         Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.]]>
       </description>
-      <source:markdown>Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
+      <source:markdown>_This post was updated Dec. 16 at 6:14 p.m._
+Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
 Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.</source:markdown>
       <dc:creator>Nicholas Mouchawar</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522020</guid>
@@ -5251,182 +5511,6 @@ The post [Vandalism reported at UCLA ahead of football game](https://dailytrojan
       <category>news</category>
       <category>nicholas-corral</category>
       <pubDate>Thu, 26 Nov 2026 00:05:08 +0000</pubDate>
-    </item>    <item>
-      <title>USC marching band no longer playing rivalry game after members vandalized UCLA campus</title>
-      <link>https://dailybruin.com/2026/11/25/usc-marching-band-no-longer-playing-rivalry-game-after-members-vandalized-ucla-campus/</link>
-      <description>
-        <![CDATA[The University of Southern California’s Trojan Marching Band will no longer perform at the annual rivalry football game against UCLA on Saturday, after members of the band vandalized a part of UCLA’s campus, USC President Beong-Soo Kim said in an email to students Wednesday.&#160;
-        Administrators and marching band leadership decided that the band will not hold its traditional pre-game and halftime performances at the Rose Bowl, Kim said.]]>
-      </description>
-      <source:markdown>The University of Southern California’s Trojan Marching Band will no longer perform at the annual rivalry football game against UCLA on Saturday, after members of the band vandalized a part of UCLA’s campus, USC President Beong-Soo Kim said in an email to students Wednesday.
-Administrators and marching band leadership decided that the band will not hold its traditional pre-game and halftime performances at the Rose Bowl, Kim said.</source:markdown>
-      <dc:creator>Amanda Velasco</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521008</guid>
-      <category>Campus</category>
-      <category>Football</category>
-      <category>News</category>
-      <category>breaking</category>
-      <category>db-story-b</category>
-      <pubDate>Wed, 25 Nov 2026 23:40:03 +0000</pubDate>
-    </item>    <item>
-      <title>Bruin to Bruin: Abbas Khan turns life into a runway with fashion brand House of Abbas</title>
-      <link>https://dailybruin.com/2026/11/25/bruin-to-bruin-abbas-khan-turns-life-into-a-runway-with-fashion-brand-house-of-abbas/</link>
-      <description>
-        <![CDATA[Editor&#8217;s note: At the time of recording, Abbas Khan was a fourth-year public affairs student at UCLA. Khan graduated in 2026 and is now a first-year graduate student in entrepreneurship and innovation at the University of Southern California.]]>
-      </description>
-      <source:markdown>Editor’s note: At the time of recording, Abbas Khan was a fourth-year public affairs student at UCLA. Khan graduated in 2026 and is now a first-year graduate student in entrepreneurship and innovation at the University of Southern California.</source:markdown>
-      <dc:creator>Zev Goetz</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520999</guid>
-      <category>Podcasts</category>
-      <category>db-story-m1</category>
-      <pubDate>Wed, 25 Nov 2026 19:00:06 +0000</pubDate>
-    </item>    <item>
-      <title>Harmful or helpful? Here’s what UCLA professors have to say about generative AI</title>
-      <link>https://dailybruin.com/2026/11/25/harmful-or-helpful-heres-what-ucla-professors-have-to-say-about-generative-ai/</link>
-      <description>
-        <![CDATA[Seventy-three percent of UCLA&#8217;s class of 2025 used generative AI in their academics, according to the university&#8217;s senior survey.
-        The widespread proliferation of generative AI &#8211; which began after ChatGPT&#8217;s late 2022 launch &#8211; has forced universities to rethink their classroom and academic honesty policies.]]>
-      </description>
-      <source:markdown>Seventy-three percent of UCLA’s class of 2025 used generative AI in their academics, according to the university’s senior survey.
-The widespread proliferation of generative AI – which began after ChatGPT’s late 2022 launch – has forced universities to rethink their classroom and academic honesty policies.</source:markdown>
-      <dc:creator>Trisha Hedna Santhrupth</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520995</guid>
-      <category>Academics</category>
-      <category>The Quad</category>
-      <category>db-story-d1</category>
-      <pubDate>Wed, 25 Nov 2026 18:40:28 +0000</pubDate>
-    </item>    <item>
-      <title>Annual Beat ‘SC rally boosts Bruins’ spirits leading up to rivalry football game</title>
-      <link>https://dailybruin.com/2026/11/25/annual-beat-sc-rally-boosts-bruins-spirits-leading-up-to-rivalry-football-game/</link>
-      <description>
-        <![CDATA[More than 1,000 UCLA students, alumni and community members turned Wilson Plaza blue and gold at the Student Alumni Association&#8217;s annual Beat &#8216;SC Rally on Monday.]]>
-      </description>
-      <source:markdown>More than 1,000 UCLA students, alumni and community members turned Wilson Plaza blue and gold at the Student Alumni Association’s annual Beat ‘SC Rally on Monday.</source:markdown>
-      <dc:creator>Suresh Swaroop</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520989</guid>
-      <category>A Closer Look</category>
-      <category>Campus</category>
-      <category>News</category>
-      <category>db-story-c2</category>
-      <pubDate>Wed, 25 Nov 2026 17:41:05 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA men’s basketball to open against Saint Mary’s at Rady Children’s Invitational</title>
-      <link>https://dailybruin.com/2026/11/24/ucla-mens-basketball-to-open-against-saint-marys-at-rady-childrens-invitational/</link>
-      <description>
-        <![CDATA[In the last 25 NCAA tournaments, a West Coast team has appeared in 16 Elite Eights, nearly a third of Final Fours, and five national championship games.]]>
-      </description>
-      <source:markdown>In the last 25 NCAA tournaments, a West Coast team has appeared in 16 Elite Eights, nearly a third of Final Fours, and five national championship games.</source:markdown>
-      <dc:creator>Zach King</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520976</guid>
-      <category>Men&#39;s Basketball</category>
-      <category>Sports</category>
-      <category>db-story-c2</category>
-      <pubDate>Wed, 25 Nov 2026 06:29:24 +0000</pubDate>
-    </item>    <item>
-      <title>Emilio Vazquez Reyes reframes Latino stories through a new lens</title>
-      <link>https://dailybruin.com/2026/11/24/emilio-vazquez-reyes-reframes-latino-stories-through-a-new-lens/</link>
-      <description>
-        <![CDATA[This UCLA student filmmaker wants to give Latino stories a new frame in Hollywood.
-        Emilio Vazquez Reyes, a fourth-year film and television student  has written, produced and directed short films including &#8220;Toy Planes Don&#8217;t Crash&#8221; and his debut &#8220;Honeybee,&#8221; which received the Grand Jury Award at the SXSW Film Festival in 2022.]]>
-      </description>
-      <source:markdown>This UCLA student filmmaker wants to give Latino stories a new frame in Hollywood.
-Emilio Vazquez Reyes, a fourth-year film and television student has written, produced and directed short films including “Toy Planes Don’t Crash” and his debut “Honeybee,” which received the Grand Jury Award at the SXSW Film Festival in 2022.</source:markdown>
-      <dc:creator>Kimberly De Los Santos</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520972</guid>
-      <category>Arts</category>
-      <category>Film &#38; TV</category>
-      <category>db-story-d2</category>
-      <pubDate>Wed, 25 Nov 2026 05:39:18 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA women’s tennis falters in NCAA singles, looks to 2027 for team comeback</title>
-      <link>https://dailybruin.com/2026/11/24/ucla-womens-tennis-falters-in-ncaa-singles-looks-to-2027-for-team-comeback/</link>
-      <description>
-        <![CDATA[Two Bruins fell to end fall competition.
-        Junior Kate Fakih and senior Ahmani Guichard were eliminated in the first round of the NCAA Singles Championship at the Dan Magill Tennis Complex in Athens, Georgia, on Tuesday, concluding UCLA women&#8217;s tennis&#8217;s fall slate.]]>
-      </description>
-      <source:markdown>Two Bruins fell to end fall competition.
-Junior Kate Fakih and senior Ahmani Guichard were eliminated in the first round of the NCAA Singles Championship at the Dan Magill Tennis Complex in Athens, Georgia, on Tuesday, concluding UCLA women’s tennis’s fall slate.</source:markdown>
-      <dc:creator>Amelia Chief</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520966</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Tennis</category>
-      <category>db-story-f1</category>
-      <pubDate>Wed, 25 Nov 2026 04:59:48 +0000</pubDate>
-    </item>    <item>
-      <title>Ezra Frech wins ‘Dancing with the Stars’ season 35</title>
-      <link>https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/</link>
-      <description>
-        <![CDATA[<p>The Paralympic gold medalist and USC jumper is the second person with a disability to win the competition.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/">Ezra Frech wins ‘Dancing with the Stars’ season 35</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The Paralympic gold medalist and USC jumper is the second person with a disability to win the competition.
-
-The post [Ezra Frech wins ‘Dancing with the Stars’ season 35](https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Aden Max Juarez</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265014</guid>
-      <category>Sports</category>
-      <category>Sports Breaking</category>
-      <category>Sports Main Feature</category>
-      <category>Track and Field</category>
-      <category>breaking-news</category>
-      <category>charlotte-dekle</category>
-      <category>dancing with the stars</category>
-      <category>ezra-frech</category>
-      <category>fall-2026</category>
-      <category>paralympics</category>
-      <category>sports</category>
-      <category>track-and-field</category>
-      <pubDate>Wed, 25 Nov 2026 04:28:07 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA men’s tennis’ Athens odyssey ends after opening-round defeats</title>
-      <link>https://dailybruin.com/2026/11/24/ucla-mens-tennis-athens-odyssey-ends-after-opening-round-defeats/</link>
-      <description>
-        <![CDATA[The Bruins arrived in Athens chasing national glory.
-        But their championship hopes appeared to fare more like a Greek tragedy.
-        UCLA men&#8217;s tennis concluded its fall season after junior Rudy Quan and fifth-year Emon van Loben Sels suffered opening-round defeats at the NCAA singles and doubles championships Tuesday and Wednesday at the Dan Magill Tennis Complex in Athens, Georgia.]]>
-      </description>
-      <source:markdown>The Bruins arrived in Athens chasing national glory.
-But their championship hopes appeared to fare more like a Greek tragedy.
-UCLA men’s tennis concluded its fall season after junior Rudy Quan and fifth-year Emon van Loben Sels suffered opening-round defeats at the NCAA singles and doubles championships Tuesday and Wednesday at the Dan Magill Tennis Complex in Athens, Georgia.</source:markdown>
-      <dc:creator>Samir Joshi</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520960</guid>
-      <category>Men&#39;s Tennis</category>
-      <category>Sports</category>
-      <category>db-story-h</category>
-      <pubDate>Wed, 25 Nov 2026 03:03:22 +0000</pubDate>
-    </item>    <item>
-      <title>What do students, faculty want Becerra to include in higher education plans?</title>
-      <link>https://dailybruin.com/2026/11/24/what-do-students-faculty-want-becerra-to-include-in-higher-education-plans/</link>
-      <description>
-        <![CDATA[At the center of California Governor-elect Xavier Becerra&#8217;s campaign, he pledged to address the state&#8217;s affordability crisis and protect immigrant communities.
-        Becerra&#8217;s specific plan for higher education, however, has yet to be released.]]>
-      </description>
-      <source:markdown>At the center of California Governor-elect Xavier Becerra’s campaign, he pledged to address the state’s affordability crisis and protect immigrant communities.
-Becerra’s specific plan for higher education, however, has yet to be released.</source:markdown>
-      <dc:creator>Brynn Santos</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520956</guid>
-      <category>California</category>
-      <category>Higher Education</category>
-      <category>News</category>
-      <category>UC</category>
-      <category>db-story-i</category>
-      <pubDate>Wed, 25 Nov 2026 01:26:16 +0000</pubDate>
-    </item>    <item>
-      <title>No. 10 UCLA women’s basketball braves Red Storm, defeats St. John’s 69-56</title>
-      <link>https://dailybruin.com/2026/11/24/no-10-ucla-womens-basketball-braves-red-storm-defeats-st-johns-69-56/</link>
-      <description>
-        <![CDATA[<em>This post was updated Nov. 25 at 12:36 a.m.</em>
-        If the Bruins could have quit while ahead, they probably would have –&#160;right around the start of the third quarter when they led by 22.]]>
-      </description>
-      <source:markdown>_This post was updated Nov. 25 at 12:36 a.m._
-If the Bruins could have quit while ahead, they probably would have – right around the start of the third quarter when they led by 22.</source:markdown>
-      <dc:creator>Kai Dizon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=520950</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Basketball</category>
-      <category>breaking</category>
-      <category>db-story-f2</category>
-      <pubDate>Wed, 25 Nov 2026 00:23:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

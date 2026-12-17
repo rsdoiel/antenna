@@ -1,14 +1,36 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Wed, 16 Dec 2026 11:04:36 GMT
+pubDate: Thu, 17 Dec 2026 10:30:55 GMT
 aggregateOf: "libraries.md"
-dateModified: Wed, 16 Dec 2026 14:56:42 GMT
-itemCount: 87
+dateModified: Thu, 17 Dec 2026 14:50:33 GMT
+itemCount: 88
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?](https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/)
+
+via Scholarly Kitchen · 2026-12-17, updated 2026-12-16
+
+Are publishing platforms expected to deliver Amazon-like experiences? With self-service access, real-time status updates, personalized experiences, and actionable insights?
+
+The post [Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?](https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Finding Fiction in the Library Collection](https://library.csun.edu/blogs/cited/2026/12/16/finding-fiction/)
+
+via CSUN Library Blog, Cited · 2026-12-16
+
+![](https://library.csun.edu/blogs/cited/wp-content/uploads/sites/4/2026/12/reading-through-a-winter-wonderland-300x200.png)
+
+With finals behind us and the winter break ahead, what better time is there to grab a book for some recreational reading? In this blog…
+
+## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
+
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-17
+
+A monthly guide to writing on records, evidence and AI
 
 ## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
 
@@ -40,7 +62,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [November/December 2026](https://www.arl.org/our-priorities/advocacy-public-policy/public-policy-briefing/november-december-2026/)
 
-via Association of Research Libraries News · 2026-12-15
+via Association of Research Libraries News · 2026-12-15, updated 2026-12-16
 
 Last Updated on December 15, 2026, 3:04 pm ET ARL Public Policy Briefing (November/December 2026) A continuing resolution (CR) signed by President Trump on Saturday will fund the US government...
 
@@ -199,15 +221,15 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-16
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-17
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
 ## [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/)
 
-via Association of Research Libraries News · 2026-12-14, updated 2026-12-15
+via Association of Research Libraries News · 2026-12-14, updated 2026-12-16
 
-Last Updated on December 15, 2026, 5:38 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 16, 2026, 6:05 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -259,7 +281,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-16
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-17
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -386,7 +408,7 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-16
+via Front Matter Blog · 2026-12-10, updated 2026-12-17
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -414,7 +436,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-16
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-17
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -630,7 +652,7 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-15
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-16
 
 Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -646,7 +668,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-15
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-16
 
 Last Updated on December 15, 2026, 12:35 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -814,7 +836,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-16
+via Front Matter Blog · 2026-12-02, updated 2026-12-17
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
@@ -883,7 +905,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-15
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-16
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -999,7 +1021,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-15
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-16
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -1043,7 +1065,7 @@ The post [Now Available For 22 European Nations: Public Libraries and Informatio
 
 ## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
 
-via Front Matter Blog · 2026-11-26, updated 2026-12-16
+via Front Matter Blog · 2026-11-26, updated 2026-12-17
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
 
@@ -1174,18 +1196,4 @@ The Crossref leadership team, staff, and board of directors contributed to this 
 Areas we are working on include developing a formal Living Will policy, improving our transition plans for staff, increasing the level of open source software we use as part of our system redesign project, and publicly documenting our technical infrastructure in more detail.
 
 Please comment by posting below, or ask any questions on our [community forum](https://community.crossref.org).
-
-## [New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure”](https://www.infodocket.com/2026/11/25/new-report-from-open-knowledge-foundation-safeguarding-the-digital-future-recognizing-open-knowledge-systems-as-critical-digital-infrastructure/)
-
-via Library Jounral · 2026-11-25, updated 2026-12-03
-
-From the OKFN and Wikimedia Foundation: This resource was produced by the Open Knowledge Foundation (OKFN) and the Global Advocacy team from the Wikimedia Foundation (WMF) with the aim of influencing public policies around the globe. The policy report calls for governments to formally recognise, and protect eligible OKSs with CDI status.This resource was produced \[…\]
-
-The post [New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure”](https://www.infodocket.com/2026/11/25/new-report-from-open-knowledge-foundation-safeguarding-the-digital-future-recognizing-open-knowledge-systems-as-critical-digital-infrastructure/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
-
-via CORE blog · 2026-11-25, updated 2026-12-15
-
-CORE is one of 12 partners in EOSC AIssistant (Agentic GenAI Open Research Assistant), a three-year Horizon Europe project coordinated by TIB, the Leibniz Information Centre for Science and Technology. TIB is also a CORE Sustaining Member. The project officially launched on 1 September 2026. EOSC AIssistant will develop AI research agents for the European … [Continue reading CORE joins EOSC AIssistant to help build open, verifiable AI for research](https://blog.core.ac.uk/2026/11/25/core-joins-eosc-aissistant-to-help-build-open-verifiable-ai-for-research/)
 

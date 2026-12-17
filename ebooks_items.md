@@ -1,14 +1,26 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Mon, 14 Dec 2026 20:35:53 GMT
+pubDate: Wed, 16 Dec 2026 16:32:20 GMT
 aggregateOf: "ebooks.md"
-dateModified: Tue, 15 Dec 2026 13:48:57 GMT
-itemCount: 5
+dateModified: Thu, 17 Dec 2026 14:52:05 GMT
+itemCount: 7
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [Mehalah](https://standardebooks.org/ebooks/sabine-baring-gould/mehalah)
+
+via Standard Books · 2026-12-16
+
+A young woman is forced into an unhappy marriage.
+
+## [The Emerald City of Oz](https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz)
+
+via Standard Books · 2026-12-16, updated 2026-12-17
+
+A young girl and her family move to a fairy country and tour its strange sights.
 
 ## [A Narrative of the Life and Travels of Mrs. Nancy Prince](https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince)
 
@@ -30,7 +42,7 @@ A collection of children’s poems dedicated to and prominently featuring the au
 
 ## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
 
-via Standard Books · 2026-12-01, updated 2026-12-08
+via Standard Books · 2026-12-01, updated 2026-12-15
 
 The union of two young lovers is threatened by a scheming monk.
 

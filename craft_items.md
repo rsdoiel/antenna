@@ -1,18 +1,34 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Tue, 15 Dec 2026 17:37:11 GMT
+pubDate: Wed, 16 Dec 2026 16:32:00 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 16 Dec 2026 14:56:27 GMT
-itemCount: 38
+dateModified: Thu, 17 Dec 2026 14:50:20 GMT
+itemCount: 37
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [8 Tips for Milling Rough Lumber](https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/)
+
+via Popular Woodworking · 2026-12-16
+
+![](https://media.popularwoodworking.com/app/uploads/2009/10/16111059/aw06may_123_53_003-copy-1024x768.jpg)Get the best yield from the least-expensive wood. Cut Big Boards into Small Pieces You might think the best strategy for milling rough lumber is to flatten as large a piece...
+
+[Source](https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/)
+
+## [Clamping Edges with Wedges](https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/)
+
+via Popular Woodworking · 2026-12-16
+
+![](https://media.popularwoodworking.com/app/uploads/2021/12/16104039/0810-trx-edgewedgeclamp-copy-1024x1024.jpg)I made a built-in bookcase for my daughter that required attaching the face frame after installing the case. I didn’t want to mar the face frame with nail holes, but...
+
+[Source](https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/)
+
 ## [The Mystery Puzzle Mallet](https://www.popularwoodworking.com/projects/its-a-mystery/)
 
-via Popular Woodworking · 2026-12-15
+via Popular Woodworking · 2026-12-15, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10151156/1204-mallet-3-01-1-1024x768.jpg)_This puzzle mallet is seemingly made by magic._
 
@@ -35,7 +51,7 @@ Legend has it that Abraham Lincoln invented this mysterious mallet. The trouble 
 
 ## [Grex P635L 23ga Headless Pinner Review](https://www.popularwoodworking.com/toolreviews/grex-p635l-23ga-headless-pinner-review/)
 
-via Popular Woodworking · 2026-12-15
+via Popular Woodworking · 2026-12-15, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/15103643/newtools-copy-1024x768.jpg)Tool: P635L 23ga Headless Pinner Shop Now Manufacturer: Grex MSRP: $218 One of my favorite fasteners in the shop is the humble 23-gauge pin nail. They’re small, inconspicuous, and solve all...
 
@@ -43,7 +59,7 @@ via Popular Woodworking · 2026-12-15
 
 ## [Kick the Can](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
 
-via Popular Woodworking · 2026-12-14, updated 2026-12-15
+via Popular Woodworking · 2026-12-14, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_15619_001-1024x652.jpg)Kick the Can When I was a boy, my dad taught me a great way to re-seal a can of stain. He would place the open can on the floor...
 
@@ -65,7 +81,7 @@ Cheers Gary
 
 ## [ShopNotes Podcast Episode 295 — Stick Your Finger In the Doghole](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-295-stick-your-finger-in-the-doghole/)
 
-via Popular Woodworking · 2026-12-14, updated 2026-12-15
+via Popular Woodworking · 2026-12-14, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/14100504/screenshot-2026-12-14-at-9.04.36am-1024x1024.png)Are expensive Forstner bits worth the money? Can you improve the performance of inexpensive bits by sharpening them? And what does it take to get your woodworking project featured in...
 
@@ -79,7 +95,7 @@ The comments are now closed. Thanks for all your questions! And any that didn’
 
 ## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
 
-via Popular Woodworking · 2026-12-11, updated 2026-12-15
+via Popular Woodworking · 2026-12-11, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11162809/splinter-report-12-11-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved bear, some new...
 
@@ -87,7 +103,7 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-15
 
 ## [All good things…](https://www.popularwoodworking.com/editors-blog/all-good-things/)
 
-via Popular Woodworking · 2026-12-11, updated 2026-12-15
+via Popular Woodworking · 2026-12-11, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11113052/ajblog-1279-image-copy-1024x633.jpg)All power tools wear out, but some of them last a very, very long time I just bought a new dust extractor. I already had two very good Fein vacuums —...
 
@@ -101,7 +117,7 @@ Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongsid
 
 ## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-15
+via Popular Woodworking · 2026-12-10, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
 
@@ -109,7 +125,7 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-15
 
 ## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
 
-via Popular Woodworking · 2026-12-10, updated 2026-12-15
+via Popular Woodworking · 2026-12-10, updated 2026-12-16
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
 
@@ -292,26 +308,4 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Ch
 via Lost Arg Press blog · 2026-11-26, updated 2026-12-14
 
 The following is excerpted from “The Handcrafted Life of Dick Proenneke,” by Monroe Robinson. Dick lived in the Alaskan wilderness for 30 years. He built his cabin on the shores of Twin Lakes, and nearly all of the household objects he required to survive, from the ingenious wooden hinges on his front door to the metal...
-
-## [Giving Thanks at the Sawhorse: An 89th Birthday, a First Shaving, and the Rig That Started It All](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
-
-via Popular Woodworking · 2026-11-25, updated 2026-12-02
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/23114115/img_20261123_141814_hdr-1024x771.jpeg)Every woodworker remembers the shop that shaped them, though for most of us, that first workspace looked nothing like the studios we dream about today. This Thanksgiving finds me in...
-
-[Source](https://www.popularwoodworking.com/editors-blog/giving-thanks-at-the-sawhorse-an-89th-birthday-a-first-shaving-and-the-rig-that-started-it-all/)
-
-## [Nano Truer by Nano Hone Review](https://www.popularwoodworking.com/toolreviews/nano-truer-by-nano-hone-review/)
-
-via Popular Woodworking · 2026-11-25, updated 2026-12-01
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/25092557/nanotrue-1024x768.jpg)Tool: Nano Truer Shop Now Manufacturer: Nano Hone MSRP: $48 Ask a dozen woodworkers how to sharpen a tool and you’ll get twenty different answers—and it’s probably 50/50 whether any of...
-
-[Source](https://www.popularwoodworking.com/toolreviews/nano-truer-by-nano-hone-review/)
-
-## [Mind Upon Mind: Wedge Setter](https://blog.lostartpress.com/2026/11/25/mind-upon-mind-wedge-setter/)
-
-via Lost Arg Press blog · 2026-11-25, updated 2026-12-14
-
-Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 

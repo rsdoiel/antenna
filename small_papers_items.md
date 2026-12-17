@@ -1,18 +1,140 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Wed, 16 Dec 2026 14:33:35 GMT
+pubDate: Thu, 17 Dec 2026 14:01:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Wed, 16 Dec 2026 14:58:17 GMT
-itemCount: 81
+dateModified: Thu, 17 Dec 2026 14:52:01 GMT
+itemCount: 70
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026)
+
+via Long Beach Post · 2026-12-17
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/09151008/9094378725-01-645385-ilnre6pl-925176-BJWQwQ4c-1024x532.jpg)
+
+There was joy. There was heartbreak. There was beauty and resilience. These are the photos from Long Beach that stuck with us this year.
+
+The post [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply)
+
+via Long Beach Post · 2026-12-17
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/03/18163749/18mar24-resident-9-961427-qqlzkzuj-384022-jO2rrtLS-1024x718.jpg)
+
+With a vacancy between election cycles, there’s an open call for potential appointees to apply before Jan. 7.
+
+The post [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.49.20-PM.png?fit=1024%2C468&ssl=1)
+
+Mientras se acercan la Navidad y el Año Nuevo, las familias mexicoamericanas y latinas de todo el Valle de San Fernando y alrededor del mundo se preparan para las festividades. \[…\]
+
+The post [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Tamal_oaxaqueno-1.jpg?fit=914%2C1024&ssl=1)
+
+A lo largo del año, los tamales son una comida o antojo siempre popular, pero especialmente durante las fiestas. Pero tanto si preparas tamales en casa como si los compras \[…\]
+
+The post [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+ARIES (21 de mar – 19 de abr) Aries, has estado buscando nuevas formas de conseguir dinero extra, y ahora podría ser el momento de empezar a poner en marcha \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 17 de diciembre, 2026](https://sanfernandosun.com/2026/12/16/eventos-locales-semana-de-17-de-diciembre-2026/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+Viernes, 18 de diciembre Bebidas Sin Alcohol y Pintura Somos Familia 12411 Sheldon St. Sun Valley 6 p.m. – 8 p.m. Nuestra actividad de bebidas y pintura está abierta a \[…\]
+
+The post [EVENTOS Locales – Semana de  17 de diciembre, 2026](https://sanfernandosun.com/2026/12/16/eventos-locales-semana-de-17-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero con algunas participaciones cuestionables](https://sanfernandosun.com/2026/12/16/el-desfile-navideno-anual-de-pacoima-sigue-con-las-festividades-pero-con-algunas-participaciones-cuestionables/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261212_193511996-scaled-e1797485836680.jpg?fit=1024%2C654&ssl=1)
+
+El 59º Desfile Navideño Anual de Pacoima se realizó como estaba previsto el fin de semana pasado e incluyó autos clásicos y lowriders, bandas de marcha y equipos de porristas \[…\]
+
+The post [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero con algunas participaciones cuestionables](https://sanfernandosun.com/2026/12/16/el-desfile-navideno-anual-de-pacoima-sigue-con-las-festividades-pero-con-algunas-participaciones-cuestionables/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Fiscales de distrito y familias de víctimas esperan el anuncio de la Corte Suprema del estado para bloquear las conmutaciones masivas de Newsom](https://sanfernandosun.com/2026/12/16/fiscales-de-distrito-y-familias-de-victimas-esperan-el-anuncio-de-la-corte-suprema-del-estado-para-bloquear-las-conmutaciones-masivas-de-newsom/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+Con la Corte Suprema de California lista para bloquear la conmutación unilateral del gobernador Gavin Newsom de las 548 sentencias de muerte del estado, los fiscales de distrito y las \[…\]
+
+The post [Fiscales de distrito y familias de víctimas esperan el anuncio de la Corte Suprema del estado para bloquear las conmutaciones masivas de Newsom](https://sanfernandosun.com/2026/12/16/fiscales-de-distrito-y-familias-de-victimas-esperan-el-anuncio-de-la-corte-suprema-del-estado-para-bloquear-las-conmutaciones-masivas-de-newsom/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Hochman a detener la búsqueda de sentencias de muerte](https://sanfernandosun.com/2026/12/16/defensores-publicos-de-l-a-aclu-y-una-coalicion-urgen-al-fiscal-hochman-a-detener-la-busqueda-de-sentencias-de-muerte/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/DEATH-PENALTY-PRESS-CONFERENCE1.png?fit=1024%2C556&ssl=1)
+
+A pesar de las noticias recientes de que la Corte Suprema de California está lista para rechazar la conmutación masiva del gobernador Gavin Newsom de cientos de reos condenados a \[…\]
+
+The post [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Hochman a detener la búsqueda de sentencias de muerte](https://sanfernandosun.com/2026/12/16/defensores-publicos-de-l-a-aclu-y-una-coalicion-urgen-al-fiscal-hochman-a-detener-la-busqueda-de-sentencias-de-muerte/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Runoff from the Lineage warehouse fire spiked bacteria levels in the LA River](https://lbpost.com/news/runoff-from-the-lineage-warehouse-fire-spiked-bacteria-levels-in-the-la-river)
+
+via Long Beach Post · 2026-12-17
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16212835/d25a8740-scaled-670374-a74ueln3-553103-AvDP2uYP-1024x683.webp)
+
+Research from Caltech scientists showed that bacteria levels in the river reached 70 times higher than normal.
+
+The post [Runoff from the Lineage warehouse fire spiked bacteria levels in the LA River](https://lbpost.com/news/runoff-from-the-lineage-warehouse-fire-spiked-bacteria-levels-in-the-la-river) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://sanfernandosun.com/2026/12/16/cinco-lesiones-comunes-en-las-fiestas-y-como-prevenirlas/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+Las festividades a menudo provocan un aumento predecible de lesiones y enfermedades. Mientras las familias se preparan para reunirse, el médico de la sala de urgencias de UCLA Health y \[…\]
+
+The post [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://sanfernandosun.com/2026/12/16/cinco-lesiones-comunes-en-las-fiestas-y-como-prevenirlas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Angelenos a Pacoima: Hermosa, mantengan su política anti-aeropuerto fuera del desfile navideño](https://sanfernandosun.com/2026/12/16/angelenos-a-pacoima-hermosa-mantengan-su-politica-anti-aeropuerto-fuera-del-desfile-navideno/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-8.50.35-AM.png?fit=1024%2C951&ssl=1)
+
+Por Matthew Stone El reciente Desfile Navideño de Pacoima del 12 de diciembre atrajo mucha atención como una celebración alegre para que los angelenos la disfrutaran. Lamentablemente, entre las festividades \[…\]
+
+The post [Angelenos a Pacoima: Hermosa, mantengan su política anti-aeropuerto fuera del desfile navideño](https://sanfernandosun.com/2026/12/16/angelenos-a-pacoima-hermosa-mantengan-su-politica-anti-aeropuerto-fuera-del-desfile-navideno/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Burbank Senior elegido para el Programa de la Juventud del Senado de EE.UU.](https://sanfernandosun.com/2026/12/16/burbank-senior-elegido-para-el-programa-de-la-juventud-del-senado-de-ee-uu/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Aiden-Yoon-02.png?fit=1024%2C568&ssl=1)
+
+Creció con padres que no hablaban inglés y que trabajaron en múltiples empleos para pagar sus libros y útiles escolares, y para Aiden Yoon, estudiante de último año de Burbank \[…\]
+
+The post [Burbank Senior elegido para el Programa de la Juventud del Senado de EE.UU.](https://sanfernandosun.com/2026/12/16/burbank-senior-elegido-para-el-programa-de-la-juventud-del-senado-de-ee-uu/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
 ## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://lbpost.com/news/public-defenders-workload-overwhelemed-la-county)
 
-via Long Beach Post · 2026-12-16
+via Long Beach Post · 2026-12-16, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16062416/pub-def-scprbrightspotcdn-931846-wcpxkgdl-945081-XkRLDwRK-1024x676.webp)
 
@@ -22,7 +144,7 @@ The post [LA County deputy public defenders say crushing workloads are denying t
 
 ## [New California law bans 4 ingredients used in common candies. It’s setting a national trend](https://lbpost.com/news/state/red-dye-ban-california-candy-trend)
 
-via Long Beach Post · 2026-12-16
+via Long Beach Post · 2026-12-16, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16060934/032423-peeps-ab418-ap-cm-01-246310-fjk6i0ja-463316-UM26UsiL-1024x682.webp)
 
@@ -32,7 +154,7 @@ The post [New California law bans 4 ingredients used in common candies. It’s s
 
 ## [Pacific Avenue has a deadly reputation. Here’s how it looks since speed cameras went in](https://lbpost.com/news/traffic-safety/speed-cameras/pacific-avenue-speed-cameras-deadly-slow-down-drivers)
 
-via Long Beach Post · 2026-12-15, updated 2026-12-16
+via Long Beach Post · 2026-12-15, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/15143427/15dec26-speed-9121-859078-mx3kg7rh-444495-2nLo5ivu-1024x570.jpg)
 
@@ -42,7 +164,7 @@ The post [Pacific Avenue has a deadly reputation. Here’s how it looks since sp
 
 ## [California Supreme Court hands Newsom a setback in death penalty commutations](https://lbpost.com/news/state/newsom-death-penalty-commutation-supreme-court)
 
-via Long Beach Post · 2026-12-15, updated 2026-12-16
+via Long Beach Post · 2026-12-15, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/15060420/121426-death-penalty-court-hearing-ap-cm-01-208109-kqybtkuv-707522-fAStZiQA-1024x682.jpg)
 
@@ -52,7 +174,7 @@ The post [California Supreme Court hands Newsom a setback in death penalty commu
 
 ## [Prosecutors file murder charge against driver accused of going 63 in 25 zone](https://lbpost.com/news/traffic-safety/murder-hit-run-crash-lor-ann-carreon-second-street)
 
-via Long Beach Post · 2026-12-15, updated 2026-12-16
+via Long Beach Post · 2026-12-15, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/02/13103218/2-12-26-crosswalk-6-659801-ms7zihia-604814-bw4K6f3p-1024x637.jpg)
 
@@ -62,7 +184,7 @@ The post [Prosecutors file murder charge against driver accused of going 63 in 2
 
 ## [Medi-Cal is changing in 2027. 5 things you need to know about the new rules](https://lbpost.com/news/health/medi-cal-new-rules-elegibility-2027-work-requirements)
 
-via Long Beach Post · 2026-12-12, updated 2026-12-16
+via Long Beach Post · 2026-12-12, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/11095331/121026-central-california-food-bank-lv-cm-05-715373-ly2a38cq-114146-VlkSrEsJ-1024x682.webp)
 
@@ -72,7 +194,7 @@ The post [Medi-Cal is changing in 2027. 5 things you need to know about the new 
 
 ## [Man killed while crossing street in North Long Beach, the city’s 43rd fatal crash this year](https://lbpost.com/news/traffic-safety/man-killed-while-crossing-street-in-north-long-beach-the-citys-43rd-fatal-crash-this-year)
 
-via Long Beach Post · 2026-12-11, updated 2026-12-16
+via Long Beach Post · 2026-12-11, updated 2026-12-17
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -559,240 +681,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-29, upda
 By Matthew Robinson LAKE BALBOA-Football can be so cruel sometimes. There were three plays in Friday’s Division II Championship game between the San Fernando Tigers (SF) and the Marquez Gladiators \[…\]
 
 The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://lbpost.com/news/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it)
-
-via Long Beach Post · 2026-11-25, updated 2026-12-02
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25143319/112426-alameda-flooding-ap-cm-01-161304-7rjai2l9-481479-dWywPOJ2-1024x682.webp)
-
-It’s a test of the state’s preparations for El Niño. Will it be enough?
-
-The post [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://lbpost.com/news/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Photos: Dramatic king tides in Long Beach — and how neighbors handled them](https://lbpost.com/news/el-nino/photos-king-tides-in-long-beach)
-
-via Long Beach Post · 2026-11-25, updated 2026-12-02
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/25114515/king-tide-001-176770-rcbvz966-376143-irIiVAh6-1024x612.jpg)
-
-Record-breaking tides returned on Wednesday. Here's what they looked like in Long Beach.
-
-The post [Photos: Dramatic king tides in Long Beach — and how neighbors handled them](https://lbpost.com/news/el-nino/photos-king-tides-in-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-003-1.jpeg?fit=1024%2C666&ssl=1)
-
-Hace unas semanas, Stephanie Orlando escribía parte de su historia para su hijo Oliver, de 11 años, algo que hace con regularidad: compartir momentos destacados y afirmaciones positivas. Al redactar \[…\]
-
-The post [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-2E2A0290-scaled-e1795625605300.jpg?fit=1024%2C577&ssl=1)
-
-Cuando el Original Pantry Cafe cerró en marzo de 2025, después de 101 años en funcionamiento, los angelinos lamentaron la pérdida del querido restaurante, considerado una institución cultural. Sin embargo, \[…\]
-
-The post [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-1-e1795625440740.jpg?fit=1024%2C825&ssl=1)
-
-En esta Acción de Gracias, Kurt Cabrera-Miller agradece muchas cosas, como a sus seres queridos y el poder vivir y trabajar en una comunidad que le encanta. Y como presidente \[…\]
-
-The post [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-ARIES (21 de mar – 19 de abr) Este es un buen fin de semana para relajarte y desconectarte, Aries. Si te dan ganas de recibir gente, abre tu casa \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-Lunes – Jueves de noviembre Ayuda con las Tareas en Student Zone Biblioteca de Pacoima 13605 Van Nuys Blvd. Pacoima 3 p.m. – 6 p.m. Student Zone es un recurso \[…\]
-
-The post [EVENTOS Locales – Semana de  26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1-1.jpg?fit=1024%2C683&ssl=1)
-
-Ya llegó el Día de Acción de Gracias, lo que significa que las cocinas estarán llenas del aroma del pavo asado, el puré de papas cremoso y los pasteles que \[…\]
-
-The post [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys-1.jpg?fit=1024%2C768&ssl=1)
-
-De cara a la temporada de fiestas, hay muchas bendiciones por las que Sergio “Checo” Alonso se siente agradecido, incluida una mención muy prestigiosa a sus talentos musicales: la oportunidad \[…\]
-
-The post [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_1936-scaled-e1795624987673.png?fit=887%2C1024&ssl=1)
-
-PACOIMA (CNS) – Una mujer de 20 años que murió cuando el auto que conducía se estrelló contra un muro de contención en Pacoima fue identificada por autoridades del condado \[…\]
-
-The post [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Confrontación entre ICE y activistas en hospital de Burbank desata indignación](https://sanfernandosun.com/2026/11/25/confrontacion-entre-ice-y-activistas-en-hospital-de-burbank-desata-indignacion/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25, updated 2026-11-29
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/HansonB_BurbankICE_112326-5-e1795624858942.jpg?fit=1024%2C683&ssl=1)
-
-BURBANK (CNS) – La policía de Burbank negó el martes 24 de noviembre que los agentes estuvieran colaborando con agentes federales de inmigración durante una confrontación del lunes por la \[…\]
-
-The post [Confrontación entre ICE y activistas en hospital de Burbank desata indignación](https://sanfernandosun.com/2026/11/25/confrontacion-entre-ice-y-activistas-en-hospital-de-burbank-desata-indignacion/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [De todos los ámbitos, llegaron para celebrar la vida de Dolores Huerta](https://sanfernandosun.com/2026/11/25/de-todos-los-ambitos-llegaron-para-celebrar-la-vida-de-dolores-huerta/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/914682087_1856397966130269_5589681833097328535_n-1-e1795624694540.jpg?fit=1024%2C599&ssl=1)
-
-Miles de personas llenaron el Dignity Health Arena en Bakersfield para un homenaje durante todo el día y la Celebration of Life (celebración de la vida) para Dolores Huerta el \[…\]
-
-The post [De todos los ámbitos, llegaron para celebrar la vida de Dolores Huerta](https://sanfernandosun.com/2026/11/25/de-todos-los-ambitos-llegaron-para-celebrar-la-vida-de-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Nuevo rink de hielo abre en Reseda en asociación con los LA Kings](https://sanfernandosun.com/2026/11/25/nuevo-rink-de-hielo-abre-en-reseda-en-asociacion-con-los-la-kings/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/888586344_1565344005402702_3404633796938087072_n-e1795624337242.jpg?fit=1024%2C528&ssl=1)
-
-Han pasado años en el camino, pero finalmente se inauguró un nuevo rink de hielo en Reseda en asociación con los Los Angeles Kings, brindando a los angelinos del Valle \[…\]
-
-The post [Nuevo rink de hielo abre en Reseda en asociación con los LA Kings](https://sanfernandosun.com/2026/11/25/nuevo-rink-de-hielo-abre-en-reseda-en-asociacion-con-los-la-kings/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Chatsworth Woman Abandoned as a Toddler on Skid Row is Thankful for Real-Life ‘Guardian Angels’](https://sanfernandosun.com/2026/11/25/chatsworth-woman-abandoned-as-a-toddler-on-skid-row-is-thankful-for-real-life-guardian-angels/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-001.jpeg?fit=1024%2C750&ssl=1)
-
-A few weeks ago, Stephanie Orlando was writing part of her life story for her 11-year-old son Oliver, something she does regularly – sharing highlights and positive affirmations. As she \[…\]
-
-The post [Chatsworth Woman Abandoned as a Toddler on Skid Row is Thankful for Real-Life ‘Guardian Angels’](https://sanfernandosun.com/2026/11/25/chatsworth-woman-abandoned-as-a-toddler-on-skid-row-is-thankful-for-real-life-guardian-angels/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [New Ice Rink Opens in Reseda in Partnership with LA Kings](https://sanfernandosun.com/2026/11/25/new-ice-rink-opens-in-reseda-in-partnership-with-la-kings/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/885576991_1565346435402459_3016840695908914718_n-e1795623446228.jpg?fit=1024%2C683&ssl=1)
-
-It’s been years in the making, but a new ice rink was finally opened in Reseda in partnership with the Los Angeles Kings, providing Angelenos in the San Fernando Valley \[…\]
-
-The post [New Ice Rink Opens in Reseda in Partnership with LA Kings](https://sanfernandosun.com/2026/11/25/new-ice-rink-opens-in-reseda-in-partnership-with-la-kings/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Public Comment Period on Whiteman Airport Study Open Until February](https://sanfernandosun.com/2026/11/25/public-comment-period-on-whiteman-airport-study-open-until-february/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2024/02/View-recent-photos-e1707966402490.jpg?fit=576%2C1024&ssl=1)
-
-A full report by the Los Angeles County on Whiteman Airport was released Thursday, Nov. 19, and the public will have until early next year to provide their comments before \[…\]
-
-The post [Public Comment Period on Whiteman Airport Study Open Until February](https://sanfernandosun.com/2026/11/25/public-comment-period-on-whiteman-airport-study-open-until-february/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Hope the Mission Reopens the Iconic Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reopens-the-iconic-original-pantry-cafe/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-IMG_4203-scaled-e1795622912637.jpg?fit=1024%2C683&ssl=1)
-
-When the Original Pantry Cafe closed in March 2025 after 101 years in business, Angelenos grieved the loss of the beloved diner that was considered a cultural institution. However, what \[…\]
-
-The post [Hope the Mission Reopens the Iconic Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reopens-the-iconic-original-pantry-cafe/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Enjoy Thanksgiving Without the Food Coma: Simple Ways to Savor the Holiday](https://sanfernandosun.com/2026/11/25/enjoy-thanksgiving-without-the-food-coma-simple-ways-to-savor-the-holiday/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1.jpg?fit=1024%2C683&ssl=1)
-
-Thanksgiving is here, which means kitchens will be filled with the smell of roasted turkey, creamy mashed potatoes and pies that are almost impossible to resist. It’s a holiday centered \[…\]
-
-The post [Enjoy Thanksgiving Without the Food Coma: Simple Ways to Savor the Holiday](https://sanfernandosun.com/2026/11/25/enjoy-thanksgiving-without-the-food-coma-simple-ways-to-savor-the-holiday/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Screen-free Ways to Keep Kids Engaged Over Holiday Break](https://sanfernandosun.com/2026/11/25/screen-free-ways-to-keep-kids-engaged-over-holiday-break/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/N1809P22001C.jpg?fit=1024%2C683&ssl=1)
-
-The holiday season is a time to reunite with family and friends. Late December also is a time for students to relax and recharge over the holiday break, which typically \[…\]
-
-The post [Screen-free Ways to Keep Kids Engaged Over Holiday Break](https://sanfernandosun.com/2026/11/25/screen-free-ways-to-keep-kids-engaged-over-holiday-break/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [GR818ERS’ Flava of the Year International Street Dance Festival](https://sanfernandosun.com/2026/11/25/gr818ers-flava-of-the-year-international-street-dance-festival/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/920162130_18654225226018506_4047551326374150473_n-scaled-e1795622465301.jpg?fit=1024%2C879&ssl=1)
-
-The finals of the GR818ERS’ Flava of the Year International Street Dance Festival (FOTY) were held on Saturday, Nov. 21, in Van Nuys, where acclaimed talents busted their best moves \[…\]
-
-The post [GR818ERS’ Flava of the Year International Street Dance Festival](https://sanfernandosun.com/2026/11/25/gr818ers-flava-of-the-year-international-street-dance-festival/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Giving Thanks for the Latin Grammys, Students, Family and Friends](https://sanfernandosun.com/2026/11/25/giving-thanks-for-the-latin-grammys-students-family-and-friends/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys.jpg?fit=1024%2C768&ssl=1)
-
-Going into the holiday season, there are many blessings Sergio “Checo” Alonso is thankful for, including a very prestigious nod to his musical talents: the opportunity to perform at this \[…\]
-
-The post [Giving Thanks for the Latin Grammys, Students, Family and Friends](https://sanfernandosun.com/2026/11/25/giving-thanks-for-the-latin-grammys-students-family-and-friends/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-is-grateful-for-the-community-of-sylmar/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-e1795622147725.jpg?fit=1024%2C876&ssl=1)
-
-Kurt Cabrera-Miller appreciates living and working in a community he loves. As longtime president of the Sylmar Neighborhood Council, he is grateful for the community-wide strides that have been made. \[…\]
-
-The post [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-is-grateful-for-the-community-of-sylmar/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Long Beach finishes $11 million dredging project to help protect the Peninsula, with plans for another soon](https://lbpost.com/news/peninsula-beach-dredging-finished-whats-next)
-
-via Long Beach Post · 2026-11-25, updated 2026-12-02
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/23133649/20nov26-peninsula-7715-744713-rfvtoevx-834305-h6nIkOPE-1024x568.jpg)
-
-The beach boardwalk, severely damaged by a series of El Niño-driven storms, could reopen by spring.
-
-The post [Long Beach finishes $11 million dredging project to help protect the Peninsula, with plans for another soon](https://lbpost.com/news/peninsula-beach-dredging-finished-whats-next) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_8291-scaled.jpeg?fit=683%2C1024&ssl=1)
-
-San Fernando will face Marquez High School in the CIF Los Angeles City Section Division II championship game Friday, Nov. 27, at 7 p.m. at Birmingham High School. Marquez advanced \[…\]
-
-The post [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

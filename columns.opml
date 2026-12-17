@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Columns</title>
-        <dateCreated>16 Dec 26 06:56 -0800</dateCreated>
+        <dateCreated>17 Dec 26 06:50 -0800</dateCreated>
     </head>
     <body>
         <outline text="404 Media Group" type="rss" xmlUrl="https://www.404media.co/rss/" htmlUrl="https://www.404media.co/,https://www.404media.co/rss/" description="404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox." url="https://www.404media.co/rss/"></outline>
@@ -249,7 +249,7 @@
         <outline text="Maurice Parker" type="rss" xmlUrl="https://vincode.io/feed.xml" htmlUrl="https://vincode.io/"></outline>
         <outline text="Max Halford Blog" type="rss" xmlUrl="https://maxhalford.github.io/index.xml" htmlUrl="https://maxhalford.github.io/,https://maxhalford.github.io/index.xml" description="Recent content on Max Halford" url="https://maxhalford.github.io/index.xml"></outline>
         <outline text="Melanie Mitchell, AI Guide for Human Thinking" type="rss" xmlUrl="https://aiguide.substack.com/feed" htmlUrl="https://aiguide.substack.com,https://aiguide.substack.com/feed" description="I write about interesting new developments in AI." url="https://aiguide.substack.com/feed"></outline>
-        <outline text="Memo Garcia blog" type="rss" xmlUrl="https://memo.mx/index.xml" htmlUrl="https://memo.mx/,https://memo.mx/index.xml" description="Recent content in Hi, I’m Memo. on Memo Garcia" url="https://memo.mx/index.xml"></outline>
+        <outline text="Memo Garcia blog" type="rss" xmlUrl="https://memo.mx/index.xml" htmlUrl="https://memo.mx/,https://memo.mx/index.xml" description="Recent content in Hi, I’m Memo. on Memo García" url="https://memo.mx/index.xml"></outline>
         <outline text="Meshtastic Blog" type="atom" xmlUrl="https://meshtastic.org/blog/atom.xml" htmlUrl="https://meshtastic.org/blog/" description="Meshtastic Blog"></outline>
         <outline text="Michael Catanzaro&#39;s blog" type="rss" xmlUrl="https://blogs.gnome.org/mcatanzaro/feed/" htmlUrl="https://blogs.gnome.org/mcatanzaro,https://blogs.gnome.org/mcatanzaro/feed/" description="On Fedora Workstation, GNOME, Epiphany, and WebKitGTK" url="https://blogs.gnome.org/mcatanzaro/feed/"></outline>
         <outline text="Michael Moore&#39;s blog" type="rss" xmlUrl="https://www.michaelmoore.com/feed" htmlUrl="https://www.michaelmoore.com,https://www.michaelmoore.com/feed" description="I was born in Flint, Michigan and raised on a dirt street by loving parents, two sisters and a lot of Green Giant in a can." url="https://www.michaelmoore.com/feed"></outline>

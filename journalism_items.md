@@ -1,31 +1,160 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Wed, 16 Dec 2026 12:23:23 GMT
+pubDate: Thu, 17 Dec 2026 03:10:40 GMT
 aggregateOf: "journalism.md"
-dateModified: Wed, 16 Dec 2026 14:56:32 GMT
-itemCount: 364
+dateModified: Thu, 17 Dec 2026 14:50:25 GMT
+itemCount: 374
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Offensive woes snap Bruins’ 41-game win streak in 65-56 loss to Blue Devils](https://dailybruin.com/2026/12/16/offensive-woes-snap-bruins-41-game-win-streak-in-65-56-loss-to-blue-devils/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17
+
+_This post was updated Dec. 16 at 8:55 p.m._
+The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
+So returning to the hardwood that had been covered in confetti in the not-so-distant past seemed like a good luck charm.
+
+## [You’ll know the news. But will you know who reported it?](https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In 2027, more Americans will know the news without knowing who reported it. We already see hints of this. Seven in 10 Americans say they get news from search engines at least sometimes, and among those who do, just over half say they often notice the original source of the news they encounter. People also...
+
+## [Readers will reject AI-pilled news orgs](https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Early in 2026, McClatchy began to publish AI-generated “stories” using the bylines of real reporters without their consent. The results, unsurprisingly, have been disastrous. In one horrible example, The Sacramento Bee published an article conflating experiences of different women who accused a gubernatorial candidate of sexual assault. McClatchy’s “tool” is one of a dozen the...
+
+## [The best things can’t be summarized](https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+AI agents are becoming personal bouncers for our attention. They scan everything, summarizing it and deciding what gets through. For readers, that’s a gift. We all need better, personalized filters. For media organizations, going direct suddenly takes on a new meaning. In 2027, we’ll need to do two things at once: get on the bouncer’s...
+
+## [Agentic wallets will open a new market for journalism](https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In 2027, we’ll see a new class of paying customers for journalism who may not be paying to “read” an article. Instead, the buyer will be an AI agent with a wallet purchasing reporting to answer its user’s queries or to complete a task. That is the new market for journalism that I predict will...
+
+## [Journalists stop treating democratic backsliding as a spectator sport](https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Scholars like me have long criticized the press’ reliance on game-framing the news: pitting left against right, reducing policy debates to a zero-sum battle, a journalistic style that ignites partisan identities and undermines democracy. But a related framing device that has been on ample display in Trump’s second term is the spectacularization of politics: journalists...
+
+## [The job AI can’t take: local reporter](https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Journalists are professional skeptics. That’s what makes us good at our jobs — yet also what’s made us so bad at change. When the internet arrived, we treated digital as a threat to print. Then we resisted social media, belatedly handing our distribution to the platforms but leaving our traffic at the mercy of the...
+
+## [The market beyond media](https://www.niemanlab.org/2026/12/the-market-beyond-media/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Ask almost anyone in media how they’re feeling about business and you’ll hear a predominant narrative: we’re screwed. Yet I’m of the opinion that there are many untapped revenue sources and exciting opportunities where we have barely scratched the surface. I spent the first half of my career in B2B media, an industry that has...
+
+## [Publishers can band together in the AI-mediated information universe — and win](https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+This year, publishers watched helplessly as their user numbers leaked into the AI-mediated information universe. Next year, they’ll have a chance to get some real estate in that universe, but it’s by no means guaranteed. In other words, this is a future that can happen, not the future. The path to it requires unprecedented collective...
+
+## [Journalists go from collaboration to collective action](https://www.niemanlab.org/2026/12/journalists-go-from-collaboration-to-collective-action/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Collaborative journalism, once considered radical, has become a mainstay of the global media landscape. The model of different newsrooms sharing reporting and resources and working together has been embraced by outlets of all sizes, all around the world, including my own. But in 2027, it’s time to go beyond the story and join forces to...
+
+## [There will be big news about publishers and AI](https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Set aside, for a moment, the rogue agents. The supercharged hackers. The hulking, humming data centers. The slop. The killer drones. The dependence of the entire world’s economy on a single man who can’t keep his pants zipped. All of that is part of the destruction that trillion-dollar AI companies have been wreaking, but right...
+
+## [The next reckoning for journalism is platform labor](https://www.niemanlab.org/2026/12/the-next-reckoning-for-journalism-is-platform-labor/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In 2027, journalism will begin recognizing, supporting, and protecting news content creators and journalists working on social media who navigate the volatile, entrepreneurial conditions of platformized labor. In a study of news content creators, we found that coping has become an essential tool for survival, integrating the knowledge, practices, and dispositions journalists must possess. We...
+
+## [Journalists will become suppliers, not employers](https://www.niemanlab.org/2026/12/journalists-will-become-suppliers-not-employers/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Journalists will become production companies, not employees. Journalists used to aspire to climbing up this career ladder: you would start by working at a local newspaper, then jump to national, and then somewhere along the way, you might start making on-air appearances on radio and television. That path still exists in some capacity, but increasingly,...
+
+## [AI can’t replace this](https://www.niemanlab.org/2026/12/ai-cant-replace-this/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Marathon day is one of my favorite days in New York City, even though I’m not a runner. This year, I joined the rest of The Times’s AI initiatives team to cheer on our colleague Duy Nguyen. I’d made a sign that said, “A.I. Can’t Replace This.” I meant it for the 61,000-plus runners pushing...
+
+## [The protocol powers the medium. That is the message.](https://www.niemanlab.org/2026/12/the-protocol-powers-the-medium-that-is-the-message/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+Do you know the difference between a website and an app? That’s a question I asked my daughter on December 1, 2026. She was on my phone trying to look up a fact, while I drove. Talking to Google voice, then Gemini, then voice search in the Google app. I humbly suggested the Chrome app....
+
+## [Bots will decide what we see, but 2027 will reveal who’s willing to pay for the truth](https://www.niemanlab.org/2026/12/bots-will-decide-what-we-see-but-2027-will-reveal-whos-willing-to-pay-for-the-truth/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In the age of AI agents, the formats built for human eyes on the web for three decades are undergoing a major transformation. The news article, the podcast, the video, and the newsletter (the atomic units of journalism) are at risk of becoming obsolete. Chatbots now threaten to be more persuasive to news consumers than...
+
+## [Collaborative AI is coming](https://www.niemanlab.org/2026/12/collaborative-ai-is-coming/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+For now, AI is still mostly a “single-player technology,” as Ethan Mollick puts it. Alone with your bot, you research story ideas, brainstorm interview questions, vibecode shortcuts to your workflows, and increase your productivity, although it may not save you much time in the end. Now multiply that exclusive relationship by every AI license in...
+
+## [Newsrooms become labs for serving their communities](https://www.niemanlab.org/2026/12/newsrooms-become-labs-for-serving-their-communities/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In 2027, newsrooms need to radically experiment with the existential nature of what they are and how they provide value to the communities they serve. There is no other option. Our existing models are broken and our industry is in decline. Too often, newsrooms design for a way of working, and a value exchange with...
+
+## [Zero-party data is the news industry’s saving grace](https://www.niemanlab.org/2026/12/zero-party-data-is-the-news-industrys-saving-grace/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+These days, it’s a journalism trope to talk about how regaining public trust is essential for news media’s relevance and, ultimately, survival. That’s most often said in terms of editorial quality, but data privacy — especially among younger audiences — now plays an equally significant role when it comes to engendering trust in a news...
+
+## [Public media, local news, and AI regulation: the three streams should converge](https://www.niemanlab.org/2026/12/public-media-local-news-and-ai-regulation-the-three-streams-should-converge/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+With Democrats retaking power in Congress, expect new policy discussion about how Americans get their information. Three important questions will be at the center: What federal legislation could help revive local news? How should public media (formerly known as public broadcasting) be reimagined? What responsibility do AI companies have to ensure that communities get the...
+
+## [News orgs prioritize building direct audience relationships](https://www.niemanlab.org/2026/12/news-orgs-prioritize-building-direct-audience-relationships/)
+
+via Nieman Journalism Lab · 2026-12-16
+
+In 2027, the news organizations with the biggest advantage will be the ones that listen to their audiences, understand their needs, and use that to build direct relationships with them — not the ones that produce the most content or adopt the most AI the fastest. People now discover and use news through fragmented platforms,...
+
 ## [‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds](https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-17
 
+_This post was updated Dec. 16 at 6:14 p.m._
 Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
 Mary Osako – who has been in her role since 2019 – likely violated UC policies on workplace conduct, purchasing, conflicts of interest and financial management, according to the 264-page redacted investigation conducted by Grutman Law and commissioned by UCLA.
 
 ## [Scouting Report: UCLA’s women’s basketball vs. Duke](https://dailybruin.com/2026/12/15/scouting-report-uclas-womens-basketball-vs-duke/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-17
 
 No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women’s Basketball Showcase.
 
 ## [UCLA women’s basketball’s 41-game win streak meets Duke’s 3-game skid](https://dailybruin.com/2026/12/15/ucla-womens-basketballs-41-game-win-streak-meets-dukes-3-game-skid/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-17
 
 A top 10 team with a year-long win streak.
 A top 20 team trying to bounce back from three straight losses.
@@ -33,61 +162,61 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) is set to face No.
 
 ## [The attention economy will break](https://www.niemanlab.org/2026/12/the-attention-economy-will-break/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore. Ella Langley’s “Choosin’ Texas” being stuck at No. 1 for nearly a full calendar year even though huge swaths of the country claim to have never heard it. The Republicans getting swept in...
 
 ## [An independent creator will host a primary presidential debate](https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 In 2027, independent creators will shape how voters follow the next presidential race, setting the stage for 2028 to become the content creator election. This past November’s U.S. midterms showed us how quickly political news is shifting to digital-first platforms. More independent voices and distributors delivered record-breaking coverage and analysis with millions of views on...
 
 ## [Pity the poor reader](https://www.niemanlab.org/2026/12/pity-the-poor-reader/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 You ask me about the future, and I speak about the past. I speak about the past because that’s where I find the things that matter for the future. And because I’m bad at predictions. But because you keep asking me every year (and I’m honored), I will give you an answer, as best I...
 
 ## [The year vulture capital gets bored with journalism](https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 Around the country, hedge-fund-owned newsrooms are withering away through insolvency, irrelevance, or both. Often both. That isn’t a critique of the local journalism still produced by those newsrooms. But journalism and the communities it is meant to serve have never mattered to the hedge funds. And with no real estate left to sell and fewer...
 
 ## [The most valuable newsroom AI skill in 2027? Knowing when to push back](https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 In 2026, as I conducted prompt engineering workshops for a variety of groups across five continents, from editors and journalists to bishops and cardinals of the Catholic Church to philosophy majors at a university, I was always fascinated by how curious everyone is about AI, but also how skeptical they are about using it. As...
 
 ## [AI money will put newsroom independence to the test](https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 In 2027, newsrooms will be challenged to disclose the exact nature of their relationships with the AI industry as more money flows in through content deals and philanthropy. AI’s social impact is one of the biggest accountability stories of the moment, and journalists should be positioned to report it with utmost rigor. But journalism itself...
 
 ## [Newsrooms lean into choice in the face of AI](https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 In the AI era, news organizations must organize themselves around three categories of work: information gathering, information architecture, and distribution. In 2027, we will learn to lean into choice at every point in that process. These categories have always existed, but the roles that fall into each bucket will change. People across the news-business spectrum,...
 
 ## [Philanthropy will start treating news orgs more like the ballet](https://www.niemanlab.org/2026/12/philanthropy-will-start-treating-news-orgs-more-like-the-ballet/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 Timothée Chalamet caused much consternation when he said, “I don’t want to be working in ballet, or opera, or things where it’s like, ‘Hey, keep this thing alive, even though like no one cares about this anymore.’” While his comments offended many, they underscored the downward trend of attendance for these art forms, trends that...
 
 ## [The danger of anthropomorphizing “AI”](https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 2027 should be the year journalism stops anthropomorphizing “AI.” It won’t be, but it really should. We had our fun pretending Large Language Models (LLMs) are more than that: they are artificial intelligence. Just browsing the “AI” headlines on Google News gives plenty of examples: “Goldman Sachs is seeing the first signs of AI taking...
 
 ## [A make-or-break year for European public service media](https://www.niemanlab.org/2026/12/a-make-or-break-year-for-european-public-service-media/)
 
-via Nieman Journalism Lab · 2026-12-15
+via Nieman Journalism Lab · 2026-12-15, updated 2026-12-16
 
 France, Germany, and the United Kingdom, home to three of the largest and most important public service media systems, illustrate the existential challenges ahead. In France, Marine Le Pen and her National Rally are leading the polls ahead of the presidential elections in April. She has just reaffirmed her intention to privatize much of France’s...
 
@@ -153,7 +282,7 @@ The first rule of Breaker is don’t be boring. The second is know your punters 
 
 ## [UCLA gymnastics introduces new members, routines at energy-filled Meet the Bruins](https://dailybruin.com/2026/12/14/ucla-gymnastics-introduces-new-members-routines-at-energy-filled-meet-the-bruins/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-17
 
 The crowd roared again and again Saturday afternoon in Westwood.
 The occasion felt like a March Madness showdown, not a friendly gymnastics showcase.
@@ -161,14 +290,14 @@ And the Bruin faithful brought the energy.
 
 ## [UCLA administrators dispute DOJ claims of campus antisemitism in court filing](https://dailybruin.com/2026/12/14/ucla-administrators-dispute-doj-claims-of-campus-antisemitism-in-court-filing/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-17
 
 UCLA administrators filed a motion Monday disputing several claims made by the Department of Justice in a lawsuit alleging the university allowed discrimination against Jewish and Israeli students.
 The motion asked a judge to dismiss the lawsuit, which the DOJ brought against the University in May.
 
 ## [Sinclairity: UCLA men’s soccer’s fighting mentality may be the assist it needs next year](https://dailybruin.com/2026/12/14/sinclairity-ucla-mens-soccers-fighting-mentality-may-be-the-assist-it-needs-next-year/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-17
 
 “The team that wants it most will win.”
 I used to hate it when my coach said that.
@@ -176,7 +305,7 @@ It never made sense to me – both teams want to win, so that can never truly be
 
 ## [Sinclairity: With tough matches ahead, now is the time for UCLA women’s basketball to make mistakes](https://dailybruin.com/2026/12/14/sinclairity-with-tough-matches-ahead-now-is-the-time-for-ucla-womens-basketball-to-make-mistakes/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-17
 
 _This post was updated Dec. 14 at 7:40 p.m._
 Facing three top-16 opponents in a row is a challenging task on its own.
@@ -244,14 +373,14 @@ The last fifteen years have seen an admirable progression in newsrooms from payi
 
 ## [Recent LA earthquake should serve as a reminder to prepare, experts say](https://dailybruin.com/2026/12/13/recent-la-earthquake-should-serve-as-a-reminder-to-prepare-experts-say/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-17
 
 The biggest earthquake in the past 10 years impacted Los Angeles in late November, spurring more than 230 aftershocks since.
 A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.
 
 ## [Trent Perry’s career high leads UCLA men’s basketball to road win over Washington](https://dailybruin.com/2026/12/13/trent-perrys-career-high-leads-ucla-mens-basketball-to-road-win-over-washington/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-17
 
 _This post was updated Dec. 13 at 9:11 p.m._
 A week out of game action did little to stifle the Bruins.
@@ -259,7 +388,7 @@ For junior guard Trent Perry, perhaps it did the opposite of create rust.
 
 ## [John Summit means business on closing leg of ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/13/john-summit-means-business-on-closing-leg-of-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-17
 
 Three booths, two string sextets, six special guests and three-and-a-half outfit changes.
 With his nonstop, energy-filled set, John Summit kept Los Angeles moving all night.
@@ -267,21 +396,21 @@ The DJ and producer performed at the LA Memorial Coliseum for night one of the f
 
 ## [UCLA men’s basketball heads north to face Washington in second Big Ten game](https://dailybruin.com/2026/12/13/ucla-mens-basketball-heads-north-to-face-washington-in-second-big-ten-game/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-17
 
 The end of finals week marks the beginning of relaxation and the holiday season for most Bruins.
 But the blue and gold on the court are continuing to ramp up their workload.
 
 ## [Trump is targeting Living Learning Communities. Here’s what they mean to residents](https://dailybruin.com/2026/12/13/trump-is-targeting-living-learning-communities-heres-what-they-mean-to-residents/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-17
 
 UCLA alumnus Jaquesha Scott initially wanted to go to a historically Black college or university for her undergraduate studies.
 But instead, to save money, Scott came to UCLA, where she eventually lived in the Afrikan Diaspora Living Learning Community during her second year.
 
 ## [Chap’s Wrap: Let’s talk about the dynasty that is UCLA men’s water polo](https://dailybruin.com/2026/12/12/chaps-wrap-lets-talk-about-the-dynasty-that-is-ucla-mens-water-polo/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-13, updated 2026-12-17
 
 I am going to start a dialogue.
 Three months ago, I wrote that “We could be witnessing a dynasty in the making.”
@@ -308,20 +437,20 @@ The post [From book to screen: ‘Love Hypothesis’ and rom-com fever](https://
 
 ## [Tree lighting illuminates Westwood for the holidays](https://dailybruin.com/2026/12/12/tree-lighting-illuminates-westwood-for-the-holidays/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-17
 
 On Nov. 14, The Westwood Village Improvement Association kicked off the holiday season with a tree lighting ceremony in Broxton Plaza. Filmed and edited by James Sisson Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
 
 ## [Eating these 7 foods can help manage chronic pain, according to UCLA Health event](https://dailybruin.com/2026/12/12/eating-these-7-foods-can-help-manage-chronic-pain-according-to-ucla-health-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-17
 
 A clinical nutrition expert and physician brought his book about dietary fixes for chronic pain to UCLA clinicians Wednesday.
 Dr. Michael Greger, an advocate for whole-food and plant-based diets, presented highlights from his book “How Not to Hurt” to attendees at Ronald Reagan UCLA Medical Center.
 
 ## [Five players down, 41 wins up: Bruins outrun Roadrunners in 85-40 victory](https://dailybruin.com/2026/12/11/five-players-down-41-wins-up-bruins-outrun-roadrunners-in-85-40-victory/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-17
 
 _This post was updated Dec. 11 at 11:08 p.m._
 There’s shorthanded, and then there’s the Bruins on Friday night.
@@ -329,13 +458,13 @@ No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) had 10 hands wrapped behind
 
 ## [Gallery: HOOLIGAN Theatre Company brings back the early 2000s with ‘Mean Girls’ production](https://dailybruin.com/2026/12/11/gallery-hooligan-theatre-company-brings-back-the-early-2000s-with-mean-girls-production/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-17
 
 HOOLIGAN Theatre Company kicked off its student-run show with a production of “Mean Girls.” Inspired by the 2004 movie and based on the 2018 Broadway musical, this musical comedy follows Cady Heron, a new student at North Shore High, as she navigates the terrain of the school’s most popular clique: The Plastics.
 
 ## [North Westwood Neighborhood Council recap – Dec. 11](https://dailybruin.com/2026/12/11/north-westwood-neighborhood-council-recap-dec-11/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-12, updated 2026-12-17
 
 The North Westwood Neighborhood Council debated the potential resignation of a council member at its December meeting.
 The council, which represents UCLA and Westwood Village, meets on the first Wednesday of every month at UCLA’s Weyburn Terrace.
@@ -348,7 +477,7 @@ After the Major League Baseball Players Association (MLBPA) failed to reach a ne
 
 ## [Westwood residents celebrate Hanukkah at Broxton Plaza event](https://dailybruin.com/2026/12/11/westwood-residents-celebrate-hanukkah-at-broxton-plaza-event/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-16
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-11, updated 2026-12-17
 
 Klezmer music and dancing filled Broxton Plaza at Westwood’s “Chanukah LIVE!” event Sunday.
 The event, hosted by synagogue and community center Chabad Wilshire Corridor and the Westwood Village Improvement Association, featured live music, arts and crafts, latkes and sufganiyot – donuts eaten on Hanukkah.
@@ -2360,80 +2489,4 @@ via The Daily Trojan (USC Student Newspaper) · 2026-11-26, updated 2026-12-13
 A campuswide email stated that individual members of the Trojan Marching Band were involved.
 
 The post [Vandalism reported at UCLA ahead of football game](https://dailytrojan.com/2026/11/25/vandalism-reported-at-ucla-ahead-of-football-game/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC marching band no longer playing rivalry game after members vandalized UCLA campus](https://dailybruin.com/2026/11/25/usc-marching-band-no-longer-playing-rivalry-game-after-members-vandalized-ucla-campus/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-The University of Southern California’s Trojan Marching Band will no longer perform at the annual rivalry football game against UCLA on Saturday, after members of the band vandalized a part of UCLA’s campus, USC President Beong-Soo Kim said in an email to students Wednesday.
-Administrators and marching band leadership decided that the band will not hold its traditional pre-game and halftime performances at the Rose Bowl, Kim said.
-
-## [Bruin to Bruin: Abbas Khan turns life into a runway with fashion brand House of Abbas](https://dailybruin.com/2026/11/25/bruin-to-bruin-abbas-khan-turns-life-into-a-runway-with-fashion-brand-house-of-abbas/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-Editor’s note: At the time of recording, Abbas Khan was a fourth-year public affairs student at UCLA. Khan graduated in 2026 and is now a first-year graduate student in entrepreneurship and innovation at the University of Southern California.
-
-## [Harmful or helpful? Here’s what UCLA professors have to say about generative AI](https://dailybruin.com/2026/11/25/harmful-or-helpful-heres-what-ucla-professors-have-to-say-about-generative-ai/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-Seventy-three percent of UCLA’s class of 2025 used generative AI in their academics, according to the university’s senior survey.
-The widespread proliferation of generative AI – which began after ChatGPT’s late 2022 launch – has forced universities to rethink their classroom and academic honesty policies.
-
-## [Annual Beat ‘SC rally boosts Bruins’ spirits leading up to rivalry football game](https://dailybruin.com/2026/11/25/annual-beat-sc-rally-boosts-bruins-spirits-leading-up-to-rivalry-football-game/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-More than 1,000 UCLA students, alumni and community members turned Wilson Plaza blue and gold at the Student Alumni Association’s annual Beat ‘SC Rally on Monday.
-
-## [UCLA men’s basketball to open against Saint Mary’s at Rady Children’s Invitational](https://dailybruin.com/2026/11/24/ucla-mens-basketball-to-open-against-saint-marys-at-rady-childrens-invitational/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-In the last 25 NCAA tournaments, a West Coast team has appeared in 16 Elite Eights, nearly a third of Final Fours, and five national championship games.
-
-## [Emilio Vazquez Reyes reframes Latino stories through a new lens](https://dailybruin.com/2026/11/24/emilio-vazquez-reyes-reframes-latino-stories-through-a-new-lens/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-This UCLA student filmmaker wants to give Latino stories a new frame in Hollywood.
-Emilio Vazquez Reyes, a fourth-year film and television student has written, produced and directed short films including “Toy Planes Don’t Crash” and his debut “Honeybee,” which received the Grand Jury Award at the SXSW Film Festival in 2022.
-
-## [UCLA women’s tennis falters in NCAA singles, looks to 2027 for team comeback](https://dailybruin.com/2026/11/24/ucla-womens-tennis-falters-in-ncaa-singles-looks-to-2027-for-team-comeback/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-28
-
-Two Bruins fell to end fall competition.
-Junior Kate Fakih and senior Ahmani Guichard were eliminated in the first round of the NCAA Singles Championship at the Dan Magill Tennis Complex in Athens, Georgia, on Tuesday, concluding UCLA women’s tennis’s fall slate.
-
-## [Ezra Frech wins ‘Dancing with the Stars’ season 35](https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-25, updated 2026-12-13
-
-The Paralympic gold medalist and USC jumper is the second person with a disability to win the competition.
-
-The post [Ezra Frech wins ‘Dancing with the Stars’ season 35](https://dailytrojan.com/2026/11/24/ezra-frech-wins-dancing-with-the-stars-season-35/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA men’s tennis’ Athens odyssey ends after opening-round defeats](https://dailybruin.com/2026/11/24/ucla-mens-tennis-athens-odyssey-ends-after-opening-round-defeats/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-27
-
-The Bruins arrived in Athens chasing national glory.
-But their championship hopes appeared to fare more like a Greek tragedy.
-UCLA men’s tennis concluded its fall season after junior Rudy Quan and fifth-year Emon van Loben Sels suffered opening-round defeats at the NCAA singles and doubles championships Tuesday and Wednesday at the Dan Magill Tennis Complex in Athens, Georgia.
-
-## [What do students, faculty want Becerra to include in higher education plans?](https://dailybruin.com/2026/11/24/what-do-students-faculty-want-becerra-to-include-in-higher-education-plans/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-27
-
-At the center of California Governor-elect Xavier Becerra’s campaign, he pledged to address the state’s affordability crisis and protect immigrant communities.
-Becerra’s specific plan for higher education, however, has yet to be released.
-
-## [No. 10 UCLA women’s basketball braves Red Storm, defeats St. John’s 69-56](https://dailybruin.com/2026/11/24/no-10-ucla-womens-basketball-braves-red-storm-defeats-st-johns-69-56/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-25, updated 2026-11-27
-
-_This post was updated Nov. 25 at 12:36 a.m._
-If the Bruins could have quit while ahead, they probably would have – right around the start of the third quarter when they led by 22.
 

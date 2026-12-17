@@ -1,14 +1,203 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Wed, 16 Dec 2026 14:00:00 GMT
+pubDate: Thu, 17 Dec 2026 14:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Wed, 16 Dec 2026 14:58:19 GMT
-itemCount: 269
+dateModified: Thu, 17 Dec 2026 14:52:03 GMT
+itemCount: 262
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Is It Pronounced ‘Tamal’ or ‘Tamale’?](https://lataco.com/what-is-the-correct-way-to-pronounce-tamal)
+
+via L. A. Taco · 2026-12-17, updated 2026-12-16
+
+This is how to correctly refer to the singular form of tamales . . . and it may not be how your family says it.
+
+The post [Is It Pronounced ‘Tamal’ or ‘Tamale’?](https://lataco.com/what-is-the-correct-way-to-pronounce-tamal) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Filipino cruise workers are being deported from SoCal over child porn allegations. What we know](https://laist.com/news/criminal-justice/filipino-cruise-workers-deported-child-porn-allegations-denied)
+
+via The LAist · 2026-12-17
+
+An advocacy group says nationwide at least 308 ship workers have been accused — without evidence of heinous crimes — and quickly deported.
+
+## [A return to law-and-order demand from voters has LA County public defenders ‘overrun’ with cases](https://laist.com/news/criminal-justice/rising-prosecutions-law-and-order-demands-voters-la-county-public-defenders)
+
+via The LAist · 2026-12-17
+
+Lawyers say California’s Prop. 36 has caused an influx of felony filings — anti-camping laws mean more misdemeanors.
+
+## [‘The Young and the Nestless’: Where is Shadow’s search for a new mate?](https://laist.com/news/climate-environment/shadow-jackie-big-bear-eagles-new-females)
+
+via The LAist · 2026-12-17
+
+He’s been seen hanging out with two other birds believed to be females.
+
+## [Students at Cal State resist expansion of license plate cameras. ‘No one wants to be watched’](https://laist.com/news/education/students-at-cal-state-resist-expansion-of-license-plate-cameras-no-one-wants-to-be-watched)
+
+via The LAist · 2026-12-17
+
+Across Cal State campuses, students are mounting public campaigns to pressure administrators to change how university police departments use license plate cameras.
+
+## [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.49.20-PM.png?fit=1024%2C468&ssl=1)
+
+Mientras se acercan la Navidad y el Año Nuevo, las familias mexicoamericanas y latinas de todo el Valle de San Fernando y alrededor del mundo se preparan para las festividades. \[…\]
+
+The post [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Tamal_oaxaqueno-1.jpg?fit=914%2C1024&ssl=1)
+
+A lo largo del año, los tamales son una comida o antojo siempre popular, pero especialmente durante las fiestas. Pero tanto si preparas tamales en casa como si los compras \[…\]
+
+The post [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/)
+
+via San Fernando Sun · 2026-12-17
+
+ARIES (21 de mar – 19 de abr) Aries, has estado buscando nuevas formas de conseguir dinero extra, y ahora podría ser el momento de empezar a poner en marcha \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 17 de diciembre, 2026](https://sanfernandosun.com/2026/12/16/eventos-locales-semana-de-17-de-diciembre-2026/)
+
+via San Fernando Sun · 2026-12-17
+
+Viernes, 18 de diciembre Bebidas Sin Alcohol y Pintura Somos Familia 12411 Sheldon St. Sun Valley 6 p.m. – 8 p.m. Nuestra actividad de bebidas y pintura está abierta a \[…\]
+
+The post [EVENTOS Locales – Semana de  17 de diciembre, 2026](https://sanfernandosun.com/2026/12/16/eventos-locales-semana-de-17-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero con algunas participaciones cuestionables](https://sanfernandosun.com/2026/12/16/el-desfile-navideno-anual-de-pacoima-sigue-con-las-festividades-pero-con-algunas-participaciones-cuestionables/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261212_193511996-scaled-e1797485836680.jpg?fit=1024%2C654&ssl=1)
+
+El 59º Desfile Navideño Anual de Pacoima se realizó como estaba previsto el fin de semana pasado e incluyó autos clásicos y lowriders, bandas de marcha y equipos de porristas \[…\]
+
+The post [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero con algunas participaciones cuestionables](https://sanfernandosun.com/2026/12/16/el-desfile-navideno-anual-de-pacoima-sigue-con-las-festividades-pero-con-algunas-participaciones-cuestionables/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Fiscales de distrito y familias de víctimas esperan el anuncio de la Corte Suprema del estado para bloquear las conmutaciones masivas de Newsom](https://sanfernandosun.com/2026/12/16/fiscales-de-distrito-y-familias-de-victimas-esperan-el-anuncio-de-la-corte-suprema-del-estado-para-bloquear-las-conmutaciones-masivas-de-newsom/)
+
+via San Fernando Sun · 2026-12-17
+
+Con la Corte Suprema de California lista para bloquear la conmutación unilateral del gobernador Gavin Newsom de las 548 sentencias de muerte del estado, los fiscales de distrito y las \[…\]
+
+The post [Fiscales de distrito y familias de víctimas esperan el anuncio de la Corte Suprema del estado para bloquear las conmutaciones masivas de Newsom](https://sanfernandosun.com/2026/12/16/fiscales-de-distrito-y-familias-de-victimas-esperan-el-anuncio-de-la-corte-suprema-del-estado-para-bloquear-las-conmutaciones-masivas-de-newsom/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Hochman a detener la búsqueda de sentencias de muerte](https://sanfernandosun.com/2026/12/16/defensores-publicos-de-l-a-aclu-y-una-coalicion-urgen-al-fiscal-hochman-a-detener-la-busqueda-de-sentencias-de-muerte/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/DEATH-PENALTY-PRESS-CONFERENCE1.png?fit=1024%2C556&ssl=1)
+
+A pesar de las noticias recientes de que la Corte Suprema de California está lista para rechazar la conmutación masiva del gobernador Gavin Newsom de cientos de reos condenados a \[…\]
+
+The post [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Hochman a detener la búsqueda de sentencias de muerte](https://sanfernandosun.com/2026/12/16/defensores-publicos-de-l-a-aclu-y-una-coalicion-urgen-al-fiscal-hochman-a-detener-la-busqueda-de-sentencias-de-muerte/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://sanfernandosun.com/2026/12/16/cinco-lesiones-comunes-en-las-fiestas-y-como-prevenirlas/)
+
+via San Fernando Sun · 2026-12-17
+
+Las festividades a menudo provocan un aumento predecible de lesiones y enfermedades. Mientras las familias se preparan para reunirse, el médico de la sala de urgencias de UCLA Health y \[…\]
+
+The post [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://sanfernandosun.com/2026/12/16/cinco-lesiones-comunes-en-las-fiestas-y-como-prevenirlas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Angelenos a Pacoima: Hermosa, mantengan su política anti-aeropuerto fuera del desfile navideño](https://sanfernandosun.com/2026/12/16/angelenos-a-pacoima-hermosa-mantengan-su-politica-anti-aeropuerto-fuera-del-desfile-navideno/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-8.50.35-AM.png?fit=1024%2C951&ssl=1)
+
+Por Matthew Stone El reciente Desfile Navideño de Pacoima del 12 de diciembre atrajo mucha atención como una celebración alegre para que los angelenos la disfrutaran. Lamentablemente, entre las festividades \[…\]
+
+The post [Angelenos a Pacoima: Hermosa, mantengan su política anti-aeropuerto fuera del desfile navideño](https://sanfernandosun.com/2026/12/16/angelenos-a-pacoima-hermosa-mantengan-su-politica-anti-aeropuerto-fuera-del-desfile-navideno/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Burbank Senior elegido para el Programa de la Juventud del Senado de EE.UU.](https://sanfernandosun.com/2026/12/16/burbank-senior-elegido-para-el-programa-de-la-juventud-del-senado-de-ee-uu/)
+
+via San Fernando Sun · 2026-12-17
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Aiden-Yoon-02.png?fit=1024%2C568&ssl=1)
+
+Creció con padres que no hablaban inglés y que trabajaron en múltiples empleos para pagar sus libros y útiles escolares, y para Aiden Yoon, estudiante de último año de Burbank \[…\]
+
+The post [Burbank Senior elegido para el Programa de la Juventud del Senado de EE.UU.](https://sanfernandosun.com/2026/12/16/burbank-senior-elegido-para-el-programa-de-la-juventud-del-senado-de-ee-uu/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Runoff from Lineage warehouse fire spiked bacteria levels in LA River](https://laist.com/news/climate-environment/runoff-from-lineage-warehouse-fire-spiked-bacteria-levels-in-la-river)
+
+via The LAist · 2026-12-16
+
+Findings showed that bacteria levels in the river reached 70 times higher than normal.
+
+## [California high-speed rail won’t meet target to lay track this year](https://laist.com/news/transportation/california-high-speed-rail-wont-meet-target-to-lay-track-this-year)
+
+via The LAist · 2026-12-16
+
+High-speed rail agency officials claimed for months it would begin laying tracks by the end of the year. But its contractor missed the deadline to deliver workable tracks.
+
+## [LA leaders offer guidance to mixed immigration status families after judge pauses Trump housing rule](https://laist.com/news/housing-homelessness/la-leaders-offer-guidance-to-mixed-immigration-status-families-after-judge-pauses-trump-housing-rule)
+
+via The LAist · 2026-12-16
+
+L.A. Mayor Nithya Raman and local leaders tell mixed status immigrant families not to self-evict.
+
+## [New California law bans 4 ingredients used in common candies. It’s setting a national trend](https://laist.com/news/politics/new-california-law-bans-4-ingredients-used-in-common-candies-its-setting-a-national-trend)
+
+via The LAist · 2026-12-16
+
+If your favorite sweets, treats and sodas taste or look a tad different next year, you may not be imagining things.
+
+## [Santa Ana bans ICE from certain public areas. Here’s what the policy means](https://laist.com/news/politics/santa-ana-bans-ice-from-certain-public-areas-heres-what-the-policy-means)
+
+via The LAist · 2026-12-16
+
+Santa Ana is Orange County’s only sanctuary city. The new policy is part of the new mayor’s effort to push back on ICE.
+
+## [Here’s how LA’s new mayor says she’ll get people off the streets and into housing faster and cheaper](https://laist.com/news/housing-homelessness/los-angeles-mayor-nithya-raman-homeless-housing-time-limited-subsidy-tls-program)
+
+via The LAist · 2026-12-16
+
+Covering unhoused people’s rent for two years is not a new idea. But Raman says her renewed focus on the program will speed homelessness reductions.
+
+## [Santa Ynez Chumash Award $66K in School Technology Grants](https://www.indiangaming.com/santa-ynez-chumash-award-66k-in-school-technology-grants/)
+
+via Chumash News · 2026-12-16
+
+SANTA YNEZ, CA – The Santa Ynez Band of Chumash Indians has awarded more
+than $66,000 in technology grants to six Santa Barbara County schools
+through its foundation’s Technology in Schools Program for the 2026-27
+school year.
+
+## [Google says it will let schools using its search tool opt out of AI in an FTC settlement](https://laist.com/news/education/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai)
+
+via The LAist · 2026-12-16
+
+Google said Wednesday it will let schools using its search tool opt out of artificial intelligence following a settlement with the Federal Trade Commission.
+
+## [Gospel legend CeCe Winans brings sisters to Peacock Theater for Christmas tour](https://laist.com/news/arts-and-entertainment/gospel-legend-cece-winans-brings-sisters-to-peacock-theater-for-christmas-tour)
+
+via The LAist · 2026-12-16
+
+Winans' Christmas tour comes to L.A. for first time in more than a decade.
+
+## [Here’s How You Can Help Families Torn Apart By ICE This Holiday Season](https://lataco.com/help-families-holidays)
+
+via L. A. Taco · 2026-12-16
+
+Donating a little bit of your time and/or your dime can help bring a little bit of much-needed joy to families in L.A., So Cal, and the Central Coast.
+
+The post [Here’s How You Can Help Families Torn Apart By ICE This Holiday Season](https://lataco.com/help-families-holidays) appeared first on [L.A. TACO](https://lataco.com).
 
 ## [The ‘First’ L.A. Jazz Festival Collapsed. The Real One Has Always Been Underground.](https://lataco.com/minaret-jazz-winter-festival)
 
@@ -20,9 +209,15 @@ The post [The ‘First’ L.A. Jazz Festival Collapsed. The Real One Has Always 
 
 ## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://laist.com/news/criminal-justice/la-county-public-defender-workloads-crushing)
 
+via The LAist · 2026-12-16, updated 2026-12-17
+
+Many attorneys are juggling dozens — even hundreds — of cases. They say the resulting delays are subverting defendants' rights to a speedy trial.
+
+## [Best things to do in LA and SoCal: Dec. 16-22](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-16-22)
+
 via The LAist · 2026-12-16
 
-Attorneys say they’re juggling dozens — even hundreds — of cases. They say the resulting delays are subverting defendants' rights to a speedy trial.
+Music at the Midnight Mission, Nikki Glaser at the Laugh Factory, The Nutcracker in Claremont, Paul McCarthy’s Chocolate Factory and more of the best things to do this week.
 
 ## [US government presses forward with deportations to Iran amid ongoing war](https://laist.com/news/politics/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war)
 
@@ -68,6 +263,12 @@ via The LAist · 2026-12-15
 
 The Food and Drug Administration has approved a blood test that checks for signs of dozens of cancer types.
 
+## [Oscar shortlists feature ‘Digger,’ ‘Dune: Part Three,’ Taylor Swift and a lot of ‘The Odyssey’](https://laist.com/news/arts-and-entertainment/oscar-shortlists-feature-digger-dune-part-three-taylor-swift-and-a-lot-of-the-odyssey)
+
+via The LAist · 2026-12-15
+
+“The Odyssey” led all films in the Oscar shortlists for 12 categories released Tuesday by the Academy of Motion Picture Arts and Sciences.
+
 ## [From UC to community colleges, student math preparation was under scrutiny in 2026](https://laist.com/news/education/from-uc-to-community-colleges-student-math-preparation-was-under-scrutiny-in-2026)
 
 via The LAist · 2026-12-15
@@ -85,6 +286,12 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Dave Min (D-CA) i
 via The LAist · 2026-12-15
 
 The announcement comes as L.A. prepares to transition away from the troubled Los Angeles Homeless Services Authority.
+
+## [9 magical ways to experience Christmas in Los Angeles this year](https://laist.com/news/los-angeles-activities/9-magical-ways-to-experience-christmas-in-los-angeles-this-year)
+
+via The LAist · 2026-12-15
+
+From "The Nutcracker" to Stars Hollow, here are the top things to do in L.A. this holiday.
 
 ## [Metro tests long-range electric bus as part of work toward zero-emission fleet](https://thesource.metro.net/metro-tests-long-range-electric-bus-as-part-of-work-toward-zero-emission-fleet/)
 
@@ -126,7 +333,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-16
+via Vandenberg Base News · 2026-12-15, updated 2026-12-17
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -146,7 +353,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-16
+via Vandenberg Base News · 2026-12-14, updated 2026-12-17
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -430,7 +637,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-16
+via Vandenberg Base News · 2026-12-10, updated 2026-12-17
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -692,7 +899,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-16
+via Vandenberg Base News · 2026-12-08, updated 2026-12-17
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -774,7 +981,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-16
+via Vandenberg Base News · 2026-12-07, updated 2026-12-17
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -850,7 +1057,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-16
+via Vandenberg Base News · 2026-12-05, updated 2026-12-17
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -970,7 +1177,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-16
+via Vandenberg Base News · 2026-12-03, updated 2026-12-17
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -1198,7 +1405,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-16
+via Vandenberg Base News · 2026-12-02, updated 2026-12-17
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -1206,7 +1413,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-16
+via Vandenberg Base News · 2026-12-02, updated 2026-12-17
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1288,7 +1495,7 @@ Orange County’s main airport will now be the Orange County Airport.
 
 ## [Chumash Casino Resort Marks a Year of Its Higher Limits Room](https://www.edhat.com/business_news/chumash-casino-resort-marks-a-year-of-its-higher-limits-room/)
 
-via Chumash News · 2026-12-01, updated 2026-12-02
+via Chumash News · 2026-12-01, updated 2026-12-16
 
 A year ago this month, Chumash Casino Resort in Santa Ynez opened the doors
 on a Higher Limits Room nearly twice the size of the old one. The expanded
@@ -1382,7 +1589,7 @@ Here’s what to do if you notice a fire hydrant missing in your neighborhood.
 
 ## [Santa Ynez Chumash Donates $25,000 to Central Coast Toys for Tots Campaign for 23rd Year](https://www.independent.com/2026/11/30/santa-ynez-chumash-donates-25000-to-central-coast-toys-for-tots-campaign-for-23rd-year/)
 
-via Chumash News · 2026-11-30, updated 2026-12-02
+via Chumash News · 2026-11-30, updated 2026-12-16
 
 SANTA YNEZ, CA – November 30, 2026 – The Santa Ynez Band of Chumash Indians
 recently donated $25,000 to the Central Coast Marine Corps Reserves Toys
@@ -1509,7 +1716,7 @@ The vacant shop was once a late-night chess hangout and the starting line for Wo
 
 ## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
 
-via Vandenberg Base News · 2026-11-28, updated 2026-12-16
+via Vandenberg Base News · 2026-11-28, updated 2026-12-17
 
 Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
 
@@ -1549,7 +1756,7 @@ Hydee Feldstein Soto reimbursed the city $1,000 the day after LAist requested th
 
 ## [VSFB leadership give thanks to Team V](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660347/vsfb-leadership-give-thanks-to-team-v/)
 
-via Vandenberg Base News · 2026-11-27, updated 2026-12-16
+via Vandenberg Base News · 2026-11-27, updated 2026-12-17
 
 On Thanksgiving Day, Space Launch Delta 30 leadership stepped behind the counters at Breakers Dining Facility to serve a traditional holiday meal to Team Vandenberg personnel, at Vandenberg Space Force Base, Calif., Nov. 26, 2026.
 
@@ -1580,300 +1787,4 @@ Bruins could cap a nearly perfect season with their best record in more than 25 
 via The LAist · 2026-11-26, updated 2026-11-28
 
 It was one of the last races left to watch in L.A.
-
-## [LA County chief of sustainability steps down from LA28 advisory role, citing fossil fuel sponsorship](https://laist.com/news/la-county-chief-of-sustainability-steps-down-from-la28-advisory-role-citing-fossil-fuel-sponsorship)
-
-via The LAist · 2026-11-25
-
-Olympics organizers recently announced a partnership with oil giant Phillips 66.
-
-## [Long Beach speed cameras send 130,000 warnings in their first month, city official says](https://laist.com/news/transportation/long-beach-speed-cameras-send-130-000-warnings-in-their-first-month)
-
-via The LAist · 2026-11-25
-
-In just 30 days, Long Beach’s new speed cameras sent roughly 130,000 warnings to drivers going 11 mph or more over the speed limit.
-
-## [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish)
-
-via L. A. Taco · 2026-11-25, updated 2026-12-05
-
-A Copenhagen-style cardamom bun, almond flour lemon loaf, and currant-laced London bun are just a few of the handmade goods from this DIY bakery.
-
-The post [NELA’s Most Coveted Swedish Pastries Are Dropped to You By Basket From a Craftsman Home](https://lataco.com/bun-bun-bakery-swedish) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Distressed residents call for help as LA County declares Chiquita Canyon landfill an emergency](https://laist.com/news/health/chiquita-canyon-landfill-emergency-plume-eruption-health-odors-residents-public-health)
-
-via The LAist · 2026-11-25
-
-At a fractious meeting Tuesday, fingers pointed in many directions.
-
-## [With a $3M renovation price tag, nonprofit makes final call for investors to save historic house](https://laist.com/news/housing-homelessness/queen-anne-victorian-blue-house-campaign-save-3-million)
-
-via The LAist · 2026-11-25
-
-The 131-year-old Boyle Heights home is facing an uncertain future after fundraising for its revitalization failed to materialize over 10 years.
-
-## [White Memorial says it wants LAPD to do more after ICE agents blocked ambulance bay](https://laist.com/news/politics/white-memorial-says-it-wants-lapd-to-do-more-after-ice-agents-blocked-ambulance-bay)
-
-via The LAist · 2026-11-25
-
-Boyle Heights Beat reviewed the hospital’s response to local leaders who demanded answers after ICE agents clashed with protesters.
-
-## [Watch 20,000 pounds of coffee get roasted every week in this Hollywood café](https://laist.com/news/food/sightglass-coffee-roasted-every-week-hollywood-cafe)
-
-via The LAist · 2026-11-25
-
-Tucked into Hollywood’s Sycamore District, in a former prop warehouse, Sightglass Coffee roasts to order and ships the next day.
-
-## [Step Into a World of Fantasy at the 19th Annual Family Literacy Festival](https://santaclarita.gov/blog/2026/11/25/step-into-a-world-of-fantasy-at-the-19th-annual-family-literacy-festival/)
-
-via City of Santa Clarita · 2026-11-25, updated 2026-12-08
-
-Knights, Fairies and Magical Adventures Come to Life at the Old Town Newhall Branch! Hear ye, hear ye! Calling all knights, princes, princesses and curious adventurers! Get ready to step into a world where fairy tales come to life and imagination knows no bounds! The Santa Clarita Public Library invites families to the 19th Annual \[…\]
-
-The post [Step Into a World of Fantasy at the 19th Annual Family Literacy Festival](https://santaclarita.gov/blog/2026/11/25/step-into-a-world-of-fantasy-at-the-19th-annual-family-literacy-festival/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Holiday shopping scams are here. CA has tips on how to avoid them](https://laist.com/news/criminal-justice/holiday-shopping-scams-are-here-ca-has-tips-on-how-to-avoid-them)
-
-via The LAist · 2026-11-25
-
-If a deal for Black Friday or Cyber Monday sounds too good to be true, it probably is.
-
-## [Applications Now Being Accepted for Several Santa Clarita Local Appointment Vacancies](https://santaclarita.gov/blog/2026/11/25/applications-now-being-accepted-for-several-santa-clarita-local-appointment-vacancies-3/)
-
-via City of Santa Clarita · 2026-11-25, updated 2026-12-05
-
-The City of Santa Clarita encourages interested and qualified residents to apply for several positions serving on the Arts Commission; the Parks, Recreation and Community Services Commission; the Planning Commission; the Open Space Preservation District Financial Accountability and Audit Panel (FAAP); and the Greater Los Angeles County Vector Control Board of Trustees as the City \[…\]
-
-The post [Applications Now Being Accepted for Several Santa Clarita Local Appointment Vacancies](https://santaclarita.gov/blog/2026/11/25/applications-now-being-accepted-for-several-santa-clarita-local-appointment-vacancies-3/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Feature: A new book on Frank Capra examines his films and his life](https://laist.com/news/arts-and-entertainment/feature-a-new-book-on-frank-capra-examines-his-films-and-his-life)
-
-via The LAist · 2026-11-25
-
-Film historian Sam Wasson’s new book explores the life and cultural impact of legendary director Frank Capra, best known for the holiday classic, It’s a Wonderful Life.
-
-## [FilmWeek: ‘The Further Mis-Adventures of Cliff Booth,’ ‘Hexed,’ ‘Focker In-Law’ and more!](https://laist.com/news/arts-and-entertainment/filmweek-the-further-mis-adventures-of-cliff-booth-hexed-focker-in-law-and-more)
-
-via The LAist · 2026-11-25
-
-Critics Claudia Puig and Manuel Betancourt review The Further Mis-Adventures of Cliff Booth, and animation critic Charles Solomon champions the SoCal-set film, In Waves.
-
-## [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Stephanie-003-1.jpeg?fit=1024%2C666&ssl=1)
-
-Hace unas semanas, Stephanie Orlando escribía parte de su historia para su hijo Oliver, de 11 años, algo que hace con regularidad: compartir momentos destacados y afirmaciones positivas. Al redactar \[…\]
-
-The post [Mujer de Chatsworth Abandonada como Bebé en Skid Row Agradece por Sus “Ángeles Guardianes” de la Vida Real](https://sanfernandosun.com/2026/11/25/mujer-de-chatsworth-abandonada-como-bebe-en-skid-row-agradece-por-sus-angeles-guardianes-de-la-vida-real/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-2E2A0290-scaled-e1795625605300.jpg?fit=1024%2C577&ssl=1)
-
-Cuando el Original Pantry Cafe cerró en marzo de 2025, después de 101 años en funcionamiento, los angelinos lamentaron la pérdida del querido restaurante, considerado una institución cultural. Sin embargo, \[…\]
-
-The post [Hope the Mission reabra el icónico Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reabra-el-iconico-original-pantry-cafe/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-1-e1795625440740.jpg?fit=1024%2C825&ssl=1)
-
-En esta Acción de Gracias, Kurt Cabrera-Miller agradece muchas cosas, como a sus seres queridos y el poder vivir y trabajar en una comunidad que le encanta. Y como presidente \[…\]
-
-The post [Kurt Cabrera-Miller Agradece a la Comunidad de Sylmar en Esta Acción de Gracias](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-agradece-a-la-comunidad-de-sylmar-en-esta-accion-de-gracias/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-ARIES (21 de mar – 19 de abr) Este es un buen fin de semana para relajarte y desconectarte, Aries. Si te dan ganas de recibir gente, abre tu casa \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/11/25/horoscopo-295/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-Lunes – Jueves de noviembre Ayuda con las Tareas en Student Zone Biblioteca de Pacoima 13605 Van Nuys Blvd. Pacoima 3 p.m. – 6 p.m. Student Zone es un recurso \[…\]
-
-The post [EVENTOS Locales – Semana de  26 de noviembre, 2026](https://sanfernandosun.com/2026/11/25/eventos-locales-semana-de-26-de-noviembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1-1.jpg?fit=1024%2C683&ssl=1)
-
-Ya llegó el Día de Acción de Gracias, lo que significa que las cocinas estarán llenas del aroma del pavo asado, el puré de papas cremoso y los pasteles que \[…\]
-
-The post [Disfruta el Día de Acción de Gracias sin el “coma” de la comida: formas simples para saborear la festividad](https://sanfernandosun.com/2026/11/25/disfruta-el-dia-de-accion-de-gracias-sin-el-coma-de-la-comida-formas-simples-para-saborear-la-festividad/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys-1.jpg?fit=1024%2C768&ssl=1)
-
-De cara a la temporada de fiestas, hay muchas bendiciones por las que Sergio “Checo” Alonso se siente agradecido, incluida una mención muy prestigiosa a sus talentos musicales: la oportunidad \[…\]
-
-The post [Dando gracias por los Latin Grammy, los estudiantes, la familia y los amigos](https://sanfernandosun.com/2026/11/25/dando-gracias-por-los-latin-grammy-los-estudiantes-la-familia-y-los-amigos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_1936-scaled-e1795624987673.png?fit=887%2C1024&ssl=1)
-
-PACOIMA (CNS) – Una mujer de 20 años que murió cuando el auto que conducía se estrelló contra un muro de contención en Pacoima fue identificada por autoridades del condado \[…\]
-
-The post [Identifican a conductora de 20 años que murió al estrellarse contra un muro en Pacoima](https://sanfernandosun.com/2026/11/25/identifican-a-conductora-de-20-anos-que-murio-al-estrellarse-contra-un-muro-en-pacoima/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Confrontación entre ICE y activistas en hospital de Burbank desata indignación](https://sanfernandosun.com/2026/11/25/confrontacion-entre-ice-y-activistas-en-hospital-de-burbank-desata-indignacion/)
-
-via San Fernando Sun · 2026-11-25, updated 2026-11-29
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/HansonB_BurbankICE_112326-5-e1795624858942.jpg?fit=1024%2C683&ssl=1)
-
-BURBANK (CNS) – La policía de Burbank negó el martes 24 de noviembre que los agentes estuvieran colaborando con agentes federales de inmigración durante una confrontación del lunes por la \[…\]
-
-The post [Confrontación entre ICE y activistas en hospital de Burbank desata indignación](https://sanfernandosun.com/2026/11/25/confrontacion-entre-ice-y-activistas-en-hospital-de-burbank-desata-indignacion/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [De todos los ámbitos, llegaron para celebrar la vida de Dolores Huerta](https://sanfernandosun.com/2026/11/25/de-todos-los-ambitos-llegaron-para-celebrar-la-vida-de-dolores-huerta/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/914682087_1856397966130269_5589681833097328535_n-1-e1795624694540.jpg?fit=1024%2C599&ssl=1)
-
-Miles de personas llenaron el Dignity Health Arena en Bakersfield para un homenaje durante todo el día y la Celebration of Life (celebración de la vida) para Dolores Huerta el \[…\]
-
-The post [De todos los ámbitos, llegaron para celebrar la vida de Dolores Huerta](https://sanfernandosun.com/2026/11/25/de-todos-los-ambitos-llegaron-para-celebrar-la-vida-de-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Best things to do Thanksgiving weekend and beyond in LA and SoCal](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-thanksgiving-weekend-nov-25-dec-1)
-
-via The LAist · 2026-11-25
-
-USC vs. UCLA at the Rose Bowl, Purpose at the Geffen, Gov. Jerry Brown talks about his legacy, turkey trots and more of the best things to do this Thanksgiving week.
-
-## [Public Comment Period on Whiteman Airport Study Open Until February](https://sanfernandosun.com/2026/11/25/public-comment-period-on-whiteman-airport-study-open-until-february/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2024/02/View-recent-photos-e1707966402490.jpg?fit=576%2C1024&ssl=1)
-
-A full report by the Los Angeles County on Whiteman Airport was released Thursday, Nov. 19, and the public will have until early next year to provide their comments before \[…\]
-
-The post [Public Comment Period on Whiteman Airport Study Open Until February](https://sanfernandosun.com/2026/11/25/public-comment-period-on-whiteman-airport-study-open-until-february/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Hope the Mission Reopens the Iconic Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reopens-the-iconic-original-pantry-cafe/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Copy-of-IMG_4203-scaled-e1795622912637.jpg?fit=1024%2C683&ssl=1)
-
-When the Original Pantry Cafe closed in March 2025 after 101 years in business, Angelenos grieved the loss of the beloved diner that was considered a cultural institution. However, what \[…\]
-
-The post [Hope the Mission Reopens the Iconic Original Pantry Cafe](https://sanfernandosun.com/2026/11/25/hope-the-mission-reopens-the-iconic-original-pantry-cafe/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Enjoy Thanksgiving Without the Food Coma: Simple Ways to Savor the Holiday](https://sanfernandosun.com/2026/11/25/enjoy-thanksgiving-without-the-food-coma-simple-ways-to-savor-the-holiday/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Family-Eating-1.jpg?fit=1024%2C683&ssl=1)
-
-Thanksgiving is here, which means kitchens will be filled with the smell of roasted turkey, creamy mashed potatoes and pies that are almost impossible to resist. It’s a holiday centered \[…\]
-
-The post [Enjoy Thanksgiving Without the Food Coma: Simple Ways to Savor the Holiday](https://sanfernandosun.com/2026/11/25/enjoy-thanksgiving-without-the-food-coma-simple-ways-to-savor-the-holiday/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Screen-free Ways to Keep Kids Engaged Over Holiday Break](https://sanfernandosun.com/2026/11/25/screen-free-ways-to-keep-kids-engaged-over-holiday-break/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/N1809P22001C.jpg?fit=1024%2C683&ssl=1)
-
-The holiday season is a time to reunite with family and friends. Late December also is a time for students to relax and recharge over the holiday break, which typically \[…\]
-
-The post [Screen-free Ways to Keep Kids Engaged Over Holiday Break](https://sanfernandosun.com/2026/11/25/screen-free-ways-to-keep-kids-engaged-over-holiday-break/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [GR818ERS’ Flava of the Year International Street Dance Festival](https://sanfernandosun.com/2026/11/25/gr818ers-flava-of-the-year-international-street-dance-festival/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/920162130_18654225226018506_4047551326374150473_n-scaled-e1795622465301.jpg?fit=1024%2C879&ssl=1)
-
-The finals of the GR818ERS’ Flava of the Year International Street Dance Festival (FOTY) were held on Saturday, Nov. 21, in Van Nuys, where acclaimed talents busted their best moves \[…\]
-
-The post [GR818ERS’ Flava of the Year International Street Dance Festival](https://sanfernandosun.com/2026/11/25/gr818ers-flava-of-the-year-international-street-dance-festival/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Giving Thanks for the Latin Grammys, Students, Family and Friends](https://sanfernandosun.com/2026/11/25/giving-thanks-for-the-latin-grammys-students-family-and-friends/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Latin-Grammys.jpg?fit=1024%2C768&ssl=1)
-
-Going into the holiday season, there are many blessings Sergio “Checo” Alonso is thankful for, including a very prestigious nod to his musical talents: the opportunity to perform at this \[…\]
-
-The post [Giving Thanks for the Latin Grammys, Students, Family and Friends](https://sanfernandosun.com/2026/11/25/giving-thanks-for-the-latin-grammys-students-family-and-friends/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-is-grateful-for-the-community-of-sylmar/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/Kurt-e1795622147725.jpg?fit=1024%2C876&ssl=1)
-
-Kurt Cabrera-Miller appreciates living and working in a community he loves. As longtime president of the Sylmar Neighborhood Council, he is grateful for the community-wide strides that have been made. \[…\]
-
-The post [Kurt Cabrera-Miller is Grateful for the Community of Sylmar](https://sanfernandosun.com/2026/11/25/kurt-cabrera-miller-is-grateful-for-the-community-of-sylmar/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [The Gift of Connection: 5 Ways to Show Up for Older Loved Ones This Holiday Season](https://sanfernandosun.com/2026/11/25/the-gift-of-connection-5-ways-to-show-up-for-older-loved-ones-this-holiday-season/)
-
-via San Fernando Sun · 2026-11-25
-
-By Dr. Damanpreet Jamarai, Chief Medical Officer, UnitedHealthcare Medicare and Retirement of California The holidays have a way of bringing us back together. Between favorite traditions, shared meals and finding the \[…\]
-
-The post [The Gift of Connection: 5 Ways to Show Up for Older Loved Ones This Holiday Season](https://sanfernandosun.com/2026/11/25/the-gift-of-connection-5-ways-to-show-up-for-older-loved-ones-this-holiday-season/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [CSUN 41st Annual Powwow Brings SoCal American Indians Together](https://sanfernandosun.com/2026/11/25/csun-41st-annual-powwow-brings-socal-american-indians-together/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/20251130-dh-powow-40th-011-copy-1024x1024-1.jpg?fit=1024%2C1024&ssl=1)
-
-California State University, Northridge’s 41st annual Powwow returns to campus on Saturday, Nov. 28, in celebration of the American Indian communities of Los Angeles County and throughout Southern California. This \[…\]
-
-The post [CSUN 41st Annual Powwow Brings SoCal American Indians Together](https://sanfernandosun.com/2026/11/25/csun-41st-annual-powwow-brings-socal-american-indians-together/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [From Every Walk of Life, They Came to Celebrate the Life of Dolores Huerta](https://sanfernandosun.com/2026/11/25/from-every-walk-of-life-they-came-to-celebrate-the-life-of-dolores-huerta/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/914682087_1856397966130269_5589681833097328535_n-e1795621736248.jpg?fit=1024%2C657&ssl=1)
-
-Thousands filled the Dignity Health Arena in Bakersfield for a day-long tribute and Celebration of Life for Dolores Huerta on Friday, Nov. 20.  The iconic civil rights leader co-founded the \[…\]
-
-The post [From Every Walk of Life, They Came to Celebrate the Life of Dolores Huerta](https://sanfernandosun.com/2026/11/25/from-every-walk-of-life-they-came-to-celebrate-the-life-of-dolores-huerta/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [City to Celebrate Ribbon Cutting of New SCVTV Studio](https://santaclarita.gov/blog/2026/11/24/city-to-celebrate-ribbon-cutting-of-new-scvtv-studio/)
-
-via City of Santa Clarita · 2026-11-25, updated 2026-12-05
-
-New 5,100-Square-Foot Facility Gives Santa Clarita Stories a Bigger Home The City of Santa Clarita will celebrate the ribbon cutting of SCVTV, the Santa Clarita Valley’s community and public access television station, new studio on Monday, November 30, at 11:00 a.m. at 26330 Citrus Street. Through programs such as Community Corner and Finding Art, SCVTV \[…\]
-
-The post [City to Celebrate Ribbon Cutting of New SCVTV Studio](https://santaclarita.gov/blog/2026/11/24/city-to-celebrate-ribbon-cutting-of-new-scvtv-studio/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/)
-
-via San Fernando Sun · 2026-11-25
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/IMG_8291-scaled.jpeg?fit=683%2C1024&ssl=1)
-
-San Fernando will face Marquez High School in the CIF Los Angeles City Section Division II championship game Friday, Nov. 27, at 7 p.m. at Birmingham High School. Marquez advanced \[…\]
-
-The post [In Photos: San Fernando Defeats Rival Sylmar to Advance to Football Championship](https://sanfernandosun.com/2026/11/24/in-photos-san-fernando-defeats-rival-sylmar-to-advance-to-football-championship/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 
