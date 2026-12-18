@@ -1,14 +1,24 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 17 Dec 2026 14:01:00 GMT
+pubDate: Thu, 17 Dec 2026 19:14:37 GMT
 aggregateOf: "small_papers.md"
-dateModified: Thu, 17 Dec 2026 14:52:01 GMT
-itemCount: 70
+dateModified: Fri, 18 Dec 2026 14:50:12 GMT
+itemCount: 71
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Families in the 90813 ZIP code can get free Christmas gifts at this holiday festival in Gumbiner Park](https://lbpost.com/news/christmas-gift-giveaway-gumbiner-park-90813)
+
+via Long Beach Post · 2026-12-17
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/12/16140916/Screenshot-2023-12-16-at-1.00.19-PM-1024x738.png)
+
+Fifteen hundred items — including gift cards, skatewear, arts and crafts, and board games — will be available at the giveaway.
+
+The post [Families in the 90813 ZIP code can get free Christmas gifts at this holiday festival in Gumbiner Park](https://lbpost.com/news/christmas-gift-giveaway-gumbiner-park-90813) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026)
 
@@ -30,15 +40,15 @@ With a vacancy between election cycles, there’s an open call for potential app
 
 The post [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
-## [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/)
+## [Es la temporada del tamal … y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/)
 
 via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
 
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-10.49.20-PM.png?fit=1024%2C468&ssl=1)
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/SF-Businesses.png?fit=1024%2C577&ssl=1)
 
 Mientras se acercan la Navidad y el Año Nuevo, las familias mexicoamericanas y latinas de todo el Valle de San Fernando y alrededor del mundo se preparan para las festividades. \[…\]
 
-The post [Es la temporada del tamal… y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+The post [Es la temporada del tamal … y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 
 ## [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/)
 

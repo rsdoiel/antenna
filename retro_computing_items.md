@@ -1,60 +1,78 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Thu, 17 Dec 2026 11:53:00 GMT
+pubDate: Fri, 18 Dec 2026 07:08:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Thu, 17 Dec 2026 14:51:53 GMT
-itemCount: 52
+dateModified: Fri, 18 Dec 2026 14:50:03 GMT
+itemCount: 54
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [RISC OS 'Advent' Calendar 2026 - RISCOSbits introduces AndroLink](http://www.iconbar.com/comments/rss/news2448.html)
+
+via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-07
+
+Many thanks to Andy for introducing us to AndroLink. (It's not too late to send us yours).
+
+## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
+
+via Richard Murray's blog · 2026-12-17
+
+What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
+
+## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
+
+via Linux Magazine · 2026-12-17, updated 2026-12-18
+
+The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
+
 ## [RISC OS 'Advent' Calendar 2026 - Sprow gets up to speed with Desk library](http://www.iconbar.com/comments/rss/news2447.html)
 
-via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-07
 
 Many thanks to Sprow for flagging up the latest Desk library release.(It's not too late to send us yours).
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16
+via Richard Murray's blog · 2026-12-16, updated 2026-12-17
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-17
+via Linux Magazine · 2026-12-16, updated 2026-12-18
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
 ## [RISC OS 'Advent' Calendar 2026 - R-Comp updated MPro](http://www.iconbar.com/comments/rss/news2445.html)
 
-via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-07
 
 One of my personal highlights from 2026 has been MPro 10 (with support for Office365 which allows me to do email on RISC OS again). Here's some more of its features. (It's not too late to send us yours).
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-17
+via Linux Magazine · 2026-12-14, updated 2026-12-18
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
-via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-07
 
 Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-16
+via Richard Murray's blog · 2026-12-12, updated 2026-12-17
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-16
+via Richard Murray's blog · 2026-12-11, updated 2026-12-17
 
 TeaBASIC v0.11.
 
@@ -66,7 +84,7 @@ Opus 8: The Two Gentlemen of Verona
 
 ## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
 
-via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-07
 
 The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
 
@@ -78,25 +96,25 @@ DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can r
 
 ## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
 
-via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-07
 
 Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-17
+via Linux Magazine · 2026-12-09, updated 2026-12-18
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
 ## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-07
 
 Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
 
 ## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-07
 
 Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
 
@@ -108,7 +126,7 @@ via C64 OS Blog · 2026-12-09
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits brings some 'gadgets' to your Pi](http://www.iconbar.com/comments/rss/news2439.html)
 
-via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-08, updated 2026-12-07
 
 Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
 
@@ -120,13 +138,13 @@ If you are involved in software development in any way on or for RISC OS, your n
 
 ## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
 
-via Richard Murray's blog · 2026-12-07, updated 2026-12-16
+via Richard Murray's blog · 2026-12-07, updated 2026-12-17
 
 Last night did not go as planned, You couldn't make this up.
 
 ## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
 
-via Icon Bar, RISC OS News · 2026-12-07, updated 2026-12-05
+via Icon Bar, RISC OS News · 2026-12-07
 
 Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 
@@ -138,13 +156,13 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06, updated 2026-12-16
+via Richard Murray's blog · 2026-12-06, updated 2026-12-17
 
 TeaBASIC v0.10, Winter cold.
 
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05, updated 2026-12-16
+via Richard Murray's blog · 2026-12-05, updated 2026-12-17
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -156,7 +174,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-17
+via Linux Magazine · 2026-12-04, updated 2026-12-18
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -174,7 +192,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-17
+via Linux Magazine · 2026-12-03, updated 2026-12-18
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -204,13 +222,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-17
+via Linux Magazine · 2026-12-02, updated 2026-12-18
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-17
+via Linux Magazine · 2026-12-02, updated 2026-12-18
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -228,7 +246,7 @@ If you are a WROCC subscriber, you should have received the December edition of 
 
 ## [b.log 2026/12/01 - Another bug splattered on the wall.](https://heyrick.eu/blog/entry/20261201)
 
-via Richard Murray's blog · 2026-12-01, updated 2026-12-16
+via Richard Murray's blog · 2026-12-01, updated 2026-12-17
 
 Another bug splattered on the wall.
 
@@ -1271,7 +1289,7 @@ McKenna's singular brief was to restore positive cashflow at any cost. The compa
 
 ## [b.log 2026/11/29 - Fixing and extending TeaBASIC (v0.07), Other stuff.](https://heyrick.eu/blog/entry/20261129)
 
-via Richard Murray's blog · 2026-11-29, updated 2026-12-16
+via Richard Murray's blog · 2026-11-29, updated 2026-12-17
 
 Fixing and extending TeaBASIC (v0.07), Other stuff.
 
@@ -1289,7 +1307,7 @@ It’s the final weekend of November, which means it’s time to take a quick lo
 
 ## [b.log 2026/11/28 - Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.](https://heyrick.eu/blog/entry/20261128)
 
-via Richard Murray's blog · 2026-11-28, updated 2026-12-16
+via Richard Murray's blog · 2026-11-28, updated 2026-12-17
 
 Saturday, Silvergear Word Learning Reader, Fixing BBC News, Advent Calendars.
 
@@ -1313,7 +1331,7 @@ Some things we noticed this month. What did you see?
 
 ## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
 
-via Richard Murray's blog · 2026-11-27, updated 2026-12-16
+via Richard Murray's blog · 2026-11-27, updated 2026-12-17
 
 Expression evaluation, Cheeseburger, Mars madness.
 
@@ -1328,10 +1346,4 @@ The Rhythm of Life
 via RiscOS Story · 2026-11-27, updated 2026-12-07
 
 RISC OS developers who use Desk for their projects can now update their bookmarks to find the library in its new home – and along with the move, there have been some updates, bringing Desk up to version 3.3.0. A library is a set of (often pre-compiled) functions, definitions, and other resources that is designed not just for use in a single piece of software, but for repeated use in different projects. This allows a programmer to save a certain amount of unnecessary effort when writing functions that may be…
-
-## [b.log 2026/11/26 - Dear oh dear...](https://heyrick.eu/blog/entry/20261126)
-
-via Richard Murray's blog · 2026-11-26, updated 2026-12-16
-
-Dear oh dear...
 

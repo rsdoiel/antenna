@@ -3,8 +3,8 @@ title: "Planet"
 description: "News from Europe, the Americas and the rest of the world beyond the Pacific Rim."
 pubDate: Fri, 25 Dec 2026 15:36:00 GMT
 aggregateOf: "planet.md"
-dateModified: Thu, 17 Dec 2026 14:51:39 GMT
-itemCount: 2648
+dateModified: Fri, 18 Dec 2026 14:49:49 GMT
+itemCount: 2607
 generator: antenna/0.2.3
 ---
 
@@ -15,6 +15,1044 @@ generator: antenna/0.2.3
 via BBC, US & Canada · 2026-12-25, updated 2026-12-17
 
 A fairy-tale comedy about triumphing over the worst baddies around.
+
+## [AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM](https://www.koreatimes.co.kr/world/20261218/ai-powering-data-centres-deepen-water-stress-in-asia-pacific-says-former-mongolian-pm?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The rising number of data centres as well as mines and energy infrastructure are increasing pressure on Asia-Pacific's water resources, while investments to secure supplies fall short, former Mongolian Prime Minister Luvsannamsrain Oyun-Erdene told Reuters. Oyun-Erdene, now a special envoy for the Asia-Pacific at the Global Water Partnership Organisation (GWPO), launched the intergovernmental body's "Water Is Everything" campaign at the UN Water Conference in Abu Dhabi earlier this month. Data centres, crucial to AI's rapid global expansion, need large volumes of water to keep servers from overheating. They are, however, increasingly being built in water-stressed regions, spurring anxiety among communities and agriculturists. In the Asia-Pacific, residents and activists in India, Malaysia, Japan and Australia have raised concerns about their impact on water, wildlife and other local issues. "Data centres run on electricity. Electricity runs on water," Oyun-Erdene said in an interview. Mining and energy companies should also factor water availability into their investment plans, he added.
+
+## [Bank of Korea workers protest against relocation plan](https://www.koreatimes.co.kr/southkorea/society/20261218/bank-of-korea-workers-protest-against-relocation-plan?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Nearly three decades after they last marched outside their headquarters, employees of Korea’s central bank took to the streets on Friday to fight a government proposal they say threatens the very foundation of the country’s monetary policy. With tensions rising over reported plans to relocate the Bank of Korea’s (BOK) headquarters outside the capital, staff members rallied with signs reading “Defend Central Bank Independence” and “If the Bank of Korea Shakes, the Economy Collapses.” The demonstration marked the central bank’s first large-scale outdoor protest since November 1997, when employees marched to oppose financial reform bills that stripped the bank of its commercial-bank supervisory authority and paved the way for an independent regulator. At stake is more than an office address. For global investors and markets watching Asia’s fourth-largest economy, the fight tests a cornerstone of modern central banking: operational independence from political pressure. Korea’s government has periodically pushed to move state agencies out of Seoul to promote balanced regi
+
+## [Franciscan friars' Christmas party brings hope and dignity to Philadelphia's poor and homeless](https://www.koreatimes.co.kr/world/20261218/franciscan-friars-christmas-party-brings-hope-and-dignity-to-philadelphias-poor-and-homeless?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+PHILADELPHIA — Megan McDonald used to sleep outside the St. Francis Inn soup kitchen. Last Sunday, she returned to share a Christmas meal and celebrate with the Franciscan friars and staffers who fed her, encouraged her to quit drugs and find a shelter. The friars at St. Francis Inn, in Philadelphia’s Kensington neighborhood, have been feeding some of the city’s poorest for more than 45 years at their restaurant-style dining room. In December, the brown-robed friars join staff members and volunteers to celebrate at a Christmas party with the people who struggle with poverty and homelessness. It’s hosted in partnership with Holiday Express , a nonprofit powered by volunteers that uses music to “bring joy to individuals who are often forgotten.” As guests, many of those in need sat at tables decorated with small Christmas trees and enjoyed holiday meals while they listened and danced to carols performed by volunteers in Santa hats. “It gives people hope; it helps them believe again,” McDonald said at the entrance of the party, held in a gymnasium near St. Francis Inn. “Th
+
+## [14 women and children drown as migrant boat hits rocks off Lampedusa](https://www.koreatimes.co.kr/world/20261218/14-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+ROME — At least 14 African women and children drowned Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized "just metres from safety" as the world marks International Migrants Day, said the Save the Children charity. Thirty-two people were rescued. Eight of the dead were women and six were children, according to Imad Dalil, head of the Red Cross-run migrant detention centre in Lampedusa which was caring for the survivors. The black eight-metre-long dinghy hit the rocks near Cala Maluk on the south side of the Mediterranean island shortly after midnight. "I saw the bodies on the beach," Lampedusa's mayor Filippo Mannino told AFP. "They had almost made it. The rough sea must have slammed them against the rocks... They would have been battered repeatedly against the rocks," he said. Thirty-two people survived and a team was searching for two people believed to be missing, coastguard spokesman Andrea Santini told AFP. The dinghy set off from Libya with 49 migrants on board. One person fell overboard during the crossing accord
+
+## [Korea updates inflation yardstick to capture changing consumer habits](https://www.koreatimes.co.kr/economy/policy/20261218/korea-updates-inflation-yardstick-to-capture-changing-consumer-habits?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea’s official measure of inflation has long tracked household life through a basket of goods that sometimes felt frozen in amber: butane canisters, bellflower roots, bracken fern and child care fees that state subsidies have largely erased. The Ministry of Data and Statistics reset the consumer price index on Friday using 2025 as its new benchmark, bringing the statistical yardstick closer to how people actually spend money. For economists, central bankers and investors watching Asia’s fourth-largest economy, the overhaul is more than bureaucratic housekeeping. Because the consumer price index guides everything from Bank of Korea interest-rate decisions to wage bargaining and welfare payouts, a more accurate gauge is important — especially as the country navigates slower growth, an aging population and rising housing costs. Every five years, statisticians recalibrate the index to reflect shifting tastes and demographics, with interim weight adjustments in years ending in zero, two, five and seven. Shifting the index base from 2020 to 2025, and the weighting base from 2022 to 20
+
+## [Death toll at explosion-hit coal mine in eastern India rises to 42](https://www.koreatimes.co.kr/world/20261218/death-toll-at-explosion-hit-coal-mine-in-eastern-india-rises-to-42?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+CHINAKURI, India — Rescue operations at an explosion-hit coal mine in eastern India were halted on Friday following further damage to the mine’s ventilation system, the mine’s owner said. Crews earlier located nine more bodies underground, taking the death toll to 42. The blast ripped through the mine near the city of Asansol in West Bengal state on Sunday, trapping dozens of workers. Preliminary reports suggested a buildup of methane gas during coal extraction may have triggered the blast. A fan system inside the mine had been repaired following the explosion to expel toxic gases from the underground passages and allow rescuers to navigate the mine. But state-run Eastern Coalfields Limited, which owns the mine, said on social media that the ventilation system has been further damaged and the underground rescue operations were halted. Repairs were underway to allow rescue and recovery efforts to resume as soon as possible, it said. The blast is believed to have occurred at Level 32, the lowest working level at the mine, about 340 meters (1,115 feet) below the surface, where the wor
+
+## [Samsung Electro-Mechanics, Nvidia reach Rubin substrate milestone at Sejong plant](https://www.koreatimes.co.kr/business/companies/20261218/samsung-electro-mechanics-nvidia-reach-rubin-substrate-milestone-at-sejong-plant?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Samsung Electro-Mechanics said Friday that it is expanding its partnership with Nvidia to supply advanced package substrates for next-generation artificial intelligence (AI) infrastructure, with mass production of substrates for Nvidia's Rubin graphics processing units (GPUs) scheduled to begin in the second half of 2027. Nvidia executives visited Samsung Electro-Mechanics' Sejong plant to inspect construction of a new production facility and attend a ceremony marking the delivery of sample advanced build-up film (ABF) substrates for the Rubin platform, the company said. The visit follows a multiyear agreement announced in October that expands Samsung Electro-Mechanics' role in Nvidia's supply chain for both computing and networking applications, including advanced GPUs and high-speed networking switches. The two companies also discussed further investment in ABF substrate production capacity to meet the growing demand for advanced packaging solutions amid the global expansion of AI data centers. Samsung Electro-Mechanics said it will work closely with Nvidia throughout the production pr
+
+## [Korea lodges protest over Japan's repeated territorial claims over Dokdo](https://www.koreatimes.co.kr/foreignaffairs/20261218/korea-lodges-protest-over-japans-repeated-territorial-claims-over-dokdo?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Seoul lodged a strong protest with Tokyo on Friday after the Japanese government approved revisions to security documents that reiterate Japan’s claim to sovereignty over Korea’s easternmost islets of Dokdo. The defense and foreign ministries summoned Japanese officials to protest the claim. The Ministry of National Defense immediately criticized the move, pledging that it will take "firm" action. “We will respond firmly to Japan’s unjust claim to sovereignty over Dokdo,” the ministry said in a statement. "The Ministry of National Defense remains firmly committed to defending our territory, including Dokdo, and that commitment will not change." It added, "Japan’s defense and security policies should uphold the spirit of its pacifist Constitution and contribute to regional peace and stability.” Ryu Yoon-sang, its acting director general for international policy, summoned Takeshi Nagayoshi, a military attache at the Japanese Embassy, to the defense ministry to lodge a protest over Japan's claim to sovereignty over Dokdo. The ministry said it made clear to Japan its long-standi
+
+## [Japan overhauls defense strategy due to 'strong sense of crisis'](https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defense-strategy-due-to-strong-sense-of-crisis?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+TOKYO — Japan overhauled its national security strategy on Friday, including hiking the defense budget sharply, due to a "strong sense of crisis," the government said in a statement. Japanese Prime Minister Sanae Takaichi, seen as a China hawk, has made national defense a priority of her conservative agenda and pledged to bring forward a review of three key security documents by a year to the end of 2026. The updated documents approved by her cabinet on Friday lay out a plan to boost Japan's ability to fight in a prolonged conflict at a time of growing friction with other regional nations. Setting out Japan's defense policy over the next decade, they also include a pledge to discuss acquiring nuclear-powered submarines and reach a swift decision on the divisive issue. "The strategy is being revised out of a strong sense of crisis: the 2022 strategy can no longer safeguard Japan's national interests in a rapidly changing world," according to the new national security strategy. Despite earlier reports that Japan could amend its "three non-nuclear principles" to allow nuclear-armed U.S. ve
+
+## [\[RESTAURANT OF THE WEEK\] In Seoul's Chungmuro, New York deli classic finds following](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/restaurant-of-the-week-in-seouls-chungmuro-new-york-deli-classic-finds-following?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The bodega is a neighborhood mainstay of New York. But Bodega Cat, in Seoul's Chungmuro neighborhood, is not a bodega in the traditional sense. There are no shelves of snacks, no lottery tickets and, despite the name, no cat — unless you count the many that live on the walls in a mix of quirky photos and illustrations. Instead, what the restaurant has borrowed is the spirit and the sandwiches, and it has done so with clear affection. My group and I arrived at 12:30 p.m. on a Tuesday to a small queue. It was an unseasonably warm early December afternoon, and hip-hop classics played through an outdoor speaker to keep the small line company. We waited only about 10 minutes before we were ushered inside to place our order at a kiosk before heading to a booth. The space is compact, with tables lining one wall and a few booths to accommodate larger groups. The place was hopping, with lunch-goers bent over hot sandwiches and the deli-style “kitchen” serving up a constant stream of orders. We started with the chopped cheese (11,900 won), a New York bodega staple and, to my mind, the one
+
+## [Crackdown on illegal foreign delivery riders to begin Monday](https://www.koreatimes.co.kr/southkorea/law-crime/20261218/crackdown-on-illegal-foreign-delivery-riders-to-begin-monday?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The government will launch an intensive two-month crackdown on illegal foreign delivery riders in a joint campaign set to begin Monday and continue through Feb. 26. The Ministry of Justice said Thursday that the collaborative campaign with other relevant state agencies will extend beyond the riders themselves to employers and others facilitating the practice, including brokers and individuals who lend their names for others to use. Local immigration offices and police will jointly crack down on unlicensed driving and other traffic violations, as well as the unauthorized employment of foreign nationals. Korea Immigration Service and the transport ministry will target delivery companies suspected of illegally employing foreign nationals or allowing riders to work under borrowed names, and examine whether their hiring practices and business operations are in line with the law. Immigration authorities will also investigate employers who have repeatedly hired unauthorized workers, job brokers and individuals who have lent their names to others, while police will ramp up investigations into re
+
+## [3 habits to avoid after overeating at year-end parties](https://www.koreatimes.co.kr/lifestyle/20261218/3-habits-to-avoid-after-overeating-at-year-end-parties?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Click here for more articles by Kormedi.com. It is easy to overeat during year-end gatherings. Overcome with regret and guilt after a heavy meal, many people try to compensate the next day by skipping meals or suddenly ramping up their workouts. However, taking extreme measures to control weight right after overeating can actually strain the body. Instead, the priority should be easing the burden on the digestive system. Here are three habits to avoid after overeating. Skipping meals the next day Some people skip breakfast or lunch the day after a big meal to cut calorie intake and get their weight back on track, but restricting food is not advisable. Prolonged fasting increases hunger and cravings, raising the likelihood of overeating again at the next meal. Those who normally struggle with portion control risk falling into a vicious cycle of starving and binge eating. For people with diabetes or those taking blood sugar-lowering medications, skipping meals can disrupt the balance between food intake and medication, increasing the risk of hypoglycemia. Going too long without food can also
+
+## ['Hamilton' makes dazzling Korean debut, but audience may need to do homework](https://www.koreatimes.co.kr/lifestyle/arts-theater/20261218/hamilton-makes-dazzling-korean-debut-but-audience-may-need-to-do-homework?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+BUSAN — Will Korean viewers be up for nearly three hours of singing and rapping in English about the life of one of America's founding fathers and 18th-century Western history? The Broadway juggernaut “Hamilton” has finally reached Korea and leaves little doubt as to how it became a global phenomenon. The musical, which opened Thursday at Dream Theatre in Busan, traces the turbulent life of Alexander Hamilton, the Caribbean-born immigrant whose portrait appears on the $10 bill. A soldier, lawyer, writer and the first U.S. treasury secretary, he is counted among America's founding figures alongside George Washington and Thomas Jefferson. The show quickly became a global sensation. It won 11 Tony Awards and took home Grammy, Olivier and Pulitzer honors. It also set a Broadway record for the highest-priced official ticket, which reached $1,525, and has generated more than $1 billion in sales. The show lives up to the hype. Most of the principal cast — including Jason Arrow in the title role, Jay Perry as Aaron Burr and Mark Anderson as King George — have played the same roles in
+
+## [Actor Ryu Soo-young releases 2nd cookbook with 85 easy recipes](https://www.koreatimes.co.kr/lifestyle/20261218/actor-ryu-soo-young-releases-2nd-cookbook-with-85-easy-recipes?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Actor Ryu Soo-young, who has established himself as a home-cooking specialist with simple and practical recipes, is sharing more of his culinary expertise in a second cookbook. Ryu published "Ryu Soo-young's Lifetime Recipes 2" on Dec. 9. Having earned the nickname "Teacher Eo-nam" — a play on his birth name, Eo Nam-sun — for his approachable explanations and easy-to-follow methods on KBS2's "Stars' Top Recipe at Fun-Staurant," Ryu has unveiled more than 300 original recipes over the years. The new book features 85 recipes divided into five categories: rice, side dishes, soups and stews, noodles and special meals. It focuses on everyday dishes, ranging from quick weekday dinner sides to weekend meals for the whole family. Rather than requiring specialty ingredients or complex kitchen gadgets, the recipes rely on accessible groceries, basic seasonings and standard pots and pans. The release has also drawn attention as the follow-up to his debut cookbook. Published in June 2025, his first book has remained a bestseller, selling steadily for 18 consecutive months. Ryu's passion for cook
+
+## [Korea Zinc secures 10-year critical minerals deal with Peru](https://www.koreatimes.co.kr/business/companies/20261218/korea-zinc-secures-10-year-critical-minerals-deal-with-peru?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea Zinc has secured a decade-long supply of zinc concentrate from Peru, strengthening its access to critical minerals as competition for raw materials intensifies worldwide. The 10-year purchase agreement with Peruvian mining company Compañía Minera San Ignacio de Morococha S.A.A. (SIMSA) was signed Thursday (local time) at Government Palace in Lima during President Lee Jae Myung’s official visit to the South American country. Korea Zinc Chairman Choi Yun-beom and Victoria Isabel Arias Vargas, chairwoman of SIMSA’s board of directors, signed the agreement in the presence of Lee and Peruvian President Keiko Fujimori. The deal renews a business relationship established in 2012, when the two companies signed their first long-term supply agreement. Founded in 1942, SIMSA has an annual zinc concentrate production capacity of up to 130,000 metric tons and mineral reserves exceeding 4 million metric tons. It supplied Korea Zinc with approximately 250,000 metric tons of concentrate over an 11-year period under their previous agreement. The new contract is expected to provide Korea Zinc wi
+
+## [Korean military's role is key to advancing combined defense with US: outgoing JCS chief](https://www.koreatimes.co.kr/southkorea/defense/20261218/korean-militarys-role-is-key-to-advancing-combined-defense-with-us-outgoing-jcs-chief?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Outgoing Joint Chiefs of Staff (JCS) Chairman Gen. Jin Yong-sung said Friday that strengthening the role of Korea's military is vital to elevating the combined defense posture with the United States. Jin made the remarks during a farewell ceremony hosted by the U.S. Forces Korea (USFK) at Camp Humphreys in Pyeongtaek, south of Seoul, as he prepares to step down following the nomination of former Army Chief of Staff Kim Gyu-ha as his successor, pending parliamentary confirmation. "Strengthening the role and responsibilities of the ROK forces will serve as a critical foundation for elevating the ROK-U.S. combined defense posture to the next level," Jin was quoted as saying in a press statement released by the USFK. ROK is short for the Republic of Korea, Korea's official name. He called for continued efforts toward peace on the Korean Peninsula and further developing the alliance based on "unshakable mutual trust." Jin, who took office in September last year, thanked the allies' combined forces for their service and sacrifice spanning more than seven decades, calling them an alliance that "
+
+## [Korea's winter delicacy: Uljin snow crab season opens with 1st auction](https://www.koreatimes.co.kr/southkorea/20261218/koreas-winter-delicacy-uljin-snow-crab-season-opens-with-1st-auction?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The first auction of the season for Uljin snow crabs, one of the East Coast's signature winter delicacies, has kicked off, signaling the start of the peak crab fishing season with more than 3,500 crabs brought to market. According to Uljin County, North Gyeongsang Province, the first auction of the year was held Wednesday morning at the auction house of Jukbyeon Fisheries Cooperative in Jukbyeon. A total of 3,556 snow crabs weighing 1,484 kilograms, caught by 12 fishing boats, were put up for auction. They fetched a combined 43.77 million won ($32,450), with an average price of approximately 12,000 won per crab. Uljin snow crabs are known for their firm, delicate meat, having grown in the cold waters of the East Sea. Their legs are packed with tender meat and prized for their distinctive savory flavor, making them a popular winter seafood delicacy among food lovers across the country. With the first auction marking the start of full-scale crab fishing and distribution, local fishermen are optimistic about the season ahead. Uljin County also expects increased visitor traffic from tourist
+
+## [Lee to seek progress on nuclear sub, OPCON transfer, NK issues in Trump summit](https://www.koreatimes.co.kr/southkorea/politics/20261218/lee-to-seek-progress-on-nuclear-sub-opcon-transfer-nk-issues-in-trump-summit?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+President Lee Jae Myung is likely to seek to expedite stalled talks on the development of nuclear-powered submarines and the transfer of wartime operational control (OPCON) during his bilateral summit with U.S. President Donald Trump slated for Friday (local time). To break the impasses, experts advised the South Korean president to use Trump’s priorities, including Seoul’s investment initiative, as leverage to help Seoul advance its own priorities. The two leaders will hold a bilateral summit with a small group of aides at the Mar-a-Lago resort in Florida. At the meeting, they are expected to review the progress of initiatives announced in the joint fact sheet agreed in October last year, along with other pending matters. Many of the issues have been stalled largely due to differences over the commercial viability of investment projects and security concerns. Seoul wants to proceed with the development of its own nuclear-powered submarines, as well as civil uranium enrichment and spent-fuel reprocessing, as agreed to in the joint fact sheet. It also wants to retake wartime OPCON fro
+
+## [K-pop album sales in Korea top 100 mil. copies in 2026](https://www.koreatimes.co.kr/entertainment/k-pop/20261218/k-pop-album-sales-in-korea-top-100-mil-copies-in-2026?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+K-pop album sales in Korea have exceeded 100 million copies so far this year, with the BTS album "Arirang" leading the way, industry data showed Friday. Album sales reached about 101 million copies in the January-November period, marking the first time the figure has surpassed the 100 million mark in three years, according to Circle Chart, a leading tracker of local album sales. After hitting 119 million copies in 2023, the figure slipped for two consecutive years, dropping to 98 million in 2024 and 93 million last year. Circle Chart attributed the rise to a growing demand for LP and platform albums. LP album sales more than doubled from last year to 1.4 million copies, while those of platform albums, which refer to albums that can be listened through QR codes or NFC technology, reached nearly 20 million copies. By artist, BTS' "Arirang" was the bestselling album of this year to date with nearly 4.3 million copies, followed by Stray Kids' "This & That" at 3.4 million and Cortis' "GreenGreen" at nearly 3 million.
+
+## [Bank of Japan raises rates to 31-year high, signals more hikes](https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+TOKYO — The Bank of Japan raised interest rates to a 31-year high on Friday and stressed its resolve to continue pushing up borrowing costs, as the yen's renewed slide puts it under pressure to keep pace with its U.S. counterpart's hawkish shift. The move aligns the BOJ with other major central banks tightening monetary policy to combat inflationary pressure from the Middle East conflict and robust AI demand. In a widely expected move, the BOJ raised its policy rate by 25 basis points to 1.5 percent, taking rates to levels unseen since 1995. The decision was made by a 7-2 vote with dovish board members Toichiro Asada and Ayano Sato dissenting to the hike. "We must carefully look at how U.S. economic developments and market moves, including currency moves, affect Japan's economy and prices," BOJ Governor Kazuo Ueda said at a press conference. "Currency moves are important factors that affect Japan's economy, prices and monetary policy." The central bank maintained its policy guidance pledging to continue raising rates, and its assessment that financial conditions remain loose. "Accommoda
+
+## [KOSPI fails to ride Wall Street rally as foreign selling persists](https://www.koreatimes.co.kr/economy/20261218/kospi-fails-to-ride-wall-street-rally-as-foreign-selling-persists?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+KOSPI failed to ride the wave of a sharp rally on Wall Street on Friday, as foreign investors’ selling streak and year-end profit-taking weighed on the market. The benchmark index opened at 5,145.57, down 0.16 percent from the previous close, before ending at 5,150.48, a marginal loss of 0.06 percent, according to the Korea Exchange. The subdued performance stood in sharp contrast to Wall Street, where technology stocks rallied after U.S. President Donald Trump signaled a willingness to expand semiconductor exports to China, fueling expectations of stronger cross-border business for major chipmakers. The Nasdaq Composite surged 4.14 percent, while the Philadelphia Semiconductor Index jumped 8.65 percent. Nvidia shares soared 11.75 percent, marking their biggest single-day gain since CEO Jensen Huang returned to the company. Korea’s two leading chipmakers failed to keep pace with their U.S. counterparts. SK hynix shares edged up 0.08 percent to 1.23 million won, while Samsung Electronics fell 0.5 percent to 178,100 won. Institutional investors provided some support, buying a net 422.8
+
+## [Once his 'enemy,' snow leopards now lifelong mission for Nepali conservationist](https://www.koreatimes.co.kr/foreignaffairs/20261222/once-his-enemy-snow-leopards-now-lifelong-mission-for-nepali-conservationist?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+A boy lived in a remote mountain village in northern Nepal, at an altitude of 3,000 meters. His days were spent tending goats and herding sheep and yaks. But there was one “enemy” that would prey on the young goats he had lovingly raised. “Although they were considered animals raised by the gods, villagers hated them. They were also on my personal blacklist,” he recalled. The animal was none other than the snow leopard, known as the “ghost of the mountains.” On one occasion, villagers even threw three snow leopard cubs into a river. But the boy's attitude soon changed dramatically. While studying in New Zealand, he came to understand that snow leopards serve as an indicator of the health of mountain ecosystems. He also learned that they are an endangered species found in only 12 Asian countries. That boy is Ghana Shyam Gurung, 61, who joined the Nepal office of the World Wide Fund for Nature (WWF) in 1998 and has spent 28 years working to protect snow leopards. He has served as head of WWF-Nepal since 2018. In a written interview with Hankook Ilbo on Wednesday, he expressed d
+
+## [Four die queuing for subsidized Christmas food in Panama](https://www.koreatimes.co.kr/world/20261218/four-die-queuing-for-subsidized-christmas-food-in-panama?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+PANAMA CITY — Four people have died in Panama while waiting in line, sometimes for days, for subsidized Christmas food baskets, authorities and local media said. A man died early Thursday in the central town of Tambo, the organization in charge of distributing the parcels said, bringing to four the number of people who have died over the past week while trying to get their hands on one of the $15 packages. The cause of the man's death was not yet known. Thousands of people, including the elderly, have spent hours queuing in sweltering heat in one of Latin America's richest countries for a package including a Christmas ham that would cost three times as much in a supermarket. Many spent the night outdoors. According to local media, the wait reached up to 48 hours in places. "The economy is tough, and the cost of basic necessities has skyrocketed. There's no work, and people need to put a Christmas dinner on the table," said 63-year-old retiree Gisela Gonzalez, who sat out a nine-hour wait in a camp chair. Thursday's fatality intensified the outrage sparked by the deaths of three women repor
+
+## [Samsung forecast to reclaim No. 1 spot in global DRAM market in 2026](https://www.koreatimes.co.kr/business/companies/20261218/samsung-forecast-to-reclaim-no-1-spot-in-global-dram-market-in-2026?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korean chip giant Samsung Electronics is forecast to reclaim its top position in the global DRAM market this year, industry data showed Friday. Samsung is expected to account for 38 percent of the global DRAM market by revenue in 2026, followed by its domestic rival SK hynix with 28 percent, according to market tracker Counterpoint Research. In 2025, SK hynix narrowly overtook the top spot with a 35 percent market share, compared with Samsung's 34 percent. U.S. chipmaker Micron Technology is expected to retain third place, although its market share is projected to decline to 22 percent this year from 24 percent in 2025. ChangXin Memory Technologies, meanwhile, will likely increase its market share to 9 percent in 2026, up from 6 percent last year.
+
+## [US State Department takes some systems offline following 'potential security incident,' internal memo shows](https://www.koreatimes.co.kr/world/20261218/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — The U.S. State Department has taken some of its systems offline following a "potential security incident," according to an internal memo seen by Reuters on Thursday. The State Department's Cyber Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated "while investigation and remediation activities are underway." The State Department did not directly address questions about a hack but said that, as a result of last week's disclosure of a vulnerability in Microsoft's widely used Internet Information Services software, "the Department of State was extremely aggressive in patching and implementing additional security measures which protected Department information." State Department spokesman Tommy Pigott did not confirm the incident in an interview on Fox News' "America Reports" but said the department was taking steps to protect its cyber systems. Pigott said actors around the world were trying to breach government and business systems, and that the department was "constantly adapting to new threats." "In instances wh
+
+## [Another side of Jennie: Superstar transitions into office worker](https://www.koreatimes.co.kr/entertainment/20261218/another-side-of-jennie-superstar-transitions-into-office-worker?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+BLACKPINK member Jennie has shown off her everyday side as a working professional. On Dec. 17, a video titled “Summer of JENNIE 2026” was uploaded to her YouTube channel, “JENNIE.” This summer, Jennie cemented her global presence by headlining some of the world's biggest music festivals, including The Governors Ball and Lollapalooza Chicago in the United States, Roskilde Festival in Denmark and Summer Sonic in Japan. The video offers a behind-the-scenes look at her summer journey, from preparations for her performances to the moments she took the stage before cheering crowds. During a rehearsal for Roskilde Festival, Jennie expressed her heartfelt gratitude to the staff, saying, “Thank you so much. I couldn't have done this without you. We held on until the end and finally made it here. I'm enjoying every moment.” The video also showed Jennie chatting with staff backstage. Mimicking the motions of typing on a computer keyboard, she joked, “Imagine me sitting in an office, working on all sorts of things. When I'm doing that, I even forget that I'm a superstar.” Jennie founde
+
+## [Supreme Court remands ex-Marine commander's perjury case after overturning conviction](https://www.koreatimes.co.kr/southkorea/law-crime/20261218/supreme-court-remands-ex-marine-commanders-perjury-case-after-overturning-conviction?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The Supreme Court on Friday remanded a perjury case involving a former Marine commander, effectively paving the way for his acquittal. Lim Seong-geun, former commander of the Marine Corps 1st Division, has been standing trial on charges of giving false testimony before a National Assembly committee last year while being questioned about his alleged attempt to remove himself from responsibility for the 2023 death of a young Marine. Specifically, he is accused of lying that he could not remember his cellphone passcode and then submitting his phone and passcode to a special counsel team four days later. The Seoul High Court earlier convicted him of the charge and sentenced him to a suspended prison term of one year. The Supreme Court overturned the ruling, however, and sent the case back to the appellate court, saying Lim had not explicitly stated whether he remembered his passcode but merely referred to his earlier comment in 2024, when he claimed to have forgotten it. Lim is a central figure in the case of Cpl. Chae Su-geun, who died during search operations for heavy rain victims in Yeche
+
+## [Foreign ministry vows proactive measures to protect Koreans amid anti-Asian violence in US](https://www.koreatimes.co.kr/foreignaffairs/others/20261218/foreign-ministry-vows-proactive-measures-to-protect-koreans-amid-anti-asian-violence-in-us?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The foreign ministry said Friday it held a meeting to review measures to ensure the safety of Korean nationals in the United States amid a series of recent incidents involving crimes targeting Asians. Cho Ju-seong, the ministry's overseas safety planning director, stressed the need to take proactive measures to protect Korean nationals, citing growing concerns over possible hate crimes targeting Asians following a series of violent incidents in such cities as New York and Los Angeles. Korean diplomatic missions in the U.S. vowed to step up efforts to prevent crimes against Koreans by regularly issuing safety alerts and strengthening cooperation with local law enforcement authorities. In a recent case, an 84-year-old Korean American man working as a security guard in LA's Koreatown died on Sunday (local time), 15 days after being punched by a 27-year-old man whom he had tried to stop from causing a disturbance near a shopping center, according to U.S. media reports. Local police initially arrested the suspect on assault and elder abuse charges but upgraded the charges to murder after the
+
+## [Hana Financial's free wedding halls prompt calls for rival banks to follow suit](https://www.koreatimes.co.kr/economy/20261218/hana-financials-free-wedding-halls-prompt-calls-for-rival-banks-to-follow-suit?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+A story of a young couple planning to marry on a budget of 5 million won ($3,720) with the help of Hana Financial Group’s free wedding venues has drawn attention to the need for a more marriage-friendly environment amid Korea’s declining birthrate, according to industry watchers on Friday. The couple, both college seniors preparing to marry in January, shared their story on “Malja Show,” a KBS talk show that aired on Dec. 7. One way the two were able to keep the costs down was by booking the banquet hall through Hana Bank, which makes its venues available free of charge to chosen applicants. “If you’re a Hana Bank customer and meet the eligibility requirements, you can apply to rent a venue for free. Two couples are selected each month,” they said. Comedian Kim Young-hee, the show’s host, responded by calling on other lenders to follow suit: “KB Kookmin, Shinhan and NongHyup — you need to step up.” Venue rental alone can account for a sizable share of wedding expenses in Korea. The average fee nationwide stood at 4.53 million won in October, according to the Korea Co
+
+## [35-year prison term finalized for mother over brutal abuse, murder of 4-month-old son](https://www.koreatimes.co.kr/southkorea/law-crime/20261218/35-year-prison-term-finalized-for-mother-over-brutal-abuse-murder-of-4-month-old-son?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The Supreme Court on Friday finalized a 35-year prison sentence for a woman convicted of beating her four-month-old son and leaving him to die in a running bathtub, a case that drew national attention after a local broadcaster aired footage of the abuse earlier this year. The top court upheld an appeals court ruling for the mother in her 30s, while also upholding a 4 1/2-year prison term for her husband, who was found guilty of failing to intervene in the abuse and threatening a witness in the high-profile case. The fatal abuse occurred at the couple's home in Yeosu, about 310 kilometers south of Seoul, on Oct. 22, 2025. The infant died of multiple fractures and internal bleeding. A district court sentenced her to life imprisonment, criticizing her for committing "unimaginable" physical abuse. An appeals court later reduced the sentence to 35 years, citing the possibility of rehabilitation among other reasons. In March, local broadcaster SBS aired footage of the abuse in its investigative series "Unanswered Questions," sparking public outrage.
+
+## [Daewoo E&C clinches $2.4 bil. LNG deal in Papua New Guinea](https://www.koreatimes.co.kr/business/companies/20261218/daewoo-ec-clinches-24-bil-lng-deal-in-papua-new-guinea?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Daewoo Engineering and Construction (E&C) said Friday it has inked a 3.21 trillion won ($2.4 billion) deal for a liquefied natural gas (LNG) project in Papua New Guinea. The Korean builder said in a regulatory filing that it signed contracts with ExxonMobil's local unit to build a central gas processing facility and auxiliary facilities. Daewoo E&C will independently handle the entire engineering, procurement, supply, construction and commissioning (EPSCC) process. The LNG project has a planned annual production capacity of around 6 million tons. The processing facility will treat and purify natural gas from the Elk-Antelope gas fields before supplying it to a liquefaction plant near Port Moresby. Daewoo E&C has been involved in the project since July 2022, when it was selected to carry out front-end engineering design (FEED) work.
+
+## [Korea to double maximum prison term for hackers to 20 years](https://www.koreatimes.co.kr/business/tech-science/20261218/korea-to-double-maximum-prison-term-for-hackers-to-20-years?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The Korean government will seek to raise the maximum prison term for hackers to 20 years as the country grapples with an explosive increase in the number of data breaches exploiting artificial intelligence (AI) technologies. The government will also shift its national cybersecurity policy toward continuous prevention and proactive defense, while seeking to impose fines of up to 3 percent of revenue on companies that conceal evidence of cybersecurity incidents. The Ministry of Science and ICT, the Personal Information Protection Commission and other government agencies outlined the government's new policy direction for addressing growing cyberthreats on Friday. The announcement came amid a sharp increase in data breaches, with multiple major companies reporting such incidents daily. From January to November, the number of data breach reports filed with the government stood at 1,508, more than triple last year’s total of 447. In November alone, 487 cases were reported, surpassing the total for all of last year. The government said it will shift its cybersecurity policies from an approach
+
+## [Sejong University professor named outstanding researcher for contributions to information security](https://www.koreatimes.co.kr/southkorea/education/20261218/sejong-university-professor-named-outstanding-researcher-for-contributions-to-information-security?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Kim Young-gab, a professor in Sejong University’s Department of Computer and Information Security, has been named an outstanding researcher for his contributions to security technology at a conference, the university said. Kim received a commendation from the president of the Institute of Information & Communications Technology Planning & Evaluation (IITP) in the “2026 ICT R&D Project Council Best Practices” category at the 2027 AI-ICT R&D Technology Outlook Conference, held Nov. 11 at the Korea Chamber of Commerce and Industry in central Seoul. The ICT R&D Project Council was launched by the IITP in August 2024 to promote technology sharing and collaboration among researchers and improve research outcomes. Kim is a member of the Social Safety Network Threat Response Council, which brings together researchers involved in physical security projects under the ICT Core Technology Development Program for Information Security. With support from the IITP, Kim has been conducting a research project titled “Development of Artificial Intelligence (AI)-Based Video Security Technologies and
+
+## [North Korean hackers steal $8 bil. in crypto, account for 86% of global losses: report](https://www.koreatimes.co.kr/business/companies/20261218/north-korean-hackers-steal-8-bil-in-crypto-account-for-86-of-global-losses-report?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Hackers tied to North Korea are estimated to have stolen nearly $8 billion in cryptocurrency this year, accounting for 86 percent of all digital assets lost worldwide to attacks on crypto services, according to blockchain analytics firm Chainalysis. Chainalysis said Friday that its 2027 Crypto Crime Report estimated North Korean-linked groups carried out 41 attacks in 2026, marking their largest annual haul on record. Global cryptocurrency theft exceeded $10 billion between January and early December, more than twice the $4.34 billion stolen throughout 2025, the company said. A reported $6.4 billion Binance hack in October accounted for approximately 65 percent of the total, according to the report. Attacks targeting digital asset services exceeded 350 this year, nearly three times the previous year's figure and the highest since Chainalysis began tracking the data in 2021. Losses from those attacks reached approximately $9 billion, representing 88 percent of all stolen digital assets. Theft involving individual cryptocurrency wallets also exceeded $1.3 billion, with approximately 105,000
+
+## [EU stresses separation of powers after Korea's impeachment of chief justice](https://www.koreatimes.co.kr/foreignaffairs/20261218/eu-stresses-separation-of-powers-after-koreas-impeachment-of-chief-justice?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The European Union said its partnership with Korea is based on shared values, including the separation of powers and the rule of law, as the National Assembly’s attempt to remove Supreme Court Chief Justice Jo Hee-de from office is now before the Constitutional Court. The statement from an EU spokesperson comes after the ruling Democratic Party of Korea (DPK)-led Assembly impeached Jo on Dec. 10, despite a United Nations expert’s warning that the push threatens judicial independence and the rule of law. “The EU-Republic of Korea Strategic Partnership is based on shared values and commitments, including to democracy, the separation of powers and the rule of law. We took note of the impeachment of Supreme Court Chief Justice Jo Hee-de and understand that the Constitutional Court has jurisdiction over impeachment proceedings,” an EU spokesperson said in a statement provided to The Korea Times on Thursday. Two days before the passage of the impeachment motion, Margaret Satterthwaite, the U.N. special rapporteur on the independence of judges and lawyers, issued a statement through th
+
+## [2 workers found dead in storage rack collapse at Pyeongtaek warehouse](https://www.koreatimes.co.kr/southkorea/20261218/2-workers-found-dead-in-storage-rack-collapse-at-pyeongtaek-warehouse?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Two workers were found dead Friday after being trapped in a hazardous materials warehouse in Pyeongtaek, south of Seoul, following the collapse of a storage rack the previous day, fire authorities said. The body of a man in his 40s was found inside the warehouse at around 11:14 a.m., about an hour after a co-worker in his 30s was found dead there, according to the authorities. Another man in his 40s suffered minor injuries. The accident occurred Thursday afternoon when a seven-tier steel storage rack collapsed. The rack is thought to have been struck by a forklift, causing materials stacked on it to crash down, while investigators are trying to determine the exact cause of the accident. Licensed to house three indoor facilities for storing certain hazardous materials, the warehouse was known to be storing certain petroleum products and animal and vegetable oil among other substances. The rescue operation involved 243 personnel and 46 pieces of equipment, the authorities said.
+
+## [PM commends 'outstanding' civil servants](https://www.koreatimes.co.kr/southkorea/politics/20261218/pm-commends-outstanding-civil-servants?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Prime Minister Han Seong-sook on Friday commended more than 1,000 civil servants selected as "outstanding officials," promising to ensure that appropriate rewards are given to those with excellent records of achievement. The 1,068 officials selected across the government included Roh Hye-won, a senior official at the National Institute of Food and Drug Safety Evaluation, chosen for establishing the world's first standards for evaluating generative artificial intelligence (AI) medical devices, a feat that paved the way for new technologies to become commercial products. "Some people say that the advancement of the Korean cosmetics industry began after the easing of regulations by the ministry of food and drug safety," Han said during the award ceremony. "Each time such regulations are improved one by one and new systems are established, it can pave the way for the emergence of an entirely new industry." Han also emphasized the weight of civil servants' responsibility, citing President Lee Jae Myung as saying that one hour of a public official's time is worth 52 million hours and that civ
+
+## [Lee heads back to US for summit with Trump](https://www.koreatimes.co.kr/southkorea/society/20261218/lee-heads-back-to-us-for-summit-with-trump?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+President Lee Jae Myung said Friday he is going back to the United States to meet U.S. President Donald Trump, vowing to turn last year's Gyeongju agreement into concrete gains and pursue lasting peace on the Korean Peninsula. Lee, who attended the Group of 20 summit in Miami earlier this week, returned to Florida for talks with Trump on Saturday following an official visit to Peru. “Through our many meetings and candid conversations, President Trump and I have built a close friendship and a strong foundation of trust,” Lee wrote in English on X (formerly Twitter). “At our upcoming meeting, we will work together to translate the historic agreement reached in Gyeongju last year into tangible benefits for the people of both countries, in both economic and security areas.” Lee added that making a breakthrough for peace on the Korean Peninsula is also a key priority, and that he and Trump will explore practical ways to ease tensions and establish lasting peace as Pyongyang remains unresponsive to calls for dialogue. “I hope this meeting will serve as a turning point in ushering in
+
+## [Seoul deploys AI system to spot hazards on Han River expressways](https://www.koreatimes.co.kr/southkorea/20261218/seoul-deploys-ai-system-to-spot-hazards-on-han-river-expressways?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Seoul has installed an artificial intelligence (AI) system at five accident-prone spots on major expressways along the Han River to detect stopped vehicles, fires and other hazards, the Seoul Facilities Corporation said Friday. The corporation, a city-run company that manages public facilities and urban expressways, said the system analyzes hazards on the road and quickly alerts traffic controllers. Three of the sites are on the Olympic Expressway, which runs along the southern side of the river, monitoring the southern ends of Gayang Bridge and Yeongdong Bridge, and between Banpo and Hannam bridges. The other two sites are on the Gangbyeon Expressway on the northern side, near Yeongdong Bridge and between Hangang and Dongjak bridges. The system identifies nine types of incidents: stopped vehicles, crashes, pedestrians on the road, wrong-way driving, fires, fallen objects and other obstacles, construction, illegal parking and congestion. It works with existing surveillance cameras, combining AI that recognizes the movement of vehicles and people with a vision language model which describ
+
+## [Park Joo-ho's wife Anna praises Korean postpartum care center after birth of 4th child](https://www.koreatimes.co.kr/southkorea/20261218/park-joo-hos-wife-anna-praises-korean-postpartum-care-center-after-birth-of-4th-child?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Anna, the Swiss wife of former football player Park Joo-ho, has shared a glimpse into her first-ever stay at a Korean postpartum care center following the birth of her fourth child, praising the country's specialized recovery system. On Wednesday, a video was uploaded to her YouTube channel showing her focusing on her physical recovery at the facility. Since she hadn't stayed at a recovery center after her previous three deliveries, she documented her experience, which included tailored meals and postpartum massage treatments. Marking her first week at the center and 10 days since giving birth, Anna celebrated by treating herself to cakes and scones. Expressing high satisfaction with the professional care she received, Anna reflected on how beneficial the service would have been during her earlier pregnancies. "I think it would have helped me a lot if I had come to a postpartum care center when I had my first three children," she said in the video. "I've received six different massages so far, and it has been a truly wonderful time. What is really great is having people here to take care
+
+## [Kookmin University researchers co-develop post-quantum digital signature technology](https://www.koreatimes.co.kr/southkorea/education/20261218/kookmin-university-researchers-co-develop-post-quantum-digital-signature-technology?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+A joint paper by researchers from Kookmin University and Korea University Sejong Campus has been accepted for presentation at USENIX Security 2027, one of the world’s leading conferences in information security. Titled “FX96: 96-bit Fixed-Point Arithmetic for Falcon Signing on Microcontrollers,” the paper presents a quantum-resistant digital signature technology designed to protect small devices, particularly those used in defense applications, from future quantum computing threats. The research was led by professor Seo Seog-chung of Kookmin University’s Department of Information Security, Cryptography and Mathematics and professor Kim Hee-seok of Korea University Sejong Campus’ Department of AI Cyber Security. Seo and Kim served as corresponding authors, while Kookmin University researcher Kim Young-beom was co-first author. They are conducting joint research through Kookmin University’s Glocal Lab Institute for Defense Technology Protection, established in 2025 under the Education Ministry’s Glocal Lab Program. The institute, led by Kookmin University, brings together Kore
+
+## [AMCHAM, Korea's antitrust chiefs seek clearer rules for foreign businesses](https://www.koreatimes.co.kr/business/others/20261218/amcham-koreas-antitrust-chiefs-seek-clearer-rules-for-foreign-businesses?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The American Chamber of Commerce in Korea (AMCHAM) and Korea's antitrust chief agreed Friday to strengthen cooperation on regulatory transparency and fair competition, as foreign companies urged the government to create a more predictable business environment conducive to investment and innovation. AMCHAM hosted a special edition of its policy talks featuring Fair Trade Commission (FTC) Chairperson Ju Biung-ghi at Mondrian Seoul Itaewon, bringing together about 80 participants, including government officials and senior executives from Korean and multinational companies. The meeting marked the fourth consecutive year of policy dialogue between the business organization and the competition regulator, with discussions focusing on enforcement priorities and ways to strengthen Korea's global competitiveness. AMCHAM Chairman and CEO James Kim said regulatory reform was essential to bringing Korea's business environment closer to international standards. “One of the most important steps is to address Korea-specific regulatory barriers and bring Korea’s business environment closer to global
+
+## [Korea takes 10 beauty brands to Peru to tap Latin American market](https://www.koreatimes.co.kr/southkorea/20261218/korea-takes-10-beauty-brands-to-peru-in-push-to-tap-latin-american-market?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea is stepping up efforts to bring its cosmetics brands to Latin America, showcasing products from 10 small and medium-sized businesses in Peru this week as it seeks to turn growing interest in Korean beauty into new export opportunities. The Ministry of SMEs and Startups said Friday that it held the three-day K-Beauty GLOW WEEK in Lima from Wednesday through Friday, bringing together companies seeking to expand into Peru and other Latin American markets. The event is part of a broader government initiative to help Korean consumer brands establish a presence overseas. Similar promotional projects were held earlier this year in Shanghai, Hanoi, Rome and Sao Paulo, covering markets in Asia, Europe and South America. At the Lima event, each participating company operated an exhibition and hands-on experience space where visitors could explore and try its products. The ministry also invited popular local social media influencers to introduce the brands, highlight product features and share their experiences with followers, extending the campaign's reach beyond visitors to the venue. The e
+
+## [LG Electronics, Seoul National University to set up joint physical AI research center](https://www.koreatimes.co.kr/business/companies/20261218/lg-electronics-seoul-national-university-to-set-up-joint-physical-ai-research-center?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LG Electronics said Friday it will set up a joint research center with Seoul National University to develop core technologies for physical AI, or artificial intelligence that enables robots and other machines to perceive their surroundings and act in the real world. The company recently signed a memorandum of understanding with the university's Robotics Institute at the LG Data Factory, a robot training facility in Seocho District, southern Seoul. Cho Kyu-jin, the professor who directs the institute, and Song Si-yong, head of LG's Robotics Business Center, attended the signing. Researchers at the joint center will work on technologies that allow robots to recognize their surroundings and predict changes, plan tasks and learn new movements, as well as control their motions and handle objects with precision. The two sides will also create a testing space that replicates a home, including a living room, kitchen and storage areas. Robots there will be studied as they move around, pick up and carry objects, perform tasks that combine several actions and interact with people. Video, sound and
+
+## [Korean literature to reach language learners worldwide through new partnership](https://www.koreatimes.co.kr/lifestyle/books/20261218/korean-literature-to-reach-language-learners-worldwide-through-new-partnership?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The King Sejong Institute Foundation, which supports Korea's state-backed language schools overseas, said Thursday it signed an agreement with the National Museum of Korean Literature to bring Korean literary works to people learning the language abroad. Under the memorandum of understanding, the two institutions will jointly develop and use educational materials on Korean literature, exchange literary specialists and help promote each other's programs and content. The foundation said the partnership aims to extend language study to the enjoyment of literature as global interest in Korean writing grows in the wake of novelist Han Kang becoming the first Korean to win the Nobel Prize in literature in 2024. The foundation is a public body under the Ministry of Culture, Sports and Tourism. It said 272 King Sejong Institutes, which teach Korean language and culture abroad, were operating in 89 countries. They are named after the 15th-century king credited with creating Hangeul, the Korean alphabet. The museum, established in 2019, collects, preserves and researches Korean literary materials.
+
+## [98-year-old Seoul resident finds new ways to learn and create with AI](https://www.koreatimes.co.kr/southkorea/education/20261218/98-year-old-seoul-resident-finds-new-ways-to-learn-and-create-with-ai?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+At 98, one Seoul resident is discovering that it is never too late to learn something new, using ChatGPT to create digital artwork and share it with others after taking her first lesson in artificial intelligence (AI). Her experience is among the stories emerging from a citywide education program that reached more than 10,000 residents this year, most of them older adults who had little previous experience with digital technology. The Seoul AI Foundation said Friday that its AI Exploration Team Anywhere Support Group provided AI and digital literacy training to 10,306 residents across Seoul in 2026, recording an average satisfaction score of 4.94 out of 5. Participants had an average age of 75.3, and four out of five were 70 or older, while the oldest student was 98. The program offers personalized, one-on-one instruction tailored to participants' abilities and learning speeds, helping people overcome difficulties with digital devices and AI applications. The 98-year-old participant, Pyo Jeong-ja, who lives in Gwanak District, encountered AI for the first time through the program and lear
+
+## [Pianist Nikolai Lugansky returns to Korea with Schumann, Chopin program](https://www.koreatimes.co.kr/entertainment/music/20261218/pianist-nikolai-lugansky-returns-to-korea-with-schumann-chopin-program?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Acclaimed pianist Nikolai Lugansky is returning to Korea with a program pairing two giants of Romantic music, Robert Schumann and Frédéric Chopin, for performances in Tongyeong and Seoul this weekend. Lugansky will perform at Tongyeong Concert Hall, South Gyeongsang Province, Sunday and Lotte Concert Hall in Seoul, Tuesday, marking his first solo recital in the capital since his appearance at Seoul Arts Center in November 2024. “It is always a pleasure to return to Korea and perform for its passionate and discerning audiences,” Lugansky said. “For these concerts, I have chosen a program bringing together Schumann and Chopin, two composers who, in very different ways, expanded the expressive possibilities of the piano and created some of the finest pages in the Romantic repertoire,” he said. Both composers were born in 1810 and helped shape the piano repertoire of the Romantic era, though their musical approaches differed considerably. The program opens with Schumann’s “Three Fantasy Pieces” and “Carnival Jest from Vienna." The Chopin selections include the “Barcarolle,"
+
+## [Budget ministry, SK hynix join forces for carbon removal tech](https://www.koreatimes.co.kr/economy/20261218/budget-ministry-sk-hynix-join-forces-for-carbon-removal-tech?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+South Korea's budget ministry said Friday it has agreed with SK hynix to join forces in supporting local businesses to develop carbon dioxide removal (CDR) technology. The memorandum of understanding came in line with efforts to foster a new growth engine while supporting climate technology companies as the country aims to achieve carbon neutrality, according to the Ministry of Planning and Budget. CDR technology centers on capturing and removing carbon dioxide from the atmosphere for permanent sequestration and storage. Under the agreement, the government and SK hynix will host a competition next year to select businesses with growth potential in the carbon removal sector, with the goal of providing them with a combined 2 billion won (US$1.49 million) to further advance their technologies. "If our companies secure technology independently and take a leading role in the emerging market for carbon removal credits, CDR technology can serve as a new growth engine," Vice Budget Minister Cho Yong-beom said. Cho, who toured SK hynix's production line in Icheon, southeast of Seoul, earlier in th
+
+## [AI agents pose structural threat to platform giants](https://www.koreatimes.co.kr/business/tech-science/20261218/ai-agents-pose-structural-threat-to-platform-giants?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Artificial intelligence (AI) agents are emerging as a potential structural threat to major platform operators including Naver and Kakao, as they divert users from the traditional search and shopping services that underpin their advertising-based revenue models. The shift comes as competition in the country's AI agent market gathers pace. Meta's Muse, Google's Gemini, SK Telecom's A.ll (Adot all) and KT's EeumCube all launched in December, joining earlier entrants such as Pickle, Vooy, Keyring and OpenAI's Dots. Naver and Kakao also launched their own AI agents, Bird and Dr. TalkTalk, respectively, this month, despite the risk of undermining their existing revenue models. As consumers increasingly turn to such agents for product recommendations, price comparisons and purchases, the conventional shopping journey from search and product discovery to payment is being compressed with queries to agents. This poses a fundamental challenge to the business models of platform operators, which generate revenue by analyzing consumer behavior using data collected at each stage of the journey and de
+
+## [Watchdog head says companies treated equally in S. Korea regardless of nationality](https://www.koreatimes.co.kr/economy/20261218/watchdog-head-says-companies-treated-equally-in-s-korea-regardless-of-nationality?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The chief of Korea's antitrust watchdog on Friday stressed during a meeting with a U.S. business lobby that companies operating in the country are treated equally under the same principles and criteria regardless of their nationality. Ju Biung-ghi, chairperson of the Fair Trade Commission (FTC), made the remark during a session with James Kim, chairman of the American Chamber of Commerce in Korea (AMCHAM), as the controversy surrounding U.S.-listed e-commerce giant Coupang has emerged as a key bilateral issue. In June, Korea's data protection regulator fined Coupang a record 624.7 billion won ($466 million) over privacy violations, including a massive data breach that affected more than 37 million users. In response, a U.S. House committee released a report accusing Korea of "discriminatory attacks" on Coupang and other American companies, claiming the Asian country's treatment of them violates last year's bilateral trade deal. "Above all, in an era of major energy and digital transitions, it is important to establish a fair market environment in which businesses can grow by creating val
+
+## [Hyundai signs agreements for $7.5 bil. AI data center project in Saemangeum](https://www.koreatimes.co.kr/business/companies/20261218/hyundai-signs-agreements-for-75-bil-ai-data-center-project-in-saemangeum?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Hyundai Motor Group and local authorities in the Saemangeum area in southwestern Korea signed agreements on a 10 trillion won project ($7.5 billion) to build an artificial intelligence (AI) data center, with plans to begin operations in 2029. During a signing ceremony at the Government Complex in Sejong, Friday, Hyundai Motor Group, Saemangeum Development and Investment Agency, North Jeolla Provincial Government, Gunsan city government and other relevant agencies signed investment agreements specifying investment amounts, project locations and the responsibilities of each party. Prime Minister Han Seong-sook, North Jeolla Province Governor Lee Won-taeg, Hyundai Motor Group Vice Chair Chang Jae-hoon and a number of other local authorities and senior executives of the conglomerate joined the ceremony. The agreements follow a memorandum of understanding signed in February between Hyundai Motor Group and central and local governments to foster advanced robotics and hydrogen industries and develop an AI and hydrogen-powered city in Saemangeum. The latest agreements specify investment amounts,
+
+## [Bae Doo-na returns to confront her past in 'Family Matters' Season 2](https://www.koreatimes.co.kr/entertainment/shows-dramas/20261218/bae-doo-na-returns-to-confront-her-past-in-family-matters-season-2?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Since its release in November 2024, Coupang Play’s series "Family Matters" shattered the platform's opening records and maintained the top spot on drama ranking site for eight consecutive weeks. On Friday, it is returning for its second season. Making history as the streaming platform's first-ever multiseason original drama, the dark thriller brings back "queen of genre" Bae Doo-na as Han Young-soo — a woman armed with the terrifying ability of "brain hacking." The ability to hack a brain allows her to implant vivid memories of excruciating torture into a target's mind with a single command: "Now, pay attention from this moment on." In Season 1, Young-soo and her unconventional family — bound not by blood, but by their shared escape from the abusive Special Education Battalion in 1996 — were constantly on the run in Geumsu City. Season 2 flips the script. Relocating to the new city of Gwangin, Young-soo stops hiding and actively confronts the roots of her past. Upon arriving in their new neighborhood, Young-soo metes out her own brand of justice against villains who lure student
+
+## [Actor Jung Eun-chae breaks up with TV personality Kim Chung-jae](https://www.koreatimes.co.kr/entertainment/20261218/actor-jung-eun-chae-breaks-up-with-tv-personality-kim-chung-jae?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Actor Jung Eun-chae and product designer Kim Chung-jae, also known as a TV personality, have ended their romantic relationship, Jung's agency confirmed Friday. "The two have broken up ... and decided to wish each other well for their upcoming days," Project Hosoo, Jung's agency, said. The breakup comes nearly three years after their romantic relationship was reported in March 2024. Jung, who made her acting debut in 2010, has appeared in TV series such as "Anna" (2022), "Jeongnyeon: The Star Is Born" (2024) and the second season of "Flex X Cop" (2026). Kim first appeared in an episode of the popular variety show "I Live Alone" as a friend of webtoon artist and entertainer Kian84.
+
+## [N. Korea slams Japan's push to review introducing nuclear-powered subs](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/n-korea-slams-japans-push-to-review-introducing-nuclear-powered-subs?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+North Korea on Friday denounced Japan's push to consider introducing nuclear-powered submarines as a perilous "gamble on war," warning the move will prompt the North's military to expand its target area against Japan. Pyongyang's denunciation came as Japan's Cabinet was set to approve revisions to three key security policy documents Friday, including a proposal to decide whether to acquire nuclear-powered submarines. North Korea's official Korean Central News Agency (KCNA) said in a commentary that Japan is moving closer to securing nuclear-powered submarines in a "sly" and "conspiratorial" manner. "By reinforcing its preemptive capabilities against neighboring nations, Japan is emerging as a warfare state, an aggressor state, worthy of its name," the report said. "The essence of Japan's construction of a large-scale submarine is to conduct surveillance on other nations' military strategic assets before incapacitating them through preemptive strikes to achieve the injustice of an aggressive war," it added. North Korea denounced Japan's nuclear-powered submarine as a "giant sea monster," w
+
+## [Lee's approval rating falls to new low of 31%: poll](https://www.koreatimes.co.kr/southkorea/20261218/lees-approval-rating-falls-to-new-low-of-31-poll?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+President Lee Jae Myung's approval rating hit a new low of 31 percent this week, with personnel issues and the impeachment of Supreme Court Chief Justice Jo Hee-de among the biggest factors, a poll showed Friday. Support for the president's job performance fell 4 percentage points from last week, again hitting the lowest level since he took office, according to Gallup Korea. Lee's approval rating has dropped for three consecutive weeks from 41 percent in the fourth week of November. Conducted on 1,004 adults nationwide from Tuesday to Thursday, the latest survey found that among those who positively assessed Lee's performance, 35 percent cited diplomacy as the reason, followed by the economy and people's livelihoods at 8 percent, and policies for ordinary citizens and welfare at 5 percent. Reasons for negative assessments included personnel issues (25 percent), Jo's impeachment and pressure on the judiciary (13 percent), the economy and people's livelihoods (11 percent), and dictatorial and unilateral rule (8 percent). Personnel issues likely refer to Lee's appointment of Interior Ministe
+
+## [Samsung C&T wins $1.4 bil. power plant deal in Singapore](https://www.koreatimes.co.kr/business/companies/20261218/samsung-ct-wins-14-bil-power-plant-deal-in-singapore?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Samsung C&T said Friday it has secured a 1.9 trillion-won ($1.4 billion) contract to build a gas-fired combined-cycle power plant in Singapore. The Korean construction company said it will handle the entire engineering, procurement and construction (EPC) process under the contract awarded by Senoko Energy, one of Singapore's three major power producers. The 1-gigawatt power plant will be built on the site of a former oil-fired power plant in northern Singapore. Construction is set to begin in January and commercial operations are targeted for 2030, according to Samsung C&T. Senoko Energy is jointly owned by Singapore's Sembcorp Industries and Japanese trading house Marubeni.
+
+## [Korea's $103.6 bil. investment commitment likely to give Lee leverage in talks with Trump](https://www.koreatimes.co.kr/economy/20261218/koreas-1036-bil-investment-commitment-likely-to-give-lee-leverage-in-talks-with-trump?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The Korean government approved a second tranche of $7.6 billion for a gas-fired power plant project in Texas, Friday, a day before President Lee Jae Myung is set to meet U.S. President Donald Trump. The government commitment, combined with Samsung Electronics' announcement to build three more semiconductor fabs in Texas at the cost of $96 billion, is expected to be a "gift package" for Trump which Lee can use as leverage in promoting Seoul's own interests. The funding for the power plant project, known as Project Star, follows a second capital call from Washington on Oct. 15 under a bilateral investment commitment. The Korea-U.S Strategic Investment Corp., which is responsible for reviewing Korea's investment projects in the U.S., will transfer the funds by Tuesday, according to the Ministry of Finance and Economy. The payment will bring Korea's total contribution to $10 billion, or about 45 percent of the project's $22.3 billion cost, following an initial transfer of $2.4 billion in late September. Project Star, the first undertaking under the bilateral investment initiative, involves b
+
+## [CORTIS named 2026's best K-pop act by US music magazine Complex](https://www.koreatimes.co.kr/entertainment/k-pop/20261218/cortis-named-2026s-best-k-pop-act-by-us-music-magazine-complex?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Rookie group CORTIS has capped a breakout year with a major international accolade, earning the No. 1 spot on Complex magazine’s list of 2026’s best K-pop albums as its streaming numbers on Melon surged more than sixfold. The group’s second EP, “GREENGREEN,” topped Complex’s “The 20 Best K-Pop Albums of 2026,” released Thursday (local time). The U.S. publication praised the members for taking part in writing, composing and choreographing the album, describing it as “an album that grows more mature with each track.” CORTIS also earned international recognition with lead single “REDRED,” which ranked sixth on Billboard’s “The 25 Best K-Pop Songs of 2026: Staff Picks,” published Monday. The group’s momentum has been equally evident in Korea’s streaming market, according to Melon’s Data Lab Magazine, released Thursday as part of its 2026 year-end review. In 2026, CORTIS recorded 111.05 million cumulative streams on the platform, more than six times its 17.75 million streams in 2025, its debut year. Its annual number of unique listeners also climbed to 2.32 m
+
+## [SEVENTEEN's Seungkwan charms TV audiences with quick wit, comic flair](https://www.koreatimes.co.kr/entertainment/k-pop/20261218/seventeens-seungkwan-charms-tv-audiences-with-quick-wit-comic-flair?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Seventeen’s Seungkwan is proving that winning over strangers may be his greatest talent, bringing his trademark warmth and quick wit to two of Korea’s most talked-about TV variety shows. The singer has emerged as a standout on MBC’s “Rookie Coach Kim Yeon-koung 2,” returning as manager of the volleyball team Wonder Dogs, where he has taken on five roles, including head of public relations. Moving effortlessly between players and coaching staff, Seungkwan helps build team morale while trading playful exchanges with head coach Kim Yeon-koung, bringing humor and energy to the program. His role has become particularly important this season, as Wonder Dogs pursue their goal of establishing a professional volleyball team and building a connection with the public. Seungkwan takes the microphone to promote the team during live matches and has also lent his voice to an advertisement seeking a club owner. At the program’s earlier production presentation, he was praised as an “irreplaceable manager.” On TVING’s “Great Escape: Urban Legends,” meanwhile, Seungkwan embraced a very
+
+## [S. Korea, US complete field training postponed during annual summertime military drills](https://www.koreatimes.co.kr/southkorea/defense/20261218/s-korea-us-complete-field-training-postponed-during-annual-summertime-military-drills?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+South Korea and the United States have completed their field training exercises which were postponed during this year's summertime combined drills, officials said Friday, following a cutdown of the allies' annual drills at the directive of U.S. President Donald Trump. The allies completed seven of the 14 field training exercises previously put off at this year's Ulchi Freedom Shield (UFS) in August, the Joint Chiefs of Staff (JCS) said. "South Korea and the U.S. have staged all seven field maneuvers adjusted during the UFS in August, marking the completion of all 14 drills planned," a JCS official said. The allies scaled down their annual UFS exercise this year after U.S. President Donald Trump ordered reducing the drills that North Korea could see as "hostile," saying it could cost him his "very good relationship" with the North Korean leader. In adjusting the drills, the allies agreed to cut short the 11-day UFS in half, reduce the live-training events and cancel or convert certain events to simulations. The UFS is one of the two major theater-level combined exercises the allies conduct
+
+## [LG, Seoul Nat'l University to jointly establish physical AI research center](https://www.koreatimes.co.kr/business/tech-science/20261218/lg-seoul-natl-university-to-jointly-establish-physical-ai-research-center?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LG Electronics said Friday it has partnered with Seoul National University (SNU) to strengthen its core technologies in physical artificial intelligence (AI) as the Korean tech company seeks new growth drivers. The company signed a memorandum of understanding with SNU's robotics institute at the company's research and development (R&D) center in southern Seoul, to establish a mid- to long-term partnership in robotics and physical AI, LG said. Under the agreement, the two sides will jointly develop key physical AI technologies by combining LG's expertise in robot development and commercialization with the university's fundamental research capabilities. As a first step, the two institutions will establish a joint research center focused on physical AI. "By combining SNU's outstanding research capabilities with LG Electronics' expertise in robot development and commercialization, we will strengthen our competitiveness in core physical AI technologies," Song Si-yong, head of LG Electronics' robotics business, said. Traditionally known as a home appliance maker, LG has been building capabiliti
+
+## [N. Korea, Russia upgrade aviation information network, raising prospect of more direct flights](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/n-korea-russia-upgrade-aviation-information-network-raising-prospect-of-more-direct-flights?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+North Korea and Russia have agreed to modernize their aviation information exchange network in line with international standards, according to Russia's state agency on aviation transportation. The two sides have agreed to begin exchanging aviation information through an international Aeronautical Message Handling System (AMHS) channel in January 2027, the State ATM Corporation said in an announcement posted on its website on Tuesday. The project, launched in February 2025 to replace the older Aeronautical Fixed Telecommunication Network (AFTN), also includes plans for a backup communications system and message links between air traffic centers in Khabarovsk and Pyongyang. Experts completed the first phase of testing AMHS equipment in North Korea this year, with key preparations at the Pyongyang communications center completed by July, the company said. The AMHS enables faster and more reliable digital exchange of flight plans, weather information and notices to airmen than the older, telex-based system. The upgrade is expected to facilitate coordination of flight plans and air traffic con
+
+## [Le Sserafim set to make Kyocera Dome debut with special holiday show](https://www.koreatimes.co.kr/entertainment/k-pop/20261218/le-sserafim-set-to-make-kyocera-dome-debut-with-special-holiday-show?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Le Sserafim is promising fans an unforgettable year-end celebration as the K-pop girl group prepares to headline Kyocera Dome Osaka for the first time this weekend, marking another milestone in its growing presence in Japan. The five-member group will hold concerts on Saturday and Sunday, as part of its “2026 LE SSERAFIM TOUR ‘PUREFLOW’ IN KYOCERA DOME.” The performances follow the group's Tokyo Dome debut in November 2025, when it held encore concerts for its first world tour, and mark its arrival at another of Japan's major concert venues. “We are truly happy to hold our first solo concerts at Kyocera Dome,” the group said through its agency, Source Music. “Following Tokyo Dome last year, it is even more meaningful to have another wonderful opportunity to meet FEARNOT,” the members said, referring to their official fandom. “We will create memories that will stay with you for a long time, especially since so many people are joining us,” the group said. “We have prepared everything with our utmost effort, so we hope you have a wonderful time.” The concerts will featu
+
+## [BOK workers protest government plan to relocate central bank out of Seoul](https://www.koreatimes.co.kr/southkorea/20261218/bok-workers-protest-government-plan-to-relocate-central-bank-out-of-seoul?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Unionized workers at the Bank of Korea (BOK) staged protests Friday against a government plan to possibly relocate the central bank out of Seoul. The government plans to announce a list of public organizations to be relocated to the central administrative city of Sejong and other provincial areas next week as part of its efforts to promote decentralization and balanced regional development. Recent news reports said the BOK is included on the list, prompting strong opposition from the central bank. A group of union members held a rally at the BOK headquarters in central Seoul, saying relocating the central bank out of Seoul would undermine its independence from the government. They also plan to hold a protest in front of the presidential office Cheong Wa Dae. The union had earlier threatened to stage a walkout. Earlier this week, BOK Gov. Shin Hyun-song also opposed the possible relocation, saying the BOK's headquarters should be located in the country's economic and financial hub. "The government's plan to relocate the headquarters will undermine international confidence in the Korean centr
+
+## [Policy loans to be hiked to $194 bil. for 2027: financial regulator](https://www.koreatimes.co.kr/business/tech-science/20261218/policy-loans-to-be-hiked-to-194-bil-for-2027-financial-regulator?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+A total of 260 trillion won ($194 billion) worth of policy loans will be extended next year, up 8.6 trillion won from this year's estimate, the country's financial regulator said Friday. According to the Financial Services Commission (FSC), a total of 264.5 trillion won worth of policy loans has been extended as of end-November, exceeding this year's target of 251.9 trillion won. Next year's policy loans will be focused on five key sectors, including semiconductor, secondary battery making, future mobility and artificial intelligence (AI)-related firms. This year, a total of 183.8 trillion won in policy loans was extended to the five sectors, sharply exceeding its earlier set 150 trillion won. The FSC said such loans for the segments will be hiked by 10 trillion won to 160.4 trillion won this year.
+
+## [Korea's public sector debt hits record $1.419 tril. in 2025](https://www.koreatimes.co.kr/economy/20261218/koreas-public-sector-debt-hits-record-1419-tril-in-2025?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea's public sector debt surpassed the 1,900 trillion-won ($1.419 trillion) mark in 2025, rising 173.7 trillion won from a year earlier, the budget ministry said Friday. The country's public sector debt, known as D3, came to 1,912.3 trillion won in 2025, up 173.7 trillion won from a year earlier to set a new record, according to the Ministry of Planning and Budget. The budget ministry attributed the growth to an increase in outstanding Treasury bonds and higher debt levels at nonfinancial public corporations. The figure was equivalent to 71.4 percent of the country's gross domestic product (GDP). D3 covers general government debt and debt owed by nonfinancial public corporations. General government debt, known as D2, which covers the debt of the central and local governments and nonprofit public institutions, came to 1,427 trillion won, up 156.2 trillion won from a year earlier. The country's D2-to-GDP ratio came to 53.3 percent, the latest findings showed.
+
+## [Korea completes deployment of new wheeled CBRN reconnaissance vehicle](https://www.koreatimes.co.kr/southkorea/defense/20261218/korea-completes-deployment-of-new-wheeled-cbrn-reconnaissance-vehicle?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea's military has completed the deployment of a new wheeled chemical, biological, radiological and nuclear (CBRN) reconnaissance vehicle designed to boost its early warning and threat analysis capabilities, the state arms agency said Friday. Developed over roughly a decade through 2021, the upgraded vehicle underwent testing ahead of its deployment, the Defense Acquisition Program Administration (DAPA) said in a release. It is designed to overcome detection and analysis limitations from having to operate two separate types of vehicles. Compared with older models, the new vehicle offers improved early warning and precision analysis capabilities. Its advanced long-range surveillance gear lets troops detect airborne chemical agents from a distance, sparing them the risk of entering hazardous areas to check for contamination. It can also detect and identify chemical and biological agents on-site in real time, and its built-in radiation sensors enable faster, more accurate responses to complex CBRN threats, DAPA said. With the deployment now complete, the military expects to significantly
+
+## [Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks](https://www.koreatimes.co.kr/business/tech-science/20261218/korea-to-launch-consultative-group-to-neutralize-hackers-raise-penalties-for-cyberattacks?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+South Korea announced Friday a set of measures to strengthen its cybersecurity capabilities, ranging from a pan-government consultative group to neutralize hackers to increased penalties against hacking crimes. The plans were jointly announced by related ministries and government agencies, including the Ministry of Science and ICT and the Personal Information Protection Commission (PIPC), as the country grapples with a series of personal information leaks caused by cyberattacks. The government has received 1,508 reports regarding personal information leaks as of November this year, which marks a threefold increase compared to the same period in 2025, the science ministry said. The number of reports filed in November alone surpassed the total number of reports received for the entire year of 2025, the ministry added. Under the measure, South Korea will strengthen its government-wide joint response system for hacking. The government will form a consultative group aimed at neutralizing hackers in the event of a cyberattack, which will jointly track down the attackers and come up with respons
+
+## [Korea University students condemn chief justice's impeachment in predawn vote](https://www.koreatimes.co.kr/southkorea/society/20261218/korea-university-students-condemn-chief-justices-impeachment-in-predawn-vote?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Korea University students adopted a resolution on Friday condemning the impeachment of Supreme Court Chief Justice Jo Hee-de. The vote came at their first general student assembly on a political issue since former President Yoon Suk Yeol's 2024 martial law declaration, underscoring how seriously they take the move against Jo. The assembly approved the resolution at around 2:58 a.m., making condemnation of the impeachment the students' official position. Of the 2,201 who voted, 2,166 backed it, nine opposed it and 26 abstained. Last week, the National Assembly, led by a coalition organized by the majority Democratic Party of Korea (DPK), impeached Jo over what the ruling bloc calls his failure to protect the judiciary during the 2024 martial law fiasco and handle high-profile cases fairly. Of the 180 ballots cast at the National Assembly, 169 were in favor of the motion and four were against, with three abstentions and four invalid ballots. The conservative opposition People Power Party opposed the motion and boycotted the vote. Jo is the first top court chief to have an impeachment motio
+
+## [Ukraine's Zelenskyy speaks to new Israeli PM Eisenkot](https://www.koreatimes.co.kr/world/20261218/ukraines-zelenskyy-speaks-to-new-israeli-pm-eisenkot?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Ukrainian President Volodymyr Zelenskyy said he had a good first conversation with new Israeli Prime Minister Gadi Eisenkot on Thursday and that strong nations should work together on security issues. Zelenskyy, writing on X, said Eisenkot's background as a former military chief of staff meant he had "a very good understanding of what is happening in Ukraine, the challenges we deal with and the security capabilities we have gained through the development of our defences." "Strong countries should cooperate, especially in the field of security," he said. Eisenkot's predecessor, Benjamin Netanyahu, sought to maintain good relations with both Zelenskyy and Russian President Vladimir Putin. Ukraine has used its capabilities in countering Iranian-designed drones in more than 4-1/2 years of war with Russia to offer its expertise to several Middle Eastern countries.
+
+## [Seoul shares down late Friday morning on Micron outlook](https://www.koreatimes.co.kr/economy/20261218/seoul-shares-down-late-friday-morning-on-micron-outlook?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+South Korean shares traded lower late Friday morning as investors remained cautious after U.S. chipmaker Micron Technology's disappointing sales outlook. Swinging between gains and losses, the benchmark Korea Composite Stock Price Index (KOSPI) fell 18.44 points, or 0.36 percent, to 5,135.22, as of 11:20 a.m. Overnight, U.S. stocks finished higher as the S&P 500 gained 3.19 percent, and the Nasdaq composite jumped 4.14 percent. The PHLX semiconductor index jumped 8.7 percent. During its earnings call after the market closed, Micron said U.S. export controls would weigh on chip demand, with its revenue forecast falling short of investors' lofty expectations. Shares of Micron declined more than 6 percent in extended trade after rising 7 percent before the closing bell. In Seoul, chipmakers were bearish as Samsung Electronics fell 0.95 percent, and SK hynix lost 0.74 percent. Retail shares also went down as Hyundai Department Store retreated 2.66 percent and cosmetics maker APR sank 3.35 percent. However, shipbuilders HD Hyundai Heavy Industries and Hanwha Ocean increased 5.98 percent and 2.33
+
+## [A day of Republican defiance exposes the limits of Trump's power](https://www.koreatimes.co.kr/world/20261218/a-day-of-republican-defiance-exposes-the-limits-of-trumps-power?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — President Donald Trump spent years bending Republicans to his will. But two rebukes on Capitol Hill on Thursday laid bare his weakening grip on the party and the limits of his power with two years left in office. Republicans joined Democrats in overwhelmingly voting to override Trump's veto of legislation involving convicted sex offender Jeffrey Epstein, a rare act by Congress and the first override of Trump's second term. Lawmakers from both parties also subjected Commerce Secretary Howard Lutnick, one of Trump's closest allies, to a relentless grilling over the Nvidia chip scandal. The split-screen drama underscored how dramatically the power dynamics in Washington have shifted since Democrats trounced Republicans in November's midterm elections. With Trump's political influence diminished and the race to succeed him in 2028 beginning to take shape, Republicans showed a new willingness to defy a president they once rarely crossed. "His iron grip on the GOP is over," said Republican Thomas Massie of Kentucky, a frequent Trump critic who lost his bid for reelection this y
+
+## [Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say](https://www.koreatimes.co.kr/world/20261218/trump-envoy-witkoff-stalls-wrongful-detention-designations-for-americans-in-russia-sources-say?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — U.S. President Donald Trump's special envoy Steve Witkoff has been stalling wrongful detention designations of Americans jailed in Russia, according to three people familiar with the matter, as he presses Moscow to negotiate an end to its war in Ukraine. Witkoff is holding up the designations — which boost U.S. efforts to free detainees — out of concern that such action could anger Moscow and make it less willing to cooperate in his peace effort, said the people, who spoke on condition of anonymity. White House spokeswoman Anna Kelly called the Reuters report "totally false" on Thursday. Russian President Vladimir Putin has shown little sign of softening his stance on a deal. More than a year after Witkoff and Jared Kushner, Trump’s son-in-law, began working on a peace plan, the Russian leader has stuck to demands that include Ukraine surrendering land his forces do not hold. Russia is holding at least four Americans and a Russian-born legal permanent U.S. resident, said Benjamin Gray, the executive director of the Foley Foundation, a detainee advocacy group. Gray sa
+
+## [N. Korea's Kim pays tribute to late father at family mausoleum on death anniv.](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/n-koreas-kim-pays-tribute-to-late-father-at-family-mausoleum-on-death-anniv?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+North Korean leader Kim Jong-un has paid his respects to the late former leader and his father, Kim Jong-il, at the family mausoleum on the 15th anniversary of his death, state media said Friday. Kim visited the Kumsusan Palace of the Sun in Pyongyang the previous day and paid "high tribute" to the late leader, the Korean Central News Agency (KCNA) said. He was accompanied by senior officials of the Central Committee of North Korea's ruling Workers' Party of Korea, the standing committee of the Supreme People's Assembly, as well as military leadership personnel. The incumbent leader bowed before the hall where his father lies, "praying for his immortality," the KCNA said. "All the participants hardened their solemn will to remain more intensely loyal to the ideology and leadership of comrade Kim Jong-un, who is ushering in a new era of the comprehensive development of socialism true to the patriotic desire of the great general," the report said. Kim Jong-il died on Dec. 17, 2011, at the age of 70, passing on the leadership he had inherited from his father, North Korean founder Kim Il-sung
+
+## [Lee pledges support for Peru's naval modernization](https://www.koreatimes.co.kr/foreignaffairs/20261218/lee-pledges-support-for-perus-naval-modernization?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LIMA — President Lee Jae Myung pledged Korea’s unwavering support for strengthening Peru’s naval capabilities and enhancing the competitiveness of its defense industry during a visit to Callao Naval Base, Thursday (local time). Accompanied by Peruvian President Keiko Fujimori, Lee celebrated the delivery of two landing support vessels jointly built by HD Hyundai Heavy Industries and Peru’s state-run naval shipyard SIMA to the Peruvian Navy, Monday. “A strong navy, or the ability to defend the seas, comes from the ability to build ships,” Lee said. “As a global shipbuilding powerhouse, Korea can contribute significantly to developing Peru’s naval capabilities and enhancing the competitiveness of its defense industry through the technology and experience it has accumulated.” Lee described the two vessels — the Chimbote and Talara — as symbols of friendship between the two countries, noting that Peruvian technicians assembled and welded the ship blocks while Korea provided designs and technical expertise. He also highlighted their potential role in delivering relief su
+
+## [US should rule out sanctions exemptions for NK economic zones amid forced labor practices: report](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/us-should-rule-out-sanctions-exemptions-for-nk-economic-zones-amid-forced-labor-practices-report?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+The United States should rule out sanctions exemptions for North Korea's special economic zones (SEZs) in any future negotiations with Pyongyang, a U.S. think tank report argued Thursday, citing what it described as their role in concealing forced labor in global supply chains. The report, titled "Mapping North Korean Forced Labor in Global Supply Chains" and published by the Center for Strategic and International Studies, also called for stronger sanctions enforcement against entities involved in North Korean forced labor operations. "In future negotiations between North Korea and the United States, there is no justifiable carve-out for North Korean SEZs from any sanctions legislation or executive order given the forced labor practices and hazardous working conditions documented in this report," it said. The report, co-authored by CSIS Korea Chair Victor Cha and three other researchers, drew on interviews with 15 North Korean defectors and over 20 respondents inside North Korea with direct knowledge of labor and trade practices. The research, supported by the U.S. State Department's Bur
+
+## [Foreigners offload Korean stocks for 3rd month in Nov.](https://www.koreatimes.co.kr/economy/20261218/foreigners-offload-korean-stocks-for-3rd-month-in-nov?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Foreign investors continued to sell Korean stocks in November amid extended geopolitical risks and woes over artificial intelligence (AI) profitability, data showed Friday. Offshore investors offloaded a net 19.92 trillion won ($14.88 billion) worth of local stocks last month compared with a net selling of 25.97 trillion won the previous month, according to the data from the Financial Supervisory Service (FSS). In September, they sold a net 19.11 trillion won. Following their net selling in November, offshore investors owned 1,692.6 trillion won worth of local stocks, or 33 percent of total market capitalization. By country, investors from the United States were the top sellers in November by selling a net 7.3 trillion won, followed by Britain with 5.9 trillion won of selling, the latest findings showed. In the local bond market, foreign investors purchased a net 696 billion won worth of local debt last month. Their holdings of Korean bonds stood at 329.9 trillion won as of end-November, accounting for 11.2 percent of listed bonds here, the FSS revealed.
+
+## [UN chief says N. Korea spared when compared with Iran in nonproliferation, cites 'double standards'](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/un-chief-says-n-korea-spared-when-compared-with-iran-in-nonproliferation-cites-double-standards?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Outgoing U.N. Secretary-General Antonio Guterres has assessed that North Korea has been spared to some extent when compared with Iran, pointing to "double standards" in the international community's approach to nuclear nonproliferation. "There have been some double standards in the way the international community has been dealing with non-proliferation," Guterres said during a year-end press conference at the United Nations headquarters on Wednesday in response to a question about the expansion of North Korea's nuclear weapons program during his tenure. "I think North Korea has been, to a certain extent, spared in relation to, for instance, what we see in relation to Iran," he added. Guterres, whose term concludes at the end of December, said the international community should have engaged long ago to prevent North Korea from bolstering its nuclear weapons program. He also noted that North Korea has continued its missile activities despite repeated condemnation. "And at the same time, we go on condemning all the exercises that North Korea has been continuing to do with missiles of differe
+
+## [Korean curator wins prestigious Andy Warhol Foundation art writing grant](https://www.koreatimes.co.kr/lifestyle/arts-theater/20261218/korean-curator-wins-prestigious-andy-warhol-foundation-art-writing-grant?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+As a painting student at Hongik University, Kim Eana began to see a divide between the people making art and the public encountering it. “There are so many good ideas and inspiring practitioners within this discipline. But there just aren’t that many platforms that can bridge between the general public and art professionals,” she said. She wanted to help close that gap, not by making art herself, but by helping others understand why it mattered. That conviction took her to New York, where she pursued art history at New York University (NYU), drawn to what she considered the world’s most exciting center for contemporary art. “There is just so much energy here, and I’m feeling it every single day,” she said. She relishes the unpredictability of the city, too. “You never know who you’re going to run into on the street or in museums and galleries — legendary artists whose names I only saw in textbooks.” A decade after leaving Korea, Kim has built a career spanning curating and art criticism. She is now the first Korean writer to receive the Andy Warhol Foundation Arts W
+
+## [Migrant mother reclaims confidence to dream, believe](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/migrant-mother-reclaims-confidence-to-dream-believe?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Rozeneth Tadtad once dreamed of becoming a beauty queen. In the Philippines, where pageants are regarded a national obsession, she competed in several local beauty contests in chasing this dream. About a decade after her days in the pageant circuit, she realized her dream in a rather unconventional way. A migrant wife and mother living in Korea, Tadtad was crowned Ms. Culture at this year’s Binibining Kalinangan, a migrant community-led pageant organized by the Seoul Filipino Catholic Community in June. Between motherhood, learning Korean and juggling jobs in a foreign country, Tadtad, 28, did not expect that she would step onto the pageant stage once again. One of last year’s pageant winners encouraged her to join the competition, having known her wish to continue her pageant experience. “In the period that I’ve lived here, I felt like I’ve become hopeless, that I can’t bring back the old me, someone who had a strong confidence,” Tadtad said in Filipino during an interview. Tadtad met her Korean husband in the Philippines through a common friend. In 2020, she left home where
+
+## [Marriage migrant finds purpose in giving back to community](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/marriage-migrant-finds-purpose-in-giving-back-to-community?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Lisa (not her real name) arrived in Korea in 2004 at the age of 22, after a Korean employer back in the Philippines brought her to Busan to work as a live-in caregiver. She came on a tourist visa and was told her work permit would be arranged once in Korea. As months passed without her visa being sorted out, it became clear to her that she had been given a false promise of working in Korea. Prior to coming to Busan, she was unaware that the Korean government does not allow the recruitment of domestic helpers and that her tourist visa could not be converted into an alien registration card. “I held on to that situation for five years and six months without knowing any other fellow Filipino. Life was very difficult then,” Lisa said in an interview amid preparations for the Mrs. Busan Philippines 2026 Coronation. This year’s Mrs. Busan Philippines, held in August at the Korea Foundation ASEAN Culture House in Busan, gathered 10 migrant wives, their families and friends for an afternoon of celebrating women who inspire and make a positive impact on Filipino communities in Korea and in t
+
+## [How pageants redefine Filipino migrant lives in Korea](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/how-pageants-redefine-filipino-migrant-lives-in-korea?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+On a warm Sunday afternoon in late August, the auditorium of the Korea Foundation ASEAN Culture House in Busan was abuzz with pageant flair for the coronation of this year’s Mrs. Busan Philippines. The classic Filipino disco hit “Bongga Ka, Day” (You’re fabulous, girl) echoed throughout the hall. The pageant contestants, 10 Filipina migrant wives and mothers representing different neighborhoods in Busan, strutted onto the stage and took their veils to reveal their identities to the public for the first time. An anthem for visibility and belongingness, “Bongga Ka, Day” set the tone for the pageant, organized annually since 2024 by the United Fil-Korean Families (UFF), a Busan-based Filipino community organization supporting multicultural families in Korea. Pageants have become a distinct feature of migrant communities, especially among Filipinos, who account for one of the world's largest diasporas. Filipinos living overseas organize beauty contests, which are prominent fixtures on national television or at local town festivals, in their host countries not only as a platform f
+
+## [Through pageant platform, Filipino champions financial literacy among fellow workers](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/through-pageant-platform-filipino-champions-financial-literacy-among-fellow-workers?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Michael Constantino, 34, a Filipino factory worker in Seosan, South Chungcheong Province, is no stranger to pageants. As someone who enjoys dressing up, he first competed in a pageant organized by Filipino migrants in Ansan, Gyeonggi Province, in 2019. That same year, he joined another pageant and won the title Ginoong Pilipinas Korea. It was when he realized that pageants are not only about good looks. The pageant, which aimed to raise funds for Filipino youth, served as a platform to provide smart televisions for public school students in his home province of Bulacan. “I realized that there is a purpose and it’s not really just for myself,” Constantino said in an interview. "You are able to help." Earlier this year, Constantino was crowned Mr. Culture in the Ginoo at Binibining Kalinangan (Mr. and Mrs. Culture) pageant organized by the Seoul Filipino Catholic Community (SFCC) to promote Filipino culture and to support its charity work, which includes providing scholarships to indigenous Filipino students. As representatives of the SFCC community, Ginoo at Binibining Kalinangan can
+
+## [First lady highlights power of culture at Korean speech contest in Peru](https://www.koreatimes.co.kr/southkorea/politics/20261218/first-lady-highlights-power-of-culture-at-korean-speech-contest-in-peru?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LIMA — First lady Kim Hea Kyung underscored the power of culture to transcend language barriers and national borders during a Korean speech contest in Lima, Thursday (local time). Kim, who accompanied President Lee Jae Myung on his two-day official visit to Peru, expressed hope that the contest would further deepen the friendship between the two countries. “Although Korea and Peru are separated by the vast Pacific Ocean, the people of both countries share a warm tradition of cherishing their families and caring for their neighbors,” Kim said in her congratulatory remarks at a hotel in the Peruvian capital. “I believe this shared culture serves as the strongest bridge of friendship between our two countries across the ocean.” Greeting the audience in Spanish, Kim thanked the contestants for their painstaking efforts to master unfamiliar Korean pronunciations and refine their use of honorifics. The contest drew about 70 people, including university students, students at the King Sejong Institute and members of Korean pop culture fan clubs. The 10 finalists introduced literary works
+
+## [USFK civilian employee charged with retaining classified defense information](https://www.koreatimes.co.kr/world/20261218/usfk-civilian-employee-charged-with-retaining-classified-defense-information?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — A U.S. civilian employee assigned to the United States Forces Korea (USFK) has been criminally charged by U.S. authorities with unlawfully retaining classified national defense information, according to law enforcement authorities. Tae Hyung Kim, 50, was charged on Nov. 24 over unlawfully retaining classified national defense information, according to a press release issued Wednesday by the U.S. Attorney's Office for the District of Hawaii. Kim, a Pentagon employee, allegedly transmitted classified information from his government email account to his personal email account between 2022 and 2025. The office did not describe the nature of the classified information or Kim's specific job at the USFK. If convicted, Kim faces up to 10 years in prison, a fine of US$250,000 and a term of supervised release. The case is being investigated by the U.S. Army Counterintelligence Command's Region VI and the Federal Bureau of Investigation, with assistance from the 501st Military Intelligence Brigade-Theater, the press release said.
+
+## [Funeral to be held for Chinese chef Liang Jiecai murdered on NY subway](https://www.koreatimes.co.kr/world/20261218/funeral-to-be-held-for-chinese-chef-liang-jiecai-murdered-on-ny-subway?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+BROOKLYN — A series of funeral events will be held in New York on Friday for Chinese chef Liang Jiecai, whose murder on the city's subway sparked community outrage and condemnation from Beijing. The 42-year-old died on December 4, days after a brutal beating on a subway platform that was caught on video, allegedly at the hands of two boys who are now charged with his murder. The memorials are set to begin in Liang's Bensonhurst community in Brooklyn at 8 am (1300 GMT) with a public visitation and wake according to his family's lawyer. Later, officials will give speeches and the public will be able to see Liang who worked 11-hour shifts at a Chinese restaurant to send money home to his family. There will be a funeral procession accompanied by a brass band before Liang's body is laid to rest in the Staten Island borough of New York. U.S. President Donald Trump intervened to ensure visas were granted to Liang's family members, including his mother and son, to attend the funeral. Trump has been scathing in his condemnation of the suspects, particularly the younger boy, who was 12 at the time
+
+## [4 takeaways from Commerce Secretary Lutnick's testimony on Nvidia](https://www.koreatimes.co.kr/world/20261218/4-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — U.S. Commerce Secretary Howard Lutnick faced sharp questions from Democratic and Republican senators on Thursday over how his department handled the flow of advanced AI chips to China and his dealings with chipmaker Nvidia. The Republican criticism of Lutnick, a close friend of President Donald Trump, came as other members of the party condemned the president for vetoing a bill on Wednesday night that would have compelled the release of more files concerning the late sex offender Jeffrey Epstein. Here are takeaways from a heated day on Capitol Hill. Lutnick defiant, calls allegations fake news Lutnick appeared sure-footed and defiant, although generally respectful of his questioners on the Senate Banking Committee, even as he forcefully rebutted their questions, repeatedly saying they were based on incorrect media reports. Under questioning from Senator Elizabeth Warren, a Democrat from Massachusetts, who cited media reports as the basis for many of her inquiries, Lutnick declared, "No, no, no, stop quoting fake news," a phrase he returned to on several occasions. Tim Scott
+
+## [US records first net migration loss in more than 70 years, Census Bureau says](https://www.koreatimes.co.kr/world/20261218/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+More people left the United States than entered the country for the first time in 72 years, slowing country's overall population growth rate, according to figures released by the U.S. Census Bureau on Thursday. President Donald Trump's crackdown on immigration over the past two years has driven up deportations and deterred would-be immigrants to the U.S., helping fuel the downward trend, said Census Bureau senior research scientist Eric Jensen in an article accompanying the new figures. The U.S. population grew by just 0.15 percent between mid-2025 and mid-2026, the period covered by the Census Bureau's estimates, as the number of people leaving the country exceeded those arriving by 28,344 during that period. By comparison, the U.S. population grew by 0.52 percent in the previous year, when the country recorded a net gain of 1.3 million immigrants. Figures showed that 17 states and the District of Columbia lost population in 2026, making the highest number of states to see declines since 1945.
+
+## [Lutnick expects Alice Huang indictment in Nvidia scandal, faces fiery Senate criticism](https://www.koreatimes.co.kr/world/20261218/lutnick-expects-alice-huang-indictment-in-nvidia-scandal-faces-fiery-senate-criticism?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — U.S. Commerce Secretary Howard Lutnick said on Thursday that he expects a Chinese executive at the heart of the Nvidia scandal to be indicted "very soon," during a hearing where a Republican senator accused him of hurting the country by failing to curb chip smuggling to China. Nvidia CEO Jensen Huang has admitted to an affair with Alice Huang, who is suspected of having links to Chinese intelligence and whose former company, Megaspeed, acquired billions of dollars in advanced Nvidia AI chips. Lutnick told senators he believed Alice Huang and her husband, Kang Wei, would soon face charges from the U.S. Justice Department. The outpouring of Republican anger came on a remarkable day for President Donald Trump's administration, when the House of Representatives voted to overturn his veto of a bill to mandate the release of more files related to the late sex offender Jeffrey Epstein. Congress' relations with the administration are expected to become even more adversarial when Democrats assume their majorities on January 3. Republican and Democratic lawmakers aggressively grill
+
+## [Korea, Peru deepen defense, shipbuilding ties; Seoul eyes greater contribution to Lima's military buildup](https://www.koreatimes.co.kr/foreignaffairs/20261218/korea-peru-deepen-defense-shipbuilding-ties-seoul-eyes-greater-contribution-to-limas-military-buildup?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LIMA — President Lee Jae Myung and Peruvian President Keiko Fujimori agreed to extend the two countries' defense cooperation to shipbuilding and other strategic industries during their summit in Lima, Thursday (local time), ensuring that Korea’s defense industry continues to contribute to Peru’s military capabilities and industrial development. The two leaders also agreed to deepen cooperation in critical minerals as part of a broader economic partnership covering trade, industry and infrastructure, building on 15 years of their bilateral free trade agreement (FTA) since 2011. They pledged to bolster partnership in artificial intelligence (AI) and other advanced technologies to improve public safety and livelihoods in both countries. Lee and Fujimori further agreed to work closely to promote peace, stability and prosperity on the Korean Peninsula and around the world. Lee outlined theses four areas of agreement in a joint statement with Fujimori following their first summit since she took office in July. “The special friendship between our two countries has continued to deepen sin
+
+## [US weekly jobless claims back at more than 57-year lows](https://www.koreatimes.co.kr/world/20261218/us-weekly-jobless-claims-back-at-more-than-57-year-lows?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — The number of Americans filing new claims for unemployment benefits dropped back to more than 57-year lows last week, suggesting a rebound in nonfarm payrolls after November's surprise decline. A wave of cyberattacks against unemployment insurance systems in at least 17 states, which is being criminally investigated by the Labor Department, however, likely accounted for part of the decrease in claims. Some states have responded by temporarily taking their portals offline, which could have prevented the filing of claims. There were steep declines in applications in Texas and Pennsylvania, which have reported cyberattacks against their systems. Nonetheless, the underlying trend in claims remained consistent with a stable labor market. Historically low layoffs, together with stubbornly high inflation, supported expectations for more interest rate increases from the Federal Reserve in 2027. Import prices unexpectedly rose in November as a small decline in the cost of fuels was more than offset by sharp rises for a range of products, including food and capital goods, other dat
+
+## [Lee, Fujimori hold 1st summit in Lima to discuss cooperation](https://www.koreatimes.co.kr/world/20261218/lee-fujimori-hold-1st-summit-in-lima-to-discuss-cooperation?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+LIMA — South Korean President Lee Jae Myung and his Peruvian counterpart, Keiko Fujimori, held their first summit in Lima on Thursday to discuss ways to expand bilateral cooperation, including in the defense industry. Lee is on a two-day official visit to Peru, the only country in Central and South America with which South Korea has established a comprehensive strategic partnership. The two leaders were expected to establish a framework for defense industry cooperation between South Korea and Peru, National Security Adviser Wi Sung-lac said earlier. Peru is already one of the largest destinations in the region for South Korean defense equipment. The leaders were also expected to discuss ways to support South Korean companies' expansion into Peru and promote cooperation on artificial intelligence (AI), with an aim to set the direction for bilateral cooperation under Fujimori's new government, Wi said. In an interview with Peruvian newspaper El Comercio published earlier this week, Lee underscored the importance of Peruvian copper, silver and zinc to South Korea's supply chain stability,
+
+## [US House votes overwhelmingly to approve Chinese car ban](https://www.koreatimes.co.kr/world/20261218/us-house-votes-overwhelmingly-to-approve-chinese-car-ban?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — The U.S. House overwhelmingly passed legislation on Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant U.S. auto legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously approved by the Senate on Wednesday. It would allow the Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the U.S. market, the world's most profitable place to sell cars, for at least a generation. It would extend the prohibitions to Chinese heavy-duty trucks and buses by 2032. Lawmakers argue Chinese automakers could win a significant share of the U.S. auto market, forcing domestic plant closures and imperiling U.S. national security because the cars collect data from American drivers. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when U.S. companies are dropping EV models. Trump said in September he would not oppose Chinese automakers building cars i
+
+## [US House votes to overturn Trump Epstein veto in extraordinary act of defiance](https://www.koreatimes.co.kr/world/20261218/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — The Republican-controlled House of Representatives voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in an extraordinary sign of his diminished influence in Washington. The 415 to 5 vote easily cleared the two-thirds threshold needed to override a presidential veto, reflecting strong support from Republicans and Democrats alike. Senate Republican Leader John Thune said his chamber would hold a vote after the House "as soon as we can." The vote amounts to a rare act of defiance by the Republican-controlled Congress, which has shown unusual deference to Trump over the first two years of his second term, ceding him authority over spending, tariffs and other matters under Congress' control. It is likely to be one of the House's last acts of the year before opposition Democrats take control in January. Trump said on social media he would veto the bill "again and again." That is not possible under the US Constitution, which specifie
+
+## [S&P 500 nears one of year's best days as Nvidia, other AI stocks rally](https://www.koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+NEW YORK — S&P 500 leaps 3 percent toward one of Wall Street’s best days of the year as Nvidia and other AI stocks jump again. Nvidia and other stocks tied to the artificial intelligence boom are rocketing higher Thursday and carrying Wall Street toward one of its best days of the year. The S&P 500 jumped 2.7 percent and is on track for its third-best day of 2026, as well as its first back-to-back gains of at least 1 percent since August. It's back within 8.4 percent of its all-time high set in October, though it's also been quick to change direction recently, both up and down and hour to hour. The Dow Jones Industrial Average was up 901 points, or 1.9 percent, as of noon Eastern time, and the Nasdaq composite was 3.6 percent higher. Nvidia’s rally of 10.6 percent was the strongest force lifting the S&P 500 as AI-related stocks broadly rose. They're recovering more of the sharp losses created by worries that high interest rates could slow construction of AI data centers. They've also been hurt by concerns about potentially tougher regulation following the sweeping victories for Dem
+
+## [Lutnick says Alice Huang, central figure in Nvidia chip scandal, will soon be indicted](https://www.koreatimes.co.kr/world/20261218/lutnick-says-alice-huang-central-figure-in-nvidia-chip-scandal-will-soon-be-indicted?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+WASHINGTON — Commerce Secretary Howard Lutnick said during fiery testimony at a combative Senate hearing on Thursday that Alice Huang, the Chinese businesswoman at the center of the Nvidia artificial intelligence chips probe, will soon be indicted by the Justice Department. A defiant Lutnick defended his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chips sales. The Senate Banking Committee is digging into how the company's high-powered AI chips made their way to China, in a widening probe of potential national security risks. Lutnick said he expects Huang and an associate, Kang Wei, will be indicted after investigative work by his department and the Department of Justice. “I think these are coming very, very soon,” Lutnick told senators. The combative Commerce secretary, a close ally of President Donald Trump, opened with a sharp defense, saying “national security is personal for me.” He drew on his past as the head of Cantor Fitzgerald, the investment firm atop one of the World Trade Center to
+
+## [Why you should rinse tangerines even though you peel off the skin](https://www.koreatimes.co.kr/lifestyle/20261218/why-you-should-rinse-tangerines-even-though-you-peel-off-the-skin?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Click here for more articles by Kormedi.com. Tangerines are a winter staple, often bought by the box and stored at home for days. Since they are eaten after peeling, many people don't bother washing them. However, dust and bacteria on the peel can transfer to the flesh as you remove the skin. Here's a look at some easily overlooked habits, from washing tangerines to storing them properly. You throw away the peel, but should you still wash tangerines? Tangerines go through multiple stages, from harvesting and sorting to packaging, transportation and sale. During this process, dust, foreign substances and microorganisms can accumulate on their peel. Contaminants may remain in less visible areas, particularly around the stem and in the crevices of the uneven skin. A clean, glossy appearance does not necessarily mean the fruit is free of contamination. The problem is that people often use the same hands to peel tangerines and then pick up the flesh. Fingernails used to remove the skin may also come into direct contact with the fruit. In other words, contaminants can enter the mouth even if t
+
+## [Cafe owners boil ramen, factories sit empty in shadow of Korea's chip boom](https://www.koreatimes.co.kr/southkorea/20261218/cafe-owners-boil-ramen-factories-sit-empty-in-shadow-of-koreas-chip-boom?utm_source=rss)
+
+via Korea Times · 2026-12-18
+
+Cho, 57, who has run a cafe in Gasan Digital Complex in Geumcheon District, Seoul, for more than a decade, recently added ramen to the menu. Cho had never wanted the smell of ramen to fill the cafe, where the aroma of coffee usually lingered. But as a business slump worse than anythig experienced even during the COVID-19 pandemic hit, Cho felt something had to be done The days when office workers who had lunch in the underground restaurant area would order three or four drinks at a time using their corporate credit cards seemed like a distant memory. At around 4 p.m. on Dec. 4, there was just one customer in her cafe, which has roughly 40 seats. Cho sold only one bowl of ramen that day. The cafe's revenue was cut in half starting in September. A low-cost coffee franchise opened less than 200 meters away, selling coffee at half the price of Cho's establishment. Even remaining customers began going elsewhere. Yet Cho could hardly blame the new business. "Do you know why that cafe opened? Someone who bought a unit in the building couldn't find anyone to move in, so they opened the cafe the
+
+## [Ukraine strikes Russian bridge to Crimea, Moscow-installed official says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
+
+## [German states back commission to assess possible AfD ban](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+
+## [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+
+## ['Cult' priest who abused congregation members jailed](https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
+
+## [American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard](https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/)
+
+via Navel News · 2026-12-18
+
+American Rheinmetall and Port Tampa Bay have signed a memorandum of understanding (MOU) to develop Rheinmetall’s first U.S. shipyard, dedicated to serial production of the GMF140-class frigate. Contingent on future procurements and approvals, the Florida facility would anchor final assembly, integration, and delivery for a distributed nationwide manufacturing network while creating at least 1,700 permanent ...
+
+The post [American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard](https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/) appeared first on [Naval News](https://www.navalnews.com).
+
+## [Focus on CUH, patients after challenging period - Kearney](https://www.rte.ie/news/health/2026/1218/1603402-cuh-kearney-macneill/)
+
+via RTÉ News · 2026-12-18
+
+Cork University Hospital CEO Jennifer Kearney has said there is relief all round, following a challenging couple of weeks, after she felt "threatened" by Minister Jennifer Carroll MacNeill in September.
+
+## [Two teenagers admit to manslaughter of Alex Coughlan](https://www.rte.ie/news/courts/2026/1218/1603406-court-alex-coughlan/)
+
+via RTÉ News · 2026-12-18
+
+Two teenagers who were due to stand trial at the Central Criminal Court next month for the murder of Alex Coughlan have pleaded guilty to his manslaughter.
+
+## [Alaska: Missionaries at the ends of the Earth](https://www.vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html)
+
+via Vatican News · 2026-12-18
+
+Bishop Steven John Maekawa, whose US Diocese of Fairbanks covers approximately two-thirds of Alaska, tells Vatican News about the spiritual life of Catholics, where some people wait a year or more for a priest to arrive by snowmobile, boat, or plane to celebrate the Sacraments.
+
+[Read all](https://www.vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html)
+
+## [Change in law on Garda pursuits by summer - minister](https://www.rte.ie/news/ireland/2026/1218/1603399-garda-graduat/)
+
+via RTÉ News · 2026-12-18
+
+Minister for Justice Jim O' Callaghan has that said new legislation to protect gardaí in pursuit of criminals from prosecution should be in place by next summer.
+
+## [Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal](https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal)
+
+via US Navy Institute · 2026-12-18
+
+Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning. Under the deal, Fincantieri Marinette Marine shipyard in Wisconsin “will build the first ship of the class and set the program’s production baseline,” reads a statement from TOTE. “That work includes finalizing the construction approach, supporting lead-yard procurement activities, establishing the fleetwide test program, and applying best practices from each participating shipyard to build the LSM.” TOTE Services, based in Jacksonville, Fla., was awarded a $2.2 billion contract in July to
+
+## [€2m for husband of woman who died after home birth](https://www.rte.ie/news/courts/2026/1218/1603398-fergal-mannion-courts/)
+
+via RTÉ News · 2026-12-18
+
+The husband of a woman, who died after giving birth to a boy, has settled his High Court action against the HSE for €2 million.
+
+## [SIPTU votes in favour of public sector pay deal](https://www.rte.ie/news/business/2026/1218/1603401-siptu-votes-in-favour-of-public-sector-pay-deal/)
+
+via RTÉ News · 2026-12-18
+
+Members of SIPTU have voted in favour of accepting the draft public sector pay deal that was agreed last month.
+
+## [Why has the King got involved in Burnham's Lords plan?](https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
+
+## [Justin Timberlake tells documentary he was abused as a toddler](https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+
+## [Schoolgirl from viral BBC clip now senior lawyer with an OBE](https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+
+## [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
+
+## [Aerosol risk campaigner dies 15 months after losing teen son](https://www.rte.ie/news/primetime/2026/1218/1603381-aerosol-risk-campaigner-dies-15-months-after-losing-teen-son/)
+
+via RTÉ News · 2026-12-18
+
+A father who campaigned on the dangers of substance misuse in the wake of his 14-year-old son's death has died at the age of 54.
+
+## [Cartel of building firms overcharged for schools and hospitals, regulator says](https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.
+
+## [Pope to children: Be artists of peace and friendship](https://www.vaticannews.va/en/pope/news/2026-12/pope-to-children-be-artists-of-peace-and-friendship.html)
+
+via Vatican News · 2026-12-18
+
+Meeting with young people of Italian Catholic Action ahead of Christmas, Pope Leo XIV encourages them never to lose their sense of wonder at God's love and to use their unique gifts to draw a more just and fraternal world.
+
+[Read all](https://www.vaticannews.va/en/pope/news/2026-12/pope-to-children-be-artists-of-peace-and-friendship.html)
+
+## [At least 14 migrants dead as dinghy hits rocks off Italian island](https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
+
+## [How one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+There has been an explosion in hacking in the last two months, hitting services and big brands alike.
+
+## [This year's whimsical Christmas trend is easy to create at home - here's how](https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.
+
+## [Irish edition of Vogue to launch in September 2027](https://www.rte.ie/lifestyle/fashion/2026/1218/1603378-vogue-ireland-to-launch-in-september-2027/)
+
+via RTÉ News · 2026-12-18
+
+Further cementing Ireland's status as a growing leader in fashion, the new edition of the iconic magazine will spotlight Irish design talent.
+
+## [US politicians pressure PM on details of a potential united Ireland vote](https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Congress members say the question of a border poll is "here to stay" - but the UK rejects the calls.
+
+## [Father died from crossbow injuries after son's death](https://www.rte.ie/news/ireland/2026/1218/1603365-gardai-sligo-deaths/)
+
+via RTÉ News · 2026-12-18
+
+Gardaí investigating the deaths of a father and son in Sligo last week believe that the son died first, after which the father died from injuries sustained from a crossbow.
+
+## [Jade's Law to strip killers' parental rights from behind bars](https://www.bbc.co.uk/news/articles/c39w991q1ezxo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Jade's Law was campaigned for by the family of Jade Ward, who was murdered by her ex Russell Marsh.
+
+## [Ghana: Sisters offer education to build hope amid political tensions](https://www.vaticannews.va/en/church/news/2026-12/sisters-project-210-ghana-education-hope-daughters-trinity.html)
+
+via Vatican News · 2026-12-18
+
+In Sankore, a cocoa growing farming community, located in Ghana’s Ahafo Region, the Congregation of the Daughters of the Most Holy Trinity is bringing hope through education in a town that has experience recurring political violence.
+
+[Read all](https://www.vaticannews.va/en/church/news/2026-12/sisters-project-210-ghana-education-hope-daughters-trinity.html)
+
+## [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
+
+## [Seanad votes in favour of bill to remove Triple Lock](https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock/)
+
+via RTÉ News · 2026-12-18
+
+The Seanad has voted to pass legislation which would remove the Triple Lock, with the bill now to be forwarded to President Catherine Connolly who will either sign it into law or refer it to the Council of State for consideration.
+
+## [Huge demand for Grand Theft Auto VI drives up shop sales](https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+
+## [Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery](https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
+
+## [Elizabeth Holmes moves to vacate fraud convictions](https://www.rte.ie/news/us/2026/1218/1603353-elizabeth-holmes/)
+
+via RTÉ News · 2026-12-18
+
+Former Theranos CEO Elizabeth Holmes has filed a motion to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology.
+
+## [Fr. Pasolini: Esther and Mary teach us courage not to let fear decide for us](https://www.vaticannews.va/en/vatican-city/news/2026-12/preacher-papal-household-pasolini-third-advent-meditation.html)
+
+via Vatican News · 2026-12-18
+
+Fr. Roberto Pasolini, Preacher of the Papal Household, delivers his third Advent meditation to Pope Leo XIV and the Roman Curia, reflecting on the figure of Esther who used her high civil position as an opportunity to serve rather than an affirmation of her own self-worth.
+
+[Read all](https://www.vaticannews.va/en/vatican-city/news/2026-12/preacher-papal-household-pasolini-third-advent-meditation.html)
+
+## [Des Cahill bids farewell to Morning Ireland](https://www.rte.ie/news/ireland/2026/1218/1603329-des-cahill/)
+
+via RTÉ News · 2026-12-18
+
+After more than four decades on Morning Ireland, RTÉ broadcaster Des Cahill has presented his final sports bulletin on the programme this morning.
+
+## [Kodaline to play final show at Dublin's 3Arena tonight](https://www.rte.ie/entertainment/2026/1218/1603345-kodaline-to-play-final-show-at-dublins-3arena-tonight/)
+
+via RTÉ News · 2026-12-18
+
+Kodaline will play their final concert together tonight at Dublin's 3Arena, bringing their farewell tour to a close in their home city.
+
+## [Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target](https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/)
+
+via Navel News · 2026-12-18
+
+Japan’s 2026 Defense Buildup Program cuts the JMSDF surface fleet target to 46 and weighs nuclear-powered submarines. Three VLS boats are also planned.
+
+The post [Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target](https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/) appeared first on [Naval News](https://www.navalnews.com).
+
+## [Ex-death row inmate Glossip avoids return to prison](https://www.rte.ie/news/us/2026/1218/1603335-richard-glossip-prisoner/)
+
+via RTÉ News · 2026-12-18
+
+A former Oklahoma death row inmate whose murder conviction was thrown out by the US Supreme Court was sentenced to time served for his role in a 1997 killing, meaning he will not return to prison after nearly being put to death multiple times.
+
+## [US Commerce Secretary Lutnick deflects blame for Nvidia](https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/)
+
+via RTÉ News · 2026-12-18
+
+US Commerce Secretary Howard Lutnick has sought to deflect anger from Senate Republicans frustrated by his role in the Nvidia national security scandal.
+
+## [Fresh Ukraine attack on Crimea bridge, 4 dead in Russia](https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/)
+
+via RTÉ News · 2026-12-18
+
+Ukraine has again attacked Russia's bridge to Crimea, the Moscow-installed governor said, adding that traffic over the bridge has been suspended.
+
+## [Ronan and Scott up for London Film Critics' Awards](https://www.rte.ie/entertainment/2026/1218/1603330-ronan-and-scott-up-for-london-film-critics-awards/)
+
+via RTÉ News · 2026-12-18
+
+Andrew Scott, Saoirse Ronan and Martin McDonagh are among the nominees for the 2027 London Critics' Circle Film Awards.
+
+## [Union says 'Christmas saved' after strikes suspended](https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/)
+
+via RTÉ News · 2026-12-18
+
+The trade union Fórsa has said Christmas has been saved for its members and for the travelling public, after the industrial action planned for next week was suspended.
+
+## [UK's first plastic wet wipes ban begins in Wales but enforcement is limited](https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.
+
+## [Emergency planning - how prepared is Ireland?](https://www.rte.ie/news/2026/1218/1603315-emergency-planning-ireland/)
+
+via RTÉ News · 2026-12-18
+
+An increasing number of countries have issued guidance to stock-pile essential items in case of an emergency event, but how ready is Ireland?
+
+## [How Ireland's fishing 'betrayal' was decades in the making](https://www.rte.ie/news/primetime/2026/1218/1603256-clarity-fishing-eu/)
+
+via RTÉ News · 2026-12-18
+
+What is the root of Ireland's fisheries disagreement with a group of EU member states, and does Ireland have a case to argue in the European courts?
+
+## ['We're tackling mental health, not crime': Why police want to stop answering these 999 calls](https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Police Scotland says officers are spending too much time responding to mental health emergencies.
+
+## [Mudslide kills at least 19 in Peruvian Andes](https://www.rte.ie/news/world/2026/1218/1603321-mudslide-kills-at-least-19-in-peruvian-andes/)
+
+via RTÉ News · 2026-12-18
+
+A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities have said.aid.
+
+## [Luigi Mangione to be sentenced for stalking US CEO](https://www.rte.ie/news/us/2026/1218/1603320-luigi-mangione-sentencing/)
+
+via RTÉ News · 2026-12-18
+
+Luigi Mangione will be sentenced on federal stalking charges related to the fatal shooting of a US health insurance executive in New York in 2024.
+
+## [Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+
+## [Inquiry says no intelligence failures before Bondi attack](https://www.rte.ie/news/world/2026/1218/1603319-bondi-beach-shooting-inquiry/)
+
+via RTÉ News · 2026-12-18
+
+An Australian inquiry into last year's Bondi shootings said there was "no reasonable basis" to say intelligence failures had led to the nation's worst-ever antisemitic attack, but found a flawed process had led to one of the shooters being granted a firearms licence.
+
+## [As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero](https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+There are hopes this year's blockbuster productions could mean more jobs in film for young people.
+
+## [Tragedy of a social media moderator in Spain and her family's fight for justice](https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.
+
+## [Why some cyclists run red lights - and what could stop them](https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-18
+
+What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
+
+## [Average delayed discharge from hospital 51.9 days - HSE](https://www.rte.ie/news/ireland/2026/1218/1603317-delayed-discharge-hospital/)
+
+via RTÉ News · 2026-12-18
+
+Figures released by the HSE have shown that the average delayed discharge from a public hospital is 51.9 days, though it was over 100 days at two hospitals.
+
+## [Central Bank warns of excessive reliance on corporate tax](https://www.rte.ie/news/2026/1218/1603313-corporate-tax-warning/)
+
+via RTÉ News · 2026-12-18
+
+The Central Bank has warned that "more concerted action" is needed to address dangers from Ireland's growing reliance on tax paid by multinational corporations.
+
+## [Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair](https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair)
+
+via US Navy Institute · 2026-12-17, updated 2026-12-18
+
+An amphibious warship set to deploy in the next few months is in a Newport News, Va., dry dock for an unplanned repair, USNI News has learned. USS Arlington (LPD-24) entered Dry Dock #2 at HII Newport News Shipbuilding, Va., on Thursday after being escorted by tugs from Naval Station Norfolk, according to regional ship spotters. The Navy confirmed the 25,000-ton amphib required repairs but would not specify the issues with Arlington when contacted by USNI News on Thursday. “USS Arlington (LPD-24) is scheduled to enter dry dock at HII’s Newport News Shipbuilding division to address a maintenance requirement identified
+
+## [PLAN’s New Carrier Air Wing Puts on Show for Beijing](https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing)
+
+via US Navy Institute · 2026-12-17, updated 2026-12-18
+
+Beijing flexed the aircraft that will compose its future carrier air wings at the country’s largest air show last week as the Chinese Navy works to rapidly expand and modernize its naval aviation capabilities. From Dec. 7 to Sunday, China’s defense industrial base and armed forces showcased their latest developments in military aviation at Air Show China 2026, also known as the Zhuhai Air Show. This year, the People’s Liberation Army Navy demonstrated its advances in warships and naval aviation. A formation of five PLAN Aviation aircraft were among the procession of service and international flyovers. This Chinese sea service
+
+## [Clonbullogue welcomes home Formula 2 champion Alex Dunne](https://www.rte.ie/news/leinster/2026/1217/1603310-alex-dunne-clonbullogue/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+It may be a while since Offaly last won an All-Ireland senior title, but the county continues to produce international sporting talent.
+
+## [US politicians urge Bryant to address Irish border poll](https://www.rte.ie/news/world/2026/1217/1603306-united-ireland-us/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+US politicians have urged the British government to be transparent about the criteria for calling a border poll and to prepare for the possibility of a referendum in favour of Irish unity.
+
+## [Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?](https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss)
+
+via BBC, US & Canada · 2026-12-17, updated 2026-12-18
+
+How much attention did you pay to what happened in the world over the past seven days?
+
+## [Why is Aer Lingus under pressure to cut costs?](https://www.rte.ie/news/2026/1217/1603301-aer-lingus-financials/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+On the surface, Aer Lingus appears to be profitable. But the reality is much more complex.
+
+## [MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs](https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs)
+
+via US Navy Institute · 2026-12-17, updated 2026-12-18
+
+Tankers built or repaired in countries under an arms embargo will no longer be eligible for use by the U.S. Transportation Command in times of armed conflict or national emergencies, the Maritime Administration announced on Monday.  Ships constructed in a country or by entities under an arms embargo by the U.S. are prohibited from enrolling in MARAD’s voluntary tanker agreement, emergency preparedness program or the tanker security program. A voluntary tanker agreement – or VTA – is an agreement between MARAD and qualified operators of U.S.-flagged product tankers under which the operators agree to make their tankers available for use
+
+## [Man not guilty of stepdad's murder by reason of insanity](https://www.rte.ie/news/ireland/2026/1217/1603299-not-guilty-stabbing/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+A man who was suffering from schizophrenia at the time he killed his stepfather has been found not guilty of his murder by reason of insanity.
+
+## [Israel advances approval for 3,000 West Bank settler home](https://www.rte.ie/news/middle-east/2026/1217/1603287-west-bank/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Israel's defence ministry has advanced plans for more settler homes in the West Bank, in a sharp turn from the new government's promises to improve the country's international standing.
+
+## [Live Aid music promoter Harvey Goldsmith dies aged 80](https://www.rte.ie/entertainment/2026/1217/1603289-live-aid-music-promoter-harvey-goldsmith-dies-aged-80/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Live Aid music promoter Harvey Goldsmith has died aged 80 following a brief illness, his publicist has announced.
+
+## [Mitchell family say they achieved 'justice for Chloe'](https://www.rte.ie/news/ireland/2026/1217/1603288-chloe-mitchell-tribute/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+The brother of Chloe Mitchell has said the family had received justice after Brandon Rainey was found guilty of her murder.
+
+## ['Smashed in bits' - Families speak out over graveyard rules](https://www.rte.ie/news/primetime/2026/1217/1603286-smashed-in-bits-families-speak-out-over-graveyard-rules/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Bereaved families have spoken to Prime Time about their distress at how local authorities have enforced rules governing the size of headstones and the decoration of their loved ones' graves
+
+## [Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year](https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/)
+
+via Navel News · 2026-12-17, updated 2026-12-18
+
+Naval Group has delivered the third of four Defense and Intervention Frigates (FDI HN) to the Hellenic Navy, with all three ships handed over within just one year. The third ship, Formion (F603), was handed over in the initial Standard 1 configuration, as stipulated in the contract, like the lead ship, Kimon (F601). The second ...
+
+The post [Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year](https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/) appeared first on [Naval News](https://www.navalnews.com).
+
+## [Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Command](https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command)
+
+via US Navy Institute · 2026-12-17, updated 2026-12-18
+
+The following are Lt. Gen. David Miller Jr.’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Miller to be the commander of U.S. Space Command. From the Report The hearing saw testimony from Miller, who serves as the deputy chief of Space Operations, Strategy, Plans, Programs and Requirements for U.S. Space Force. Below are also prepared advance policy questions from Miller. Watch the full hearing here. Download the opening remarks here. Download the advance policy questions here.
+
+## [Patriarch Pizzaballa makes Christmas visit to Holy Family Parish](https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html)
+
+via Vatican News · 2026-12-17, updated 2026-12-18
+
+The Latin Patriarch of Jerusalem arrives in the Gaza Strip, accompanied by the Superior General of the Missionaries of Charity, for his customary pastoral visit to the Holy Family Parish ahead of Christmas. During his visit, Cardinal Pierbattista Pizzaballa will meet with families, the elderly, children, and those serving the local population. On Sunday, 20 December, he will celebrate Mass, during which the parish’s children will receive their First Communion and Confirmation.
+
+[Read all](https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html)
+
+## [Man found guilty of murder of 21-year-old Chloe Mitchell](https://www.rte.ie/news/2026/1217/1603274-chloe-mitchell-trial/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+A 30-year-old man has been found guilty of the murder of a woman in Co Antrim three years ago.
+
+## [Winter storms deepen suffering of displaced Palestinians in Gaza](https://www.vaticannews.va/en/world/news/2026-12/winter-storms-gaza-humanitarian-emergency-palestinians.html)
+
+via Vatican News · 2026-12-17, updated 2026-12-18
+
+Heavy rain and strong winds are worsening the humanitarian crisis in the Gaza Strip.
+
+[Read all](https://www.vaticannews.va/en/world/news/2026-12/winter-storms-gaza-humanitarian-emergency-palestinians.html)
+
+## [Significant rise in number of cybersecurity hacks - NCSC](https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+The Public Accounts Committee has heard that there has been a significant increase in the volume and severity of cybersecurity attacks since the start of September.
 
 ## [European Central Bank raises interest rates, inflation forecasts as expected](https://www.koreatimes.co.kr/world/20261217/european-central-bank-raises-interest-rates-inflation-forecasts-as-expected?utm_source=rss)
 
@@ -652,6 +1690,12 @@ via BBC, US & Canada · 2026-12-17
 
 The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.
 
+## [Man jailed for 14 years for attempted murder in Dublin](https://www.rte.ie/news/dublin/2026/1217/1603265-gabriel-valladares/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+A 30-year-old man has been sentenced to 14 years in prison for the attempted murder of three people in the Stoneybatter area of Dublin in February last year.
+
 ## [Man jailed for 14 years for attempted murder in Dublin](https://www.rte.ie/news/2026/1217/1603265-gabriel-valladares/)
 
 via RTÉ News · 2026-12-17
@@ -688,9 +1732,15 @@ via BBC, US & Canada · 2026-12-17
 
 A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.
 
+## ["Trump Just Turned Your 401k Into His Donors' Bailout": David Sirota on Private Equity's Dream](http://www.democracynow.org/2026/12/17/401k_wall_street_bailout)
+
+via Democracy Now · 2026-12-17
+
+In what _The Lever_'s David Sirota calls a “bailout” for the private equity industry, President Donald Trump's Labor Department has finalized a rule to allow 401(k) retirement plans to include private equity and cryptocurrency investments. “The Labor Department’s rules were designed to make sure \[that\] this kind of opaque investment, high-fee risky investments, could not be put into your 401(k),” explains Sirota. But the new, more permissive regulation opens U.S. retirement accounts up to more dangerous, unproven investment sources. If Congress allows the rule to proceed uncontested, warns Sirota, the financial industry may set its sights on privatizing Social Security accounts next. “Wall Street wants more capital, and Social Security is the biggest pot of all.”
+
 ## [Italian Christmas carol rings out on both sides of the Atlantic](https://www.vaticannews.va/en/pope/news/2026-12/italian-christmas-carol-rings-out-on-both-sides-of-the-atlantic.html)
 
-via Vatican News · 2026-12-17
+via Vatican News · 2026-12-17, updated 2026-12-18
 
 Bishop Earl Fernandes of Columbus, Ohio, invites parishes across his diocese to learn one of Italy’s best-loved Christmas carols, “Tu scendi dalle stelle,” as part of efforts to connect spirituality and cultural heritage.
 
@@ -707,6 +1757,14 @@ The Tánaiste and Sinn Féin Spokesperson on Finance traded seasonal insults on 
 via BBC, US & Canada · 2026-12-17
 
 Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.
+
+## ["They're Here": Filmmakers Laura Poitras & Rachel Mueller on State Terror & Minnesota ICE Crackdown](http://www.democracynow.org/2026/12/17/theyre_here_laura_poitras_minneapolis)
+
+via Democracy Now · 2026-12-17
+
+The new documentary short _They’re Here_, directed by Laura Poitras and Rachel Lauren Mueller, is set during the three-month period known as Operation Metro Surge, when the Trump administration deployed thousands of federal agents to Minnesota’s Twin Cities to carry out its anti-immigrant agenda. During what Mueller calls the “paramilitary occupation” of Minneapolis, “there were tanks that were rolling down my small residential street” and “tear gas that was floating above the roofs of the houses,” inspiring the “horror” documentary framing of _They’re Here_.
+
+“ICE is everywhere. Their resources are unlimited. I mean, we say in the film that they have 70 billion \[dollars\], and we think that’s a conservative number. So, people need to be prepared, because it’s coming to communities across this country,” says Poitras, whose work documenting federal government overreach has spanned the U.S. invasion of Iraq to the prosecution of national security whistleblower Edward Snowden. _They’re Here_ premieres on HBO Max on December 29.
 
 ## [Israel's new government condemned for advancing plans for 3,000 settler homes](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss)
 
@@ -732,17 +1790,33 @@ via BBC, US & Canada · 2026-12-17
 
 The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.
 
+## [Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent](http://www.democracynow.org/2026/12/17/alex_pretti_killer_charged)
+
+via Democracy Now · 2026-12-17
+
+“We didn’t do anything.” Those were the apparent last words of 37-year-old intensive care nurse Alex Pretti, who was killed by federal immigration agents in Minneapolis on January 24, 2026. This week, nearly a year after the killing, prosecutors in Minnesota charged U.S. Customs and Border Protection agent Jesus Ochoa with two counts of second-degree murder for the fatal shooting of Pretti.
+
+There is, however, a glaring omission: charges against Raymundo Gutierrez, a second agent involved in the killing. Lead prosecutor Mary Moriarty, the Hennepin County attorney, says the federal government has withheld evidence, obstructing her office’s prosecution of the case. “They could decide today to hand us the evidence so that we can use all of it to look and make a charging decision, not only against Gutierrez but also in the shooting and killing of Renée Good.” Good was another Minneapolis resident killed by federal immigration agents during the Trump administration’s mass deportation campaign in Minnesota.
+
+“Mr. Ochoa drew his gun and shot Alex Pretti in the back after he was disarmed,” Moriarty says, outlining the prosecution’s [complaint](https://www.ag.state.mn.us/Office/Communications/2026/docs/26A11669_Ochoa_Complaint.pdf) against Ochoa, who is believed to be living in Texas. “Our hope is that Mr. Ochoa’s counsel will reach out to us and make plans to turn himself in. If he does not do that, he will be arrested, and we will start the extradition paperwork.”
+
+## [Aer Lingus strike leaves family's Christmas trip in limbo](https://www.rte.ie/news/ireland/2026/1217/1603234-aer-lingus-family-impacted/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Among those impacted by the intended strike next week is Wigan man Steven Frost and his family.
+
 ## [BBC presses PM following plan announcement](https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-17
 
 The prime minister announced a raft of plans his government aims to achieve within 10 years.
 
-## [Aer Lingus strike leaves family's Christmas trip in limbo](https://www.rte.ie/news/ireland/2026/1217/1603234-aer-lingus-family-impacted/)
+## [Headlines for December 17, 2026](http://www.democracynow.org/2026/12/17/headlines)
 
-via RTÉ News · 2026-12-17
+via Democracy Now · 2026-12-17
 
-Among those impacted by the intended strike next week is Wigan man Steven Frost and his family.
+President Trump Vetoes Epstein Files Transparency Act II, SCOTUS Agrees to Hear Trump’s Appeal of $83M E. Jean Carroll Verdict, Cuban Officials Warn of Potential U.S. Invasion as Pentagon Plans Guantánamo Bay Troop Surge, Syria and Nepal Condemn Israeli Attack That Killed Four Nepali U.N. Peacekeepers, Israel’s New Government Approves Plans for 3,000 New Settlement Homes in the Occupied West Bank, House Reaches Deal to Extend FISA Mass Surveillance Powers, Four States Sue AI Companies for Posing Extreme Hazards to the Public, Google Agrees to Allow Schools and Educators to Turn Off AI Features in Search Engine, Commerce Secretary Howard Lutnick Testifies to the Senate Banking Committee, The Economist: Record 1,500 Cyberattacks Reported Last Month, Trump Admin Deports 10 Iranian Nationals Including Asylum Seekers, WaPo: 90% of Children’s Immigration Cases Resulted in Deportation Orders, Sen. Ossoff Probe of “Alligator Alcatraz” Documents Serious Human Rights Abuses, DHS Announces End of Temporary Protected Status for Sudan, Philippines Senate Votes to Impeach Vice President Sara Duterte, Pentagon Approves Discharge of First Conscientious Objector of U.S. War on Iran
 
 ## [Man sentenced for punching celebrant at son's funeral](https://www.bbc.co.uk/news/articles/c63dgg42vll2o?at_medium=RSS&at_campaign=rss)
 
@@ -758,7 +1832,7 @@ The teacher was also found to have placed sticky notes on two of the children’
 
 ## [BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates](https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/)
 
-via Navel News · 2026-12-17
+via Navel News · 2026-12-17, updated 2026-12-18
 
 On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden’s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden’s most significant naval capability investments in decades, the contract from Naval Group is for the delivery of four Bofors 57Mk3 and four Bofors 40Mk4 naval gun systems. ...
 
@@ -766,7 +1840,7 @@ The post [BAE Systems secures naval gun systems contract for Sweden’s new Lule
 
 ## [Zelensky seeks Irish help to secure ceasefire in Ukraine](https://www.rte.ie/news/europe/2026/1217/1603254-eu-zelensky-martin/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Taoiseach Micheál Martin held a 30-minute meeting with Ukraine's President Volodymyr Zelensky in Brussels following last night's European Union summit.
 
@@ -775,6 +1849,12 @@ Taoiseach Micheál Martin held a 30-minute meeting with Ukraine's President Volo
 via BBC, US & Canada · 2026-12-17
 
 South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.
+
+## [NCH updates like 'Groundhog Day', committee hears](https://www.rte.ie/news/health/2026/1217/1603250-nch-pac/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Members of the Public Accounts Committee have said that updates on the National Children's Hospital are like "Groundhog Day" and warned the "legacy of the shambles" could prevail long after the hospital opens.
 
 ## [NCH updates like 'Groundhog Day', committee hears](https://www.rte.ie/news/2026/1217/1603250-nch-pac/)
 
@@ -794,9 +1874,9 @@ via BBC, US & Canada · 2026-12-17
 
 Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a "safe movie".
 
-## [UK PM's 10-year Plan and winning elections](https://www.rte.ie/news/2026/1217/1603245-burnham-10-year-plan-analysis/)
+## [UK PM's 10-year plan and winning elections](https://www.rte.ie/news/2026/1217/1603245-burnham-10-year-plan-analysis/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Andy Burnham's 10-year plan depends on one big thing - winning elections. And what he has announced so far is aimed squarely at winning the next two.
 
@@ -806,6 +1886,30 @@ via BBC, US & Canada · 2026-12-17
 
 The BBC hears from women playing "pension catch-up", starting to make or increasing their contributions later in life.
 
+## [Security Council LIVE: Bringing peacekeepers’ killers to justice](https://news.un.org/feed/view/en/story/2026/12/1169024)
+
+via United Nations, Top Stories · 2026-12-17, updated 2026-12-18
+
+Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live meeting coverage below.
+
+## [South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches](https://news.un.org/feed/view/en/story/2026/12/1169023)
+
+via United Nations, Top Stories · 2026-12-17, updated 2026-12-18
+
+The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.
+
+## [Security Council LIVE: From Golan to Gaza, Middle East remains on edge](https://news.un.org/feed/view/en/story/2026/12/1169019)
+
+via United Nations, Top Stories · 2026-12-17, updated 2026-12-18
+
+A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.
+
+## [UN rights chief warns of humanitarian catastrophe in besieged Taiz](https://news.un.org/feed/view/en/story/2026/12/1169020)
+
+via United Nations, Top Stories · 2026-12-17, updated 2026-12-18
+
+Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.
+
 ## [Why it matters that 2026 will become UK's warmest year on record](https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-17
@@ -814,13 +1918,13 @@ This year will be the UK's warmest on record, but why does that matter and what 
 
 ## [Motor tax disc can still be purchased in person - Canney](https://www.rte.ie/news/2026/1217/1603231-tax-disc/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Minister of State with Responsibility for Road Safety Seán Canney has said that the changes to the motor tax disc will come into effect in the new year, but that they don't mean "everything has to be done online".
 
 ## [Pope: Addiction requires accompaniment, not repression](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-drug-addiction-prevention-recovery.html)
 
-via Vatican News · 2026-12-17
+via Vatican News · 2026-12-17, updated 2026-12-18
 
 Pope Leo XIV encourages young people recovering from various forms of addiction to help others overcome their struggles, and warns that a culture obsessed with success can lead to a constant desire for escape.
 
@@ -828,19 +1932,19 @@ Pope Leo XIV encourages young people recovering from various forms of addiction 
 
 ## [TikTok fined €1.91bn by EU over harmful, addictive design](https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 EU regulators have fined TikTok €1.91 billion for what they said was the "harmful impact of its addictive design", mirroring a global drive to protect children online and curb addiction to social media platforms.
 
 ## [Ryanair loses fight over state aid for Portugal's TAP](https://www.rte.ie/news/business/2026/1217/1603232-ryanair-loses-fight-over-state-aid-for-portugals-tap/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 The European Court of Justice has dismissed Ryanair's case against the European Commission over its approval of state aid for the Portuguese airline TAP during the Covid pandemic.
 
 ## [Mozambique: Displaced young people vulnerable to human trafficking, Talitha Kum warns](https://www.vaticannews.va/en/africa/news/2026-12/mozambique-displaced-young-people-vulnerable-to-human-trafficki.html)
 
-via Vatican News · 2026-12-17
+via Vatican News · 2026-12-17, updated 2026-12-18
 
 The Catholic network Talitha Kum is warning about the vulnerability of children, young people, and adults displaced by terrorism to human trafficking in Mozambique. The organisation is stepping up awareness campaigns in Small Christian Communities (SCCs), especially in areas with high commercial activity and regions affected by the ongoing armed conflict in Cabo Delgado.
 
@@ -854,19 +1958,19 @@ As more firms fall victim to data breaches, here's what you can do to protect yo
 
 ## [Burnham sets out plan to abolish House of Lords](https://www.rte.ie/news/2026/1217/1603218-andy-burnham-plan/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 British Prime Minister Andy Burnham has said he wants to replace the unelected upper chamber of parliament with one made up of representatives from the countries and regions of the UK.
 
 ## [Strike on UN peacekeepers 'unacceptable' - Nepali PM](https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Nepal's Prime Minister Balendra Shah has condemned a deadly Israeli strike in Syria that killed four UN peacekeepers from his country.
 
 ## [Indonesian Bishop of Timika calls for dialogue and peace in Papua](https://www.vaticannews.va/en/church/news/2026-12/indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua.html)
 
-via Vatican News · 2026-12-17
+via Vatican News · 2026-12-17, updated 2026-12-18
 
 Bishop Bernardus Bofitwos Baru highlights the challenges facing displaced communities, the impact on children's education, and the need for dialogue, solidarity, and respect for human dignity.
 
@@ -874,7 +1978,7 @@ Bishop Bernardus Bofitwos Baru highlights the challenges facing displaced commun
 
 ## [Toy Show star Leo Earley at Harry Potter premiere](https://www.rte.ie/entertainment/2026/1217/1603212-toy-show-star-leo-earley-at-harry-potter-premiere/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Two years after entertaining viewers on The Late Late Toy Show, Leitrim actor Leo Earley joined his co-stars at the world premiere of HBO's new Harry Potter television series in London on Wednesday night.
 
@@ -886,15 +1990,21 @@ Peter Yuill was a self-styled survivalist who posted videos on social media unde
 
 ## [Poundland/Dealz acquisition 'a major source of relief'](https://www.rte.ie/news/business/2026/1217/1603206-poundland-bought-out-of-administration/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 The Mandate Trade Union has described the acquisition of Poundland and Dealz as "a major source of relief".
 
 ## [Eight dead, over 70 injured in strikes on Ukraine](https://www.rte.ie/news/ukraine/2026/1217/1603201-ukraine-russia/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Russian attacks have killed at least eight people and injured over 70 over the the past 24 hours, according to Ukrainian authorities.
+
+## [Blair told to say he 'turned blind eye' to IRA violence](https://www.rte.ie/news/uk/2026/1217/1603197-tony-blair-national-archives/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Tony Blair was urged to warn Sinn Féin that while he had "turned a blind eye" to IRA crimes to keep the peace process on track, the violence had to stop, according to newly-released UK government files.
 
 ## [Blair told to say he 'turned blind eye' to IRA violence](https://www.rte.ie/news/2026/1217/1603197-tony-blair-national-archives/)
 
@@ -904,11 +2014,17 @@ Tony Blair was urged to warn Sinn Féin that while he had "turned a blind eye" t
 
 ## [French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron](https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/)
 
-via Navel News · 2026-12-17
+via Navel News · 2026-12-17, updated 2026-12-18
 
 The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate S-100, Capa-X, AR3, and U070 UAVs.
 
 The post [French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron](https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/) appeared first on [Naval News](https://www.navalnews.com).
+
+## [Trump veto overridden as Epstein files bill becomes law](https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein-bill/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+A bill designed to force the release of more Jeffrey Epstein records became law after the US Senate swiftly followed House action to override President Donald Trump's last-minute veto.
 
 ## [Trump vetoes Epstein files transparency bill](https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/)
 
@@ -918,17 +2034,23 @@ Donald Trump has vetoed a bill that would have forced the release of more files 
 
 ## [Hero's welcome home for Cork man after epic Everest cycle](https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 An endurance cyclist and adventurer received a hero's welcome home in Cork airport last night, after completing an almost 11,000km journey from Ireland to Mount Everest base camp by bicycle.
 
 ## [Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates](https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/)
 
-via Navel News · 2026-12-17
+via Navel News · 2026-12-17, updated 2026-12-18
 
 Australia engaged Austal for 12-month SEA3000 planning on eight Mogami-class frigates in Henderson, WA. Onshore build is targeted for the early 2030s.
 
 The post [Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates](https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/) appeared first on [Naval News](https://www.navalnews.com).
+
+## [Re-turn says scheme saved 181k tonnes of emissions](https://www.rte.ie/news/environment/2026/1217/1603190-ireland-environment-return/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Ireland's Deposit Return Scheme for plastic drink bottles and cans is estimated to have prevented the release of an additional 181,000 tonnes of greenhouse gas emissions worldwide during its first two years of operation.
 
 ## [Re-turn says scheme saved 181k tonnes of emissions](https://www.rte.ie/news/2026/1217/1603190-ireland-environment-return/)
 
@@ -938,7 +2060,7 @@ Ireland's Deposit Return Scheme for plastic drink bottles and cans is estimated 
 
 ## [A third of people use AI to self-diagnose - survey](https://www.rte.ie/news/2026/1217/1603187-ai-health-survey/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 New research shows that one-third of people in Ireland have used online or AI-generated health information to self-diagnose.
 
@@ -954,11 +2076,11 @@ via BBC, US & Canada · 2026-12-17
 
 The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.
 
-## [Fórsa and Aer Lingus to attend exploratory talks at WRC](https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/)
+## [Exploratory talks begin in bid to avert Aer Lingus strike](https://www.rte.ie/news/ireland/2026/1217/1603189-aer-lingus-strike/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
-Fórsa and Aer Lingus are to attend exploratory talks at the WRC this afternoon, in an effort to resolve the ongoing dispute over compulsory redundancies.
+Exploratory talks involving the trade union Fórsa and Aer Lingus are under way at the Workplace Relations Commission (WRC) in a bid to avert strike action next week.
 
 ## [Young Africans hired to play video games for Chinese players](https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss)
 
@@ -972,6 +2094,12 @@ via BBC, US & Canada · 2026-12-17
 
 While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.
 
+## [Taoiseach draws a close to Ireland's presidency of the EU](https://www.rte.ie/news/europe/2026/1217/1603188-ireland-eu-presidency/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Taoiseach Micheál Martin has drawn a formal close to Ireland's presidency of the European Union following a brief summit of EU leaders in Brussels.
+
 ## [Taoiseach draws a close to Ireland's presidency of the EU](https://www.rte.ie/news/2026/1217/1603188-ireland-eu-presidency/)
 
 via RTÉ News · 2026-12-17
@@ -984,35 +2112,41 @@ via BBC, US & Canada · 2026-12-17
 
 Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?
 
-## [ECB raises interest rates again amid stubborn inflation](https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/)
+## [ECB raises interest rates under "cloud of uncertainty'](https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
-The European Central Bank has raised interest rates to combat an energy price-induced inflation surge and kept the door open to further tightening with a warning that price growth could turn out to be higher, even if risks were more balanced.
+The European Central Bank raised interest rates today to combat an energy-induced inflation surge and kept the door open to further tightening with a warning that price growth could turn out to be higher, even if risks were more balanced.
 
 ## [Ireland 'extremely exposed' to risks of AI bubble - ESRI](https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 Ireland is "extremely exposed" to the risks of an AI bubble, the Economic and Social Research Institute has warned.
 
 ## [Govt won't commit to SF call for targeted energy credits](https://www.rte.ie/news/ireland/2026/1217/1603175-energy-prices/)
 
-via RTÉ News · 2026-12-17
+via RTÉ News · 2026-12-17, updated 2026-12-18
 
 There are renewed calls on the Government to introduce targeted energy credits as further price rises are on the cards in the new year.
+
+## [Pattinson's humour helped land Bond role, says Villeneuve](https://www.rte.ie/entertainment/2026/1217/1603177-pattinsons-humour-helped-land-bond-role-says-villeneuve/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+Director Denis Villeneuve has said actor Robert Pattinson's humour was one of the reasons he picked him to play James Bond.
+
+## [No rural wastewater facilities built under new initiative](https://www.rte.ie/news/environment/2026/1217/1603182-wastewater-facilities/)
+
+via RTÉ News · 2026-12-17, updated 2026-12-18
+
+A major initiative announced more than a year ago to speed up the delivery of new homes in rural areas has not yielded any results.
 
 ## [No rural wastewater facilities built under new initiative](https://www.rte.ie/news/2026/1217/1603182-wastewater-facilities/)
 
 via RTÉ News · 2026-12-17
 
 A major initiative announced more than a year ago to speed up the delivery of new homes in rural areas has not yet yielded any results.
-
-## [Pattinson's humour helped land Bond role, says Villeneuve](https://www.rte.ie/entertainment/2026/1217/1603177-pattinsons-humour-helped-land-bond-role-says-villeneuve/)
-
-via RTÉ News · 2026-12-17
-
-Director Denis Villeneuve has said actor Robert Pattinson's humour was one of the reasons he picked him to play James Bond.
 
 ## [Spain's Hernandez de Cos confirmed as next ECB chief](https://www.rte.ie/news/2026/1216/1603185-ecb-hernandez-de-cos/)
 
@@ -1034,13 +2168,13 @@ Protesters made their views on JK Rowling's views on transgender people heard at
 
 ## [Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training](https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training)
 
-via US Navy Institute · 2026-12-16
+via US Navy Institute · 2026-12-16, updated 2026-12-18
 
 The Kearsarge Amphibious Ready Group and embarked 26th Marine Expeditionary Unit completed a 10-day integration training on Sunday, the first of three joint at-sea phases in preparation for a deployment.  The Amphibious Squadron/MEU Integration Training (PMINT) saw the Kearsarge ARG and the 26th MEU operating for the first time as a cohesive unit in the waters off North Carolina. The ARG includes amphibious assault ship USS Kearsarge (LHD-3), amphibious landing dock ship USS Tortuga (LSD-46) and San Antonio-class amphibious transport dock ship USS Arlington (LPD-24). For the training, personnel from Arlington were embarked on USS San Antonio (LPD-17). It is
 
 ## [Fun and not-so-fun climate facts](https://www.talkingclimate.ca/p/fun-and-not-so-fun-climate-facts)
 
-via Talking Climate · 2026-12-16, updated 2026-12-17
+via Talking Climate · 2026-12-16, updated 2026-12-18
 
 18 things you might not know about climate change, from everyday impacts to unexpected solutions
 
@@ -1082,7 +2216,7 @@ Four UN peacekeepers have died after Israel fired on a post in southern Syria, t
 
 ## [Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment](https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment)
 
-via US Navy Institute · 2026-12-16
+via US Navy Institute · 2026-12-16, updated 2026-12-18
 
 Fleet replenishment oiler USNS Henry J. Kaiser (T-AO-187) was presented the Presidential Unit Citation award on Tuesday for supporting the Abraham Lincoln Carrier Strike Group’s historic Middle East deployment.  The crew of the 41-year-old Military Sealift Command oiler kept the Abraham Carrier Strike Group going with 270 at-sea replenishments during Operation Epic Fury.  “As we confront an increasingly complex and contested maritime environment, the enduring lesson of Henry J. Kaiser’s deployment is that distributed naval power cannot operate in a vacuum; it extends only as far as our supply lines can reach,” said Vice Adm. Marc Miguez, commander, U.S. Third
 
@@ -1094,13 +2228,13 @@ An Oireachtas committee has heard that more than 1,250 people were coaching chil
 
 ## [Live with Katharine Hayhoe & Sammy Roth](https://www.talkingclimate.ca/p/live-with-katharine-hayhoe-and-sammy)
 
-via Talking Climate · 2026-12-16, updated 2026-12-17
+via Talking Climate · 2026-12-16, updated 2026-12-18
 
 A recording from Katharine Hayhoe's live video
 
 ## [Pope Leo XIV speaks by phone with Israeli President Herzog](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 Pope Leo XIV and Israeli President Isaac Herzog discuss the importance of Christian communities in the Holy Land, the humanitarian emergency in Gaza, and violence against civilians in the West Bank.
 
@@ -1108,7 +2242,7 @@ Pope Leo XIV and Israeli President Isaac Herzog discuss the importance of Christ
 
 ## [Brazilian Navy Commissions Former HMS Bulwark LPD as NDM Oiapoque](https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/)
 
-via Navel News · 2026-12-16, updated 2026-12-17
+via Navel News · 2026-12-16, updated 2026-12-18
 
 On December 15, the Brazilian Navy commissioned the former Royal Navy Albion-class landing platform dock (LPD) HMS Bulwark as multipurpose dock ship (NDM) Oiapoque (G350) during a ceremony in Plymouth, United Kingdom. The ceremony took place during during the Weapons Show held at Devonport Naval Base in Plymouth, marking the ship’s formal transfer from the ...
 
@@ -1128,7 +2262,7 @@ RTÉ has been moved under the remit of the Comptroller and Auditor General.
 
 ## [Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command](https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command)
 
-via US Navy Institute · 2026-12-16
+via US Navy Institute · 2026-12-16, updated 2026-12-18
 
 The following are Lt. Gen. Patrick Frank’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Frank to be the commander of U.S. Northern Command and commander of North American Aerospace Defense Command. From the Report The hearing saw testimony from Frank. He currently serves as the deputy commander of U.S. Central Command. Below are also prepared advance policy questions from Frank. Watch the full hearing here. Download the opening remarks here. Download the advance policy questions here.
 
@@ -1818,7 +2952,7 @@ Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belaru
 
 ## [Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army](https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/)
 
-via Navel News · 2026-12-16, updated 2026-12-17
+via Navel News · 2026-12-16, updated 2026-12-18
 
 Marauder, Saronic’s MUSV-class autonomous ship, will carry cargo for U.S. Army Western Hemisphere Command, marking the command’s first operational use of an autonomous ship. Saronic press release Saronic and the U.S. Army today began a 90-day operational mission with Marauder, the company’s MUSV-class autonomous ship, as a demonstration of how maritime autonomy can enable intratheater ...
 
@@ -1832,7 +2966,7 @@ The budget chain said their hotels were not suitable places to house people brou
 
 ## [Cuba announces Presidential pardon for more than 700 prisoners for Christmas](https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 The government passed the measure, also in view of the cordial relations between Cuba and the Holy See. Since 2011, almost 11,000 people are said to have benefited from similar pardons.
 
@@ -1894,7 +3028,7 @@ A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal 
 
 ## [Peruvian Navy Commissions Two New BALOG Landing Support Ships](https://www.navalnews.com/naval-news/2026/12/peruvian-navy-commissions-balog-landing-support-ships/)
 
-via Navel News · 2026-12-16, updated 2026-12-17
+via Navel News · 2026-12-16, updated 2026-12-18
 
 The Peruvian Navy has commissioned two new BALOG landing support ships, BAP Chimbote (AAL-159) and BAP Talara (AAL-160), built by SIMA Peru and HD HHI.
 
@@ -1944,43 +3078,43 @@ The parent company of the High Street retailers said an unauthorised third party
 
 ## [From AI to global conflicts, Guterres reflects on a ‘decade of extremes’](https://news.un.org/feed/view/en/story/2026/12/1169015)
 
-via United Nations, UN Affairs · 2026-12-16, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-16, updated 2026-12-18
 
 War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.
 
 ## [Haiti: Over 30,000 displaced in two weeks as violence grips the capital](https://news.un.org/feed/view/en/story/2026/12/1169018)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.
 
 ## [Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan](https://news.un.org/feed/view/en/story/2026/12/1169017)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.
 
 ## [UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’](https://news.un.org/feed/view/en/story/2026/12/1169016)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.
 
 ## [Security Council LIVE: How do we make peace last?](https://news.un.org/feed/view/en/story/2026/12/1169013)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.
 
 ## [Ukraine: War and cold forced nearly 4 million to flee](https://news.un.org/feed/view/en/story/2026/12/1169012)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.
 
 ## [Bhutan certified malaria-free by WHO](https://news.un.org/feed/view/en/story/2026/12/1169011)
 
-via United Nations, Top Stories · 2026-12-16, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-16, updated 2026-12-18
 
 Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.
 
@@ -1992,7 +3126,7 @@ Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year p
 
 ## [Holy See at UN: Human oversight must keep pace with AI development](https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-see-at-un-human-oversight-must-keep-pace-with-ai.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 The Holy See calls for greater investment in AI literacy, effective human oversight, and a more inclusive system of global governance to ensure that the benefits of artificial intelligence are shared by all.
 
@@ -2006,7 +3140,7 @@ The detective work helped unmask a killer who hid his friend's body in a freezer
 
 ## [Synod Study Group 7 calls for ongoing formation of Bishops](https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-study-group-7-formation-bishops.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 The General Secretariat of the Synod publishes the third and final part of the report of Study Group No. 7, which proposes that Bishops set aside several days each year for their ongoing formation and that the faithful help identify the issues their pastors should address.
 
@@ -2050,7 +3184,7 @@ As the two-day event came to a close, Ukraine dominated discussions but there wa
 
 ## [Pope Leo XIV prays for victims of earthquake in China](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 Pope Leo XIV appeals for prayers for the dozens of victims and thousands of people affected by an earthquake in China’s Gansu Province and neighbouring Ningxia region.
 
@@ -2058,7 +3192,7 @@ Pope Leo XIV appeals for prayers for the dozens of victims and thousands of peop
 
 ## [Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge](https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge/)
 
-via Navel News · 2026-12-16, updated 2026-12-17
+via Navel News · 2026-12-16, updated 2026-12-18
 
 Denmark postpones its new frigate decision after a budget overrun on Arctic patrol ships, opting to life-extend its five active frigates.
 
@@ -2066,7 +3200,7 @@ The post [Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge](ht
 
 ## [Pope at Audience: Common Easter date would be significant step towards unity](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html)
 
-via Vatican News · 2026-12-16, updated 2026-12-17
+via Vatican News · 2026-12-16, updated 2026-12-18
 
 At his weekly General Audience, Pope Leo XIV invites Catholics to rediscover the traditions of the Eastern Churches, and renews the call for a common date for the celebration of Easter.
 
@@ -2296,7 +3430,7 @@ The post [South Korea Approves Additional Haeryong Land Attack Missiles for FFX 
 
 ## [U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint](https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint)
 
-via US Navy Institute · 2026-12-15, updated 2026-12-16
+via US Navy Institute · 2026-12-15, updated 2026-12-18
 
 U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon. Translating from Tagalog to “together,” the multilateral drill has drawn in more participants and involved increasingly complex activities in recent years. However, 2026’s iteration noticeably had no American surface combatant involvement. American participants included the Japan-based Navy minesweeper USS Chief (MCM-14) and two Coast Guard
 
@@ -2308,7 +3442,7 @@ A mother who spent two years in emergency homeless accommodation has told the Oi
 
 ## [Climate, Immigration, and Disgusting Race Bias](https://billmckibben.substack.com/p/climate-immigration-and-disgusting)
 
-via The Crucial Years · 2026-12-15, updated 2026-12-17
+via The Crucial Years · 2026-12-15, updated 2026-12-18
 
 An issue that will dominate the decades ahead
 
@@ -2346,7 +3480,7 @@ The post [Rolls-Royce Invests £600 Million in Submarine Reactor Facilities](htt
 
 ## [USS John Finn Returns to Japan After 11 Months](https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months)
 
-via US Navy Institute · 2026-12-15, updated 2026-12-16
+via US Navy Institute · 2026-12-15, updated 2026-12-18
 
 U.S. Navy destroyer USS John Finn (DDG-113) is home after a three-month patrol turned into 11 months at sea.  John Finn concluded a 337-day patrol across the U.S. 7th and 5th fleets, including participation in Operation Epic Fury, returning on Saturday to Yokosuka, Japan. John Finn, assigned to Japan based Destroyer Squadron (DESRON) 15, set out in January for what began as a three-month Indo-Pacific patrol. Instead, the destroyer, with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, spent 11 months in the Indo-Pacific and the Middle East.  “None of us could have expected a three-month patrol to turn
 
@@ -2370,7 +3504,7 @@ Three men who abducted Quinn Industrial Holdings director Kevin Lunney and subje
 
 ## [World Peace Day: Cooperation as an antidote to the logic of domination](https://www.vaticannews.va/en/vatican-city/news/2026-12/world-peace-day-pope-message-cooperation-domination-logic-press.html)
 
-via Vatican News · 2026-12-15, updated 2026-12-17
+via Vatican News · 2026-12-15, updated 2026-12-18
 
 Presenting Pope Leo XIV’s Message for the 60th World Day of Peace, speakers warn against the threats posed by AI, the arms race and disinformation, calling for greater international cooperation to safeguard peace and human dignity.
 
@@ -2378,7 +3512,7 @@ Presenting Pope Leo XIV’s Message for the 60th World Day of Peace, speakers wa
 
 ## [Cardinal Wamala turns 100: Pope Leo XIV sends wishes and blessing](https://www.vaticannews.va/en/africa/news/2026-12/cardinal-wamala-turns-100-pope-leo-xiv-sends-wishes-and-blessin.html)
 
-via Vatican News · 2026-12-15, updated 2026-12-17
+via Vatican News · 2026-12-15, updated 2026-12-18
 
 Pope Leo XIV has sent his good wishes and his Apostolic Blessing to Cardinal Emmanuel Wamala, Archbishop Emeritus of Kampala, who turned 100 on 15 December.
 
@@ -2938,7 +4072,7 @@ The final moments of "Between Steps" left viewers with a profound sense of loss.
 
 ## [Report to Congress on U.S. Southern Command](https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command)
 
-via US Navy Institute · 2026-12-15, updated 2026-12-16
+via US Navy Institute · 2026-12-15, updated 2026-12-18
 
 The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command. From the Report U.S. Southern Command (USSOUTHCOM, commonly referred to as SOUTHCOM) is 1 of 11 unified combatant commands (CCMDs) within the Department of Defense (DOD, which is “using a secondary Department of War designation,” under Executive Order 14347 of September 5, 2025). SOUTHCOM is responsible for command and control of U.S. military forces, contingency planning, and security cooperation across the Caribbean, Central America, and South America. Download the document here.
 
@@ -3082,43 +4216,43 @@ A 31-year-old woman who is alleged to have driven her partner to carry out an ar
 
 ## [Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President](https://news.un.org/feed/view/en/story/2026/12/1169009)
 
-via United Nations, Economic Development · 2026-12-15, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-15, updated 2026-12-18
 
 Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.
 
 ## [Cuba facing its ‘most difficult year’ in decades](https://news.un.org/feed/view/en/story/2026/12/1169010)
 
-via United Nations, Economic Development · 2026-12-15, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-15, updated 2026-12-18
 
 Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.
 
 ## [Child homicide rates in Latin America and Caribbean triple global average](https://news.un.org/feed/view/en/story/2026/12/1169003)
 
-via United Nations, Top Stories · 2026-12-15, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-15, updated 2026-12-18
 
 Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.
 
 ## [Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection](https://news.un.org/feed/view/en/story/2026/12/1169008)
 
-via United Nations, Top Stories · 2026-12-15, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-15, updated 2026-12-18
 
 Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.
 
 ## [Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds](https://news.un.org/feed/view/en/story/2026/12/1169007)
 
-via United Nations, Top Stories · 2026-12-15, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-15, updated 2026-12-18
 
 Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.
 
 ## [Security Council LIVE: ‘Libya must not become an arena for external conflict’](https://news.un.org/feed/view/en/story/2026/12/1169006)
 
-via United Nations, Top Stories · 2026-12-15, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-15, updated 2026-12-18
 
 Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.
 
 ## [AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi](https://news.un.org/feed/view/en/story/2026/12/1169005)
 
-via United Nations, Top Stories · 2026-12-15, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-15, updated 2026-12-18
 
 The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).
 
@@ -3162,7 +4296,7 @@ US President Donald Trump addressed world leaders and titans of industry at a ga
 
 ## [Pope’s World Peace Day Message: Politics must disarm technology to serve peace](https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html)
 
-via Vatican News · 2026-12-15, updated 2026-12-17
+via Vatican News · 2026-12-15, updated 2026-12-18
 
 In his Message for the 60th World Day of Peace, Pope Leo XIV warns that the military use of artificial intelligence could allow it to “make decisions in our place,” and calls on governments and civil society to “guide technological development in good time” to build a future “in justice and fraternity.”
 
@@ -3194,7 +4328,7 @@ Israel's new government has said that it wanted to improve sour relations with t
 
 ## [Mozambican Bishops demand end to conflict in Cabo Delgado](https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html)
 
-via Vatican News · 2026-12-15, updated 2026-12-17
+via Vatican News · 2026-12-15, updated 2026-12-18
 
 The Catholic Bishops of the Ecclesiastical Province of Nampula in Mozambique condemn the massacres of civilians in Cabo Delgado and call for an immediate end to the armed conflict, which has affected the region since 2017.
 
@@ -3386,13 +4520,13 @@ Car parking spaces in a commercial car park for people working at Leinster House
 
 ## [How much of global warming is human-caused? More than 100 percent!](https://www.talkingclimate.ca/p/how-much-of-global-warming-is-human)
 
-via Talking Climate · 2026-12-14, updated 2026-12-17
+via Talking Climate · 2026-12-14, updated 2026-12-18
 
 Part 1 of 2 – Why we know natural cycles aren’t responsible for climate change today
 
 ## [Flood Ready: Are We Prepared?](https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News)
 
-via BBC, US & Canada · 2026-12-14, updated 2026-12-17
+via BBC, US & Canada · 2026-12-14, updated 2026-12-18
 
 England's flood future: the communities adapting to increasingly extreme weather.
 
@@ -3404,7 +4538,7 @@ President Trump is hosting an unusual G20 in his Miami golf resort today. Russia
 
 ## [UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit](https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit)
 
-via US Navy Institute · 2026-12-14, updated 2026-12-16
+via US Navy Institute · 2026-12-14, updated 2026-12-18
 
 Guided-missile destroyer USS Zumwalt (DDG-1000) is in the Pacific after transiting the Panama Canal, according to ship spotters. As of Monday, the 16,000-ton destroyer was operating off the coast of Central America after leaving the canal on Thursday. The transit to the Pacific follows a three-year maintenance modernization period that wrapped up earlier this month at HII’s Ingalls Shipbuilding in Pascagoula, Miss., USNI News reported last week. The modernization period replaced the forward-gun mounts from the 155mm Advanced Gun System (AGS) with large missiles tubes capable of fielding the joint Conventional Prompt Strike hypersonic missile. “Following the completion of major
 
@@ -3428,7 +4562,7 @@ Kerry Fianna Fáil TD Michael Cahill has distanced himself from a single-vehicle
 
 ## [USNI News Fleet and Marine Tracker: Dec. 14, 2026](https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026)
 
-via US Navy Institute · 2026-12-14, updated 2026-12-16
+via US Navy Institute · 2026-12-14, updated 2026-12-18
 
 These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. Aircraft carrier USS George Washington (CVN-73) returned Saturday to Yokosuka, Japan, completing a 7-month patrol. Carrier Strike Group 5 Carrier USS George Washington (CVN-73), homeported in Yokosuka, Japan. Carrier Air Wing 5 The “Royal Maces” of Strike
 
@@ -3440,7 +4574,7 @@ A man who set fire to the hotel he was living in, causing €6.7m in damage, has
 
 ## [Cardinal Parolin speaks by phone with Iranian President Pezeshkian](https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 During a telephone call with Iranian President Masoud Pezeshkian, Cardinal Secretary of State Pietro Parolin conveys Pope Leo XIV’s closeness to the Iranian people and reiterates the need for dialogue to achieve a just and lasting peace in the Middle East.
 
@@ -3454,7 +4588,7 @@ The two women, brought together in Paris by BBC Newsnight, discuss why they spok
 
 ## [Pope at Christmas Concert: Rediscover silence to hear song of peace](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-artisans-silence-christmas-concert.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 At the conclusion of a Christmas Concert in his honour, Pope Leo XIV invites everyone to rediscover the value of silence in a world deafened by the incessant noise of voices and conflicts, and to listen to the song of peace proclaimed at Christmas.
 
@@ -3474,7 +4608,7 @@ Future euro banknotes will feature birds and rivers, the European Central Bank h
 
 ## [Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway](https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway)
 
-via US Navy Institute · 2026-12-14, updated 2026-12-16
+via US Navy Institute · 2026-12-14, updated 2026-12-18
 
 Royal Navy aircraft carrier HMS Queen Elizabeth (R08) returned home to Portsmouth on Friday, wrapping up a three-month training period in preparation to lead the U.K. Carrier Strike Group in 2027.  Queen Elizabeth is slated to take over as the flagship of the U.K. CSG in late 2027. The Royal Navy splits its two carriers with one assigned as the high readiness carrier that leads the CSG while the other undertakes a maintenance period. HMS Prince of Wales (R08), the current flagship of the U.K. CSG, returned home to Portsmouth on Nov. 16, wrapping up its two-phase Operation Firecrest deployment
 
@@ -3984,7 +5118,7 @@ It is the first time Israel will investigate the authorities' failures which ena
 
 ## [Lebanon: Bishop Chami appeals for fasting and prayer for peace](https://www.vaticannews.va/en/church/news/2026-12/lebanon-greek-melkite-bishop-tarsus-appeal-prayer-peace.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 Amid escalating violence and the suffering of the peoples of the Middle East, the Auxiliary Bishop of the Patriarchate of Antioch calls for prayer, fasting and adoration, especially on 2 February 2027, the Feast of the Presentation of the Lord.
 
@@ -4072,7 +5206,7 @@ A Meta spokesperson says it resolved the issues "as quickly as possible" and apo
 
 ## [Pope: Silence can disarm violence and pave the way for peace](https://www.vaticannews.va/en/pope/news/2026-12/pope-silence-can-disarm-violence-and-pave-the-way-for-peace.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 Meeting with participants in a gathering dedicated to the cultural and spiritual value of silence, Pope Leo XIV warns that, in a world increasingly dominated by digital technology and artificial intelligence, the proliferation of messages is making it harder for people to understand one another.
 
@@ -4098,45 +5232,45 @@ The move is likely to trigger fresh debate about Britain's energy strategy and t
 
 ## [‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN](https://news.un.org/feed/view/en/story/2026/12/1169000)
 
-via United Nations, UN Affairs · 2026-12-14, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-14, updated 2026-12-18
 
 As he prepares to step down after a decade at the helm of the United Nations, Secretary-General António Guterres addressed the General Assembly on Monday, reflecting on his work, the state of the world and the future of the Organization.
 
+## [El Niño threatens more than 2 million children in Burundi](https://news.un.org/feed/view/en/story/2026/12/1168996)
+
+via United Nations, Climate Change · 2026-12-14, updated 2026-12-18
+
+In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.
+
 ## [Serbia: UN official calls for investigation after deadly blast](https://news.un.org/feed/view/en/story/2026/12/1168995)
 
-via United Nations, Top Stories · 2026-12-14, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-14, updated 2026-12-18
 
 Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.
 
 ## [Syria finds two more suspected chemical bombs, watchdog tells Security Council](https://news.un.org/feed/view/en/story/2026/12/1169002)
 
-via United Nations, Top Stories · 2026-12-14, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-14, updated 2026-12-18
 
 Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.
 
 ## [World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship](https://news.un.org/feed/view/en/story/2026/12/1169001)
 
-via United Nations, Top Stories · 2026-12-14, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-14, updated 2026-12-18
 
 The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.
 
 ## [Security Council LIVE: Ukraine under fire](https://news.un.org/feed/view/en/story/2026/12/1168998)
 
-via United Nations, Top Stories · 2026-12-14, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-14, updated 2026-12-18
 
 Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the ground in Ukraine.
 
 ## [Escalating violence in Sudan’s Blue Nile displaces thousands](https://news.un.org/feed/view/en/story/2026/12/1168997)
 
-via United Nations, Top Stories · 2026-12-14, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-14, updated 2026-12-18
 
 Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.
-
-## [El Niño threatens more than 2 million children in Burundi](https://news.un.org/feed/view/en/story/2026/12/1168996)
-
-via United Nations, Climate Change · 2026-12-14, updated 2026-12-17
-
-In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.
 
 ## [Ireland West Airport to add Paris flights](https://www.rte.ie/news/2026/1214/1602837-air-france-ireland-west-routes/)
 
@@ -4158,7 +5292,7 @@ Emergency crews search rubble after deadly explosions at a Serbian munitions fac
 
 ## [Brother Sabé: Without Christians, Syria would lose its identity](https://www.vaticannews.va/en/church/news/2026-12/syria-marist-brother-sabe-christian-identity-current-situation.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 Syria’s Christian community fears for its survival in the country, as a persistent climate of violence, an economic crisis, and delays in reconstruction are driving people to despair and into exile. Yet Syrian Christians still want to believe in the future, according to Marist Brother Georges Sabé in Aleppo.
 
@@ -4184,7 +5318,7 @@ Israel's new government has voted to launch an independent state investigation i
 
 ## [Indonesia: Church calls for human-centered AI in spirit of Magnifica Humanitas](https://www.vaticannews.va/en/church/news/2026-12/indonesia-delitua-conference-ai-magnifica-humanitas.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 An international seminar in North Sumatra, Indonesia, brings together 550 participants to explore how artificial intelligence can serve evangelization while safeguarding human dignity and authentic relationships.
 
@@ -4226,7 +5360,7 @@ The post [Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations](https://
 
 ## [Zambia: Mercedarian Missionaries of Berriz celebrate 100 years of missionary life (1926–2026)](https://www.vaticannews.va/en/africa/news/2026-12/zambia-mercedarian-missionaries-of-berriz-celebrate-100-years-o.html)
 
-via Vatican News · 2026-12-14, updated 2026-12-17
+via Vatican News · 2026-12-14, updated 2026-12-18
 
 The Mercedarian Missionaries of Berriz (MMB) Sisters recently celebrated 100 years of their foundation with a solemn and colourful Holy Mass of thanksgiving to God for the gift of faith and the Sisters' unwavering vocation and commitment in the Catholic Diocese of Solwezi.
 
@@ -4384,7 +5518,7 @@ Lee Majors, best known for starring in The Fall Guy and The Six Million Dollar M
 
 ## [Future Cardinals express gratitude, pledge faithful service to Pope](https://www.vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Several Cardinals-elect express their gratitude to Pope Leo XIV for their appointment and pledge to serve the Pope and the Church with fidelity and dedication.
 
@@ -4392,7 +5526,7 @@ Several Cardinals-elect express their gratitude to Pope Leo XIV for their appoin
 
 ## [Pope Leo at St. Lucy Parish: ‘Life is a beautiful adventure’](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Visiting the Parish of St. Lucy in Rome on its patronal feast, Pope Leo XIV answers questions from children and encourages them to move forward with the courage of “lions” and to serve others, “because this gives meaning to our lives.”
 
@@ -4400,7 +5534,7 @@ Visiting the Parish of St. Lucy in Rome on its patronal feast, Pope Leo XIV answ
 
 ## [Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Pope Leo XIV celebrates Mass at Rome’s Parish of Saint Lucy and invites the faithful to rediscover the value of silence and prayer in a world “seemingly far from God, yet still thirsting for truth and goodness.”
 
@@ -4408,7 +5542,7 @@ Pope Leo XIV celebrates Mass at Rome’s Parish of Saint Lucy and invites the fa
 
 ## [Cardinal Nemet: Pope’s prayers give Serbia hope and strength](https://www.vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 As Pope Leo XIV calls for prayers after an explosion in Serbia, Cardinal Ladislav Nemet, Archbishop of Belgrade, expresses appreciation for the Pope’s closeness.
 
@@ -4564,102 +5698,6 @@ via Korea Times · 2026-12-13
 
 Eight senior public officials from seven countries have completed an 11-week training program organized by the University of Seoul’s Graduate School of International Urban Sciences, the university said. The graduate school held a completion ceremony Dec. 2 for the officials who took part in the 2026 Global Urban Leaders Program (GULP), which began Sept. 7. The participants, who formed the program’s fifth cohort, came from seven countries: the Philippines, Indonesia, Timor-Leste, Bhutan, Mexico, Sri Lanka and Kenya. GULP is an invitation-based training program for senior officials from central and local governments in developing countries. Through lectures and field visits, participants studied Seoul’s key urban policies, including urban planning, public housing, smart transportation, water supply and sewage systems and digital administration. The ceremony was organized to share the program’s outcomes and lay the groundwork for cooperative projects between Seoul and cities overseas. During the ceremony, the officials presented project proposals they had developed during the program
 
-## [Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set](https://www.koreatimes.co.kr/world/20261213/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-KYIV, Ukraine — Ukrainian President Volodymyr Zelenskyy said Saturday that he had again invited U.S. President Donald Trump to Ukraine. The invitation came a day after Trump said Russian leader Vladimir Putin had agreed to two short holiday ceasefires and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week. In a social media post in the early hours of Saturday, Zelenskyy said he wanted Trump to “see and hear for himself what Ukrainians really think.” Trump has not visited Ukraine during either of his terms as president, though his envoys Steve Witkoff and Jared Kushner went to Kyiv in September for peace talks. Zelenskyy said the chance of a Christmas and New Year truce showed “how much can happen when America wants it," adding that Trump “understands how challenging this wartime winter is.” Trump announced the deal on Friday after a call with Putin. Trump’s announcement, which made no mention of Zelenskyy, underscores his strategy to try to find a breakthrough by leaning on his relationship with Putin, whom he greeted as “my f
-
-## [Richest 20% of Korean households hold 65.5% of total household wealth: data](https://www.koreatimes.co.kr/economy/20261213/richest-20-of-korean-households-hold-655-of-total-household-wealth-data?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Korea's wealthiest 20 percent of households accounted for 65.5 percent of total household net assets in 2026, data showed Sunday, underscoring a widening wealth gap amid rising real estate prices. The group's share of total household net assets rose 5.5 percentage points from 2017, according to the Ministry of Data and Statistics. The data showed the top 20 percent of households saw their net assets rise at an average annual rate of 6.2 percent from 2017 to 2026, while the four other quintiles all saw their shares of total net assets decline. Average net assets per household in the top quintile rose from 946.7 million won to 1.63 billion won over the period, making it the only group to post annual growth exceeding the overall average of 5.2 percent. Experts said rising real estate prices appear to have contributed significantly to the widening wealth gap. The data showed the top 20 percent of households saw the value of their real estate holdings rise at an average annual rate of 6.3 percent from 2017 to 2026, while the corresponding growth rates for the bottom two quintiles stood at just
-
-## [Police to launch special 3-month crackdown on drugs](https://www.koreatimes.co.kr/southkorea/law-crime/20261213/police-to-launch-special-3-month-crackdown-on-drugs?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Police said Sunday they will launch a special crackdown on drugs this week amid growing concerns over drug offenses among young people, particularly those in their 20s and 30s. National Police Agency Commissioner General Kim Jong-chul vowed all-out efforts to combat drug crimes and urged the public to report suspected drug offenses to police. "Drugs are no longer an issue only limited to a certain class or a place and they are penetrating people's everyday lives in various forms and through various means," Kim said. "We will lead an all-out war against drug crimes." The crackdown, set to begin Monday and run through March 31, comes nearly two weeks after President Lee Jae Myung called for a government-wide effort to combat drugs and make South Korea a country with "zero drugs." Lee said at a government meeting on Nov. 30 that more than 23,000 people were apprehended on drug-related charges in 2025, nearly double the figure recorded a decade earlier. He also said people in their 20s and 30s accounted for about 60 percent of drug offenders, while the number of teenage drug offenders had su
-
-## [LG Display to showcase displays for humanoid robot face at CES 2027](https://www.koreatimes.co.kr/business/companies/20261213/lg-display-to-showcase-displays-for-humanoid-robot-face-at-ces-2027?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-LG Display will showcase its display technologies for humanoid robot faces at CES 2027 next month, expanding its business beyond traditional display markets into robotics and other mobility applications. The company said it will unveil “Real-Face Display” for humanoid robots at CES 2027, slated for Jan. 6-9 in Las Vegas. The Real-Face Display is a 3D display specifically designed for humanoid robot faces and won the CES 2027 Innovation Award in the Robotics category for its optical technology that creates lifelike visuals, enabling more natural facial expressions and emotional interactions between humans and humanoid robots. Conventional humanoid face displays were designed with simple curved surfaces, limiting their ability to render subtle facial expressions and detailed user interfaces. LG Display said its technology enables delicate changes in facial expressions through software control alone, without additional hardware or structural modifications. The display also features eye-tracking technology, allowing the robot’s facial expressions and gaze to respond naturally to the us
-
-## [Trump to host G20, Xi dinner at his golf club](https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-DORAL, United States — Donald Trump prepared Sunday to host G20 leaders for a summit at his Miami golf club, with Ukraine, trade tensions and dinner with China's leader all on the U.S. president's plate. Weakened at home by the Democratic rout of the Republicans in the U.S. midterms, Trump will be seeking to show he is still a force to be reckoned with on the world stage. Trump is hosting the G20 at his Doral National club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed earlier this year. The choice of venue has sparked accusations of a conflict of interest between the presidency and billionaire Trump's family businesses. Several foreign delegations have opted not to stay there. "We have a great group in Miami. We've got the whole deal happening," Trump told reporters as he departed the White House on Saturday. "A lot of good subjects are going to be discussed." But U.S. officials are downplaying the chances of any breakthroughs from Trump's "small bilateral dinner" with Chinese President Xi Jinping at the end of the G20 on Tu
-
-## [Seoul punk band Gallus Alice reunites again](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261213/seoul-punk-band-gallus-alice-reunites-again?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Gallus Alice went through the typical trajectory of an expat band in Korea: get together, start playing shows, and then just as they gain momentum, a member leaves and the band goes on hiatus. As an extra parting gift, the band released their first recordings of original material right after their last show. And when the departing member returns for a visit, the band plays a reunion show. All that is pretty typical for a band formed in 2023. What's unusual in Gallus Alice's case is that they're already planning for their second reunion show, and it's been less than a year since their farewell show. "There is no ending!" Pete Wilson, the band's lead vocalist and bassist, told The Korea Times. "We saw in the summer that we can tighten up in an afternoon and play to the level people have come to expect!" So why do he and his wife Jill keep returning to Korea? "We keep coming back to Korea because it feels like home!" Wilson said. "Our six years here were really formative. We made so many friends, seized job opportunities and engaged in creative pursuits that would have progressed at a glaci
-
-## [Samsung Electronics to map out 2027 business strategy at global meetings](https://www.koreatimes.co.kr/business/companies/20261213/samsung-electronics-to-map-out-2027-business-strategy-at-global-meetings?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Samsung Electronics Co. is set to begin a series of global strategy meetings this week to map out its business plans for 2027, with a focus on improving profitability and nurturing new growth businesses amid global economic uncertainty, industry sources said Sunday. The South Korean tech giant's device experience (DX) division, which oversees its consumer electronics and mobile device businesses, plans to kick off a three-day meeting on Wednesday, while its device solutions (DS) division in charge of the crucial chip business will hold its meeting on Dec. 23. Samsung Electronics' divisions hold global strategy meetings every June and December to share the latest developments in key regions and sectors and set business strategies. More heads of overseas subsidiaries and regional chiefs are expected to attend the DX division's meeting in person instead of virtually, apparently reflecting the growing challenges facing the DX division due to soaring production costs amid high chip prices, the sources said. In the third quarter, the DX division posted an operating loss of 800 billion won ($60
-
-## [Lee leaves for Miami to attend G20 summit](https://www.koreatimes.co.kr/southkorea/politics/20261213/lee-leaves-for-miami-to-attend-g20-summit?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-President Lee Jae Myung left for the United States on Sunday to attend the Group of 20 (G20) summit in Miami, where he could hold bilateral talks with U.S. President Donald Trump. Upon arriving in Miami on Sunday (local time), Lee is scheduled to meet with members of the Korean community before attending the two-day summit hosted by Trump beginning Monday. During the first session of the summit on Monday, Lee is expected to speak on growth and deregulation and later attend a reception and dinner hosted by Trump. During a separate session the following day, Lee is scheduled to deliver remarks on energy issues and attend the closing ceremony. The G20 summit comes just days after Seoul and Washington agreed to resume talks on key security issues, including Korea's pursuit of nuclear-powered submarines. A senior presidential official recently said at a press briefing that Cheong Wa Dae is seeking bilateral talks with leaders of major countries on the sidelines of the G20 gathering. Lee and Trump last met in September on the sidelines of the U.N. General Assembly in New York, where they discuss
-
-## [Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration](https://www.koreatimes.co.kr/world/20261213/vance-tells-fortune-100-ceos-that-trump-won-the-argument-on-immigration?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-DORAL, Fla. — Vice President JD Vance told corporate leaders on Saturday that President Donald Trump has already left an indelible mark on the U.S. debate over immigration , offering a fulsome defense of the Republican administration's hard-line immigration policies just weeks after Republicans were trounced at the polls. Vance, who is weighing a 2028 run for the White House, urged a group of Fortune 100 leaders gathered ahead of the Group of 20 leaders’ summit near Miami to embrace Trump’s brand of economic populism or face increasing pressure from disenfranchised Americans and the political left. Part of his prescription was for CEOs to give employees stock so they share in profits and to “fill your jobs with Americans before you even think to look overseas.” The vice president said that Trump has shifted the tenor of the debate across party lines on immigration. “I see Democrats joining Republicans in voicing skepticism about open borders,” Vance told the group of CEOS that included Anthropic's Dario Amodei, JPMorgan Chase's Jamie Dimon and IBM's Arvind Krishna. “I see
-
-## [Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack](https://www.koreatimes.co.kr/world/20261213/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-nyc-subway-attack?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-NEW YORK — Thousands of demonstrators turned out to rallies, marches and vigils across the country on Saturday, demanding accountability and change as they honored a Chinese immigrant who was beaten to death by youths in the New York City subway in a crime that has sparked global outrage. More than 100 events were planned from Anchorage, Alaska, to Brooklyn, New York, where Liang Jiecai was attacked the day before Thanksgiving. At the subway station where the attack happened, people held up white flowers and candles, chanting, “We are Jacky.” Speakers urged the crowd to celebrate Liang's life and demanded accountability for his death. In downtown Los Angeles, demonstrators waved American flags and signs that said “Stop Asian Hate” and “Justice for Jacky Liang.” The crowd observed 42 seconds of silence in honor of the 42-year-old slain chef. ‘It could have been one of us’ Several thousand people gathered in Boston near the Massachusetts State House before marching to Chinatown. They carried portraits of Liang and signs saying “No excuses for murder” and other defiant
-
-## [Hagwon Hub helps English teachers and employers find the right fit](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261213/hagwon-hub-helps-english-teachers-and-employers-find-the-right-fit?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-There's never been more information out in the world about Korea, but how much of it can be trusted? Especially for people coming here to work, where do you look? To help those coming here to teach English, Zyairah Yetts decided to open Hagwon Hub, an online platform and app that offers researched information, job postings and community connections. "I built it because I saw a gap. First a gap in communication, then in expectations, then in trust," Yetts told The Korea Times. "I believe teachers deserve clarity before they commit to a major life change, academies deserve teachers who are aligned with their culture and expectations and students benefit most when teachers feel secure enough to stay." Yetts, who originally came to Korea as an exchange student, is no stranger to Korea's English hagwons, or private academies. Over the course of six years, she's worked at four hagwons — though one of those was only for a short time. "We weren't a good fit for each other," she said of the experience. "Back then I didn't have close people here and wasn't really part of the teacher community,
-
-## [Thousands join Tel Aviv rallies for and against new Israeli government](https://www.koreatimes.co.kr/world/20261213/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-TEL AVIV — Thousand of Israelis gathered in Tel Aviv on Saturday for rival rallies in support of and against the new government of Prime Minister Gadi Eisenkot, with ousted leader Benjamin Netanyahu calling for people to "make your voices heard." Netanyahu had called on his supporters to gather at Tel Aviv's Kaplan Street, a particularly symbolic choice given that in 2023 it saw some of Israel's largest-ever protests against his plan to weaken the independence of the judiciary. "I want to tell you: I am with you, I will continue to stand with you, and I will continue to lead you," the former prime minister said in a video statement. "To all Israeli citizens listening to me now, I say: Get up and make your voices heard. Rise up and make your cries heard. Tonight proves that if they thought they could establish this government of deception and that the public would remain silent, they were wrong," he added. His right-wing supporters waved Israeli flags and yelled slogans, with an AFP journalist at the scene reporting hearing chants of "Death to Arabs" among the crowd. Hundreds of proteste
-
-## [Sinchon looks to indie roots to give young artists place to grow](https://www.koreatimes.co.kr/southkorea/others/20261213/sinchon-looks-to-indie-roots-to-give-young-artists-place-to-grow?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Sinchon, once a defining center of youth culture in Seoul, is getting a new creative hub as one district tries to turn its indie music scene into a springboard for young artists, cultural planners and aspiring entrepreneurs. Seodaemun District opened the Sinchon Youth Creative Lab, known as SYNC-X, on Thursday, relocating its existing youth support center from Namgajwa-dong to Yonsei-ro in the university neighborhood. The new facility is designed to give young people space to develop projects, collaborate and turn creative ambitions into professional opportunities. Sinchon, home to Yonsei University and several other colleges, has long been associated with student life, live music and independent culture. But the district is seeking to build on that legacy by giving young creators more than performance spaces, connecting them with production resources, local venues and potential employers. The center is the first step in the district's broader Seodaemun Youth Network Center initiative, or SYNC. It offers shared workspaces, audio and video equipment, and facilities for performances, lect
-
-## [\[MORNING CALM TALES\] 1997, the year the bottom fell out](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261213/morning-calm-tales-1997-the-year-the-bottom-fell-out?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-When the summer of 1997 rolled around, several of my colleagues at Yonsei University were surprised to learn that we would not be teaching a business program that we had taught the previous two summers. It was one of those special deals where we picked up a little extra cash in addition to our regular salary by teaching a course to employees from Halla Group. There was no explanation, only that the class would not be offered. Later, we would learn that Halla Group was one of the first casualties of the Asian financial crisis. In a regular conversation class that summer, one of my students, whose husband worked at a Kia manufacturing plant, passed around a petition for her classmates to sign. The petition was to protect the employee’s rights at this plant, which was about to lay off many of its workers, including this student’s husband. Kia was another casualty of the financial crisis. While we read about what was happening in Thailand, no one imagined that things would be as bad in Korea. And then, in October, the bottom fell out. For as long as I had been in Korea, the exchange rat
-
-## [Migratory birds offer compelling reason to visit Suncheon Bay in winter](https://www.koreatimes.co.kr/lifestyle/20261213/migratory-birds-offer-compelling-reason-to-visit-suncheon-bay-in-winter?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-SUNCHEON — The long-necked birds are pecking away so relentlessly at the barren rice paddies that one might worry their necks will begin to ache. According to the guide, they are searching for snails living in the paddies and grains of rice left behind after the harvest. The white plumage on their heads and necks highlights their movements, while the feathers below their shoulders are a deep charcoal. These hooded cranes are slender and elegant, with the form of ordinary cranes but reversed coloring. In recent years, they have chosen Suncheon Bay in South Jeolla Province as their wintering ground. Suddenly, as if on cue, the birds all take flight at once. The flock is so enormous that the mountain behind the rice paddies is almost obscured by the spectacle of hundreds of hooded cranes flying in formation. At dusk, the cranes make their way back to the nearby tidal flats, where they spend the night. The homeward flight is the avian equivalent of rush-hour traffic as they return after a long day of searching for food. Hooded cranes, now a winter attraction at Suncheon Bay, just as the
-
-## [Star soloists to bring complete-cycle performances for 2027 Beethoven bicentenary](https://www.koreatimes.co.kr/entertainment/20261213/star-soloists-to-bring-complete-cycle-performances-for-2027-beethoven-bicentenary?utm_source=rss)
-
-via Korea Times · 2026-12-13
-
-Next year will be all about Ludwig van Beethoven (1770-1827). Marking the 200th anniversary of his death, orchestras and performers at home and abroad are planning a series of complete-cycle performances of his symphonies, concertos and sonatas. Despite losing his hearing, Beethoven continued composing and left behind more than 720 works, including nine symphonies and 32 piano sonatas. Some programs go beyond simply performing his music, seeking to shed new light on his artistic legacy. The Korean National Symphony Orchestra (KNSO), for example, will devote its final subscription concert of the season to works by later composers inspired by Beethoven, rather than performing any of Beethoven's own music. Overseas, the Stockholm Concert Hall in Sweden will pair his symphonies with works by female composers, while the Gewandhaus in Leipzig, Germany, will premiere a new work based on one of his unfinished overtures. The KNSO's Dec. 3 concert next year is titled “A Tribute to Beethoven.” It will open with Unsuk Chin's "Subito con Forza," inspired by Beethoven's "Coriolan Overture" and o
-
 ## [Tóibín calls on Health Minister to correct Dáil record](https://www.rte.ie/news/politics/2026/1213/1602757-minister-health-record/)
 
 via RTÉ News · 2026-12-13, updated 2026-12-14
@@ -4686,7 +5724,7 @@ Israel's new Foreign Minister Yair Lapid has said he plans to restore full diplo
 
 ## [Treating malnutrition, one child at a time in central Haiti](https://news.un.org/feed/view/en/story/2026/12/1168986)
 
-via United Nations, Top Stories · 2026-12-13, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-13, updated 2026-12-18
 
 Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.
 
@@ -4710,7 +5748,7 @@ Ukraine's Volodymyr Zelensky urged world leaders today to remember Moscow starte
 
 ## [Pope Leo: May our hearts be filled with God's light shining on our world](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 In his reflections before leading the Sunday Angelus, Pope Leo encourages us to open our hearts to the Lord to become "rooms filled with light, illuminated by grace" so that "our words and actions" may be "windows" through which the radiance of God's goodness shines upon the world.
 
@@ -4724,7 +5762,7 @@ Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was "seriousl
 
 ## [Pope prays for victims of floods in Latin America, blast in Serbia](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Pope Leo XIV prays for the victims of an explosion in the Serbian capital of Belgrade and for those affected by heavy rains and flooding in Latin America.
 
@@ -4732,7 +5770,7 @@ Pope Leo XIV prays for the victims of an explosion in the Serbian capital of Bel
 
 ## [Pope Leo XIV to create 7 new Cardinals in February](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Pope Leo XIV announces that he will create seven new Cardinals on February 22 at the start of the Consistory of Cardinals.
 
@@ -4746,7 +5784,7 @@ The US did not back the continuation of a UN mission involving Ireland because "
 
 ## [Pope appoints Archbishop Brown as new Apostolic Nuncio to Australia](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html)
 
-via Vatican News · 2026-12-13, updated 2026-12-17
+via Vatican News · 2026-12-13, updated 2026-12-18
 
 Pope Leo XIV appoints Archbishop Charles John Brown as the new Apostolic Nuncio to Australia.
 
@@ -4944,7 +5982,7 @@ Paddy and Laura talk about what will be in Andy Burnham's ten-year plan next wee
 
 ## [Our Lady of Guadalupe: Pope speaks by phone with President of Mexico](https://www.vaticannews.va/en/pope/news/2026-12/our-lady-of-guadalupe-pope-speaks-by-phone-president-mexico.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 On the Feast of Our Lady of Guadalupe, patroness of Mexico, Pope Leo reaffirms his closeness to the Mexican people. Topics discussed during the conversation included the broader socio-political situation in the region, with particular attention to the repercussions of conflicts and to crime linked to drug trafficking.
 
@@ -4952,7 +5990,7 @@ On the Feast of Our Lady of Guadalupe, patroness of Mexico, Pope Leo reaffirms h
 
 ## [Pope: The Nativity scene is a living sign of hope and light for our world](https://www.vaticannews.va/en/pope/news/2026-12/pope-nativity-scene-is-living-sign-of-hope-light-for-our-world.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Pope Leo XIV sends a telegram to the organizers, participants and performers taking part in the fifth edition of Rome’s Living Nativity Scene, held in the square in front of the Basilica of Saint Mary Major and the surrounding streets. He expresses his hope that the event will be a reminder “that Jesus, the Prince of Peace, continues to be born today in our hearts”.
 
@@ -4970,204 +6008,6 @@ via RTÉ News · 2026-12-12, updated 2026-12-14
 
 A baby was delivered by emergency caesarean at a Gaza hospital overnight after the child's mother was killed following an ⁠Israeli air strike, according to a doctor at the hospital.
 
-## [Blasts at Serbian defense facility cause deaths, 700 injured](https://www.koreatimes.co.kr/world/20261212/blasts-at-serbian-defense-facility-cause-deaths-700-injured?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-BARIC, Serbia — A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, injuring around 700 people, killing an unknown number of others, and causing widespread damage in nearby residential areas. The initial explosion occurred at around 3 a.m. (0200 GMT) and was followed by several secondary blasts. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to Reuters witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defense and chemical manufacturing company, located in Baric, roughly 20 km (12 miles) southwest of central Belgrade. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defense materials for military and civilian use. "There are fatalities," Luka Causic, the head of the d
-
-## [Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well](https://www.koreatimes.co.kr/world/20261212/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-BEIJING — Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 – shortly after U.S. investigators interviewed her about allegations of smuggling of advanced Nvidia artificial-intelligence chips into China. But Huang stayed deeply involved in Singapore-based Megaspeed's business for months while running a closely affiliated company in Shanghai, according to two people with direct knowledge of the matter and company records reviewed by Reuters. Employees at the firm, Shanghai Longteng Zhisuan Data Group, called her "Boss Huang," one of the people said, and daily handled customers and orders for Megaspeed servers and cloud-computing services. While she had no official title, Huang effectively controlled Longteng until May, when she was ousted by a rival in a power struggle, according to the two people with knowledge of the dispute, along with company messages from Huang and the executive who forced her out. Both sources said they understood that Huang, before the clash, still re
-
-## [Isaac Toast delivery apps booming after viral video by hardworking part timer](https://www.koreatimes.co.kr/lifestyle/20261212/isaac-toast-delivery-apps-booming-after-viral-video-by-hardworking-part-timer?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-A video showing a part-time worker preparing toast and carrying out other tasks at work has gone viral, drawing a surge of delivery orders and in-store customers to Isaac Toast outlets across Korea. The rush has left some stores unable to accept additional delivery orders. As of Saturday, some Isaac Toast outlets were listed as "preparing" on major delivery apps, including Baedal Minjok and Coupang Eats. While these stores were not accepting delivery orders through the apps, customers could still visit in person and place pickup orders, according to the platforms. An Isaac Toast outlet in Seoul visited on Friday was listed as "preparing" on delivery apps but remained open to walk-in customers. A number of outlets, including this one, were reportedly overwhelmed by a simultaneous influx of delivery orders and in-store customers, leaving them unable to take additional delivery orders through the apps. The toast chain has been enjoying a surge in popularity after a video posted on social media by a part-time worker in her fourth year at the company attracted widespread attention. The worker
-
-## [Protesters urge Japan to extend free education policy to Korean schools for 13th straight year](https://www.koreatimes.co.kr/foreignaffairs/20261212/protesters-urge-japan-to-extend-free-education-policy-to-korean-schools-for-13th-straight-year?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-"Japan must extend its free education policy to Korean schools!" "The right to education for students at Korean schools, too." At noon on Friday, members of the civic group Mongdang Pencil, which supports Korean schools in Japan, staged the 595th weekly relay-style, one-person protest in front of the Japanese Embassy in Seoul's Jongno District, calling on the Japanese government to extend its free tuition program for high schools and free early childhood education and childcare to Korean schools. As the winter rain subsided and temperatures dropped, participants held placards and signs, appealing to passersby during the lunch hour to recognize the discrimination faced by Korean schools. Korean schools in Japan are schools established by ethnic Koreans who remained in Japan after Korea's liberation from Japanese colonial rule in 1945, with the aim of teaching their children the Korean language and history. According to Mongdang Pencil, as of 2022, there were around 60 such schools across Japan, with approximately 7,000 students. Most are descendants of first-generation Korean residents i
-
-## [Did you know Syngman Rhee's first Cabinet included a woman commerce minister?](https://www.koreatimes.co.kr/southkorea/20261212/did-you-know-syngman-rhees-first-cabinet-included-a-woman-commerce-minister?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-The establishment of the First Republic in 1948 was an epoch-making event that brought an end to the Korean Peninsula's centuries-old monarchical system and ushered in a democratic republic for the first time. The series of steps that laid the foundation for a new nation — drafting a constitution, forming a government and establishing a National Assembly on the impoverished ruins of a country that had just emerged from Japanese colonial rule — marked the beginning of the Republic of Korea. Looking back on and understanding the arduous process is no easy task, even for a country that has since risen to join the ranks of advanced economies. In his book "The Republic's First Steps," author Sung Si-young, who holds a doctorate in public administration from Seoul National University and currently serves as a senior editor at the Hankook Ilbo, examines the politics and administration of the early Syngman Rhee government during the first two years of the First Republic, from the establishment of the government to just before the outbreak of the 1950-53 Korean War. The book builds a detaile
-
-## [US Congress passes funding bill to avert Christmas shutdown](https://www.koreatimes.co.kr/world/20261212/us-congress-passes-funding-bill-to-avert-christmas-shutdown?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-WASHINGTON — The U.S. Congress passed legislation Friday to avert a holiday-season government shutdown, clearing the final legislative hurdle just hours before a midnight deadline following days of acrimonious negotiations. The Senate approved the House-passed measure to keep most federal agencies funded until March 19, with President Donald Trump expected to sign it before or shortly after the funding cutoff, ensuring any lapse would be brief. The vote brought Washington to the brink of avoiding another disruptive shutdown, barely a year after a record 43-day closure left hundreds of thousands of federal workers without pay and disrupted public services. Trump had signaled his support hours before the vote, easing fears of prolonged disruption to federal services and holiday travel. A brief lapse in funding need not interrupt government operations. The White House budget office can delay ordering agencies to begin shutdown procedures if new funding appears imminent. The Senate had voted overwhelmingly earlier Friday to advance the legislation, but the final vote was held up by procedur
-
-## ['The Great Escape' returns to strong fan interest despite prerelease controversy](https://www.koreatimes.co.kr/entertainment/20261212/the-great-escape-returns-to-strong-fan-interest-despite-prerelease-controversy?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-After a long wait, "The Great Escape" has returned. Although the show faced pressure ahead of its release following Ko Kyung-pyo’s drunk driving controversy, it has continued to draw steady interest from longtime fans since premiering. Released on Dec. 2, the Tving original "The Great Escape: Urban Legends" is a mystery variety show in which cast members are trapped inside bizarre urban legends and attempt to escape by uncovering clues. First introduced on tvN in 2018, "The Great Escape" carved out a distinct niche by adapting escape-room games for television. The series set itself apart from traditional studio variety shows by having cast members move across massive sets and multiple spaces to find clues and solve puzzles under tight constraints. The series ran for four seasons on tvN through 2021 before moving to Tving with "The Great Escape: The Story." It has now returned with a new season that combines its familiar escape-room format with urban legends. Rather than simply solving puzzles to escape confined spaces, the cast members must also uncover the rules and secrets behind t
-
-## [Jeon Do-yeon eyes 2nd global breakthrough with historic awards run](https://www.koreatimes.co.kr/entertainment/20261212/jeon-do-yeon-eyes-2nd-global-breakthrough-with-historic-awards-run?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-“Some people may say I have reached the pinnacle once again. But I want to take time to challenge myself. There are still so many sides of me that I haven't shown. I will continue to strive to improve.” Actor Jeon Do-yeon said this through tears of emotion after receiving the Woman in Film of the Year Award at the 2026 Women in Film Korea Festival recently. Having earned acclaim both at home and internationally for "Possible Love," Jeon is embarking on a second major career breakthrough following her rise to international prominence as the “Queen of Cannes.” Her acceptance speech reflected her determination not to rest on her laurels and her sense of responsibility as an actor. Jeon is making history as she continues her campaign for the 99th Academy Awards. She became the first Asian actor to win the Best Actress award from the New York Film Critics Circle, followed by another acting honor from the Los Angeles Film Critics Association. With these wins, she has secured acting awards from two of the three major U.S. film critics associations, further cementing her presence on th
-
-## [College students rise up against chief justice's impeachment](https://www.koreatimes.co.kr/southkorea/society/20261212/college-students-rise-up-against-chief-justices-impeachment?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-Students at major universities are speaking out against the ruling party-led impeachment of Supreme Court Chief Justice Jo Hee-de, calling for the protection of judicial independence and separation of powers. Students from Korea University and Seoul National University have released public statements opposing the impeachment, after the National Assembly approved the motion citing Jo's alleged failure in protecting judicial authority during former President Yoon Suk Yeol's short-lived martial law bid in December 2024. Jo has been suspended from his job since Thursday and the Constitutional Court has begun proceedings to review the case. Kim Seo-young, former head of the Korea University Student Council, has put up a handwritten wall poster at the campus criticizing the impeachment move and urging the National Assembly to halt its push and the Constitutional Court to issue a swift ruling. Kim was serving as the council's president at the time of the martial law crisis and had led a general student assembly condemning Yoon over the decree. She argued in the poster that impeachment is not a v
-
-## [US defense official makes unannounced visit to S. Korea amid OPCON focus](https://www.koreatimes.co.kr/southkorea/defense/20261212/us-defense-official-makes-unannounced-visit-to-s-korea-amid-opcon-focus?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-A senior U.S. defense official made an unannounced visit to South Korea earlier this week, informed sources said Saturday, a trip likely focused on coordinating Seoul's retaking of wartime operational control (OPCON) from Washington ahead of expected ministerial talks. John Noh, assistant secretary of defense for Indo-Pacific security affairs, was in Seoul on Friday, a government official here said, without providing further details. Noh likely met with his South Korean counterpart, Deputy Defense Minister for Policy Kim Hong-cheol, to fine-tune details on alliance issues, primarily the OPCON transition that has been high on the agenda in the allies' talks. Seoul is seeking to speed up the OPCON transfer process under the Lee Jae Myung administration, which runs through 2030, with the aim of wrapping up negotiations and setting a target year for the full transition before his term ends. Washington, however, has been cautious about accelerating the transfer over political timelines, maintaining that the transition should be based on assessments of South Korea's capabilities under mutually
-
-## [Korea's drone systems draw Finnish interest as 2 countries deepen defense ties](https://www.koreatimes.co.kr/foreignaffairs/20261212/koreas-drone-systems-draw-finnish-interest-as-2-countries-deepen-defense-ties?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-Finland was impressed by the wide range of technologies showcased by Korean defense companies at the K-DEX 2026 exhibition, with particular interest in LIG D&A's uncrewed aerial systems, a senior Finnish defense official said, expressing hope for deeper industrial cooperation between the two countries. "We know the high level of engineering in Korea, so I was really interested to see what kind of products Korean companies have," Janne Kuusela, permanent secretary of Finland's Ministry of Defence, told The Korea Times at the Finnish Embassy in Seoul, Friday. Kuusela, who attended the exhibition as part of a Finnish national pavilion, met with Hyundai Rotem, which exports the K2 tank, and expressed particular interest in "LIG D&A's uncrewed aerial and counter-aerial systems." "These are things we all need now. I found it very interesting to see what they have to offer," he said. New avenues for cooperation Finland signed two memorandums of understanding (MOUs) with Korean defense authorities during K-DEX, opening new channels for bilateral cooperation. The first, signed between the Finnish M
-
-## [\[RESTAURANT OF THE WEEK\] Martin's Kitchen, another reason to love Ilsan](https://www.koreatimes.co.kr/southkorea/globalcommunity/20261212/restaurant-of-the-week-martins-kitchen-another-reason-to-love-ilsan?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-I could count on one hand the number of times I've ventured out to Ilsan, a satellite city located in Goyang, Gyeonggi Province. Now that the GTX-A makes the trip to Ilsan's KINTEX reachable in less than 20 minutes, suddenly the area is much more accessible. My first trip on the deep-underground high-speed train was for a visit to Martin's Kitchen, a Swiss restaurant in Ilsan's Bamridan-gil area (another one of the nation's dozens of trendy areas nicknamed after Seoul's Gyeongnidan neighborhood). True to its name, the restaurant features a massive kitchen, which is entirely viewable through glass from the restaurant floor, for those who are curious to see how the sausage is made. This is where everything served is made, from the sausages to the sauerkraut and breads. It seems like the work of a culinary expert who has nothing left to prove, who just designed his own restaurant based on how he wants to work. Martin himself, full name Martin Muller, the Swiss chef behind this great little establishment, has been part of Korea's restaurant scene for decades. A 13-year-old article says he h
-
-## [Warm up winter with spicy pepper, sweet pumpkin jeon](https://www.koreatimes.co.kr/lifestyle/travel-food/20261212/warm-up-winter-with-spicy-pepper-sweet-pumpkin-jeon?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-"Jeon" are one of the most popular foods in Korean cuisine, appearing at celebratory banquets and ritual tables. Iconic and beloved, they’re a comfort food on rainy days and a quick addition to any meal. Encompassing a wide variety of pan-fried foods, from meat and shellfish dipped in egg batter to pancakes stuffed with vegetables and protein, jeon's unifying characteristic is some kind of batter to hold the ingredients together and cooking in a shallow pan of oil. Popular jeon include “kimchi jeon,” a mix of chopped cabbage kimchi and batter, “gamja jeon,” made with shredded potatoes, and the grande dame of them all, “haemul pajeon” — a battered mix of seafood like shrimp, squid and oysters laid over a bed of tender green onions. There are hundreds of different recipes for jeon, varying by region and season. The two recipes here — along with a basic mix that you can put together at home in lieu of a premade store-bought version — are meant to highlight the versitility of jeon and provide some simple and quick recipes that help push back against winter's chill with
-
-## [N. Korea leader touts regional development progress during visit to new industrial complex](https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261212/n-korea-leader-touts-regional-development-progress-during-visit-to-new-industrial-complex?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-North Korean leader Kim Jong-un has expressed confidence in achieving regional growth during his visit to an event marking the completion of a new factory and leisure complex near Pyongyang, state media reported Saturday. Kim gave the speech the previous day at the ceremony in Kangnam County in southwestern Pyongyang, where the construction of a new light industry factory and a leisure complex has been completed, the Korean Central News Agency (KCNA) said. Kim noted the development marks a visible transformation representing the nationwide wave of openings of over 100 new facilities across the country, including factories, leisure towns, hospitals and offshore farms, calling them "reliable assets for independent regional development," the KCNA said. His attendance at the event marks his first public appearance since his state visit to China on Dec. 1-3. Accompanying him to the ceremony were his wife, Ri Sol-ju, and his daughter Ju-ae, along with other top officials. "The greatest success in implementing the regional development policy for this year is that we have recognized practical po
-
-## [Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France. Here's why](https://www.koreatimes.co.kr/world/20261212/ukraines-zelenskyy-says-hes-afraid-of-the-presidential-election-in-france-heres-why?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-PARIS — “Worried” and “afraid.” That’s how Ukraine’s Volodymyr Zelenskyy says he feels when he looks ahead to France’s presidential election. Whereas President Emmanuel Macron has steadfastly backed Ukraine against the full-scale Russian invasion about to enter a sixth year, leading candidates to replace him are signaling sharp shifts in French policy if they win. Marine Le Pen and her far-right nationalist party, the National Rally, say they would slash financial aid that has helped keep Ukraine afloat and funded purchases of air-defense systems, drones and other weaponry. On the far left, the party of Jean-Luc Mélenchon, currently Le Pen's leading challenger, has said that in power, it would continue financial support for Ukraine and supply weapons. But Mélenchon’s party also wants to gradually withdraw France from NATO, which could gut the military alliance and delight Russian President Vladimir Putin. Other presidential hopefuls accuse Le Pen and Mélenchon of caving to Russia. For Socialist Party candidate Raphaël Glucksmann, a far-left, far-right contest in the
-
-## [Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes](https://www.koreatimes.co.kr/world/20261212/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-KYIV — A car bomb in central Kyiv killed a general and three other people on Friday in a rare attack targeting top security personnel, which Ukraine said was a terrorist act by Russia aimed at destabilizing the country. Hours later, Russian strikes on two passenger buses in southeastern Ukraine's Zaporizhzhia killed at least 25 people, officials said. President Volodymyr Zelenskyy called those strikes "insane and savage". Brigadier General Serhii Sirchenko, who was awarded Ukraine's top honor, Hero of Ukraine, in 2023, was killed in the car blast, along with Lieutenant Colonel Bohdan Kalynyuk, Major Viktor Romanyuk and Serhii Ohiy, a former national guardsman, a law enforcement source said. Russia has not commented on the attacks, but denies targeting civilians. Moscow has accused Ukraine of targeting its senior military personnel, including in the capital, but this is the first such attack in Kyiv since Russia launched its full-scale war in 2022. "The Security Service of Ukraine considers today's explosion part of Russia's systemic policy aimed at destabilizing the social and political
-
-## [Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey](https://www.koreatimes.co.kr/foreignaffairs/20261212/over-half-of-americans-back-defense-of-s-korea-in-simultaneous-conflicts-involving-taiwan-survey?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-WASHINGTON — More than half of Americans believe the United States should defend South Korea in the event of potentially simultaneous conflicts involving South Korea and Taiwan, a survey showed Friday. According to the survey conducted by polling firm YouGov for the Korea Economic Institute of America (KEI), 40 percent of respondents said the United States should defend both South Korea and Taiwan in such a scenario, while 15 percent favored defending only South Korea. Another 10 percent supported defending only Taiwan, while 11 percent said the United States should defend neither and 23 percent were unsure. It also found that Americans would be seven percentage points less likely to support U.S. military intervention in a conflict over Taiwan if South Korea refused to grant U.S. forces access to its military bases and airspace than if it granted such access. The survey was conducted from Aug. 21 to Sept. 1 among 1,207 U.S. adults, with a margin of error of plus or minus 3.6 percentage points. To examine support for U.S. military intervention over Taiwan, researchers presented each res
-
-## ['En Route To' finds humor, warmth in story of teenage pregnancy](https://www.koreatimes.co.kr/entertainment/films/20261212/en-route-to-finds-humor-warmth-in-story-of-teenage-pregnancy?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-Teenage pregnancy is hardly an unfamiliar subject in Korean cinema, but Yoo Jae-in's directorial debut "En Route To" brings a fresh perspective to the sensitive topic through unexpected plot developments and witty humor. At its heart, the feature film is a warm story of two teenage girls who gradually learn to understand and support each other as they face difficult choices. "En Route To" centers on Yun-ji (Sim Su-bin), a high school student who becomes pregnant after becoming involved in an inappropriate relationship with her homeroom teacher. When the teacher cuts off contact with her after learning of her pregnancy, she decides to terminate her pregnancy and steals money from her roommate Kyung-sun (Lee Ji-won) to purchase abortion pills online. After discovering that Yun-ji has stolen her savings, Kyung-sun tracks her down. Despite their initial conflict over the money, the two girls work together to find a safe and affordable way to end Yun-ji's pregnancy. One of the movie's strengths is its balance of humor and serious themes. While addressing teenage pregnancy, abuse of power and p
-
-## [\[COVER STORY\] Can juries fairly judge sexual assault cases?](https://www.koreatimes.co.kr/southkorea/law-crime/20261212/cover-story-can-juries-fairly-judge-sexual-assault-cases?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-The sexual assault case against renowned musical actor Nam Kyung-joo has reignited debate over whether jury trials are an appropriate means of delivering justice in sex crime cases. Korea introduced the jury trial system in 2008 to give ordinary citizens a role in criminal proceedings, strengthen public trust in the judiciary and offer defendants another route to a fair trial. Unlike in the United States, jury verdicts in Korea are not legally binding, though judges generally respect them. However, legal experts question whether the system can ensure a fair assessment of sexual assault cases while protecting victims' rights. One of the biggest concerns is that jury trials can proceed over the objections of sexual assault victims. In August, the Seoul Central District Court granted Nam's request for a jury trial despite opposition from the victim's legal representatives, who raised concerns over secondary victimization. Nam was sentenced to 18 months in prison earlier this month following a unanimous guilty verdict by the seven-member jury. Sex crimes account for the largest share of jury
-
-## [Seoul's animal detectives use forensic science to solve mysterious pet deaths](https://www.koreatimes.co.kr/southkorea/environment-animals/20261212/seouls-animal-detectives-use-forensic-science-to-solve-mysterious-pet-deaths?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-When a dog or cat dies under suspicious circumstances, determining whether it was abused, injured or simply succumbed to disease can be difficult. Seoul has turned to veterinary forensics to find answers, using autopsies and laboratory testing to build scientific evidence in suspected animal cruelty cases. The Seoul Metropolitan Government's Research Institute of Public Health and Environment has examined 47 animal carcasses since September 2024, when it became the first local government in Korea to introduce a dedicated veterinary forensic investigation system. The program, now in its third year, has helped investigators distinguish deaths caused by external injuries from those resulting from disease or other internal conditions. Of the 47 cases examined through November this year, 21 deaths, or 44.7 percent, were attributed to internal causes such as infections and underlying illnesses. Another 13, or 27.7 percent, resulted from external injuries, while the causes of the remaining 13 could not be determined because the remains were too decomposed or incomplete for reliable examinatio
-
-## [Science meets art: Inside classrooms safeguarding Korea's past](https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261212/science-meets-art-inside-classrooms-safeguarding-koreas-past?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-BUYEO, South Chungcheong Province — Inside one classroom at the Korea National University of Heritage (KNUH), students in crisp white lab coats lean over illuminated tables, wielding scalpels and ultrasonic tools under magnifying lenses. In another studio just down the hall, apprentices sit quietly before wooden panels, concentrating every ounce of breath and discipline into a single, unbroken line from a fine-tipped brush. At the country’s only higher education institution dedicated to training in traditional arts, crafts and heritage transmission, keeping history alive takes two distinct forms: empirical science and centuries-old artisanship. Science of conservation In the Department of Conservation Science, students do not practice on replicas. Under the guidance of faculty, the students work directly authentic artifacts excavated from archaeological sites around Korea. "Just as a hospital diagnoses a patient with clinical exams and X-rays before surgery, we examine an artifact's internal condition first," conservation science professor Kwon Hee-hong explained. The treatment follow
-
-## [Top 10 Korean indie EPs of 2026](https://www.koreatimes.co.kr/entertainment/music/20261212/top-10-korean-indie-eps-of-2026?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-I recently shared my top 10 albums of the year but there were enough amazing EPs that came out this year to warrant a second list. Agree with my picks? Anything missing? Ahn Dayoung's “Crumbscrumbs” Back in 2020, Ahn Dayoung released what might be the most overlooked Korean album of the last 20 years in “ANTIHERO.” On her 2026 EP “Crumbscrumbs,” she has returned with the same level of virtuosity. While “Crumbscrumbs” has a softer sound than “ANTIHERO,” the same emotionally crushing songwriting is on display here with an understated delicateness that elevates the tender songs. Really amazing stuff. Best track: “To Truth” Nahzam Sue + MOONSUN's “The Adventures of Nahzam and SSun” At the end of 2025, enigmatic producer MOONSUN teamed up with Sultans of the Disco frontman Nahzam Sue to record some stylish 1980s funk tracks. The result was “The Adventures of Nahzam and SSun,” a slick retro pop EP. Nahzam's penchant for creating vintage dance bangers is on full display. Add a charismatic performance from MOONSUN, and this is a must for fans of Prince, Rick James a
-
-## [Wall St bounces back as oil price slump powers AI recovery](https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-Wall Street's main indexes recovered on Friday, as investors cheered a drop in oil prices that boosted risk appetite a day after a bruising AI-led selloff put the indexes on track for weekly losses. Chip stocks rebounded, with Broadcom and Micron Technology up over 6 percent and Advanced Micro Devices adding 2.8 percent. The broader semiconductor index added 3.5 percent. Nvidia inched up 0.3 percent. Megacaps were mixed. Meta Platforms jumped 5 percent, but gains in the communication services sector were capped by a 1.7 percent fall in Alphabet. A 1.6 percent rise in Amazon propped up the consumer discretionary sector. Nvidia-backed Nscale said on Wednesday it was pausing construction at a key West Virginia data center meant to supply compute to Claude maker Anthropic, reviving AI-linked debt financing concerns that had triggered a rout in November. Nvidia's own troubles, stemming from lawmakers' scrutiny of its compliance with export controls following revelations of CEO Jensen Huang's relationships, including one with a Megaspeed executive accused of smuggling chips into China, have als
-
-## [Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized prisoner exchange](https://www.koreatimes.co.kr/world/20261212/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-prisoner-exchange?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-WASHINGTON — President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine and finalized a prisoner exchange during a Friday phone call between the leaders. Trump said on his Truth Social platform that he had a “very productive conversation” with Putin that resulted in an agreement to suspend fighting from Dec. 31 through Jan. 2 and again from Jan. 6 through Jan. 8. Trump also said a ceasefire on Dec. 24, 25 and 26 “is being considered by both sides.” The leaders also finalized a prisoner exchange that had been agreed upon during negotiations in Abu Dhabi, Trump said. The agreement will allow 3,404 prisoners to return home, half from Russia and half from Ukraine. The goal is to “bring home all prisoners and, most importantly, end this ridiculous, bloodstained War, as soon as possible!” Trump wrote.
-
-## [USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs](https://www.koreatimes.co.kr/world/20261212/ustr-accuses-korean-automakers-of-laundering-chinese-inputs-in-defense-of-targeted-tariffs?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of "laundering" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at addressing global excess manufacturing capacity. "Laundering Chinese inputs is common in South Korea and many of our trading partners," Greer wrote in an opinion piece published by the Financial Times on Thursday. "For example, South Korean auto companies import parts from China under their free trade agreement for incorporation into vehicle production, and those cars are then imported into America under the U.S.-Korea FTA," he said. "These supply chain dynamics bring the worst effects of China's non-market practices into the international trading system, to the detriment of U.S. workers and firms." Greer argued that the United States provides limited domestic manufacturing subsidies, generally in ways that do not distort markets, while requiring its producers to adhere to high labor standards, imposing significant tariffs
-
-## [Japan announces record defense spending to build up its military](https://www.koreatimes.co.kr/world/20261212/japan-announces-record-defense-spending-to-build-up-its-military?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-TOKYO — Japan's Prime Minister Sanae Takaichi on Friday announced plans to spend 66.3 trillion yen ($411 billion) on her country's military over the next five years, a record amount that is about 50 percent more than the current budget. Total defense spending, including other security-related funding, such as measures to strengthen Japan’s defense industry base, will total 90 trillion yen ($558 billion), Takaichi said. The budget plan is part of a wider security and defense strategy aimed at further strengthening Japan's military that Takaichi's government is currently finalizing to deter growing threats coming from China, Russia and North Korea. “The security environment surrounding Japan is increasingly changing and becoming more complex and severe,” Takaichi told reporters at a late-night news conference. “Lines between wartime and peacetime have become blurry and we need to strengthen our deterrence and response capability by using our national strength.” Under the plan, the annual spending in fiscal year 2031, the final year of the five-year plan, would reach about 20 tri
-
-## [Major passport hack appears to hit celebrities, politicians and tech leaders](https://www.koreatimes.co.kr/world/20261212/major-passport-hack-appears-to-hit-celebrities-politicians-and-tech-leaders?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-LONDON — A cybersecurity researcher says he has published the passports of celebrities, world leaders and public figures, including OpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of personal records on immigration systems in six countries. The Nigerian government confirmed Thursday there had been a large-scale breach of its migration database. Eaton Zveare posted the images on his blog, saying he obtained them by hacking the immigration systems of Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, gaining access to the data of visitors and visa applicants. He said he was making them public to expose vulnerabilities in passport systems that hold personal data of billions of people. The British government said Friday it was urgently investigating the apparent leak of the passports of U.K. nationals, including Harry and former Prime Ministers Tony Blair and Boris Johnson. A spokesperson for Harry and Meghan declined to comment. Blair’s office also had no comment. Angelina Jolie and Bill Gates among those affected The Nigerian government said the
-
-## [Trump invites new Israeli PM Eisenkot to the White House for talks](https://www.koreatimes.co.kr/world/20261212/trump-invites-new-israeli-pm-eisenkot-to-the-white-house-for-talks?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-JERUSALEM — President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to visit the White House for a first meeting, according to a White House official speaking on condition of anonymity to discuss a conversation between the leaders. The timing of the meeting was not immediately clear. The official said Trump extended the invitation during a Thursday phone call with Eisenkot after Israel’s parliament approved a new government in a narrow vote that ousted Benjamin Netanyahu as the country's leader. Both Trump and Eisenkot have signaled a desire to work together as they face tough decisions on Iran and Gaza. Trump previously said he had spoken with Eisenkot multiple times and on Thursday said Eisenkot will be an “excellent” prime minister. Trump had worked closely with Netanyahu, particularly during the early weeks of the war on Iran they launched in February, but their relationship cooled as the conflict wore on. Earlier Friday, Eisenkot said that he was ready “to write a new chapter for Israel,” but acknowledged the country’s deep divisions and cautioned c
-
-## [Anthropic CEO Dario Amodei named Time's 'Person of the Year'](https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-NEW YORK — Time magazine named Anthropic CEO Dario Amodei its "Person of the Year" on Thursday, citing his role making historic decisions about the ways AI will change the world. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Editor-in-Chief Sam Jacobs wrote in a letter to readers. Jacobs described Amodei as “the author of this dizzying moment” and a “prophet of the AI age” whose company, created less than six years ago, is “often first out of the gate, both with pathbreaking advances and business ambitions.” Time is owned by Marc Benioff, the billionaire founder of software giant Salesforce, who acquired the title in 2018 when it was struggling financially. He is also an investor in Anthropic through his company's venture capital arm. Time's feature on Amodei discloses the relationship after about 1,100 words into the article. Time has been naming a person of the year since 1927 – an individual or group who most shaped
-
-## [Iran announces second shutdown on Saturday to face gas shortages, flu spread](https://www.koreatimes.co.kr/world/20261212/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-DUBAI — Iran will close public institutions and schools on Saturday, after similar closures on Wednesday, to curb energy consumption and try to halt the spread of influenza, as the country grapples with gas shortages exacerbated by war damage and U.S. sanctions. Government spokesperson Fatemeh Mohajerani announced the Saturday shutdown, saying a 20 percent cut in energy consumption was needed to prevent supply disruptions, especially in northern Iran, state media reported on Friday. Schools in Tehran and most of Iran’s provinces will remain closed and hold online learning until December 21, the end of the current Iranian month, the state media reports said. Students at several universities staged protests against the closures, which also included the shutting of dormitories, US-based Human Rights Activists News Agency (HRANA) said. "Dormitories, universities are our inalienable rights," chanted protesters in a video clip that HRANA said was from a protest at a Tehran University dormitory. Reuters could not verify the video. Iran's national gas company has blamed the worsening shortage
-
-## [World reacts to Eisenkot becoming Israeli PM](https://www.koreatimes.co.kr/world/20261212/world-reacts-to-eisenkot-becoming-israeli-pm?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-JERUSALEM — Gadi Eisenkot became Israel's new prime minister on Thursday, ousting the country's longest-serving premier Benjamin Netanyahu. Here are some key reactions from around the world. United States U.S. Secretary of State Marco Rubio posted on X that "the United States has an unwavering commitment to the security of the State of Israel". He said he congratulated his new counterpart Yair Lapid, adding: "We discussed regional issues and I look forward to working with him on strengthening U.S.-Israel cooperation on shared priorities." Palestinian Authority The Palestinian Authority said it hoped Eisenkot would be a "genuine partner" for peace between Israelis and Palestinians based on a two-state solution. "We look forward to having a genuine partner in Israel with whom we can forge a 'peace of the brave,' based on the two-state solution," PA vice president Hussein al-Sheikh said on X. Hamas The Islamist group Hamas said the Palestinian people would continue their resistance following the ousting of Netanyahu. "Our Palestinian people will continue their resistance, holding fast to their
-
-## [Why is it still so hard for Korean children to take their mother's surname?](https://www.koreatimes.co.kr/southkorea/20261212/why-is-it-still-so-hard-for-korean-children-to-take-their-mothers-surname?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-“I also want to pass my surname on to my children, and I hope this will help change public perceptions, even if only slightly,” an online user said, while another pointed out, “It's positive that cases of children taking their mother's surname after their parents' divorce are becoming more widely known.” When news broke last month that Dong-hyun, the son of Hotel Shilla President Lee Boo-jin, had changed his surname from his father's, Lim, to his mother's, Lee, positive comments poured in online. Some argued that children should take the surname of the parent who takes responsibility for raising them after a divorce, while others said it was time to change the law that automatically favors the father's surname. The decision by Lee and her son has reignited public debate over the principle of paternal surname priority. The case has attracted attention not simply because it involves a member of a major business-owning family, but also because it remains unusual in Korea for a child to give up the father's surname received at birth and take the mother's instead. Children traditionall
-
-## [Digital conversion studio restore precious memories for home-video generation](https://www.koreatimes.co.kr/southkorea/20261212/digital-conversion-studio-restore-precious-memories-for-home-video-generation?utm_source=rss)
-
-via Korea Times · 2026-12-12
-
-“If only I could hear my late mother's voice again.” The last traces left behind by deceased family members are sometimes found in unexpected places — like the videotapes people kept during the home-video boom of the 1990s, when camcorders were a fixture in many households. There are people who bring faded memories from 30 years ago vividly back to life. Majungso, Korea's first digital conversion studio, restores old analog videotapes, cassette tapes, film and photographs, converting them into digital formats. Hankook Ilbo met with its founder and CEO, Shin Kyung-ju, on Dec. 2. Majungso first opened its doors in 1999. At the time, Shin was an ordinary office worker who had spent 10 years in the marketing department of a major corporation before unexpectedly venturing into business. He had quit his job after receiving an offer to work as a producer at a broadcasting station. However, the recruitment plan was scrapped entirely amid the Asian financial crisis, leaving him unemployed almost overnight. He initially started a business producing CD albums, but requests soon began pouring
-
 ## [Rare baby rhino makes first public appearance](https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss)
 
 via BBC, US & Canada · 2026-12-12
@@ -5182,7 +6022,7 @@ The baby's father says doctors thought his son had flu and a heat rash and sent 
 
 ## [Michele Lemme, pioneering Vatican Radio engineer, dies at 105](https://www.vaticannews.va/en/vatican-city/news/2026-12/vatican-radio-engineer-michele-lemme-death-105.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Michele Lemme, who helped build the Santa Maria di Galeria Transmission Centre, dies at the age of 105 after many years of significant contributions to the technical operations of Vatican Radio, the papal broadcaster.
 
@@ -5202,7 +6042,7 @@ An Irish scientist has led a study to sequence the entire genetic makeup of hump
 
 ## [US Bishops: Cultivate culture of life in the spirit of Guadalupe](https://www.vaticannews.va/en/pope/news/2026-12/usccb-cultivate-culture-of-life-in-the-spirit-of-guadalupe.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 In a message for the feast of Our Lady of Guadalupe, the President of the United States Conference of Catholic Bishops, Archbishop Paul Coakley, invites the faithful to look to the future with hope, and to cultivate a culture of life.
 
@@ -5210,7 +6050,7 @@ In a message for the feast of Our Lady of Guadalupe, the President of the United
 
 ## [Nuncio to Ukraine: Christmas truce would encourage further peace talks](https://www.vaticannews.va/en/vatican-city/news/2026-12/apostolic-nuncio-ukraine-interview-attacks-hope.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 As Russia escalates attacks on civilians and infrastructure in Ukraine, Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about the humanitarian and logistical difficulties facing people, renewing his hopes for a Christmas ceasefire.
 
@@ -5260,13 +6100,13 @@ A man, 24, is detained under the Mental Health Act following an attempted kidnap
 
 ## [‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall](https://news.un.org/feed/view/en/story/2026/12/1168994)
 
-via United Nations, UN Affairs · 2026-12-12, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-12, updated 2026-12-18
 
 More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.
 
 ## [Bringing war-torn Gaza’s historic Firas Market back to life](https://news.un.org/feed/view/en/story/2026/12/1168987)
 
-via United Nations, Economic Development · 2026-12-12, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-12, updated 2026-12-18
 
 Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.
 
@@ -5284,7 +6124,7 @@ A number of people are dead and hundreds injured, local officials say.
 
 ## [Cardinal Parolin: Christmas truce in Ukraine would be positive sign](https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Cardinal Secretary of State Pietro Parolin speaks to journalists about the need for diplomacy in the world and his hopes for a Christmas truce in Ukraine, recalling that the situation remains serious.
 
@@ -5292,7 +6132,7 @@ Cardinal Secretary of State Pietro Parolin speaks to journalists about the need 
 
 ## [Pope at Mass: Guadalupe reminds us God works through the humble](https://www.vaticannews.va/en/pope/news/2026-12/pope-guadalupe-reminds-us-god-works-through-the-humble.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Pope Leo XIV celebrates Holy Mass for the Solemnity of Our Lady of Guadalupe at the Roman parish dedicated jointly to her and to St Philip. In his homily, the Holy Father recalls that faithful are all called to take part in God’s plan of salvation, trusting that God can use each one of us in spite of our frailty and weakness.
 
@@ -5318,7 +6158,7 @@ Ukraine's President Volodymyr Zelensky has said that he has again invited US Pre
 
 ## [Pope to Italian clergy: ‘Learn how to communicate Good News to our generation'](https://www.vaticannews.va/en/pope/news/2026-12/pope-italian-clergy-how-communicate-good-news-this-generation.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Speaking to members of the Italian clergy in St. Peter’s Basilica, Pope Leo XIV recalls that God remains close to us even in “our own time, which is not an easy one for faith,” and challenges them to build parish communities for everyone because “there is no future without caring for all vocations.”
 
@@ -5340,7 +6180,7 @@ Carles Puigdemont, who led Catalonia's ⁠failed bid for independence in 2017, r
 
 ## [West Bank: Israeli writer Gavron calls for end to all violence to build hope](https://www.vaticannews.va/en/world/news/2026-12/west-bank-israeli-writer-assaf-gavron-two-state-solution.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 Israeli writer Assaf Gavron describes his visit to one of the villages devastated by violent settlers in the northern Jordan Valley. “The ‘two peoples, two States’ solution still seems the best way to restore peace. We hope the new government in Israel can put an end to the violence and to all forms of terrorism and ensure that people can lead as normal a life as possible in the West Bank and beyond,” he said.
 
@@ -5348,7 +6188,7 @@ Israeli writer Assaf Gavron describes his visit to one of the villages devastate
 
 ## [Cardinal Tagle: The gift of my communion with last three Successors of Peter](https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-tagle-25th-anniversary-episcopal-ordination.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 On the occasion of the 25th anniversary of Cardinal Luis Antonio Gokim Tagle’s episcopal ordination, we publish the testimony he shared with the staff of the Dicastery for Evangelization (Section for First Evangelization and New Particular Churches) on 3 June 2025, following his participation in the conclave that concluded with the election of Pope Leo XIV.
 
@@ -5356,7 +6196,7 @@ On the occasion of the 25th anniversary of Cardinal Luis Antonio Gokim Tagle’s
 
 ## [Lord’s Day Reflection: ‘I’m not the Messiah…but I know Him!’](https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-third-sunday-advent.html)
 
-via Vatican News · 2026-12-12, updated 2026-12-17
+via Vatican News · 2026-12-12, updated 2026-12-18
 
 As the Church celebrates the Third Sunday of Advent, Jenny Kraska offers her thoughts on the day's liturgical readings, reflecting on the theme, “I’m not the Messiah…but I know Him!”
 
@@ -5460,7 +6300,7 @@ Rather than stopping all fluid intake two hours before surgery, most patients wi
 
 ## [USS George Washington Returns to Japan After Nearly 7-month Patrol](https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol)
 
-via US Navy Institute · 2026-12-12, updated 2026-12-16
+via US Navy Institute · 2026-12-12, updated 2026-12-18
 
 USS George Washington (CVN-73) returned to Yokosuka, Japan, following a nearly seven-month patrol that saw the forward-deployed carrier spend three months in the Middle East.  George Washington came into Yokosuka late Friday Eastern Standard Time, according to local ship spotters. The carrier, which is homeported in Japan, initially departed in May for its Spring patrol.  The time underway was unprecedented. Historically, forward-deployed carriers typically conduct two patrols that are about 90 days in the Western Pacific a year.  “What this crew just proved in 7th Fleet and in 5th Fleet should reassure our allies and partners: when called, we can
 
@@ -5469,6 +6309,12 @@ USS George Washington (CVN-73) returned to Yokosuka, Japan, following a nearly s
 via RTÉ News · 2026-12-11, updated 2026-12-13
 
 Comedian Jason Byrne has called for a permanent memorial to his close friend PJ Gallagher near Dublin's Spire, following the public response to a bicycle placed there in his memor
+
+## [Paul Mescal fights for survival in Ridley Scott’s epic sequel](https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC)
+
+via BBC, US & Canada · 2026-12-11, updated 2026-12-18
+
+A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
 
 ## [Stray Kids say they feel really old after nine years in K-pop - despite all being under 30](https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss)
 
@@ -5484,7 +6330,7 @@ Late night tram services on both the red and green Luas lines have returned for 
 
 ## [U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific](https://news.usni.org/2026/12/11/u-s-forces-kill-2-in-strike-on-suspected-narco-boat-in-eastern-pacific)
 
-via US Navy Institute · 2026-12-11, updated 2026-12-16
+via US Navy Institute · 2026-12-11, updated 2026-12-18
 
 Two people aboard a suspected narco boat were killed in a U.S. strike on Thursday, U.S. Southern Command announced. “Under the direction of #SOUTHCOM, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a low-profile vessel operating along established narco-trafficking routes in the Eastern Pacific. Confirmed intelligence revealed the vessel’s active,” reads a post on X. It’s the second December strike from the Joint Task Force Western Hemisphere, following a Dec. 6 strike in the Caribbean Sea. The strikes on alleged drug boats have killed 248 people since they began in September of 2025. The two strikes follow
 
@@ -5502,7 +6348,7 @@ A heavily armed gunman with a swastika on his ballistic armor has opened ⁠fire
 
 ## [\[UN\]Filtered with Xiye Bastida and Charitie Ropati](https://www.talkingclimate.ca/p/unfiltered-with-xiye-bastida-and)
 
-via Talking Climate · 2026-12-11, updated 2026-12-17
+via Talking Climate · 2026-12-11, updated 2026-12-18
 
 Watch now (66 mins) \| Indigenous perspectives on the future of climate and water
 
@@ -5538,7 +6384,7 @@ Details of British Prime Minister Andy Burnham's dealings with Manchester City F
 
 ## [USNI News Western Pacific Pulse: Dec. 11, 2026](https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026)
 
-via US Navy Institute · 2026-12-11, updated 2026-12-16
+via US Navy Institute · 2026-12-11, updated 2026-12-18
 
 The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In the Pacific Ocean Aircraft carrier USS George Washington (CVN-73) with embarked Carrier Air Wing (CVW) 5 was sailing through the Pacific Ocean south of Japan on Friday. GW is due to return to its homeport of Commander Fleet Activities Yokosuka in the coming days following a near seven-month deployment. The carrier has been conducting drills with Japan Maritime Self Defense Force (JMSDF) ships over the past week. From Saturday to Sunday, George Washington together with destroyers USS Howard (DDG-83) and
 
@@ -5574,7 +6420,7 @@ A man has been acquitted of the murder of his friend following a trial in which 
 
 ## [Bach’s Christmas Oratorio comes to the Vatican](https://www.vaticannews.va/en/vatican-city/news/2026-12/vatican-pope-leo-xiv-christmas-oratorio-concert.html)
 
-via Vatican News · 2026-12-11, updated 2026-12-17
+via Vatican News · 2026-12-11, updated 2026-12-18
 
 The Orchestra and Choir of the Accademia Nazionale di Santa Cecilia perform selections from Bach’s Christmas Oratorio in a concert honouring Pope Leo XIV and inviting audiences to reflect on the meaning of Christmas.
 
@@ -5594,7 +6440,7 @@ The company which runs the National Ploughing Championships last year saw its lo
 
 ## [PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show](https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show)
 
-via US Navy Institute · 2026-12-11, updated 2026-12-16
+via US Navy Institute · 2026-12-11, updated 2026-12-18
 
 Beijing’s defense industrial base is showcasing its latest developments in ship-killing cruise, hypersonic and ballistic missiles this week at China’s largest air show.  Recently debuted missiles and launching platforms are among the various pieces of modern Chinese-made military equipment at the China International Aviation & Aerospace Exhibition, also known as the Zhuhai Air Show, which began Monday and will conclude on Sunday.  China’s defense firms and military branches use the biennial expo to highlight the achievements of Beijing’s military modernization efforts. During this year’s airshow, the People’s Liberation Army Navy and Air Force are showcasing their ability to field large
 
@@ -5618,7 +6464,7 @@ Taoiseach Micheál Martin said he was not concerned that President Catherine Con
 
 ## [Pontifical Academy for Life: Safeguarding humans in neuroscience](https://www.vaticannews.va/en/vatican-city/news/2026-12/pontifical-academy-life-neuroscience-neurotechnology-human-ethic.html)
 
-via Vatican News · 2026-12-11, updated 2026-12-17
+via Vatican News · 2026-12-11, updated 2026-12-18
 
 The Pontifical Academy for Life holds a conference at the Vatican to present and discuss its document “Safeguarding the Human Person in the Age of Neurotechnology,” bringing together scholars and experts from various fields to find common ethical criteria for discernment.
 
@@ -5626,7 +6472,7 @@ The Pontifical Academy for Life holds a conference at the Vatican to present and
 
 ## [Pope offers prayers for victims of storms in Paraguay](https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-telegram-prayers-closeness-victims-storms-paraguay.html)
 
-via Vatican News · 2026-12-11, updated 2026-12-17
+via Vatican News · 2026-12-11, updated 2026-12-18
 
 Pope Leo XIV offers prayers for those killed in severe storms and floods in Paraguay, expressing solidarity with affected families and those working to assist them.
 
@@ -5634,305 +6480,11 @@ Pope Leo XIV offers prayers for those killed in severe storms and floods in Para
 
 ## [DR Congo: Violence spreads in South Kivu while Ebola epidemic continues](https://www.vaticannews.va/en/world/news/2026-12/dr-congo-violence-spreads-south-kivu-ebola-epidemic-continues.html)
 
-via Vatican News · 2026-12-11, updated 2026-12-17
+via Vatican News · 2026-12-11, updated 2026-12-18
 
 Increasing violence in the Democratic Republic of Congo is causing great difficulties in providing essential services and carrying out humanitarian operations. At least ten health centres have been closed or relocated, while insecurity along major supply routes is hampering the delivery of aid to the most vulnerable populations.
 
 [Read all](https://www.vaticannews.va/en/world/news/2026-12/dr-congo-violence-spreads-south-kivu-ebola-epidemic-continues.html)
-
-## [More than a year in, Kering's de Meo struggles to gain traction with Gucci](https://www.koreatimes.co.kr/world/20261211/more-than-a-year-in-kerings-de-meo-struggles-to-gain-traction-with-gucci?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-PARIS — Luca de Meo stunned the luxury world when he left Renault in 2025 to revamp Gucci-owner Kering. More than a year on, the CEO with a reputation for turning around companies has yet to make his mark. Kering's shares are trading near 10-year lows, with a Gucci revival still not in sight and designer reshuffles adding to investor jitters, while global luxury demand remains weak. Gucci, which just a few years ago generated two thirds of Kering's operating profits and still accounts for over 50 percent, is crucial. Kering's shares are down more than 20 percent since Gucci posted weak quarterly results on Oct. 22 and have erased all gains made since de Meo was named CEO, suggesting many investors are sceptical about the Italian executive's pledge to double Kering's operating profit margin to around 22 percent by 2030. De Meo has also dropped a target of returning Kering to sales growth this year as war in Iran, weak Chinese demand and fears over an AI bubble have hit consumers already irked by steep price increases. "The market has not been easy. It's not making things easier, for ever
-
-## [100 dead in clashes at besieged Yemeni city: military sources](https://www.koreatimes.co.kr/world/20261211/100-dead-in-clashes-at-besieged-yemeni-city-military-sources?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-DUBAI — More than 100 people were killed in fighting on the outskirts of Taiz, a strategic Yemeni city under an intensifying siege by the Houthis, sources on both sides told AFP on Friday. The Iran-backed Houthis have ramped up attacks around Taiz, a hold-out from their rule in Yemen's southwest. The group has seized swathes of territory since the impoverished country's long-running war restarted this year. Fighting on the outskirts of the historic hilltop city killed 31 members of government forces and 72 Houthi fighters, who mostly died in airstrikes, the sources said. Four military sources with pro-government forces, requesting anonymity, said they had repelled Houthi attacks on the city's western and northern outskirts since Thursday. Airstrikes by the Saudi-led coalition backing the government "saved the military situation and forced the Houthis to retreat from positions they had managed to enter," one source said, adding that "street fighting is taking place on the northern side of the city". However, three Houthi military sources said the group had made breakthroughs on the weste
-
-## [Korea Investment Holdings to enter life insurance market with Cardif acquisition](https://www.koreatimes.co.kr/business/banking-finance/20261211/korea-investment-holdings-to-enter-life-insurance-market-with-cardif-acquisition?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Korea Investment Holdings is moving into the life insurance market through the acquisition of BNP Paribas Cardif Life Insurance, marking a major step in its push to become a more diversified financial group after nearly two years of pursuing an insurance acquisition. In a regulatory filing Friday, Korea Investment Holdings said it signed a share purchase agreement with BNP Paribas Cardif and Shinhan Bank to acquire a 100 percent stake in the insurer. BNP Paribas Cardif owns an 85 percent stake plus one share, while Shinhan Bank holds the remainder. The financial terms of the deal have yet to be finalized. The group expects to close the deal in the first half of next year, pending regulatory approval and the completion of other required procedures. Founded in Korea in 2002, Cardif Life primarily offers savings and variable insurance products. The insurer held 3 trillion won ($2.27 billion) in assets and 208.1 billion won in equity as of the end of September. It posted a net loss of 10.9 billion won in the January-September period. Korea Investment Holdings operates a range of financial bus
-
-## [Hanjin Group chairman reclaims top shareholder status in Hanjin KAL](https://www.koreatimes.co.kr/business/companies/20261211/hanjin-group-chairman-reclaims-top-shareholder-status-in-hanjin-kal?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Hanjin Group and Korean Air Chairman Cho Won-tae has reclaimed his position as the largest shareholder of Hanjin KAL, the holding company of the flag carrier, solidifying his leadership ahead of the airline’s upcoming integration with Asiana Airlines. In a regulatory filing, Friday, Hanjin KAL announced that its largest shareholder changed from Hoban Construction and three affiliated parties to Cho and 18 related parties. Cho raised his personal stake from 5.79 percent to 6.28 percent as of Thursday, according to the regulatory filing. With the additional shares, the combined stake held by Cho and his friendly shareholders reached 21.07 percent, edging past Hoban Construction and its affiliates, which hold a combined 20.71 percent. The latest change in the largest shareholder follows Cho’s completion of an over-the-counter purchase of 325,000 common shares of Hanjin KAL from a domestic institutional investor. Priced at 114,000 won ($86) per share, the transaction totaled 37.05 billion won. Hoban Construction had previously overtaken Cho’s bloc to become Hanjin KAL’s largest share
-
-## [Korea cuts fuel price caps by W60 per liter, ending 5-month freeze](https://www.koreatimes.co.kr/economy/policy/20261211/korea-cuts-fuel-price-caps-by-w60-per-liter-ending-5-month-freeze?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Korea will lower its government-imposed price caps on gasoline, diesel and kerosene by 60 won ($0.05) per liter starting Saturday, ending a more than five-month freeze as it seeks to ease fuel costs for households and businesses amid falling global oil prices. The Ministry of Trade, Industry and Resources announced Friday that it had decided to revise the fuel price caps downward, bringing the maximum prices at which local refiners can supply the three products to gas stations to 1,724 won per liter for gasoline, 1,713 won for diesel and 1,320 won for kerosene. "Although most international oil and refined product prices remain higher than they were in late June, when the current price caps were set, the impact has been partly offset by the stronger won,” the ministry said. The latest cuts mark the first adjustment to the fuel price caps since June 26, when the government lowered all three ceilings by 150 won per liter. The new caps will restore the ceilings to their original levels when the government introduced the price cap policy in March. The government had maintained the caps at 1
-
-## [From balletcore to luxury saunas: Inside K-pop stars' latest wellness obsessions](https://www.koreatimes.co.kr/lifestyle/trends/20261211/from-balletcore-to-luxury-saunas-inside-k-pop-stars-latest-wellness-obsessions?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-"Balletcore" and private luxury saunas are emerging as the latest wellness obsession among K-pop stars, with BLACKPINK's Jennie, singer and actress Suzy and Jeon Somi leading the trend. Jennie and Suzy recently surprised fans by offering a glimpse into their unexpected friendship, sharing photos of themselves working out, drinking wine and spending time together away from the spotlight. But it was their photos of enjoying an infrared sauna that sparked particular interest, with fans growing curious not only about their friendship but also about the exclusive wellness space they visited. The sauna is located in Seoul's upscale Gangnam District and was reportedly recently opened by Jennie's personal trainer. Operating as a private, members-only wellness studio, the facility combines fitness, post-workout recovery and sauna sessions under one roof. It reportedly limits its membership to just 50 people, and its luxurious interiors and exclusive facilities have attracted attention. Singer Jeon Somi subsequently shared photos of herself enjoying a solo sauna session at the same studio, wearing
-
-## [Minister nominee's overseas study on parental leave puts rules under scrutiny](https://www.koreatimes.co.kr/southkorea/society/20261211/minister-nominees-overseas-study-on-parental-leave-puts-rules-under-scrutiny?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-A controversy over Interior Minister nominee Han Jun-ho's use of parental leave to study abroad is drawing attention to gaps in the parental leave system and raising questions over how well it guards against misuse. Current regulations are vague about what counts as child care, making it difficult to establish benefit fraud even when parents study abroad without their children. Han came under scrutiny after it emerged that he had spent about four months studying in Singapore while on parental leave in 2010, when he worked as an announcer at Korean broadcaster MBC. He continued to receive parental leave benefits while studying abroad, leaving his wife and children in Korea. At the time Han took parental leave, employees were required to end their leave if they no longer lived with their children, raising questions over whether he had improperly received benefits. However, the regulations were revised in 2018 to allow parents living apart from their children to remain on leave as long as they contributed to their upbringing. Under current regulations, employees are required to end their par
-
-## [Uniqlo's S. Korea sales top $1.5 bil. in fiscal 2026](https://www.koreatimes.co.kr/business/20261211/uniqlos-s-korea-sales-top-15-bil-in-fiscal-2026?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Japanese casual clothing retailer Uniqlo said Friday its sales in South Korea exceeded 2 trillion won ($1.5 billion) for the first time in the 2026 fiscal year, marking a milestone two decades after entering the market. Sales jumped 49.3 percent from a year earlier to 2.018 trillion won in the 12 months that ended in August, according to a regulatory filing. Net profit surged 75.2 percent to 365.1 billion won, while operating profit rose 71.4 percent to 463.4 billion won over the same period. Uniqlo entered the South Korean market in 2005 but suffered a sharp drop in sales in 2019 amid a trade dispute between Seoul and Tokyo. South Korean consumers launched a boycott of Japanese products and travel to Japan in July 2019 after Tokyo imposed export restrictions on three materials used in the production of semiconductors and displays, amid a dispute over Seoul's handling of wartime forced labor cases. Amid the COVID-19 pandemic, Uniqlo closed its flagship store in Myeongdong, central Seoul, in January 2021. The store reopened in May 2026. FRL Korea, a 51:49 joint venture between Japan's Fast
-
-## [Constitutional Court vows 'swift, fair trial' in chief justice impeachment case](https://www.koreatimes.co.kr/southkorea/politics/20261211/constitutional-court-vows-swift-fair-trial-in-chief-justice-impeachment-case?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-The Constitutional Court said it would ensure a "swift and fair trial" in the impeachment proceedings against Supreme Court Chief Justice Jo Hee-de. The remarks came during its first press briefing on the case on Friday at the court's annex building in central Seoul. After receiving the impeachment resolution from the National Assembly on Thursday afternoon, the court assigned the case the number “2026Hun-Na1” and named it “Impeachment of Supreme Court Chief Justice Jo Hee-de.” “The case was assigned this morning through a random electronic allocation process, and the presiding justice will remain undisclosed,” said the court's Senior Rapporteur Judge, Cheon Jae-hyun. The presiding justice is responsible for reviewing the key issues and evidence in a case and leading the preparation for a draft ruling. Constitutional Court President Kim Sang-hwan held a 30-minute meeting with fellow justices starting at around 9:30 a.m. Friday to discuss the case assignment and the timeline for handling the proceedings. The court is scheduled to convene a formal meeting of justices on Monday. T
-
-## [AI demand remains strong with rise of AI agents, sovereign AI: KCCI chief](https://www.koreatimes.co.kr/business/tech-science/20261211/ai-demand-remains-strong-with-rise-of-ai-agents-sovereign-ai-kcci-chief?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Demand for artificial intelligence (AI) is set to keep growing as emerging technologies such as AI agents, physical AI and sovereign AI create new sources of demand, Korea Chamber of Commerce and Industry (KCCI) Chairman Chey Tae-won said Friday. Chey, who also heads SK Group, the conglomerate behind memory chip giant SK hynix, said the overall outlook for AI demand remains strong, although companies may face uncertainty over whether they can generate returns on their investments in a timely manner. "At a broad level, I don't think there is any problem with demand in the long run," Chey said. "Bottlenecks along the way have raised questions about whether companies will be able to see returns on their investments in a timely manner. Whether corporate profits increase depends on the industry and the timing of technology adoption. That uncertainty will remain," he added. The remarks came during a discussion session with Bank of Korea Gov. Shin Hyun-song at a seminar titled "AI Economy: Challenges for Sustainable Growth," co-hosted by the central bank and the KCCI. Chey said AI demand has so
-
-## [Photo book shows Seoul in 1957, 2026 side by side](https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261211/photo-book-shows-seoul-in-1957-2026-side-by-side?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-How much has Seoul changed in nearly 70 years? A new photo book from the Seoul Historiography Institute places images of the capital from 1957 side by side with views from today. The institute is a city-run body that researches and publishes Seoul's history. The book, "This Is Seoul 1957-2026," is the 10th volume in its series of source books on the city's modern and contemporary history. It is based on "This is Seoul," a photo book published in 1957 by the city's historical compilation committee. Then-President Syngman Rhee ordered the book made so visiting foreign envoys would have a publication introducing Seoul. It used offset printing, a technique rare in Korea at the time, which reproduced the photos in sharp detail. The new edition pairs the 1957 images with photographs of the same places in 2026. Together they show how the city changed through modernization and urbanization. It also shows facilities that have since disappeared, including the OB Beer factory in Yeongdeungpo, a tobacco factory in Seodaemun and a railway workshop in Yongsan. The photos are reorganized into nine catego
-
-## ['Avengers,' 'Dune' set to heat up Korea's winter box office](https://www.koreatimes.co.kr/entertainment/films/20261211/avengers-dune-set-to-heat-up-koreas-winter-box-office?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Movie theaters here are gearing up for a busy winter season as two highly anticipated Hollywood blockbusters, "Avengers: Doomsday" and "Dune: Part Three," have already sold more than 1.2 million tickets combined ahead of their release next Wednesday. Following the summer box office success of "The Odyssey" and "Spider-Man: Brand New Day," the two movies are expected to bring another wave of movie fans to theaters during the year-end holiday season. According to the Korean Film Council, Friday, "Avengers: Doomsday" topped the advance ticket sales chart with 945,878 tickets sold as of 11 a.m., accounting for 66.2 percent of all reservations. The Marvel Studios film has already broken this year's advance ticket sales record of 934,415 set by "Spider-Man: Brand New Day." With five days remaining until its release, the new "Avengers" movie is approaching the 1 million mark in advance ticket sales. The movie has seen strong demand since reservations opened on Dec. 3, selling more than 320,000 tickets in the first 24 hours. The figure surpassed 500,000 on Sunday, 700,000 on Tuesday and 800,000
-
-## ['I will beat AI': Student with perfect CSAT score reveals 10-hour study routine without smartphone](https://www.koreatimes.co.kr/lifestyle/people-events/20261211/i-will-beat-ai-student-with-perfect-csat-score-reveals-10-hour-study-routine-without-smartphone?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-"I will beat AI." That was the message Park Jun-hyeok, a senior at Munseong High School in Gwangju who earned a perfect score on this year's College Scholastic Ability Test (CSAT), posted on his profile in a social media group chat before taking the exam. Amid heightened controversy over cheating using artificial intelligence (AI), Park lived up to his pledge by achieving a perfect score through his own abilities. He did not miss a single question in Korean language, mathematics, Biology II, Chemistry II, English or Korean history. Speaking to reporters at his school Friday, Park said the profile message was intended to boost his confidence before entering the examination room amid widespread controversies surrounding AI. "I never imagined I would actually get a perfect score," he said. "Even as I entered the exam room, I kept telling myself, 'If I'm not going to get a perfect score, who will?' Now that I've actually achieved it, I'm incredibly happy because it feels like all my efforts have paid off." Park is the first student at Munseong High School to achieve a perfect CSAT score since
-
-## [China's Xi to attend G20 summit in Florida, Beijing says](https://www.koreatimes.co.kr/world/20261211/chinas-xi-to-attend-g20-summit-in-florida-beijing-says?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-BEIJING —Chinese President Xi Jinping will travel to Miami to attend the G20 summit and will deliver a speech on economic growth, China's foreign ministry said on Friday. Xi, who will travel from December 13 to 16, will articulate China's positions and proposals for promoting economic growth and prosperity, ministry spokesperson Mao Ning said at a regular briefing. "China stands ready to work with all parties to jointly address challenges, shape global governance, deliberate on global development," she said. Mao added that the international community expects the G20 to fulfill its role as the primary forum for international economic cooperation.
-
-## [Spy chief nominee puts US visit first as lawmakers question China advisory work](https://www.koreatimes.co.kr/southkorea/politics/20261211/spy-chief-nominee-puts-us-visit-first-as-lawmakers-question-china-advisory-work?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Kang Kum-sil, the nominee to lead the National Intelligence Service (NIS), told lawmakers Friday that she would make a U.S. visit her first priority if appointed, saying she wants to strengthen intelligence cooperation. At a separate confirmation hearing, Culture Minister nominee Kang Yu-jung defended her decision to use more than 150 million won in leftover political donations to make farewell payments to nine aides when she resigned from the National Assembly. Kang Kum-sil on intelligence ties “If I become NIS director, the first thing I want to do is arrange a visit to the United States,” the nominee told the Assembly’s Intelligence Committee in response to a question from Rep. Han Ki-ho of the opposition People Power Party (PPP). She said the NIS was already in talks with U.S. officials on closer intelligence cooperation. Han claimed that Washington was withholding intelligence on North Korean nuclear facilities and called for the two countries to restore information sharing. “I believe stronger intelligence cooperation between South Korea and the U.S. is key to keeping peace
-
-## [Doosan begins construction of $136 mil. CCL plant in Thailand](https://www.koreatimes.co.kr/business/companies/20261211/doosan-begins-construction-of-136-mil-ccl-plant-in-thailand?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Doosan, the holding company of Korean conglomerate Doosan Group, said Friday it has begun construction of an 180 billion-won ($136 million) copper clad laminate (CCL) plant in Thailand amid growing demand from artificial intelligence (AI) data centers. The plant, located in Araya Industrial Park in the Bang Bo district of the province of Samut Prakan, is scheduled to begin trial production in the first quarter of 2028 and commercial operations in the second quarter, the company said in a press release. "The Thailand facility will be the first production base in Southeast Asia to meet customers' demands for supply chain diversification," Doosan Corp. President Yoo Seung-woo said in the release. CCL is a key material used in printed circuit boards (PCBs) for AI accelerators, network switches and optical modules in data centers. Doosan operates four CCL plants in Korea and one in China. The Thailand investment is part of the company's plan, announced in September, to invest 970 billion won in its global CCL production facilities. Last month, Doosan said it would invest 550 billion won to expa
-
-## [KOSPI plunges over 5% as Wall Street sell-off broadens](https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-KOSPI tumbled more than 5 percent Friday as a sweeping sell-off on Wall Street fueled concerns that mounting risks surrounding artificial intelligence (AI) investment could weigh on the broader market. According to the Korea Exchange, the benchmark index ended at 5,064.32, shedding 286.77 points, or 5.36 percent, from the previous session. The index opened 3.95 percent lower at 5,139.76 and extended its losses during the session. The exchange triggered a sell-side sidecar, temporarily suspending program sell orders, just seven minutes into trading. Market heavyweights Samsung Electronics and SK hynix led the decline, falling 5.89 percent and 8.12 percent, respectively, with losses extending across all sectors, including medical and precision equipment, machinery, insurance and chemicals. The tech-heavy Kosdaq also closed at 707.88, down 25.90 points, or 3.53 percent, after opening 3.35 percent lower at 709.22. The sharp decline came after overnight losses on Wall Street extended well beyond technology shares, hitting financial, pharmaceutical and other stocks. The Dow Jones Industrial Aver
-
-## ['Smile Clinic' sitcom debuts to strong buzz](https://www.koreatimes.co.kr/entertainment/shows-dramas/20261211/smile-clinic-sitcom-debuts-to-strong-buzz?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Coupang Play’s "Smile Clinic," a spin-off sitcom adapted from a hit sketch on the comedy show "SNL Korea," has generated strong momentum since its standalone debut. Since its launch on Dec. 3, the series has quickly claimed the top spot on Coupang Play’s viewership rankings, while its first-episode highlight clip surpassed 1.73 million views within four days and combined social media views topped 16 million, cementing its successful transition into an independent franchise. Riding on this popularity, Coupang Play also released a set of official KakaoTalk emoticons on Friday featuring the cast's expressions alongside viral lines from the show. Set in a newly renovated Gangnam dermatology clinic amidst the K-beauty boom, "Smile Clinic" is a medical sitcom depicting the fierce power struggles and subtle hierarchy among staff members. The premiere episode sets the stage on the chaotic opening day of the clinic, where comedian Shin Gi-ru makes a memorable guest appearance as the first patient demanding a prescription for the trending weight-loss drug Mounjaro, instantly throwing the staff
-
-## [Seoul Winter Festival opens Saturday at Gwanghwamun Square](https://www.koreatimes.co.kr/lifestyle/people-events/20261211/seoul-winter-festival-opens-saturday-at-gwanghwamun-square?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-The 2026 Seoul Winter Festival will hold its opening ceremony at Gwanghwamun Square in central Seoul on Saturday, kicking off what the city says will be the longest edition to date. The festival, themed "Fantasia Seoul," runs 52 days through Jan. 31. It brings together seven events: Seoul Light Gwanghwamun, Gwanghwamun Market, the Seoul Lantern Festival, the Seoul Plaza Ice Skating Rink, Seoul Light DDP, SEOULCon and the New Year's Eve Bell-Ringing Ceremony at Bosingak Pavilion. The festival also expands beyond downtown to Ttukseom Han River Park. The ceremony is free and open to the public. It begins at 6 p.m. on a stage on the north side of the square with the finals of a national K-dance performance competition, featuring 13 teams. A musical gala show follows. At 7 p.m., a light parade will set off from the south end of the square and march to the main stage. After a flash mob, dancer Aiki and her dance crew HOOK will give a special performance. A choir of 167 Seoul residents will close the performances. Six outdoor electronic billboards around Gwanghwamun will screen the same video i
-
-## [Korea, Australia, Japan discuss cooperation in 3-way talks](https://www.koreatimes.co.kr/foreignaffairs/20261211/korea-australia-japan-discuss-cooperation-in-3-way-talks?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Korean, Australian and Japanese diplomats held three-way talks in Canberra on Friday to discuss cooperation in emerging technologies and economic security, Seoul's foreign ministry said. During the trilateral Indo-Pacific dialogue, the three sides shared their assessments of the regional situation and discussed cooperation in various areas, including artificial intelligence (AI), according to the ministry. "The three countries assessed that the meeting served as an opportunity to share awareness on major issues in the region and expand areas of cooperation, and agreed to continue close communications," it said. The ministry added that it plans to deepen cooperation with like-minded countries in the region through such platforms.
-
-## [Bipartisan parliamentary group calls off trip to US after chief justice's impeachment](https://www.koreatimes.co.kr/southkorea/politics/20261211/bipartisan-parliamentary-group-calls-off-trip-to-us-after-chief-justices-impeachment?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-A bipartisan parliamentary group has canceled its planned visit to the United States after lawmakers of the main opposition People Power Party (PPP) decided not to take part following the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de, a ruling party lawmaker said Friday. In a social media post, Rep. Kim Young-bae of the ruling Democratic Party of Korea (DPK), a key member of the Korea-U.S. Parliamentarians Union, said the union members' plan to visit the U.S. from Saturday to next Thursday has been called off. "PPP lawmakers have expressed their intention not to participate, citing internal party circumstances," he wrote on Facebook. "We have decided to cancel our schedule for the U.S. visit this time as we believe that upholding the principle of bipartisan cooperation for the union's long-term development would better serve the national interest," he added. On Thursday, the Assembly passed the impeachment motion led by the DPK that cited six grounds, including Jo's alleged failure to take appropriate measures to protect judicial authority during former Preside
-
-## [Banks grapple with calls from AI agents acting on behalf of customers](https://www.koreatimes.co.kr/business/banking-finance/20261211/banks-grapple-with-calls-from-ai-agents-acting-on-behalf-of-customers?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Local banks are grappling with a growing number of calls from artificial intelligence (AI) agents acting on behalf of customers, prompting lenders to tighten safeguards over concerns about identity verification and financial security, industry officials said Friday. As AI agents such as Pickle — an AI assistant that can make reservations, shop and handle other tasks on users' behalf — gain traction in Korea, customers are increasingly delegating phone calls to AI assistants. At Woori Bank, for instance, the number of inquiries made through AI agents jumped to 335 in November, from 38 in October and 49 in September, marking a nearly ninefold increase in just one month. Hana Bank has received calls from AI agents on topics ranging from financial product eligibility and necessary documents to services requiring identity verification, such as checking transaction histories and issuing balance certificates. The growing use of AI agents poses challenges for banks. Employees at call centers must determine whether an AI agent is authorized to act on the customer's behalf, particularly when i
-
-## [Korean Air targets economies of scale following Asiana integration](https://www.koreatimes.co.kr/business/companies/20261211/korean-air-targets-economies-of-scale-following-asiana-integration?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Korean Air will harness economies of scale across procurement, maintenance and loyalty programs to sharpen its global edge following its integration of Asiana Airlines, the flag carrier said Friday. In the capital-intensive aviation sector, where competitiveness hinges on the efficient operation of high-value aircraft and engines, the integration — set to finalize on Thursday — is expected to eliminate overlapping expenses while unlocking new revenue streams, according to Korean Air. By consolidating procurement volumes for aircraft materials and operational services, the merged carrier expects to gain stronger bargaining power with global suppliers to secure lower unit prices and favorable contract terms. Financial efficiency is also set to improve, as a larger asset base will help reduce insurance premiums, interest expenses and aircraft operating lease costs. At major international airports, Korean Air will streamline overlapping offices, ground handling facilities and passenger lounges, and integrate its IT infrastructure to maximize workforce and facility productivity. Maintenanc
-
-## [Kim Soo-hyun donates $226,000 to soldiers injured in North Korean mine explosion](https://www.koreatimes.co.kr/entertainment/20261211/kim-soo-hyun-donates-226000-to-soldiers-injured-in-north-korean-mine-explosion?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Actor Kim Soo-hyun has donated 300 million won ($226,000) to Army soldiers seriously injured in a North Korean land mine explosion. News of the donation comes as the actor remains largely out of the public eye following controversies surrounding his private life. His agency, Gold Medalist, said Friday that Kim donated the money to help injured soldiers from the reconnaissance battalion of the Army's 25th Infantry Division. The donation was made through a dedicated fundraising account set up by the Community Chest of Korea. Kim made the donation quietly without informing his agency. The funds will be distributed among three soldiers. The reconnaissance battalion commander, who underwent an ankle amputation following the explosion, will receive 250 million won, while two other injured soldiers will receive 25 million won each. Kim has personal ties to the military, having served in a reconnaissance battalion during his mandatory military service. Having suffered from a heart condition as a child, he initially received a Grade 4 classification in his military physical examination but was su
-
-## [HD Hyundai Oilbank wins positive credit outlook as refining profits slash debt: KIS](https://www.koreatimes.co.kr/business/companies/20261211/hd-hyundai-oilbank-wins-positive-credit-outlook-as-refining-profits-slash-debt-kis?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-HD Hyundai Oilbank is getting a credit boost after a surge in refining profits helped the company sharply reduce its debt, prompting Korea Investors Service (KIS) to raise its credit outlook from stable to positive. KIS maintained the refiner's unsecured corporate bond rating at AA- but upgraded its outlook to positive from stable in an assessment released Wednesday. The move signals that an actual credit rating upgrade is possible over the medium term. The agency cited three factors: stronger refining earnings supported by favorable global supply conditions, an expected gradual reduction in financial pressure through operating cash flow and diminished short-term funding risks associated with H&L Advanced, its petrochemical joint venture with Lotte Chemical. The earnings turnaround comes at a pivotal time for Korea's refining industry, which relies heavily on imported crude oil but has developed into one of the world's largest refining and petroleum product export centers. The country's four major refiners — SK Energy, GS Caltex, S-Oil and HD Hyundai Oilbank — operate large-scale fa
-
-## [Parliament fails to adopt confirmation hearing report for FM nominee](https://www.koreatimes.co.kr/southkorea/politics/20261211/parliament-fails-to-adopt-confirmation-hearing-report-for-fm-nominee?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-The National Assembly failed Friday to adopt a confirmation hearing report for Foreign Minister nominee Lim Woong-soon, raising uncertainty over his appointment ahead of a Group of 20 (G20) summit next week. The parliamentary foreign affairs and unification committee decided not to hold a meeting Friday to discuss the adoption of the report on Lim, according to an official of the committee. The move comes as the main opposition People Power Party (PPP) has decided to boycott parliamentary committee meetings in protest of the Assembly's approval of an impeachment motion of Supreme Court Chief Justice Jo Hee-de the previous day. Although the PPP earlier said it would still attend confirmation hearings, Rep. Song Seog-jun, who chairs the committee, and other PPP members reportedly decided against holding the meeting after consultations with party floor leader Jeong Jeom-sig. Even without a parliamentary nod, President Lee Jae Myung could go ahead with the appointment as the G20 gathering is set for Monday and Tuesday in Miami. If Lim is not appointed by then, he is expected to attend the sum
-
-## [Lee's approval rating falls to record low of 35%: poll](https://www.koreatimes.co.kr/southkorea/politics/20261211/lees-approval-rating-falls-to-record-low-of-35-poll?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-President Lee Jae Myung's approval rating has hit its lowest level since he took office, dropping to 35 percent, a Gallup Korea poll showed Friday. The survey, conducted from Tuesday through Thursday on 1,003 people aged 18 and older, found that positive assessments of Lee's performance fell 5 percentage points from the previous week, when the figure stood at 40 percent. Those who disapproved of Lee's handling of state affairs rose to 54 percent, while 11 percent gave no opinion. Among those who positively assessed Lee's performance, 19 percent cited diplomacy as the main reason, followed by economic and livelihood issues at 16 percent, and policies for ordinary people and welfare at 8 percent. Economic and livelihood issues were the most frequently cited reason among those who disapproved of Lee's performance, at 19 percent. They were followed by real estate policies at 15 percent, moral issues and attempts to evade personal legal proceedings at 7 percent, and the push to impeach Supreme Court Chief Justice Jo Hee-de at 5 percent. By region, Lee's approval rating was below 50 percent in a
-
-## [Seoul district turns to AI to catch smokers in the act](https://www.koreatimes.co.kr/southkorea/law-crime/20261211/seoul-district-turns-to-ai-to-catch-smokers-in-the-act?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Smokers in one Seoul neighborhood may soon find that even sneaking a quick puff at a bus stop comes with an unexpected audience. An artificial intelligence (AI) system is being trained to spot smoking gestures and tell offenders to put out their cigarettes — no human nagging required. Dongjak District, in southwestern Seoul, launched a pilot program using AI-powered smoking detection signs near a bus stop in Sangdo-dong, an area that has drawn frequent complaints about secondhand smoke. Installed on Monday, the devices are equipped with 4K high-resolution cameras that monitor activity within a 3-meter radius. When they detect smoking-related movements, the signs automatically deliver a verbal warning: “Cough, cough! Smoking is not allowed here. Please refrain from smoking for everyone's sake.” In other words, the neighborhood now has a virtual chaperone that knows when someone is lighting up. Unlike conventional warning systems that repeatedly broadcast recorded messages, the new devices speak up only when smoking gestures are detected, sparing everyone else from unnecessary lecture
-
-## [BESTie's belated resurgence: Why people are cheering for girl group in its 30s](https://www.koreatimes.co.kr/entertainment/20261211/besties-belated-resurgence-why-people-are-cheering-for-girl-group-in-its-30s?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-"I worked so hard all my life, but when I looked at my resume, the only thing I could put down was 'high school graduate.'" Haeryung, 32, the youngest member of girl group BESTie, has hardly had a moment to rest outside the spotlight. She worked in the kitchen of a Chinese restaurant, manning a wok, and delivered draft beer until the early hours at a beer hall. The part-time jobs she started in her 20s continued into her 30s. BESTie, which debuted in 2013, failed to attract much public attention and ended its activities after five years. But "young adult Haeryung" still had to make a living. Then something unexpected happened. BESTie's song "Love Options" belatedly became a hit 13 years after its release, topping music charts at home and abroad. The song's unexpected resurgence brought all four members back together. Yet Haeryung still works part-time as a server at a curry restaurant twice a week. Even the day before filming an episode of tvN's popular talk show "You Quiz on the Block," hosted by Yoo Jae-suk, on Nov. 25, she was serving curry at the restaurant. When customers recogniz
-
-## [Hana Financial, Incheon business leaders join hands to boost regional economy](https://www.koreatimes.co.kr/business/banking-finance/20261211/hana-financial-incheon-business-leaders-join-hands-to-boost-regional-economy?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Hana Financial Group Chairman Ham Young-joo and Incheon Chamber of Commerce and Industry Chairman Park Joo-bong have pledged to work together to boost the regional economy following the relocation of the group's headquarters to Cheongna International City in Incheon, the group said Friday. Hana Financial seeks to deepen cooperation with the region's business community by expanding financing for local companies, small business owners and emerging industries. The financial group signed a cooperation declaration with a council of Incheon business associations during a meeting at its new headquarters Thursday. About 30 people attended the meeting, including Park, who also leads the council, and Ham, along with executives of Hana Financial's major affiliates and representatives of business organizations across Incheon. Under the agreement, the two sides will work to develop financing programs that address the specific needs of local industries, helping businesses enhance their competitiveness and supporting long-term regional economic growth. "We are delighted to have the opportunity to grow a
-
-## [Arms committee approves plan for more production of tactical ship-to-surface missiles](https://www.koreatimes.co.kr/southkorea/defense/20261211/arms-committee-approves-plan-for-more-production-of-tactical-ship-to-surface-missiles?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-An arms review committee approved Friday a revised plan to acquire more tactical ship-to-surface guided missiles for Navy frigates to improve naval capabilities and joint operations, the state arms procurement agency said. The decision-making body under the defense ministry approved the plan to mass produce the Haeryong tactical ship-to-surface guided missiles in two versions — one launched from angled deck tubes and the other launched from vertical tubes — to account for the military needing more of these missiles, the Defense Acquisition Program Administration (DAPA) said. The project is set to run through 2033, on a budget of 741 billion won ($556.5 million). The Haeryong missile is a domestically developed naval cruise missile deployed aboard Navy frigates and destroyers to strike coastal and inland ground targets. It has a range of up to 250 kilometers and uses an anti-jamming satellite. It is equipped with a cluster warhead designed to neutralize wide-area targets equivalent to the size of two soccer fields. Fired from inclined deck launchers and vertical launch cells, the missi
-
-## [Lee says no need to worry about 'what if' foreign military forces do not help](https://www.koreatimes.co.kr/southkorea/defense/20261211/lee-says-no-need-to-worry-about-what-if-foreign-military-forces-do-not-help?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-President Lee Jae Myung said Friday there is no need to worry about the possibility that foreign military forces might not come to Korea's aid in an emergency, stressing his country has sufficient capability to defend itself. Lee made the remarks in a post on his X account, apparently in response to an earlier news report that not a single U.S. nuclear-powered aircraft carrier or submarine had entered a Korean port this year. The report also said the United States had not deployed a strategic bomber to Korea to participate in a combined military exercise in 2026. "There is absolutely no need to worry about what if foreign military forces do not come to our aid," the president said. "Naturally, a country must be able to defend itself, and Korea has more than sufficient capabilities to do so," he noted. The president asked, "What would other countries have to do if Korea, ranked fifth in the world in defense capabilities and fourth in arms exports, was concerned about receiving outside assistance?"
-
-## [Why did IU wipe social media account with 33.36 mil. followers?](https://www.koreatimes.co.kr/entertainment/k-pop/20261211/why-did-iu-wipe-social-media-account-with-3336-mil-followers?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Singer and actress IU has deleted all posts from her social media account, fueling speculation that the move is part of a promotional campaign for her upcoming album. As of 8 a.m. Friday, all previous posts on IU's social media account, which has 33.36 million followers, had disappeared. Her profile picture was also removed, while her bio was changed to read "Unknown Person." The move came just a day after IU announced plans to release a new full-length album. In a video released Thursday as part of music streaming platform Melon's 2026 year-end campaign, she said, "Please look forward to my new full-length album, which will be released soon in 2027." During an interaction with fans Wednesday, IU also hinted at her imminent comeback. "I've been taking 100 selfies every day for photo cards," she said, adding, "Things are about to come pouring in." The social media overhaul has fueled speculation that it is part of a promotional campaign leading up to the release of her new album. The upcoming release will mark IU's first full-length album in about six years, following her fifth studio alb
-
-## [What makes traditional markets irresistible to foreign visitors?](https://www.koreatimes.co.kr/southkorea/20261211/what-makes-traditional-markets-irresistible-to-foreign-visitors?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-In the summer of 2010, I launched a cultural food experience program for foreign visitors based on the concept of a traditional Korean company dinner. The tour offered participants a chance to experience not only Korean food but also the culture behind it. The final stop was Gwangjang Market in Jongno District, Seoul, where we enjoyed mung bean pancakes with makgeolli, a traditional Korean rice wine. At the time, it was still unusual for foreigners to visit traditional markets. Vendors warmly welcomed our group, offering us traditional Korean sweets and inserting straws into yogurt drinks for our guests. I remember visiting the market several times with my staff, carefully considering whether it would be a suitable place to introduce to foreign visitors. Our criteria were clear: We wanted a place that would capture tourists' interest but had not already been transformed into a tourist attraction. Gwangjang Market fit the bill, offering a glimpse of everyday life in Seoul alongside sights that were unfamiliar and fascinating to foreign visitors. Sixteen years later, the scene at tradition
-
-## [Simon Dominic, 42, reveals secret to clear skin without cosmetic procedures](https://www.koreatimes.co.kr/entertainment/20261211/simon-dominic-42-reveals-secret-to-clear-skin-without-cosmetic-procedures?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Click here for more articles by Kormedi.com. Rapper Simon Dominic, 42, has revealed how he maintains clear, healthy-looking skin. A recent video uploaded to the YouTube channel Jjanhanhyung Shin Dong-yup (zzanbro) featured Simon Dominic, Gray, Zo Zzaz and Kwon Soon-il as guests. During the show, Simon Dominic said he avoids drinking milk to take care of his skin. “I take skin care very seriously. I took a food intolerance test, and my result for milk was 89 percent,” he said. Shin Dong-yup then asked whether he had undergone cosmetic procedures. Simon Dominic replied, “I don't get cosmetic procedures. I only receive professional skin care treatments at an aesthetic clinic.” Avoiding milk, as Simon Dominic does, may actually help improve some people's skin condition. According to a study by the Harvard T.H. Chan School of Public Health involving 4,273 adolescent boys in the United States, the group that drank milk at least twice a day had an approximately 19 percent higher rate of acne than those who drank it less than once a week. Milk contains hormones and bioactive compounds asso
-
-## [Sejong University-led team finds evidence of gravitational anomaly in binary stars](https://www.koreatimes.co.kr/southkorea/education/20261211/sejong-university-led-team-finds-evidence-of-gravitational-anomaly-in-binary-stars?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-An international research team led by professor Chae Kyu-hyun of Sejong University’s Department of Physics and Astronomy has found new evidence of a gravitational anomaly in widely separated binary stars, challenging conventional theories of gravity in low-acceleration environments. The findings were published Wednesday in the Astrophysical Journal under the title “Detection of Gravitational Anomaly at Low Acceleration from a Highest-quality Sample of 36 Wide Binaries with Accurate 3D Velocities.” The research team included Lee Byeong-cheol of the Korea Astronomy and Space Science Institute; research professor Lim Dong-wook and professor Lee Young-wook of the Department of Astronomy at Yonsei University; professor Xavier Hernandez and senior researcher Valeri Orlov of the National Autonomous University of Mexico (UNAM); and professor David Turnshek of the Department of Physics and Astronomy at the University of Pittsburgh. Wide binary stars are pairs of stars that orbit each other under mutual gravitational attraction despite being separated by large distances. Their extremely lon
-
-## [HUFS promotes campus innovation through AI-powered vibe coding competition](https://www.koreatimes.co.kr/southkorea/education/20261211/hufs-promotes-campus-innovation-through-ai-powered-vibe-coding-competition?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Hankuk University of Foreign Studies (HUFS) held the final presentation session and awards ceremony for its 2026 HUFS AI Campus Vibe Coding Competition, co-hosted with Naver Cloud, at its Seoul campus on Wednesday. The competition was organized under a memorandum of understanding signed by the two organizations in March to promote artificial intelligence (AI)-driven innovation in education and research and advance the development of a smart campus. Vibe coding refers to creating software by giving instructions to AI in natural language, rather than writing code manually. The competition invited students from all academic disciplines to develop AI-powered services addressing challenges and improving everyday life on campus. During the two-week application period, 355 teams comprising 735 participants registered, including 331 student teams, 11 faculty teams and 13 staff teams. Following an initial screening, 10 finalist teams spent approximately three weeks developing their ideas into working services before presenting them to judges. Their projects addressed a range of campus needs, includ
-
-## [Seoul Design Award wins foreign minister's prize for public diplomacy](https://www.koreatimes.co.kr/lifestyle/people-events/20261211/seoul-design-award-wins-foreign-ministers-prize-for-public-diplomacy?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-The Seoul Design Award 2026 has been selected as one of the Ministry of Foreign Affairs' best public diplomacy cases, earning a minister's award, the Seoul Metropolitan Government and the Seoul Design Foundation said Friday. Public diplomacy refers to efforts to build a country's image by engaging directly with foreign publics rather than governments. Launched in 2019, the annual competition recognizes designs that tackle social problems under the theme of "sustainable daily life." This year's edition drew a record 1,204 projects from 91 countries, bringing the total number of participating countries to 119. The grand prize went to the Otter Newborn Warmer from the United States, a portable device that keeps newborns warm where electricity and medical resources are scarce. Other winners included Japan's WheeLog!, which turns wheelchair users' travel experiences into public data on urban accessibility, and sneakers from the Philippines made from discarded pineapple leaves using traditional local weaving. The jury included 36 experts from 20 countries, including Samsung Electronics Chief D
-
-## [Chinese EV brand Zeekr takes 7X SUV to Seoul pop-up](https://www.koreatimes.co.kr/business/companies/20261211/chinese-ev-brand-zeekr-takes-7x-suv-to-seoul-pop-up?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Zeekr Korea, the local arm of Chinese automaker Geely's premium electric vehicle brand, will showcase its midsize 7X electric SUV at a two-day pop-up store this weekend at IFC Mall in Yeouido, Seoul's financial district. The 7X is Zeekr's first model to enter the Korean market. The company opened preorders in June and began customer deliveries in October. The pop-up is in the mall's North Atrium and follows an "Urban Life & Family Life" theme, pitching the SUV for both city driving and family outings. Yeouido is an area of Seoul on the Han River where many of the country's banks and brokerages are based. The company said the area draws office workers on weekdays and families and shoppers on weekends. Two top-tier 7X Ultras will be on display. The Ultra pairs a 100-kilowatt-hour nickel-cobalt-manganese battery with two electric motors, one on each axle, for a combined 645 horsepower. It goes from zero to 100 kilometers per hour in 3.9 seconds and has a single-charge range of 440 kilometers under the certification standard of the Ministry of Climate, Energy and Environment. Guides and sale
-
-## [POSCO acquires 30% stake in Australian lithium mining subsidiary](https://www.koreatimes.co.kr/business/companies/20261211/posco-acquires-30-stake-in-australian-lithium-mining-subsidiary?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-POSCO Holdings, Korea's leading steelmaker, said Friday it has acquired a 30 percent stake in an Australian lithium mining subsidiary for $765 million, securing access to supplies from two major mines in Western Australia. The subsidiary, owned by Australian mining company Mineral Resources, holds 50 percent stakes in the Mount Marion and Wodgina lithium mines. The acquisition gives POSCO Holdings an indirect 15 percent interest in each mine and rights to 30 percent of their lithium concentrate production, the company said in a press release. The deal follows an investment agreement signed by POSCO Holdings and Mineral Resources in April. Wodgina is one of the world's five largest lithium mines, with reserves equivalent to about 6.2 million tons of lithium carbonate, while Mount Marion has estimated reserves of around 2.2 million tons, the company said. The investment will help POSCO avoid the risks associated with developing new mines and improve cost competitiveness through greater production efficiency, it said. Combined production from the two mines, including planned capacity expansio
-
-## [Job growth rebounds in 2025 on gains in healthcare, social welfare](https://www.koreatimes.co.kr/southkorea/society/20261211/job-growth-rebounds-in-2025-on-gains-in-healthcare-social-welfare?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-South Korea's job growth rebounded in 2025 from the previous year's record-low pace, led by gains in healthcare and social welfare positions, data showed Friday, while people in their 20s continued to struggle to find work. The total number of jobs reached 26.95 million in 2025, up 240,000, or 0.9 percent, from a year earlier, according to the Ministry of Data and Statistics. The increase in 2024 was just 0.2 percent, the lowest rate since the agency began compiling the data in 2016. The report showed that 21.2 million positions, or 78.6 percent of the total, were held by the same workers as a year earlier, while 2.96 million, or 11 percent, changed hands for reasons including resignations and job changes. Businesses created 2.8 million positions as they opened or expanded, while 2.56 million jobs disappeared as companies closed or scaled back operations. The healthcare and social welfare sector added 130,000 positions, while the number of jobs in the membership organizations, repair and other personal services industry rose by 50,000. The finance and insurance sector recorded a gain of 4
-
-## [Foreigners sell Korean stocks for 3rd month in Nov.](https://www.koreatimes.co.kr/economy/20261211/foreigners-sell-korean-stocks-for-3rd-month-in-nov?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Foreign investors remained net sellers of South Korean stocks for the third consecutive month in November on concerns over artificial intelligence-related investment, central bank data showed Friday. Offshore investors offloaded a net $14.89 billion worth of local stocks last month, compared with a net selling of $19.31 billion in October and a sell-off of $14.16 billion in September, according to the data from the Bank of Korea (BOK). Foreign investors had been net sellers of local stocks since January this year but turned to net buyers in August. The BOK said foreign investors sold local stocks amid lingering concerns over excessive investment in AI infrastructure. For the first 11 months of the year, foreigners sold a net $179.22 billion worth of Korean stocks. They also sold $3.7 billion worth of local bonds last month, reversing from a net buying of $5.61 billion. The won was trading at 1,324.8 won per dollar at the end of November, compared with 1,334.3 won a month earlier.
-
-## [S. Korea eyes resuming talks with US on nuclear-powered subs, nuclear pact early next year](https://www.koreatimes.co.kr/foreignaffairs/20261211/s-korea-eyes-resuming-talks-with-us-on-nuclear-powered-subs-nuclear-pact-early-next-year?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-South Korea is eyeing a resumption of consultations with the United States on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing early next year, sources said Friday, as the allies seek to swiftly restart the discussions. On Thursday, National Security Adviser Wi Sung-lac told reporters in Washington that the two countries agreed to "swiftly resume" consultations on Seoul's push to develop nuclear-powered submarines and to gain greater flexibility in uranium enrichment and spent nuclear fuel reprocessing for peaceful purposes. Those are among the key security commitments outlined in a joint fact sheet (JFS) released after last year's summit between President Lee Jae Myung and U.S. President Donald Trump, but little progress has been made since the first round of talks in June. "A date for the next round of negotiations has yet to be set and there is still some way to go before one can be finalized," a source familiar with the matter said. "But I expect consultations to resume within the first quarter of next year." The next round is expected to take place
-
-## [Lee hopes Korea-Czech cooperation will deepen further](https://www.koreatimes.co.kr/foreignaffairs/20261211/lee-hopes-korea-czech-cooperation-will-deepen-further?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-President Lee Jae Myung met with a Czech deputy prime minister Friday and expressed hope that ties between the two countries will deepen further. Lee made the remarks during a meeting with Czech First Deputy Prime Minister Karel Havlicek at Cheong Wa Dae in Seoul. "Korea and the Czech Republic have cooperative relations in security, the economy and many other sectors," Lee told the Czech official at the start of the meeting. "I hope that such cooperative ties between the two countries will expand and deepen further on the occasion of your visit to Korea," he said. Havlicek noted that Korea and the Czech Republic have a long history of strong partnership, calling Seoul one of his country's most important partners in the world. The Czech official also referred to a nuclear power plant project in the Czech region of Dukovany, in which Korean companies are involved, stressing the importance of joint projects. Presidential spokesperson Kim Sung-wan later said in a release that Lee assured Havlicek that the Dukovany project would proceed smoothly and expressed hope that the Czech Republic would
-
-## [ASEAN chief calls on Korea to play bigger role in regional connectivity](https://www.koreatimes.co.kr/foreignaffairs/20261211/asean-chief-calls-on-korea-to-play-bigger-role-in-regional-connectivity?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-The Association of Southeast Asian Nations (ASEAN) is seeking a bigger role for Korea in strengthening regional connectivity as the bloc turns to partners across the Indo-Pacific under a new 10-year strategy. The call came at the 14th ASEAN Connectivity Forum at Mondrian Seoul Itaewon, Thursday, an annual flagship event hosted by the ASEAN-Korea Centre since 2013 for representatives of ASEAN member states to gather in Seoul to discuss ways to advance regional connectivity. The bloc's Master Plan on ASEAN Connectivity (MPAC), which ran from 2016 to 2025, aimed to bring member states closer together. The initiative was succeeded by the recent ASEAN Connectivity Strategic Plan (ACSP) 2026-2035, expanding the agenda into six strategic areas: sustainable infrastructure; smart and sustainable urban development; digital innovation; seamless logistics and supply chains; regulatory excellence and cooperation; and people-to-people connectivity. The new plan places greater emphasis on cooperation with partners beyond the bloc as well, particularly those across the Indo-Pacific. Kim Jae-shin, secret
-
-## [PM calls for banning cheaters on state-run tests from all similar exams for up to 10 years](https://www.koreatimes.co.kr/southkorea/society/20261211/pm-calls-for-banning-cheaters-on-state-run-tests-from-all-similar-exams-for-up-to-10-years?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Prime Minister Han Seong-sook instructed the government Friday to consider banning cheaters on state-run license and other tests from taking all similar exams for up to 10 years. Han made the remark during a task force meeting on preventing exam cheating, saying that unlike in the college entrance exam, anti-cheating measures in other state-administered tests are not strong enough to completely resolve the public's concern. "We should come up with measures to impose severe penalties on those who cheat on national examinations," Han said. "Along with raising the test restriction period for cheaters to up to 10 years, as is the case for the College Scholastic Ability Test (CSAT), we should also consider expanding the scope of the restriction so that individuals who cheat in one national exam cannot take similar exams," she added. Han also called for establishing a close cooperative system among relevant ministries to prevent cheating on the impending national tests, such as identifying the current status of metal detectors and other supervisory equipment and professional supervisors, and c
-
-## [Lee visits community center to register new residence at Cheong Wa Dae](https://www.koreatimes.co.kr/southkorea/politics/20261211/lee-visits-community-center-to-register-new-residence-at-cheong-wa-dae?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-President Lee Jae Myung visited a community center near Cheong Wa Dae on Friday to register his new residence at the presidential office compound. Lee moved into the official presidential residence on the Cheong Wa Dae compound Sunday from the Yongsan district. Since taking office in June last year, Lee and first lady Kim Hea Kyung had been living at the presidential residence in Seoul's Yongsan Ward, which was used by former President Yoon Suk Yeol, who relocated both the presidential office and residence out of Cheong Wa Dae. At the community center located just west of Cheong Wa Dae, he submitted a document declaring his new residence and was issued stickers bearing his new address to be affixed to his resident registration card. An employee at the community center welcomed Lee's move to Jongno Ward.
-
-## [Samsung chairman's son selected for military deployment to UAE](https://www.koreatimes.co.kr/southkorea/defense/20261211/samsung-chairmans-son-selected-for-military-deployment-to-uae?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Lee Jee-ho, the eldest son of Samsung Electronics Executive Chairman Lee Jae-yong, has been selected for an overseas deployment after volunteering to serve with Korea’s Akh Unit in the United Arab Emirates, the Navy said Friday. Lee, a Navy lieutenant junior grade, is expected to deploy in March 2027 and serve as an interpreter for about eight months, through November. He will interpret during joint exercises and military cooperation meetings, translate military documents and help coordinate with the UAE military. “The Navy convened an officer assignment review board in early December and conducted its review in accordance with the relevant regulations and procedures,” the Navy said in a statement. “The Navy selected Lt. j.g. Lee Jee-ho for overseas deployment and notified him of the decision after considering his branch and specialty, his abilities and his willingness to deploy.” Lee was born in the United States and held both Korean and U.S. citizenship. He gave up his U.S. citizenship before entering the Navy as an officer candidate in September 2025. He completed 11 weeks o
-
-## [Incheon airport sets new annual int'l passenger record, eyes world's No. 2 spot](https://www.koreatimes.co.kr/southkorea/20261211/incheon-airport-sets-new-annual-intl-passenger-record-eyes-worlds-no-2-spot?utm_source=rss)
-
-via Korea Times · 2026-12-11
-
-Incheon International Airport has already broken its all-time annual record for international passenger traffic and is on track to become the world's second-busiest airport this year, trailing a British airport, its operator said Friday. As of Thursday, 73.71 million international passengers had passed through the country's main gateway in Incheon, just west of Seoul, this year, surpassing last year's full-year record of 73.55 million, according to Incheon International Airport Corp. (IIAC). IIAC projects the total number of international travelers to rise to some 78 million by the end of the year — a growth expected to lift the Incheon airport by one notch from third place globally last year to second place this year. The Korean airport briefly held the world's No. 1 spot in the first half of this year, handling 38.39 million international passengers, according to data from Airports Council International, before yielding the top position to London Heathrow Airport in the third quarter. The operator attributed the surge in passenger volume to shifting global flight routes. Ongoing mili
 
 ## [South Sudan: 8.7 million people to face acute hunger in 2027](https://www.vaticannews.va/en/world/news/2026-12/south-sudan-un-agencies-appeal-hunger-violence-instability.html)
 
@@ -6102,13 +6654,13 @@ An "outright ban" on e-scooters may be considered if the vehicles continue to be
 
 ## [‘The world can change’: Children take centre stage as UNICEF turns 80](https://news.un.org/feed/view/en/story/2026/12/1168992)
 
-via United Nations, UN Affairs · 2026-12-11, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-11, updated 2026-12-18
 
 Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.
 
 ## [World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack](https://news.un.org/feed/view/en/story/2026/12/1168993)
 
-via United Nations, Top Stories · 2026-12-11, updated 2026-12-17
+via United Nations, Top Stories · 2026-12-11, updated 2026-12-18
 
 Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.
 
@@ -6454,7 +7006,7 @@ Pupils from St Colmcille's Swords national schools have been given the unique op
 
 ## [Japan Deploys Long-range Hyper Velocity Weapon Near Russian Islands](https://news.usni.org/2026/12/10/japan-deploys-long-range-hyper-velocity-weapon-near-russian-islands)
 
-via US Navy Institute · 2026-12-10, updated 2026-12-16
+via US Navy Institute · 2026-12-10, updated 2026-12-18
 
 Japan deployed a Type 25 Hyper Velocity Gliding Projectile (HVGP) system Friday on the main island of Hokkaido as part of its plan to expand long-range stand-off capabilities.  The system will be at Japan Ground Self-Defense Force’s Camp Kamifurano located in Kamikawa subprefecture in the center of Hokkaido and will be supported by a new unit of 90 personnel. The Type 25 HVGP system is a surface-launched mobile strike missile system that travels at hypersonic speed at an unpredictable trajectory with a range of several hundred kilometers.  “Hokkaido has a good training environment and infrastructure, making it easy to cooperate
 
@@ -6490,7 +7042,7 @@ Tributes have been paid to the Belfast-born broadcaster Eamonn Holmes following 
 
 ## [CNO Caudle Announces Creation of U.S. 9th Fleet](https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet)
 
-via US Navy Institute · 2026-12-10, updated 2026-12-16
+via US Navy Institute · 2026-12-10, updated 2026-12-18
 
 Chief of Naval Operations Adm. Daryl Caudle announced Thursday that the Navy would stand up a new numbered fleet.  U.S. 9th Fleet, announced in a video released Thursday, will take over the mission of Task Force 114, which includes the tactical control of all of the Ohio-class ballistic missile submarines. Task Force 114, which was commanded by Caudle in 2020, fell under Submarine Group 10.  Task Force 114 was also tasked with conducting submarine-launched ballistic missile test launches and coordinating ballistic missile submarine exercises in the Atlantic Ocean, according to a 2020 Navy news release.  “Why does this matter? Because
 
@@ -6582,7 +7134,7 @@ EU chief António Costa has postponed talks on the bloc's long-term budget, sche
 
 ## [Report to Congress on U.S. Nuclear Weapons Tests](https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2)
 
-via US Navy Institute · 2026-12-10, updated 2026-12-16
+via US Navy Institute · 2026-12-10, updated 2026-12-18
 
 The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS). Since 1993, the United States has used a statutorily required program (10 U.S.C. §6111), known as Science-Based Stockpile Stewardship, to maintain confidence in the “safety, security, and effectiveness” of its nuclear weapon stockpile, according to the National Nuclear Security Administration (NNSA) within the Department of Energy (DOE). In
 
@@ -6670,19 +7222,19 @@ Giorgia Aloi details the skin reaction her mother got from a counterfeit foundat
 
 ## [‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027](https://news.un.org/feed/view/en/story/2026/12/1168972)
 
-via United Nations, Culture and Education · 2026-12-10, updated 2026-12-17
+via United Nations, Culture and Education · 2026-12-10, updated 2026-12-18
 
 The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.
 
 ## [‘A minister of water without water’: UN conference closes with call for action, not just talk](https://news.un.org/feed/view/en/story/2026/12/1168977)
 
-via United Nations, Economic Development · 2026-12-10, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-10, updated 2026-12-18
 
 For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.
 
 ## [South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties](https://news.un.org/feed/view/en/story/2026/12/1168980)
 
-via United Nations, Climate Change · 2026-12-10, updated 2026-12-17
+via United Nations, Climate Change · 2026-12-10, updated 2026-12-18
 
 A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.
 
@@ -7036,13 +7588,13 @@ The last week has marked a real existential threat for the BBC, writes Katie Raz
 
 ## [House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work](https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work)
 
-via US Navy Institute · 2026-12-09, updated 2026-12-16
+via US Navy Institute · 2026-12-09, updated 2026-12-18
 
 WASHINGTON — The House and Senate are in agreement on a $60 billion shipbuilding budget that supports construction of traditional submarines, destroyers and amphibious warships while punting on unmanned vessel and landing ship medium funding. The bills, released late Tuesday, call for a total of 12 battleforce ships. While the chambers’ bills include multiple differences, the shipbuilding account is the same in the two versions. The respective conference bills released by both the House and Senate approve $59.9 billion for the Navy’s shipbuilding account, which is slightly below the $60.2 billion the administration sought in the discretionary request earlier this
 
 ## [Climate models didn’t expect this](https://www.talkingclimate.ca/p/climate-models-didnt-expect-this)
 
-via Talking Climate · 2026-12-09, updated 2026-12-17
+via Talking Climate · 2026-12-09, updated 2026-12-18
 
 Building back on thawing ground, a record El Niño on a warming planet, and the real-vs-fake Christmas tree debate
 
@@ -7072,7 +7624,7 @@ Convicted paedophile and former DUP leader Jeffrey Donaldson sustained a minor f
 
 ## [Taiwan’s Air Force Commissions First Batch of MQ-9 Drones](https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones)
 
-via US Navy Institute · 2026-12-09, updated 2026-12-16
+via US Navy Institute · 2026-12-09, updated 2026-12-18
 
 Taipei’s first pair of American SkyGuardian unmanned aerial vehicles are ready to serve in crucial surveillance missions monitoring Chinese forces surrounding the island.  The Republic of China Air Force officially commissioned the first MQ-9B SkyGuardians into active service on Tuesday at Hualien Air Base on the island’s east coast. American and Taiwanese officials presided during the commissioning ceremony.  “Once integrated into the service, the system will augment existing aerial reconnaissance assets, thereby enhancing overall Intelligence, Surveillance and Reconnaissance (ISR) capabilities,” reads a Republic of China Air Force news release. The drones were originally procured in 2020 through a $600 million
 
@@ -7142,7 +7694,7 @@ A verdict of unlawful killing has been returned by the jury at Dublin District C
 
 ## [30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet](https://news.usni.org/2026/12/09/30-nations-to-increase-efforts-to-combat-russias-shadow-fleet)
 
-via US Navy Institute · 2026-12-09, updated 2026-12-16
+via US Navy Institute · 2026-12-09, updated 2026-12-18
 
 More than two dozen nations have agreed to increase boarding and inspections of Russia’s shadow fleet as part of a coordinated effort to support Ukraine. Thirty countries agreed to sanctions policies to further target vessels and actors supporting the activities of the shadow fleet – which operate under false flags and registrations – and the Russian energy sector. The countries agreed to increase boarding operations, controls and inspections in full compliance with international law and some expressed the intention to implement their own insurance reporting mechanism to better monitor shadow fleet ships that pass through their territorial waters. The agreement
 
@@ -7390,7 +7942,7 @@ The Archdiocese of Kigali in Rwanda has just celebrated its fiftieth anniversary
 
 ## [‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up](https://news.un.org/feed/view/en/story/2026/12/1168964)
 
-via United Nations, Economic Development · 2026-12-09, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-09, updated 2026-12-18
 
 When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.
 
@@ -7696,13 +8248,13 @@ The organisation representing surveyors in Ireland has called for wider grants a
 
 ## [Beautiful](https://billmckibben.substack.com/p/beautiful-67b)
 
-via The Crucial Years · 2026-12-08, updated 2026-12-17
+via The Crucial Years · 2026-12-08, updated 2026-12-18
 
 This world, and maybe us in it
 
 ## [Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats](https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats)
 
-via US Navy Institute · 2026-12-08, updated 2026-12-16
+via US Navy Institute · 2026-12-08, updated 2026-12-18
 
 Navy data released to Congress show sailors attached to carrier strike groups in 2026 have made more attempts to die by suicide when not deployed. Acting Secretary of the Navy Hung Cao’s office provided the data in a response to a “question for the record” from Sen. Tammy Duckworth (D-Ill.) following Cao’s confirmation hearing, Navy officials confirmed. Based on a chart that was included in the submission, there were 28 suicide attempts among sailors assigned to the Carl Vinson Carrier Strike Group, 12 among those assigned to the Ronald Reagan CSG, seven among sailors with the Harry S. Truman CSG
 
@@ -7750,7 +8302,7 @@ Members of the Teachers' Union of Ireland have voted to accept the draft public 
 
 ## [Carrier USS George Washington Drills Near Japan Following Middle East Deployment](https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment)
 
-via US Navy Institute · 2026-12-08, updated 2026-12-16
+via US Navy Institute · 2026-12-08, updated 2026-12-18
 
 Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.  From Saturday to Sunday, east of Okinawa, Japan Maritime Self-Defense Force destroyer JS Murasame (DD-101) conducted tactical maneuvering and link exercises with George Washington and destroyers USS Howard (DDG-83) and USS John Finn (DDG-113).  Imagery released by the Pentagon shows the carrier conducting flight operations in the Pacific Ocean on Monday. George Washington’s embarked Carrier Air Wing (CVW) 5 has not yet returned home to Marine Corps Air Station (Iwakuni). Destroyer
 
@@ -7800,7 +8352,7 @@ After paying tribute to the Immaculate Conception at Rome’s Spanish Steps, Pop
 
 ## [Chinese, Philippine Cutters Spar in Luzon Strait Dispute](https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute)
 
-via US Navy Institute · 2026-12-08, updated 2026-12-16
+via US Navy Institute · 2026-12-08, updated 2026-12-18
 
 MANILA, Philippines — China Coast Guard cutters are escorting Beijing’s survey vessels operating near the Luzon Strait amid Manila’s efforts to ward away ships encroaching on the Philippine exclusive economic zone.  On Saturday, the Philippine Coast Guard’s BRP Teresa Magbanua (MRRV-9701) was met by a larger Chinese cutter during an interception of China-flagged civilian research and survey vessel Tan Suo Er Hao. China Coast Guard cutter 4304 used water cannon blasts and aggressive maneuvering to get the Philippine Coast Guard’s flagship off the research ship. The Philippine government said that Beijing did not file a request for operations within the
 
@@ -7838,7 +8390,7 @@ A young man with an intellectual disability who suffered "horrendous, life-alter
 
 ## [GAO Report on Weapon Systems Acquisition](https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition)
 
-via US Navy Institute · 2026-12-08, updated 2026-12-16
+via US Navy Institute · 2026-12-08, updated 2026-12-18
 
 The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world. But it takes an average of 12 years to get them to service members, which is too slow to keep pace with rapidly advancing technology. To speed up delivery of innovative tech, in 2025 the military services began overhauling their policies for developing new weapon systems. For example, they’re taking steps to get faster input
 
@@ -8004,13 +8556,13 @@ US healthcare company MGS is to create 500 jobs in Mullingar, Co Westmeath.
 
 ## [Aiming Higher initiative increases education opportunities for young refugees](https://news.un.org/feed/view/en/story/2026/12/1168954)
 
-via United Nations, Culture and Education · 2026-12-08, updated 2026-12-17
+via United Nations, Culture and Education · 2026-12-08, updated 2026-12-18
 
 A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.
 
 ## [‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act](https://news.un.org/feed/view/en/story/2026/12/1168952)
 
-via United Nations, Climate Change · 2026-12-08, updated 2026-12-17
+via United Nations, Climate Change · 2026-12-08, updated 2026-12-18
 
 Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.
 
@@ -8278,7 +8830,7 @@ The girl will become only the second child to be awarded the UK's highest civili
 
 ## [Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors](https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors)
 
-via US Navy Institute · 2026-12-08, updated 2026-12-16
+via US Navy Institute · 2026-12-08, updated 2026-12-18
 
 The Navy’s top officer revealed the identities of two sailors Monday whose remains were recovered from the battleship USS Arizona (BB-39) as part of an effort to recover and identify the remains of 86 troops killed in the Dec. 7, 1941, Pearl Harbor attacks, long considered lost and unrecoverable. A ceremony at Pearl Harbor’s National Memorial Cemetery of the Pacific on the 85th anniversary of the attacks honored the remains of eight unknowns recently recovered from the battle site, most of whom have not been identified. It also served as the official launch of the Defense POW/MIA Accounting Agency’s project
 
@@ -8296,7 +8848,7 @@ Many young people do not always feel able to trust or control what they encounte
 
 ## [UPDATED: USS Zumwalt Back to Navy After 3 Year Modernization](https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean)
 
-via US Navy Institute · 2026-12-07, updated 2026-12-16
+via US Navy Institute · 2026-12-07, updated 2026-12-18
 
 This post has been updated with additional information on the sail away. Guided-missile destroyer USS Zumwalt (DDG-1000) has sailed away from HII Ingalls Shipbuilding more than three years after arriving at the Mississippi shipyard for upgrades, USNI News has learned. A Navy spokesperson confirmed the guided-missile destroyer had completed its repair period at the yard and was underway. “USS Zumwalt (DDG-1000) departed Pascagoula, Miss., following completion of major modernization availability and maintenance period at Ingalls Shipbuilding,” the spokesperson said. “The availability included combat system and network upgrades supporting future integration of the Navy’s conventional prompt strike weapon system, as well
 
@@ -8598,7 +9150,7 @@ The Everton and England goalkeeper admitted driving his supercar without due car
 
 ## [Guterres: International humanitarian law under serious attack worldwide](https://news.un.org/feed/view/en/story/2026/12/1168944)
 
-via United Nations, UN Affairs · 2026-12-07, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-07, updated 2026-12-18
 
 The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.
 
@@ -9230,7 +9782,7 @@ At the end of the Angelus prayer on Sunday, December 6, Pope Leo XIV renews his 
 
 ## [Malawi: From surviving child marriage to running a business](https://news.un.org/feed/view/en/story/2026/12/1168939)
 
-via United Nations, Economic Development · 2026-12-06, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-06, updated 2026-12-18
 
 In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.
 
@@ -9672,7 +10224,7 @@ Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted f
 
 ## [‘Paralysed’ Security Council stalls UN chief selection](https://news.un.org/feed/view/en/story/2026/12/1168937)
 
-via United Nations, UN Affairs · 2026-12-05, updated 2026-12-17
+via United Nations, UN Affairs · 2026-12-05, updated 2026-12-18
 
 Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.
 
@@ -10990,7 +11542,7 @@ The post [Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine](
 
 ## [Facebook trolls explain climate change to a climate scientist](https://www.talkingclimate.ca/p/facebook-trolls-explain-climate-change)
 
-via Talking Climate · 2026-12-03, updated 2026-12-17
+via Talking Climate · 2026-12-03, updated 2026-12-18
 
 Climate dismissives would like to know whether I have “considered the sun.”
 
@@ -11399,7 +11951,7 @@ The volume of drones and missiles has overwhelmed air defences and caused bloods
 
 ## [Strongest El Niño on record pushes temperatures into uncharted territory, UN warns](https://news.un.org/feed/view/en/story/2026/12/1168922)
 
-via United Nations, Climate Change · 2026-12-03, updated 2026-12-17
+via United Nations, Climate Change · 2026-12-03, updated 2026-12-18
 
 The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.
 
@@ -11855,6 +12407,12 @@ via CBC, Canada News · 2026-12-02, updated 2026-12-03
 
 Between legislative changes and collecting signatures, the extra work Elections Alberta did last year "negatively impacted preparations" for other events, the report says.
 
+## Retired Adm. McRaven warns against politicizing America's military
+
+via PBS World Podcast · 2026-12-02, updated 2026-12-18
+
+Nine months into the war with Iran, there's a debate over how and when American military force should be deployed. Retired Navy admiral and special operations commander William McRaven is weighing in with his essay "The Limits of American Power." He lays out a history of leaders overreaching and overestimating the military's ability to achieve political goals. Amna Nawaz spoke with McRaven. PBS News is supported by - https://www.pbs.org/newshour/about/funders. Hosted on Acast. See acast.com/privacy
+
 ## [Is AI finding a way to break encryption? \| About That](https://www.cbc.ca/player/play/9.7445706?cmp=rss)
 
 via CBC, World News · 2026-12-02, updated 2026-12-04
@@ -11955,7 +12513,7 @@ Montreal police are now confirming that a threat to carry out a shooting at Conc
 
 ## [Two surprising secrets about fossil fuels](https://www.talkingclimate.ca/p/two-surprising-secrets-about-fossil)
 
-via Talking Climate · 2026-12-02, updated 2026-12-17
+via Talking Climate · 2026-12-02, updated 2026-12-18
 
 The hidden waste of fossil fuels, the chemicals disrupting our health, and a city adopting its trees
 
@@ -12279,13 +12837,13 @@ The broadcaster dropped its programme two hours before it was due to be broadcas
 
 ## [World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique](https://news.un.org/feed/view/en/story/2026/12/1168920)
 
-via United Nations, Economic Development · 2026-12-02, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-02, updated 2026-12-18
 
 Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.
 
 ## [Communities in Mexico tackle climate change ‘for our children and grandchildren’](https://news.un.org/feed/view/en/story/2026/12/1168912)
 
-via United Nations, Climate Change · 2026-12-02, updated 2026-12-17
+via United Nations, Climate Change · 2026-12-02, updated 2026-12-18
 
 In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.
 
@@ -12645,7 +13203,7 @@ A huge storm has brought torrential rain to Southern California, stranding drive
 
 ## [Sweltering](https://billmckibben.substack.com/p/sweltering)
 
-via The Crucial Years · 2026-12-02, updated 2026-12-17
+via The Crucial Years · 2026-12-02, updated 2026-12-18
 
 Notes from the most freakish days in human history
 
@@ -12772,12 +13330,6 @@ via CBC, World News · 2026-12-01, updated 2026-12-02
 Reinstated Nvidia CEO Jensen Huang just testified behind closed doors on Capitol Hill following revelations of an affair with an alleged Chinese spy. Andrew Chang breaks down Huang’s opening remarks and the case for why Nvidia is critical to the global AI race.
 
 Images provided by The Canadian Press, Reuters, Adobe Stock and Getty Images
-
-## Israeli opposition leader says bloc ready to form new government
-
-via PBS World Podcast · 2026-12-01, updated 2026-12-17
-
-The leader of the Israeli opposition says he and his bloc are ready to form the country's next government, getting them one step closer to removing Benjamin Netanyahu as prime minister. That announcement came as President Trump said he and Gadi Eisenkot were "on the same wavelength" on Iran. It also comes as Israeli settlers in the West Bank firebombed multiple churches. Nick Schifrin reports. PBS News is supported by - https://www.pbs.org/newshour/about/funders. Hosted on Acast. See acast.com/privacy
 
 ## [Legendary investor Warren Buffett dead at 96](https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093?cmp=rss)
 
@@ -13257,13 +13809,13 @@ Young Dublin actor Flynn Gray makes his Star Wars debut opposite Ryan Gosling in
 
 ## [World’s deepest lake sends telltale climate signals as UN Water Conference nears](https://news.un.org/feed/view/en/story/2026/12/1168913)
 
-via United Nations, Culture and Education · 2026-12-01, updated 2026-12-17
+via United Nations, Culture and Education · 2026-12-01, updated 2026-12-18
 
 Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.
 
 ## [From millet fields to ‘organic districts’: Local action offers hope as global progress stalls](https://news.un.org/feed/view/en/story/2026/12/1168911)
 
-via United Nations, Economic Development · 2026-12-01, updated 2026-12-17
+via United Nations, Economic Development · 2026-12-01, updated 2026-12-18
 
 It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.
 
@@ -14711,13 +15263,13 @@ via RTÉ News · 2026-11-29, updated 2026-11-30
 
 ## [Every drop counts: Why the world is gathering in Abu Dhabi to talk about water](https://news.un.org/feed/view/en/story/2026/11/1168890)
 
-via United Nations, Climate Change · 2026-11-29, updated 2026-12-17
+via United Nations, Climate Change · 2026-11-29, updated 2026-12-18
 
 Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.
 
 ## [From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis](https://news.un.org/feed/view/en/story/2026/11/1168892)
 
-via United Nations, Climate Change · 2026-11-29, updated 2026-12-17
+via United Nations, Climate Change · 2026-11-29, updated 2026-12-18
 
 In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.
 
@@ -15175,7 +15727,7 @@ Cardinal Marcello Semeraro, Prefect of the Dicastery for the Causes of Saints, c
 
 ## [Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll](https://news.un.org/feed/view/en/story/2026/11/1168881)
 
-via United Nations, Climate Change · 2026-11-28, updated 2026-12-17
+via United Nations, Climate Change · 2026-11-28, updated 2026-12-18
 
 Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.
 
@@ -16328,887 +16880,4 @@ There have been calls for stronger regulation of tech companies, to address tech
 via RTÉ News · 2026-11-27, updated 2026-11-28
 
 Although the north west accounts for a small share of national figures, the challenges facing those in the trenches of homelessness resonate far beyond the region.
-
-## [Quebec vs. the Crown: Who wins? \| About That](https://www.cbc.ca/player/play/9.7438111?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Premier of Quebec, Paul St-Pierre Plamondon](https://i.cbc.ca/ais/3f9b978f-5472-4989-8b16-3b6c407cf477,1795737483384/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B)
-
-Andrew Chang breaks down Quebec Premier Paul St-Pierre Plamondon's refusal to swear an oath of allegiance to the King and explains why a judge has ruled the oath is mandatory.
-Images provided by The Canadian Press, Reuters, Adobe Stock and Getty Images
-
-## [KDgate for Montreal mayor continues with website mocking Kraft Dinner comments](https://www.cbc.ca/news/canada/montreal/kraft-dinner-mayor-soraya-martinez-ferrada-budget-9.7436967?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26, updated 2026-11-27
-
-![A protestor stirs a pot of mac and cheese outside Montreal City Hall on Wednesday, Nov. 26, 2026. Text overlay says, 'Let them eat Kraft Dinner.'](https://i.cbc.ca/ais/9324602c-7463-432c-b746-e8116b7b6fc1,1795788020880/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B)
-
-## [Defence minister 'very concerned' after Poilievre claims constituent's job was threatened](https://www.cbc.ca/news/politics/defence-minister-wainwright-nurse-claims-job-threatened-9.7437979?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26, updated 2026-11-27
-
-![A man and a women in business attire sit in front of microphones.](https://i.cbc.ca/ais/89c3aa54-8807-4e7e-a60c-1b27f4bd671e,1795732785627/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5006%2C2815%29%3B)
-
-Defence Minister David McGuinty says he's asked his deputy to raise concerns about a Wainwright, Alta., nurse's job being threatened after she was photographed with Conservative Leader Pierre Poilievre.
-
-## [Woman who stole $1.3M from Legion to 'feed her gambling habits' gets 6-year sentence](https://www.cbc.ca/news/canada/calgary/janice-mary-sugai-fraud-theft-legion-alberta-9.7437795?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![](https://i.cbc.ca/ais/1.5781938,1603989607000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C186%2C2000%2C1125%29%3B)
-
-A Calgary judge has handed down a six-year sentence to a woman who stole more than $1.3 million from the Royal Canadian Legion to “feed her gambling habits.”
-
-## [B.C. NDP MLAs sworn in, but David Eby absent](https://www.cbc.ca/news/canada/british-columbia/ndp-mlas-sworn-in-david-eby-absent-9.7437833?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![A woman in a black jacket walks into the legislature.](https://i.cbc.ca/ais/bf0aac4b-cb4c-4de2-bb1a-474679a28342,1795730637340/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B)
-
-NDP MLAs took the oath of office in the B.C. Legislature on Thursday. Former premier David Eby did not attend the swearing in and will be sworn in separately.
-
-## [What would happen if an AI agent interfered with a Canadian election?](https://www.cbc.ca/news/politics/canadian-elections-artificial-intelligence-9.7436972?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Chief Electoral Officer Stéphane Perrault](https://i.cbc.ca/ais/db9bc71e-c020-4cd8-8f6f-c04b3fa471d1,1795729265968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C251%2C8041%2C4523%29%3B)
-
-There are currently no provisions in Canada's electoral laws to address the prospect of AI agents acting without human direction trying to meddle in Canada's elections, says Canada's chief electoral officer.
-
-## [Ford says he wouldn't hesitate to shoot a home invader, encourages Ontarians to 'fight back'](https://www.cbc.ca/news/canada/toronto/ford-home-invasion-ontario-9.7437456?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26, updated 2026-11-27
-
-![a man talks to reporters](https://i.cbc.ca/ais/57789b44-1c64-4cb2-9668-3437da46afa7,1795743995878/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B)
-
-## [Mother of Gatineau woman killed in murder-suicide speaks out](https://www.cbc.ca/news/canada/ottawa/mother-of-gatineau-woman-killed-in-murder-suicide-speaks-out-9.7437337?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![a blonde woman wearing a white sweater](https://i.cbc.ca/ais/71405640-8234-44ef-9631-e17662ae22ce,1795726932962/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B)
-
-The mother of a Gatineau, Que., woman killed in what police say was a murder-suicide is speaking out for the first time.
-
-## [12 First Nations in B.C. buy stake in Coastal GasLink pipeline](https://www.cbc.ca/news/politics/coastal-gaslink-pipeline-ownership-9.7437694?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Heavy equipment and a construction worker are visible along pipes that are being lowered into the ground, with a snow capped mountain in the distance ](https://i.cbc.ca/ais/1.5901410,1726186999000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C119%2C1280%2C720%29%3B)
-
-A group of 12 First Nations in British Columbia are buying an indirect ownership stake in the Coastal GasLink Pipeline, backed by a $168-million loan guarantee from the federal Indigenous Loan Guarantee Program.
-
-## [Two companies behind McGregor stout record €2.43m losses](https://www.rte.ie/news/business/2026/1126/1600839-mcgregor-stout-losses/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-28
-
-Two companies behind Conor McGregor's Forged Stout brand recorded combined losses of €2.43m last year.
-
-## [A Boston man won $1M US in the lottery. Days later, ICE arrested him](https://www.cbc.ca/news/world/ice-arrest-lottery-boston-9.7437360?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-29
-
-![A social media post of a man holding a cheque for $1 million](https://i.cbc.ca/ais/01a4e80a-ead7-42f1-bac6-c82985175c23,1795714417971/full/max/0/default.jpg?im=Crop%2Crect%3D%2820%2C144%2C844%2C474%29%3B)
-
-Ariel Antonio Velasquez-Morales won $1 million US on a scratch ticket, the Massachusetts State Lottery announced Saturday. Three days later, he was arrested by immigration officials who said "his luck ran out."
-
-## [Nearly $4.7M in drugs, cash seized in months-long investigation in northern Ontario](https://www.cbc.ca/news/canada/thunder-bay/project-backdrop-naps-9.7437611?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Drugs, cash and firearms are seen on a table indoors.](https://i.cbc.ca/ais/bea4cbe0-f8da-477b-8b4f-99ec3b226778,1795722386397/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C431%2C5272%2C2965%29%3B)
-
-Canada’s largest Indigenous police service has seized nearly $4.7 million in drugs and cash across several remote First Nations in northern Ontario. In all, 172 charges were laid against 68 people, the majority from northern Ontario, with some from Toronto, Winnipeg, Fort St. James, B.C., and Chezzetcook, N.S. The news comes after the launch of a new border control pilot program.
-
-## [Next EU budget proving to be a more difficult beast](https://www.rte.ie/news/2026/1126/1600833-comment-analysis-eu-budget/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Getting an agreement on a seven-year EU budget is never easy, but it is clear this long-term budget will be a different and more difficult beast, writes Europe Editor Tony Connelly.
-
-## [N.L. apologizes, says it now accepts Innu history dates back more than 300 years](https://www.cbc.ca/news/canada/newfoundland-labrador/n-l-apologizes-says-it-now-accepts-innu-history-dates-back-more-than-300-years-9.7437647?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Woman with brown hair in orange t-shirt.](https://i.cbc.ca/ais/03ee5d2f-b355-4a1e-91ff-c74365007c24,1790859327459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C4240%2C2385%29%3B)
-
-The Grand Chief of the Innu Nation says Newfoundland and Labrador Premier Tony Wakeham has apologized following a months-long controversy over the Innu's history in Labrador.
-
-## [Iranian journalist, Oscar-nominated screenwriter Mehdi Mahmoudian arrested in Tehran](https://www.cbc.ca/news/world/mehdi-mahmoudian-arrest-tehran-9.7437303?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-29
-
-![A man wearing a pink blouse and blue vest smiles as he looks on.](https://i.cbc.ca/ais/b2b85bc4-6857-4357-b62d-fe3eb6994a02,1795712565184/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C215%2C935%2C525%29%3B)
-
-Rights groups are calling for the release of freelance journalist and Oscar-nominated screenwriter Mehdi Mahmoudian after Iranian authorities arrested him at his Tehran home on Wednesday, a day after he reported on an execution notice of two jailed protesters in Iran.
-
-## [Defence committee to meet again next week on Triple Lock](https://www.rte.ie/news/ireland/2026/1126/1600828-oireachtas-triple-lock/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The Oireachtas defence committee will meet for three more days next week to continue discussing tabled amendments to a Government bill seeking to remove the United Nations security council element of the Triple Lock.
-
-## [Sask. city councillor blasted for wanting to run homeless people 'out of town'](https://www.cbc.ca/player/play/9.7437572?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![A man speaking on a podium.](https://i.cbc.ca/ais/f1064707-13de-4cd0-ba53-abcd0c4d0b3a,1795722102422/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B)
-
-Prince Albert city councillor Dan Brown is facing backlash after an impassioned speech at a council meeting. He suggested terminating funding for services to support homeless people — and said they should be starved and run out of town. Brown is under an ethics investigation after being accused of racism.
-
-## [Cause of plane crash northeast of Toronto that killed teen undetermined: TSB report](https://www.cbc.ca/news/canada/toronto/tsb-report-plane-crash-16-year-old-boy-9.7437497?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Debris of a crashed upside-down yellow seaplane on a dock in a lake. ](https://i.cbc.ca/ais/1.7588896,1752869532000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B)
-
-The Transportation Safety Board of Canada released its report Thursday on the 2025 floatplane crash that killed a 16-year-old boy when the dock he was standing on was struck by the aircraft attempting to land.
-
-## [Remains of WWII sailor recovered from Co Derry bog](https://www.rte.ie/news/ireland/2026/1126/1600823-canadian-sailor-derry/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Almost 80 years after his plane crashed, the remains of a Canadian sailor have been recovered from a Co Derry bogland.
-
-## [Hear a judge's harsh words for killer in Saskatoon homicide](https://www.cbc.ca/player/play/9.7437252?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Two images: man with tattoos in the driver's seat of car (left), and man in suit (right)](https://i.cbc.ca/ais/1f2e1477-cfe0-48e0-bbe8-1daa65195d6e,1795714754570/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B)
-
-CBC obtained rare permission to share audio from inside the courtroom where Justice Richard Danyliuk sentenced Edin Vrazalica, who pleaded guilty to manslaughter in the death of Lee Perkins in February 2024.
-
-## [Cool ways to use solar panels on campus](https://www.cbc.ca/news/climate/what-on-earth-solar-western-9.7436816?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26, updated 2026-11-27
-
-![Woman looks at her phone while sitting at a picnic table with a surface that is made of a solar panel](https://i.cbc.ca/ais/f0ad604c-569a-44da-822d-3eaf82ad2d83,1795695838088/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C1024%2C576%29%3B)
-
-In this issue of our environmental newsletter, we get a university campus tour featuring some neat ways to use solar panels; see what's happening to old EV batteries instead of recycling; and find out how a B.C. First Nation is protecting itself from wildfires, while showing other communities how they can too.
-
-## [Donie Nealon's name was synonymous with greatness](https://www.rte.ie/news/ireland/2026/1126/1600820-donie-nealon/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-RTÉ GAA correspondent Marty Morrissey pays tribute to his late friend, Tipperary hurling legend Donie Nealon.
-
-## [5 takeaways from RTÉ's PAC appearance](https://www.rte.ie/news/politics/2026/1126/1600813-rte-pac/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-RTÉ senior executives and high-ranking Department of Media officials today appeared at the Public Accounts Committee, where politicians asked questions about reforms at the broadcaster, a €20m funding cut, recent recruitment decisions as well as podcast funding.
-
-## [Weekly quiz: Which music icon's house did Miley Cyrus get married at?](https://www.bbc.co.uk/news/articles/c6m2lv9yy72yo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26, updated 2026-11-27
-
-How much attention did you pay to what happened in the world over the past seven days?
-
-## [Taiwan Navy Receives Last Tuo Chiang-class Missile Corvettes](https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes)
-
-via US Navy Institute · 2026-11-26, updated 2026-12-08
-
-The Taiwanese Navy took command of the 12th Tuo Chiang-class missile corvette last week, completing an order initiated a decade ago to bolster Taipei’s maritime strike capabilities against Beijing’s expanding fleet.  ROCS Bao Jiang (PCG-632) was delivered by Lungteh Shipbuilding to the Republic of China Navy on Nov. 19. The 600-ton catamaran is equipped with a 76mm cannon, 16 Sky Bow 2N surface-to-air missiles and a mixed loadout of Brave Wind II and III anti-ship cruise missiles.  Rated for speeds over 40 knots and designed with low-observable features, Taiwanese naval forces want to use the speedy fast attack craft to
-
-## [Thousands march during International Day for the Elimination of Violence Against Women](https://www.cbc.ca/news/world/violence-women-femicide-marches-protests-9.7437161?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-28
-
-![A woman with red paint streaks on her face shouts and raises a fist among a crowd of people.](https://i.cbc.ca/ais/7b5507d7-b093-427c-9f05-cb84e5868de8,1795712868682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C341%2C7729%2C4347%29%3B)
-
-Thousands of people marched at events worldwide on Wednesday to mark the International Day for the Elimination of Violence Against Women. Here's a look at some of the best photos from the day.
-
-## [After nearly 6 decades on the job, this retired CBSA officer shares stories from 'the booth'](https://www.cbc.ca/news/canada/windsor/cbsa-windsor-detroit-booth-retirement-9.7436971?cmp=rss)
-
-via CBC, Canada News · 2026-11-26, updated 2026-11-27
-
-![Anne Marie Handsor shown Nov. 23, 2026, left, and near the beginning of her border services career in the 1970s.](https://i.cbc.ca/ais/833b5c6d-88d3-42a9-9102-6d7ea3d1dd6b,1795715349699/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C56%2C1080%2C607%29%3B)
-
-Not quite 18 when she was hired, Anne Marie Handsor helped secure the border between Windsor, Ont., and Detroit, Mich., spending much of her time with the Canada Border Services Agency on the front lines at the Ambassador Bridge. Newly retired, she recalls 9/11 changes, COVID-19 crossers and celebrity encounters during her 55-year career.
-
-## [Man struck three family members with hatchet, trial told](https://www.rte.ie/news/courts/2026/1126/1600817-hatchet-attack/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-A birthday celebration ended in tragedy when a 49-year-old man produced a hatchet and struck three female family members, inflicting serious head injuries to his 81-year-old aunt that led to her death ten days later, a trial has heard.
-
-## [Cardinal Parolin: Bread must not become a hostage to war](https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-bread-must-not-become-a-hostage-to-war.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-02
-
-Cardinal Pietro Parolin, Secretary of State, celebrates Mass at Rome's Basilica of Saint John Lateran in memory of the victims of the Holodomor, the tragic famine perpetrated against the Ukrainian people between 1932 and 1933.
-
-[Read all](https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-bread-must-not-become-a-hostage-to-war.html)
-
-## [Knifeman in UK guilty of attempted murder of 14 people](https://www.rte.ie/news/uk/2026/1126/1600814-anthony-williams-courts/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-A "marauding" knifeman has been found guilty of the attempted murders of 14 people, including 10 whom he stabbed on a London-bound train that made an unscheduled stop in Huntingdon.
-
-## [Archbishop of Buenos Aires: The Church’s presence in prisons is prophetic](https://www.vaticannews.va/en/vatican-city/news/2026-11/motu-proprio-prison-pastoral-ministry-archbishop-buenos-aires.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-02
-
-Archbishop of Buenos Aires, Jorge García Cuerva, speaks to the Vatican’s media outlets as he begins a new mission as coordinator of the Prison Ministry Pastoral Outreach Service, established on Wednesday, November 25, by Pope Leo XIV.
-
-[Read all](https://www.vaticannews.va/en/vatican-city/news/2026-11/motu-proprio-prison-pastoral-ministry-archbishop-buenos-aires.html)
-
-## [Govt's school transport hike should be revisited - cttee](https://www.rte.ie/news/education/2026/1126/1600805-school-transport-fee-increases/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The Chair of the Oireachtas Education Committee has said it is his belief the Government's decision to increase school transport fares for families will have to be revisited.
-
-## [Ukrainian tree gifted to the Pope planted and blessed in the Vatican Gardens](https://www.vaticannews.va/en/vatican-city/news/2026-11/ukraine-tree-planted-vatican-gardens-viburnum-diplomacy-holy-see.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-02
-
-The blessing ceremony of the tree, which is a symbol of Ukrainian culture and identity, took place on the morning of November 26, in the presence of Cardinal Secretary of State Pietro Parolin, who reaffirmed the commitment of Vatican diplomacy “to a just and lasting peace.”
-
-[Read all](https://www.vaticannews.va/en/vatican-city/news/2026-11/ukraine-tree-planted-vatican-gardens-viburnum-diplomacy-holy-see.html)
-
-## [Cardinal Parolin: Universities must help humanity navigate today's challenges](https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-academic-year-pontifical-lateran-university.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-02
-
-Inaugurating the Pontifical Lateran University’s academic year, Cardinal Pietro Parolin highlights the challenges posed by AI, global inequalities, and a growing logic of domination and says universities have a responsibility to interpret the complexities of the modern world, defend human dignity, and contribute to building a culture of peace.
-
-[Read all](https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-academic-year-pontifical-lateran-university.html)
-
-## [Iran denies involvement after 2 Italian technicians killed in attack on Kuwait site](https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-29
-
-![A man wearing a suit looks on.](https://i.cbc.ca/ais/9eb3c171-16e5-4072-89a2-bad62147bbc4,1795708348214/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C321%2C6163%2C3466%29%3B)
-
-Two Italians were killed in a drone attack in Kuwait on Thursday that Italy and Kuwait blamed on Iran, although Tehran has denied any involvement.
-
-## [Man who cares for wife with brain injury wins carer award](https://www.rte.ie/news/ireland/2026/1126/1600794-ireland-carer-awards/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-28
-
-A Donegal man who has cared for his wife since she suffered a brain haemorrhage 35 years ago has been named as the Lidl Family Carer of the Year 2026.
-
-## [French Startup Arsenals Unveils Modular AUV Designed for Rapid Production](https://www.navalnews.com/naval-news/2026/11/euronaval-2026-french-startup-arsenals-unveils-modular-auv/)
-
-via Navel News · 2026-11-26, updated 2026-11-30
-
-At Euronaval 2026 in Paris, Naval News spoke with Bastien Allanot, CEO and Co-Founder of French defense startup Arsenals, about its modular autonomous underwater vehicle.
-
-The post [French Startup Arsenals Unveils Modular AUV Designed for Rapid Production](https://www.navalnews.com/naval-news/2026/11/euronaval-2026-french-startup-arsenals-unveils-modular-auv/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [Officer 'assumed worst' after hearing gunshots - inquest](https://www.rte.ie/news/2026/1126/1600797-sean-rooney-inquest/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Private Seán Rooney's commanding officer "assumed the worst" after hearing gunshots and screams over a phone call with the peacekeeper's vehicle – but told an inquest into his death about efforts to reach the scene of the attack in Lebanon.
-
-## [High Court refuses to sanction BAWAG acquisition of PTSB](https://www.rte.ie/news/business/2026/1126/1600795-high-court-refuses-to-sanction-bawag-acquisition-of-ptsb/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The High Court has refused to sanction BAWAG's proposed €1.62 billion acquisition of PTSB because the lender failed to hold a separate meeting for minority shareholders to vote on the deal.
-
-## [Peace is not simply about arms but personal relationships](https://www.vaticannews.va/en/church/news/2026-11/peace-personal-relationships-haiti-usg-uisg-pope-leo-communities.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-As leaders of men and women religious congregations meet in Rome to discuss an “unarmed and disarming peace”, Br. Mark Hilton, Superior General of the Brothers of the Sacred Heart, stresses that “one of the great witnesses today is a peaceful environment in a world that lacks peace.”
-
-[Read all](https://www.vaticannews.va/en/church/news/2026-11/peace-personal-relationships-haiti-usg-uisg-pope-leo-communities.html)
-
-## [Ebola cases reach 12,000 in Congo as second-largest outbreak on record grows](https://www.cbc.ca/news/health/ebola-tops-12000-cases-outbreak-9.7436970?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-28
-
-![A woman holds her face as she stands outside a structure with other people in the background. Another person in the background has their hand over their face as well.](https://i.cbc.ca/ais/d283e576-9690-45aa-aca1-c086a7d833a2,1795704755405/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C5307%2C2985%29%3B)
-
-The number of confirmed Ebola cases in Democratic Republic of Congo now exceeds 12,000, government data showed on Thursday, as responders continue to struggle to bring the second-largest outbreak on record under control.
-
-## [Pope Leo to make first Advent parish pastoral visit in central Rome](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-make-first-advent-pastoral-visit-central-roman-parish.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-Pope Leo will visit on Friday, November 27, the Roman parish of Sant’Andrea delle Fratte located in the city's historic center. The pastoral visit will mark the first of five parish visits scheduled during the season of Advent.
-
-[Read all](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-make-first-advent-pastoral-visit-central-roman-parish.html)
-
-## [GAO on How the Defense Department can Address Munitions Shortages](https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages)
-
-via US Navy Institute · 2026-11-26, updated 2026-12-08
-
-The following is the Nov. 19, 2026, Government Accountability Office report, DOD Munitions: Planning and Leadership Needed to Address Persistent Shortages. The report was submitted to the House of Representative’s Committee on Armed Services.  From the Report A key part of military readiness is having a reliable supply of munitions, including bombs, missiles, and torpedoes. But the Department of Defense has faced persistent munitions shortages. The 2026 conflict with Iran only reinforced the challenges with the munitions inventory. DOD has taken steps toward increasing its inventory, but could do more. For example, DOD doesn’t have an overarching plan that identifies
-
-## [Present and past UK PMs attend Ann Widdecombe's memorial](https://www.rte.ie/news/world/2026/1126/1600785-ann-widdecombe-memorial/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-UK Prime Minister Andy Burnham and several former prime ministers came together at a memorial service for late ex-minister Ann Widdecombe.
-
-## [Germany and Austria call for European ownership of TikTok](https://www.rte.ie/news/business/2026/1126/1600787-germany-and-austria-call-for-european-ownership-of-tiktok/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Germany and Austria have called for TikTok's European business to be placed under European ownership and control, arguing that regulation alone cannot address concerns over data access and algorithms.
-
-## [Award named after Princess Diana enters administration](https://www.rte.ie/news/world/2026/1126/1600783-diana-award-administration/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The Diana Award, set up in tribute to the late Princess of Wales, has been placed into administration, the charity has announced.
-
-## [Meningitis cases rising in Gaza amid water crisis, UN says](https://www.vaticannews.va/en/world/news/2026-11/gaza-meningitis-united-nations-israeli-attacks-displaced-persons.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-Meningitis cases are rising in Gaza amid a deepening water and sanitation crisis.
-
-[Read all](https://www.vaticannews.va/en/world/news/2026-11/gaza-meningitis-united-nations-israeli-attacks-displaced-persons.html)
-
-## [UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal](https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/)
-
-via Navel News · 2026-11-26, updated 2026-11-30
-
-Babcock has signed a record £8.7 billion Gateway Agreement with the UK Ministry of Defence to succeed the Future Maritime Support Programme.
-
-The post [UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal](https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [Eurozone members pick Spain's De Cos as next ECB chief](https://www.rte.ie/news/business/2026/1126/1600777-new-ecb-president/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Euro area ⁠member states have agreed to recommend former governor of the Spanish central bank Pablo Hernández de Cos as the next president of the European Central Bank, EU ⁠Council President ‌António Costa has said.
-
-## [UK net migration at lowest level since 1997 as asylum claims also fall](https://www.bbc.co.uk/news/articles/cq36gj12n0l3o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic.
-
-## [Gerard Depardieu to face trial for rape, lawyer says](https://www.rte.ie/news/europe/2026/1126/1600774-gerard-depardieu-trial/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Gerard Depardieu, one of the leading faces of French cinema, will face trial on charges of raping actress Charlotte Arnould in 2018, his lawyer has said.
-
-## [Millions of people to see average monthly mortgage payments rise by £100](https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.
-
-## [Jury told murder accused was not a 'manic killer'](https://www.rte.ie/news/courts/2026/1126/1600771-murder-trial-scarlett-faulkner/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The jury in the trial of a teenager accused of murdering Scarlett Faulkner in a roadside attack last March, has been told she was a vulnerable young child and not a manic killer.
-
-## [William expresses sadness as Diana Award charity goes into administration](https://www.bbc.co.uk/news/articles/cwvg2nmd9n8yo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-The charity, set up in memory of the late Princess of Wales, says it confirmed the news with "heavy hearts".
-
-## [Double jeopardy killer recommended for release from prison](https://www.bbc.co.uk/news/articles/c8n50e4z9559o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-William Dunlop, who strangled Julie Hogg in County Durham, was jailed after a double jeopardy law change.
-
-## [Simon Jack: Is Poundland's US owner to blame for its collapse?](https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.
-
-## [UK reservists contacted as 'threat environment' rises, Streeting says](https://www.bbc.co.uk/news/articles/cvrlgznd9z4po?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-It comes after reports that reservists have received letters telling them to prepare to be called up for war.
-
-## [Three more teens in court over wrong-way crash on M50](https://www.rte.ie/news/courts/2026/1126/1600769-dublin-m50-case/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Three teenagers have been charged with being in a stolen car when it was involved in a head-on collision with another car after being driven the wrong way on the M50 in Dublin.
-
-## [China, U.S. allies push back on latest round of White House tariffs](https://www.cbc.ca/news/world/us-excess-capacity-tariffs-reaction-9.7436782?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A shipping port is shown, with ships and large containers of all shapes and sizes and colors.](https://i.cbc.ca/ais/5ba7c8bf-094e-4bda-9772-2db6e68e6564,1795694610939/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B)
-
-China, Japan and other U.S. trading partners protested planned tariff hikes by Donald Trump's administration and hit back at allegations they have excess manufacturing capacity.
-
-## ["I'm Not Going to Give Up": Leonard Peltier on Indigenous Rights, His Half-Century in Prison & Coming Home](http://www.democracynow.org/2026/11/26/leonard_peltier_speaks_out_after_release)
-
-via Democracy Now · 2026-11-26
-
-In September 2025, _Democracy Now!_ host Amy Goodman sat down with longtime political prisoner and Indigenous activist Leonard Peltier for his first extended television and radio broadcast interview since his release to home confinement in February 2025. Before his commutation by former President Joe Biden, the 82-year-old Peltier spent nearly 50 years behind bars. Peltier has always maintained his innocence for the 1975 killing of two FBI officers. He is expected to serve the remainder of his life sentences under house arrest at the Turtle Mountain Band of Chippewa Nation in Belcourt, North Dakota. In a wide-ranging conversation, we spoke to Peltier about his case, his time in prison, his childhood spent at an American Indian boarding school and his later involvement in the American Indian Movement (AIM) and more.
-
-“We still have to live under that, that fear of losing our identity, losing our culture, our religion,” Peltier says about his continued commitment to Indigenous rights. “The struggle still goes on for me. I’m not going to give up.”
-
-## [Fatal attack on man in care home 'unforgivable' - mother](https://www.rte.ie/news/ireland/2026/1126/1600764-paul-burke-settlement/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-28
-
-A residential care company has admitted liability and failings in its care over the death of a 31-year-old man who suffered a catastrophic brain injury when he was assaulted by another resident.
-
-## [Tributes for Duran Duran guitarist Andy Taylor after his death aged 65](https://www.bbc.co.uk/news/articles/cmp3vk6vr44po?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Simon Le Bon and his other bandmates say Taylor "brought an indelible fire and swagger to our music".
-
-## [Finucane probe to hold UK govt, PSNI to promises - chair](https://www.rte.ie/news/ulster/2026/1126/1600759-pat-finucane-inquiry/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The chairman of the Pat Finucane Inquiry says he will hold the UK government and the PSNI to their promises to divulge what they know about the 1989 murder of the Belfast solicitor.
-
-## [Government's antisemitism adviser opens investigation into BBC](https://www.bbc.co.uk/news/articles/cw782ml8ndgyo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Lord Mann says he has launched the investigation after "growing discomfort among Jewish BBC staff".
-
-## [Temu commits to making returns and refunds easier in EU](https://www.rte.ie/news/business/2026/1126/1600757-temu-commits-to-changing-some-commercial-practices-in-eu/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Chinese e-commerce giant ⁠Temu will make it easier to return goods and receive refunds as part of a raft of commitments by the Chinese-owned online retailer to avoid a fine, the EU said today.
-
-## [Data breaches are coming fast and furious. Are businesses doing enough to protect your data?](https://www.cbc.ca/news/business/data-breaches-ai-data-protection-9.7436341?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![a man sits in front of a computer with the words "data breach" and lines of code running across the screen](https://i.cbc.ca/ais/69eec3be-25fb-4c30-acdf-1e14467b4ffc,1795647358124/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4000%2C2250%29%3B)
-
-## [Maritime trade stagnates amid geopolitical uncertainty](https://news.un.org/feed/view/en/story/2026/11/1168884)
-
-via United Nations, Economic Development · 2026-11-26, updated 2026-12-17
-
-Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.
-
-## [DR Congo: Peacekepers step up civilian protection amid fighting in Ituri](https://news.un.org/feed/view/en/story/2026/11/1168883)
-
-via United Nations, Top Stories · 2026-11-26, updated 2026-12-02
-
-United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.
-
-## [‘Come right now’: How a crisis centre in Samarkand helps women escape violence](https://news.un.org/feed/view/en/story/2026/11/1168878)
-
-via United Nations, Top Stories · 2026-11-26, updated 2026-12-02
-
-Irina\* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.
-
-## [Flood watch in place on Vancouver Island as king tide impact continues](https://www.cbc.ca/news/canada/british-columbia/flood-watch-king-tides-british-columbia-storm-9.7436709?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A person is seen on a riverbank, underneath a bridge, on a cloudy day.](https://i.cbc.ca/ais/e5ec6237-60f1-460a-b44b-fefda1f1904c,1795662649188/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B)
-
-A flood watch is in place for eastern Vancouver Island as the B.C. coast continues to deal with a series of storms that are combining with unusually high tides on Thursday.
-
-## [Every day is living hell, says dad of boy, 2, murdered by grandparents](https://www.bbc.co.uk/news/articles/c8g46r0lnnw3o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Ethan Ives-Griffiths' father says concerns about his son's safety "weren't heard" before his murder.
-
-## [Less than 10% of sexual crimes solved last year - CSO](https://www.rte.ie/news/ireland/2026/1126/1600753-crime-detection-figures-cso/)
-
-via RTÉ News · 2026-11-26
-
-Gardaí solved three quarters of all homicides including murders and manslaughters last year but less than one in ten of all sexual offences, according to new detection rate figures from the CSO.
-
-## [Police identify suspect vehicle tied to Toronto home invasion that killed musician Michael Eckert](https://www.cbc.ca/news/canada/toronto/michael-eckert-police-update-vehicle-midtown-toronto-9.7436783?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![Dark coloured car aerial view.](https://i.cbc.ca/ais/e1740979-d295-4a27-9332-d9f81bcca1a1,1795691603566/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B)
-
-Toronto police have identified a suspect vehicle tied to a fatal shooting and attempted home invasion that took place early Wednesday in midtown Toronto.
-
-## [Pope urges religious superiors to 'serve with charity' to build unity and peace](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-audience-usg-uisg-religious-superiors-audience-peace.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-Meeting more than 250 superiors general as they are in Rome to participate in the second Joint Assembly of the UISG and USG, the Pope calls consecrated men and women to be artisans of peace, witnesses of fraternity and responsible guides in a divided world.
-
-[Read all](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-audience-usg-uisg-religious-superiors-audience-peace.html)
-
-## [Pope: Integral human development is inseparable from evangelization](https://www.vaticannews.va/en/pope/news/2026-11/pope-integral-human-development-inseparable-from-evangelization.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-Meeting with members of the Dicastery for Promoting Integral Human Development for their Plenary Assembly, Pope Leo warns against reducing the Gospel to a social programme or separating it from people’s concrete lives. Rather, he says all are called to “remove obstacles and unleash the potential for good.”
-
-[Read all](https://www.vaticannews.va/en/pope/news/2026-11/pope-integral-human-development-inseparable-from-evangelization.html)
-
-## [Pope: Authentic dialogue necessary in today’s geopolitical landscape](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-interreligious-dialogue-peace-conflict-education-war.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-In a meeting with those participating in the Plenary Assembly of the Dicastery for Interreligious Dialogue, Pope Leo XIV insists on the importance of dialogue and forming people’s consciences in the face of conflicts, weakening trust and rapid technological developments.
-
-[Read all](https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-interreligious-dialogue-peace-conflict-education-war.html)
-
-## [Court documents reveal details of Winnipeg man's alleged Bishnoi gang extortion](https://www.cbc.ca/news/canada/manitoba/arshdeep-brar-bishnoi-extortion-accusations-9.7436426?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A man looks serious in a police mugshot.](https://i.cbc.ca/ais/bf9ae1b8-60d0-4b8d-9b6f-78bba8313c26,1795648172508/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C348%2C195%29%3B)
-
-A man accused of extorting someone on behalf of an Indian organized crime group allegedly used a payphone in Winnipeg's south St. Vital area to demand money from his victim, before mailing a letter to the man's home threatening his family.
-
-## [New UK-EU treaty has 10-year termination clause](https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.
-
-## [FedEx airplane overruns runway at Miami airport, temporarily closing all but 1 runway](https://www.cbc.ca/news/world/fedex-plane-miami-overrun-runway-9.7436760?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-28
-
-![A FedEx cargo plane sits on a runway at night.](https://i.cbc.ca/ais/5bcff81a-5000-4df5-81b6-038ede5c5d7b,1795678745006/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C190%2C3571%2C2008%29%3B)
-
-There were no reports of injuries after the plane ran off the runway at about 8:40 p.m. ET, the airport reported. By early Thursday, the Federal Aviation Administration was reporting hourslong flight delays.
-
-## [Katz threatens to displace 1m in Gaza unless Hamas disarm](https://www.rte.ie/news/world/2026/1126/1600737-nine-killed-gaza-abu-nada/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Israeli Defense Minister Israel Katz as threatened to displace 1 million Palestinians in Gaza unless Hamas gives up its weapons
-
-## [Nvidia scandal has put Singapore in U.S. sights. What's at stake for the city-state](https://www.cbc.ca/news/world/nvidia-singapore-9.7436761?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-28
-
-![People with backpacks walk beneath several glass skyscrapers in Singapore](https://i.cbc.ca/ais/2a8d19f6-4aeb-4437-821c-0ecd56f8d1cf,1795684329012/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B)
-
-The Nvidia crisis has put Singapore squarely in Washington’s sights amid concerns over its role in China’s access to advanced AI chips. Here’s what’s at stake for the Southeast Asian nation and why it’s stepping up efforts to prevent cloud computing companies like Megaspeed from circumventing U.S. export controls.
-
-## [Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate](https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/)
-
-via Navel News · 2026-11-26, updated 2026-11-30
-
-At Euronaval 2026, Lockheed Martin unveiled a mid-range weapons suite for Gibbs & Cox’s International Class Frigate, pairing VLS cells with JAGM launchers.
-
-The post [Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate](https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [UK signs £8bn deal to ensure submarines are 'warfighting ready'](https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-The deal will allow "work around the clock to get our submarines back out to sea" , Wes Streeting says.
-
-## [Alaskan flying team airdrops Thanksgiving turkeys to remote communities](https://www.bbc.co.uk/news/videos/cvze7yk7dy5lo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26, updated 2026-11-28
-
-For the last few years, the "turkey bombers" have taken to the skies for the benefit of residents in off-grid communities.
-
-## [Two arrested over Waterford arson attack are released](https://www.rte.ie/news/munster/2026/1126/1600732-fire-waterford-released/)
-
-via RTÉ News · 2026-11-26
-
-Two men who were arrested as part of the investigation into a fire that killed five family members in Waterford, have been released without charge.
-
-## [Where big U.S. unions stand on Trump's Canada tariffs](https://www.cbc.ca/news/world/trump-tariffs-canada-unions-auto-steel-uaw-usw-afl-cio-9.7435501?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-29
-
-![A small crowd of people on a stage, some holding signs that say 'We Stand With The UAW'](https://i.cbc.ca/ais/abc5fad2-28e9-4064-ade1-00728ace559f,1795629563989/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C4176%2C2349%29%3B)
-
-While U.S. President Donald Trump insists his tariffs will bring a boom in factory jobs, the unions who represent hundreds of thousands of manufacturing workers are largely skeptical of his approach. Nowhere is that skepticism more apparent than big labour's view of Trump's tariffs on imports from Canada.
-
-## [The 'unity' fight splitting Danielle Smith's party intensifies at UCP convention](https://www.cbc.ca/news/canada/calgary/analysis-ucp-convention-loyalists-independence-board-alberta-danielle-smith-9.7436015?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![people in seats watch a politician talk on stage while a live video of her hangs overhead.](https://i.cbc.ca/ais/a96e9ea5-7fe2-44b9-ad78-a3da570cd7b7,1795635635599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C51%2C774%2C435%29%3B)
-
-Premier's loyalists and pro-independence activists campaigning for control of party's influential board of directors.
-
-## [ICE almost deported this Eritrean woman to a third country after Canada turned her away](https://www.cbc.ca/news/canada/canada-safe-third-country-agreement-constitutional-challenge-9.7434846?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A woman wearing an elegant colourful dress with a white shawl poses for a photo in a backyard.](https://i.cbc.ca/ais/eb7e0f9e-8038-4fff-ace1-7256cdf3a5cc,1795569597088/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C290%2C5568%2C3132%29%3B)
-
-Rahel Negassi is one of several asylum seekers who Canadian immigration lawyers say were erroneously denied entry into Canada and wound up in the murky, at times frightening world of ICE detention since U.S. President Donald Trump returned to office last year. The lawyers say her case illustrates that the U.S. isn't safe for refugees despite the border agreement the two countries have.
-
-## [The threat of Starlink looms over Quebecor's Telus bid. But are Canadian telecoms actually vulnerable?](https://www.cbc.ca/news/business/quebecor-starlink-threat-9.7435712?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![The silhouette of Elon Musk and Starlink logo are seen in this illustration taken June 11, 2026.](https://i.cbc.ca/ais/aa163c6c-a045-4062-95e6-f5058fac4127,1795632296873/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C183%2C3500%2C1968%29%3B)
-
-In Quebecor’s $31-billion bid to take over Telus, the theme of Canadian sovereignty is emerging front and centre as the Montreal company pitches a merger, in part, to battle the threat of American satellite companies like Elon Musk's SpaceX.
-
-## [Funeral boss 'The Undertaker' seen in police surveillance amid Toronto mafia probe](https://www.cbc.ca/news/canada/toronto/luigi-vescio-funeral-homes-ndrangheta-police-surveillance-9.7436041?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A man with head and neck tattoos is seen in three separate images](https://i.cbc.ca/ais/0a1644b6-de2d-4aa5-84a5-4d64bb8d5e12,1795644628057/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B)
-
-Police records obtained by CBC News show Toronto-area funeral home president Luigi Vescio Sr. has been on the radar of Canadian and Italian investigators for nearly a decade. He and his family business were sanctioned by the U.S. last week amid allegations Vescio played a “senior” role in the mob.
-
-## [What's at stake as Canada's top court ruling on Quebec secularism law looms](https://www.cbc.ca/news/canada/montreal/supreme-court-bill-21-quebec-9.7436487?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![](https://i.cbc.ca/ais/1.2134333,1384283005000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B)
-
-Ahead of Friday's highly anticipated Supreme Court of Canada ruling on Quebec's controversial secularism law, which bars some public sector workers from wearing religious symbols on the job, there is optimism on both sides of the debate.
-
-## [UN climate summit may have ended in failure, but momentum for fossil fuel deal is growing](https://www.cbc.ca/news/science/cop31-summit-breakdown-fossil-fuel-9.7434543?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![FILE - Activists participate in a demonstration holding signs that say "shame" and "failure" at the COP31 U.N. Climate Summit, Nov. 20, 2026, in Antalya, Turkey.](https://i.cbc.ca/ais/3cbc4024-d55d-4f96-bddf-7dfeac1bb53a,1795555702205/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C5616%2C3159%29%3B)
-
-A coalition of countries has decided that rather than accept a bad deal, they will meet on their own, separately, outside the UN process to tackle the problem amongst their like-minded allies.
-
-## [Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production](https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production/)
-
-via Navel News · 2026-11-26, updated 2026-11-29
-
-Euroatlas and EvoLogics have moved the battery-powered Greyshark Bravo UUV into series production, with first deliveries scheduled before the end of 2026.
-
-The post [Euronaval 2026: Euroatlas and EvoLogics Move Greyshark AUV into Series Production](https://www.navalnews.com/event-news/euronaval-2026/2026/11/euronaval-2026-euroatlas-evologics-greyshark-uuv-series-production/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [Recap: Health Cttee waiting to hear from HSE board](https://www.rte.ie/news/ireland/2026/1126/1600729-politics-ireland/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Follow live developments as RTÉ executives appear before the Public Accounts Committee and pressure mounts on the HSE board to elaborate on the events leading to CEO Anne O'Connor's dismissal.
-
-## [Nepal moves to declare dead those missing after floods](https://www.rte.ie/news/2026/1126/1600726-nepal-floods/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Nepal has begun a process to legally declare dead thousands of people still missing after its catastrophic summer floods, authorities have said, three months after the disaster.
-
-## [French Navy Trains with Philippine Coast Guard Ship from Taiwan](https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan/)
-
-via Navel News · 2026-11-26, updated 2026-11-29
-
-The French Navy trained with the Philippine Coast Guard’s ex-Taiwanese patrol cutter BRP Sarangani and frigate BRP Diego Silang in the Sulu Sea.
-
-The post [French Navy Trains with Philippine Coast Guard Ship from Taiwan](https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [Myanmar opposes 'inappropriate' parts of genocide ruling](https://www.rte.ie/news/world/2026/1126/1600718-myanmar-genocide/)
-
-via RTÉ News · 2026-11-26
-
-Myanmar's President Min Aung Hlaing has said that his government will not comply with "inappropriate" aspects of a UN ruling that the state committed genocide against its Rohingya minority.
-
-## [Anthropic CEO denies wanting humans to give AI free will](https://www.rte.ie/news/2026/1126/1600714-anthropic-ai/)
-
-via RTÉ News · 2026-11-26
-
-Anthropic chief executive Dario Amodei has denied wanting humanity to give up its free will to AI, calling it "absurd" to attribute the idea to him as rival tech leaders push back.
-
-## [Binmen save man’s life after he accidentally cuts arm on tin](https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26, updated 2026-11-29
-
-Jack Moxon was putting out his recycling when he cut his wrist, causing significant blood loss.
-
-## [Bellingham's backing of reporter praised after viral clip](https://www.bbc.co.uk/news/articles/cqkg5d3078zro?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26, updated 2026-11-28
-
-A clip of Jude Bellingham preventing someone from interrupting a reporter has gone viral.
-
-## [Desperate appeals from women on death row in Iran after protests](https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.
-
-## [Campaign seeks to reinstate Galway to Sligo rail service](https://www.rte.ie/news/2026/1126/1600670-galway-sligo-rail-service/)
-
-via RTÉ News · 2026-11-26
-
-A campaign seeking the reinstatement of a train service between Galway and Sligo is set to be launched at a public meeting in Co Sligo.
-
-## ['Fake PhD' controversy stokes student unease in Galway University](https://www.rte.ie/news/primetime/2026/1126/1600667-fake-phd-row-leaves-galway-graduates-worried-about-degrees/)
-
-via RTÉ News · 2026-11-26
-
-Graduates of the University of Galway's journalism and Global Media programmes fear a 'fake PhD' controversy could damage the reputation of their degrees.
-
-## [Eight months: What we know about the sacking of a HSE CEO](https://www.rte.ie/news/primetime/2026/1126/1600685-clarity-anne-o-connor/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-What is known about how Anne O'Connor went from being the best candidate for one of the most difficult jobs in the public service, to being fired less than eight months later?
-
-## [Rare disease patients cite staffing for drug access delay](https://www.rte.ie/news/2026/1126/1600676-spinal-muscular-atrophy-drug/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Patients with Spinal Muscular Atrophy say they are unable to access an approved drug for the rare condition due to staffing shortages at the main treatment centre.
-
-## [EU tax on tech giants sends 'wrong message' - Martin](https://www.rte.ie/news/europe/2026/1126/1600694-taoiseach-eu-budget/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Ireland is opposed to a tax on tech giants as one way of raising extra revenue for the long-term EU budget, Taoiseach Micheál Martin has said.
-
-## [Human dignity and care for our common home are non negotiable](https://www.vaticannews.va/en/church/news/2026-11/cop31-catholic-organizations-protect-humanity-common-home.html)
-
-via Vatican News · 2026-11-26, updated 2026-12-01
-
-Catholic organizations that took part in the COP31 climate summit in Antalya, co-chaired by Türkiye and Australia, express their disappointment at the lack of consensus on moving away from fossil fuels, but also their hope for what comes next.
-
-[Read all](https://www.vaticannews.va/en/church/news/2026-11/cop31-catholic-organizations-protect-humanity-common-home.html)
-
-## [I regret surviving the e-bike fire that killed my family](https://www.bbc.co.uk/news/articles/c9n73yp1g057o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Scott Peden says he was powerless to put out the fatal fire that tore through the family's home.
-
-## [Ukraine rejects Russian accusation of widening conflict](https://www.rte.ie/news/ukraine/2026/1126/1600710-ukraine-war/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-Ukraine was not attempting to spread the war with Russia to Libyan shores by attacking two Russian ships off the coast of Benghazi, Kyiv's Foreign Minister Andriy Sybiga said today.
-
-## [Watch: BBC confronts German man suspected of supplying migrant gangs with small boats](https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Nearly a third of crossings in early 2026 allegedly involved boats or engines from Marvin Reuter's firm.
-
-## [German boat dealer suspected of supplying Channel smuggling gangs, BBC finds](https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm.
-
-## ['Danger here' as HSE crisis deepens for board and Govt](https://www.rte.ie/news/analysis-and-comment/2026/1126/1600703-hse-analysis-politics/)
-
-via RTÉ News · 2026-11-26
-
-With no end to the controversy around Anne O'Connor's sacking as HSE chief in sight, it is very much a case of "danger here" for the HSE board, the Minister for Health and the Government, writes Barry Lenihan.
-
-## [HSE board expected to appear at cttee over CEO sacking](https://www.rte.ie/news/politics/2026/1126/1600709-politics-hse-ireland/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-28
-
-The board of the HSE is expected to appear before the Oireachtas health committee next week to answer questions about its controversial sacking of former chief executive Anne O'Connor.
-
-## [Judge blocks FCC review of Disney's ABC stations, says Trump administration appears retaliatory](https://www.cbc.ca/news/world/judge-blocks-fcc-revoking-abc-licences-9.7436635?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-27
-
-![A man wearing glasses and a suit speaks at a podium during a meeting.](https://i.cbc.ca/ais/a7abe22c-6237-4cee-b934-7c8281b29e4c,1795656578066/full/max/0/default.jpg?im=Crop%2Crect%3D%28739%2C1505%2C4294%2C2415%29%3B)
-
-A U.S. ‌judge on Wednesday barred the Federal Communications Commission from revoking Walt Disney's licences for its eight company-owned ABC TV stations, in a dramatic blow to President Donald Trump's efforts to rein in American media companies.
-
-## [Status Yellow fog warning for 17 counties expires](https://www.rte.ie/news/ireland/2026/1126/1600708-fog-weather-ireland/)
-
-via RTÉ News · 2026-11-26
-
-A Status Yellow fog warning for 17 counties across the country has ended.
-
-## ['Extensive efforts' to avoid HSI liquidation - minister](https://www.rte.ie/news/ireland/2026/1126/1600689-horse-sport-ireland/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-"Extensive efforts" were made to avoid the liquidation of Horse Sport Ireland, Minister for Agriculture, Food and the Marine Martin Heydon has said.
-
-## [Macy's postpones Thanksgiving Day parade over major storm](https://www.rte.ie/news/us/2026/1126/1600707-thanksgiving-parade-us/)
-
-via RTÉ News · 2026-11-26
-
-New York has postponed the iconic Macy's Thanksgiving Day Parade over fears of extreme weather, a first in the event's 100-year history, as a major storm gathers steam on the US east coast.
-
-## [Poilievre claims constituent's job was threatened after meeting at CFB Wainwright](https://www.cbc.ca/news/politics/poilievre-wainwright-nurse-employment-9.7436563?cmp=rss)
-
-via CBC, Top Stories · 2026-11-26
-
-![A blond woman in a nurse's uniform hugs a man in a suit.](https://i.cbc.ca/ais/5cc8087d-5367-412f-bfb2-b909965c7003,1795654104257/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C2048%2C1152%29%3B)
-
-Conservative Leader Pierre Poilievre says one of his constituents — a nurse who helped treat soldiers burned in the CFB Wainwright fire — is having her employment threatened because she met with him.
-
-## [Reform not keeping pace with RTÉ's timelines, PAC hears](https://www.rte.ie/news/ireland/2026/1126/1600705-rte-politics-ireland/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-The Committee of Public Accounts has been told that while RTÉ has delivered on many of its reform commitments, implementation has not kept pace with the timelines set by the broadcaster.
-
-## [Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV](https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/)
-
-via Navel News · 2026-11-26, updated 2026-11-28
-
-North Sea Boats has delivered the first Indonesian Navy KSR X33, a 58-knot missile-capable USV commissioned as Patkamla Geledek, for coastal defence.
-
-The post [Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV](https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/) appeared first on [Naval News](https://www.navalnews.com).
-
-## [Family of homicide victim Trina Hunt files civil lawsuit against her husband](https://www.cbc.ca/news/canada/british-columbia/trina-hunt-iain-hunt-civil-lawsuit-9.7436361?cmp=rss)
-
-via CBC, Canada News · 2026-11-26
-
-![A woman with long hair smiles for the camera.](https://i.cbc.ca/ais/1.5882169,1738708335000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B)
-
-The lawsuit, filed by Trina's mother, brother and sister-in-law, asks the B.C. Supreme Court to declare that Iain Hunt killed his wife Trina, and make him hand over any property he inherited from her after her death.
-
-## [Brad Pitt, Angelina Jolie settle dispute over French estate Château Miraval](https://www.cbc.ca/news/entertainment/pitt-jolie-miraval-lawsuits-allegations-9.7436552?cmp=rss)
-
-via CBC, World News · 2026-11-26, updated 2026-11-27
-
-![A composite image showing a portrait of a man with a goatee wearing tinted glasses, at left, and a woman with long hair looking to towards the right.](https://i.cbc.ca/ais/58143663-9c20-41fe-8b83-49a3d5380825,1795651209808/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B)
-
-Brad Pitt and Angelina Jolie have reached a settlement in their contentious dispute over the French winery and estate Château Miraval, where they were wed.
-
-## [The US pastor who wants to see women's right to vote overturned](https://www.bbc.co.uk/news/articles/cwe89jyz4012o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-The movement to repeal women's right to vote has gained traction amongst some very conservative Christians.
-
-## [Has global jihadism failed, or is it simply changing shape?](https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Jihadist groups appear to be focusing on local issues rather than global terror. Does it signify a real change?
-
-## [BBC launches partnership with Met Office for weather coverage](https://www.bbc.co.uk/news/articles/ckjrel5vdj9zo?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-The corporation says the deal will deliver more regional, digital and 10-day forecasts to audiences.
-
-## [Expect fewer frosts and more hot days as UK seasons shift, says Met Office](https://www.bbc.co.uk/weather/articles/cr3eg1py3gv5o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-Changing seasons are affecting wildlife and leading some farmers to grow different crops.
-
-## [Queen's University clear Jason Arday co-authored paper over plagiarism concerns](https://www.bbc.co.uk/news/articles/ck9d7e11lnq4o?at_medium=RSS&at_campaign=rss)
-
-via BBC, US & Canada · 2026-11-26
-
-The 41-year-old was found dead in August following weeks of media coverage over plagiarism allegations and questions about his achievements, which he denied.
-
-## [Cave bones study alters date of human settlers in Ireland](https://www.rte.ie/news/2026/1126/1600681-animal-bones-waterford/)
-
-via RTÉ News · 2026-11-26, updated 2026-11-27
-
-New excavations in a Waterford cave and a fresh examination of animal bones from the late 1800s found in the same area may show that humans lived in Ireland nearly 1,000 years earlier than currently confirmed, according to a study.
-
-## [Almost half of shoppers have encountered scams - survey](https://www.rte.ie/news/business/2026/1126/1600696-online-scams/)
-
-via RTÉ News · 2026-11-26
-
-Almost half of Irish shoppers say they have encountered a suspected online shopping scam in the past year, while one in eight reported losing money on an online purchase, new research from Banking & Payments Federation Ireland suggests.
 

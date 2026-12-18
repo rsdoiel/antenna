@@ -5,10 +5,598 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>17 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>18 Dec 26 06:50 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Why Does Nature Rhyme?</title>
+      <link>https://www.quantamagazine.org/why-does-nature-rhyme-20261218/</link>
+      <description>
+        <![CDATA[Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.             <p>The post <a href="https://www.quantamagazine.org/why-does-nature-rhyme-20261218/" target="_blank">Why Does Nature Rhyme?</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
+      </description>
+      <source:markdown>Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.
+
+The post [Why Does Nature Rhyme?](https://www.quantamagazine.org/why-does-nature-rhyme-20261218/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
+      <dc:creator>Natalie Wolchover</dc:creator>
+      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=170125</guid>
+      <category>Physics</category>
+      <pubDate>Fri, 18 Dec 2026 14:37:27 +0000</pubDate>
+    </item>    <item>
+      <title>1Password to ditch corporate Linux devices after bogus job interview led to breach</title>
+      <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
+      <description>
+        <![CDATA[Password manager's postmortem reveals holes in endpoint security and software release controls]]>
+      </description>
+      <source:markdown>Password manager&#39;s postmortem reveals holes in endpoint security and software release controls</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5265729&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317662</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 14:27:00 +0000</pubDate>
+    </item>    <item>
+      <title>Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover</title>
+      <link>https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696</link>
+      <description>
+        <![CDATA[Not much Christmas cheer for staff at chipmaker's datacenter business]]>
+      </description>
+      <source:markdown>Not much Christmas cheer for staff at chipmaker&#39;s datacenter business</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=227772&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317696</guid>
+      <category>systems</category>
+      <pubDate>Fri, 18 Dec 2026 13:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead</title>
+      <link>https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/</link>
+      <description>
+        <![CDATA[While searching for an F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, researchers came across the wreck of the "Tom Boy," a 50-foot-long wooden schooner that slipped beneath the waves in 1880]]>
+      </description>
+      <source:markdown>While searching for an F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, researchers came across the wreck of the &#34;Tom Boy,&#34; a 50-foot-long wooden schooner that slipped beneath the waves in 1880</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/nqJpgfdS6mN8yopruS5937IBTyk=/420x240/filters:focal(836x474:837x475)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/08/f2084215-be30-4731-80d2-377c1b089101/tom-boy-anchor-1.png" length="2231448" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/</guid>
+      <pubDate>Fri, 18 Dec 2026 13:25:00 +0000</pubDate>
+    </item>    <item>
+      <title>Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form</title>
+      <link>https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/</link>
+      <description>
+        <![CDATA[NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]]]>
+      </description>
+      <source:markdown>NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>&#39;Techflation&#39; will swallow much of next year&#39;s IT budget increases</title>
+      <link>https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619</link>
+      <description>
+        <![CDATA[IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises]]>
+      </description>
+      <source:markdown>IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5242833&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317619</guid>
+      <category>on-prem</category>
+      <pubDate>Fri, 18 Dec 2026 12:29:00 +0000</pubDate>
+    </item>    <item>
+      <title>Three UK councils suffer disruption amid suspected NemesIIS fallout</title>
+      <link>https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639</link>
+      <description>
+        <![CDATA[South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages]]>
+      </description>
+      <source:markdown>South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=246570&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317639</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 11:45:00 +0000</pubDate>
+    </item>    <item>
+      <title>Enterprises eye PostgreSQL escape route from Oracle</title>
+      <link>https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213</link>
+      <description>
+        <![CDATA[Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move]]>
+      </description>
+      <source:markdown>Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=252273&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317213</guid>
+      <category>databases</category>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>When changing a Windows network setting could set your laptop on fire</title>
+      <link>https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284</link>
+      <description>
+        <![CDATA[One developer needed ten computers to fix a bug with a hardware body count]]>
+      </description>
+      <source:markdown>One developer needed ten computers to fix a bug with a hardware body count</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317296&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317284</guid>
+      <category>offbeat</category>
+      <pubDate>Fri, 18 Dec 2026 10:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Blue Badge holders&#39; personal details exposed in parking supplier breach</title>
+      <link>https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266</link>
+      <description>
+        <![CDATA[APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched]]>
+      </description>
+      <source:markdown>APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=249585&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317266</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 09:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>&#39;Twas the night before Christmas and the angry client couldn&#39;t identify an Ethernet cable</title>
+      <link>https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864</link>
+      <description>
+        <![CDATA[Support chap missed team drinks and made sure the client got a dose of humbug]]>
+      </description>
+      <source:markdown>Support chap missed team drinks and made sure the client got a dose of humbug</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=263027&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316864</guid>
+      <category>networks</category>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>How realistic is Dune? Scientists weigh in</title>
+      <link>https://www.npr.org/2026/12/18/nx-s1-6080216/dune-three-planet-aliens</link>
+      <description>
+        <![CDATA[<em>Dune: Part Three</em> is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or at least, parts of reality). This episode was an encore from March 2024.<br/><br/><em>Interested in more science in pop culture? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>.</em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>_Dune: Part Three_ is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or at least, parts of reality). This episode was an encore from March 2024.
+
+_Interested in more science in pop culture? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8fd2eba5-c63e-47c3-a170-850cd902794e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=8fd2eba5-c63e-47c3-a170-850cd902794e&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6080216&#38;p=510351&#38;d=721&#38;size=11548697" length="11548697" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://c5ba9c2d-ddb6-4401-a1ce-eb2f8ed55eb0</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Perseverance Update: The Martian Graffiti Artist</title>
+      <link>https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/</link>
+      <description>
+        <![CDATA[Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.  The rocks of the crater interior […]]]>
+      </description>
+      <source:markdown>Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth.  The rocks of the crater interior \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:12:30 +0000</pubDate>
+    </item>    <item>
+      <title>Three critical VMware vulns allow attackers to execute code on the host</title>
+      <link>https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592</link>
+      <description>
+        <![CDATA[One’s a VM escape made possibly by a virtual SVGA device]]>
+      </description>
+      <source:markdown>One’s a VM escape made possibly by a virtual SVGA device</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5305212&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317592</guid>
+      <category>virtualization</category>
+      <pubDate>Fri, 18 Dec 2026 06:11:16 +0000</pubDate>
+    </item>    <item>
+      <title>Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already</title>
+      <link>https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583</link>
+      <description>
+        <![CDATA[No wonder revenue grew 366 percent and margins were vast]]>
+      </description>
+      <source:markdown>No wonder revenue grew 366 percent and margins were vast</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=4093671&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317583</guid>
+      <category>systems</category>
+      <pubDate>Fri, 18 Dec 2026 05:24:13 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 18 – Candidate GRB Lens Pair</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>A Gold View of the Blue Planet</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/</link>
+      <description>
+        <![CDATA[After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.]]>
+      </description>
+      <source:markdown>After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>How AI Enables Proactive Prevention: Introducing &#39;Frontier Virtual Patching&#39;</title>
+      <link>https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED EXPLAINER:</span> Closing the dual exposure window]]>
+      </description>
+      <source:markdown>SPONSORED EXPLAINER: Closing the dual exposure window</source:markdown>
+      <dc:creator>Jan Howells</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317238&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317061</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: Organizations shouldn&#39;t have to treat complex whole-rack AI as a series of components, says ASUS. That&#39;s what its factory validation and testing is for.</source:markdown>
+      <dc:creator>Robin Birtstone</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316459&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316457</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Australia approves a new spaceport way down south with good access to desirable orbits</title>
+      <link>https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566</link>
+      <description>
+        <![CDATA[Also helpfully close to ‘world’s busiest’ re-entry range]]>
+      </description>
+      <source:markdown>Also helpfully close to ‘world’s busiest’ re-entry range</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5243156&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317566</guid>
+      <category>offbeat</category>
+      <pubDate>Fri, 18 Dec 2026 00:34:06 +0000</pubDate>
+    </item>    <item>
+      <title>Bing Wallpaper caught interfering with Chrome default search dialog</title>
+      <link>https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556</link>
+      <description>
+        <![CDATA[Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences]]>
+      </description>
+      <source:markdown>Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317562&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317556</guid>
+      <category>personal tech</category>
+      <pubDate>Fri, 18 Dec 2026 00:30:30 +0000</pubDate>
+    </item>    <item>
+      <title>Secure hybrid clouds and AI workloads with next-gen software firewalls</title>
+      <link>https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED EXPLAINER:</span> More threats, unified protection]]>
+      </description>
+      <source:markdown>SPONSORED EXPLAINER: More threats, unified protection</source:markdown>
+      <dc:creator>Jan Howells</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317083&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317072</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 00:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>Cisco inferno: 10.0-rated firewall flaw already under attack</title>
+      <link>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</link>
+      <description>
+        <![CDATA[CVE-2026-131524 allows attackers to get root and run rampant]]>
+      </description>
+      <source:markdown>CVE-2026-131524 allows attackers to get root and run rampant</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317553&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317544</guid>
+      <category>patches</category>
+      <pubDate>Thu, 17 Dec 2026 23:32:20 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control</title>
+      <link>https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/</link>
+      <description>
+        <![CDATA[During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, [&#8230;]]]>
+      </description>
+      <source:markdown>During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, \[…\]</source:markdown>
+      <dc:creator>Jennifer M. Dooren</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1074637</guid>
+      <category>Moon Base</category>
+      <category>Johnson Space Center</category>
+      <pubDate>Thu, 17 Dec 2026 23:11:51 +0000</pubDate>
+    </item>    <item>
+      <title>For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages</title>
+      <link>https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/</link>
+      <description>
+        <![CDATA[Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the "Erra Epic." About 90 percent of the poem is now legible]]>
+      </description>
+      <source:markdown>Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the &#34;Erra Epic.&#34; About 90 percent of the poem is now legible</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/8S1Ma3ysXXTLow5umrgTfQZald4=/420x240/filters:focal(1200x800:1201x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/65/94/65943088-8fd2-41fd-9edc-8080e1197c84/enrique-jimenez_id348159_flex_gr_format_l.jpg" length="445903" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:51:51 +0000</pubDate>
+    </item>    <item>
+      <title>Inception joins the ARTEX hacking party</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534</link>
+      <description>
+        <![CDATA[Unit 42 spotted the extortionists using the AI framework to target orgs]]>
+      </description>
+      <source:markdown>Unit 42 spotted the extortionists using the AI framework to target orgs</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=226936&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317534</guid>
+      <category>cyber-crime</category>
+      <pubDate>Thu, 17 Dec 2026 22:28:50 +0000</pubDate>
+    </item>    <item>
+      <title>Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles</title>
+      <link>https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/</link>
+      <description>
+        <![CDATA[Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]]]>
+      </description>
+      <source:markdown>Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:05:52 +0000</pubDate>
+    </item>    <item>
+      <title>Spyware maker vibe coded a zero-click exploit in WeChat</title>
+      <link>https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501</link>
+      <description>
+        <![CDATA['First public signal' that spyware companies are using commercial LLMs to develop attack chains]]>
+      </description>
+      <source:markdown>&#39;First public signal&#39; that spyware companies are using commercial LLMs to develop attack chains</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=249321&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317501</guid>
+      <category>research</category>
+      <pubDate>Thu, 17 Dec 2026 22:02:00 +0000</pubDate>
+    </item>    <item>
+      <title>OpenAI&#39;s GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements</title>
+      <link>https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387</link>
+      <description>
+        <![CDATA[Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together]]>
+      </description>
+      <source:markdown>Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5220288&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317387</guid>
+      <category>security</category>
+      <pubDate>Thu, 17 Dec 2026 21:06:00 +0000</pubDate>
+    </item>    <item>
+      <title>Pirated book search index Anna&#39;s Archive sunk after &#39;enforcement action&#39;</title>
+      <link>https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504</link>
+      <description>
+        <![CDATA[Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey]]>
+      </description>
+      <source:markdown>Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=231226&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317504</guid>
+      <category>offbeat</category>
+      <pubDate>Thu, 17 Dec 2026 21:04:24 +0000</pubDate>
+    </item>    <item>
+      <title>Imagine a social network without the surveillance</title>
+      <link>https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494</link>
+      <description>
+        <![CDATA[Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private]]>
+      </description>
+      <source:markdown>Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317498&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317494</guid>
+      <category>security</category>
+      <pubDate>Thu, 17 Dec 2026 20:32:23 +0000</pubDate>
+    </item>    <item>
+      <title>Librem 5 v2 Dev Report</title>
+      <link>https://puri.sm/posts/librem-5-v2-dev-report/</link>
+      <description>
+        <![CDATA[<p>While the Librem 5 v2 campaign is ongoing, we are already being active at advancing research and development in regard to producing this amazing phone. Therefore, we want to keep you up to date with our current progress. Our main achievement from the last two weeks has been to validate the use of the SpacemiT K3 CPU in place of the K1 that we originally planned for the phone.</p>
+        <p>The post <a href="https://puri.sm/posts/librem-5-v2-dev-report/">Librem 5 v2 Dev Report</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
+      </description>
+      <source:markdown>While the Librem 5 v2 campaign is ongoing, we are already being active at advancing research and development in regard to producing this amazing phone. Therefore, we want to keep you up to date with our current progress. Our main achievement from the last two weeks has been to validate the use of the SpacemiT K3 CPU in place of the K1 that we originally planned for the phone.
+
+The post [Librem 5 v2 Dev Report](https://puri.sm/posts/librem-5-v2-dev-report/) appeared first on [Purism](https://puri.sm/).</source:markdown>
+      <dc:creator>Purism</dc:creator>
+      <guid isPermaLink="false">cid://https://puri.sm/?p=87640</guid>
+      <category>Hardware</category>
+      <category>Librem 5 v2</category>
+      <category>Miscellaneous</category>
+      <category>Crowdfunding</category>
+      <category>development</category>
+      <category>most secure phone</category>
+      <category>Phones</category>
+      <pubDate>Thu, 17 Dec 2026 20:00:36 +0000</pubDate>
+    </item>    <item>
+      <title>Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time</title>
+      <link>https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/</link>
+      <description>
+        <![CDATA[Described as a "gift from the universe," the black hole pair—which existed merely two billion years after the Big Bang—can help researchers better understand how these mysterious objects grow]]>
+      </description>
+      <source:markdown>Described as a &#34;gift from the universe,&#34; the black hole pair—which existed merely two billion years after the Big Bang—can help researchers better understand how these mysterious objects grow</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/6oWPpdknl3yahpGCyQ9wqWR_U3c=/420x240/filters:focal(432x288:433x289)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/14/131424bb-2fb9-4a60-89a0-bbf6aebc90c4/illustration_of_mg_b2016112_0-high.jpg" length="355779" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:51:32 +0000</pubDate>
+    </item>    <item>
+      <title>China can have our AI chip hand-me-downs when we&#39;ve outgrown them, says Uncle Sam&#39;s bean counter</title>
+      <link>https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454</link>
+      <description>
+        <![CDATA[Let them eat CUDA]]>
+      </description>
+      <source:markdown>Let them eat CUDA</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5309895&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317454</guid>
+      <category>public sector</category>
+      <pubDate>Thu, 17 Dec 2026 19:49:13 +0000</pubDate>
+    </item>    <item>
+      <title>At the American Revolution&#39;s &#39;Darkest Hour,&#39; George Washington Wrote a Letter Revealing His Fears That the Army Was About to Unravel</title>
+      <link>https://www.smithsonianmag.com/smart-news/at-the-american-revolutions-darkest-hour-george-washington-wrote-a-letter-revealing-his-fears-that-the-army-was-about-to-unravel-180990069/</link>
+      <description>
+        <![CDATA[The general scribbled the note in mid-December 1776, just weeks before he crossed the Delaware River and turned the tide of the war. The rarely seen document is now on display in Philadelphia]]>
+      </description>
+      <source:markdown>The general scribbled the note in mid-December 1776, just weeks before he crossed the Delaware River and turned the tide of the war. The rarely seen document is now on display in Philadelphia</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/aPis-nJQzSBVtgATvStwBq9lrJw=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/58/14/5814074a-e4ba-4bb7-8524-41de0b44c077/washington-letter.jpg" length="148150" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/at-the-american-revolutions-darkest-hour-george-washington-wrote-a-letter-revealing-his-fears-that-the-army-was-about-to-unravel-180990069/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:38:41 +0000</pubDate>
+    </item>    <item>
+      <title>The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe&#39;s Redesigned Banknotes After a Years-Long Contest</title>
+      <link>https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/</link>
+      <description>
+        <![CDATA[The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s]]>
+      </description>
+      <source:markdown>The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Xatj_JNA0uKZsffwze8h1V4j8E8=/420x240/filters:focal(4021x2681:4022x2682)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/30/9c30b332-f843-42b5-a22f-c964496a3f35/20261214_banknotes-design-reveal_dsc_8962.jpg" length="29067534" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:13:38 +0000</pubDate>
+    </item>    <item>
+      <title>US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand</title>
+      <link>https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437</link>
+      <description>
+        <![CDATA[PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area]]>
+      </description>
+      <source:markdown>PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5275246&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317437</guid>
+      <category>on-prem</category>
+      <pubDate>Thu, 17 Dec 2026 18:09:41 +0000</pubDate>
+    </item>    <item>
+      <title>Oracle squashes critical database bug that&#39;s been lurking since 2002</title>
+      <link>https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373</link>
+      <description>
+        <![CDATA[Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely]]>
+      </description>
+      <source:markdown>Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=228993&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317373</guid>
+      <category>security</category>
+      <pubDate>Thu, 17 Dec 2026 17:35:00 +0000</pubDate>
+    </item>    <item>
+      <title>The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?</title>
+      <link>https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/</link>
+      <description>
+        <![CDATA[While proponents of the analysis say it can improve diagnosis of cancers that aren't regularly screened for, others worry that negative results could give patients a false sense of security, and positive results could lead to unnecessary additional testing and stress]]>
+      </description>
+      <source:markdown>While proponents of the analysis say it can improve diagnosis of cancers that aren&#39;t regularly screened for, others worry that negative results could give patients a false sense of security, and positive results could lead to unnecessary additional testing and stress</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/hKiWk5i6HofaKE2ytE6giBYDIOE=/420x240/filters:focal(4752x3168:4753x3169)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/c9/ccc9f1bc-dd16-493c-bba3-e69d3ec48db7/grail-october-2026_mcdt-13-1.jpg" length="23976576" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:27:45 +0000</pubDate>
+    </item>    <item>
+      <title>Northern Coalsack Nebula</title>
+      <link>https://www.nasa.gov/image-article/northern-coalsack-nebula/</link>
+      <description>
+        <![CDATA[This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;]]]>
+      </description>
+      <source:markdown>This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1073658</guid>
+      <category>Nebulae</category>
+      <pubDate>Thu, 17 Dec 2026 17:13:58 +0000</pubDate>
+    </item>    <item>
+      <title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
+      <link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
+      <description>
+        <![CDATA[Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]]]>
+      </description>
+      <source:markdown>Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through \[…\]</source:markdown>
+      <dc:creator>NVIDIA Writers</dc:creator>
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Humanoid-Warehouse.mp4" length="9339145" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4" length="9692557" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/0_00-0_004-hubble_rivermark_Real_Sim_no_loop.mp4" length="6517882" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Infra-scale-demo-20260914_144614-Meeting-Recording.mp4" length="6815937" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/scurve_rl_vs_astra_side_by_side.mp4" length="6145836" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/relay-video-v14-1080p.mp4" length="9557112" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Turbine-Lab-RTX-and-What-If-under-10MB-1.mp4" length="9387027" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/kitchen_final_blog_with_music.mp4" length="9974240" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Robot_Hand_Video_Omniverse.mp4" length="7901725" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/Robotic_Dissasembly_Omniverse.mp4" length="8670789" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/Nyhamna_footage_take5_30s.mp4" length="8295167" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/microducks-icu-pathtraced-16x9-1920x1080-1.mp4" length="9510200" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/Quack-Cafe-Omniverse.mp4" length="8635271" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/Microduck_Choir_Omniverse.mp4" length="9391219" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/Simulated_Dominoes_Omniverse.mp4" length="8947080" type="video/mp4" />
+      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/Snow_Globe_Simulation_Omniverse.mp4" length="8694913" type="video/mp4" />
+      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=98677</guid>
+      <category>Robotics</category>
+      <category>Agentic AI</category>
+      <category>Into the Omniverse</category>
+      <category>NVIDIA Isaac Sim</category>
+      <category>Omniverse</category>
+      <category>OpenUSD</category>
+      <category>Physical AI</category>
+      <category>Simulation</category>
+      <pubDate>Thu, 17 Dec 2026 17:00:35 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Updates Exploration Architecture to Align with Space Policy</title>
+      <link>https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/</link>
+      <description>
+        <![CDATA[NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. [&#8230;]]]>
+      </description>
+      <source:markdown>NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. \[…\]</source:markdown>
+      <dc:creator>Rachel H. Kraft</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1073053</guid>
+      <category>General</category>
+      <category>Artemis</category>
+      <category>Humans in Space</category>
+      <category>Moon Base</category>
+      <pubDate>Thu, 17 Dec 2026 16:52:46 +0000</pubDate>
+    </item>    <item>
+      <title>Celebrating Community Contributions in 2026</title>
+      <link>https://blog.thunderbird.net/2026/12/celebrating-community-contributions-in-2026/</link>
+      <description>
+        <![CDATA[<p>Thunderbird has always been supported by its community, and 2026 was no exception. As the year wraps up, we want to say thank you to the people who gave their time, skill, and patience to make Thunderbird better for everyone. Some contributions are big and easy to spot and others are quieter. No matter whether [&#8230;]</p>
+        <p>The post <a href="https://blog.thunderbird.net/2026/12/celebrating-community-contributions-in-2026/">Celebrating Community Contributions in 2026</a> appeared first on <a href="https://blog.thunderbird.net">The Thunderbird Blog</a>.</p>]]>
+      </description>
+      <source:markdown>Thunderbird has always been supported by its community, and 2026 was no exception. As the year wraps up, we want to say thank you to the people who gave their time, skill, and patience to make Thunderbird better for everyone. Some contributions are big and easy to spot and others are quieter. No matter whether \[…\]
+
+The post [Celebrating Community Contributions in 2026](https://blog.thunderbird.net/2026/12/celebrating-community-contributions-in-2026/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).</source:markdown>
+      <dc:creator>Heather Ellsworth</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.thunderbird.net/?p=4883</guid>
+      <category>Community</category>
+      <category>Thunderbird</category>
+      <pubDate>Thu, 17 Dec 2026 16:34:49 +0000</pubDate>
+    </item>    <item>
+      <title>OVHcloud workers turn up the heat over sweltering datacenters</title>
+      <link>https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365</link>
+      <description>
+        <![CDATA[Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites]]>
+      </description>
+      <source:markdown>Union seeks €200 monthly pay rise and €1,000 heatwave bonus as strike spreads across French sites</source:markdown>
+      <dc:creator>Dan Robinson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=246835&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317365</guid>
+      <category>off-prem</category>
+      <pubDate>Thu, 17 Dec 2026 16:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States&#39; First Brand-New Land Mammal Species in 88 Years</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/</link>
+      <description>
+        <![CDATA[The fuzzy creatures were discovered living high in the San Juan Mountains of Colorado. Their name means "tiny" in the language spoken by the Ute, an Indigenous people in the state]]>
+      </description>
+      <source:markdown>The fuzzy creatures were discovered living high in the San Juan Mountains of Colorado. Their name means &#34;tiny&#34; in the language spoken by the Ute, an Indigenous people in the state</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/KgAScyo6wojxsxl7YOMASECPdF8=/420x240/filters:focal(750x429:751x430)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d8/e0/d8e0659c-7218-44f2-9f66-33431a12dee1/shrew.png" length="590795" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:23:21 +0000</pubDate>
+    </item>    <item>
+      <title>From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786</link>
+      <description>
+        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.]]>
+      </description>
+      <source:markdown>SPONSORED FEATURE: Most organizations aren&#39;t short of AI ambition. The challenge is to get AI out of the lab and into the business.</source:markdown>
+      <dc:creator>James Hayes</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316788&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316786</guid>
+      <category>ai and ml</category>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>US Justice Department caught up in AI-powered NemesIIS hacking spree</title>
+      <link>https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290</link>
+      <description>
+        <![CDATA[Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages]]>
+      </description>
+      <source:markdown>Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317293&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317290</guid>
+      <category>security</category>
+      <pubDate>Thu, 17 Dec 2026 15:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January</title>
+      <link>https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272</link>
+      <description>
+        <![CDATA[Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail]]>
+      </description>
+      <source:markdown>Redmond&#39;s festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317300&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317272</guid>
+      <category>saas</category>
+      <pubDate>Thu, 17 Dec 2026 14:20:00 +0000</pubDate>
+    </item>    <item>
       <title>A 1,000-Year-Old Sword With a Typo Was Probably a Cheap Knockoff of a Prized Viking Age Blade</title>
       <link>https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/</link>
       <description>
@@ -18,6 +606,18 @@
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/uct7-MyCs0roooFbbdIxkBJFXOY=/420x240/filters:focal(600x377:601x378)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c4/32/c43253df-d666-44a8-bb63-2a7600c25efe/drupal_miekkaennallistuscreditmikkomoilanenjpg.webp" length="53748" type="image/webp" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/</guid>
       <pubDate>Thu, 17 Dec 2026 13:20:00 +0000</pubDate>
+    </item>    <item>
+      <title>Google coughs up $1B payout after switching Gemini on for kids</title>
+      <link>https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278</link>
+      <description>
+        <![CDATA[FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option]]>
+      </description>
+      <source:markdown>FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=248218&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317278</guid>
+      <category>legal</category>
+      <pubDate>Thu, 17 Dec 2026 13:14:00 +0000</pubDate>
     </item>    <item>
       <title>MySQL database dump left online for anyone to download</title>
       <link>https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143</link>
@@ -164,6 +764,18 @@
       <category>ai and ml</category>
       <pubDate>Wed, 16 Dec 2026 22:06:52 +0000</pubDate>
     </item>    <item>
+      <title>AI&#39;s leading labs are acting unsafely, 4 state AGs say in group lawsuit</title>
+      <link>https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165</link>
+      <description>
+        <![CDATA[If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them]]>
+      </description>
+      <source:markdown>If OpenAI, Anthropic, and others can&#39;t manage &#39;high-risk AI&#39; themselves, perhaps a court can make them</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5314884&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317165</guid>
+      <category>legal</category>
+      <pubDate>Wed, 16 Dec 2026 22:06:52 +0000</pubDate>
+    </item>    <item>
       <title>These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning</title>
       <link>https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/</link>
       <description>
@@ -236,6 +848,22 @@
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Ans2tVVERLMSPrD75tW2mkLopX8=/420x240/filters:focal(1229x925:1230x926)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/09/b4098aa0-e931-43e2-9d45-efadfc2731cb/urn_cambridgeorg_id_binary_20261127074221961-0588_s1047759426100981_s1047759426100981_fig2.png" length="5666279" type="image/png" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/</guid>
       <pubDate>Wed, 16 Dec 2026 20:05:59 +0000</pubDate>
+    </item>    <item>
+      <title>PureOS Development Report: Dawn Alpha Released!</title>
+      <link>https://puri.sm/posts/pureos-development-report-dawn-alpha-released/</link>
+      <description>
+        <![CDATA[<p>We are excited to release the first PureOS Dawn alpha images for all devices!  Give it a try today by installing the Dawn alpha on PCs, servers, or the Librem 5.</p>
+        <p>The post <a href="https://puri.sm/posts/pureos-development-report-dawn-alpha-released/">PureOS Development Report: Dawn Alpha Released!</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
+      </description>
+      <source:markdown>We are excited to release the first PureOS Dawn alpha images for all devices!  Give it a try today by installing the Dawn alpha on PCs, servers, or the Librem 5.
+
+The post [PureOS Development Report: Dawn Alpha Released!](https://puri.sm/posts/pureos-development-report-dawn-alpha-released/) appeared first on [Purism](https://puri.sm/).</source:markdown>
+      <dc:creator>Purism</dc:creator>
+      <guid isPermaLink="false">cid://https://puri.sm/?p=87603</guid>
+      <category>PureOS</category>
+      <category>Advanced readers</category>
+      <category>development</category>
+      <pubDate>Wed, 16 Dec 2026 19:31:37 +0000</pubDate>
     </item>    <item>
       <title>Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding</title>
       <link>https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/</link>
@@ -2346,37 +2974,6 @@ The post [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and S
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5315861</guid>
       <category>patches</category>
       <pubDate>Thu, 10 Dec 2026 17:10:00 +0000</pubDate>
-    </item>    <item>
-      <title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
-      <link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
-      <description>
-        <![CDATA[Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]]]>
-      </description>
-      <source:markdown>Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Humanoid-Warehouse.mp4" length="9339145" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4" length="9692557" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/0_00-0_004-hubble_rivermark_Real_Sim_no_loop.mp4" length="6517882" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Infra-scale-demo-20260914_144614-Meeting-Recording.mp4" length="6815937" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/scurve_rl_vs_astra_side_by_side.mp4" length="6145836" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/relay-video-v14-1080p.mp4" length="9557112" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Turbine-Lab-RTX-and-What-If-under-10MB-1.mp4" length="9387027" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/kitchen_final_blog_with_music.mp4" length="9974240" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/10/Robot_Hand_Video_Omniverse.mp4" length="7901725" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/Robotic_Dissasembly_Omniverse.mp4" length="8670789" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/Nyhamna_footage_take5_30s.mp4" length="8295167" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/11/microducks-icu-pathtraced-16x9-1920x1080-1.mp4" length="9510200" type="video/mp4" />
-      <enclosure url="https://blogs.nvidia.com/wp-content/uploads/2026/12/Quack-Cafe-Omniverse.mp4" length="8635271" type="video/mp4" />
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=98677</guid>
-      <category>Robotics</category>
-      <category>Agentic AI</category>
-      <category>Into the Omniverse</category>
-      <category>NVIDIA Isaac Sim</category>
-      <category>Omniverse</category>
-      <category>OpenUSD</category>
-      <category>Physical AI</category>
-      <category>Simulation</category>
-      <pubDate>Thu, 10 Dec 2026 17:00:35 +0000</pubDate>
     </item>    <item>
       <title>Frontier AI agents keep mum about past indiscretions</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839</link>
@@ -7553,222 +8150,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5311612</guid>
       <category>ai and ml</category>
       <pubDate>Fri, 27 Nov 2026 01:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</title>
-      <link>https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</link>
-      <description>
-        <![CDATA[Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes]]>
-      </description>
-      <source:markdown>Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5310524&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312433</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 19:04:00 +0000</pubDate>
-    </item>    <item>
-      <title>Indie web browser Ladybird enters alpha testing</title>
-      <link>https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914</link>
-      <description>
-        <![CDATA[Upstart engine gets downloadable macOS and Linux builds, but no security guarantees]]>
-      </description>
-      <source:markdown>Upstart engine gets downloadable macOS and Linux builds, but no security guarantees</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=243744&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311914</guid>
-      <category>software</category>
-      <pubDate>Thu, 26 Nov 2026 18:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Tech&#39;s outage problem needs maintenance, not conspiracy theories</title>
-      <link>https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180</link>
-      <description>
-        <![CDATA[Forrester warns that shiny new services rest on brittle systems as organizations skimp on resilience]]>
-      </description>
-      <source:markdown>Forrester warns that shiny new services rest on brittle systems as organizations skimp on resilience</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=254851&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312180</guid>
-      <category>research</category>
-      <pubDate>Thu, 26 Nov 2026 17:09:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK privacy watchdog faces probe into its workplace culture</title>
-      <link>https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380</link>
-      <description>
-        <![CDATA[Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned]]>
-      </description>
-      <source:markdown>Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=237639&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312380</guid>
-      <category>public sector</category>
-      <pubDate>Thu, 26 Nov 2026 16:16:00 +0000</pubDate>
-    </item>    <item>
-      <title>&#39;Significant number of customer records&#39; pwned in Flight Centre Travel Group breach</title>
-      <link>https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360</link>
-      <description>
-        <![CDATA[The latest attack in spate of similar incidents targeting booking systems globally]]>
-      </description>
-      <source:markdown>The latest attack in spate of similar incidents targeting booking systems globally</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=259334&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312360</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 15:29:00 +0000</pubDate>
-    </item>    <item>
-      <title>Rackspace pulls plug on Spot cloud service after security breach</title>
-      <link>https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352</link>
-      <description>
-        <![CDATA[Customers face frantic scramble to migrate workloads and rotate compromised credentials]]>
-      </description>
-      <source:markdown>Customers face frantic scramble to migrate workloads and rotate compromised credentials</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5242796&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312352</guid>
-      <category>cyber-crime</category>
-      <pubDate>Thu, 26 Nov 2026 14:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>Wyoming uranium operation shuts down after cyberattack</title>
-      <link>https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323</link>
-      <description>
-        <![CDATA[Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet]]>
-      </description>
-      <source:markdown>Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312346&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312323</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 14:02:00 +0000</pubDate>
-    </item>    <item>
-      <title>Come for the Games, Stay for the Community With GeForce NOW</title>
-      <link>https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/</link>
-      <description>
-        <![CDATA[Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own [&#8230;]]]>
-      </description>
-      <source:markdown>Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own \[…\]</source:markdown>
-      <dc:creator>GeForce NOW Community</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100151</guid>
-      <category>Gaming</category>
-      <category>Cloud Gaming</category>
-      <category>GeForce NOW</category>
-      <pubDate>Thu, 26 Nov 2026 14:00:22 +0000</pubDate>
-    </item>    <item>
-      <title>Company was religious about backups but sinned by leaving them exposed</title>
-      <link>https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234</link>
-      <description>
-        <![CDATA[Never put the backup server in the same Windows domain as production]]>
-      </description>
-      <source:markdown>Never put the backup server in the same Windows domain as production</source:markdown>
-      <dc:creator>Avram Piltch</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312239&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312234</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 13:22:00 +0000</pubDate>
-    </item>    <item>
-      <title>Stale links on UK public sector websites direct visitors to gambling dens</title>
-      <link>https://www.theregister.com/public-sector/2026/11/26/stale-links-on-uk-public-sector-websites-direct-visitors-to-gambling-dens/5312049</link>
-      <description>
-        <![CDATA[Consultancy finds 93 routes to casino promotions across 26 orgs, with defunct enterprise partnership domains repurposed]]>
-      </description>
-      <source:markdown>Consultancy finds 93 routes to casino promotions across 26 orgs, with defunct enterprise partnership domains repurposed</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5296669&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312049</guid>
-      <category>public sector</category>
-      <pubDate>Thu, 26 Nov 2026 13:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft hotpatches hotpatch that could crash Windows Server 2025</title>
-      <link>https://www.theregister.com/os-platforms/2026/11/26/microsoft-hotpatches-hotpatch-that-could-crash-windows-server-2025/5312301</link>
-      <description>
-        <![CDATA[Expiring IPv6 routes can bring affected systems down, though corrective update doesn't require a restart]]>
-      </description>
-      <source:markdown>Expiring IPv6 routes can bring affected systems down, though corrective update doesn&#39;t require a restart</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=4093838&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312301</guid>
-      <category>os platforms</category>
-      <pubDate>Thu, 26 Nov 2026 12:27:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK government working &#39;around the clock&#39; on Capita contingency plans</title>
-      <link>https://www.theregister.com/public-sector/2026/11/26/uk-government-working-around-the-clock-on-capita-contingency-plans/5312298</link>
-      <description>
-        <![CDATA[Minister says outsourcer should be 'absolutely ashamed' of pensions failures after CEO exits and shares plunge]]>
-      </description>
-      <source:markdown>Minister says outsourcer should be &#39;absolutely ashamed&#39; of pensions failures after CEO exits and shares plunge</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=230531&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312298</guid>
-      <category>public sector</category>
-      <pubDate>Thu, 26 Nov 2026 11:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>Hackers help themselves to 1Password&#39;s source code and customer data</title>
-      <link>https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317</link>
-      <description>
-        <![CDATA[An intruder planted malicious code in backend services, but the biz insists passwords are safe]]>
-      </description>
-      <source:markdown>An intruder planted malicious code in backend services, but the biz insists passwords are safe</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5306978&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312317</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 11:02:00 +0000</pubDate>
-    </item>    <item>
-      <title>45°C inlets just killed the chiller. Most people haven&#39;t noticed yet</title>
-      <link>https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831</link>
-      <description>
-        <![CDATA[In my mind and in my car, we can't rewind, we've gone too far]]>
-      </description>
-      <source:markdown>In my mind and in my car, we can&#39;t rewind, we&#39;ve gone too far</source:markdown>
-      <dc:creator>Dan Olds</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311848&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311831</guid>
-      <category>hpc</category>
-      <pubDate>Thu, 26 Nov 2026 10:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK Home Office waved through border system without a working fix for bad data</title>
-      <link>https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162</link>
-      <description>
-        <![CDATA[ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive]]>
-      </description>
-      <source:markdown>ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=252762&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312162</guid>
-      <category>security</category>
-      <pubDate>Thu, 26 Nov 2026 09:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/</guid>
-      <category>APOD</category>
-      <pubDate>Thu, 26 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Seeking Refuge on Resolution Island</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</link>
-      <description>
-        <![CDATA[New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.]]>
-      </description>
-      <source:markdown>New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</guid>
-      <category>Earth Observatory</category>
-      <category>Landsat 9</category>
-      <category>Topography</category>
-      <category>Wildlife</category>
-      <pubDate>Thu, 26 Nov 2026 05:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>India’s government ponders cradle to grave AI oversight</title>
-      <link>https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275</link>
-      <description>
-        <![CDATA[Machines of loving grace to turn social media grumps into services, finger painting into career advice]]>
-      </description>
-      <source:markdown>Machines of loving grace to turn social media grumps into services, finger painting into career advice</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312280&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312275</guid>
-      <category>public sector</category>
-      <pubDate>Thu, 26 Nov 2026 03:42:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

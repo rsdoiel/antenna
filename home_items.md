@@ -1,14 +1,160 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Thu, 17 Dec 2026 01:09:47 GMT
+pubDate: Fri, 18 Dec 2026 01:20:00 GMT
 aggregateOf: "home.md"
-dateModified: Thu, 17 Dec 2026 14:50:22 GMT
-itemCount: 341
+dateModified: Fri, 18 Dec 2026 14:48:25 GMT
+itemCount: 345
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [The Hidden Escape Mechanism That Lets Missouri Skinks Leave Their Tails Behind](https://ownyardlife.com/the-hidden-escape-mechanism-that-lets-missouri-skinks-leave-their-tails-behind/)
+
+via Yard Life blog · 2026-12-18
+
+Beneath the rocks, fallen branches, and leaf litter of Missouri’s woodlands, a small lizard carries an extraordinary escape mechanism that ...
+
+[Read more](https://ownyardlife.com/the-hidden-escape-mechanism-that-lets-missouri-skinks-leave-their-tails-behind/#more-71569 "The Hidden Escape Mechanism That Lets Missouri Skinks Leave Their Tails Behind")
+
+The post [The Hidden Escape Mechanism That Lets Missouri Skinks Leave Their Tails Behind](https://ownyardlife.com/the-hidden-escape-mechanism-that-lets-missouri-skinks-leave-their-tails-behind/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The Hidden Defense Organ That Makes Virginia Caterpillars Smell So Strange](https://ownyardlife.com/the-hidden-defense-organ-that-makes-virginia-caterpillars-smell-so-strange/)
+
+via Yard Life blog · 2026-12-18
+
+Hidden behind the head of a harmless-looking caterpillar is a strange defensive structure that can suddenly turn outward when danger ...
+
+[Read more](https://ownyardlife.com/the-hidden-defense-organ-that-makes-virginia-caterpillars-smell-so-strange/#more-71562 "The Hidden Defense Organ That Makes Virginia Caterpillars Smell So Strange")
+
+The post [The Hidden Defense Organ That Makes Virginia Caterpillars Smell So Strange](https://ownyardlife.com/the-hidden-defense-organ-that-makes-virginia-caterpillars-smell-so-strange/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Hawaii Residents Should Know About the Emerald Jewel Wasp’s Mind-Control Trick](https://ownyardlife.com/what-hawaii-residents-should-know-about-the-emerald-jewel-wasps-mind-control-trick/)
+
+via Yard Life blog · 2026-12-18
+
+Across the ground, a cockroach follows an unusual guide instead of fleeing from danger. It walks slowly behind a small ...
+
+[Read more](https://ownyardlife.com/what-hawaii-residents-should-know-about-the-emerald-jewel-wasps-mind-control-trick/#more-71555 "What Hawaii Residents Should Know About the Emerald Jewel Wasp’s Mind-Control Trick")
+
+The post [What Hawaii Residents Should Know About the Emerald Jewel Wasp’s Mind-Control Trick](https://ownyardlife.com/what-hawaii-residents-should-know-about-the-emerald-jewel-wasps-mind-control-trick/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Why Some Illinois Moths Secretly Dress Like Stinging Wasps](https://ownyardlife.com/why-some-illinois-moths-secretly-dress-like-stinging-wasps/)
+
+via Yard Life blog · 2026-12-18
+
+A flash of black, orange, and yellow moves through an Illinois garden in broad daylight. Its narrow wings beat rapidly, ...
+
+[Read more](https://ownyardlife.com/why-some-illinois-moths-secretly-dress-like-stinging-wasps/#more-71548 "Why Some Illinois Moths Secretly Dress Like Stinging Wasps")
+
+The post [Why Some Illinois Moths Secretly Dress Like Stinging Wasps](https://ownyardlife.com/why-some-illinois-moths-secretly-dress-like-stinging-wasps/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The Hidden Disguise That Helps Connecticut Caterpillars Fool Hungry Birds](https://ownyardlife.com/the-hidden-disguise-that-helps-connecticut-caterpillars-fool-hungry-birds/)
+
+via Yard Life blog · 2026-12-18
+
+What looks like a small patch of bird droppings on a green leaf may actually be hiding something far more ...
+
+[Read more](https://ownyardlife.com/the-hidden-disguise-that-helps-connecticut-caterpillars-fool-hungry-birds/#more-71540 "The Hidden Disguise That Helps Connecticut Caterpillars Fool Hungry Birds")
+
+The post [The Hidden Disguise That Helps Connecticut Caterpillars Fool Hungry Birds](https://ownyardlife.com/the-hidden-disguise-that-helps-connecticut-caterpillars-fool-hungry-birds/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Snake-Eyed Caterpillars in Ohio Are Really Hiding](https://ownyardlife.com/what-those-snake-eyed-caterpillars-in-ohio-are-really-hiding/)
+
+via Yard Life blog · 2026-12-18
+
+Bright green caterpillars are not usually the kind of creatures that make birds hesitate. Yet one Ohio species carries a ...
+
+[Read more](https://ownyardlife.com/what-those-snake-eyed-caterpillars-in-ohio-are-really-hiding/#more-71533 "What Those Snake-Eyed Caterpillars in Ohio Are Really Hiding")
+
+The post [What Those Snake-Eyed Caterpillars in Ohio Are Really Hiding](https://ownyardlife.com/what-those-snake-eyed-caterpillars-in-ohio-are-really-hiding/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The Hidden Biological Trick Behind Florida Butterflies That Copy Poisonous Species](https://ownyardlife.com/the-hidden-biological-trick-behind-florida-butterflies-that-copy-poisonous-species/)
+
+via Yard Life blog · 2026-12-18
+
+Butterflies with black wings and flashes of electric blue can send a surprisingly powerful message through a Florida garden. To ...
+
+[Read more](https://ownyardlife.com/the-hidden-biological-trick-behind-florida-butterflies-that-copy-poisonous-species/#more-71526 "The Hidden Biological Trick Behind Florida Butterflies That Copy Poisonous Species")
+
+The post [The Hidden Biological Trick Behind Florida Butterflies That Copy Poisonous Species](https://ownyardlife.com/the-hidden-biological-trick-behind-florida-butterflies-that-copy-poisonous-species/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What the Strange Zombie Ants Found in South Carolina Reveal About a Hidden Fungus](https://ownyardlife.com/what-the-strange-zombie-ants-found-in-south-carolina-reveal-about-a-hidden-fungus/)
+
+via Yard Life blog · 2026-12-18
+
+A carpenter ant gripping a tree twig long after it has stopped moving may look like an ordinary dead insect ...
+
+[Read more](https://ownyardlife.com/what-the-strange-zombie-ants-found-in-south-carolina-reveal-about-a-hidden-fungus/#more-71519 "What the Strange Zombie Ants Found in South Carolina Reveal About a Hidden Fungus")
+
+The post [What the Strange Zombie Ants Found in South Carolina Reveal About a Hidden Fungus](https://ownyardlife.com/what-the-strange-zombie-ants-found-in-south-carolina-reveal-about-a-hidden-fungus/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [The Hidden Biological Mechanism Behind Ants That Climb Before They Die](https://ownyardlife.com/the-hidden-biological-mechanism-behind-ants-that-climb-before-they-die/)
+
+via Yard Life blog · 2026-12-18
+
+An ant climbing away from the forest floor may appear to be following an ordinary trail in search of food. ...
+
+[Read more](https://ownyardlife.com/the-hidden-biological-mechanism-behind-ants-that-climb-before-they-die/#more-71512 "The Hidden Biological Mechanism Behind Ants That Climb Before They Die")
+
+The post [The Hidden Biological Mechanism Behind Ants That Climb Before They Die](https://ownyardlife.com/the-hidden-biological-mechanism-behind-ants-that-climb-before-they-die/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Giant Wasps Carrying Cicadas Reveal About a Hidden Survival Strategy](https://ownyardlife.com/what-those-giant-wasps-carrying-cicadas-reveal-about-a-hidden-survival-strategy/)
+
+via Yard Life blog · 2026-12-18
+
+In Oklahoma, a giant wasp crossing a yard with a cicada nearly as large as its own body can look ...
+
+[Read more](https://ownyardlife.com/what-those-giant-wasps-carrying-cicadas-reveal-about-a-hidden-survival-strategy/#more-71505 "What Those Giant Wasps Carrying Cicadas Reveal About a Hidden Survival Strategy")
+
+The post [What Those Giant Wasps Carrying Cicadas Reveal About a Hidden Survival Strategy](https://ownyardlife.com/what-those-giant-wasps-carrying-cicadas-reveal-about-a-hidden-survival-strategy/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Women Who Lead: Celebrating Five Women in Agricultural Leadership](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-17
+
+In recognition of the International Year of the Woman Farmer, CDFA featured five women who have served as Agricultural Commissioners across California through our Women Who Lead video series. The series spotlighted the experiences, perspectives and career journeys of Marcie … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
+
+The post [Women Who Lead: Celebrating Five Women in Agricultural Leadership](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
+## [Festive Sugar Plum Recipes Made with California Prunes](https://californiagrown.org/blog/festive-sugar-plum-recipes-made-with-california-prunes/)
+
+via California Grown · 2026-12-17, updated 2026-12-18
+
+From old-fashioned Christmas candy to buttery shortbread cookies and sparkling holiday mocktails, these sugar plum recipes give a delicious California twist to one of the season’s most beloved traditions. We’ve all heard about those visions of sugar plums dancing in children’s heads. We’ve watched the Sugar Plum Fairy pirouette across the stage in The Nutcracker. \[…\]
+
+The post [Festive Sugar Plum Recipes Made with California Prunes](https://californiagrown.org/blog/festive-sugar-plum-recipes-made-with-california-prunes/) appeared first on [California Grown](https://californiagrown.org).
+
+## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
+
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+
+California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
+
+## [A ‘Forever’ Home Doesn’t Have to Be Boring—This Color-Drenched, Glamorous Design Is Proof](https://sunset.com/home-garden/home-tours/colorful-los-angeles-house-electric-bowery)
+
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+
+Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+
+Home Tours, Decorating & Design How Two Designers Softened the Look of This New-Build Modern Mountain Home They made it feel warm, comfortable, and collected over time. Read more: How Two Designers… [Read More](https://sunset.com/)
+
+## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
+
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+
+This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
+
+## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
+
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+
+The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
 ## [What Those Tiny Wasps Found Inside Arizona Caterpillar Cocoons Actually Are](https://ownyardlife.com/what-those-tiny-wasps-found-inside-arizona-caterpillar-cocoons-actually-are/)
 
@@ -52,7 +198,7 @@ The post [What Those Strange Mushrooms Growing From Louisiana Ants Actually Are]
 
 ## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
 
 These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
 
@@ -98,7 +244,7 @@ The post [What Those Strange Parasites Emerging From Texas Paper Wasps Actually 
 
 ## [Looking to Upgrade Your Furniture? The Silk & Snow End of Year Sale Is a Great Excuse](https://www.familyhandyman.com/article/silk-snow-end-of-year-sale/)
 
-via Family Handyman Blog · 2026-12-16
+via Family Handyman Blog · 2026-12-16, updated 2026-12-18
 
 Save up to 35% sitewide during Silk & Snow's End of Year sale.
 
@@ -106,7 +252,7 @@ The post [Looking to Upgrade Your Furniture? The Silk & Snow End of Year Sale Is
 
 ## [Why Chinese Cars Could Be Banned in the U.S. for Another 15 Years](https://www.familyhandyman.com/article/ban-cars-from-china/)
 
-via Family Handyman Blog · 2026-12-16
+via Family Handyman Blog · 2026-12-16, updated 2026-12-18
 
 The U.S. House has passed a bill that would ban Chinese cars for at least 15 years. Here's why lawmakers support it and what it means for drivers.
 
@@ -114,7 +260,7 @@ The post [Why Chinese Cars Could Be Banned in the U.S. for Another 15 Years](htt
 
 ## [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.familyhandyman.com/article/mistakes-drivers-semi-trucks/)
 
-via Family Handyman Blog · 2026-12-16
+via Family Handyman Blog · 2026-12-16, updated 2026-12-18
 
 A big rig isn't a car. Don't treat it like one.
 
@@ -138,37 +284,37 @@ The post [“Winter is a lie”: San Diego organic farmer declares war on East C
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [16 Festive Dishes for a Vegetarian Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/vegetarian-christmas-dinner)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 Feeding vegetarians at Christmas dinner? These special-occasion recipes will be big hits with omnivores, too. Try these tasty dishes out.
 
 ## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
 
 ## [25 Delectable Holiday Desserts You’ll Love Making (and Eating)](https://sunset.com/food-wine/holidays-occasions/holiday-dessert-recipes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
 
 ## [45 Holiday Main Dishes That Will Wow Your Guests](https://sunset.com/food-wine/kitchen-assistant/christmas-main-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
 
 Unlike Thanksgiving where turkey is a given, you have more leeway during Christmas. From prime rib to pasta to seafood, make these holiday main dishes.
 
@@ -254,19 +400,19 @@ The post [What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actua
 
 ## [The Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
 
 ## [Flight Attendants Reveal All the Places You Don’t Want to Touch on a Plane](https://sunset.com/syndication/flight-attendant-secret-tips)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 Secrets you might not want to know about plane sanitation.
 
 ## [Avoiding These Mistakes Could Save You Hundreds on Your Next Rental Car Booking](https://sunset.com/travel/how-to-save-money-on-rental-car)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 This summer road trips are trending. An expert from Hertz shares how to save money on rental car bookings for your next trip.
 
@@ -280,7 +426,7 @@ The post [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/pr
 
 ## [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https://www.familyhandyman.com/article/meghan-markle-garland/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-16
+via Family Handyman Blog · 2026-12-15, updated 2026-12-18
 
 This celebrity Christmas decor is worth recreating this holiday season.
 
@@ -288,13 +434,13 @@ The post [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https:
 
 ## [Here’s How to Have an Aesthetically Inspired Trip to Mexico City, According to a Local Interior Designer](https://sunset.com/travel/insider-guides/mexico-city-things-to-do)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 Here's what to do in Mexico City, a creative hub in Latin America that local interior designer Pamela Lastiri knows well.
 
 ## [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn’t.](https://www.familyhandyman.com/article/fixer-uppers-easier/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-16
+via Family Handyman Blog · 2026-12-15, updated 2026-12-18
 
 From inspections to renovation budgets, some parts of fixing up a house get easier with practice. Others can still catch you off guard.
 
@@ -302,13 +448,19 @@ The post [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn
 
 ## [Insider Guides: Places We Love](https://sunset.com/travel/insider-guides)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 Use our Insider Guides to browse the hidden gems we love, as featured in Sunset magazine, plus exclusive recommendations from our editors.
 
+## [How Professional Chefs Prep for a Big, Multi-Course Meal](https://sunset.com/food-wine/how-to-plan-multi-course-meal)
+
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
+
+Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs share how to plan a multi-course meal for a big gathering.
+
 ## [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-16
+via Family Handyman Blog · 2026-12-15, updated 2026-12-18
 
 Painting a brick house is a controversial home improvement. Here's why I chose to paint mine white and the pros and cons of doing so.
 
@@ -316,13 +468,13 @@ The post [Why I Painted My Brick House Instead of Leaving It “Timeless”](htt
 
 ## [The Holiday Decor You Can Easily Keep Out All Year Long (Without Judgment)](https://sunset.com/home-garden/design/year-round-holiday-decor)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 You don't have to put the holiday decor away when December ends. Designers share the holiday decor pieces you can keep on display year-round.
 
 ## [Gifts & Shopping](https://sunset.com/lifestyle/shopping)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 One-of-a-kind gifts to spread holiday cheer, including picks for everyone on your list, from gardeners and travelers to parents and pets.
 
@@ -346,7 +498,7 @@ Color walks are a fun way to sink into presence, get outside, and connect with y
 
 ## [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-16
+via Family Handyman Blog · 2026-12-15, updated 2026-12-18
 
 Frozen pipes, hidden leaks and holiday travel can spell trouble for homeowners. This clever smart water sensor helps you keep tabs on your plumbing, even when you're away.
 
@@ -375,12 +527,6 @@ When bringing a wine to a party as hostess gift or gifting someone a bottle of w
 via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
 
 The California roll helped make sushi a popular food in the U.S. We look at how sushi was introduced to American palates.
-
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-16
-
-Outdoor Adventure, Travel Tips 6 Ways to Be a Good Tourist in Mountain Towns How to visit alpine communities thoughtfully. Read more: 6 Ways to Be a Good Tourist in Mountain Towns… [Read More](https://sunset.com/)
 
 ## [What Those Strange Worm-Like Masses Suddenly Appearing on Maine Lawns Actually Are](https://ownyardlife.com/what-those-strange-worm-like-masses-suddenly-appearing-on-maine-lawns-actually-are/)
 
@@ -472,7 +618,7 @@ The post [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetable
 
 ## [Denny Bar: CA GROWN Bounty Meets Small Town Charm](https://californiagrown.org/blog/denny-bar-company/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 California Grown produce is on the menu at Siskiyou County’s Denny Bar Company, along with a side of small-town charm.  The story of Denny Bar Company is more than farm-to-table fare. Denny Bar is located in downtown Etna in Siskiyou County. With a smattering of restored historic buildings set against a backdrop of pine-covered mountains, \[…\]
 
@@ -480,15 +626,15 @@ The post [Denny Bar: CA GROWN Bounty Meets Small Town Charm](https://californiag
 
 ## [Pastures of Grace: U-Pick With a Purpose](https://californiagrown.org/blog/pastures-of-grace/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
-California agriculture feeds the world – but at Pastures of Grace, agriculture feeds the body and the soul.  California is renowned for its agricultural abundance. Our farmers grow over half of the nation’s fresh produce and ⅔ of the fruits and nuts. California also produces 80% of the wine made in the United States. Those \[…\]
+California agriculture feeds the world – but at Pastures of Grace, agriculture feeds the body and the soul.  California is renowned for its agricultural abundance. Our farmers grow over half of the nation’s fresh produce and two-thirds of the fruits and nuts. California also produces 80% of the wine made in the United States. Those \[…\]
 
 The post [Pastures of Grace: U-Pick With a Purpose](https://californiagrown.org/blog/pastures-of-grace/) appeared first on [California Grown](https://californiagrown.org).
 
 ## [Meet You for Wine At The Bottle Shop Public Market in Paso](https://californiagrown.org/blog/bottle-shop-public-market/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 Picture a long communal table in downtown Paso Robles. In front of you sits a glass of estate Cabernet Franc beside stuffed roasted red peppers, while your friend to your left enjoys Chardonnay from a completely different winery from the opposite side of the state – no driving between tasting rooms or ordering delivery to \[…\]
 
@@ -496,7 +642,7 @@ The post [Meet You for Wine At The Bottle Shop Public Market in Paso](https://ca
 
 ## [Inside a Lavender Farm Near Paso Robles: Meet Hambly Farms](https://californiagrown.org/blog/lavender-farm/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 On a lavender farm, the scent reaches you before the view does. It’s sweet and a little herbal, calming and energizing at the same time. Then you round a bend, and there it is, row after row of purple rolling across the hills of San Luis Obispo County. That’s the scene at Hambly Farms, a \[…\]
 
@@ -504,7 +650,7 @@ The post [Inside a Lavender Farm Near Paso Robles: Meet Hambly Farms](https://ca
 
 ## [Miller Moth Ranch: Honey and History You Can Experience In Paso](https://californiagrown.org/blog/miller-moth-ranch/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 Spending an afternoon at Miller Moth Ranch, a 5th-generation working ranch in the hills northeast of Paso Robles, is a real treat! If you know the name at all, it’s probably for the beef they raise. Hold that thought, though, because the newest residents on this ranch are a lot smaller and considerably buzzier. What \[…\]
 
@@ -512,7 +658,7 @@ The post [Miller Moth Ranch: Honey and History You Can Experience In Paso](https
 
 ## [The Alchemists’ Garden in Paso Robles: A Must-Visit Downtown](https://californiagrown.org/blog/alchemists-garden/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 Our CA GROWN team spent a week tasting our way around Paso Robles, and one dinner kept popping up in the group chat long after we got home – The Alchemists’ Garden. California’s bountiful produce is everywhere in this bar and restaurant on the corner of Pine and 12th. You walk in, and there are \[…\]
 
@@ -526,7 +672,7 @@ The paint companies have made their predictions for the 2027 Color of the Year a
 
 ## [Hartley Farms: A Jam Tasting Experience Near Paso](https://californiagrown.org/blog/hartley-farms/)
 
-via California Grown · 2026-12-14
+via California Grown · 2026-12-14, updated 2026-12-18
 
 Most agritourism in Paso Robles is for the wine, and honestly, fair enough. But, during a farm visit with the California Agritourism Summit, I found myself at Hartley Farms – a jam-filled farm store in San Miguel. Hartley Farms is an organically farmed orchard in the hills of San Miguel, and its Jam Shack might \[…\]
 
@@ -838,7 +984,7 @@ These are the best hostess gifts to bring to your next holiday party, including 
 
 ## [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a Personal Rockefeller Center](https://www.familyhandyman.com/article/joanna-gaines-christmas-tree-lighting-hack/)
 
-via Family Handyman Blog · 2026-12-11, updated 2026-12-16
+via Family Handyman Blog · 2026-12-11, updated 2026-12-18
 
 We love Gaines’s lush, elegant approach to tree lighting. But, here’s how to accomplish it the right way, including choosing proper bulbs, planning for electrical safety and keeping the project on budget.
 
@@ -846,7 +992,7 @@ The post [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a 
 
 ## [Who Is Responsible for Getting Rid of Roadkill? Here’s How It Works](https://www.familyhandyman.com/article/who-cleans-up-roadkill/)
 
-via Family Handyman Blog · 2026-12-11, updated 2026-12-16
+via Family Handyman Blog · 2026-12-11, updated 2026-12-18
 
 Find out who cleans up roadkill on roads and highways, how transportation departments dispose of dead animals, and how drivers can report them.
 
@@ -942,7 +1088,7 @@ The post [What Those Strange Four-Spotted Fuzzy Insects in Arkansas Actually Are
 
 ## [Are You Using the Wrong Screw? Why Some Are Fully Threaded and Others Aren’t](https://www.familyhandyman.com/article/fully-partially-threaded-screws/)
 
-via Family Handyman Blog · 2026-12-10, updated 2026-12-16
+via Family Handyman Blog · 2026-12-10, updated 2026-12-18
 
 Fully threaded and partially threaded screws serve different purposes. Here's how each design works and when to use it for woodworking.
 
@@ -950,7 +1096,7 @@ The post [Are You Using the Wrong Screw? Why Some Are Fully Threaded and Others 
 
 ## [The Real Reasons People Switch From iPhone to Android, and How Common It Actually Is](https://www.familyhandyman.com/article/iphone-to-android-switch-reasons/)
 
-via Family Handyman Blog · 2026-12-10, updated 2026-12-16
+via Family Handyman Blog · 2026-12-10, updated 2026-12-18
 
 Despite viral videos of iPhone users switching to Android, brand loyalty remains strong. So what’s actually driving people to switch?
 
@@ -969,12 +1115,6 @@ The post [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gard
 via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-15
 
 From cooking tools and gear to unique food sets, these indulgent food gifts will satisfy everyone on your list.
-
-## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
-
-via Sunset Magazine - Living in the West · 2026-12-10, updated 2026-12-15
-
-This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
 ## [What Those Strange Wasps Emerging From Butterfly Chrysalises in Pennsylvania Actually Are](https://ownyardlife.com/what-those-strange-wasps-emerging-from-butterfly-chrysalises-in-pennsylvania-actually-are/)
 
@@ -1106,7 +1246,7 @@ Get the design enthusiast in your life these stylish and useful design gifts, fr
 
 ## [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/)
 
-via Family Handyman Blog · 2026-12-09, updated 2026-12-16
+via Family Handyman Blog · 2026-12-09, updated 2026-12-18
 
 Do ceiling fans with more blades work better? Here's how the number of fan blades affects airflow, noise, energy efficiency, and performance.
 
@@ -1246,7 +1386,7 @@ The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Egg
 
 ## [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-16
+via Family Handyman Blog · 2026-12-08, updated 2026-12-18
 
 Wooden nails could be a more sustainable alternative to steel nails. Here's how they work, their pros and cons, and when homeowners can use them.
 
@@ -1272,7 +1412,7 @@ The homeowners of this Brentwood house wanted a comprehensive remodel, but didn�
 
 ## [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect Gift for DIYers](https://www.familyhandyman.com/article/ace-dog-tumbler/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-16
+via Family Handyman Blog · 2026-12-08, updated 2026-12-18
 
 The Ace Hardware dog tumbler isn't just a cute cup. It's a charming collectible that dispenses dopamine as you sip away the season!
 
@@ -1280,7 +1420,7 @@ The post [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect G
 
 ## [These Lights Cost Next to Nothing, But Still Completely Transform Any Room](https://www.familyhandyman.com/article/cheap-lights-transform-any-room/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-16
+via Family Handyman Blog · 2026-12-08, updated 2026-12-18
 
 Your lighting may be affecting your mood and even your relationships. Here’s how to turn a harsh, glaring room into one that feels cozy an inviting.
 
@@ -1288,7 +1428,7 @@ The post [These Lights Cost Next to Nothing, But Still Completely Transform Any 
 
 ## [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack You’d Never Expect](https://www.familyhandyman.com/article/corkscrew-drywall-hack/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-16
+via Family Handyman Blog · 2026-12-08, updated 2026-12-18
 
 The surprising reason you might be reaching for your wine opener during your next DIY project.
 
@@ -1296,7 +1436,7 @@ The post [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack Y
 
 ## [California Peony Company: A Flower Farm with Breathtaking Views](https://californiagrown.org/blog/california-peony-company/)
 
-via California Grown · 2026-12-08, updated 2026-12-14
+via California Grown · 2026-12-08, updated 2026-12-18
 
 In early June, one Siskiyou County flower farm – California Peony Company – boasts one of the most breathtaking views imaginable. Considering that they’re based in California – a state renowned for its diverse beauty – that’s quite a feat. Imagine over 30,000 peony plants, covered in showy blooms in shades ranging from soft white \[…\]
 
@@ -1400,7 +1540,7 @@ The post [What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are](http
 
 ## [You Can Still Help Your Amazon Delivery Driver Earn a Free Holiday Bonus](https://www.familyhandyman.com/article/amazon-drivers-holiday-bonus/)
 
-via Family Handyman Blog · 2026-12-07, updated 2026-12-16
+via Family Handyman Blog · 2026-12-07, updated 2026-12-18
 
 Amazon's Thank My Driver promotion lets customers help delivery drivers earn extra money during the holidays without spending anything.
 
@@ -1408,7 +1548,7 @@ The post [You Can Still Help Your Amazon Delivery Driver Earn a Free Holiday Bon
 
 ## [The Kitchen Gadget Ina Garten Swears By Is Sold at Your Local Hardware Store](https://www.familyhandyman.com/article/ina-garten-favorite-pepper-mill/)
 
-via Family Handyman Blog · 2026-12-07, updated 2026-12-16
+via Family Handyman Blog · 2026-12-07, updated 2026-12-18
 
 Ina Garten swears by the PepperMate pepper mill, a kitchen gadget listed at Lowe's. Here's how it works and what makes it different.
 
@@ -1416,7 +1556,7 @@ The post [The Kitchen Gadget Ina Garten Swears By Is Sold at Your Local Hardware
 
 ## [What Bathroom Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/bathroom-trends-2027/)
 
-via Family Handyman Blog · 2026-12-07, updated 2026-12-16
+via Family Handyman Blog · 2026-12-07, updated 2026-12-18
 
 Planning a bathroom remodel or refresh? Start here to learn about 2027's emerging trends.
 
@@ -1754,7 +1894,7 @@ The post [How to Use a Light Meter for Houseplants](https://gardenerspath.com/ge
 
 ## [CDFA Connects with California’s Ranching Community on New World Screwworm Preparedness](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-04
+via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-17
 
 Protecting California’s livestock begins with partnership, preparedness and communication. This week, staff from the California Department of Food and Agriculture’s (CDFA) Animal Health Branch joined ranchers and agricultural leaders at the 110th Annual California Cattlemen’s Association (CCA) and California CattleWomen … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
@@ -1762,7 +1902,7 @@ The post [CDFA Connects with California’s Ranching Community on New World Scre
 
 ## [What Kitchen Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/kitchen-trends-2027/)
 
-via Family Handyman Blog · 2026-12-04, updated 2026-12-16
+via Family Handyman Blog · 2026-12-04, updated 2026-12-18
 
 Say goodbye to sterile grays and whites. This year is all about creating a healthy, welcoming sanctuary, brimming with natural materials and functionality.
 
@@ -1782,7 +1922,7 @@ The ultimate road trip destination diner, La Copine, comes alive in a beautiful 
 
 ## [You’ve Chopped on a Cutting Board for Years, but Do You Know Why It Has Grooves?](https://www.familyhandyman.com/article/groove-edge-cutting-board/)
 
-via Family Handyman Blog · 2026-12-04, updated 2026-12-16
+via Family Handyman Blog · 2026-12-04, updated 2026-12-18
 
 The groove around a cutting board catches juices from meat and produce. Here's when this simple feature comes in handy and how to keep it clean.
 
@@ -1896,7 +2036,7 @@ The post [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/pla
 
 ## [What Are Those Grooves in the Road Actually For?](https://www.familyhandyman.com/article/roads-grooves-cut-into-them/)
 
-via Family Handyman Blog · 2026-12-03, updated 2026-12-16
+via Family Handyman Blog · 2026-12-03, updated 2026-12-18
 
 Grooves cut into roads and highways serve several purposes, from improving tire traction in wet weather to helping prevent certain accidents.
 
@@ -1904,7 +2044,7 @@ The post [What Are Those Grooves in the Road Actually For?](https://www.familyha
 
 ## [The Real Reason Some Airplane Wings Curl Up at the End](https://www.familyhandyman.com/article/airplanes-winglets-tips-wings/)
 
-via Family Handyman Blog · 2026-12-03, updated 2026-12-16
+via Family Handyman Blog · 2026-12-03, updated 2026-12-18
 
 Ever wonder why some airplanes have curved tips on their wings? Learn how winglets reduce drag, save fuel, and improve aircraft performance.
 
@@ -1912,7 +2052,7 @@ The post [The Real Reason Some Airplane Wings Curl Up at the End](https://www.fa
 
 ## [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027](https://www.familyhandyman.com/list/auto-trends-2027/)
 
-via Family Handyman Blog · 2026-12-03, updated 2026-12-16
+via Family Handyman Blog · 2026-12-03, updated 2026-12-18
 
 Adiós subscription fees and frivolous modifications. In 2027, it’s all about downsizing and maintenance — plus the return of dashboard control buttons!
 
@@ -2056,7 +2196,7 @@ The post [What Happens When Coyotes Encounter Your Dog in Florida](https://ownya
 
 ## [You Can Buy Meat Online Direct From These California Farmers](https://californiagrown.org/blog/buy-meat-online/)
 
-via California Grown · 2026-12-02, updated 2026-12-14
+via California Grown · 2026-12-02, updated 2026-12-18
 
 California is famous for fresh farm-to-table produce…but what about ranch-to-table? California’s small meat producers are encouraging shoppers to buy meat online, with direct-to-consumer businesses that revolve around relationships and transparency. Here in California, origin matters. Supporting California farmers and producers not only strengthens the local economy. It also helps ensure you’re choosing the highest-quality produce \[…\]
 
@@ -2088,7 +2228,7 @@ Designers shared their best tips and tricks for decorating Christmas trees, from
 
 ## [What Every Driver Should Know About Sharing the Road With Oversized Loads](https://www.familyhandyman.com/article/driving-around-oversized-load/)
 
-via Family Handyman Blog · 2026-12-02, updated 2026-12-16
+via Family Handyman Blog · 2026-12-02, updated 2026-12-18
 
 Ever wonder how oversized loads safely make it down the highway? Here are rules and safeguards that keep oversized loads moving and you safe.
 
@@ -2234,7 +2374,7 @@ The post [What Most Arizona Residents Don’t Know About the Venomous Female Vel
 
 ## [The White House Just Revealed Its 2026 Christmas Decor—And There’s a Surprising Twist](https://www.familyhandyman.com/article/white-house-christmas-decor-2026/)
 
-via Family Handyman Blog · 2026-12-01, updated 2026-12-16
+via Family Handyman Blog · 2026-12-01, updated 2026-12-18
 
 Could hologram Christmas trees be the next frontier of holiday decor? We share our honest thoughts.
 
@@ -2242,7 +2382,7 @@ The post [The White House Just Revealed Its 2026 Christmas Decor—And There’s
 
 ## [Home Trends Worth Bringing Into 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/home-trends-2027/)
 
-via Family Handyman Blog · 2026-12-01, updated 2026-12-16
+via Family Handyman Blog · 2026-12-01, updated 2026-12-18
 
 Ready to give your home a fresh start in 2027? Interior designers share the decorating trends to embrace, from bold paint and vintage finds to cozy, character-filled spaces and the ones to leave behind.
 
@@ -2250,7 +2390,7 @@ The post [Home Trends Worth Bringing Into 2027, and What to Leave Behind in 2026
 
 ## [Should You Use a Torch to Melt Snow Off Your Driveway? Here’s the Verdict](https://www.familyhandyman.com/article/fire-torch-remove-snow/)
 
-via Family Handyman Blog · 2026-12-01, updated 2026-12-16
+via Family Handyman Blog · 2026-12-01, updated 2026-12-18
 
 Clearing snow with a torch may not be illegal, but it's not a great idea, either. It might save your back, but it won't save you money...and it's dangerous.
 
@@ -2258,7 +2398,7 @@ The post [Should You Use a Torch to Melt Snow Off Your Driveway? Here’s the Ve
 
 ## [I Thought DIY Would Save Me Money. Sometimes It Absolutely Didn’t](https://www.familyhandyman.com/article/diy-save-money/)
 
-via Family Handyman Blog · 2026-12-01, updated 2026-12-16
+via Family Handyman Blog · 2026-12-01, updated 2026-12-18
 
 DIY doesn't always save money. From buying tools to fixing costly mistakes, here's what I've learned about when to DIY and when to hire a pro.
 
@@ -2845,118 +2985,4 @@ A homeowner in Tennessee may notice something unusual while cleaning a bathtub: 
 [Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-tennessee-bathroom-drains-actually-are/#more-70195 "What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Actually Are")
 
 The post [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-tennessee-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How to Grow and Care for Key Lime Pie Plants](https://gardenerspath.com/plants/succulents/grow-key-lime-pie-plant/)
-
-via The Gardener's Path · 2026-11-26, updated 2026-12-07
-
-Key lime pie aka crinkle leaf plants are distinctive succulents with attractive foliage and plenty of ornamental flexibility. Whether grown as houseplants or outdoors, they make eye-catching specimens wherever you choose to put them. Learn how to grow and care for key lime pie plants in this guide. Read more now.
-
-The post [How to Grow and Care for Key Lime Pie Plants](https://gardenerspath.com/plants/succulents/grow-key-lime-pie-plant/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [What Most Virginia Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-26
-
-A brown, shield-shaped insect crawling across a window in January may seem out of place in a Virginia home. Outside, ...
-
-[Read more](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-stink-bugs-in-winter/#more-70185 "What Most Virginia Residents Don’t Know About Stink Bugs in Winter")
-
-The post [What Most Virginia Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Illinois Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-stink-bugs-in-winter/)
-
-via Yard Life blog · 2026-11-26
-
-On a sunny winter afternoon in Illinois, a brown, shield-shaped insect may suddenly appear on a bedroom window, crawl across ...
-
-[Read more](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-stink-bugs-in-winter/#more-70178 "What Most Illinois Residents Don’t Know About Stink Bugs in Winter")
-
-The post [What Most Illinois Residents Don’t Know About Stink Bugs in Winter](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-stink-bugs-in-winter/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Meet in Louisiana](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-louisiana/)
-
-via Yard Life blog · 2026-11-26
-
-In Louisiana, a quiet stretch of swamp can change dramatically after sunset. Water moves beneath the roots of bald cypress ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-louisiana/#more-70171 "What Happens When Opossums and Water Moccasins Meet in Louisiana")
-
-The post [What Happens When Opossums and Water Moccasins Meet in Louisiana](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-louisiana/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Meet in Alabama](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-alabama/)
-
-via Yard Life blog · 2026-11-26
-
-Alabama’s river bottoms and cypress swamps create some of the most interesting wildlife encounters in the southeastern United States. Along ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-alabama/#more-70164 "What Happens When Opossums and Water Moccasins Meet in Alabama")
-
-The post [What Happens When Opossums and Water Moccasins Meet in Alabama](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-alabama/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Meet in Georgia](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-georgia/)
-
-via Yard Life blog · 2026-11-26
-
-Georgia’s coastal swamps and slow-moving streams create an unusual meeting ground for two animals with very different defenses. A Virginia ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-georgia/#more-70157 "What Happens When Opossums and Water Moccasins Meet in Georgia")
-
-The post [What Happens When Opossums and Water Moccasins Meet in Georgia](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-meet-in-georgia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Encounter Each Other in Florida](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-florida/)
-
-via Yard Life blog · 2026-11-26
-
-Florida’s swamps, marshes, and wooded drainage corridors bring two surprisingly well-adapted animals into the same environment: the Virginia opossum and ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-florida/#more-70150 "What Happens When Opossums and Water Moccasins Encounter Each Other in Florida")
-
-The post [What Happens When Opossums and Water Moccasins Encounter Each Other in Florida](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-florida/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in North Carolina](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-carolina/)
-
-via Yard Life blog · 2026-11-26
-
-North Carolina’s wooded backyards, pine plantations, and swamp edges can bring bobcats surprisingly close to domestic cats. In the Coastal ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-carolina/#more-70143 "What Happens When Bobcats and Domestic Cats Meet in North Carolina")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in North Carolina](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-north-carolina/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Minnesota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-minnesota/)
-
-via Yard Life blog · 2026-11-26
-
-Minnesota’s northern forests provide some of the best habitat in the Midwest for bobcats, and the animals sometimes travel surprisingly ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-minnesota/#more-70136 "What Happens When Bobcats and Domestic Cats Meet in Minnesota")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Minnesota](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-minnesota/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Michigan](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-michigan/)
-
-via Yard Life blog · 2026-11-26
-
-Michigan’s wooded backyards can become hunting grounds for bobcats, especially where residential properties border wetlands, cedar swamps, or dense forest. ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-michigan/#more-70129 "What Happens When Bobcats and Domestic Cats Meet in Michigan")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Michigan](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-michigan/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in New Mexico](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-mexico/)
-
-via Yard Life blog · 2026-11-26
-
-A domestic cat disappearing from a property near Albuquerque’s Sandia foothills may have encountered one of New Mexico’s most adaptable ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-mexico/#more-70122 "What Happens When Bobcats and Domestic Cats Meet in New Mexico")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in New Mexico](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-mexico/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How This ADU’s Living Room Became Los Angeles’ Hottest Cafe](https://sunset.com/home-garden/home-tours/granada-adu-los-angeles)
-
-via Sunset Magazine - Living in the West · 2026-11-26, updated 2026-12-02
-
-Interior designer Sydney Wayser and architect Isaac Watters turned their ADU home into a coffee shop for their community.
 

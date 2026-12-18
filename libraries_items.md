@@ -1,22 +1,60 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Thu, 17 Dec 2026 10:30:55 GMT
+pubDate: Fri, 18 Dec 2026 10:30:26 GMT
 aggregateOf: "libraries.md"
-dateModified: Thu, 17 Dec 2026 14:50:33 GMT
-itemCount: 88
+dateModified: Fri, 18 Dec 2026 14:48:35 GMT
+itemCount: 89
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [Happy Holidays, We Are Going On an Extended (Working) Break](https://scholarlykitchen.sspnet.org/2026/12/18/happy-holidays-we-are-going-on-an-extended-working-break/)
+
+via Scholarly Kitchen · 2026-12-18
+
+We're on an extended break to catch up on our guest post backlog, and offer holiday wishes to the community.
+
+The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://scholarlykitchen.sspnet.org/2026/12/18/happy-holidays-we-are-going-on-an-extended-working-break/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
+
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-18
+
+Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
+
+## [Using Data to Make Transfer Pathway Outcomes More Visible](https://sr.ithaka.org/blog/using-data-to-make-transfer-pathway-outcomes-more-visible/)
+
+via Ithaka S+R · 2026-12-17
+
+Most students who start at a community college hope to complete a bachelor’s degree, but only about 18 percent get to that point within six years. It’s difficult to pinpoint which factors best explain why some students are more successful in transferring and completing their bachelor’s than others. Where a student starts, where they transfer, what they study at each college, and their academic record all play a part.
+
+The post [Using Data to Make Transfer Pathway Outcomes More Visible](https://sr.ithaka.org/blog/using-data-to-make-transfer-pathway-outcomes-more-visible/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
+
 ## [Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?](https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/)
 
-via Scholarly Kitchen · 2026-12-17, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-17, updated 2026-12-18
 
 Are publishing platforms expected to deliver Amazon-like experiences? With self-service access, real-time status updates, personalized experiences, and actionable insights?
 
 The post [Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?](https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
+
+## [Our 2026 annual report: connecting more of the scholarly record](https://www.crossref.org/blog/our-2026-annual-report-connecting-more-of-the-scholarly-record/)
+
+via Crossref Blog · 2026-12-17
+
+[Our 2026 annual report](https://doi.org/10.13003/nrxk-fw9p) is out. We end the year with more than 26,500 member organisations in 172 countries, and 190 million metadata records connected by more than 2.15 billion citation links.
+
+[![Cover of the Crossref annual report 2026: Connecting more of the scholarly record](https://www.crossref.org/images/blog/2026/annual-report-2026-cover.jpg)](https://doi.org/10.13003/nrxk-fw9p)
+
+This year, the new Metadata Manager let members without XML skills register books and chapters, conference proceedings, reports, dissertations, and post-publication updates, alongside articles and grants. Funder matching went live, funders passed a quarter of a million grant DOIs, and our community helped shape new Member Practices to protect the integrity of the scholarly record.
+
+The board agreed to invest USD 5 million of surplus over the next three years to rebuild the Crossref system, at no added cost to members. And we invested in support for several infrastructure partners and initiatives. After introducing a new lowest membership tier in 2026, we are lowering Content Registration fees from 2027. Our finances make this possible. For several years, more than half of our revenue has come from the long tail of smaller members.
+
+[Read the full report](https://doi.org/10.13003/nrxk-fw9p) for our progress on our four strategic themes, our finances, and how we are accountable to our community.
+
+Thank you to everyone who made this year’s work possible; tell us what you think on the [community forum](https://community.crossref.org/).
 
 ## [Finding Fiction in the Library Collection](https://library.csun.edu/blogs/cited/2026/12/16/finding-fiction/)
 
@@ -28,7 +66,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-17
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-18
 
 A monthly guide to writing on records, evidence and AI
 
@@ -42,7 +80,7 @@ The post [The Internet Archive’s Wayback Labs Launches EPA Archive Search](htt
 
 ## [All Hands, No Judgment: Is AI Really a Team Member?](https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/)
 
-via Scholarly Kitchen · 2026-12-16
+via Scholarly Kitchen · 2026-12-16, updated 2026-12-18
 
 Could thinking of AI as a team member help us deploy it, and delegate to it, more effectively as a resource? Or is anthropomorphism problematic and irresponsible?
 
@@ -62,7 +100,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [November/December 2026](https://www.arl.org/our-priorities/advocacy-public-policy/public-policy-briefing/november-december-2026/)
 
-via Association of Research Libraries News · 2026-12-15, updated 2026-12-16
+via Association of Research Libraries News · 2026-12-15, updated 2026-12-17
 
 Last Updated on December 15, 2026, 3:04 pm ET ARL Public Policy Briefing (November/December 2026) A continuing resolution (CR) signed by President Trump on Saturday will fund the US government...
 
@@ -82,7 +120,7 @@ This post is the 10th in the File Format Friends series and highlights new entri
 
 ## [Guest Post — What Should Research Assessment Reward in the Age of AI?](https://scholarlykitchen.sspnet.org/2026/12/15/guest-post-what-should-research-assessment-reward-in-the-age-of-ai/)
 
-via Scholarly Kitchen · 2026-12-15, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-15, updated 2026-12-18
 
 AI will continue to change how research is conducted and assessed. Responsible assessment can help determine whether checking its outputs becomes valued scientific work or an additional burden undertaken at a researcher’s own expense.
 
@@ -131,7 +169,7 @@ Most attendees reported being familiar with our schematic workflow and agreed th
 
 ![Differences in workflow](https://www.crossref.org/images/blog/2026/editorial2.png)
 
-Participants additions to our exaple workflow.
+Participants additions to our example workflow.
 
 ### Experience in different stages of editorial workflows
 
@@ -221,15 +259,15 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-17
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-18
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
 ## [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/)
 
-via Association of Research Libraries News · 2026-12-14, updated 2026-12-16
+via Association of Research Libraries News · 2026-12-14, updated 2026-12-17
 
-Last Updated on December 16, 2026, 6:05 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
+Last Updated on December 17, 2026, 5:43 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
 The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-14-17/) appeared first on [Association of Research Libraries](https://www.arl.org).
 
@@ -251,7 +289,7 @@ The post [Negotiating AI Literacy: Findings from Faculty and Student Interviews 
 
 ## [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-contested-work-of-ai-literacy/)
 
-via Ithaka S+R · 2026-12-14
+via Ithaka S+R · 2026-12-14, updated 2026-12-17
 
 What does AI literacy mean—and does the term imply that students and faculty should use AI? In a new report, Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System, we examine how faculty and students interviewed across the California State University system understand AI, how it is shaping teaching and learning, and what guidance and support they want from their institutions.
 
@@ -267,13 +305,13 @@ The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
-via Invest In Open · 2026-12-14, updated 2026-12-16
+via Invest In Open · 2026-12-14, updated 2026-12-17
 
 Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
 
 ## [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.org/2026/12/14/ask-the-winners-the-ssp-epic-awards/)
 
-via Scholarly Kitchen · 2026-12-14, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-14, updated 2026-12-18
 
 The SSP EPIC Awards are now accepting submissions to honor the dedication and innovation advancing the industry. With the January 15th deadline for submissions quickly approaching, we checked in with past winners to share what winning the EPIC awards meant to their teams.
 
@@ -281,7 +319,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-17
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-18
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -313,7 +351,7 @@ The post [Library of Congress Announces Creation of Library of Congress Subject 
 
 ## [Conversations with Early Career Researchers: Victoria Buckland and Roy Kaufman Discuss AI, Publishing Incentives, Scuba Diving, Nagoya Protocols, and the Risks of Outsourcing Your Thinking to the Machine](https://scholarlykitchen.sspnet.org/2026/12/11/conversations-with-early-career-researchers-victoria-buckland-and-roy-kaufman-discuss-ai-publishing-incentives-scuba-diving-nagoya-protocols-and-the-risks-of-outsourcing-your-thinking-to-the-mach/)
 
-via Scholarly Kitchen · 2026-12-11, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-11, updated 2026-12-18
 
 What do early career researchers think, and why aren’t we including them in the conversation? Today the first in a four-part series of interviews with early career researchers.
 
@@ -414,7 +452,7 @@ Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.o
 
 ## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
 
-via Ithaka S+R · 2026-12-10, updated 2026-12-14
+via Ithaka S+R · 2026-12-10, updated 2026-12-17
 
 As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
 
@@ -436,13 +474,13 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-17
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-18
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
 ## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
 
-via Scholarly Kitchen · 2026-12-10, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-10, updated 2026-12-18
 
 SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
 
@@ -526,7 +564,7 @@ The post [Delaware: Wilmington Library Board Opposes Biden Presidential Library 
 
 ## [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/)
 
-via Ithaka S+R · 2026-12-09, updated 2026-12-14
+via Ithaka S+R · 2026-12-09, updated 2026-12-17
 
 Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses \[…\]
 
@@ -550,7 +588,7 @@ The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “R
 
 ## [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/)
 
-via Scholarly Kitchen · 2026-12-09, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-09, updated 2026-12-18
 
 Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows
 
@@ -594,7 +632,7 @@ The post [Cleveland Public Library Launches Publishing Imprint For Local Writers
 
 ## [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/)
 
-via Ithaka S+R · 2026-12-08, updated 2026-12-14
+via Ithaka S+R · 2026-12-08, updated 2026-12-17
 
 For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.
 
@@ -610,7 +648,7 @@ The post [New Higher Education Report From PEN America Finds Deeper Censorship o
 
 ## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
 
-via Scholarly Kitchen · 2026-12-08, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-08, updated 2026-12-18
 
 AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
 
@@ -652,7 +690,7 @@ Thank you to everyone who joined us in Pretoria and Cape Town, shared their expe
 
 ## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-16
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-17
 
 Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -668,7 +706,7 @@ The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archi
 
 ## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
 
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-16
+via Association of Research Libraries News · 2026-12-07, updated 2026-12-17
 
 Last Updated on December 15, 2026, 12:35 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
 
@@ -706,7 +744,7 @@ In this guest post by Digital Collection Specialist Amanda Lehman, learn about e
 
 ## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
 
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-07, updated 2026-12-18
 
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
@@ -730,7 +768,7 @@ The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Can
 
 ## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
 
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-04, updated 2026-12-18
 
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
@@ -770,7 +808,7 @@ The post [Markers of Trust and Authority in Online Academic Sources (New Report 
 
 ## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
 
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-03, updated 2026-12-18
 
 Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
 
@@ -864,7 +902,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-16
+via Invest In Open · 2026-12-02, updated 2026-12-17
 
 Status
 Active
@@ -881,13 +919,13 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-16
+via Invest In Open · 2026-12-02, updated 2026-12-17
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
 ## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
 
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-02, updated 2026-12-18
 
 Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
 
@@ -905,7 +943,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
 
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-16
+via Association of Research Libraries News · 2026-12-01, updated 2026-12-17
 
 Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
 
@@ -949,7 +987,7 @@ The post [The State of Open Data 2026: Turning Progress into Community Practice�
 
 ## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
 
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-16
+via Scholarly Kitchen · 2026-12-01, updated 2026-12-18
 
 A new and more restrictive vision of open access is now competing with the original one. Which will win?
 
@@ -1021,7 +1059,7 @@ Have you made the move to Metadata Manager already and would like to share your 
 
 ## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
 
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-16
+via Association of Research Libraries News · 2026-11-30, updated 2026-12-17
 
 Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
 
@@ -1037,7 +1075,7 @@ The post [A pioneer in open access, Chile consolidates its leadership with the o
 
 ## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
 
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-16
+via Scholarly Kitchen · 2026-11-30, updated 2026-12-18
 
 STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
 
@@ -1054,146 +1092,4 @@ via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
 via Library of Congress · 2026-11-27, updated 2026-12-16
 
 In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
-
-## [Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets](https://www.infodocket.com/2026/11/26/public-libraries-and-information-2025-factsheets-now-available-for-22-european-nations/)
-
-via Library Jounral · 2026-11-26, updated 2026-12-04
-
-From PL2030: The new edition of the PL2030 Factsheets, built on 2025 data, is out. Each country’s factsheet has two parts: the first presents key data on public libraries, while the second draws on the European Parliament’s Flash Eurobarometer Social Media Survey 2025 to show where people in Europe get their information on social and \[…\]
-
-The post [Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets](https://www.infodocket.com/2026/11/26/public-libraries-and-information-2025-factsheets-now-available-for-22-european-nations/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Working on InvenioRDM Starter Packs](https://blog.front-matter.de/posts/working-on-inveniordm-starter-packs/)
-
-via Front Matter Blog · 2026-11-26, updated 2026-12-17
-
-[InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable
-
-## [POSI 2.0 Crossref self-assessment 2026](https://www.crossref.org/blog/posi-2.0-crossref-self-assessment-2026/)
-
-via Crossref Blog · 2026-11-26
-
-In 2020, Crossref’s board [voted](https://doi.org/10.64000/hzemx-j7n79) to adopt the Principles of Open Scholarly Infrastructure, and we completed our first self-assessment. We published our next reviews in [March 2022](https://doi.org/10.64000/1a8fc-3jq97) and [December 2024](https://doi.org/10.64000/7ybx5-m7924). We are happy to present our latest self-assessment showing there are improvements in a number of areas representing steady progress but there are a few areas to work on and improve.
-
-### Overview
-
-### Previous Crossref self-assessments
-
-- [December 2024 self-assessment](https://doi.org/10.64000/7ybx5-m7924)
-- [March 2022 self-assessment](https://doi.org/10.64000/1a8fc-3jq97)
-- [December 2020 adoption and first self-assessment](https://doi.org/10.64000/hzemx-j7n79)
-
-### Background
-
-The [Principles of Open Scholarly Infrastructure (POSI)](https://doi.org/10.24343/C34W2H) provides a set of guidelines for operating open infrastructure that the scholarly community can use to assess the openness and sustainability of organisations, initiatives, and services that undertake periodic self-assessments against the principles. POSI is not an organisation or a certification process - each POSI adopter (there are now 30) regularly reviews progress, conducts periodic assessments, and self-reports how they’re working towards each of the principles.
-
-Enabling the community to evaluate organisations and initiatives against the principles is valuable but it is also valuable for the governance and staff of the organisations and initiatives to have a set of principles to identify where they have to adopt new practices, procedures, or policies to make improvements to how they are governed and operated. All the adopters have found the process of doing their self-assessments to be positive.
-
-The POSI adopters have continued to review the principles, [reflecting](https://doi.org/10.54900/n6az7-4xb07) on the impact and lessons learned from their self-assessments. There were some minor [revisions to the principles in late 2023](https://openscholarlyinfrastructure.org/posi-v1.1-revisions.pdf) and most importantly, a major update to the principles in October 2025 referred to as [POSI 2.0](https://openscholarlyinfrastructure.org). Crossref has done its latest self-assessment against the revised principles.
-
-### Self-assessment against principles
-
-We use a traffic light system to indicate where we believe we stand against each of the principles. If the principle was green before and there has been no change we haven’t included an update. Take a look at our 2026 POSI self-assessment at a glance:
-
-![Crossref POSI self-assessment 2026 at a glance. Green: coverage across the scholarly enterprise; non-discriminatory participation or membership; transparent governance (improved); cannot lobby; regular review of purpose and community value; transparent operations; time-limited funds used only for time-limited activities; goal to generate surplus; financial reserves guided by policy; mission-consistent revenue generation; revenue generated from services, not data; volunteer labour; open and secure data accessibility; patent non-assertion. Yellow: stakeholder governed; living will (down from green); transition planning; open source (improving); available and preserved; interoperability and open standards.](https://www.crossref.org/images/blog/2026/posi-assessment2026.png)
-
-### Governance
-
-**Coverage across the scholarly enterprise** – _research transcends disciplines, geography, institutions, and stakeholders. Organisations and the infrastructure they run need to reflect this_.
-
-**Stakeholder governed** – _a board-governed organisation drawn from the stakeholder community builds confidence that the organisation will make decisions driven by community consensus and a balance of interests_.
-
-There are two aspects to this principle to consider. Crossref has a diverse, global membership and with only 16 board seats it’s difficult to have every type of member organisation represented. However, over the last few years the board has added members beyond ‘traditional’ publishers. There is currently a funder, two universities, a couple of smaller researcher-led publications, and a number of non-profit societies and associations, based in 11 different countries. Improving representation of members on our Board is the key concern of the [Nominating Committee](https://www.crossref.org/committees/nominating/) when they set out the representation priorities each year, and then encourage and review nominations in light of these priorities. The [slate for the 2026 election](https://www.crossref.org/board-and-governance/elections/) had publishers, a society, a funder, a government agency, and a research institution.
-
-The other aspect to consider is that Crossref stakeholders aren’t just the members but include the broader scholarly ecosystem that contributes to, uses, and benefits from Crossref services. Important parts of the Crossref community aren’t eligible to be members such as metadata users, services providers, sponsors, and individuals. However, unless Crossref changes its bylaws about who is eligible to be on the board, these non-member stakeholders won’t be formally represented in governance.
-
-The board periodically reviews the governance structure, and did so this year, considering structural changes to the board. The review didn’t result in any changes at this time, but the board will continue to conduct these reviews periodically.
-
-Our board structure does allow for evolution of the board seats over time. We designate half of the board seats to “large” members and half to “small” members, but how a member is categorised has changed over time. We have [16 membership tiers](https://www.crossref.org/fees/), and we look at how much annual revenue members in each tier generate. We then categorise members based on which membership tiers generated as nearly as possible 50% of our revenue. This year, members in tiers USD 600 and above were considered “large” members, and members in tiers USD 550 and below were considered “small” members. This categorisation has changed over time as more revenue is generated from the lower membership fee tiers.
-
-**Non-discriminatory participation or membership** – _we see the best option to be an “opt-in” approach with principles of non-discrimination and inclusivity, where any relevant group may express an interest and should be welcome. Representation in governance must reflect the character of the community or membership_.
-
-**Transparent governance** – _to foster trust, the processes and policies for governing the organisation and selecting representatives to governance groups should be transparent (within the constraints of privacy laws)_.
-
-Crossref has [an area on its website with information about its governance](https://www.crossref.org/board-and-governance/) including the current board, board election policies and processes, the Certificate of Incorporation, the bylaws, and a listing of motions from all board meetings. Each year there is an open call for expressions of interest from any member to stand for the board and in the election it’s one member, one vote. Starting at the beginning of this year we now post [summaries of board meeting discussions and decisions](https://www.crossref.org/categories/board-summary) on our blog.
-
-**Cannot lobby** – _infrastructure organisations should not lobby for regulatory change to cement their own positions or narrow self-interest. However, an infrastructure organisation’s role is to support its community, and this can include advocating for policy changes_.
-
-**Living will** – _to build trust, organisations should establish and communicate clear commitments regarding their long-term stewardship responsibilities, including the principles by which assets, data, resources, services, and staff would be responsibly transferred to a successor or the organisation or service wound down. The commitments should address future governance, with defined criteria for acceptable successor organisations. This should include continued alignment with POSI and any legal or structural constraints_.
-
-Crossref has strong foundations for long-term stewardship, including transparent governance, a board-restricted Capital Reserve Fund, and openly available metadata and code. However, we don’t yet have explicit, published commitments about how our assets, data, services, and staff would be transferred to a successor, or how we would wind down. As a New York State not-for-profit organisation and a US tax-exempt entity, there are legal requirements for any transfer of assets or dissolution. For example, members would need to vote to approve major changes and any transfers would need to go to another non-profit with a similar mission.
-
-Crossref is in the process of forming a not-for-profit, international association legal entity in Belgium - an Association internationale sans but lucratif (AISBL). This will be an independent entity with overlapping governance with the US entity and will act as a backstop for it.
-
-What needs to change: the Crossref board will consider adopting a Living Will policy that is consistent with New York State law and POSI 2.0, including criteria for an acceptable successor (not-for-profit status, community governance, aligned mission, and continued alignment with POSI). The board will also consider issues with how assets, metadata, services, code, and staff would be transferred.
-
-**Regular review of purpose and community value** – _organisations and services should regularly review their relevance, effectiveness, and the level of community support to determine whether their continued operation is necessary. If no longer needed, they should take responsible steps to transition or wind down operations in consultation with the community and in alignment with their living will_.
-
-This is a new principle that Crossref meets. Our membership and use of our main services are continuing to grow. In particular, content registration, API queries, and Crossref DOI resolutions all continue to see rapid growth thereby demonstrating value.  We do look at all our services and interfaces and deprecate ones that are no longer used or valuable for members. We regularly survey members and the wider community about services and other issues.
-
-### Sustainability
-
-**Transparent operations** \- _to enable organisational accountability and openness, the operating policies and procedures, detailed financials, sustainability models, fees, strategic and product roadmaps, organisational charts, and other appropriate operational information should be made openly available (within the constraints of privacy laws). Information should be available for investigation and reuse by the community_.
-
-This is a new principle that Crossref meets. Crossref provides an [operations and sustainability section](https://www.crossref.org/operations-and-sustainability/) on its website with financial information, employment and other policies, and membership operations including membership terms, the member application process, fees and billing, and sanctions information. We have a [people page with an org chart](https://www.crossref.org/people/) and a [strategy and roadmap page](https://www.crossref.org/strategy/). We also publish our [employee manual](https://www.crossref.org/operations-and-sustainability/working-at-crossref) and [organisational policies and procedures](https://www.crossref.org/operations-and-sustainability/working-at-crossref/policies/). These are available for inspection and reuse.
-
-**Time-limited funds are used only for time-limited activities** – _operations should be supported by sustainable revenue sources, whereas time-limited funds are used only for time-limited activities. Depending on grants to fund ongoing and/or long-term operations fully makes organisations fragile and distracts from maintaining core infrastructure_.
-
-**Goal to generate surplus** – _it is not enough to merely survive; organisations and services have to be able to adapt and change. Organisations and services that define long-term sustainability based only on recovering costs risk becoming brittle and stagnant. To weather economic, social and technological volatility, organisations and services need financial resources beyond immediate operating costs_.
-
-Crossref has generated surpluses since 2003. Our 2027 budget has a net operating income surplus but has a planned net income deficit because we are spending some of the accumulated surpluses from previous years [to invest in our system modernisation](https://doi.org/10.64000/enn8e-31771).
-
-**Establish and maintain financial reserves guided by policy** – _organisations and services should have a clear policy on maintaining financial reserves, including the purpose, minimum and maximum level, and governance of these funds. The actual level of reserves should be determined and periodically reviewed by the governing body, ensuring that resources are available to support Living Will implementation, including an orderly wind-down, transition to a successor, or response to major unforeseen events. A financial reserve policy might include how funds will be held, under what circumstances they will be used, and how much would be necessary for an adequate wind-down or transfer of assets, given the complexity of the organisation’s infrastructure_.
-
-Crossref has a board policy to have 12 months expenses in its Capital Reserve Fund - these are board restricted funds listed separately on the balance sheet. The purpose of the fund is to maintain adequate funds to support a significant change in business or manage a wind down or transfer of operations, should Crossref cease to exist. The Capital Reserve Fund has maintained 12 months of expenses since 2023. Investment returns have grown the fund to keep pace with Crossref’s expense growth. These funds are **not** being used for the system modernisation project.
-
-**Mission-consistent revenue generation** – _revenue sources should be evaluated against the infrastructure’s mission and not run counter to the aims of the organisation or service_.
-
-**Revenue generated from services, not data** – _data related to the running of the scholarly infrastructure should be community property. Appropriate revenue sources might include value-added services, consulting, API Service Level Agreements, or membership fees_.
-
-**Volunteer labour** \- _organisations that rely on volunteers and their labour should recognise this as a valuable resource for the organisation’s long-term viability, and factor it into sustainability planning and risk management_.
-
-This is a new principle that doesn’t apply. Crossref does not rely on volunteers for any of its operations. We have excellent [volunteer Ambassadors](https://www.crossref.org/community/ambassadors/) who support the scholarly community in their locales with ongoing communication, interactive workshops and training from Crossref.
-
-**Transition planning** \- _organisations that are heavily dependent on a limited number of individuals should take steps to reduce their dependence on these individuals, including via transition and succession planning, so that the organisation is not at risk of collapse in the event of their departure_.
-
-This is a new principle. Back in 2024 [Crossref made structural changes](https://doi.org/10.64000/bm6g0-gvy36) to broaden its leadership team to include an Executive team, an extended Director team, and a Senior Management Team, as well as increasing overall staff headcount, to ensure that Crossref could deliver on its ambitious plans and not be overly reliant on any individual or single point of failure in processes. We have clear job descriptions and reporting lines as well as extensive documentation combined with collaborative working so there is knowledge sharing and staff who can cover for each other.
-
-What needs to change: Crossref doesn’t have a formal transition plan for the planned or unplanned departure of members of the leadership team, and the board doesn’t have a policy for an Executive Director transition. We will work on these in 2027.
-
-### Insurance
-
-**Open source** – _all software and non-physical assets required to run the infrastructure should be available under an open-source licence. This does not include other software that may be involved with running the organisation_.
-
-This was yellow and still is, but we’re making improvements. Anything new that Crossref develops is [Open Source in GitLab](https://gitlab.com/crossref) and there are repositories for [older and legacy systems in GitHub.](https://github.com/CrossRef) We are reviewing all our GitLab repositories, deprecating some, deleting some, and making any that are closed, open with an MIT licence, provided that it is safe to do so. In 2024 we migrated our database off of a closed-source solution and onto [PostgreSQL](https://www.postgresql.org/) and in 2025 we moved everything to AWS and no longer have a physical data centre. This was an important step and lays the groundwork for the [rebuilding of the Crossref System](https://doi.org/10.64000/enn8e-31771). We are investing about USD 5 million over the next 3 years in a complete redesign of the core Crossref system, which will be fully open source.
-
-What needs to change: the system redesign will ensure that all new code will be open source.
-
-**Ensure open and secure data accessibility within legal and ethical constraints** – _to support potential forking or replication, infrastructure should aim to make all relevant data openly available, following best practices such as applying a CC0 waiver where appropriate. This must be balanced with compliance with privacy, data protection, and security requirements. Organisations should have a clear policy outlining how private or sensitive data will be handled—particularly in the event of a transfer to another organisation—to ensure continuity, legal compliance, and responsible stewardship_.
-
-Crossref metadata is made openly available without restrictions. Crossref releases an [annual public data file](https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/) which is available on a 3rd party hosting platform. The Crossref system is hosted in the AWS East Coast US instance and we are also building a staging environment in AWS Germany and a backup in Google Cloud.
-
-**Available and preserved** – _it is not enough that content, data, and software be “open” if there is no practical way to obtain them. These resources should be made easily available with clear public documentation about where they are and how to access them, as well as an open licence where possible. It is not enough that “open” resources are available. In line with the Living Will, it is essential to deposit content, data, and software with at least one trusted third-party digital archive_.
-
-Crossref releases an [annual public data file](https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/) which is available on a 3rd party hosting platform and we have archiving arrangements to backup the Crossref metadata with Portico and CLOCKSS.
-
-What needs to change: Crossref’s main system software is hosted in multiple locations for redundancy but there needs to be a more formal escrow arrangement set up - Crossref will investigate this in 2027.
-
-**Patent non-assertion** – _the organisation should commit to a patent non-assertion policy or covenant. The organisation may obtain patents to protect its own operations, but not use them to prevent the community from replicating the infrastructure_.
-
-Crossref has a [Patent non-assertion policy](https://www.crossref.org/operations-and-sustainability/patent-policy/). Crossref doesn’t hold any patents, hasn’t applied for any, and doesn’t have any plans to file any patent applications.
-
-**Prioritise interoperability and open standards to ensure continuity and resilience** \- _infrastructures should adopt and support widely accepted open standards—both formal and de facto—to ensure that systems, data, and services can be replicated, migrated, or integrated with minimal disruption without the use of proprietary extensions or software. Where relevant, organisations should document dependencies on standards_.
-
-This is a complicated question and touches on different aspects of the Crossref system and operations. The DOI System is an [ISO standard](https://www.iso.org/standard/88862.html) and Crossref metadata is stored and made available in multiple formats including XML and JSON. We have a REST API using standard web technology and standards. Our website source is on GitLab, written in Markdown, and built into HTML using Hugo - an open source static site generator. Crossref metadata is stored in PostgreSQL, an open source database. Our system is hosted with Amazon Web Services (AWS) and uses open standards like Docker but we depend on Amazon specific features that would make it hard to move cloud providers.
-
-What needs to change: In the first half of 2027 Crossref will document in more detail its technical infrastructure and dependencies in the [Operations & sustainability section](https://www.crossref.org/operations-and-sustainability/) of its website.
-
-### Conclusion
-
-The Crossref leadership team, staff, and board of directors contributed to this self-assessment and it has been a useful process leading to practical changes and important action items for areas to address. Since our last self-assessment in 2024 we have improved governance transparency by posting summaries of board meetings along with all approved motions and have a greater diversity of candidates for board seats. We have very transparent operations and are maintaining 12 months of expenses in our Capital Reserve Fund while investing in major updates to our systems.
-
-Areas we are working on include developing a formal Living Will policy, improving our transition plans for staff, increasing the level of open source software we use as part of our system redesign project, and publicly documenting our technical infrastructure in more detail.
-
-Please comment by posting below, or ask any questions on our [community forum](https://community.crossref.org).
 
