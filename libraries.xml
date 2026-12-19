@@ -5,7 +5,7 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>18 Dec 26 06:48 -0800</lastBuildDate>
+    <lastBuildDate>19 Dec 26 06:53 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -2247,17 +2247,6 @@ The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative
       <category>SKG-IF</category>
       <category>SPAR ontologies</category>
       <pubDate>Mon, 30 Nov 2026 08:34:38 +0000</pubDate>
-    </item>    <item>
-      <title>New Online at the Library of Congress: November 2026</title>
-      <link>https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/</link>
-      <description>
-        <![CDATA[In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.]]>
-      </description>
-      <source:markdown>In our November 2026 edition of &#34;New Online at the Library of Congress,&#34; we share updates to the Library&#39;s digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.</source:markdown>
-      <dc:creator>Carlyn Osborn</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.loc.gov/thesignal/?p=38767</guid>
-      <category>New on loc.gov</category>
-      <pubDate>Fri, 27 Nov 2026 15:02:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

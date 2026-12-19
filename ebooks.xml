@@ -5,10 +5,28 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>17 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>19 Dec 26 06:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Outdoor Pastimes of an American Hunter</title>
+      <link>https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter</link>
+      <description>
+        <![CDATA[US President Theodore Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.]]>
+      </description>
+      <source:markdown>US President Theodore Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.</source:markdown>
+      <dc:creator>Theodore Roosevelt</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/theodore-roosevelt_outdoor-pastimes-of-an-american-hunter.epub?source=feed" length="31738017" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/theodore-roosevelt_outdoor-pastimes-of-an-american-hunter_advanced.epub?source=feed" length="31811109" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/theodore-roosevelt_outdoor-pastimes-of-an-american-hunter.kepub.epub?source=feed" length="31615208" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/theodore-roosevelt_outdoor-pastimes-of-an-american-hunter.azw3?source=feed" length="31371181" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/text/single-page" length="41593831" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter</guid>
+      <category>Hunting--United States</category>
+      <category>Hunting--West (U.S.)</category>
+      <category>Memoir</category>
+      <pubDate>Fri, 18 Dec 2026 19:00:10 +0000</pubDate>
+    </item>    <item>
       <title>Mehalah</title>
       <link>https://standardebooks.org/ebooks/sabine-baring-gould/mehalah</link>
       <description>
@@ -16,11 +34,11 @@
       </description>
       <source:markdown>A young woman is forced into an unhappy marriage.</source:markdown>
       <dc:creator>Sabine Baring-Gould</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.epub?source=feed" length="566351" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah_advanced.epub?source=feed" length="673788" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.kepub.epub?source=feed" length="539601" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.azw3?source=feed" length="686841" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/text/single-page" length="761050" type="application/xhtml+xml" />
+      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.epub?source=feed" length="566376" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah_advanced.epub?source=feed" length="673811" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.kepub.epub?source=feed" length="539632" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/sabine-baring-gould_mehalah.azw3?source=feed" length="686839" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/text/single-page" length="761051" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/sabine-baring-gould/mehalah</guid>
       <category>Married people--Fiction</category>
       <category>Landlord and tenant--Fiction</category>

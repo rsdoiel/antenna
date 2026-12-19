@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Fri, 18 Dec 2026 10:30:26 GMT
 aggregateOf: "libraries.md"
-dateModified: Fri, 18 Dec 2026 14:48:35 GMT
-itemCount: 89
+dateModified: Sat, 19 Dec 2026 14:53:20 GMT
+itemCount: 88
 generator: antenna/0.2.3
 ---
 
@@ -20,7 +20,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-18
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-19
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -66,7 +66,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-18
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-19
 
 A monthly guide to writing on records, evidence and AI
 
@@ -259,7 +259,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-18
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-19
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -305,7 +305,7 @@ The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
-via Invest In Open · 2026-12-14, updated 2026-12-17
+via Invest In Open · 2026-12-14, updated 2026-12-18
 
 Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
 
@@ -319,7 +319,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-18
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-19
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -446,7 +446,7 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-17
+via Front Matter Blog · 2026-12-10, updated 2026-12-18
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -474,7 +474,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-18
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-19
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -874,7 +874,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-17
+via Front Matter Blog · 2026-12-02, updated 2026-12-18
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 
@@ -902,7 +902,7 @@ OpenCitations is pleased to announce that Javier Arias has been elected by the O
 
 ## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-17
+via Invest In Open · 2026-12-02, updated 2026-12-18
 
 Status
 Active
@@ -919,7 +919,7 @@ This 2026 grant funding dashboard provides a snapshot of the
 
 ## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
 
-via Invest In Open · 2026-12-02, updated 2026-12-17
+via Invest In Open · 2026-12-02, updated 2026-12-18
 
 Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
 
@@ -1086,10 +1086,4 @@ The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative
 via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
 
 “Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
-
-## [New Online at the Library of Congress: November 2026](https://blogs.loc.gov/thesignal/2026/11/new-loc-november-2026/)
-
-via Library of Congress · 2026-11-27, updated 2026-12-16
-
-In our November 2026 edition of "New Online at the Library of Congress," we share updates to the Library's digital collections, including new volunteer transcriptions, historical newspapers from Georgia, and documentary materials from a 2024 Community Collections Grant recipient.
 

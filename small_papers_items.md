@@ -1,18 +1,68 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 17 Dec 2026 19:14:37 GMT
+pubDate: Sat, 19 Dec 2026 13:00:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Fri, 18 Dec 2026 14:50:12 GMT
-itemCount: 71
+dateModified: Sat, 19 Dec 2026 14:54:41 GMT
+itemCount: 76
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported)
+
+via Long Beach Post · 2026-12-19
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/17125323/081825-fresno-city-college-lv-cm-14-059091-v3pblm7b-073161-xsu5m771-1024x682.webp)
+
+A state audit found that college leaders failed to properly address the millions of fraudulent students who have applied to community college in order to steal financial aid.
+
+The post [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter)
+
+via Long Beach Post · 2026-12-18, updated 2026-12-19
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18152221/airport-ice-protest-2-010462-rqxbst43-343533-qG9oKpCw-1024x683.jpg)
+
+There's been an outcry after agents detained a decorated Texas firefighter as he was traveling between gates.
+
+The post [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s Eve](https://sanfernandosun.com/2026/12/18/unwrap-free-transit-metro-waives-fares-on-christmas-eve-new-years-eve/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-18
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/LA_Metro_ElDorado_Axess_cropped.jpg?fit=1024%2C683&ssl=1)
+
+Tis the season for Metro to offer free rides across its system on Christmas Eve and New Year’s Eve, helping Angelenos travel safely and sustainably. Metro will also provide 24-hour \[…\]
+
+The post [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s Eve](https://sanfernandosun.com/2026/12/18/unwrap-free-transit-metro-waives-fares-on-christmas-eve-new-years-eve/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Hit-and-run driver showed ‘wanton disregard for human life’ and will now face a murder charge, prosecutors say](https://lbpost.com/news/song-tate-hit-and-run-murder-charge-driver-bail)
+
+via Long Beach Post · 2026-12-18, updated 2026-12-19
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155122/img-4935-896366-djvjijah-712616-UfU3xlFE-1024x768.jpeg)
+
+It's the second case recently where prosecutors have filed murder charges against a suspected hit-and-run driver in Long Beach.
+
+The post [Hit-and-run driver showed ‘wanton disregard for human life’ and will now face a murder charge, prosecutors say](https://lbpost.com/news/song-tate-hit-and-run-murder-charge-driver-bail) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Newsom’s homelessness task force hasn’t cleared an encampment since 2025](https://lbpost.com/news/state/homeless-task-force-hasnt-cleared-encampments-since-2025)
+
+via Long Beach Post · 2026-12-18, updated 2026-12-19
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18081212/121626-task-force-jch-ap-cm-01-017317-rtyqzrm1-795248-qzG5NbGe-1024x682.jpg)
+
+Gov. Gavin Newsom’s SAFE task force promised to clear homeless camps and get people into shelter last year. After four months of clean-ups, it went silent.
+
+The post [Newsom’s homelessness task force hasn’t cleared an encampment since 2025](https://lbpost.com/news/state/homeless-task-force-hasnt-cleared-encampments-since-2025) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Families in the 90813 ZIP code can get free Christmas gifts at this holiday festival in Gumbiner Park](https://lbpost.com/news/christmas-gift-giveaway-gumbiner-park-90813)
 
-via Long Beach Post · 2026-12-17
+via Long Beach Post · 2026-12-17, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/12/16140916/Screenshot-2023-12-16-at-1.00.19-PM-1024x738.png)
 
@@ -22,7 +72,7 @@ The post [Families in the 90813 ZIP code can get free Christmas gifts at this ho
 
 ## [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026)
 
-via Long Beach Post · 2026-12-17
+via Long Beach Post · 2026-12-17, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/09151008/9094378725-01-645385-ilnre6pl-925176-BJWQwQ4c-1024x532.jpg)
 
@@ -32,7 +82,7 @@ The post [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-p
 
 ## [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply)
 
-via Long Beach Post · 2026-12-17
+via Long Beach Post · 2026-12-17, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/03/18163749/18mar24-resident-9-961427-qqlzkzuj-384022-jO2rrtLS-1024x718.jpg)
 
@@ -42,7 +92,7 @@ The post [LBCC is taking applications to be on its board, a major political posi
 
 ## [Es la temporada del tamal … y del pozole, la birria y otros platillos tradicionales latinoamericanos](https://sanfernandosun.com/2026/12/16/es-la-temporada-del-tamal-y-del-pozole-la-birria-y-otros-platillos-tradicionales-latinoamericanos/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/SF-Businesses.png?fit=1024%2C577&ssl=1)
 
@@ -52,7 +102,7 @@ The post [Es la temporada del tamal … y del pozole, la birria y otros platillo
 
 ## [De México, el Caribe y Sudamérica: una mirada a los tamales latinoamericanos](https://sanfernandosun.com/2026/12/16/de-mexico-el-caribe-y-sudamerica-una-mirada-a-los-tamales-latinoamericanos/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Tamal_oaxaqueno-1.jpg?fit=914%2C1024&ssl=1)
 
@@ -62,7 +112,7 @@ The post [De México, el Caribe y Sudamérica: una mirada a los tamales latinoam
 
 ## [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ARIES (21 de mar – 19 de abr) Aries, has estado buscando nuevas formas de conseguir dinero extra, y ahora podría ser el momento de empezar a poner en marcha \[…\]
 
@@ -70,7 +120,7 @@ The post [Horóscopo](https://sanfernandosun.com/2026/12/16/horoscopo-298/) appe
 
 ## [EVENTOS Locales – Semana de 17 de diciembre, 2026](https://sanfernandosun.com/2026/12/16/eventos-locales-semana-de-17-de-diciembre-2026/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 Viernes, 18 de diciembre Bebidas Sin Alcohol y Pintura Somos Familia 12411 Sheldon St. Sun Valley 6 p.m. – 8 p.m. Nuestra actividad de bebidas y pintura está abierta a \[…\]
 
@@ -78,7 +128,7 @@ The post [EVENTOS Locales – Semana de  17 de diciembre, 2026](https://sanfern
 
 ## [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero con algunas participaciones cuestionables](https://sanfernandosun.com/2026/12/16/el-desfile-navideno-anual-de-pacoima-sigue-con-las-festividades-pero-con-algunas-participaciones-cuestionables/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261212_193511996-scaled-e1797485836680.jpg?fit=1024%2C654&ssl=1)
 
@@ -88,7 +138,7 @@ The post [El Desfile Navideño Anual de Pacoima sigue con las festividades, pero
 
 ## [Fiscales de distrito y familias de víctimas esperan el anuncio de la Corte Suprema del estado para bloquear las conmutaciones masivas de Newsom](https://sanfernandosun.com/2026/12/16/fiscales-de-distrito-y-familias-de-victimas-esperan-el-anuncio-de-la-corte-suprema-del-estado-para-bloquear-las-conmutaciones-masivas-de-newsom/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 Con la Corte Suprema de California lista para bloquear la conmutación unilateral del gobernador Gavin Newsom de las 548 sentencias de muerte del estado, los fiscales de distrito y las \[…\]
 
@@ -96,7 +146,7 @@ The post [Fiscales de distrito y familias de víctimas esperan el anuncio de la 
 
 ## [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Hochman a detener la búsqueda de sentencias de muerte](https://sanfernandosun.com/2026/12/16/defensores-publicos-de-l-a-aclu-y-una-coalicion-urgen-al-fiscal-hochman-a-detener-la-busqueda-de-sentencias-de-muerte/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/DEATH-PENALTY-PRESS-CONFERENCE1.png?fit=1024%2C556&ssl=1)
 
@@ -106,7 +156,7 @@ The post [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Ho
 
 ## [Runoff from the Lineage warehouse fire spiked bacteria levels in the LA River](https://lbpost.com/news/runoff-from-the-lineage-warehouse-fire-spiked-bacteria-levels-in-the-la-river)
 
-via Long Beach Post · 2026-12-17
+via Long Beach Post · 2026-12-17, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16212835/d25a8740-scaled-670374-a74ueln3-553103-AvDP2uYP-1024x683.webp)
 
@@ -116,7 +166,7 @@ The post [Runoff from the Lineage warehouse fire spiked bacteria levels in the L
 
 ## [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://sanfernandosun.com/2026/12/16/cinco-lesiones-comunes-en-las-fiestas-y-como-prevenirlas/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 Las festividades a menudo provocan un aumento predecible de lesiones y enfermedades. Mientras las familias se preparan para reunirse, el médico de la sala de urgencias de UCLA Health y \[…\]
 
@@ -124,7 +174,7 @@ The post [Cinco lesiones comunes en las fiestas y cómo prevenirlas](https://san
 
 ## [Angelenos a Pacoima: Hermosa, mantengan su política anti-aeropuerto fuera del desfile navideño](https://sanfernandosun.com/2026/12/16/angelenos-a-pacoima-hermosa-mantengan-su-politica-anti-aeropuerto-fuera-del-desfile-navideno/)
 
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-17, updated 2026-12-18
 
 ![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-8.50.35-AM.png?fit=1024%2C951&ssl=1)
 
@@ -144,7 +194,7 @@ The post [Burbank Senior elegido para el Programa de la Juventud del Senado de E
 
 ## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://lbpost.com/news/public-defenders-workload-overwhelemed-la-county)
 
-via Long Beach Post · 2026-12-16, updated 2026-12-17
+via Long Beach Post · 2026-12-16, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16062416/pub-def-scprbrightspotcdn-931846-wcpxkgdl-945081-XkRLDwRK-1024x676.webp)
 
@@ -154,7 +204,7 @@ The post [LA County deputy public defenders say crushing workloads are denying t
 
 ## [New California law bans 4 ingredients used in common candies. It’s setting a national trend](https://lbpost.com/news/state/red-dye-ban-california-candy-trend)
 
-via Long Beach Post · 2026-12-16, updated 2026-12-17
+via Long Beach Post · 2026-12-16, updated 2026-12-19
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16060934/032423-peeps-ab418-ap-cm-01-246310-fjk6i0ja-463316-UM26UsiL-1024x682.webp)
 

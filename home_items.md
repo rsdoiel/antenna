@@ -1,14 +1,192 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Fri, 18 Dec 2026 01:20:00 GMT
+pubDate: Sat, 19 Dec 2026 01:13:18 GMT
 aggregateOf: "home.md"
-dateModified: Fri, 18 Dec 2026 14:48:25 GMT
-itemCount: 345
+dateModified: Sat, 19 Dec 2026 14:53:10 GMT
+itemCount: 353
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Those Strange Grubs Found Beneath New York Foxes’ Skin Actually Are](https://ownyardlife.com/what-those-strange-grubs-found-beneath-new-york-foxes-skin-actually-are/)
+
+via Yard Life blog · 2026-12-19
+
+Beneath the thick fur of a wild fox, an unexpected visitor can spend weeks developing inside a small pocket of ...
+
+[Read more](https://ownyardlife.com/what-those-strange-grubs-found-beneath-new-york-foxes-skin-actually-are/#more-71634 "What Those Strange Grubs Found Beneath New York Foxes’ Skin Actually Are")
+
+The post [What Those Strange Grubs Found Beneath New York Foxes’ Skin Actually Are](https://ownyardlife.com/what-those-strange-grubs-found-beneath-new-york-foxes-skin-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Crusty Patches Spreading Across Wisconsin Foxes’ Skin Actually Mean](https://ownyardlife.com/what-those-strange-crusty-patches-spreading-across-wisconsin-foxes-skin-actually-mean/)
+
+via Yard Life blog · 2026-12-19
+
+Thick, grayish crusts creeping across a fox’s face can make the animal look almost unrecognizable. Patches of missing fur expose ...
+
+[Read more](https://ownyardlife.com/what-those-strange-crusty-patches-spreading-across-wisconsin-foxes-skin-actually-mean/#more-71628 "What Those Strange Crusty Patches Spreading Across Wisconsin Foxes’ Skin Actually Mean")
+
+The post [What Those Strange Crusty Patches Spreading Across Wisconsin Foxes’ Skin Actually Mean](https://ownyardlife.com/what-those-strange-crusty-patches-spreading-across-wisconsin-foxes-skin-actually-mean/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Long Worms Found Under Michigan Raccoons’ Skin Actually Are](https://ownyardlife.com/what-those-strange-long-worms-found-under-michigan-raccoons-skin-actually-are/)
+
+via Yard Life blog · 2026-12-19
+
+Beneath the fur of a wild raccoon, an unusually long parasite can remain hidden for months without producing an obvious ...
+
+[Read more](https://ownyardlife.com/what-those-strange-long-worms-found-under-michigan-raccoons-skin-actually-are/#more-71622 "What Those Strange Long Worms Found Under Michigan Raccoons’ Skin Actually Are")
+
+The post [What Those Strange Long Worms Found Under Michigan Raccoons’ Skin Actually Are](https://ownyardlife.com/what-those-strange-long-worms-found-under-michigan-raccoons-skin-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Massive Clouds of Flying Termites Suddenly Appearing in Mississippi Actually Mean](https://ownyardlife.com/what-those-massive-clouds-of-flying-termites-suddenly-appearing-in-mississippi-actually-mean/)
+
+via Yard Life blog · 2026-12-19
+
+Thousands of winged insects can transform an ordinary evening into something that looks almost unreal. They gather around streetlights, cover ...
+
+[Read more](https://ownyardlife.com/what-those-massive-clouds-of-flying-termites-suddenly-appearing-in-mississippi-actually-mean/#more-71616 "What Those Massive Clouds of Flying Termites Suddenly Appearing in Mississippi Actually Mean")
+
+The post [What Those Massive Clouds of Flying Termites Suddenly Appearing in Mississippi Actually Mean](https://ownyardlife.com/what-those-massive-clouds-of-flying-termites-suddenly-appearing-in-mississippi-actually-mean/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Spiderweb Blankets Suddenly Covering an Arkansas Highway Actually Reveal](https://ownyardlife.com/what-those-strange-spiderweb-blankets-suddenly-covering-an-arkansas-highway-actually-reveal/)
+
+via Yard Life blog · 2026-12-19
+
+Spider silk can travel farther than most people imagine. Under the right conditions, tiny spiders release delicate threads into moving ...
+
+[Read more](https://ownyardlife.com/what-those-strange-spiderweb-blankets-suddenly-covering-an-arkansas-highway-actually-reveal/#more-71610 "What Those Strange Spiderweb Blankets Suddenly Covering an Arkansas Highway Actually Reveal")
+
+The post [What Those Strange Spiderweb Blankets Suddenly Covering an Arkansas Highway Actually Reveal](https://ownyardlife.com/what-those-strange-spiderweb-blankets-suddenly-covering-an-arkansas-highway-actually-reveal/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Hammerhead Worms Appearing Around Texas Homes After Rain Actually Are](https://ownyardlife.com/what-those-strange-hammerhead-worms-appearing-around-texas-homes-after-rain-actually-are/)
+
+via Yard Life blog · 2026-12-19
+
+Something unusual can happen outside a Texas home after several days of rain. A long, slippery creature emerges from the ...
+
+[Read more](https://ownyardlife.com/what-those-strange-hammerhead-worms-appearing-around-texas-homes-after-rain-actually-are/#more-71604 "What Those Strange Hammerhead Worms Appearing Around Texas Homes After Rain Actually Are")
+
+The post [What Those Strange Hammerhead Worms Appearing Around Texas Homes After Rain Actually Are](https://ownyardlife.com/what-those-strange-hammerhead-worms-appearing-around-texas-homes-after-rain-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Black Worms Crawling Across Florida Sidewalks After Rain Actually Are](https://ownyardlife.com/what-those-strange-black-worms-crawling-across-florida-sidewalks-after-rain-actually-are/)
+
+via Yard Life blog · 2026-12-19
+
+Dark, threadlike creatures sometimes appear on Florida sidewalks after a heavy downpour, gliding across concrete and gathering near lawns, driveways, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-black-worms-crawling-across-florida-sidewalks-after-rain-actually-are/#more-71598 "What Those Strange Black Worms Crawling Across Florida Sidewalks After Rain Actually Are")
+
+The post [What Those Strange Black Worms Crawling Across Florida Sidewalks After Rain Actually Are](https://ownyardlife.com/what-those-strange-black-worms-crawling-across-florida-sidewalks-after-rain-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Why Thousands of Strange Little Creatures Suddenly Crawl Across Alabama Driveways](https://ownyardlife.com/why-thousands-of-strange-little-creatures-suddenly-crawl-across-alabama-driveways/)
+
+via Yard Life blog · 2026-12-19
+
+Thousands of tiny, dark creatures can sometimes appear to move across a driveway as if the ground itself has come ...
+
+[Read more](https://ownyardlife.com/why-thousands-of-strange-little-creatures-suddenly-crawl-across-alabama-driveways/#more-71591 "Why Thousands of Strange Little Creatures Suddenly Crawl Across Alabama Driveways")
+
+The post [Why Thousands of Strange Little Creatures Suddenly Crawl Across Alabama Driveways](https://ownyardlife.com/why-thousands-of-strange-little-creatures-suddenly-crawl-across-alabama-driveways/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Masses of Tiny Millipedes Once Swarming Tennessee Homes Actually Were](https://ownyardlife.com/what-those-strange-masses-of-tiny-millipedes-once-swarming-tennessee-homes-actually-were/)
+
+via Yard Life blog · 2026-12-19
+
+Hundreds of thousands of tiny millipedes gathering around a single house may sound like an exaggerated description of a pest ...
+
+[Read more](https://ownyardlife.com/what-those-strange-masses-of-tiny-millipedes-once-swarming-tennessee-homes-actually-were/#more-71584 "What Those Strange Masses of Tiny Millipedes Once Swarming Tennessee Homes Actually Were")
+
+The post [What Those Strange Masses of Tiny Millipedes Once Swarming Tennessee Homes Actually Were](https://ownyardlife.com/what-those-strange-masses-of-tiny-millipedes-once-swarming-tennessee-homes-actually-were/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Thousand-Legged Creatures Suddenly Invading North Carolina Patios Actually Are](https://ownyardlife.com/what-those-strange-thousand-legged-creatures-suddenly-invading-north-carolina-patios-actually-are/)
+
+via Yard Life blog · 2026-12-19
+
+Thousands of tiny legs can create an unsettling sight when they appear to move together across a concrete patio, climb ...
+
+[Read more](https://ownyardlife.com/what-those-strange-thousand-legged-creatures-suddenly-invading-north-carolina-patios-actually-are/#more-71577 "What Those Strange Thousand-Legged Creatures Suddenly Invading North Carolina Patios Actually Are")
+
+The post [What Those Strange Thousand-Legged Creatures Suddenly Invading North Carolina Patios Actually Are](https://ownyardlife.com/what-those-strange-thousand-legged-creatures-suddenly-invading-north-carolina-patios-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Comparing Satsuma mandarin varieties: Owari vs. Xie Shan](https://gregalder.com/yardposts/comparing-satsuma-mandarin-varieties-owari-vs-xie-shan/)
+
+via Greg Alder's blog, Yard Post · 2026-12-18
+
+I was aiming for six months of sweet mandarins coming fresh from trees in my yard. It was 2013. I planted an Owari Satsuma because it tasted pleasant and had an early harvest season. Then in 2020, I grafted on Xie Shan, another Satsuma that I had read was even earlier and had even better \[…\]
+
+The post [Comparing Satsuma mandarin varieties: Owari vs. Xie Shan](https://gregalder.com/yardposts/comparing-satsuma-mandarin-varieties-owari-vs-xie-shan/) appeared first on [Greg Alder's Yard Posts: Southern California food gardening](https://gregalder.com/yardposts).
+
+## [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiagrown.org/blog/husicks-by-forester/)
+
+via California Grown · 2026-12-18
+
+Husick’s by Forester is an amazing place to experience seasonal produce – but it isn’t your typical restaurant. Housed in a 100-year-old historic building on the Sacramento River, this Clarksburg establishment doesn’t even have a commercial range. Chef Matthew Brown admits, “You know, it’s not your traditional kitchen. There’s no range. There’s no deep fryer. \[…\]
+
+The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiagrown.org/blog/husicks-by-forester/) appeared first on [California Grown](https://californiagrown.org).
+
+## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
+
+via The Gardener's Path · 2026-12-18
+
+Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
+
+The post [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [California Grows The Best Reindeer Food](https://californiagrown.org/blog/reindeer-food/)
+
+via California Grown · 2026-12-18
+
+Reindeer love to visit California because we grow all the best reindeer food! Let’s learn more about where reindeer live, their favorite snacks and where to see reindeer during the holidays in the Golden State.  Where do reindeer live? Reindeer, also known as caribou in North America, are native to the colder regions of the \[…\]
+
+The post [California Grows The Best Reindeer Food](https://californiagrown.org/blog/reindeer-food/) appeared first on [California Grown](https://californiagrown.org).
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+
+Flowers & Plants, Wellness Your December Survival Guide Starts in the Herb Garden These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of… [Read More](https://sunset.com/)
+
+## [5 Bizarre Discoveries Made on Construction Sites](https://www.familyhandyman.com/article/things-people-found-construction/)
+
+via Family Handyman Blog · 2026-12-18
+
+You never know what you might find when you excavate or do demo work. Here are some weird things found during construction.
+
+The post [5 Bizarre Discoveries Made on Construction Sites](https://www.familyhandyman.com/article/things-people-found-construction/) appeared first on [Family Handyman](https://www.familyhandyman.com).
+
+## [CDFA encourages volunteering, participating in food drives this holiday season](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-18
+
+California produces nearly half of the nation’s fruits and vegetables, yet more than 1 in 5 Californians – about 8.8 million – currently struggle with food insecurity. To help our neighbors this holiday season, CDFA encourages everyone to participate in … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/)
+
+The post [CDFA encourages volunteering, participating in food drives this holiday season](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
+## [These Should Be Your Garden Resolutions](https://sunset.com/home-garden/garden-basics/new-years-resolutions-for-gardeners-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+
+This year, resolve to reconnect—with your garden, your senses, and your wild self.
+
+## [5 Mindful Practices to Try in Your Garden in 2026](https://sunset.com/home-garden/outdoor-living/mindful-gardening-practices)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+
+The less-is-more garden guide from the landscape experts at Nectar Landscape Design.
+
+## [How to Grow Your Own Wellness Garden This Spring](https://sunset.com/home-garden/garden-basics/spring-wellness-gardens)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+
+Plant picks and design ideas for medicinal wellness gardens that nourish body, mind, and habitat.
+
+## [Your Garden’s Design Can Impact Your Wellness. Here’s How to Optimize Your Yard for Healing.](https://sunset.com/home-garden/landscaping/wellness-garden-design)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+
+You garden can impact your wellness. Garden and landscape designers share tips on how to design your garden for wellness.
 
 ## [The Hidden Escape Mechanism That Lets Missouri Skinks Leave Their Tails Behind](https://ownyardlife.com/the-hidden-escape-mechanism-that-lets-missouri-skinks-leave-their-tails-behind/)
 
@@ -112,7 +290,7 @@ The post [What Those Giant Wasps Carrying Cicadas Reveal About a Hidden Survival
 
 ## [Women Who Lead: Celebrating Five Women in Agricultural Leadership](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-17
+via Calfifornia Dept. Aggriculture blog · 2026-12-17, updated 2026-12-18
 
 In recognition of the International Year of the Woman Farmer, CDFA featured five women who have served as Agricultural Commissioners across California through our Women Who Lead video series. The series spotlighted the experiences, perspectives and career journeys of Marcie … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
 
@@ -128,31 +306,25 @@ The post [Festive Sugar Plum Recipes Made with California Prunes](https://califo
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
 ## [A ‘Forever’ Home Doesn’t Have to Be Boring—This Color-Drenched, Glamorous Design Is Proof](https://sunset.com/home-garden/home-tours/colorful-los-angeles-house-electric-bowery)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
 
 Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
-
-Home Tours, Decorating & Design How Two Designers Softened the Look of This New-Build Modern Mountain Home They made it feel warm, comfortable, and collected over time. Read more: How Two Designers… [Read More](https://sunset.com/)
-
 ## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
 
 This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
@@ -198,7 +370,7 @@ The post [What Those Strange Mushrooms Growing From Louisiana Ants Actually Are]
 
 ## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
 
 These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
 
@@ -268,7 +440,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16
+via The Gardener's Path · 2026-12-16, updated 2026-12-18
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -284,37 +456,37 @@ The post [“Winter is a lie”: San Diego organic farmer declares war on East C
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [16 Festive Dishes for a Vegetarian Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/vegetarian-christmas-dinner)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 Feeding vegetarians at Christmas dinner? These special-occasion recipes will be big hits with omnivores, too. Try these tasty dishes out.
 
 ## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
 
 ## [25 Delectable Holiday Desserts You’ll Love Making (and Eating)](https://sunset.com/food-wine/holidays-occasions/holiday-dessert-recipes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
 
 ## [45 Holiday Main Dishes That Will Wow Your Guests](https://sunset.com/food-wine/kitchen-assistant/christmas-main-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
 
 Unlike Thanksgiving where turkey is a given, you have more leeway during Christmas. From prime rib to pasta to seafood, make these holiday main dishes.
 
@@ -400,25 +572,25 @@ The post [What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actua
 
 ## [The Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
 
 From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
 
 ## [Flight Attendants Reveal All the Places You Don’t Want to Touch on a Plane](https://sunset.com/syndication/flight-attendant-secret-tips)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
 
 Secrets you might not want to know about plane sanitation.
 
 ## [Avoiding These Mistakes Could Save You Hundreds on Your Next Rental Car Booking](https://sunset.com/travel/how-to-save-money-on-rental-car)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
 
 This summer road trips are trending. An expert from Hertz shares how to save money on rental car bookings for your next trip.
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-16
+via The Gardener's Path · 2026-12-15, updated 2026-12-18
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -434,7 +606,7 @@ The post [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https:
 
 ## [Here’s How to Have an Aesthetically Inspired Trip to Mexico City, According to a Local Interior Designer](https://sunset.com/travel/insider-guides/mexico-city-things-to-do)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
 
 Here's what to do in Mexico City, a creative hub in Latin America that local interior designer Pamela Lastiri knows well.
 
@@ -610,7 +782,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14, updated 2026-12-16
+via The Gardener's Path · 2026-12-14, updated 2026-12-18
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -776,7 +948,7 @@ Being a good visitor means understanding that your presence has real impact. Her
 
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-16
+via The Gardener's Path · 2026-12-13, updated 2026-12-18
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -890,7 +1062,7 @@ The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding U
 
 ## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
 
-via The Gardener's Path · 2026-12-12, updated 2026-12-16
+via The Gardener's Path · 2026-12-12, updated 2026-12-18
 
 Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
 
@@ -1104,7 +1276,7 @@ The post [The Real Reasons People Switch From iPhone to Android, and How Common 
 
 ## [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gardenerspath.com/plants/flowers/stinzen-garden/)
 
-via The Gardener's Path · 2026-12-10, updated 2026-12-16
+via The Gardener's Path · 2026-12-10, updated 2026-12-18
 
 Dutch stinzen gardening dates to the days of castles and country estates, when a showy display of imported spring bulbs was an enviable sign of wealth. You can continue the tradition by naturalizing vigorous bulbs for a succession of blooms from late winter to late spring. Learn about 13 of our favorite heirloom bulbs.
 
@@ -1208,7 +1380,7 @@ The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actuall
 
 ## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-16
+via The Gardener's Path · 2026-12-09, updated 2026-12-18
 
 Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
 
@@ -1338,7 +1510,7 @@ The post [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods]
 
 ## [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-16
+via The Gardener's Path · 2026-12-09, updated 2026-12-18
 
 Arranging fresh flowers for the table is easy when you follow these instructions for our festive holiday sparkle centerpiece. Choose flowers from your local market, make a container from an everyday item, and use your garden’s off-season treasures to craft glittering accents. Learn how to create your own in this tutorial.
 
@@ -1570,7 +1742,7 @@ Tips for a stress-free visit to Legoland plus best places to see and stay when y
 
 ## [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/)
 
-via The Gardener's Path · 2026-12-07, updated 2026-12-16
+via The Gardener's Path · 2026-12-07, updated 2026-12-18
 
 Some of the most frequently grown houseplants, as well as some less common ones, thrive when allowed to go somewhat potbound between repottings. For these types of houseplants, you may only need to repot every three to four years or more. Learn about 17 houseplants that don’t mind being rootbound in this guide. Read more.
 
@@ -1790,7 +1962,7 @@ The post [What Those Tiny Black Bugs Jumping on Your Wisconsin Snow Actually Are
 
 ## [The Yard Posts food gardening calendar for 2027](https://gregalder.com/yardposts/the-yard-posts-food-gardening-calendar-for-2027/)
 
-via Greg Alder's blog, Yard Post · 2026-12-05
+via Greg Alder's blog, Yard Post · 2026-12-05, updated 2026-12-18
 
 Some years back, I created a calendar. Its function was to remind me of what to do when. I wanted an at-a-glance reminder of what to sow, what to plant, what to prune, what I could be harvesting, how I should be watering, if I should be grafting, and so on — for each month. \[…\]
 
@@ -1894,7 +2066,7 @@ The post [How to Use a Light Meter for Houseplants](https://gardenerspath.com/ge
 
 ## [CDFA Connects with California’s Ranching Community on New World Screwworm Preparedness](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-17
+via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-18
 
 Protecting California’s livestock begins with partnership, preparedness and communication. This week, staff from the California Department of Food and Agriculture’s (CDFA) Animal Health Branch joined ranchers and agricultural leaders at the 110th Annual California Cattlemen’s Association (CCA) and California CattleWomen … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
@@ -2871,118 +3043,4 @@ On a warm evening in South Carolina’s Coastal Plain, an opossum may wander alo
 [Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-south-carolina/#more-70265 "What Happens When Opossums and Water Moccasins Encounter Each Other in South Carolina")
 
 The post [What Happens When Opossums and Water Moccasins Encounter Each Other in South Carolina](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-south-carolina/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Experts Say These Simple Home Changes Can Make Your Space Less Gloomy in the Winter](https://sunset.com/home-garden/design/make-home-less-gloomy-in-winter)
-
-via Sunset Magazine - Living in the West · 2026-11-27, updated 2026-12-02
-
-From brighter bulbs to better evening routines, sleep experts share simple ways to make your home feel cozier during winter time.
-
-## [How to Manage Winter Damage in Yews](https://gardenerspath.com/plants/ornamentals/yew-winter-damage/)
-
-via The Gardener's Path · 2026-11-27, updated 2026-12-09
-
-Winter damage can really put a dent in a yew’s evergreen status, often causing the foliage to die and turn brown. In this guide, we’ll cover the various forms winter damage can take in these plants, and provide prevention and treatment strategies for dealing with this unwanted condition. Read more now.
-
-The post [How to Manage Winter Damage in Yews](https://gardenerspath.com/plants/ornamentals/yew-winter-damage/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [What Those Tiny Worms Hiding in Mississippi Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-mississippi-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-Small caterpillars crawling across kitchen shelves may not seem unusual at first, especially when they appear beside a bag of ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-mississippi-pantry-shelves-actually-are/#more-70258 "What Those Tiny Worms Hiding in Mississippi Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in Mississippi Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-mississippi-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Worms Hiding in North Carolina Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-north-carolina-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-Opening a bag of cornmeal or moving an old box of cereal can reveal something unexpected in a North Carolina ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-north-carolina-pantry-shelves-actually-are/#more-70251 "What Those Tiny Worms Hiding in North Carolina Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in North Carolina Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-north-carolina-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Worms Hiding in Arizona Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-arizona-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-In Arizona, a kitchen pantry can look perfectly dry while a hidden insect infestation develops inside a forgotten package of ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-arizona-pantry-shelves-actually-are/#more-70244 "What Those Tiny Worms Hiding in Arizona Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in Arizona Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-arizona-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Worms Hiding in New Mexico Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-new-mexico-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-In New Mexico, a dry kitchen cabinet can hide a surprisingly active insect infestation. You might discover thin silk threads ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-new-mexico-pantry-shelves-actually-are/#more-70237 "What Those Tiny Worms Hiding in New Mexico Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in New Mexico Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-new-mexico-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Worms Hiding in Texas Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-texas-pantry-shelves-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-You may notice them while reaching for a bag of flour, opening a box of cereal, or moving an old ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-worms-hiding-in-texas-pantry-shelves-actually-are/#more-70230 "What Those Tiny Worms Hiding in Texas Pantry Shelves Actually Are")
-
-The post [What Those Tiny Worms Hiding in Texas Pantry Shelves Actually Are](https://ownyardlife.com/what-those-tiny-worms-hiding-in-texas-pantry-shelves-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Wyoming Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-wyoming-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-Wyoming homeowners are accustomed to dealing with dry air, freezing temperatures, blowing snow, and long stretches of cold weather. Finding ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-wyoming-bathroom-drains-actually-are/#more-70223 "What Those Strange Worms Crawling Out of Wyoming Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Wyoming Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-wyoming-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Utah Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-utah-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-Utah homeowners are accustomed to dealing with dust, dry air, and long stretches without rain. That makes the discovery of ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-utah-bathroom-drains-actually-are/#more-70216 "What Those Strange Worms Crawling Out of Utah Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Utah Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-utah-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Nebraska Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-nebraska-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-After a heavy spring storm in Nebraska, a homeowner may notice something strange near a basement floor drain: several tiny, ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-nebraska-bathroom-drains-actually-are/#more-70209 "What Those Strange Worms Crawling Out of Nebraska Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Nebraska Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-nebraska-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Kentucky Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-kentucky-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-After several days away from home, a Kentucky homeowner may return to find tiny, grayish worms wriggling near a bathroom ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-kentucky-bathroom-drains-actually-are/#more-70202 "What Those Strange Worms Crawling Out of Kentucky Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Kentucky Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-kentucky-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-tennessee-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-27
-
-A homeowner in Tennessee may notice something unusual while cleaning a bathtub: several tiny, dark, worm-like creatures moving along the ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-tennessee-bathroom-drains-actually-are/#more-70195 "What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Tennessee Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-tennessee-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

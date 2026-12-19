@@ -1,18 +1,34 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Thu, 17 Dec 2026 20:16:08 GMT
+pubDate: Fri, 18 Dec 2026 20:50:54 GMT
 aggregateOf: "craft.md"
-dateModified: Fri, 18 Dec 2026 14:48:23 GMT
-itemCount: 37
+dateModified: Sat, 19 Dec 2026 14:53:07 GMT
+itemCount: 36
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [The Splinter Report: December 18th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
+
+via Popular Woodworking · 2026-12-18
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/18150346/splinter-report-12-18-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved cherub head and...
+
+[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
+
+## [Wood: The Final Frontier](https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/)
+
+via Popular Woodworking · 2026-12-18
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/18123808/ajblog-1280-image-copy-1024x841.jpg)Astronauts aboard the International Space Station deployed Lignosat in December 2024, making it the first wooden satellite ever successfully launched Long-time readers will know that my mind is sometimes out...
+
+[Source](https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/)
+
 ## [A Fabulous Brush-On / Wipe-On Finish](https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/)
 
-via Popular Woodworking · 2026-12-17
+via Popular Woodworking · 2026-12-17, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/aw_13357_001-1024x768.jpg)A Disposable Brush And A Few Rags Build An Awesome Finish. Finishing is a challenging aspect of woodworking. There are many finishing materials and methods of application; within a single...
 
@@ -20,7 +36,7 @@ via Popular Woodworking · 2026-12-17
 
 ## [8 Tips for Milling Rough Lumber](https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-17
+via Popular Woodworking · 2026-12-16, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2009/10/16111059/aw06may_123_53_003-copy-1024x768.jpg)Get the best yield from the least-expensive wood. Cut Big Boards into Small Pieces You might think the best strategy for milling rough lumber is to flatten as large a piece...
 
@@ -28,7 +44,7 @@ via Popular Woodworking · 2026-12-16, updated 2026-12-17
 
 ## [Clamping Edges with Wedges](https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-17
+via Popular Woodworking · 2026-12-16, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2021/12/16104039/0810-trx-edgewedgeclamp-copy-1024x1024.jpg)I made a built-in bookcase for my daughter that required attaching the face frame after installing the case. I didn’t want to mar the face frame with nail holes, but...
 
@@ -36,7 +52,7 @@ via Popular Woodworking · 2026-12-16, updated 2026-12-17
 
 ## [The Mystery Puzzle Mallet](https://www.popularwoodworking.com/projects/its-a-mystery/)
 
-via Popular Woodworking · 2026-12-15, updated 2026-12-17
+via Popular Woodworking · 2026-12-15, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10151156/1204-mallet-3-01-1-1024x768.jpg)_This puzzle mallet is seemingly made by magic._
 
@@ -59,7 +75,7 @@ Legend has it that Abraham Lincoln invented this mysterious mallet. The trouble 
 
 ## [Grex P635L 23ga Headless Pinner Review](https://www.popularwoodworking.com/toolreviews/grex-p635l-23ga-headless-pinner-review/)
 
-via Popular Woodworking · 2026-12-15, updated 2026-12-17
+via Popular Woodworking · 2026-12-15, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/15103643/newtools-copy-1024x768.jpg)Tool: P635L 23ga Headless Pinner Shop Now Manufacturer: Grex MSRP: $218 One of my favorite fasteners in the shop is the humble 23-gauge pin nail. They’re small, inconspicuous, and solve all...
 
@@ -67,7 +83,7 @@ via Popular Woodworking · 2026-12-15, updated 2026-12-17
 
 ## [Kick the Can](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
 
-via Popular Woodworking · 2026-12-14, updated 2026-12-17
+via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_15619_001-1024x652.jpg)Kick the Can When I was a boy, my dad taught me a great way to re-seal a can of stain. He would place the open can on the floor...
 
@@ -89,7 +105,7 @@ Cheers Gary
 
 ## [ShopNotes Podcast Episode 295 — Stick Your Finger In the Doghole](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-295-stick-your-finger-in-the-doghole/)
 
-via Popular Woodworking · 2026-12-14, updated 2026-12-17
+via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/14100504/screenshot-2026-12-14-at-9.04.36am-1024x1024.png)Are expensive Forstner bits worth the money? Can you improve the performance of inexpensive bits by sharpening them? And what does it take to get your woodworking project featured in...
 
@@ -103,7 +119,7 @@ The comments are now closed. Thanks for all your questions! And any that didn’
 
 ## [The Splinter Report: December 11th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-11th/)
 
-via Popular Woodworking · 2026-12-11, updated 2026-12-17
+via Popular Woodworking · 2026-12-11, updated 2026-12-18
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/11162809/splinter-report-12-11-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved bear, some new...
 
@@ -288,26 +304,4 @@ Kris Barnett is an inventive American classical guitar builder who has been livi
 [https://www.krisbarnettguitars.com/](https://www.krisbarnettguitars.com/)
 
 Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://www.bashkinguitars.com) and brought to you by the [Fretboard Journal](https://shop.fretboardjournal.com/products/fretboard-journal-annual-subscription). This episode is sponsored by [the Looth Group](https://loothgroup.com), [Dream Guitars](https://www.dreamguitars.com/) and [StewMac](https://www.stewmac.com/?irclickid=VA-TmuXZ%3AxyPUn0Ut-05ZTupUkHUPAzGE2bmy00&utm_source=3755630&utm_medium=Impact&utm_campaign=3755630&utm_content=Online%20Tracking%20Link_1303370&irgwc=1&partner=Fretboard%20Journal&mpid=3755630&group=).
-
-## [The Splinter Report: November 27th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
-
-via Popular Woodworking · 2026-11-27, updated 2026-12-04
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/25133747/splinter-report-11-27-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at historically accurate furniture, what I’m...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-november-27th/)
-
-## [Power Play](https://www.popularwoodworking.com/tools/power-play/)
-
-via Popular Woodworking · 2026-11-27, updated 2026-12-03
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/25093032/ajblog-1277-image-copy-1024x768.jpg)Cordless technology keeps getting better, more powerful, and closer to the promise of replacing corded tools The first time I held a cordless tool, other than a drill, was around...
-
-[Source](https://www.popularwoodworking.com/tools/power-play/)
-
-## [Mind Upon Mind: Preserving Your End Caps](https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/)
-
-via Lost Arg Press blog · 2026-11-27, updated 2026-12-14
-
-Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of, tried out...
 

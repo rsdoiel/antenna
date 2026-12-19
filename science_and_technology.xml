@@ -5,10 +5,306 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>18 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>19 Dec 26 06:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Never-before-seen cyberweapon used in US water system attacks</title>
+      <link>https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848</link>
+      <description>
+        <![CDATA[Turntag is the tenth known strain of ICS malware]]>
+      </description>
+      <source:markdown>Turntag is the tenth known strain of ICS malware</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5294407&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317848</guid>
+      <category>security</category>
+      <pubDate>Sat, 19 Dec 2026 10:39:00 +0000</pubDate>
+    </item>    <item>
+      <title>British space worms splash down to help long-term space missions</title>
+      <link>https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706</link>
+      <description>
+        <![CDATA[Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight]]>
+      </description>
+      <source:markdown>Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5225714&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317706</guid>
+      <category>science</category>
+      <pubDate>Sat, 19 Dec 2026 09:19:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</guid>
+      <pubDate>Sat, 19 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data</title>
+      <link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/</link>
+      <description>
+        <![CDATA[Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]]]>
+      </description>
+      <source:markdown>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due \[…\]</source:markdown>
+      <dc:creator>Norman Schaeffler</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1071869</guid>
+      <category>Revolutionary Vertical Lift Technology</category>
+      <category>Advanced Air Vehicles Program</category>
+      <category>Aeronautics Research Mission Directorate</category>
+      <pubDate>Sat, 19 Dec 2026 03:21:02 +0000</pubDate>
+    </item>    <item>
+      <title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
+      <link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/</link>
+      <description>
+        <![CDATA[The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”]]>
+      </description>
+      <source:markdown>The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled &#34;Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”</source:markdown>
+      <dc:creator>Sonja Caldwell</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1074907</guid>
+      <category>Small Spacecraft Technology Program</category>
+      <pubDate>Fri, 18 Dec 2026 23:22:21 +0000</pubDate>
+    </item>    <item>
+      <title>Google at least tries to improve the Googlebook experience</title>
+      <link>https://www.osnews.com/story/146882/google-at-least-tries-to-improve-the-googlebook-experience/</link>
+      <description>
+        <![CDATA[Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they&#8217;re flying off the shelves, doubly so since they cost as much as a MacBook. Google is still trying though, and has released some updates to their new(ish) platform. The first big update came in November, and while it didn&#8217;t contain any new features, the list of bug fixes was considerable. The December update came recently, and does, in fact, contain new features, like adding gamepad support so you can play touchscreen Android games with a controller, which is one of those things you&#8217;d expect to be there from day one, but alas. It also contains improvements for managing windows and virtual desktops. You can now pin folders to the sidebar in the file manager, and they added support for SMB network shares, another one of those features that should&#8217;ve been there on release day. You can now remap the custom Google and quick key on the Googlebook keyboards, the lack of which would&#8217;ve driven me crazy for sure. The Text application has been redesigned, and gets some really basic features like a minimap, a status bar, syntax highlighting for more languages, and more. Resetting and disaster recovery have also been improved. On top of these two updates, there&#8217;s also an update to &#8220;Better Together&#8221;, the set of features pertaining to the integration between your Googlebook and your Android phone. I don&#8217;t know how many people genuinely bought a Googlebook, but if you did, it seems you&#8217;re getting at least a few updates before Google inevitably throws in the towel.]]>
+      </description>
+      <source:markdown>Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they’re flying off the shelves, doubly so since they cost as much as a MacBook. Google is still trying though, and has released some updates to their new(ish) platform. The first big update came in November, and while it didn’t contain any new features, the list of bug fixes was considerable. The December update came recently, and does, in fact, contain new features, like adding gamepad support so you can play touchscreen Android games with a controller, which is one of those things you’d expect to be there from day one, but alas. It also contains improvements for managing windows and virtual desktops. You can now pin folders to the sidebar in the file manager, and they added support for SMB network shares, another one of those features that should’ve been there on release day. You can now remap the custom Google and quick key on the Googlebook keyboards, the lack of which would’ve driven me crazy for sure. The Text application has been redesigned, and gets some really basic features like a minimap, a status bar, syntax highlighting for more languages, and more. Resetting and disaster recovery have also been improved. On top of these two updates, there’s also an update to “Better Together”, the set of features pertaining to the integration between your Googlebook and your Android phone. I don’t know how many people genuinely bought a Googlebook, but if you did, it seems you’re getting at least a few updates before Google inevitably throws in the towel.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146882</guid>
+      <category>Android</category>
+      <pubDate>Fri, 18 Dec 2026 22:39:27 +0000</pubDate>
+    </item>    <item>
+      <title>Linux Mint 27 released, finally goes Wayland</title>
+      <link>https://www.osnews.com/story/146880/linux-mint-27-released-finally-goes-wayland/</link>
+      <description>
+        <![CDATA[I don&#8217;t normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint&#8217;s popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I&#8217;m making an exception for Mint 27. The move to Wayland finally adds a ton of features to Cinnamon, like one-to-one gestures, improved HiDPI support, improved fractional scaling, and much more. Aside from the move to Wayland, Mint 27 comes with a ton of new applications, like a new calendar, a dedicated system management application for lower-level settings, including panels for managing kernels and environment variables, a new terminal, a new system monitor, and much more. Cinnamon also got a bunch of new features aside from the move to Wayland, including a bunch of nice cosmetic touch-ups. This is a major release for Linux Mint, and it&#8217;s good to see that one of the more oft-recommended distributions for newcomers now uses Wayland.]]>
+      </description>
+      <source:markdown>I don’t normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint’s popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I’m making an exception for Mint 27. The move to Wayland finally adds a ton of features to Cinnamon, like one-to-one gestures, improved HiDPI support, improved fractional scaling, and much more. Aside from the move to Wayland, Mint 27 comes with a ton of new applications, like a new calendar, a dedicated system management application for lower-level settings, including panels for managing kernels and environment variables, a new terminal, a new system monitor, and much more. Cinnamon also got a bunch of new features aside from the move to Wayland, including a bunch of nice cosmetic touch-ups. This is a major release for Linux Mint, and it’s good to see that one of the more oft-recommended distributions for newcomers now uses Wayland.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146880</guid>
+      <category>Linux</category>
+      <pubDate>Fri, 18 Dec 2026 22:18:26 +0000</pubDate>
+    </item>    <item>
+      <title>India Is Turning New Delhi&#39;s Sprawling Colonial-Era Government Complex Into the World&#39;s Largest Museum, Telling 5,000 Years of History</title>
+      <link>https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/</link>
+      <description>
+        <![CDATA[Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country]]>
+      </description>
+      <source:markdown>Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/gYFKbLokLUQk-ZaMw2__WRKC7TY=/420x240/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg" length="235677" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/</guid>
+      <pubDate>Fri, 18 Dec 2026 21:53:20 +0000</pubDate>
+    </item>    <item>
+      <title>Perplexity&#39;s new agent collaborates with a medley of models</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816</link>
+      <description>
+        <![CDATA[Perplexity for Engineering adds to its namesake company's confusing product lineup]]>
+      </description>
+      <source:markdown>Perplexity for Engineering adds to its namesake company&#39;s confusing product lineup</source:markdown>
+      <dc:creator>Thomas Claburn</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317829&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317816</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 18 Dec 2026 21:24:17 +0000</pubDate>
+    </item>    <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <description>
+        <![CDATA[Turns out LLMs are far better at pinning down problems when the clues are already in context]]>
+      </description>
+      <source:markdown>Turns out LLMs are far better at pinning down problems when the clues are already in context</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317825&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317820</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 18 Dec 2026 20:47:01 +0000</pubDate>
+    </item>    <item>
+      <title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
+      <link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/</link>
+      <description>
+        <![CDATA[An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]]]>
+      </description>
+      <source:markdown>An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, \[…\]</source:markdown>
+      <dc:creator>Daniel Boyette</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1074385</guid>
+      <category>Research and Technology Mission Directorate</category>
+      <category>General</category>
+      <category>Glenn Research Center</category>
+      <category>Marshall Space Flight Center</category>
+      <category>Space Technology Mission Directorate</category>
+      <category>Technology</category>
+      <category>Technology for Space Travel</category>
+      <pubDate>Fri, 18 Dec 2026 20:21:49 +0000</pubDate>
+    </item>    <item>
+      <title>The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914</title>
+      <link>https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/</link>
+      <description>
+        <![CDATA[Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados]]>
+      </description>
+      <source:markdown>Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/N6OBI-QtW6j40QF92t-AT37ZUW0=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png" length="799250" type="image/png" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:36:48 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Takes Quantum Communications to Skies</title>
+      <link>https://www.nasa.gov/aeronautics/quantum-communications-first/</link>
+      <description>
+        <![CDATA[In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]]]>
+      </description>
+      <source:markdown>In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum \[…\]</source:markdown>
+      <dc:creator>Diana Fitzgerald</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1074930</guid>
+      <category>Aeronautics</category>
+      <category>Ames Research Center</category>
+      <category>Armstrong Flight Research Center</category>
+      <category>Glenn Research Center</category>
+      <category>Research and Technology Mission Directorate</category>
+      <pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
+    </item>    <item>
+      <title>&#39;Grand Theft Auto VI&#39; Made Video Game History. Now, the French National Library Will Preserve Its Development Materials &#39;Like a Writer&#39;s Drafts&#39;</title>
+      <link>https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/</link>
+      <description>
+        <![CDATA[The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust]]>
+      </description>
+      <source:markdown>The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/LBN5-qWmtgNCxBl-O8YFpmenhD0=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg" length="205657" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/</guid>
+      <pubDate>Fri, 18 Dec 2026 18:52:32 +0000</pubDate>
+    </item>    <item>
+      <title>Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop</title>
+      <link>https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773</link>
+      <description>
+        <![CDATA[Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon]]>
+      </description>
+      <source:markdown>Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon</source:markdown>
+      <dc:creator>Connor Jones</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=229535&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317773</guid>
+      <category>security</category>
+      <pubDate>Fri, 18 Dec 2026 18:06:04 +0000</pubDate>
+    </item>    <item>
+      <title>Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?</title>
+      <link>https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/</link>
+      <description>
+        <![CDATA[Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes]]>
+      </description>
+      <source:markdown>Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/k15wdON9hflGm6YJBtiqhyCV6ng=/420x240/filters:focal(2596x1731:2597x1732)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cd/38/cd3819e3-40ab-45df-af6d-36362fa7e15d/neanderthal.jpg" length="1430045" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:35:54 +0000</pubDate>
+    </item>    <item>
+      <title>Space Station Festivities</title>
+      <link>https://www.nasa.gov/image-article/space-station-festivities/</link>
+      <description>
+        <![CDATA[NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. 14, 2026. Image credit: NASA]]>
+      </description>
+      <source:markdown>NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1074158</guid>
+      <category>International Space Station (ISS)</category>
+      <pubDate>Fri, 18 Dec 2026 17:10:13 +0000</pubDate>
+    </item>    <item>
+      <title>Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom</title>
+      <link>https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/</link>
+      <description>
+        <![CDATA[<p>One month after introducing the Librem 5 v2, Purism shares its progress, latest improvements, and vision for the latest version of privacy-first Linux smartphone powered by RISC-V and building a powerful alternative to Big Tech.</p>
+        <p>The post <a href="https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/">Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom</a> appeared first on <a href="https://puri.sm/">Purism</a>.</p>]]>
+      </description>
+      <source:markdown>One month after introducing the Librem 5 v2, Purism shares its progress, latest improvements, and vision for the latest version of privacy-first Linux smartphone powered by RISC-V and building a powerful alternative to Big Tech.
+
+The post [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom](https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/) appeared first on [Purism](https://puri.sm/).</source:markdown>
+      <dc:creator>Purism</dc:creator>
+      <guid isPermaLink="false">cid://https://puri.sm/?p=87660</guid>
+      <category>Customer Satisfaction</category>
+      <category>Librem 5 v2</category>
+      <category>Privacy</category>
+      <category>Consumer Privacy</category>
+      <category>cybersecurity</category>
+      <category>development</category>
+      <category>Newsletter and status updates</category>
+      <category>Product or service launch</category>
+      <pubDate>Fri, 18 Dec 2026 17:00:30 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Dragonfly Gears Up to Probe Titan, Element by Element</title>
+      <link>https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/</link>
+      <description>
+        <![CDATA[Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]]]>
+      </description>
+      <source:markdown>Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:56:28 +0000</pubDate>
+    </item>    <item>
+      <title>If Google can turn off AI Overviews for school kids, what about the rest of us?</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788</link>
+      <description>
+        <![CDATA[The EFF wants to know]]>
+      </description>
+      <source:markdown>The EFF wants to know</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=258252&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317788</guid>
+      <category>ai and ml</category>
+      <pubDate>Fri, 18 Dec 2026 16:55:00 +0000</pubDate>
+    </item>    <item>
+      <title>Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</title>
+      <link>https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779</link>
+      <description>
+        <![CDATA[AI biz enlists scientists to test hundreds of unproven theories about the natural world]]>
+      </description>
+      <source:markdown>AI biz enlists scientists to test hundreds of unproven theories about the natural world</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317783&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317779</guid>
+      <category>science</category>
+      <pubDate>Fri, 18 Dec 2026 16:23:46 +0000</pubDate>
+    </item>    <item>
+      <title>EIC: Earth Science Technology Office</title>
+      <link>https://science.nasa.gov/svs/eic-earth-science-technology-office/</link>
+      <description>
+        <![CDATA[The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]]]>
+      </description>
+      <source:markdown>The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/svs/eic-earth-science-technology-office/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Announces New Awards for 11 Innovative Aerospace Concepts</title>
+      <link>https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/</link>
+      <description>
+        <![CDATA[NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]]]>
+      </description>
+      <source:markdown>NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions \[…\]</source:markdown>
+      <dc:creator>Loura Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1073752</guid>
+      <category>NASA Innovative Advanced Concepts (NIAC) Program</category>
+      <category>Research and Technology Mission Directorate</category>
+      <category>Space Technology Mission Directorate</category>
+      <category>Technology</category>
+      <pubDate>Fri, 18 Dec 2026 15:42:24 +0000</pubDate>
+    </item>    <item>
+      <title>Venus Atmosphere and Cloud Particle Sample Return for Astrobiology</title>
+      <link>https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/</link>
+      <description>
+        <![CDATA[Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]]]>
+      </description>
+      <source:markdown>Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is \[…\]</source:markdown>
+      <dc:creator>Loura Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1065047</guid>
+      <category>NIAC Studies</category>
+      <pubDate>Fri, 18 Dec 2026 15:27:54 +0000</pubDate>
+    </item>    <item>
+      <title>Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives</title>
+      <link>https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/</link>
+      <description>
+        <![CDATA[Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology]]>
+      </description>
+      <source:markdown>Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists&#39; understanding of mammalian physiology</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/jubr5AkxmVCc4Rq0WaqlGvdfqwY=/420x240/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/45/73/45732efe-deb8-4a4e-a507-bc500326b048/6257901626_bf091c1ce9_o.webp" length="24108" type="image/webp" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
       <title>Why Does Nature Rhyme?</title>
       <link>https://www.quantamagazine.org/why-does-nature-rhyme-20261218/</link>
       <description>
@@ -167,9 +463,9 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <title>Three critical VMware vulns allow attackers to execute code on the host</title>
       <link>https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592</link>
       <description>
-        <![CDATA[One’s a VM escape made possibly by a virtual SVGA device]]>
+        <![CDATA[One’s a VM escape made possible by a virtual SVGA device]]>
       </description>
-      <source:markdown>One’s a VM escape made possibly by a virtual SVGA device</source:markdown>
+      <source:markdown>One’s a VM escape made possible by a virtual SVGA device</source:markdown>
       <dc:creator>Simon Sharwood</dc:creator>
       <enclosure url="https://image.theregister.com/?imageId=5305212&#38;width=800" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5317592</guid>
@@ -7939,217 +8235,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</guid>
       <category>APOD</category>
       <pubDate>Sat, 28 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Smartphone shipments face another bleak year before modest 2028 comeback</title>
-      <link>https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580</link>
-      <description>
-        <![CDATA[Counterpoint forecasts another 6% shipment drop in 2027, with volumes still below 2025 levels by decade's end]]>
-      </description>
-      <source:markdown>Counterpoint forecasts another 6% shipment drop in 2027, with volumes still below 2025 levels by decade&#39;s end</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5228637&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312580</guid>
-      <category>personal tech</category>
-      <pubDate>Fri, 27 Nov 2026 15:33:00 +0000</pubDate>
-    </item>    <item>
-      <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
-      <link>https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/</link>
-      <description>
-        <![CDATA[NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion [&#8230;]]]>
-      </description>
-      <source:markdown>NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion \[…\]</source:markdown>
-      <dc:creator>HQ Web Team</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1067991</guid>
-      <category>Andre Douglas</category>
-      <category>Artemis 3</category>
-      <category>Kennedy Space Center</category>
-      <pubDate>Fri, 27 Nov 2026 15:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s NG-25 Mission to Launch Pioneering Space Crops Research</title>
-      <link>https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</link>
-      <description>
-        <![CDATA[NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]]]>
-      </description>
-      <source:markdown>NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</guid>
-      <category>Biological &#38; Physical Sciences</category>
-      <category>International Space Station (ISS)</category>
-      <category>Science Mission Directorate</category>
-      <pubDate>Fri, 27 Nov 2026 14:22:00 +0000</pubDate>
-    </item>    <item>
-      <title>Bill for Birmingham&#39;s Oracle debacle reaches £128M</title>
-      <link>https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563</link>
-      <description>
-        <![CDATA[True cost may be much higher for delayed SAP replacement that helped bankrupt the city]]>
-      </description>
-      <source:markdown>True cost may be much higher for delayed SAP replacement that helped bankrupt the city</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=226632&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312563</guid>
-      <category>public sector</category>
-      <pubDate>Fri, 27 Nov 2026 14:03:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK government rejects national consultation on AI datacenters</title>
-      <link>https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501</link>
-      <description>
-        <![CDATA[Ministers point to project-level environmental checks as petition passes 39,000 signatures]]>
-      </description>
-      <source:markdown>Ministers point to project-level environmental checks as petition passes 39,000 signatures</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5289080&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312501</guid>
-      <category>off-prem</category>
-      <pubDate>Fri, 27 Nov 2026 12:38:00 +0000</pubDate>
-    </item>    <item>
-      <title>Lloyds and Bank of Scotland apps fall over on payday</title>
-      <link>https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566</link>
-      <description>
-        <![CDATA[Black horse down (again), this time on Black Friday]]>
-      </description>
-      <source:markdown>Black horse down (again), this time on Black Friday</source:markdown>
-      <dc:creator>Jude Karabus</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=227132&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312566</guid>
-      <category>applications</category>
-      <pubDate>Fri, 27 Nov 2026 12:01:27 +0000</pubDate>
-    </item>    <item>
-      <title>Europe&#39;s AI sovereignty push: Lots of cloud, not much silver lining</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120</link>
-      <description>
-        <![CDATA[Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia]]>
-      </description>
-      <source:markdown>Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5240668&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312120</guid>
-      <category>ai and ml</category>
-      <pubDate>Fri, 27 Nov 2026 11:32:00 +0000</pubDate>
-    </item>    <item>
-      <title>AI boom leaves network operators waiting up to 18 months for kit</title>
-      <link>https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366</link>
-      <description>
-        <![CDATA[Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN]]>
-      </description>
-      <source:markdown>Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=255652&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312366</guid>
-      <category>networks</category>
-      <pubDate>Fri, 27 Nov 2026 10:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>British social security system techies yank services offline following &#39;cyber incident&#39;</title>
-      <link>https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522</link>
-      <description>
-        <![CDATA[Pensioners assured their funds will arrive as normal]]>
-      </description>
-      <source:markdown>Pensioners assured their funds will arrive as normal</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=249560&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312522</guid>
-      <category>security</category>
-      <pubDate>Fri, 27 Nov 2026 10:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>Royal Navy orders £142M in minehunting drones from US supplier</title>
-      <link>https://www.theregister.com/offbeat/2026/11/27/royal-navy-orders-142m-in-minehunting-drones-from-us-supplier/5312291</link>
-      <description>
-        <![CDATA[Huntington Ingalls Industries lands deal despite MoD pledge to buy British wherever possible]]>
-      </description>
-      <source:markdown>Huntington Ingalls Industries lands deal despite MoD pledge to buy British wherever possible</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312295&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312291</guid>
-      <category>offbeat</category>
-      <pubDate>Fri, 27 Nov 2026 09:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Feeling more anxious? Researchers may know what’s driving it</title>
-      <link>https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz</link>
-      <description>
-        <![CDATA[Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty. <br/><br/><strong>If you liked this episode, check out our episode on the </strong><a href="http://lnk.to/gEf2HE"target="_blank"   ><strong>science of healthy screen time</strong></a><strong>.</strong><br/><br/><em>Interested in more science in the news? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>.</em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
-
-**If you liked this episode, check out our episode on the** [**science of healthy screen time**](http://lnk.to/gEf2HE) **.**
-
-_Interested in more science in the news? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f81c2e92-6cdd-4427-9cb7-dd5880f568d0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=f81c2e92-6cdd-4427-9cb7-dd5880f568d0&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6044623&#38;p=510351&#38;d=657&#38;size=10524674" length="10524674" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://fafc9091-06dd-4b54-bcc6-98ce67ae736e</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Support team put in an emergency order for vodka – lots of vodka – to bring PCs back online</title>
-      <link>https://www.theregister.com/on-prem/2026/11/27/support-team-put-in-an-emergency-order-for-vodka-lots-of-vodka-to-bring-pcs-back-online/5312283</link>
-      <description>
-        <![CDATA[Some clean-up jobs need powerful stuff]]>
-      </description>
-      <source:markdown>Some clean-up jobs need powerful stuff</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312288&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312283</guid>
-      <category>on-prem</category>
-      <pubDate>Fri, 27 Nov 2026 07:34:00 +0000</pubDate>
-    </item>    <item>
-      <title>AWS adds virtual iPhones to its cloud</title>
-      <link>https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457</link>
-      <description>
-        <![CDATA[Emulating Android, too, but offers just two handsets and one tablet]]>
-      </description>
-      <source:markdown>Emulating Android, too, but offers just two handsets and one tablet</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312462&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312457</guid>
-      <category>off-prem</category>
-      <pubDate>Fri, 27 Nov 2026 05:13:32 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 27 – The Moon Watchers</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/</guid>
-      <category>APOD</category>
-      <pubDate>Fri, 27 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Shivelyuch Socked In</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</link>
-      <description>
-        <![CDATA[A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.]]>
-      </description>
-      <source:markdown>A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/</guid>
-      <category>Earth Observatory</category>
-      <category>Landsat 9</category>
-      <category>Volcanoes</category>
-      <pubDate>Fri, 27 Nov 2026 05:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>Free e-government platform that serves two billion people in ten countries has critical SQL injection bug</title>
-      <link>https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449</link>
-      <description>
-        <![CDATA[India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data]]>
-      </description>
-      <source:markdown>India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312454&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312449</guid>
-      <category>security</category>
-      <pubDate>Fri, 27 Nov 2026 01:19:31 +0000</pubDate>
-    </item>    <item>
-      <title>The token factory never sleeps</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/27/sponsored-the-token-factory-never-sleeps/5311612</link>
-      <description>
-        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED FEATURE:</span> Agentic AI turns inference into a round-the-clock production job. Here's what it takes to keep the tokens flowing in the datacenter you already have.]]>
-      </description>
-      <source:markdown>SPONSORED FEATURE: Agentic AI turns inference into a round-the-clock production job. Here&#39;s what it takes to keep the tokens flowing in the datacenter you already have.</source:markdown>
-      <dc:creator>Robin Birtstone</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5311615&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5311612</guid>
-      <category>ai and ml</category>
-      <pubDate>Fri, 27 Nov 2026 01:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

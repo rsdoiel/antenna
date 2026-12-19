@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Fri, 18 Dec 2026 07:08:00 GMT
+pubDate: Fri, 18 Dec 2026 22:45:53 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Fri, 18 Dec 2026 14:50:03 GMT
-itemCount: 54
+dateModified: Sat, 19 Dec 2026 14:54:33 GMT
+itemCount: 53
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [Java für RISC OS](http://riscosblog.huber-net.de/2026/12/java-fuer-risc-os/)
+
+via Hubersn RISC OS blog · 2026-12-18
+
+Bei diesem Blog-Post-Titel werden die Älteren denken: ah ja, damals „Levelling the playing field“ (Titel eines Java-Artikels im Clan Acorn-Magazin um 1996/1997), als Java 1.0.2 für RISC OS rauskam, dann Chockchino, das Java 1.1 versprach (was damals für viele Home-Banking-Systeme im Browser notwendig war – ich sag‘ mal „Applets“) und nie erschien, und final die nie erfüllte Hoffnung auf Java 1.2, bei Acorn in Entwicklung, aber bei Beta 4 in unfertigem Zustand stecken geblieben. Schade …[Read More →](http://riscosblog.huber-net.de/2026/12/java-fuer-risc-os/)
+
+## [Baldur’s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
+
+via Digital Antiquarian · 2026-12-18, updated 2026-12-19
+
+This article tells part of the story of the Infinity Engine games. Baldur’s Gate II was a classic case of scoping just running out of control. It got content packed in and packed in and packed in, because we were always adding stuff. If you had this area, it was, like, “Well, fill it up \[…\]
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits introduces AndroLink](http://www.iconbar.com/comments/rss/news2448.html)
 
@@ -24,7 +36,7 @@ What does this look like to you?, A wild ride, The dumbest soup pack I have ever
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-18
+via Linux Magazine · 2026-12-17, updated 2026-12-19
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -42,7 +54,7 @@ Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-18
+via Linux Magazine · 2026-12-16, updated 2026-12-19
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -54,7 +66,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-18
+via Linux Magazine · 2026-12-14, updated 2026-12-19
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -78,7 +90,7 @@ TeaBASIC v0.11.
 
 ## [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/)
 
-via Digital Antiquarian · 2026-12-11
+via Digital Antiquarian · 2026-12-11, updated 2026-12-19
 
 Opus 8: The Two Gentlemen of Verona
 
@@ -102,7 +114,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-18
+via Linux Magazine · 2026-12-09, updated 2026-12-19
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -174,13 +186,13 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-18
+via Linux Magazine · 2026-12-04, updated 2026-12-19
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
 ## [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
 
-via Digital Antiquarian · 2026-12-04, updated 2026-12-11
+via Digital Antiquarian · 2026-12-04, updated 2026-12-19
 
 This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur’s Gate II, I went, “Oh, my gosh.” There was so much to choose from right out of the chute. Perhaps because I’m involved in so many different things, my attention \[…\]
 
@@ -192,7 +204,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-18
+via Linux Magazine · 2026-12-03, updated 2026-12-19
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -222,13 +234,13 @@ It’s that time of year when people throw up decorations and become all festive
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-18
+via Linux Magazine · 2026-12-02, updated 2026-12-19
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-18
+via Linux Magazine · 2026-12-02, updated 2026-12-19
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -1328,22 +1340,4 @@ via FreeDOS News · 2026-11-28, updated 2026-12-10
 via Icon Bar, RISC OS News · 2026-11-28
 
 Some things we noticed this month. What did you see?
-
-## [b.log 2026/11/27 - Expression evaluation, Cheeseburger, Mars madness.](https://heyrick.eu/blog/entry/20261127)
-
-via Richard Murray's blog · 2026-11-27, updated 2026-12-17
-
-Expression evaluation, Cheeseburger, Mars madness.
-
-## [This Week on The Analog Antiquarian](https://www.filfre.net/2026/11/this-week-on-the-analog-antiquarian/)
-
-via Digital Antiquarian · 2026-11-27, updated 2026-12-07
-
-The Rhythm of Life
-
-## [Desk updated and rehomed](https://www.riscository.com/2026/desk-updated-rehomed/)
-
-via RiscOS Story · 2026-11-27, updated 2026-12-07
-
-RISC OS developers who use Desk for their projects can now update their bookmarks to find the library in its new home – and along with the move, there have been some updates, bringing Desk up to version 3.3.0. A library is a set of (often pre-compiled) functions, definitions, and other resources that is designed not just for use in a single piece of software, but for repeated use in different projects. This allows a programmer to save a certain amount of unnecessary effort when writing functions that may be…
 

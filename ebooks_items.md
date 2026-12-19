@@ -1,18 +1,24 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Wed, 16 Dec 2026 16:32:20 GMT
+pubDate: Fri, 18 Dec 2026 19:00:10 GMT
 aggregateOf: "ebooks.md"
-dateModified: Thu, 17 Dec 2026 14:52:05 GMT
-itemCount: 7
+dateModified: Sat, 19 Dec 2026 14:54:45 GMT
+itemCount: 8
 generator: antenna/0.2.3
 ---
 
 # eBooks
 
+## [Outdoor Pastimes of an American Hunter](https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter)
+
+via Standard Books · 2026-12-18
+
+US President Theodore Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.
+
 ## [Mehalah](https://standardebooks.org/ebooks/sabine-baring-gould/mehalah)
 
-via Standard Books · 2026-12-16
+via Standard Books · 2026-12-16, updated 2026-12-18
 
 A young woman is forced into an unhappy marriage.
 

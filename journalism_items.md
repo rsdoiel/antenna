@@ -1,14 +1,164 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Fri, 18 Dec 2026 03:42:07 GMT
+pubDate: Fri, 18 Dec 2026 15:33:52 GMT
 aggregateOf: "journalism.md"
-dateModified: Fri, 18 Dec 2026 14:48:27 GMT
-itemCount: 389
+dateModified: Sat, 19 Dec 2026 14:53:12 GMT
+itemCount: 408
 generator: antenna/0.2.3
 ---
 
 # Student Paper
+
+## [The boss has to use the bot](https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+If you’ve worked in a news org, you’ve likely seen a boss eager to praise new technology in public while barely touching it in private. Years ago, when Facebook actually pushed traffic our way, plenty of publishers and CEOs relished the extra eyeballs. They didn’t bother to tweet or post themselves. They left that to...
+
+## [2027 will see a slew of young audience strategies — and many may fail](https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+If journalism were to triage its problems for 2027, it would be hard-pressed to pick the most urgent challenge. Generative AI has seen search traffic, as it existed in the last decade, evaporate; authoritarianism and pressure on independent journalism have only intensified; and news publishers continue to be hit not just by the economics of...
+
+## [We’ll see if local TV news can work independent and online](https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+If anyone can find out whether the local TV news format can thrive independently on a platform like Substack, YouTube, or something else in a large American city, it’s Denver news anchor Kyle Clark of KUSA 9NEWS. Because of a recent corporate media takeover of his station’s parent company, it could happen as early as...
+
+## [News orgs’ cybersecurity gets tested](https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+It’s a nightmare scenario. An email from an anonymous address, threatening to leak sensitive newsroom communications unless you pay up. Or, worse than that, a sudden deluge of texts, emails and Slack messages becomes public without warning, laying bare every intimate detail of the newsgathering and editing process. As newsrooms come under increasing financial pressure...
+
+## [When fake can be true and real can be false, fact-checkers must evolve](https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Over the last 20 years, fact-checkers around the world have put in a huge amount of time and effort into developing methodologies, establishing transparency criteria, and creating classification schemes. True, false, misleading, partially false, out of context: we’ve actually built an entire professional lexicon. As the founder of Agência Lupa in Brazil and former associate...
+
+## [Exiled media will test whether news can travel home as a remittance](https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Last year in this space, I argued that exiled media would have to leave grant dependency behind. Near the end of that piece, almost in passing, I used the phrase “information remittances.” I have spent much of 2026 trying to work out whether that phrase is a business model, a fundraising message, or just a...
+
+## [Media organizations will begin treating everyone as fully deserving of their personhood](https://www.niemanlab.org/2026/12/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+A Black British professor died this year. Many people reading this have probably forgotten his name. He was called Jason Atta Kwei Arday, and he was a professor of sociology of education at Cambridge University. Professor Arday died after what many — me included — saw as “a racist feeding frenzy” both in the U.K....
+
+## [Journalism will begin to review its ethics](https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+“A nation’s journalism cannot exceed the limits permitted by the society; on the other hand, it cannot lag very far behind.” So wrote American media ethicist and journalism scholar John Calhoun Merrill in 1976. The second half of that quote is particularly important today, as trust in traditional media sources continues to erode. The explanations...
+
+## [The barbell effect is catching up with your journalism career. Don’t get stuck in the middle.](https://www.niemanlab.org/2026/12/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+In the 1970s, Sears sold everything to everybody from more than 3,500 department stores in the U.S. and worldwide. Today, five are left. Shoppers didn’t stop buying. They split between e-commerce and bespoke boutiques, and the middle, where department stores operated, hollowed out. Economists call this the barbell effect. Last year, Shuwei Fang argued that...
+
+## [Immigrant newsrooms become civic infrastructure](https://www.niemanlab.org/2026/12/immigrant-newsrooms-become-civic-infrastructure/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+When I was forced to flee Afghanistan in 2021, as a journalist, I thought the most urgent information crisis I would face in exile would be centered on the country I had left behind. Soon after settling in California and beginning a new chapter of my life, I encountered a different kind of information crisis...
+
+## [Press freedom groups will have to start writing code](https://www.niemanlab.org/2026/12/press-freedom-groups-will-have-to-start-writing-code/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+For much of the past decade, mercenary spyware defined the digital threat to independent journalists. Tools like Pegasus and Predator were expensive, and forensic researchers and reporters helped expose how they were used. Those tools still pose a threat. In 2027, the bigger story will be scale. AI makes familiar attacks cheaper, faster, and more...
+
+## [We’ll stop talking about saving journalism and start talking about informing people](https://www.niemanlab.org/2026/12/well-stop-talking-about-saving-journalism-and-start-talking-about-informing-people/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+When do we stop talking so much about saving journalism and start talking more about informing people? I hope 2027 is the year. I say this as someone who has spent much of her professional life trying to sustain journalism. I’ve helped build organizations and raise millions of dollars to do just that. I believe...
+
+## [Fellowships stop leaving great journalists behind](https://www.niemanlab.org/2026/12/fellowships-stop-leaving-great-journalists-behind/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+I love money. I love a paid invoice, a fresh direct deposit, and the delight and relief of knowing I have money to spend on shelved ideas. There’s a culture in the journalism industry where talking about money is frowned upon under the guise of we should be doing this work for the love of...
+
+## [The mushy middle won’t survive the AI era](https://www.niemanlab.org/2026/12/the-mushy-middle-wont-survive-the-ai-era/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Not long ago, a point-and-shoot camera sat in nearly every kitchen drawer. It was the right tool for the job: small, affordable, and good enough for birthdays and beach trips. Then the iPhone arrived, cheaper and easier and good enough for most of what people needed, and it picked off the bottom of the market....
+
+## [Great newsroom AI leaders zero in on the unsexy stuff](https://www.niemanlab.org/2026/12/great-newsroom-ai-leaders-zero-in-on-the-unsexy-stuff/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+The most effective newsroom AI leaders in 2027 will spend less time chasing the next flashy AI solution and more time in company-wide collaboration on the behind-the-scenes plumbing that empowers the journalists who understand their jobs best. This infrastructure work might not win any awards. It makes terrible banter at the holiday party. But it’s...
+
+## [Who will pay for the information AI cannot produce?](https://www.niemanlab.org/2026/12/who-will-pay-for-the-information-ai-cannot-produce/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+The relationship between journalism and generative AI is becoming contradictory. In today’s media environment, AI-powered search engines and chatbots have become new sources of information. In the meantime, news organizations’ website referral traffic is declining and threatening their access to audiences and the very revenue they depend on. But news organizations and AI companies cannot...
+
+## [No fate but the one we make](https://www.niemanlab.org/2026/12/no-fate-but-the-one-we-make/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+In the fast-paced world of AI and its impact on media, 2023 was the year of the chat. 2024 was the year of multimodal output. 2025 was the year of agentic workflows. 2026 was the year of vibe coding. While I can’t give that succinct a vision for 2027, I do believe it will be...
+
+## [Permission is the new bottleneck](https://www.niemanlab.org/2026/12/permission-is-the-new-bottleneck/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+The whole world has rightfully obsessed over AI for the past four years. We’ve witnessed shiny new roles like Chief AI Officer, a niche AI tool for every imaginable task, and trillion dollar IPOs. I work in media, and every newsroom on the planet has had access to the same frontier tools as me —...
+
+## [Publishers embrace the role of community connector](https://www.niemanlab.org/2026/12/publishers-embrace-the-role-of-community-connector/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Making and serving food and assembling menstruation hygiene kits alongside community members you cover every day is not something I learned in journalism school. But those things are key parts of the work of The Platia in Philadelphia. Founded by Annemarie Dooling a year ago, the outlet’s mission is to “use information as harm reduction,...
+
+## [Mainstream antisemitism reporting is changing, but there’s still work to do](https://www.niemanlab.org/2026/12/mainstream-antisemitism-reporting-is-changing-but-theres-still-work-to-do/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+As American public opinion on Israel has changed rapidly in the past few years, propelling several candidates with backgrounds in the Palestine solidarity movement into high office, there’s been a subtle shift in how mainstream news outlets are covering antisemitism and Jewish politics. Previously, journalists often relied primarily on Jewish establishment organizations, like the Anti-Defamation...
+
+## [Newsrooms repeat the mistakes of the programmatic advertising era](https://www.niemanlab.org/2026/12/newsrooms-repeat-the-mistakes-of-the-programmatic-advertising-era/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Even after a year of incredible — and sometimes disturbing — advances in AI, I still haven’t found a reason to drop my skepticism about the impact AI will have on high-quality local news. That’s not to say we at The Daily Memphian don’t use AI. We do. But we don’t use it in what...
+
+## [The year of using AI to tailor the news](https://www.niemanlab.org/2026/12/the-year-of-using-ai-to-tailor-the-news/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+We have long known that tailoring information to its intended audience can make it more impactful. For example, health information and product advertising are more effective when they cater to a person’s background and circumstances. And if I knew more about you, I would have chosen better examples to show you how tailoring can matter....
+
+## [We can’t automate emotional support](https://www.niemanlab.org/2026/12/we-cant-automate-emotional-support/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+In 2026, corporations invested $177 billion in AI implementation and adoption, with the main focus on how to integrate this technology into workflows to simplify, automate, and improve processes. The media is not an exception, and this year we’ve seen further layoffs due to AI use and growing debate about the prospect of robot newsrooms....
+
+## [Archives will become a living asset to journalism and the world](https://www.niemanlab.org/2026/12/archives-will-become-a-living-asset-to-journalism-and-the-world/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+I recently went on a journey to re-digitize decades of journalism material I’d created, across many formats including ones no longer used. I’m just beginning to sort through what I found, some artifacts of my own reporting, and some secondary artifacts from appearances, like co-moderating a presidential debate on Fox News. There’s also the analog...
+
+## [The people everyone already knows will make room for new voices](https://www.niemanlab.org/2026/12/the-people-everyone-already-knows-will-make-room-for-new-voices/)
+
+via Nieman Journalism Lab · 2026-12-18
+
+Change is a dialectic process. When real-world factors or transformative inventions emerge — the internet, a stock market crash, a pandemic, generative AI — we, as an industry, are forced to react. Thousands of individual responses, and a handful of coordinated ones, create a shift in the way our field operates. This establishes a new...
 
 ## [UCLA women’s basketball seeks bounce-back weekend against South Carolina, Texas](https://dailybruin.com/2026/12/17/ucla-womens-basketball-seeks-bounce-back-weekend-against-south-carolina-texas/)
 
@@ -20,31 +170,31 @@ No.
 
 ## [Fact-checkers get the AI programmer treatment](https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/)
 
-via Nieman Journalism Lab · 2026-12-17
+via Nieman Journalism Lab · 2026-12-17, updated 2026-12-18
 
 The weekend before Thanksgiving, I took 82 recent images from X, many of dubious provenance, and fed them into an AI-based fact-checking process I had built, set to process them overnight. As I made my coffee the next morning, the task was just finishing up. Scanning the work, it was nothing short of incredible. It...
 
 ## [Journalists will rethink the categories of “liberal” and “the left”](https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/)
 
-via Nieman Journalism Lab · 2026-12-17
+via Nieman Journalism Lab · 2026-12-17, updated 2026-12-18
 
 2027 will be the year, I hope, that journalists — and all political communicators — start treating the terms “liberal” and “the left” as arguments that need to be made, not self-evident categories to default to. The Trump White House spent 2025 through 2026 minting liberals by trolling opponents into states of agitation and outrage....
 
 ## [The year newsrooms lawyer up or get lawyered](https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered/)
 
-via Nieman Journalism Lab · 2026-12-17
+via Nieman Journalism Lab · 2026-12-17, updated 2026-12-18
 
 The most important decisions impacting how we experience American journalism next year may not be made by reporters and editors, but by lawyers and judges. I’ve worked across many newsrooms where conversations with legal counsel often happen near, if not at, the end of a very long editorial process. But let’s be clear: newsrooms are...
 
 ## [Let’s build a corporation for public-spirited AI](https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai/)
 
-via Nieman Journalism Lab · 2026-12-17
+via Nieman Journalism Lab · 2026-12-17, updated 2026-12-18
 
 The Corporation for Public Broadcasting is gone. We are on a glide path to Google Zero. And broadcast as we knew it may be dying. We are limping toward the end of the digital media era. The past 25 years have been a disaster for journalism and for our democracy. What comes next is an...
 
 ## [Disinformation reporters can take a break from their beat](https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat/)
 
-via Nieman Journalism Lab · 2026-12-17
+via Nieman Journalism Lab · 2026-12-17, updated 2026-12-18
 
 When I started reporting on the disinformation beat more than a decade ago, my work detailing the online activity of extremists and troublemakers was often lonely and most of it never saw the light of day. I used to say that much of that reporting, which involved hanging out in the spaces where the alt-right,...
 
@@ -2538,47 +2688,4 @@ _This post was updated Nov. 29 at 11:20 p.m._
 With less than 10 minutes left on the clock, it looked like the Bruins were going to be shut out to end their 2026 campaign.
 But after one reversed score, back-to-back goals from junior forward Kara Croone, a pair of scoreless overtimes and a game-deciding penalty kick, Friday afternoon’s game was anything but a quiet exit.
 After conceding a goal almost immediately after kickoff, No.
-
-## [UCLA men’s basketball beats Georgetown, places 3rd at Rady Children’s Invitational](https://dailybruin.com/2026/11/27/ucla-mens-basketball-beats-georgetown-places-3rd-at-rady-childrens-invitational/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-27, updated 2026-11-30
-
-_This post was updated Nov. 29 at 10:59 p.m._
-SAN DIEGO – After suffering his first loss of the season on Thanksgiving, coach Mick Cronin said his older players were the team’s weakest links on defense.
-
-## [UCLA sends cease and desist letter to ASUCLA over trademark licensing rights](https://dailybruin.com/2026/11/27/ucla-sends-cease-and-desist-letter-to-asucla-over-trademark-licensing-rights/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-27, updated 2026-11-30
-
-_This post was updated Nov. 30 at 1:23 a.m._
-UCLA sent a cease and desist letter to ASUCLA amid a monthslong battle over the trademark licensing rights of the university’s logo, a UCLA spokesperson confirmed Wednesday.
-
-## [Regents hear public comment on testing, immigration enforcement concerns](https://dailybruin.com/2026/11/27/regents-hear-public-comment-on-testing-immigration-enforcement-concerns/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-27, updated 2026-11-29
-
-Students urged the UC Board of Regents at its November meeting to reject the proposed reinstatement of standardized testing in undergraduate admissions, confront alleged discrimination and address healthcare disparities.
-
-## [Jose Ugarte wins city council District 9 race](https://dailytrojan.com/2026/11/27/jose-ugarte-wins/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-27, updated 2026-12-13
-
-The community organizer eked out a narrow, 66-vote win in the district that includes University Park Campus.
-
-The post [Jose Ugarte wins city council District 9 race](https://dailytrojan.com/2026/11/27/jose-ugarte-wins/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Gallery: From taxidermy to telescopes, this UCLA science fair explores the universe](https://dailybruin.com/2026/11/26/gallery-from-taxidermy-to-telescopes-this-ucla-science-fair-explores-the-universe/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-27, updated 2026-11-29
-
-Parasites were ogled at and science was celebrated at the Nov. 8 Exploring Your Universe science fair.
-Over 16,000 registered for the 18th installment of the event, a day of science demonstrations and experiments led by more than 600 student volunteers in the Court of Sciences.
-
-## [Saint Mary’s serves UCLA men’s basketball first loss of the season on Thanksgiving](https://dailybruin.com/2026/11/26/saint-marys-serves-ucla-mens-basketball-first-loss-of-the-season-on-thanksgiving/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-27, updated 2026-11-29
-
-_This post was updated Nov. 27 at 11:22 a.m._
-SAN DIEGO – On Thursday afternoon in San Diego, the Gaels were serving it up.
-But instead of platters of mashed potatoes and stuffing, they were dishing out triples.
 

@@ -1,14 +1,166 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Fri, 18 Dec 2026 14:37:27 GMT
+pubDate: Sat, 19 Dec 2026 10:39:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Fri, 18 Dec 2026 14:50:09 GMT
-itemCount: 664
+dateModified: Sat, 19 Dec 2026 14:54:38 GMT
+itemCount: 672
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
+
+via The Register (UK I.T. News) · 2026-12-19
+
+Turntag is the tenth known strain of ICS malware
+
+## [British space worms splash down to help long-term space missions](https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706)
+
+via The Register (UK I.T. News) · 2026-12-19
+
+Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight
+
+## [APOD: 2026 December 19 – Pinhole Panorama Solargraph](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/)
+
+via NASA breaking news · 2026-12-19
+
+APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama \[…\]
+
+## [Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/)
+
+via NASA breaking news · 2026-12-19
+
+Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due \[…\]
+
+## [Space Technology Early Stage Innovations Smallsat Technology Partnerships Released](https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”
+
+## [Google at least tries to improve the Googlebook experience](https://www.osnews.com/story/146882/google-at-least-tries-to-improve-the-googlebook-experience/)
+
+via OS News · 2026-12-18
+
+Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they’re flying off the shelves, doubly so since they cost as much as a MacBook. Google is still trying though, and has released some updates to their new(ish) platform. The first big update came in November, and while it didn’t contain any new features, the list of bug fixes was considerable. The December update came recently, and does, in fact, contain new features, like adding gamepad support so you can play touchscreen Android games with a controller, which is one of those things you’d expect to be there from day one, but alas. It also contains improvements for managing windows and virtual desktops. You can now pin folders to the sidebar in the file manager, and they added support for SMB network shares, another one of those features that should’ve been there on release day. You can now remap the custom Google and quick key on the Googlebook keyboards, the lack of which would’ve driven me crazy for sure. The Text application has been redesigned, and gets some really basic features like a minimap, a status bar, syntax highlighting for more languages, and more. Resetting and disaster recovery have also been improved. On top of these two updates, there’s also an update to “Better Together”, the set of features pertaining to the integration between your Googlebook and your Android phone. I don’t know how many people genuinely bought a Googlebook, but if you did, it seems you’re getting at least a few updates before Google inevitably throws in the towel.
+
+## [Linux Mint 27 released, finally goes Wayland](https://www.osnews.com/story/146880/linux-mint-27-released-finally-goes-wayland/)
+
+via OS News · 2026-12-18
+
+I don’t normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint’s popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I’m making an exception for Mint 27. The move to Wayland finally adds a ton of features to Cinnamon, like one-to-one gestures, improved HiDPI support, improved fractional scaling, and much more. Aside from the move to Wayland, Mint 27 comes with a ton of new applications, like a new calendar, a dedicated system management application for lower-level settings, including panels for managing kernels and environment variables, a new terminal, a new system monitor, and much more. Cinnamon also got a bunch of new features aside from the move to Wayland, including a bunch of nice cosmetic touch-ups. This is a major release for Linux Mint, and it’s good to see that one of the more oft-recommended distributions for newcomers now uses Wayland.
+
+## [India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History](https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/)
+
+via Smithsonian Magazine · 2026-12-18
+
+Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country
+
+## [Perplexity's new agent collaborates with a medley of models](https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816)
+
+via The Register (UK I.T. News) · 2026-12-18
+
+Perplexity for Engineering adds to its namesake company's confusing product lineup
+
+## [Open-weight models as good as frontier LLMs for diagnosing outages](https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820)
+
+via The Register (UK I.T. News) · 2026-12-18
+
+Turns out LLMs are far better at pinning down problems when the clues are already in context
+
+## [NASA-Supported Mission to Test Cryogenic Propellant Technologies](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, \[…\]
+
+## [The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914](https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/)
+
+via Smithsonian Magazine · 2026-12-18
+
+Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados
+
+## [NASA Takes Quantum Communications to Skies](https://www.nasa.gov/aeronautics/quantum-communications-first/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum \[…\]
+
+## ['Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'](https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/)
+
+via Smithsonian Magazine · 2026-12-18
+
+The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust
+
+## [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
+
+via The Register (UK I.T. News) · 2026-12-18
+
+Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon
+
+## [Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?](https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/)
+
+via Smithsonian Magazine · 2026-12-18
+
+Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes
+
+## [Space Station Festivities](https://www.nasa.gov/image-article/space-station-festivities/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA
+
+## [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom](https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/)
+
+via Purism News · 2026-12-18, updated 2026-12-17
+
+One month after introducing the Librem 5 v2, Purism shares its progress, latest improvements, and vision for the latest version of privacy-first Linux smartphone powered by RISC-V and building a powerful alternative to Big Tech.
+
+The post [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom](https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/) appeared first on [Purism](https://puri.sm/).
+
+## [NASA’s Dragonfly Gears Up to Probe Titan, Element by Element](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July \[…\]
+
+## [If Google can turn off AI Overviews for school kids, what about the rest of us?](https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788)
+
+via The Register (UK I.T. News) · 2026-12-18
+
+The EFF wants to know
+
+## [Anthropic offers scientists $100 million to find out whether its AI is talking nonsense](https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779)
+
+via The Register (UK I.T. News) · 2026-12-18
+
+AI biz enlists scientists to test hundreds of unproven theories about the natural world
+
+## [EIC: Earth Science Technology Office](https://science.nasa.gov/svs/eic-earth-science-technology-office/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the \[…\]
+
+## [NASA Announces New Awards for 11 Innovative Aerospace Concepts](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions \[…\]
+
+## [Venus Atmosphere and Cloud Particle Sample Return for Astrobiology](https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/)
+
+via NASA breaking news · 2026-12-18, updated 2026-12-19
+
+Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is \[…\]
+
+## [Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives](https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/)
+
+via Smithsonian Magazine · 2026-12-18
+
+Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology
 
 ## [Why Does Nature Rhyme?](https://www.quantamagazine.org/why-does-nature-rhyme-20261218/)
 
@@ -102,7 +254,7 @@ Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ev
 
 via The Register (UK I.T. News) · 2026-12-18
 
-One’s a VM escape made possibly by a virtual SVGA device
+One’s a VM escape made possible by a virtual SVGA device
 
 ## [Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already](https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583)
 
@@ -380,13 +532,13 @@ After cost increases hurt margins, move brings 'a sustainable cloud service infr
 
 ## [FreeBSD 15.2 released, pkgbase now the default](https://www.osnews.com/story/146825/freebsd-15-2-released-pkgbase-now-the-default/)
 
-via OS News · 2026-12-16
+via OS News · 2026-12-16, updated 2026-12-18
 
 The FreeBSD team has released version 15.2, and as the version number implies, this isn’t a major, groundbreaking release. Still, it improves its post-quantum support, improved suspend/resume for Wi-Fi, the usual list of updated open source tools and components, and much more. The most important change in 15.2, however, is that base system packages are no longer in preview, but are now the recommended way of installing FreeBSD. Distribution sets are now legacy, and starting with FreeBSD 16.0, this installation option will be disabled by default. In case you’re unaware what this means: Installing FreeBSD with distribution sets is inflexible as the users must take all possible components available for the base system, whether they need them or not.  Creating minor release updates or security updates for the installed FreeBSD binaries was a separate process which required the Release Engineering Team and the Security Team to produce individual binary diffs. Instead, a packaged base system means that the base system is provided as a group of packages which can be managed using the package manager, pkg, similar to the way the Ports Collection is currently managed. Installing also becomes more flexible, thanks to the composable nature of packages (for example, users do not need to install the 32 bit support packages unless they are running legacy applications). Updating also becomes more sustainable for the Release Engineering Team and the Security Team as they can rely on users being able to update through pkg, which replaces whole packages, rather than by using freebsd-update which applies diffs. This significantly simplifies, speeds up, and improves the reliability of updating FreeBSD. ↫ The FreeBSD Foundation blog I definitely think this is an improvement, as it greatly simplifies managing a FreeBSD system, and since the FreeBSD team has been focusing a lot on general purpose computing lately, this move makes total sense. If you’re currently running an existing installation installed using the old method, you’ll have to perform a one-time migration using pkgbasify.
 
 ## [Realtime Linux beyond PREEMPT\_RT: a gentle introduction to Xenomai](https://www.osnews.com/story/146823/realtime-linux-beyond-preempt_rt-a-gentle-introduction-to-xenomai/)
 
-via OS News · 2026-12-16
+via OS News · 2026-12-16, updated 2026-12-18
 
 PREEMPT\_RT has been part of the mainline kernel since Linux v6.12. So is realtime on Linux a solved problem now? For many projects, yes. But PREEMPT\_RT is not the only way to turn Linux into a realtime operating system. In this post we give a gentle introduction to Xenomai. It takes a different route and puts a second, small realtime kernel next to Linux. We explain how this dual-kernel approach works, how to get a first program running, and where it differs from PREEMPT\_RT. Both Xenomai and PREEMPT\_RT have pros and cons. Depending on your use case, one or the other gives better results. The important point is that you know about both. ↫ Sigma star’s website This effort runs a realtime kernel called Cobalt alongside the Linux kernel, and as long as your realtime code path does not use any Linux system calls, it will continue to run in realtime. Cobalt offers its own system calls, CPU scheduler, device drivers, and IPC to make it possible for your realtime code to remain realtime, but Xenomai can gracefully move threads between the two “domains”, as it calls them, and inform you of such switches. Cobalt also offers four different userspace APIs – POSIX, VxWorks, pSOS, and its own Alchemy API – to facilitate in porting existing code and programs. They’re also already working on the next version of Xenomai, which sadly isn’t compatible with the current version, and they make it very clear that for most situations, Linux’ own PREEMPT\_RT is probably the most optimal choice, since it’s in mainline. Still, it’s an interesting idea.
 
@@ -646,13 +798,13 @@ Meet 'dynamic weird machine programming'
 
 ## [Microsoft drops BIOS support from Windows preview builds](https://www.osnews.com/story/146775/microsoft-drops-bios-support-from-windows-preview-builds/)
 
-via OS News · 2026-12-15, updated 2026-12-16
+via OS News · 2026-12-15, updated 2026-12-18
 
 Windows’ march towards ending support for machines with a BIOS instead of UEFI is about to reach a pretty clear point of no return. Starting in January 2027, Windows Insider Preview builds will drop support for the venerable BIOS. Starting in early January 2027, Windows Insider Preview builds will support only UEFI firmware. Devices that use Legacy BIOS, including Hyper-V Generation 1 virtual machines, will no longer be offered new builds, and new builds will not start up on these devices. ↫ Windows Blogs This shouldn’t come as a surprise. BIOS support was already marked as a deprecated feature by Microsoft, and recently, the company announced Windows Server 2028 would drop support for it as well. I don’t think there are many PCs left in use that are both capable of booting Windows 11 and do not have EFI; we’re over two decades into the transition from BIOS to EFI now, and I think it’s well past the point where Microsoft can take this step.
 
 ## [Oracle may kill VirtualBox](https://www.osnews.com/story/146772/oracle-may-kill-virtualbox/)
 
-via OS News · 2026-12-15, updated 2026-12-16
+via OS News · 2026-12-15, updated 2026-12-18
 
 Oracle is not done killing Sun products quite yet, as they still have a few things left from its acquisition of Sun that it’s still working on to this day. It seems that one of those vestiges is on the chopping block. Oracle VirtualBox hasn’t seen much vigor in recent years and even for the VirtualBox 7.2 series has just been seeing more and more point releases, currently at VirtualBox 7.2.22. With other virtualization solutions like Linux’s KVM taking the spotlight and with improved GPU support in the open-source virtualization stack replacing some of the former benefit of VirtualBox from years ago, there isn’t much modern advantage to VirtualBox. After being tipped off today by a Phoronix reader about VirtualBox development potentially ceasing, unfortunately, the outlook is dim for another open-source project under Oracle’s hands. ↫ Michael Larabel Now, technically speaking, Sun didn’t create VirtualBox, but got it through its own acquisition of InnoTek Systemberatung GmbH in 2008, two years before Oracle acquired Sun. VirtualBox has been languishing a bit lately, and if the above report is correct, it may be the end of the line for the venerable virtualisation software. With so many competing solutions, though, I wonder just how much sense it makes for any company – Oracle or not – to keep investing in VirtualBox. Every major operating systems comes with its own virtualisation technologies built right in now, after all. Even if Oracle kills VirtualBox, though, it won’t be the end. The main VirtualBox package has been open source under the GPL since 2010, so anyone interested in its continued existence could fork the code and keep it alive. There is, however, also a proprietary addon package for VirtualBox, which adds support for things like USB 2 and 3, NVMe drives, and so on – this component would have to be released as open source for the whole of VirtualBox as most people know it to continue to be developed by the community.
 
@@ -872,7 +1024,7 @@ Brings its serverless platform on-prem but only for big buyers
 
 ## [Making Windows Phone devices useful in 2026](https://www.osnews.com/story/146734/making-windows-phone-devices-useful-in-2026/)
 
-via OS News · 2026-12-15, updated 2026-12-16
+via OS News · 2026-12-15, updated 2026-12-18
 
 A hill I will die on: Windows Phone was the best mobile operating system. It was better than iOS, it was better than Android, but it failed because absolutely nobody made applications for it. Windows Phone might feel like a relic from a past long gone – and it is – but you can still make your Windows Phone devices useful in 2026. This guide covers the process of upgrading a supported Windows Phone 8.1 device to Windows 10 Mobile and jailbreaking it, together with installing an alternative app store and enabling Windows Phone 8.1 app support. ↫ Xyla There’s an additional guide for jailbreaking a supported Windows Phone 8.1 device and installing an alternative application store, this time without upgrading to Windows 10 Mobile. The word “supported” here means that the guides are for Lumia devices only, and don’t seem to cover any devices not made by Nokia or Microsoft. The guys are made by Xyla, and are very welcome for those of us trying to squeeze some more juice out of our favourite platform.
 
@@ -884,7 +1036,7 @@ We'll stream your screen to our AI model and operate your computer for you
 
 ## [Haiku’s November progress report](https://www.osnews.com/story/146731/haikus-november-progress-report/)
 
-via OS News · 2026-12-14, updated 2026-12-16
+via OS News · 2026-12-14, updated 2026-12-18
 
 Haiku’s November progress report is out, and going through the long list of changes, there doesn’t really seem to be any big-ticket items in there. There’s a reason for that, as the report explains: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or “fixed”, i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this “fair game”. ↫ Haiku Activity & Contract Report, November 2026 The report further notes that they are not a little bit behind on dealing with the deluge of bugs discovered by LLMs, but not by much and they don’t feel they can’t handle it. Haiku actually employs a developer, and he’s handling this boring grind – his words – so that other contributors aren’t forced to deal with it.
 
@@ -896,13 +1048,13 @@ Regional internet registry still faces 40 unresolved court cases
 
 ## [“How I made Plasma speak to you”](https://www.osnews.com/story/146729/how-i-made-plasma-speak-to-you/)
 
-via OS News · 2026-12-14, updated 2026-12-16
+via OS News · 2026-12-14, updated 2026-12-18
 
 Ritchie, a legally blind game developer, accessibility advocate, and KDE accessibility engineer, published a blog post detailing how they figured out how to make changing desktops in KDE accessible (as in, make the screenreader announce the change). I mean… how hard could it really be? Just listen for virtual desktop changes, grab the new name and maybe some other properties, and… speak it. That’s only a few lines of code. Of course that’s not including the code I’d need to write a KWin plugin, but even then, those aren’t exactly big. And surely, there’s a way to get a screen reader to speak when something in the background happens. We do it already for notification popups. Perhaps there is merit in having KWin do it too when you switch workspaces. Maybe, just maybe, the Linux accessibility stack will… just… behave… this time. Right? ↫ Ritchie “acidic light” It did, in fact, not behave.
 
 ## [DR DOS 9.0 Revision 1564 released, for some reason](https://www.osnews.com/story/146645/dr-dos-9-0-revision-1564-released-for-some-reason/)
 
-via OS News · 2026-12-14, updated 2026-12-16
+via OS News · 2026-12-14, updated 2026-12-18
 
 Apparently, a company called Whitehorn Ltd. Co. registered the DR DOS trademark in 2022, which had lapsed in the late ’90s. Trademark in hand, the company then did what they call a “clean-room re-implement” of DR DOS, and after a few months of beta testing, they just released DR DOS 9.0 Revision 1564. DR DOS dates back to 1988, when Digital Research shipped it as the sharper, more capable alternative to MS-DOS. Version 9.0 is a modern, all-new build, ready to run on everything from vintage PCs to today’s virtual machines. ↫ DR DOS website It comes with everything you’d expect of a DOS installation, and the company claims they focused on accuracy and compatibility for this release. They’re targeting retrocomputing and retrogaming enthusiasts, developers, and students and educators, which is about as much you can really do with DOS these days. It’s free, but not open source, so there’s no way to check the source code to figure out just how clean this supposed clean-room reimplementation really is – or how sloppy this is. I’m definitely a bit confused about this effort, since FreeDOS exists, and old DOS releases are widely and easily available, so I’m not entirely sure who this is for. Still, software doesn’t need a purpose, and if a bunch of people wanted to make this, that’s more than reason enough for it to exist.
 
@@ -1190,13 +1342,13 @@ APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissio
 
 ## [Visually Antiquated Graphical User Environment: a new CDE fork](https://www.osnews.com/story/146604/visually-antiquated-graphical-user-environment-a-new-cde-fork/)
 
-via OS News · 2026-12-11, updated 2026-12-16
+via OS News · 2026-12-11, updated 2026-12-18
 
 My love for CDE is not a secret, and to this day I’ve been hoping for the ancient desktop to be properly modernised – within reason – to make it easier to use in a modern environment, and perhaps entice some people to write new Motif applications again. Motif has been getting some renewed attention lately, and now it’s CDE’s turn. VAGUE is a fork of the Common Desktop Environment (CDE) that is explicitly no-AI. It is a desktop environment that has been dragged, kicking and screaming, into the modern Linux/UNIX landscape. As such, it has a visual style that some may call “dated”, and its use of technology like X.org may be seen as “obsolete”, but for us, this is comfort and it is home. ↫ VAGUE’s website VAGUE – the Visually Antiquated Graphical User Environment – is barely out the door at this point, but it’s already seen some worthwhile contributions. It comes from the same general circles as the Motif news I linked to above, so I have faith this project will be more than just an abandoned repository and a stale website. CDE is still being developed, somewhat, but the pace is slow and it doesn’t seem the project is particularly interested in making any potentially breaking changes. I hope VAGUE can move beyond that, because I desperately want a CDE and Motif environment that can make use of some of the niceties of modern computing, like support for modern icon formats and various useful FreeDesktop standards, like .desktop files and menu standards to make managing applications easier. Beyond that, it’d be great to get some affordances for things like HiDPI displays. That’s all dreams for now, though, but one may hope.
 
 ## [Hiren’s BootCD PE 2.0 released](https://www.osnews.com/story/146601/hirens-bootcd-pe-2-0-released/)
 
-via OS News · 2026-12-11, updated 2026-12-16
+via OS News · 2026-12-11, updated 2026-12-18
 
 Apparently, Hiren’s BootCD is still being actively developed, and the project just released a a major new version. The new version, 2.0.0, released this week and is said to be a complete rebuild that moves the project to a newer Windows 11 PE foundation. Alongside that there’s a redesigned desktop UX, improved hardware compatibility, and several new diagnostic and recovery utilities. It brings a Taskbar, a classic Start menu, File Explorer and Control Panel, making it feel more like a traditional Windows installation. It should also automatically pick up regional settings, keyboard layout, display resolution and scaling from the installed Windows environment. ↫ Sayan Sen at Neowin Version 2.0 also brings vastly improved hardware support for things like networking devices, storage drivers, and more, that you really want working in a recovery environment. It also contain a ton of additional utilities, like tools to manage the Windows bootloader, examine crash dumps, remote desktops, and more. Of course, it contains various diagnostic tools, Sysinternals applications, and more. I seem to remember Hiren’s BootCD was a favourite among system administrators in Windows environments, so it’s great to see a new release after almost ten years. I like that it just boots to a desktop now, which is kind of neat for the PE environment it’s based on.
 
@@ -1528,7 +1680,7 @@ PyTorch is victorious
 
 ## [You can still install the Window 7 versions of Solitaire and Minesweeper on Windows 11](https://www.osnews.com/story/146580/you-can-still-install-the-window-7-versions-of-solitaire-and-minesweeper-on-windows-11/)
 
-via OS News · 2026-12-10, updated 2026-12-16
+via OS News · 2026-12-10, updated 2026-12-18
 
 Remember when Windows came with Solitaire and Minesweeper? These two, as well as a few other games and playthings, were an expected part of Windows for a very long time. Their (possibly apocryphal) goal was to help people get used to using a mouse, but they became such popular staples of Windows that the mainstream press even started writing articles worrying about the loss of productivity caused by these games. In Windows 8, Microsoft replaced the classic versions of their Windows games with the Microsoft Solitaire Collection, adding a ton of new modes and features, but most notably also adding advertising, microtransactions, and account support. This was not very well-received for obvious reasons, and it seems things have only gotten worse over time. Mattress ads while playing solitaire, and even when you do pay to get rid of the ads, they sometimes apparently still show up. Cool. Thankfully, there’s really zero reason to pay for any of this. Not only are there a trillion free ways to play card games like Solitaire or logic games like Minesweeper, the last proper Windows versions of these games can still be installed on Windows 11. It’s not even hard; someone packaged them up in an installer and maintains it to this very day. That same website also offers some other classic versions of Windows tools, in case that’s your thing. Of course, a very easy way for Microsoft to create some goodwill would be to package these up themselves and add the back into Windows, but I doubt there’s anyone left in Redmon who cares.
 
@@ -1684,7 +1836,7 @@ MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power pl
 
 ## [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://www.osnews.com/story/146568/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 
-via OS News · 2026-12-09, updated 2026-12-16
+via OS News · 2026-12-09, updated 2026-12-18
 
 There used to be a whole cottage industry of Windows CE-based palmtops, really tiny laptop-like devices with a keyboard and a display. The HP Jornada line is probably one of the better known product series from this old market segment, but old as they may be, they can still run modern operating systems. Case in point: the latest NetBSD release can be installed and run on an HP Jornada 680. I regret to say I found a working HP Jornada 680 (without charger) on eBay for a very reasonable price. So as soon as I took delivery of it I just had to try a NetBSD installation on it. I found this was not straightforward, or at least not AS straightforward as I thought it would be. But, unlike my first attempts at running hpcarm on the HP iPaq 36X0’s I have, eventually I succeeded. ↫ requiem at The BSD Cafe Journal This installation procedure is not for the faint-hearted, as it requires some serious work and quite a few steps. The Jornada 680 was released in 1998 and packs 133 MHz Hitachi SH3 processor with a mere 16MB of RAM, so it’s not exactly a powerhouse. As the article notes, you can theoretically even get networking and Wi-Fi support working, but chipset support is limited and it’ll be a hit-or-miss afair. Still, not bad for a 1998 palmtop to be able to run the latest NetBSD release.
 
@@ -1696,7 +1848,7 @@ NASA has selected a.i. solutions Inc. to provide engineering and mission operati
 
 ## [Redox gets Wayland support](https://www.osnews.com/story/146566/redox-gets-wayland-support/)
 
-via OS News · 2026-12-09, updated 2026-12-16
+via OS News · 2026-12-09, updated 2026-12-18
 
 Another monthly report from Redox, and once again they backdated their blog post, to 30 November. Anyway, this past month was a busy one for the Rust-based general purpose operating system, bringing Wayland support to Orbital, Redox’ desktop environment, allowing for Wayland applications to run alongside Orbital applications on the same display server. For now, this is limited to GTK 3, but will obviously expand to cover more toolkits in he future. There’s also improved handling of out-of-memory situations, various kernel deadlock fixes, POSIX poll performance improvements, and much more. Tor is now also available on Redox, thanks to a port of Arti, and package management was improved in several ways, including the ability for ongoing transactions to recover from interruptions. Of course, there’s also the usual long list of kernel, driver, and relibc fixes and changes.
 
@@ -1720,7 +1872,7 @@ NASA’s newly upgraded modeling system uses satellite observations and a cuttin
 
 ## [HTC’s bootloader unlocking service to shut down](https://www.osnews.com/story/146564/htcs-bootloader-unlocking-service-to-shut-down/)
 
-via OS News · 2026-12-09, updated 2026-12-16
+via OS News · 2026-12-09, updated 2026-12-18
 
 Remember when HTC made smartphones? They also had a website dedicated to kernel source code, developer information, and most notably, a bootloader unlocking service. Sadly, after 15 years, HTC will be shutting this website, and this the unlocking service, down at the end of the year. A note on the website reads: Service Termination Notice: HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact Customer Support. ↫ Notice on HTCDev.com With bootloader unlocking being under continuous, unrelenting assault for years now, this sadly another loss for consumers the world over. The fact we needed a website to unlock a bootloader is absolutely bonkers in the first place – it should be a toggle in the settings application, at most – but now that this is going the way of the dodo too, users re going to be left in the lurch unless someone sets up a third-party service. What hell has this timeline wrought.
 
@@ -2114,7 +2266,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-18
+via Public AI blog · 2026-12-08, updated 2026-12-19
 
 Rethinking AI “progress” on our own terms
 
@@ -4063,116 +4215,4 @@ A fun demo has the potential to flip computing inside-out
 via NASA breaking news · 2026-11-28, updated 2026-12-01
 
 APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP \[…\]
-
-## [Smartphone shipments face another bleak year before modest 2028 comeback](https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Counterpoint forecasts another 6% shipment drop in 2027, with volumes still below 2025 levels by decade's end
-
-## [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/)
-
-via NASA breaking news · 2026-11-27, updated 2026-12-01
-
-NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion \[…\]
-
-## [NASA’s NG-25 Mission to Launch Pioneering Space Crops Research](https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/)
-
-via NASA breaking news · 2026-11-27, updated 2026-12-01
-
-NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking \[…\]
-
-## [Bill for Birmingham's Oracle debacle reaches £128M](https://www.theregister.com/public-sector/2026/11/27/bill-for-birminghams-oracle-debacle-reaches-128m/5312563)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-True cost may be much higher for delayed SAP replacement that helped bankrupt the city
-
-## [UK government rejects national consultation on AI datacenters](https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Ministers point to project-level environmental checks as petition passes 39,000 signatures
-
-## [Lloyds and Bank of Scotland apps fall over on payday](https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Black horse down (again), this time on Black Friday
-
-## [Europe's AI sovereignty push: Lots of cloud, not much silver lining](https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia
-
-## [AI boom leaves network operators waiting up to 18 months for kit](https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN
-
-## [British social security system techies yank services offline following 'cyber incident'](https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Pensioners assured their funds will arrive as normal
-
-## [Royal Navy orders £142M in minehunting drones from US supplier](https://www.theregister.com/offbeat/2026/11/27/royal-navy-orders-142m-in-minehunting-drones-from-us-supplier/5312291)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Huntington Ingalls Industries lands deal despite MoD pledge to buy British wherever possible
-
-## [Feeling more anxious? Researchers may know what’s driving it](https://www.npr.org/2026/11/27/nx-s1-6044623/anxiety-uncertainty-intolerance-smartphone-genz)
-
-via NPR Short Wave · 2026-11-27, updated 2026-12-18
-
-Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may surprise you: Researchers think it may have to do with the way we handle uncertainty.
-
-**If you liked this episode, check out our episode on the** [**science of healthy screen time**](http://lnk.to/gEf2HE) **.**
-
-_Interested in more science in the news? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [Support team put in an emergency order for vodka – lots of vodka – to bring PCs back online](https://www.theregister.com/on-prem/2026/11/27/support-team-put-in-an-emergency-order-for-vodka-lots-of-vodka-to-bring-pcs-back-online/5312283)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Some clean-up jobs need powerful stuff
-
-## [AWS adds virtual iPhones to its cloud](https://www.theregister.com/off-prem/2026/11/27/aws-adds-virtual-iphones-to-its-cloud/5312457)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-Emulating Android, too, but offers just two handsets and one tablet
-
-## [APOD: 2026 November 27 – The Moon Watchers](https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/)
-
-via NASA breaking news · 2026-11-27, updated 2026-11-30
-
-APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers \[…\]
-
-## [Shivelyuch Socked In](https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/)
-
-via NASA breaking news · 2026-11-27, updated 2026-11-30
-
-A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.
-
-## [Free e-government platform that serves two billion people in ten countries has critical SQL injection bug](https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data
-
-## [The token factory never sleeps](https://www.theregister.com/ai-and-ml/2026/11/27/sponsored-the-token-factory-never-sleeps/5311612)
-
-via The Register (UK I.T. News) · 2026-11-27
-
-SPONSORED FEATURE: Agentic AI turns inference into a round-the-clock production job. Here's what it takes to keep the tokens flowing in the datacenter you already have.
 
