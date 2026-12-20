@@ -1,14 +1,20 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Fri, 18 Dec 2026 20:50:54 GMT
+pubDate: Sat, 19 Dec 2026 15:00:00 GMT
 aggregateOf: "craft.md"
-dateModified: Sat, 19 Dec 2026 14:53:07 GMT
-itemCount: 36
+dateModified: Sun, 20 Dec 2026 14:56:55 GMT
+itemCount: 37
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [Notes on a Small Island](https://blog.lostartpress.com/2026/12/19/notes-on-a-small-island/)
+
+via Lost Arg Press blog · 2026-12-19
+
+I’m working on the last item that will occupy a noticeable footprint in my kitchen layout, a relatively small island to provide some much-needed counter space, as well as storage for baking pans, cookie trays and the like. There are still plenty of other things to build (doors, drawer fronts and a ladder, and a...
 
 ## [The Splinter Report: December 18th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
 
@@ -91,7 +97,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ## [The Making of the Cover of ‘Axis Mundi’](https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/)
 
-via Lost Arg Press blog · 2026-12-14
+via Lost Arg Press blog · 2026-12-14, updated 2026-12-19
 
 Usually a Lost Art Press book takes a couple years of work to make it from the idea stage to a finished product. We probably should streamline the process and make it easier and faster to get to books to market. Instead, we usually make things harder. Jarrod Dahl’s new book “Axis Mundi: A Guide...
 
@@ -113,7 +119,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
 
-via Lost Arg Press blog · 2026-12-12, updated 2026-12-14
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-19
 
 The comments are now closed. Thanks for all your questions! And any that didn’t get answered, we will get to this evening or in the next day or so. See you back here on February 20, 2027! Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions...
 
@@ -135,7 +141,7 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-17
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
-via Lost Arg Press blog · 2026-12-11, updated 2026-12-14
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-19
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
 
@@ -181,7 +187,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-14
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-14
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-19
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
@@ -219,7 +225,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-14
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-19
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 

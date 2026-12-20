@@ -1,14 +1,44 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sat, 19 Dec 2026 01:36:19 GMT
+pubDate: Sun, 20 Dec 2026 13:00:36 GMT
 aggregateOf: "food.md"
-dateModified: Sat, 19 Dec 2026 14:53:08 GMT
-itemCount: 346
+dateModified: Sun, 20 Dec 2026 14:56:56 GMT
+itemCount: 342
 generator: antenna/0.2.3
 ---
 
 # Healthy Eats
+
+## [We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne](https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html)
+
+via The Sprudge · 2026-12-20, updated 2026-12-18
+
+**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
+
+## [Holiday Recipes](https://www.closetcooking.com/holiday-recipes/)
+
+via Closet Cooking · 2026-12-20
+
+![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Recipes-1.jpg)
+
+The best recipes for the perfect holiday food from breakfasts, to snacks, dinner, sides and dessert! The holidays are coming! For me the holidays are all about family, friends and good food so I like to have a lot of recipes on hand for everything from breakfasts to snacks and appetizers to the all important...
+
+[Read On →](https://www.closetcooking.com/holiday-recipes/)
+
+The post [Holiday Recipes](https://www.closetcooking.com/holiday-recipes/) appeared first on [Closet Cooking](https://www.closetcooking.com).
+
+## [The Elephant Ears Pepper Planting Guide](https://pepperscale.com/elephant-ears-pepper-planting/)
+
+via Pepper Scale · 2026-12-19
+
+How to grow Elephant Ears peppers: starting seeds, when to plant out where you live, spacing and staking, containers, watering and feeding, and when to pick the big red pods.
+
+## [The Black Hungarian Pepper Planting Guide](https://pepperscale.com/black-hungarian-pepper-planting/)
+
+via Pepper Scale · 2026-12-19
+
+How to grow Black Hungarian peppers: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick the black and red pods.
 
 ## [Cinnamon Roll Cottage Cheese Breakfast Bake](https://www.tasteofhome.com/recipes/cinnamon-roll-cottage-cheese-breakfast-bake/)
 
@@ -18,7 +48,7 @@ This cinnamon roll cottage cheese breakfast bake has all the flavor of the class
 
 ## [29 Puff Pastry Recipes, Both Sweet and Savory](https://www.bonappetit.com/gallery/puff-pastry-recipes)
 
-via Bon Appetet · 2026-12-19
+via Bon Appetet · 2026-12-19, updated 2026-12-20
 
 Store-bought puff pastry rises to the occasion in these easy appetizers, dramatic desserts, and more.
 
@@ -32,7 +62,7 @@ The post [These Are the Best Frozen Tater Tots, According to Midwesterners](http
 
 ## [BA’s Best Chicken and Dumplings](https://www.bonappetit.com/recipe/best-chicken-and-dumplings)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Velvety chicken stew and pillowy dumplings join forces in this bowl of pure comfort.
 
@@ -62,13 +92,13 @@ Global green coffee exports reached a record 123.91 million 60-kilogram bags in 
 
 ## [The Best Meal Delivery Services for Families in 2027, Cranky 5-Year-Old-Approved](https://www.bonappetit.com/story/best-meal-delivery-services-families)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Because those kids aren’t going to feed themselves.
 
 ## [How the Michelin Guide Is Influenced By Tourism Money](https://www.bonappetit.com/story/michelin-guide-tourism-money-contracts-south)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Michelin's new business Is based on sponsorships from tourism agencies, but payments don't guarantee a place in the guide.
 
@@ -98,7 +128,7 @@ via The Sprudge · 2026-12-18
 
 ## [A Copper Bowl is the Perfect Gift for the Most Beloved Baker in Your Life](https://www.bonappetit.com/story/copper-bowl-is-the-perfect-gift-bakers)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Giving one is in fact, a truly pure gifting act.
 
@@ -128,25 +158,25 @@ The post [New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages 
 
 ## [A Black Chef on Jacky Liang’s Death and the Politics of Division](https://www.bonappetit.com/story/black-asian-solidarity-jacky-liang-death-chef-kurt-evans)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 After the tragic death of chef Jacky Jie Cai Liang, chef Kurt Evans pushes back against divisive narratives and traces 157 years of Black-Asian solidarity.
 
 ## [All Restaurant Workers Walk In Jacky Liang's Shoes](https://www.bonappetit.com/story/jacky-liang-restaurant-workers-commute)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 The tragic death of the Chinese chef is a reminder of the burden the industry endures to get home from work.
 
 ## ["Transcendent" Cookies and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Like chicken meatballs and a sticky date sandwich.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 Like gingerbread swirls and curried lentil soup.
 
@@ -172,7 +202,7 @@ The post [The Best Protein Coffee for Flavor and Function, Tested by a Dietitian
 
 ## [Broccoli Cheddar Soup](https://www.bonappetit.com/recipe/broccoli-cheddar-soup)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-19
+via Bon Appetet · 2026-12-18, updated 2026-12-20
 
 A lighter, brighter take on the classic with a velvety base and cheesy croutons on top.
 
@@ -186,7 +216,7 @@ The post [Little Debbie Just Announced a New Treat Coming to Your Local Grocery 
 
 ## [Curried Red Lentil Soup With Coconut Milk](https://www.bonappetit.com/recipe/curried-lentil-tomato-and-coconut-soup)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-19
+via Bon Appetet · 2026-12-17, updated 2026-12-20
 
 A creamy, curried soup you can make on a weeknight, no sweat.
 
@@ -208,7 +238,7 @@ The post [Caviar from Aldi, Anyone? The Chain’s Bougiest Find Yet Is Under $10
 
 ## [The Kitchen Products BA Readers Bought Most in 2026](https://www.bonappetit.com/story/top-sold-products-2026)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-19
+via Bon Appetet · 2026-12-17, updated 2026-12-20
 
 Nontoxic cookware, hard-to-break wine glasses, and more of the bestselling products of the year.
 
@@ -262,7 +292,7 @@ Global coffee production is forecast to rise by 6.1% to a record 191.6 million 6
 
 ## [How to Make Better Coffee at Home According to the Man Behind One of NYC’s Most Interesting Cafes](https://www.bonappetit.com/story/how-to-make-better-coffee-at-home-rohith-ram)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-19
+via Bon Appetet · 2026-12-17, updated 2026-12-20
 
 Rohith Ram of Cafe Wands tells us about the best gear.
 
@@ -276,7 +306,7 @@ Boutique coffee accessory maker CremaLoop is rolling out a new device called the
 
 ## [Taraji P. Henson’s New Netflix Movie Turns a Shocking Real-Life Reunion Into Magic](https://www.bonappetit.com/story/give-me-some-sugah-taraji-p-henson-netflix-tyler-perry)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-19
+via Bon Appetet · 2026-12-17, updated 2026-12-20
 
 A Chicago woman put her son up for adoption at 17. Decades later, he walked into her South Shore bakery for a cookie—but it was years before either of them learned the truth.
 
@@ -290,7 +320,7 @@ The post [Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,00
 
 ## [Fudgy Peppermint Brownie Cookies](https://www.closetcooking.com/fudgy-peppermint-brownie-cookies/)
 
-via Closet Cooking · 2026-12-17, updated 2026-12-13
+via Closet Cooking · 2026-12-17, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Fudgy-Peppermint-Brownie-Cookies-1200-6700.jpg)
 
@@ -302,7 +332,7 @@ The post [Fudgy Peppermint Brownie Cookies](https://www.closetcooking.com/fudgy-
 
 ## [10 Magnesium-Rich Foods That Are Better Than Supplements](https://www.bonappetit.com/story/magnesium-rich-foods)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-19
+via Bon Appetet · 2026-12-17, updated 2026-12-20
 
 Upping your intake of this energy-boosting nutrient is easy with the right recipes.
 
@@ -314,25 +344,25 @@ This sheet-pan spicy peanut chicken is coated in a gochujang-and–peanut butter
 
 ## [10 Time-Saving Pantry Staples BA Editors Swear By for Easy Weeknight Dinners](https://www.bonappetit.com/story/time-saving-pantry-staples)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 These pantry essentials make weeknight meals quick and craveable.
 
 ## [The Best Canned Black Beans, According to Our Taste Test](https://www.bonappetit.com/story/best-canned-black-beans-taste-test)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 In a brand-concealed taste test, editors tried 14 varieties, including Trader Joe’s, Bush’s, and Goya.
 
 ## [19 Lasagna Recipes, From Sunday Projects to Weeknight Shortcuts](https://www.bonappetit.com/gallery/lasagna-recipes)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 Including one you can make in a microwave.
 
 ## [Brown Butter Chocolate Chip Cookies](https://www.bonappetit.com/recipe/brown-butter-and-toffee-chocolate-chip-cookies)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 Prepare for these toffee-and-chocolate-laced brown butter cookies to ruin you for all others.
 
@@ -354,7 +384,7 @@ The post [The Silk & Snow End of Year Sale Is Here—And It’s the Perfect Excu
 
 ## [Southern Black-Eyed Peas](https://www.bonappetit.com/recipe/new-years-day-black-eyed-peas)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 Good luck or not, these creamy, bacon-spiked black-eyed peas are worth making all year long.
 
@@ -366,7 +396,7 @@ via The Sprudge · 2026-12-16, updated 2026-12-18
 
 ## [Why Qween Jean’s Holiday Table Is a Lifeline for 1,200 Trans and Queer New Yorkers](https://www.bonappetit.com/story/qween-jean-black-trans-liberation-kitchen-nyc-holiday-feast)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 The Tony winner’s Black Trans Liberation Kitchen serves “plates of blessings,” mutual aid, and a rare space to just be loved on.
 
@@ -432,7 +462,7 @@ With a growing wholesale business and a steady stream of coffees from Hawaiian f
 
 ## [43 Fancy-ish Dinner Party Ideas](https://www.bonappetit.com/gallery/dinner-party-ideas)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-19
+via Bon Appetet · 2026-12-16, updated 2026-12-20
 
 Like make-ahead brisket, cheesy cabbage wedges, a staff-favorite salmon, and more dishes you can actually enjoy with your guests.
 
@@ -444,7 +474,7 @@ This naturally gluten-free orange almond poppy seed cake is tender, moist and pe
 
 ## [The Cheiro Roxa Pepper Planting Guide](https://pepperscale.com/cheiro-roxa-planting/)
 
-via Pepper Scale · 2026-12-16
+via Pepper Scale · 2026-12-16, updated 2026-12-19
 
 How to grow cheiro roxa peppers: starting the slow seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick the pink and peach pods.
 
@@ -458,7 +488,7 @@ The post [Coupe Cakes Are the Most Festive Way to Serve a Sheet Cake](https://ww
 
 ## [Michelin Star for Counter Service Marks a Shift in Fine Dining](https://www.bonappetit.com/story/michelin-stars-northeast-nyc-dc-chicago)
 
-via Bon Appetet · 2026-12-15, updated 2026-12-19
+via Bon Appetet · 2026-12-15, updated 2026-12-20
 
 DC's Rye Bunny gets a rare honor, and more takeaways from the newest Michelin Guide.
 
@@ -472,7 +502,7 @@ The post [Sheetz Is Bringing Back Its Dial-A-Granny Hotline for a Little Christm
 
 ## [Baked Ham With Brown Sugar Glaze](https://www.bonappetit.com/recipe/baked-ham-with-brown-sugar-glaze)
 
-via Bon Appetet · 2026-12-15, updated 2026-12-19
+via Bon Appetet · 2026-12-15, updated 2026-12-20
 
 A crackly spice crust, a glistening brown sugar glaze, and plenty of leftovers for sandwiches.
 
@@ -486,7 +516,7 @@ The post [This Is What Christmas Dinner in the Late Middle Ages Looked Like](htt
 
 ## [10 Wellness Trends We Loved and Hated in 2026](https://www.bonappetit.com/story/good-for-you-wellness-trends-2026)
 
-via Bon Appetet · 2026-12-15, updated 2026-12-19
+via Bon Appetet · 2026-12-15, updated 2026-12-20
 
 Proteinmaxxing meets fibermaxxing, sardines for skin care, so much cottage cheese, and more from the Wild West of wellness.
 
@@ -528,7 +558,7 @@ What does the rise of specialty coffee mean in a country where espresso is deepl
 
 ## [58 Food Gifts We’re Giving (and Secretly Hoping to Get) in 2026](https://www.bonappetit.com/story/best-food-gifts-2026)
 
-via Bon Appetet · 2026-12-15, updated 2026-12-19
+via Bon Appetet · 2026-12-15, updated 2026-12-20
 
 Whether you want to spend $40 or $400
 
@@ -564,19 +594,19 @@ The post [A Massive Recall Is Affecting Some of America’s Favorite Fast-Food C
 
 ## [This Organic Almond Milk Is the Only One I Buy](https://www.bonappetit.com/story/califia-organic-almondmilk-review)
 
-via Bon Appetet · 2026-12-14, updated 2026-12-19
+via Bon Appetet · 2026-12-14, updated 2026-12-20
 
 It’s shelf-stable, has three ingredients, and tastes great.
 
 ## [26 Last-Minute Gift Ideas for Frantic Shoppers (2026)](https://www.bonappetit.com/story/last-minute-gift-ideas-2026)
 
-via Bon Appetet · 2026-12-14, updated 2026-12-19
+via Bon Appetet · 2026-12-14, updated 2026-12-20
 
 Including subscription gifts that don't need to arrive on the actual day, virtual baking classes, and plenty of fast-shipping options.
 
 ## [29 Easy Chicken Breast Recipes for Dinner](https://www.bonappetit.com/recipes/chicken/slideshow/boneless-skinless-chicken-breast-recipes)
 
-via Bon Appetet · 2026-12-14, updated 2026-12-19
+via Bon Appetet · 2026-12-14, updated 2026-12-20
 
 Saucy skillet dinners, comforting chicken soups, crispy cutlets, and more.
 
@@ -588,7 +618,7 @@ via The Sprudge · 2026-12-14, updated 2026-12-18
 
 ## [BA’s Best Shrimp Cocktail](https://www.bonappetit.com/recipe/bas-best-shrimp-cocktail)
 
-via Bon Appetet · 2026-12-14, updated 2026-12-19
+via Bon Appetet · 2026-12-14, updated 2026-12-20
 
 Shrimp cocktail is all about the shrimp: big, fat, perfectly cooked gorgeous shrimp. Here’s how to do it.
 
@@ -666,7 +696,7 @@ PB&J oats, rotisserie chicken congee, and more hand-picked recipes for a BA read
 
 ## [Creamy Tex-Mex Beef Pasta](https://www.closetcooking.com/creamy-tex-mex-beef-pasta/)
 
-via Closet Cooking · 2026-12-14, updated 2026-12-13
+via Closet Cooking · 2026-12-14, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Creamy-Tex-Mex-Beef-Pasta-1200-1915.jpg)
 
@@ -678,19 +708,19 @@ The post [Creamy Tex-Mex Beef Pasta](https://www.closetcooking.com/creamy-tex-me
 
 ## [The Chilaca Pepper Planting Guide](https://pepperscale.com/chilaca-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-16
+via Pepper Scale · 2026-12-13, updated 2026-12-19
 
 How to grow chilaca peppers, the fresh form of the pasilla: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick for fresh pods or drying.
 
 ## [The Malagueta Pepper Planting Guide](https://pepperscale.com/malagueta-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-16
+via Pepper Scale · 2026-12-13, updated 2026-12-19
 
 How to grow malagueta peppers, Brazil’s favorite hot chili: starting seeds early, when to plant out where you live, spacing and staking, containers and overwintering, and when to pick.
 
 ## [The Cajun Belle Pepper Planting Guide](https://pepperscale.com/cajun-belle-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-16
+via Pepper Scale · 2026-12-13, updated 2026-12-19
 
 How to grow Cajun Belle peppers, the mildly hot mini bell: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick.
 
@@ -716,7 +746,7 @@ Like shortcut weeknight ragù and gochujang chicken parm.
 
 ## [Holiday Food Gifts](https://www.closetcooking.com/9-homemade-holiday-gift-ideas/)
 
-via Closet Cooking · 2026-12-13
+via Closet Cooking · 2026-12-13, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Gift-Recipes.jpg)
 
@@ -736,13 +766,13 @@ The post [How Do Italians Actually Use Balsamic Vinegar?](https://www.tasteofhom
 
 ## [The Habanada Pepper Planting Guide](https://pepperscale.com/habanada-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-16
+via Pepper Scale · 2026-12-12, updated 2026-12-19
 
 How to grow Habanada peppers, the heatless habanero: starting the slow seeds, when to plant out where you live, spacing, light feeding, containers, when to pick and how to save seed.
 
 ## [The Purple Beauty Pepper Planting Guide](https://pepperscale.com/purple-beauty-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-16
+via Pepper Scale · 2026-12-12, updated 2026-12-19
 
 How to grow Purple Beauty bell peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick for purple or red and how to save seed.
 
@@ -754,7 +784,7 @@ Everyone hovers over this fig and Boursin cheese dip when it's fresh from the ov
 
 ## [The Aleppo Pepper Planting Guide](https://pepperscale.com/aleppo-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-16
+via Pepper Scale · 2026-12-12, updated 2026-12-19
 
 How to grow Aleppo (Halaby) peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick and how to dry the pods into flakes.
 
@@ -780,7 +810,7 @@ After becoming popular, then even more popular, will this “swicy” flavor eve
 
 ## [The Espelette Pepper Planting Guide](https://pepperscale.com/espelette-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-16
+via Pepper Scale · 2026-12-12, updated 2026-12-19
 
 How to grow Espelette (Gorria) peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick and how to dry the pods.
 
@@ -1030,7 +1060,7 @@ What’s the best lemon drop pepper substitute? Aji amarillo is the closest rela
 
 ## [Peanut Butter Blossoms](https://www.closetcooking.com/peanut-butter-blossoms/)
 
-via Closet Cooking · 2026-12-10, updated 2026-12-13
+via Closet Cooking · 2026-12-10, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Peanut-Butter-Blossoms-1200-6613.jpg)
 
@@ -1414,7 +1444,7 @@ It turns a handful of freezer staples into a meal I actually want to linger over
 
 ## [Cajun Beef and Cabbage Soup](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/)
 
-via Closet Cooking · 2026-12-07, updated 2026-12-13
+via Closet Cooking · 2026-12-07, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/12/Cajun-Beef-and-Cabbage-Soup-1200-1383.jpg)
 
@@ -1444,7 +1474,7 @@ It’s fancy, fuss-free, and supremely chocolaty.
 
 ## [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/)
 
-via Closet Cooking · 2026-12-06, updated 2026-12-13
+via Closet Cooking · 2026-12-06, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2018/02/The-Best-Pasta-Recipes.jpg)
 
@@ -1784,7 +1814,7 @@ The classic cozy soup gets a squashy upgrade with canned pumpkin.
 
 ## [Marshmallow Crispy Cookies](https://www.closetcooking.com/marshmallow-crispy-cookies/)
 
-via Closet Cooking · 2026-12-03, updated 2026-12-13
+via Closet Cooking · 2026-12-03, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Marshmallow-Crispy-Cookies-1200-0467.jpg)
 
@@ -2270,7 +2300,7 @@ Discounts on brewers, espresso machines, grinders, and all the other caffeinated
 
 ## [Skillet Creamy Tuscan Chicken Sandwiches](https://www.closetcooking.com/skillet-creamy-tuscan-chicken-sandwiches/)
 
-via Closet Cooking · 2026-11-30, updated 2026-12-13
+via Closet Cooking · 2026-11-30, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2026/11/Skillet-Creamy-Tuscan-Chicken-Sandwiches-1200-3905.jpg)
 
@@ -2354,7 +2384,7 @@ In the words of Chris Morocco, “It’s gingerbread you actually want to eat.�
 
 ## [Holiday Cookie Guide](https://www.closetcooking.com/21-cookies-for-holidays/)
 
-via Closet Cooking · 2026-11-29, updated 2026-12-13
+via Closet Cooking · 2026-11-29, updated 2026-12-20
 
 ![](https://www.closetcooking.com/wp-content/uploads/2017/12/Holiday-Cookie-Recipes.jpg)
 
@@ -2363,52 +2393,4 @@ The best cookies, bars, and treats for you holiday cookie platter! These classic
 [Read On →](https://www.closetcooking.com/21-cookies-for-holidays/)
 
 The post [Holiday Cookie Guide](https://www.closetcooking.com/21-cookies-for-holidays/) appeared first on [Closet Cooking](https://www.closetcooking.com).
-
-## [Le Creuset Black Friday Deals On Its Iconic Dutch Oven & More](https://www.bonappetit.com/story/black-friday-le-creuset-deals-11-28-2026)
-
-via Bon Appetet · 2026-11-28, updated 2026-11-29
-
-Snag a piece of the brand's coveted enameled cast iron cookware for up to 41% off right now.
-
-## [80+ Black Friday Kitchen Deals (2026): More Than 50% Off Our Faves](https://www.bonappetit.com/story/black-friday-kitchen-deals-11-28-2026)
-
-via Bon Appetet · 2026-11-28
-
-$500 off luxury pizza ovens, 20% off Vitamix blenders, 40% off Made In cookware, and more.
-
-## [Gearing Up For The Holidays](https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html)
-
-via The Sprudge · 2026-11-28, updated 2026-12-01
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. This week's selection of gear is...**
-
-## [Chocolate Mousse With Salty Orange Whip](https://www.bonappetit.com/recipe/chocolate-mousse-with-salty-orange-whip)
-
-via Bon Appetet · 2026-11-28, updated 2026-12-01
-
-Chocolate mousse is always a good idea—a classic for a reason. The bitterness of chocolate is paired with a lightly sweet and salty cream, but it tastes just as good on its own.
-
-## [Sacha Beef](https://www.bonappetit.com/recipe/sacha-beef)
-
-via Bon Appetet · 2026-11-28, updated 2026-12-01
-
-For anyone who grew up in Taiwan, sacha is a very nostalgic flavor. It's extremely savory and just barely sweet, and is a go-to flavor for stir-fries at Taiwanese beer houses.
-
-## [Fluffernutter Cookies](https://www.tasteofhome.com/recipes/fluffernutter-cookies/)
-
-via Taste of Home · 2026-11-28, updated 2026-12-05
-
-These fluffernutter cookies taste just like the classic lunchbox sandwich. Soft peanut butter cookies are swirled with gooey marshmallow fluff for a fun-for-all-ages treat.
-
-## [Mistletoe Martini](https://www.tasteofhome.com/recipes/mistletoe-martini/)
-
-via Taste of Home · 2026-11-28, updated 2026-12-04
-
-A mistletoe martini is holiday sparkle you can sip. It tastes like a frosty-cold vodka-cranberry with added floral notes, and the most festive garnish you can dream of.
-
-## [Black Friday Cookware Deals on Our Buy It For Life Pieces (2026)](https://www.bonappetit.com/story/black-friday-cookware-11-27-2026)
-
-via Bon Appetet · 2026-11-28, updated 2026-11-29
-
-Deep discounts on Staub, Hestan, All-Clad, Made In and more.
 

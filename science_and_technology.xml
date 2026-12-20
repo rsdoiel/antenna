@@ -5,10 +5,31 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>19 Dec 26 06:54 -0800</lastBuildDate>
+    <lastBuildDate>20 Dec 26 06:58 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Go vs. Rust: PlanetScale programmer helps you pick your poison</title>
+      <link>https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840</link>
+      <description>
+        <![CDATA[Sluggish builds or garbage-collected chaos]]>
+      </description>
+      <source:markdown>Sluggish builds or garbage-collected chaos</source:markdown>
+      <dc:creator>Joab Jackson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317854&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317840</guid>
+      <category>devops</category>
+      <pubDate>Sun, 20 Dec 2026 13:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 20 – Solstice: A Year of California Sunsets</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/</guid>
+      <pubDate>Sun, 20 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
       <title>Never-before-seen cyberweapon used in US water system attacks</title>
       <link>https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848</link>
       <description>
@@ -8201,40 +8222,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
       <category>APOD</category>
       <pubDate>Sun, 29 Nov 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Quantum: &#39;Five years, that&#39;s all we got…&#39;</title>
-      <link>https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034</link>
-      <description>
-        <![CDATA[Futuristic computing had a major presence in Chicago supercomputer show this year]]>
-      </description>
-      <source:markdown>Futuristic computing had a major presence in Chicago supercomputer show this year</source:markdown>
-      <dc:creator>Dan Olds</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312040&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312034</guid>
-      <category>hpc</category>
-      <pubDate>Sat, 28 Nov 2026 09:24:00 +0000</pubDate>
-    </item>    <item>
-      <title>Unkernel and Trynix just transported computing to 2035</title>
-      <link>https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200</link>
-      <description>
-        <![CDATA[A fun demo has the potential to flip computing inside-out]]>
-      </description>
-      <source:markdown>A fun demo has the potential to flip computing inside-out</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5313212&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313200</guid>
-      <category>software</category>
-      <pubDate>Sat, 28 Nov 2026 08:34:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</guid>
-      <category>APOD</category>
-      <pubDate>Sat, 28 Nov 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

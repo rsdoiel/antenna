@@ -1,26 +1,60 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sat, 19 Dec 2026 13:00:00 GMT
+pubDate: Sun, 20 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 19 Dec 2026 14:54:43 GMT
+dateModified: Sun, 20 Dec 2026 14:58:47 GMT
 itemCount: 284
 generator: antenna/0.2.3
 ---
 
 # SoCal North
 
+## [California’s minimum wage is climbing above $17 an hour](https://laist.com/news/politics/californias-minimum-wage-is-climbing-above-17-an-hour)
+
+via The LAist · 2026-12-20
+
+The minimum wage will be $17.40 next year thanks to annual adjustments for inflation. Fast food workers already earn $20 an hour.
+
+## [8 LA rooftops where you can enjoy great views, delicious bites and tasty drinks](https://laist.com/news/los-angeles-activities/8-la-rooftops-where-you-can-enjoy-great-views-delicious-bites-and-tasty-drinks)
+
+via The LAist · 2026-12-20
+
+These eight rooftops—from an Arts District movie terrace to Santa Monica DJ nights—deliver skyline views, great food, and buenas bebidas.
+
+## [MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed](https://laist.com/news/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed)
+
+via The LAist · 2026-12-19
+
+The Los Angeles Dodgers and San Francisco Giants had been doing it since 2023.
+
+## [Celebrating the Holiday Season in Santa Clarita](https://santaclarita.gov/blog/2026/12/19/celebrating-the-holiday-season-in-santa-clarita/)
+
+via City of Santa Clarita · 2026-12-19, updated 2026-12-17
+
+By City Manager Ken Striplin There’s something particularly special about this time of year in Santa Clarita. From the festive lights decorating Main Street to the familiar sounds of holiday music throughout Valencia Town Center, the season reminds us of what truly matters: family, friends and the community we are fortunate to call home. For \[…\]
+
+The post [Celebrating the Holiday Season in Santa Clarita](https://santaclarita.gov/blog/2026/12/19/celebrating-the-holiday-season-in-santa-clarita/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
+
+## [ICE Watch: As Alex Pretti’s Killer Is Charged, Questions Swirl Over Olivia Quinn’s Death](https://lataco.com/alex-pretti-olivia-quinn)
+
+via L. A. Taco · 2026-12-19
+
+Christopher Michael Woo, an off-duty U.S. Customs and Border Patrol agent, used his service firearm to kill an educator in San Francisco on Saturday.
+
+The post [ICE Watch: As Alex Pretti’s Killer Is Charged, Questions Swirl Over Olivia Quinn’s Death](https://lataco.com/alex-pretti-olivia-quinn) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Setting a beautiful holiday table brings me joy — why, and how, I do it](https://laist.com/news/essays/tablescaping-megan-garvey-art-hobby)
+
+via The LAist · 2026-12-19
+
+From big holiday dinners for dozens to regular family dinner on Sunday night, cooking up new looks on a budget is my longtime creative outlet.
+
 ## [In this new war game, kids win by saving people's lives](https://laist.com/news/los-angeles-activities/war-toys-game-brian-mccarty-evac-ops)
 
 via The LAist · 2026-12-19
 
 West Hollywood photographer Brian McCarty drew on years of working with children in conflict zones to create his new board game.
-
-## [Setting a beautiful holiday table brings me joy — here's why, and how, I do it](https://laist.com/news/essays/tablescaping-megan-garvey-art-hobby)
-
-via The LAist · 2026-12-19
-
-From big holiday dinners for dozens to regular family dinner on Sunday night, cooking up new looks on a budget is my longtime creative outlet.
 
 ## [Get ready for high tides, mountain snow and cold weather — just in time for Christmas](https://laist.com/news/climate-environment/high-tides-mountain-snow-cold-weather-christmas-forecast)
 
@@ -40,7 +74,7 @@ The post [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s
 
 ## [We Looked Into Allegations That ICE Is Training at California State University, Long Beach. This Is What We Found.](https://lataco.com/csulb-ice-training)
 
-via L. A. Taco · 2026-12-18
+via L. A. Taco · 2026-12-18, updated 2026-12-19
 
 Is ICE actually training through an off-campus CSULB program?
 
@@ -54,7 +88,7 @@ When new Medicaid work requirements take effect next month, recipients will have
 
 ## [‘Fuck You Motherfuckers’: Who Is the Senate Candidate Going Viral for Dissing City Councils?](https://lataco.com/shonique-williams-public-comment)
 
-via L. A. Taco · 2026-12-18
+via L. A. Taco · 2026-12-18, updated 2026-12-19
 
 We asked her why she speaks out.
 
@@ -80,7 +114,7 @@ via The Source MTA blog · 2026-12-18
 
 ## [This Reservation-Only Underground Japanese Shaved Ice Is Only Available Once a Month](https://lataco.com/japanese-shaved-ice-kakigori-la)
 
-via L. A. Taco · 2026-12-18
+via L. A. Taco · 2026-12-18, updated 2026-12-19
 
 Exclusive kakigori has arrived in L.A. Read this if you want to know about Georgian shrimp khinkali in a Thai tom yum sauce; Filipino shawarma, and sizzling pork tripe with beef aorta at a new Chinese restaurant. Plus, our favorite burger chef does 12 days of different burgers til Christmas.
 
@@ -172,7 +206,7 @@ A new state audit report pushes for comprehensive guidance to community college 
 
 ## [The 24 Tamales You Need to Try in L.A.](https://lataco.com/best-tamales-los-angeles)
 
-via L. A. Taco · 2026-12-17, updated 2026-12-18
+via L. A. Taco · 2026-12-17, updated 2026-12-19
 
 Los Angeles is the tamal epicenter of the U.S. as much as it is a taco destination. Here’s your vetted guide to the best banana leaf-wrapped tamales, sweet tamales, and much more.
 
@@ -212,7 +246,7 @@ Advocates emphasize that where litigation is pending, students should continue a
 
 ## [Is It Pronounced ‘Tamal’ or ‘Tamale’?](https://lataco.com/what-is-the-correct-way-to-pronounce-tamal)
 
-via L. A. Taco · 2026-12-17, updated 2026-12-18
+via L. A. Taco · 2026-12-17, updated 2026-12-19
 
 This is how to correctly refer to the singular form of tamales . . . and it may not be how your family says it.
 
@@ -393,7 +427,7 @@ Winans' Christmas tour comes to L.A. for first time in more than a decade.
 
 ## [Here’s How You Can Help Families Torn Apart By ICE This Holiday Season](https://lataco.com/help-families-holidays)
 
-via L. A. Taco · 2026-12-16, updated 2026-12-18
+via L. A. Taco · 2026-12-16, updated 2026-12-19
 
 Donating a little bit of your time and/or your dime can help bring a little bit of much-needed joy to families in L.A., So Cal, and the Central Coast.
 
@@ -401,7 +435,7 @@ The post [Here’s How You Can Help Families Torn Apart By ICE This Holiday Seas
 
 ## [The ‘First’ L.A. Jazz Festival Collapsed. The Real One Has Always Been Underground.](https://lataco.com/minaret-jazz-winter-festival)
 
-via L. A. Taco · 2026-12-16, updated 2026-12-18
+via L. A. Taco · 2026-12-16, updated 2026-12-19
 
 While the big L.A. Jazz Festival crashed and burned earlier this year, Yousef Hilmy’s Minaret crew has built the real thing. Its fourth annual Winter Jazz Festival is already underway.
 
@@ -507,7 +541,7 @@ Sherrill Lingel, a senior engineer with more than 27 years of experience at RAND
 
 ## [Everything You Need to Know About the Arts District’s ‘Trans Fight Night’](https://lataco.com/t4t-fight-night)
 
-via L. A. Taco · 2026-12-15, updated 2026-12-18
+via L. A. Taco · 2026-12-15, updated 2026-12-19
 
 A demon from the ninth layer of Hell, the personification of Uncle Sam-level Americanism, and Penguin from "Batman" were just a few of the fighters in the ring.
 
@@ -539,7 +573,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-19
+via Vandenberg Base News · 2026-12-15, updated 2026-12-20
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -559,7 +593,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-19
+via Vandenberg Base News · 2026-12-14, updated 2026-12-20
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -577,7 +611,7 @@ The 21-year-old becomes only the second figure skater to win the award in its 96
 
 ## [L.A. TACO’s 2026 ‘Taquero of the Year Award’ Goes To . . .](https://lataco.com/taquero-of-the-year-2026)
 
-via L. A. Taco · 2026-12-14, updated 2026-12-18
+via L. A. Taco · 2026-12-14, updated 2026-12-19
 
 We awarded our 2026 recipient at our first ever L.A. TACO Members Only Holiday Party. This year's favorite taquero humanitarian quietly feeds orphans in Tijuana and cooks free hot meals for residents in Boyle Heights.
 
@@ -843,7 +877,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-19
+via Vandenberg Base News · 2026-12-10, updated 2026-12-20
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1105,7 +1139,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-19
+via Vandenberg Base News · 2026-12-08, updated 2026-12-20
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1187,7 +1221,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-19
+via Vandenberg Base News · 2026-12-07, updated 2026-12-20
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1263,7 +1297,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-19
+via Vandenberg Base News · 2026-12-05, updated 2026-12-20
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -1383,7 +1417,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-19
+via Vandenberg Base News · 2026-12-03, updated 2026-12-20
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -1611,7 +1645,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-19
+via Vandenberg Base News · 2026-12-02, updated 2026-12-20
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -1619,7 +1653,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-19
+via Vandenberg Base News · 2026-12-02, updated 2026-12-20
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1895,36 +1929,4 @@ via San Fernando Sun · 2026-11-29, updated 2026-12-02
 By Matthew Robinson LAKE BALBOA-Football can be so cruel sometimes. There were three plays in Friday’s Division II Championship game between the San Fernando Tigers (SF) and the Marquez Gladiators \[…\]
 
 The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks](https://laist.com/news/climate-environment/earthquake-off-manhattan-beach)
-
-via The LAist · 2026-11-28
-
-The first quake was centered off the coast of Manhattan Beach, in L.A.'s South Bay, and as felt across the region. An aftershock of 4.6 followed about two hours later.
-
-## [El Niño-fueled king tides batter California’s coast — what is the state doing about it?](https://laist.com/news/climate-environment/el-nino-fueled-king-tides-batter-californias-coast-what-is-the-state-doing-about-it)
-
-via The LAist · 2026-11-28
-
-King tides and coastal flooding have snarl major arteries and flood coastal areas. It’s a test of the state’s preparations for El Niño. Will it be enough?
-
-## [Vinyl culture is thriving in Long Beach. These record shop owners explain why](https://laist.com/news/los-angeles-activities/vinyl-culture-is-thriving-in-long-beach-these-record-shop-owners-explain-why)
-
-via The LAist · 2026-11-28
-
-Vinyl rules in Long Beach, and shops like Fingerprints Music and Dizzy on Vinyl, and others, know why.
-
-## [Tang’s Donut in Silver Lake closed 13 years ago. Its sign just found a new home](https://laist.com/news/los-angeles-activities/tangs-donuts-silver-lake-sign-new-home)
-
-via The LAist · 2026-11-28, updated 2026-12-04
-
-The vacant shop was once a late-night chess hangout and the starting line for Wolfpack Hustle. Now one of its signs hangs in a Los Feliz T-shirt store.
-
-## [VSFB Beaches to reopen at 8 a.m. Nov. 28 after king tides](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4660681/vsfb-beaches-to-reopen-at-8-am-nov-28-after-king-tides/)
-
-via Vandenberg Base News · 2026-11-28, updated 2026-12-19
-
-Space Launch Delta 30 leadership has announced that all Vandenberg Space Force Base beaches will reopen for standard recreational and mission access, effective Saturday, Nov. 28, at 8:00 AM PT.
-
-![a snowy plover bird runs on a beach](https://media.defense.gov/2026/Oct/30/2004021747/300/300/0/261027-X-DY416-1002.JPG)
 

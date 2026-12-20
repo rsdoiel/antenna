@@ -3,7 +3,7 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Fri, 18 Dec 2026 10:30:26 GMT
 aggregateOf: "libraries.md"
-dateModified: Sat, 19 Dec 2026 14:53:20 GMT
+dateModified: Sun, 20 Dec 2026 14:57:12 GMT
 itemCount: 88
 generator: antenna/0.2.3
 ---
@@ -20,7 +20,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-19
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-20
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -66,7 +66,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-19
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-20
 
 A monthly guide to writing on records, evidence and AI
 
@@ -259,7 +259,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-19
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-20
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -319,7 +319,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-19
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-20
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -474,7 +474,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-19
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-20
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 

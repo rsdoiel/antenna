@@ -1,14 +1,128 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sat, 19 Dec 2026 01:13:18 GMT
+pubDate: Sun, 20 Dec 2026 01:20:30 GMT
 aggregateOf: "home.md"
-dateModified: Sat, 19 Dec 2026 14:53:10 GMT
-itemCount: 353
+dateModified: Sun, 20 Dec 2026 14:56:58 GMT
+itemCount: 350
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Most Washington Homeowners Don’t Know About Firewood Wasps](https://ownyardlife.com/what-most-washington-homeowners-dont-know-about-firewood-wasps/)
+
+via Yard Life blog · 2026-12-20
+
+A large, strange-looking insect suddenly crawling across a living room floor can be an unsettling discovery, especially when it appears ...
+
+[Read more](https://ownyardlife.com/what-most-washington-homeowners-dont-know-about-firewood-wasps/#more-71697 "What Most Washington Homeowners Don’t Know About Firewood Wasps")
+
+The post [What Most Washington Homeowners Don’t Know About Firewood Wasps](https://ownyardlife.com/what-most-washington-homeowners-dont-know-about-firewood-wasps/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Virginia Homeowners Miss About Winter Wolf Spiders](https://ownyardlife.com/what-most-virginia-homeowners-miss-about-winter-wolf-spiders/)
+
+via Yard Life blog · 2026-12-20
+
+Cold weather does not make every spider disappear. While outdoor insects become less active and vegetation begins to die back, ...
+
+[Read more](https://ownyardlife.com/what-most-virginia-homeowners-miss-about-winter-wolf-spiders/#more-71691 "What Most Virginia Homeowners Miss About Winter Wolf Spiders")
+
+The post [What Most Virginia Homeowners Miss About Winter Wolf Spiders](https://ownyardlife.com/what-most-virginia-homeowners-miss-about-winter-wolf-spiders/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Michigan Homeowners Don’t Know About Bark Beetle Tunnels](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-bark-beetle-tunnels/)
+
+via Yard Life blog · 2026-12-20
+
+Beneath the rough surface of a tree trunk, an intricate network of narrow passages can develop without leaving much evidence ...
+
+[Read more](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-bark-beetle-tunnels/#more-71685 "What Most Michigan Homeowners Don’t Know About Bark Beetle Tunnels")
+
+The post [What Most Michigan Homeowners Don’t Know About Bark Beetle Tunnels](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-bark-beetle-tunnels/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most South Dakota Residents Don’t Know About Hidden Seed Bugs](https://ownyardlife.com/what-most-south-dakota-residents-dont-know-about-hidden-seed-bugs/)
+
+via Yard Life blog · 2026-12-20
+
+A strange brown insect crawling across a sunny winter window can look like an unexpected visitor from outside. Its body ...
+
+[Read more](https://ownyardlife.com/what-most-south-dakota-residents-dont-know-about-hidden-seed-bugs/#more-71679 "What Most South Dakota Residents Don’t Know About Hidden Seed Bugs")
+
+The post [What Most South Dakota Residents Don’t Know About Hidden Seed Bugs](https://ownyardlife.com/what-most-south-dakota-residents-dont-know-about-hidden-seed-bugs/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most North Dakota Homeowners Miss About Winter Window Flies](https://ownyardlife.com/what-most-north-dakota-homeowners-miss-about-winter-window-flies/)
+
+via Yard Life blog · 2026-12-20
+
+Winter in North Dakota can make a house feel almost completely sealed off from the outside world. Snow covers the ...
+
+[Read more](https://ownyardlife.com/what-most-north-dakota-homeowners-miss-about-winter-window-flies/#more-71673 "What Most North Dakota Homeowners Miss About Winter Window Flies")
+
+The post [What Most North Dakota Homeowners Miss About Winter Window Flies](https://ownyardlife.com/what-most-north-dakota-homeowners-miss-about-winter-window-flies/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Illinois Homeowners Don’t Know About Mantis Egg Cases](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-mantis-egg-cases/)
+
+via Yard Life blog · 2026-12-20
+
+During the colder months in Illinois, an unusual object can remain attached to a tree branch long after the leaves ...
+
+[Read more](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-mantis-egg-cases/#more-71666 "What Most Illinois Homeowners Don’t Know About Mantis Egg Cases")
+
+The post [What Most Illinois Homeowners Don’t Know About Mantis Egg Cases](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-mantis-egg-cases/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Oregon Homeowners Don’t Know About Firewood Beetles](https://ownyardlife.com/what-most-oregon-homeowners-dont-know-about-firewood-beetles/)
+
+via Yard Life blog · 2026-12-20
+
+Few things seem more ordinary during an Oregon winter than bringing a few logs inside to keep a fireplace burning. ...
+
+[Read more](https://ownyardlife.com/what-most-oregon-homeowners-dont-know-about-firewood-beetles/#more-71660 "What Most Oregon Homeowners Don’t Know About Firewood Beetles")
+
+The post [What Most Oregon Homeowners Don’t Know About Firewood Beetles](https://ownyardlife.com/what-most-oregon-homeowners-dont-know-about-firewood-beetles/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Wisconsin Homeowners Don’t Know About Christmas Tree Aphids](https://ownyardlife.com/what-most-wisconsin-homeowners-dont-know-about-christmas-tree-aphids/)
+
+via Yard Life blog · 2026-12-20
+
+Christmas trees can carry more than their familiar evergreen fragrance into a home. Hidden between layers of needles and along ...
+
+[Read more](https://ownyardlife.com/what-most-wisconsin-homeowners-dont-know-about-christmas-tree-aphids/#more-71654 "What Most Wisconsin Homeowners Don’t Know About Christmas Tree Aphids")
+
+The post [What Most Wisconsin Homeowners Don’t Know About Christmas Tree Aphids](https://ownyardlife.com/what-most-wisconsin-homeowners-dont-know-about-christmas-tree-aphids/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Pennsylvania Homeowners Miss About Mud-Like Egg Masses](https://ownyardlife.com/what-most-pennsylvania-homeowners-miss-about-mud-like-egg-masses/)
+
+via Yard Life blog · 2026-12-20
+
+Dry mud on a tree trunk rarely attracts attention. The same is true of a gray, cracked smear on a ...
+
+[Read more](https://ownyardlife.com/what-most-pennsylvania-homeowners-miss-about-mud-like-egg-masses/#more-71647 "What Most Pennsylvania Homeowners Miss About Mud-Like Egg Masses")
+
+The post [What Most Pennsylvania Homeowners Miss About Mud-Like Egg Masses](https://ownyardlife.com/what-most-pennsylvania-homeowners-miss-about-mud-like-egg-masses/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Maryland Residents Miss About Winter Stoneflies](https://ownyardlife.com/what-most-maryland-residents-miss-about-winter-stoneflies/)
+
+via Yard Life blog · 2026-12-20
+
+Maryland winters may look almost lifeless along a frozen stream, but a closer look at the snow can reveal something ...
+
+[Read more](https://ownyardlife.com/what-most-maryland-residents-miss-about-winter-stoneflies/#more-71640 "What Most Maryland Residents Miss About Winter Stoneflies")
+
+The post [What Most Maryland Residents Miss About Winter Stoneflies](https://ownyardlife.com/what-most-maryland-residents-miss-about-winter-stoneflies/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
+
+via Sunset Magazine - Living in the West · 2026-12-19, updated 2026-12-20
+
+With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
+
+## [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/)
+
+via The Gardener's Path · 2026-12-19
+
+Christmas cactus is a low-maintenance flowering houseplant that thrives in bright, indirect sunlight with low to moderate moisture. Knowing when it is time to water and how much is needed is often challenging. Read on to discover ways to avoid overwatering and get instructions on how to rescue a soggy Christmas cactus.
+
+The post [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/) appeared first on [Gardener's Path](https://gardenerspath.com).
 
 ## [What Those Strange Grubs Found Beneath New York Foxes’ Skin Actually Are](https://ownyardlife.com/what-those-strange-grubs-found-beneath-new-york-foxes-skin-actually-are/)
 
@@ -128,7 +242,7 @@ The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiag
 
 ## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
 
-via The Gardener's Path · 2026-12-18
+via The Gardener's Path · 2026-12-18, updated 2026-12-19
 
 Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
 
@@ -144,7 +258,7 @@ The post [California Grows The Best Reindeer Food](https://californiagrown.org/b
 
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
 
 Flowers & Plants, Wellness Your December Survival Guide Starts in the Herb Garden These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of… [Read More](https://sunset.com/)
 
@@ -166,25 +280,25 @@ The post [CDFA encourages volunteering, participating in food drives this holida
 
 ## [These Should Be Your Garden Resolutions](https://sunset.com/home-garden/garden-basics/new-years-resolutions-for-gardeners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
 
 This year, resolve to reconnect—with your garden, your senses, and your wild self.
 
 ## [5 Mindful Practices to Try in Your Garden in 2026](https://sunset.com/home-garden/outdoor-living/mindful-gardening-practices)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
 
 The less-is-more garden guide from the landscape experts at Nectar Landscape Design.
 
 ## [How to Grow Your Own Wellness Garden This Spring](https://sunset.com/home-garden/garden-basics/spring-wellness-gardens)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
 
 Plant picks and design ideas for medicinal wellness gardens that nourish body, mind, and habitat.
 
 ## [Your Garden’s Design Can Impact Your Wellness. Here’s How to Optimize Your Yard for Healing.](https://sunset.com/home-garden/landscaping/wellness-garden-design)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
 
 You garden can impact your wellness. Garden and landscape designers share tips on how to design your garden for wellness.
 
@@ -306,25 +420,25 @@ The post [Festive Sugar Plum Recipes Made with California Prunes](https://califo
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
 ## [A ‘Forever’ Home Doesn’t Have to Be Boring—This Color-Drenched, Glamorous Design Is Proof](https://sunset.com/home-garden/home-tours/colorful-los-angeles-house-electric-bowery)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
 
 Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
 
 ## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
 
 This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
@@ -370,7 +484,7 @@ The post [What Those Strange Mushrooms Growing From Louisiana Ants Actually Are]
 
 ## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
 
 These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
 
@@ -440,7 +554,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16, updated 2026-12-18
+via The Gardener's Path · 2026-12-16, updated 2026-12-19
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -456,37 +570,31 @@ The post [“Winter is a lie”: San Diego organic farmer declares war on East C
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [16 Festive Dishes for a Vegetarian Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/vegetarian-christmas-dinner)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
 
 Feeding vegetarians at Christmas dinner? These special-occasion recipes will be big hits with omnivores, too. Try these tasty dishes out.
 
-## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
-
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
-
-With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
-
 ## [25 Delectable Holiday Desserts You’ll Love Making (and Eating)](https://sunset.com/food-wine/holidays-occasions/holiday-dessert-recipes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
 
 These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
 
 ## [45 Holiday Main Dishes That Will Wow Your Guests](https://sunset.com/food-wine/kitchen-assistant/christmas-main-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
 
 Unlike Thanksgiving where turkey is a given, you have more leeway during Christmas. From prime rib to pasta to seafood, make these holiday main dishes.
 
@@ -572,25 +680,25 @@ The post [What Those Strange Snake-Like Larvae Moving Across Alaska Trails Actua
 
 ## [The Best Places to Enjoy a Cocktail in the West](https://sunset.com/food-wine/wine-pairings/best-cocktail-bars-in-the-west)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-20
 
 From old-school saloons and glamorous hotel lounges to tropical oases and rooftop bars, these are the best cocktail bars in the West.
 
 ## [Flight Attendants Reveal All the Places You Don’t Want to Touch on a Plane](https://sunset.com/syndication/flight-attendant-secret-tips)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-20
 
 Secrets you might not want to know about plane sanitation.
 
 ## [Avoiding These Mistakes Could Save You Hundreds on Your Next Rental Car Booking](https://sunset.com/travel/how-to-save-money-on-rental-car)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-20
 
 This summer road trips are trending. An expert from Hertz shares how to save money on rental car bookings for your next trip.
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-18
+via The Gardener's Path · 2026-12-15, updated 2026-12-19
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -606,7 +714,7 @@ The post [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https:
 
 ## [Here’s How to Have an Aesthetically Inspired Trip to Mexico City, According to a Local Interior Designer](https://sunset.com/travel/insider-guides/mexico-city-things-to-do)
 
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-19
+via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-20
 
 Here's what to do in Mexico City, a creative hub in Latin America that local interior designer Pamela Lastiri knows well.
 
@@ -782,7 +890,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14, updated 2026-12-18
+via The Gardener's Path · 2026-12-14, updated 2026-12-19
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -948,7 +1056,7 @@ Being a good visitor means understanding that your presence has real impact. Her
 
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-18
+via The Gardener's Path · 2026-12-13, updated 2026-12-19
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -1062,7 +1170,7 @@ The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding U
 
 ## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
 
-via The Gardener's Path · 2026-12-12, updated 2026-12-18
+via The Gardener's Path · 2026-12-12, updated 2026-12-19
 
 Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
 
@@ -1276,7 +1384,7 @@ The post [The Real Reasons People Switch From iPhone to Android, and How Common 
 
 ## [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gardenerspath.com/plants/flowers/stinzen-garden/)
 
-via The Gardener's Path · 2026-12-10, updated 2026-12-18
+via The Gardener's Path · 2026-12-10, updated 2026-12-19
 
 Dutch stinzen gardening dates to the days of castles and country estates, when a showy display of imported spring bulbs was an enviable sign of wealth. You can continue the tradition by naturalizing vigorous bulbs for a succession of blooms from late winter to late spring. Learn about 13 of our favorite heirloom bulbs.
 
@@ -1380,7 +1488,7 @@ The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actuall
 
 ## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-18
+via The Gardener's Path · 2026-12-09, updated 2026-12-19
 
 Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
 
@@ -1510,7 +1618,7 @@ The post [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods]
 
 ## [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-18
+via The Gardener's Path · 2026-12-09, updated 2026-12-19
 
 Arranging fresh flowers for the table is easy when you follow these instructions for our festive holiday sparkle centerpiece. Choose flowers from your local market, make a container from an everyday item, and use your garden’s off-season treasures to craft glittering accents. Learn how to create your own in this tutorial.
 
@@ -2909,138 +3017,4 @@ A domestic cat wandering along the edge of a Pennsylvania backyard may appear to
 [Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-pennsylvania/#more-70349 "What Happens When Bobcats and Domestic Cats Meet in Pennsylvania")
 
 The post [What Happens When Bobcats and Domestic Cats Meet in Pennsylvania](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-pennsylvania/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Texas Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-texas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-11-28, updated 2026-11-29
-
-Texas homeowners know that the creatures appearing around their houses can change dramatically with the weather. After a dry spell ...
-
-[Read more](https://ownyardlife.com/what-most-texas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70342 "What Most Texas Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most Texas Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-texas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Florida Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-11-28, updated 2026-11-29
-
-Florida homeowners are familiar with the small creatures that appear after summer thunderstorms. Damp mulch, shaded garden beds, and moisture ...
-
-[Read more](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70335 "What Most Florida Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most Florida Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-florida-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Your Favorite Foods Are Having an Identity Crisis—and It’s Actually the Next Biggest Trend](https://sunset.com/food-wine/whole-foods-trend-predictions-2027)
-
-via Sunset Magazine - Living in the West · 2026-11-28, updated 2026-12-02
-
-From birria soup dumplings to cinnamon roll focaccia, familiar dishes are getting unexpected makeovers. It's the latest food trend.
-
-## [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/)
-
-via The Gardener's Path · 2026-11-28, updated 2026-12-09
-
-Did you know that you can grow ginger indoors all year long? In fact, growing ginger in containers alongside your other houseplants is surprisingly easy, and will reward you with a consistent supply of fresh juicy roots. Learn tips and tricks for growing this tropical herb in containers indoors in any climate.
-
-The post [How to Grow Ginger Indoors for a Year-Round Supply](https://gardenerspath.com/plants/herbs/grow-ginger-indoors/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [10 House Centipede Secrets That Most California Homeowners Overlook](https://ownyardlife.com/10-house-centipede-secrets-that-most-california-homeowners-overlook/)
-
-via Yard Life blog · 2026-11-28
-
-The sight of a house centipede racing across a bathroom floor can make even a clean, well-maintained California home feel ...
-
-[Read more](https://ownyardlife.com/10-house-centipede-secrets-that-most-california-homeowners-overlook/#more-70328 "10 House Centipede Secrets That Most California Homeowners Overlook")
-
-The post [10 House Centipede Secrets That Most California Homeowners Overlook](https://ownyardlife.com/10-house-centipede-secrets-that-most-california-homeowners-overlook/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Ohio Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-11-28
-
-A house centipede racing across a basement wall in Ohio can disappear into a crack before most homeowners have time ...
-
-[Read more](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70321 "What Most Ohio Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most Ohio Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-ohio-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in New York](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-york/)
-
-via Yard Life blog · 2026-11-28
-
-A trail camera in the Adirondacks captures a bobcat walking past a snow-covered deer carcass. In the Catskills, another may ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-york/#more-70314 "What Happens When Bobcats and Domestic Cats Meet in New York")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in New York](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-york/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Missouri](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-missouri/)
-
-via Yard Life blog · 2026-11-28
-
-A bobcat moving along a limestone bluff in the Missouri Ozarks may be hunting rabbits, following a scent trail, or ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-missouri/#more-70307 "What Happens When Bobcats and Domestic Cats Meet in Missouri")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Missouri](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-missouri/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Maine](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-maine/)
-
-via Yard Life blog · 2026-11-28
-
-Maine winters can change the way wildlife moves through the landscape. When deep snow covers forest floors and makes hunting ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-maine/#more-70299 "What Happens When Bobcats and Domestic Cats Meet in Maine")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Maine](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-maine/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Indiana](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-indiana/)
-
-via Yard Life blog · 2026-11-28
-
-For much of the twentieth century, bobcats were so scarce in Indiana that many residents grew up thinking the state ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-indiana/#more-70292 "What Happens When Bobcats and Domestic Cats Meet in Indiana")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Indiana](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-indiana/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Illinois](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-illinois/)
-
-via Yard Life blog · 2026-11-28
-
-Outdoor cats wandering along wooded property lines and bobcats moving through Illinois farm country sometimes use the same narrow corridors ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-illinois/#more-70285 "What Happens When Bobcats and Domestic Cats Meet in Illinois")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Illinois](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-illinois/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Encounter Each Other in Western Kentucky](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-western-kentucky/)
-
-via Yard Life blog · 2026-11-28
-
-Opossums searching through flooded leaves and cottonmouths resting beneath submerged branches share some of the same hidden spaces in western ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-western-kentucky/#more-70278 "What Happens When Opossums and Water Moccasins Encounter Each Other in Western Kentucky")
-
-The post [What Happens When Opossums and Water Moccasins Encounter Each Other in Western Kentucky](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-western-kentucky/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Encounter Each Other in Arkansas](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-arkansas/)
-
-via Yard Life blog · 2026-11-28
-
-A water moccasin has one of the most effective weapons available to a predator: venom capable of damaging tissue, disrupting ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-arkansas/#more-70272 "What Happens When Opossums and Water Moccasins Encounter Each Other in Arkansas")
-
-The post [What Happens When Opossums and Water Moccasins Encounter Each Other in Arkansas](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-arkansas/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Opossums and Water Moccasins Encounter Each Other in South Carolina](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-south-carolina/)
-
-via Yard Life blog · 2026-11-28
-
-On a warm evening in South Carolina’s Coastal Plain, an opossum may wander along the muddy edge of a creek, ...
-
-[Read more](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-south-carolina/#more-70265 "What Happens When Opossums and Water Moccasins Encounter Each Other in South Carolina")
-
-The post [What Happens When Opossums and Water Moccasins Encounter Each Other in South Carolina](https://ownyardlife.com/what-happens-when-opossums-and-water-moccasins-encounter-each-other-in-south-carolina/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

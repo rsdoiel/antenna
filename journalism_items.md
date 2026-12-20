@@ -3,8 +3,8 @@ title: "Student Paper"
 description: "Student journalism and the fourth estate."
 pubDate: Fri, 18 Dec 2026 15:33:52 GMT
 aggregateOf: "journalism.md"
-dateModified: Sat, 19 Dec 2026 14:53:12 GMT
-itemCount: 408
+dateModified: Sun, 20 Dec 2026 14:57:01 GMT
+itemCount: 403
 generator: antenna/0.2.3
 ---
 
@@ -2654,38 +2654,4 @@ _This post was updated Nov. 30 at 12:58 a.m._
 A sold-out Rose Bowl.
 A shot at the program’s first Big Ten title game.
 And what could have been the first time in three years that the Victory Bell was painted blue.
-
-## [USC @ UCLA — as it happened](https://dailytrojan.com/2026/11/28/usc-ucla-live-updates-2/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-28, updated 2026-12-13
-
-Bennett Christofferson and Dillon Zamperin report live from the Rose Bowl.
-
-The post [USC @ UCLA — as it happened](https://dailytrojan.com/2026/11/28/usc-ucla-live-updates-2/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Editorial Cartoon: “It’s That Time of the Year”](https://dailybruin.com/2026/11/28/editorial-cartoon-its-that-time-of-the-year/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-28, updated 2026-11-30
-
-## [UCLA men’s soccer to face No. 1 overall seed Georgetown in NCAA third round](https://dailybruin.com/2026/11/28/ucla-mens-soccer-to-face-no-1-overall-seed-georgetown-in-ncaa-third-round/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-28, updated 2026-11-30
-
-Junior midfielder Albert Ruiz’s free kick with 60 seconds remaining in regulation to defeat Omaha 2-1 completed one of the NCAA men’s soccer tournament’s most improbable comebacks.
-
-## [UCLA football looks to ring Victory Bell at home in crosstown showdown against USC](https://dailybruin.com/2026/11/28/ucla-football-looks-to-ring-victory-bell-at-home-in-crosstown-showdown-against-usc/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-28, updated 2026-11-30
-
-A bell ringing through the Pasadena night won’t just signal a merry appearance for the holiday-spirited Bruins on Saturday.
-In this case, No. 9 UCLA (10-1, 7-1 Big Ten) hosts crosstown rival No.
-
-## [UCLA women’s soccer’s NCAA run ends in second round with penalty loss to Kansas](https://dailybruin.com/2026/11/27/ucla-womens-soccers-ncaa-run-ends-in-second-round-with-penalty-loss-to-kansas/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-28, updated 2026-11-30
-
-_This post was updated Nov. 29 at 11:20 p.m._
-With less than 10 minutes left on the clock, it looked like the Bruins were going to be shut out to end their 2026 campaign.
-But after one reversed score, back-to-back goals from junior forward Kara Croone, a pair of scoreless overtimes and a game-deciding penalty kick, Friday afternoon’s game was anything but a quiet exit.
-After conceding a goal almost immediately after kickoff, No.
 

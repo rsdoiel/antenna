@@ -1,14 +1,26 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sat, 19 Dec 2026 10:39:00 GMT
+pubDate: Sun, 20 Dec 2026 13:30:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 19 Dec 2026 14:54:38 GMT
-itemCount: 672
+dateModified: Sun, 20 Dec 2026 14:58:42 GMT
+itemCount: 671
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Go vs. Rust: PlanetScale programmer helps you pick your poison](https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840)
+
+via The Register (UK I.T. News) · 2026-12-20
+
+Sluggish builds or garbage-collected chaos
+
+## [APOD: 2026 December 20 – Solstice: A Year of California Sunsets](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/)
+
+via NASA breaking news · 2026-12-20
+
+APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year \[…\]
 
 ## [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
 
@@ -24,19 +36,19 @@ Tiny wrigglers return from ISS as part of UK project to help improve human healt
 
 ## [APOD: 2026 December 19 – Pinhole Panorama Solargraph](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/)
 
-via NASA breaking news · 2026-12-19
+via NASA breaking news · 2026-12-19, updated 2026-12-20
 
 APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama \[…\]
 
 ## [Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/)
 
-via NASA breaking news · 2026-12-19
+via NASA breaking news · 2026-12-19, updated 2026-12-20
 
 Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due \[…\]
 
 ## [Space Technology Early Stage Innovations Smallsat Technology Partnerships Released](https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”
 
@@ -72,7 +84,7 @@ Turns out LLMs are far better at pinning down problems when the clues are alread
 
 ## [NASA-Supported Mission to Test Cryogenic Propellant Technologies](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, \[…\]
 
@@ -84,7 +96,7 @@ Hundreds of thousands of Eskimo curlews once flew the skies above North, Central
 
 ## [NASA Takes Quantum Communications to Skies](https://www.nasa.gov/aeronautics/quantum-communications-first/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum \[…\]
 
@@ -108,7 +120,7 @@ Researchers found major differences between cut marks on Neanderthal and reindee
 
 ## [Space Station Festivities](https://www.nasa.gov/image-article/space-station-festivities/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA
 
@@ -122,7 +134,7 @@ The post [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Free
 
 ## [NASA’s Dragonfly Gears Up to Probe Titan, Element by Element](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July \[…\]
 
@@ -140,13 +152,13 @@ AI biz enlists scientists to test hundreds of unproven theories about the natura
 
 ## [EIC: Earth Science Technology Office](https://science.nasa.gov/svs/eic-earth-science-technology-office/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the \[…\]
 
 ## [NASA Announces New Awards for 11 Innovative Aerospace Concepts](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-19
+via NASA breaking news · 2026-12-18, updated 2026-12-20
 
 NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions \[…\]
 
@@ -2266,7 +2278,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-19
+via Public AI blog · 2026-12-08, updated 2026-12-20
 
 Rethinking AI “progress” on our own terms
 
@@ -4197,22 +4209,4 @@ Our unfriendly neighborhood sysadmin takes the hot seat for two minutes
 via NASA breaking news · 2026-11-29, updated 2026-12-01
 
 APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark \[…\]
-
-## [Quantum: 'Five years, that's all we got…'](https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034)
-
-via The Register (UK I.T. News) · 2026-11-28
-
-Futuristic computing had a major presence in Chicago supercomputer show this year
-
-## [Unkernel and Trynix just transported computing to 2035](https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200)
-
-via The Register (UK I.T. News) · 2026-11-28
-
-A fun demo has the potential to flip computing inside-out
-
-## [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/)
-
-via NASA breaking news · 2026-11-28, updated 2026-12-01
-
-APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP \[…\]
 
