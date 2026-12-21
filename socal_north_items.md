@@ -1,14 +1,40 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sun, 20 Dec 2026 13:00:00 GMT
+pubDate: Sun, 20 Dec 2026 20:18:16 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sun, 20 Dec 2026 14:58:47 GMT
-itemCount: 284
+dateModified: Mon, 21 Dec 2026 14:53:53 GMT
+itemCount: 282
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [4.1 million people expected to travel through LAX this holiday period. Here's what to know](https://laist.com/news/transportation/4-1-million-people-expected-to-travel-through-lax-this-holiday-period-heres-what-to-know)
+
+via The LAist · 2026-12-20
+
+Busiest days are today and Jan. 3.
+
+## [Sunday Taquitos #39: We Don’t Need No Stinking Warrants](https://lataco.com/sunday-taquitos-39-we-dont-need-no-stinking-warrants)
+
+via L. A. Taco · 2026-12-20, updated 2026-12-19
+
+Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
+
+The post [Sunday Taquitos #39: We Don’t Need No Stinking Warrants](https://lataco.com/sunday-taquitos-39-we-dont-need-no-stinking-warrants) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Protesters demand answers after ICE arrest at Long Beach Airport, ahead of nationwide rallies Monday](https://laist.com/news/protesters-demand-answers-after-ice-arrest-at-long-beach-airport-ahead-of-nationwide-rallies-monday)
+
+via The LAist · 2026-12-20
+
+Detention of Texas firefighter at Long Beach Airport sparked outcry. On Monday, nationwide protests against ICE are planned across airports in the country.
+
+## [Nearly 2 years after the fires, survivors can get more free therapy](https://laist.com/news/climate-environment/fire-survivors-therapy)
+
+via The LAist · 2026-12-20
+
+Local nonprofit increases number of free therapy sessions to L.A. fire survivors.
 
 ## [California’s minimum wage is climbing above $17 an hour](https://laist.com/news/politics/californias-minimum-wage-is-climbing-above-17-an-hour)
 
@@ -573,7 +599,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-20
+via Vandenberg Base News · 2026-12-15, updated 2026-12-21
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -593,7 +619,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-20
+via Vandenberg Base News · 2026-12-14, updated 2026-12-21
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -737,6 +763,12 @@ via The LAist · 2026-12-12
 
 Robert Singleton, an educator and civil rights activist who spearheaded Freedom Rides as a University of California, Los Angeles student, has died.
 
+## [A little-known LA law halts construction to boost holiday shopping. Some now want the limits gone](https://laist.com/news/housing-homelessness/a-little-known-la-law-halts-construction-to-boost-holiday-shopping-some-now-want-the-limits-gone)
+
+via The LAist · 2026-12-12
+
+The city’s Holiday Construction Moratorium is supposed to keep streets clear and parking available for gift shoppers. There’s a new City Hall proposal to end it.
+
 ## [Inglewood officials say the 'Bermuda Triangle of accidents' doesn't have a speeding problem](https://laist.com/news/transportation/inglewood-officials-bermuda-triangle-of-accidents-speeding)
 
 via The LAist · 2026-12-12
@@ -877,7 +909,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-20
+via Vandenberg Base News · 2026-12-10, updated 2026-12-21
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1139,7 +1171,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-20
+via Vandenberg Base News · 2026-12-08, updated 2026-12-21
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1221,7 +1253,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-20
+via Vandenberg Base News · 2026-12-07, updated 2026-12-21
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1297,7 +1329,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-20
+via Vandenberg Base News · 2026-12-05, updated 2026-12-21
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -1417,7 +1449,7 @@ Climate scientists say the unusually strong El Niño-driven storms battering Cal
 
 ## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
 
-via Vandenberg Base News · 2026-12-03, updated 2026-12-20
+via Vandenberg Base News · 2026-12-03, updated 2026-12-21
 
 Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
 
@@ -1645,7 +1677,7 @@ The U.S. is expected to join countries like Japan, Italy and China in grappling 
 
 ## [Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4663002/vandenbergs-aquila-innovation-award-ms-paulina-lopez/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-20
+via Vandenberg Base News · 2026-12-02, updated 2026-12-21
 
 Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
@@ -1653,7 +1685,7 @@ Vandenberg's Aquila Innovation Award: Ms. Paulina Lopez, December 2nd, 2026.
 
 ## [Vandenberg’s Hawk of the Week Award on December 2nd](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4662991/vandenbergs-hawk-of-the-week-award-on-december-2nd/)
 
-via Vandenberg Base News · 2026-12-02, updated 2026-12-20
+via Vandenberg Base News · 2026-12-02, updated 2026-12-21
 
 Vandenberg’s Hawk of the Week Award on December 2nd, 2026.
 
@@ -1881,52 +1913,4 @@ More than 10 inches of rain fell on Thousand Oaks. The rest of Southern Californ
 via The LAist · 2026-11-30
 
 An ongoing dispute about millions in overtime pay led the L.A. City Attorney’s Office to flag a potential conflict of interest involving DWP’s acting top leader.
-
-## [Screen-free tweens try their hand at Dungeons & Dragons](https://laist.com/news/arts-and-entertainment/screen-free-tweens-try-their-hand-at-dungeons-dragons)
-
-via The LAist · 2026-11-29
-
-Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.
-
-## [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above)
-
-via L. A. Taco · 2026-11-29, updated 2026-12-08
-
-Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
-
-The post [Sunday Taquitos #38: All Of The Above?](https://lataco.com/sunday-taquitos-38-all-of-the-above) appeared first on [L.A. TACO](https://lataco.com).
-
-## [This weekend's cluster of quakes was good reminder: Take earthquake alerts seriously](https://laist.com/news/climate-environment/why-i-take-earthquake-alerts-seriously-i-once-watched-a-quake-head-right-for-me)
-
-via The LAist · 2026-11-29, updated 2026-11-30
-
-Two alerts during a newscast took me back to Ridgecrest, as I watched an aftershock speed toward us in Pasadena.
-
-## [Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains](https://laist.com/news/housing-homelessness/gov-gavin-newsom-took-on-homelessness-as-he-exits-californias-crisis-remains)
-
-via The LAist · 2026-11-29
-
-Newsom — a likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.
-
-## [Beach Boys co-founder Mike Love dies](https://laist.com/news/arts-and-entertainment/beach-boys-co-founder-mike-love-dies)
-
-via The LAist · 2026-11-29
-
-Love sang lead vocals on songs like "Surfin' U.S.A." and "California Girls" for the Beach Boys. He was 85.
-
-## [Trump effectively ended asylum. Advocates look to the Supreme Court to restore it](https://laist.com/news/trump-effectively-ended-asylum-advocates-look-to-the-supreme-court-to-restore-it)
-
-via The LAist · 2026-11-29
-
-Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider their legality.
-
-## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
-
-via San Fernando Sun · 2026-11-29, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JaKhai-Johnson-4th-quarter.png?fit=1024%2C439&ssl=1)
-
-By Matthew Robinson LAKE BALBOA-Football can be so cruel sometimes. There were three plays in Friday’s Division II Championship game between the San Fernando Tigers (SF) and the Marquez Gladiators \[…\]
-
-The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

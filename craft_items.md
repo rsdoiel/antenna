@@ -1,18 +1,30 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Sat, 19 Dec 2026 15:00:00 GMT
+pubDate: Mon, 21 Dec 2026 08:00:00 GMT
 aggregateOf: "craft.md"
-dateModified: Sun, 20 Dec 2026 14:56:55 GMT
-itemCount: 37
+dateModified: Mon, 21 Dec 2026 14:52:03 GMT
+itemCount: 38
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [Revisiting ‘The Long Night’](https://blog.lostartpress.com/2026/12/21/revisiting-the-long-night/)
+
+via Lost Arg Press blog · 2026-12-21
+
+The Winter Solstice is tonight and I thought it was a good time to bring back this post from 2023. To tune out the noise of retailers and influencers that insist Halloween starts in September and Christmas begins the day after Halloween, I turn my focus to the changes in the natural world. In my...
+
+## [To Make Do](https://blog.lostartpress.com/2026/12/20/to-make-do/)
+
+via Lost Arg Press blog · 2026-12-20, updated 2026-12-21
+
+“Eaton’s Boatyard” by Philip Booth To make do, make a living:to throw away nothing,practically nothing, nothing that maycome in handy:within an inertia of caked paintcans,frozen C-clamps, brown strips of tarp, andpulling-boat molds,to be able to find,for whatever it’s worth,what has to be there:the requisite toolin this clutch there’s no end to:the drawshave buried in potwarp,chain,...
+
 ## [Notes on a Small Island](https://blog.lostartpress.com/2026/12/19/notes-on-a-small-island/)
 
-via Lost Arg Press blog · 2026-12-19
+via Lost Arg Press blog · 2026-12-19, updated 2026-12-21
 
 I’m working on the last item that will occupy a noticeable footprint in my kitchen layout, a relatively small island to provide some much-needed counter space, as well as storage for baking pans, cookie trays and the like. There are still plenty of other things to build (doors, drawer fronts and a ladder, and a...
 
@@ -97,7 +109,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ## [The Making of the Cover of ‘Axis Mundi’](https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/)
 
-via Lost Arg Press blog · 2026-12-14, updated 2026-12-19
+via Lost Arg Press blog · 2026-12-14, updated 2026-12-21
 
 Usually a Lost Art Press book takes a couple years of work to make it from the idea stage to a finished product. We probably should streamline the process and make it easier and faster to get to books to market. Instead, we usually make things harder. Jarrod Dahl’s new book “Axis Mundi: A Guide...
 
@@ -119,7 +131,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
 
-via Lost Arg Press blog · 2026-12-12, updated 2026-12-19
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-21
 
 The comments are now closed. Thanks for all your questions! And any that didn’t get answered, we will get to this evening or in the next day or so. See you back here on February 20, 2027! Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions...
 
@@ -141,7 +153,7 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-17
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
-via Lost Arg Press blog · 2026-12-11, updated 2026-12-19
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-21
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
 
@@ -187,7 +199,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-14
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-19
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-21
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
@@ -225,7 +237,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-19
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-21
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 
@@ -300,14 +312,4 @@ via Popular Woodworking · 2026-11-30, updated 2026-12-07
 ![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
 
 [Source](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
-
-## [120. Kris Barnett](https://luthieronluthier.libsyn.com/120-kris-barnett)
-
-via Luthier on Luthier with Michael Bashkin · 2026-11-29
-
-Kris Barnett is an inventive American classical guitar builder who has been living and working in Germany for the past 15 years. For episode 120 of the podcast, Kris discusses his numerous side projects, including guitar supports, removable arm bevels, tuning machines and guitar cases. Kris also shares with us his path into guitar making and how he manages to keep his diverse projects afloat.
-
-[https://www.krisbarnettguitars.com/](https://www.krisbarnettguitars.com/)
-
-Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://www.bashkinguitars.com) and brought to you by the [Fretboard Journal](https://shop.fretboardjournal.com/products/fretboard-journal-annual-subscription). This episode is sponsored by [the Looth Group](https://loothgroup.com), [Dream Guitars](https://www.dreamguitars.com/) and [StewMac](https://www.stewmac.com/?irclickid=VA-TmuXZ%3AxyPUn0Ut-05ZTupUkHUPAzGE2bmy00&utm_source=3755630&utm_medium=Impact&utm_campaign=3755630&utm_content=Online%20Tracking%20Link_1303370&irgwc=1&partner=Fretboard%20Journal&mpid=3755630&group=).
 

@@ -1,14 +1,146 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sun, 20 Dec 2026 01:20:30 GMT
+pubDate: Mon, 21 Dec 2026 01:04:03 GMT
 aggregateOf: "home.md"
-dateModified: Sun, 20 Dec 2026 14:56:58 GMT
-itemCount: 350
+dateModified: Mon, 21 Dec 2026 14:52:07 GMT
+itemCount: 355
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Those Unusual Nests on South Carolina Power Structures Reveal About Monk Parakeets](https://ownyardlife.com/what-those-unusual-nests-on-south-carolina-power-structures-reveal-about-monk-parakeets/)
+
+via Yard Life blog · 2026-12-21
+
+Most parrots depend on tree cavities, holes in cliffs, or abandoned nesting spaces to raise their young. Monk Parakeets take ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-nests-on-south-carolina-power-structures-reveal-about-monk-parakeets/#more-71760 "What Those Unusual Nests on South Carolina Power Structures Reveal About Monk Parakeets")
+
+The post [What Those Unusual Nests on South Carolina Power Structures Reveal About Monk Parakeets](https://ownyardlife.com/what-those-unusual-nests-on-south-carolina-power-structures-reveal-about-monk-parakeets/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [5 Small, Budget-Friendly Paint Projects That Can Completely Transform Your Home](https://sunset.com/home-garden/diy-projects/budget-friendly-paint-projects)
+
+via Sunset Magazine - Living in the West · 2026-12-21
+
+All you need is a can of paint to transform a room. There are some DIY paint projects to try that can make a big design difference.
+
+## [What Those Unusual Circular Roosting Patterns in Tennessee Grass Reveal About Bobwhite Quail](https://ownyardlife.com/what-those-unusual-circular-roosting-patterns-in-tennessee-grass-reveal-about-bobwhite-quail/)
+
+via Yard Life blog · 2026-12-21
+
+Northern Bobwhites have an unusual way of spending the night that can seem almost too organized to be natural. Instead ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-circular-roosting-patterns-in-tennessee-grass-reveal-about-bobwhite-quail/#more-71754 "What Those Unusual Circular Roosting Patterns in Tennessee Grass Reveal About Bobwhite Quail")
+
+The post [What Those Unusual Circular Roosting Patterns in Tennessee Grass Reveal About Bobwhite Quail](https://ownyardlife.com/what-those-unusual-circular-roosting-patterns-in-tennessee-grass-reveal-about-bobwhite-quail/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Black Clouds Moving Across Mississippi Skies Reveal About Grackles](https://ownyardlife.com/what-those-strange-black-clouds-moving-across-mississippi-skies-reveal-about-grackles/)
+
+via Yard Life blog · 2026-12-21
+
+The sky can appear to change shape when thousands of dark birds move together above fields, neighborhoods, and tree-lined roads. ...
+
+[Read more](https://ownyardlife.com/what-those-strange-black-clouds-moving-across-mississippi-skies-reveal-about-grackles/#more-71748 "What Those Strange Black Clouds Moving Across Mississippi Skies Reveal About Grackles")
+
+The post [What Those Strange Black Clouds Moving Across Mississippi Skies Reveal About Grackles](https://ownyardlife.com/what-those-strange-black-clouds-moving-across-mississippi-skies-reveal-about-grackles/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Pantone’s ‘Refreshing and Revitalizing’ Color of the Year Is Inspired by Ocean](https://sunset.com/home-garden/design/aqua-splash-pantone-color-of-the-year-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-21
+
+For its annual Color of the Year, Pantone took to the sea for inspiration. The global color authority gave the honor to 14-4812 Aqua Splash.
+
+## [What Those Massive Evening Bird Gatherings Across Alabama Neighborhoods Reveal About European Starlings](https://ownyardlife.com/what-those-massive-evening-bird-gatherings-across-alabama-neighborhoods-reveal-about-european-starlings/)
+
+via Yard Life blog · 2026-12-21
+
+Just before sunset, an ordinary Alabama neighborhood can suddenly become the stage for an extraordinary wildlife display. Small groups of ...
+
+[Read more](https://ownyardlife.com/what-those-massive-evening-bird-gatherings-across-alabama-neighborhoods-reveal-about-european-starlings/#more-71742 "What Those Massive Evening Bird Gatherings Across Alabama Neighborhoods Reveal About European Starlings")
+
+The post [What Those Massive Evening Bird Gatherings Across Alabama Neighborhoods Reveal About European Starlings](https://ownyardlife.com/what-those-massive-evening-bird-gatherings-across-alabama-neighborhoods-reveal-about-european-starlings/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Clusters of Birds Roosting on Oklahoma Buildings Reveal About Black Vultures](https://ownyardlife.com/what-those-strange-clusters-of-birds-roosting-on-oklahoma-buildings-reveal-about-black-vultures/)
+
+via Yard Life blog · 2026-12-21
+
+As daylight fades over Oklahoma, an unusual gathering may begin on rooftops, communication towers, industrial structures, and tall trees. Large ...
+
+[Read more](https://ownyardlife.com/what-those-strange-clusters-of-birds-roosting-on-oklahoma-buildings-reveal-about-black-vultures/#more-71736 "What Those Strange Clusters of Birds Roosting on Oklahoma Buildings Reveal About Black Vultures")
+
+The post [What Those Strange Clusters of Birds Roosting on Oklahoma Buildings Reveal About Black Vultures](https://ownyardlife.com/what-those-strange-clusters-of-birds-roosting-on-oklahoma-buildings-reveal-about-black-vultures/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Unusual Winter Burrow Openings Around Kentucky Gardens Reveal About Eastern Chipmunks](https://ownyardlife.com/what-those-unusual-winter-burrow-openings-around-kentucky-gardens-reveal-about-eastern-chipmunks/)
+
+via Yard Life blog · 2026-12-21
+
+Winter gardens often appear quieter than they really are. Beneath bare shrubs, stone borders, fallen leaves, and garden structures, small ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-winter-burrow-openings-around-kentucky-gardens-reveal-about-eastern-chipmunks/#more-71730 "What Those Unusual Winter Burrow Openings Around Kentucky Gardens Reveal About Eastern Chipmunks")
+
+The post [What Those Unusual Winter Burrow Openings Around Kentucky Gardens Reveal About Eastern Chipmunks](https://ownyardlife.com/what-those-unusual-winter-burrow-openings-around-kentucky-gardens-reveal-about-eastern-chipmunks/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Piles of Pine Cone Scales Beneath Indiana Trees Reveal About Red Squirrels](https://ownyardlife.com/what-those-strange-piles-of-pine-cone-scales-beneath-indiana-trees-reveal-about-red-squirrels/)
+
+via Yard Life blog · 2026-12-21
+
+Beneath certain pine trees, the forest floor can look as though someone has scattered hundreds of tiny wooden flakes in ...
+
+[Read more](https://ownyardlife.com/what-those-strange-piles-of-pine-cone-scales-beneath-indiana-trees-reveal-about-red-squirrels/#more-71724 "What Those Strange Piles of Pine Cone Scales Beneath Indiana Trees Reveal About Red Squirrels")
+
+The post [What Those Strange Piles of Pine Cone Scales Beneath Indiana Trees Reveal About Red Squirrels](https://ownyardlife.com/what-those-strange-piles-of-pine-cone-scales-beneath-indiana-trees-reveal-about-red-squirrels/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [These Paint Colors Will Be Trending in 2027](https://sunset.com/home-garden/design/paint-colors-of-the-year-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-21
+
+The paint companies have made their predictions for the 2027 Color of the Year and there are neutrals, blues, and even pink.
+
+## [What Those Strange Collections of Shiny Objects Around Arizona Homes Reveal About Woodrats](https://ownyardlife.com/what-those-strange-collections-of-shiny-objects-around-arizona-homes-reveal-about-woodrats/)
+
+via Yard Life blog · 2026-12-21
+
+Coins tucked beneath a shrub, bits of metal gathered beside a garage, and small pieces of jewelry mysteriously disappearing from ...
+
+[Read more](https://ownyardlife.com/what-those-strange-collections-of-shiny-objects-around-arizona-homes-reveal-about-woodrats/#more-71718 "What Those Strange Collections of Shiny Objects Around Arizona Homes Reveal About Woodrats")
+
+The post [What Those Strange Collections of Shiny Objects Around Arizona Homes Reveal About Woodrats](https://ownyardlife.com/what-those-strange-collections-of-shiny-objects-around-arizona-homes-reveal-about-woodrats/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Sudden Songbird Disappearances Around Ohio Feeders Reveal About Merlins](https://ownyardlife.com/what-those-sudden-songbird-disappearances-around-ohio-feeders-reveal-about-merlins/)
+
+via Yard Life blog · 2026-12-21
+
+A backyard bird feeder can turn a quiet winter yard into a busy gathering place. House Sparrows, juncos, finches, and ...
+
+[Read more](https://ownyardlife.com/what-those-sudden-songbird-disappearances-around-ohio-feeders-reveal-about-merlins/#more-71711 "What Those Sudden Songbird Disappearances Around Ohio Feeders Reveal About Merlins")
+
+The post [What Those Sudden Songbird Disappearances Around Ohio Feeders Reveal About Merlins](https://ownyardlife.com/what-those-sudden-songbird-disappearances-around-ohio-feeders-reveal-about-merlins/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Animals Impaled on Barbed Wire Across Pennsylvania Reveal About Northern Shrikes](https://ownyardlife.com/what-those-strange-animals-impaled-on-barbed-wire-across-pennsylvania-reveal-about-northern-shrikes/)
+
+via Yard Life blog · 2026-12-21
+
+Finding a dead mouse, small bird, or insect skewered on a thorn or strand of barbed wire can look like ...
+
+[Read more](https://ownyardlife.com/what-those-strange-animals-impaled-on-barbed-wire-across-pennsylvania-reveal-about-northern-shrikes/#more-71704 "What Those Strange Animals Impaled on Barbed Wire Across Pennsylvania Reveal About Northern Shrikes")
+
+The post [What Those Strange Animals Impaled on Barbed Wire Across Pennsylvania Reveal About Northern Shrikes](https://ownyardlife.com/what-those-strange-animals-impaled-on-barbed-wire-across-pennsylvania-reveal-about-northern-shrikes/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How Professional Chefs Prep for a Big, Multi-Course Meal](https://sunset.com/food-wine/how-to-plan-multi-course-meal)
+
+via Sunset Magazine - Living in the West · 2026-12-21
+
+Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs share how to plan a multi-course meal for a big gathering.
+
+## [What Are Cactus Glochid Spines?](https://gardenerspath.com/plants/succulents/cactus-glochid-spines/)
+
+via The Gardener's Path · 2026-12-20
+
+All cacti are succulents, but not all succulents are cacti. Cacti have sharp, prominent spines that inhibit moisture loss and provide shade and protection for the fleshy stems. Many species also have clusters of smaller spines called glochids. Learn about these small yet troublesome ones so you're not caught unawares.
+
+The post [What Are Cactus Glochid Spines?](https://gardenerspath.com/plants/succulents/cactus-glochid-spines/) appeared first on [Gardener's Path](https://gardenerspath.com).
 
 ## [What Most Washington Homeowners Don’t Know About Firewood Wasps](https://ownyardlife.com/what-most-washington-homeowners-dont-know-about-firewood-wasps/)
 
@@ -112,13 +244,13 @@ The post [What Most Maryland Residents Miss About Winter Stoneflies](https://own
 
 ## [Our All-Time Favorite Christmas Morning Recipes](https://sunset.com/food-wine/holidays-occasions/christmas-brunch-menu)
 
-via Sunset Magazine - Living in the West · 2026-12-19, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-19, updated 2026-12-21
 
 With a full agenda of gathering around the tree to unwrap gifts, you'll want to add these easy, hearty, and warming dishes to your Christmas brunch menu.
 
 ## [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/)
 
-via The Gardener's Path · 2026-12-19
+via The Gardener's Path · 2026-12-19, updated 2026-12-20
 
 Christmas cactus is a low-maintenance flowering houseplant that thrives in bright, indirect sunlight with low to moderate moisture. Knowing when it is time to water and how much is needed is often challenging. Read on to discover ways to avoid overwatering and get instructions on how to rescue a soggy Christmas cactus.
 
@@ -242,7 +374,7 @@ The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiag
 
 ## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
 
-via The Gardener's Path · 2026-12-18, updated 2026-12-19
+via The Gardener's Path · 2026-12-18, updated 2026-12-20
 
 Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
 
@@ -258,7 +390,7 @@ The post [California Grows The Best Reindeer Food](https://californiagrown.org/b
 
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
 
 Flowers & Plants, Wellness Your December Survival Guide Starts in the Herb Garden These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of… [Read More](https://sunset.com/)
 
@@ -270,6 +402,12 @@ You never know what you might find when you excavate or do demo work. Here are s
 
 The post [5 Bizarre Discoveries Made on Construction Sites](https://www.familyhandyman.com/article/things-people-found-construction/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
+## [These Are the Best Places to Travel in 2027, According to Your Zodiac Sign](https://sunset.com/travel/where-to-travel-in-2027-based-on-zodiac-sign)
+
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
+
+Let the stars be your guide this coming year. Here's where to visit according to your zodiac astrological sign in 2027.
+
 ## [CDFA encourages volunteering, participating in food drives this holiday season](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/)
 
 via Calfifornia Dept. Aggriculture blog · 2026-12-18
@@ -280,25 +418,25 @@ The post [CDFA encourages volunteering, participating in food drives this holida
 
 ## [These Should Be Your Garden Resolutions](https://sunset.com/home-garden/garden-basics/new-years-resolutions-for-gardeners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
 
 This year, resolve to reconnect—with your garden, your senses, and your wild self.
 
 ## [5 Mindful Practices to Try in Your Garden in 2026](https://sunset.com/home-garden/outdoor-living/mindful-gardening-practices)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
 
 The less-is-more garden guide from the landscape experts at Nectar Landscape Design.
 
 ## [How to Grow Your Own Wellness Garden This Spring](https://sunset.com/home-garden/garden-basics/spring-wellness-gardens)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
 
 Plant picks and design ideas for medicinal wellness gardens that nourish body, mind, and habitat.
 
 ## [Your Garden’s Design Can Impact Your Wellness. Here’s How to Optimize Your Yard for Healing.](https://sunset.com/home-garden/landscaping/wellness-garden-design)
 
-via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-18, updated 2026-12-21
 
 You garden can impact your wellness. Garden and landscape designers share tips on how to design your garden for wellness.
 
@@ -420,25 +558,25 @@ The post [Festive Sugar Plum Recipes Made with California Prunes](https://califo
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-21
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
 ## [A ‘Forever’ Home Doesn’t Have to Be Boring—This Color-Drenched, Glamorous Design Is Proof](https://sunset.com/home-garden/home-tours/colorful-los-angeles-house-electric-bowery)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-21
 
 Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
 
 ## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-21
 
 This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-21
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
@@ -484,7 +622,7 @@ The post [What Those Strange Mushrooms Growing From Louisiana Ants Actually Are]
 
 ## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-21
 
 These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
 
@@ -554,7 +692,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16, updated 2026-12-19
+via The Gardener's Path · 2026-12-16, updated 2026-12-20
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -570,25 +708,25 @@ The post [“Winter is a lie”: San Diego organic farmer declares war on East C
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-21
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-21
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [16 Festive Dishes for a Vegetarian Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/vegetarian-christmas-dinner)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-21
 
 Feeding vegetarians at Christmas dinner? These special-occasion recipes will be big hits with omnivores, too. Try these tasty dishes out.
 
 ## [25 Delectable Holiday Desserts You’ll Love Making (and Eating)](https://sunset.com/food-wine/holidays-occasions/holiday-dessert-recipes)
 
-via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-20
+via Sunset Magazine - Living in the West · 2026-12-16, updated 2026-12-21
 
 These festive favorites and elegant show-stoppers create holiday cheer with every bite. Take a look at our most popular holiday dessert recipes.
 
@@ -698,7 +836,7 @@ This summer road trips are trending. An expert from Hertz shares how to save mon
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-19
+via The Gardener's Path · 2026-12-15, updated 2026-12-20
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -731,12 +869,6 @@ The post [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn
 via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
 
 Use our Insider Guides to browse the hidden gems we love, as featured in Sunset magazine, plus exclusive recommendations from our editors.
-
-## [How Professional Chefs Prep for a Big, Multi-Course Meal](https://sunset.com/food-wine/how-to-plan-multi-course-meal)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
-
-Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs share how to plan a multi-course meal for a big gathering.
 
 ## [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/)
 
@@ -890,7 +1022,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14, updated 2026-12-19
+via The Gardener's Path · 2026-12-14, updated 2026-12-20
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -943,12 +1075,6 @@ via California Grown · 2026-12-14, updated 2026-12-18
 Our CA GROWN team spent a week tasting our way around Paso Robles, and one dinner kept popping up in the group chat long after we got home – The Alchemists’ Garden. California’s bountiful produce is everywhere in this bar and restaurant on the corner of Pine and 12th. You walk in, and there are \[…\]
 
 The post [The Alchemists’ Garden in Paso Robles: A Must-Visit Downtown](https://californiagrown.org/blog/alchemists-garden/) appeared first on [California Grown](https://californiagrown.org).
-
-## [These Paint Colors Will Be Trending in 2027](https://sunset.com/home-garden/design/paint-colors-of-the-year-2027)
-
-via Sunset Magazine - Living in the West · 2026-12-14, updated 2026-12-16
-
-The paint companies have made their predictions for the 2027 Color of the Year and there are neutrals, blues, and even pink.
 
 ## [Hartley Farms: A Jam Tasting Experience Near Paso](https://californiagrown.org/blog/hartley-farms/)
 
@@ -1056,7 +1182,7 @@ Being a good visitor means understanding that your presence has real impact. Her
 
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-19
+via The Gardener's Path · 2026-12-13, updated 2026-12-20
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -1170,7 +1296,7 @@ The post [What Wisconsin Homeowners Should Know About the Strange Grubs Hiding U
 
 ## [How to Grow Root Beer Hyssop (Threadleaf Agastache)](https://gardenerspath.com/plants/flowers/grow-root-beer-hyssop/)
 
-via The Gardener's Path · 2026-12-12, updated 2026-12-19
+via The Gardener's Path · 2026-12-12, updated 2026-12-20
 
 Root beer hyssop (Agastache rupestris) is a colorful, long-blooming perennial with smoky orange petals, purple calyces, and gray-green foliage. Native to the mountains of southwestern US and northern Mexico, this member of the mint family blooms through summer and fall. Learn how to grow root beer hyssop in this guide.
 
@@ -1384,7 +1510,7 @@ The post [The Real Reasons People Switch From iPhone to Android, and How Common 
 
 ## [13 of the Best Heirloom Bulbs for a Dutch Stinzen Garden](https://gardenerspath.com/plants/flowers/stinzen-garden/)
 
-via The Gardener's Path · 2026-12-10, updated 2026-12-19
+via The Gardener's Path · 2026-12-10, updated 2026-12-20
 
 Dutch stinzen gardening dates to the days of castles and country estates, when a showy display of imported spring bulbs was an enviable sign of wealth. You can continue the tradition by naturalizing vigorous bulbs for a succession of blooms from late winter to late spring. Learn about 13 of our favorite heirloom bulbs.
 
@@ -1488,7 +1614,7 @@ The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actuall
 
 ## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
 
-via The Gardener's Path · 2026-12-09, updated 2026-12-19
+via The Gardener's Path · 2026-12-09, updated 2026-12-20
 
 Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
 
@@ -2692,12 +2818,6 @@ Tender, crunchy, and sweet with a mildly peppery flavor, broccolini is a hybrid 
 
 The post [How to Plant and Grow Broccolini](https://gardenerspath.com/plants/vegetables/grow-broccolini/) appeared first on [Gardener's Path](https://gardenerspath.com).
 
-## [Pantone’s ‘Refreshing and Revitalizing’ Color of the Year Is Inspired by Ocean](https://sunset.com/home-garden/design/aqua-splash-pantone-color-of-the-year-2027)
-
-via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
-
-For its annual Color of the Year, Pantone took to the sea for inspiration. The global color authority gave the honor to 14-4812 Aqua Splash.
-
 ## [The Home Coffee Bar Checklist for Better Lattes, Cold Brews, and More](https://sunset.com/home-garden/how-to-create-coffee-bar-at-home)
 
 via Sunset Magazine - Living in the West · 2026-12-01, updated 2026-12-03
@@ -2937,84 +3057,4 @@ A house cat slipping through a backyard at dusk may seem to have the neighborhoo
 [Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-ohio/#more-70405 "What Happens When Bobcats and Domestic Cats Meet in Ohio")
 
 The post [What Happens When Bobcats and Domestic Cats Meet in Ohio](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-ohio/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Worms Crawling Out of Montana Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-montana-bathroom-drains-actually-are/)
-
-via Yard Life blog · 2026-11-29
-
-A tiny, grayish worm moving across a shower floor can be an unsettling discovery, especially when it appears to have ...
-
-[Read more](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-montana-bathroom-drains-actually-are/#more-70398 "What Those Strange Worms Crawling Out of Montana Bathroom Drains Actually Are")
-
-The post [What Those Strange Worms Crawling Out of Montana Bathroom Drains Actually Are](https://ownyardlife.com/what-those-strange-worms-crawling-out-of-montana-bathroom-drains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Kansas Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-11-29
-
-A sudden movement across a basement wall can reveal something that looks almost too strange to be an ordinary household ...
-
-[Read more](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70391 "What Most Kansas Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most Kansas Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Larvae Carrying Trash on Their Backs Actually Are in Georgia](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-georgia/)
-
-via Yard Life blog · 2026-11-29
-
-A strange little object moving across a garden leaf can be surprisingly difficult to explain. It may look like a ...
-
-[Read more](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-georgia/#more-70384 "What Those Strange Larvae Carrying Trash on Their Backs Actually Are in Georgia")
-
-The post [What Those Strange Larvae Carrying Trash on Their Backs Actually Are in Georgia](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-georgia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Larvae Carrying Trash on Their Backs Actually Are in North Carolina](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-north-carolina/)
-
-via Yard Life blog · 2026-11-29
-
-Something unusual can sometimes be spotted crawling across the leaves of a North Carolina garden. It looks less like an ...
-
-[Read more](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-north-carolina/#more-70377 "What Those Strange Larvae Carrying Trash on Their Backs Actually Are in North Carolina")
-
-The post [What Those Strange Larvae Carrying Trash on Their Backs Actually Are in North Carolina](https://ownyardlife.com/what-those-strange-larvae-carrying-trash-on-their-backs-actually-are-in-north-carolina/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Wisconsin](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wisconsin/)
-
-via Yard Life blog · 2026-11-29
-
-Fresh snow can reveal an animal’s presence long before anyone catches a glimpse of it. Across northern Wisconsin, bobcat tracks ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wisconsin/#more-70370 "What Happens When Bobcats and Domestic Cats Meet in Wisconsin")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Wisconsin](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wisconsin/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Virginia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-virginia/)
-
-via Yard Life blog · 2026-11-29
-
-Virginia’s landscape is full of places where human neighborhoods and wildlife habitat gradually blend into one another. Wooded hillsides behind ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-virginia/#more-70363 "What Happens When Bobcats and Domestic Cats Meet in Virginia")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Virginia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Tennessee](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-tennessee/)
-
-via Yard Life blog · 2026-11-29
-
-Domestic cats often explore familiar backyard spaces, slipping past sheds, crossing patches of grass, or investigating wooded corners where mice ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-tennessee/#more-70356 "What Happens When Bobcats and Domestic Cats Meet in Tennessee")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Tennessee](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-tennessee/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Pennsylvania](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-pennsylvania/)
-
-via Yard Life blog · 2026-11-29
-
-A domestic cat wandering along the edge of a Pennsylvania backyard may appear to be exploring familiar territory. Beyond the ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-pennsylvania/#more-70349 "What Happens When Bobcats and Domestic Cats Meet in Pennsylvania")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Pennsylvania](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-pennsylvania/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

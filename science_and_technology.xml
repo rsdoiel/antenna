@@ -5,10 +5,167 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>20 Dec 26 06:58 -0800</lastBuildDate>
+    <lastBuildDate>21 Dec 26 06:53 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Royal College of Surgeons scrubs IT systems after cyberattack</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923</link>
+      <description>
+        <![CDATA[Trainee doctors face weeks without access to training records as assessments are postponed]]>
+      </description>
+      <source:markdown>Trainee doctors face weeks without access to training records as assessments are postponed</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317936&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317923</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 21 Dec 2026 14:28:00 +0000</pubDate>
+    </item>    <item>
+      <title>ESA BepiColombo suffers sunshield attachment issues</title>
+      <link>https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887</link>
+      <description>
+        <![CDATA[There's nothing worse than that guest who won't take the hint]]>
+      </description>
+      <source:markdown>There&#39;s nothing worse than that guest who won&#39;t take the hint</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1681073&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317887</guid>
+      <category>science</category>
+      <pubDate>Mon, 21 Dec 2026 13:35:00 +0000</pubDate>
+    </item>    <item>
+      <title>Eurostar passengers taken for a ride in pre-Christmas data breach</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895</link>
+      <description>
+        <![CDATA[Rail operator warns customer and booking details may have been exposed in third-party software compromise]]>
+      </description>
+      <source:markdown>Rail operator warns customer and booking details may have been exposed in third-party software compromise</source:markdown>
+      <dc:creator>Carly Page</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317911&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317895</guid>
+      <category>cyber-crime</category>
+      <pubDate>Mon, 21 Dec 2026 12:32:00 +0000</pubDate>
+    </item>    <item>
+      <title>It&#39;s not the end of the world as we know it, and we don&#39;t feel fine</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810</link>
+      <description>
+        <![CDATA[The Kettle crew looks back at all the apocalypses that didn't happen in 2026]]>
+      </description>
+      <source:markdown>The Kettle crew looks back at all the apocalypses that didn&#39;t happen in 2026</source:markdown>
+      <dc:creator>Brandon Vigliarolo</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=234715&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317810</guid>
+      <category>ai and ml</category>
+      <pubDate>Mon, 21 Dec 2026 11:31:00 +0000</pubDate>
+    </item>    <item>
+      <title>Santa has a database... But how does it work?</title>
+      <link>https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407</link>
+      <description>
+        <![CDATA[<span data-lab-italic_desktop="italic" class="italic m-italic">El Reg</span> recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day]]>
+      </description>
+      <source:markdown>El Reg recruits experts to answer every year&#39;s thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317952&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317407</guid>
+      <category>databases</category>
+      <pubDate>Mon, 21 Dec 2026 10:34:00 +0000</pubDate>
+    </item>    <item>
+      <title>Hey, AI labs. We have something you need and this time you can&#39;t steal it</title>
+      <link>https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615</link>
+      <description>
+        <![CDATA[Make us an offer. It's payback time]]>
+      </description>
+      <source:markdown>Make us an offer. It&#39;s payback time</source:markdown>
+      <dc:creator>Rupert Goodwins</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317631&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317615</guid>
+      <category>columnists</category>
+      <pubDate>Mon, 21 Dec 2026 09:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Tech support chap built The Great Wall of Floppy Disks to hide his boss</title>
+      <link>https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193</link>
+      <description>
+        <![CDATA[Another reader played God with floppies]]>
+      </description>
+      <source:markdown>Another reader played God with floppies</source:markdown>
+      <dc:creator>Simon Sharwood</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=228005&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317193</guid>
+      <category>storage</category>
+      <pubDate>Mon, 21 Dec 2026 08:35:00 +0000</pubDate>
+    </item>    <item>
+      <title>We need carbon for life on earth. Do aliens need it too?</title>
+      <link>https://www.npr.org/2026/12/21/nx-s1-6050985/life-earth-alien-space-nasa</link>
+      <description>
+        <![CDATA[How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist <a href="https://carnegiescience.edu/bio/dr-michael-l-wong"target="_blank"   >Mike Wong</a> walks us through carbon-based life forms – and whether NON-carbon-based aliens could exist.<br/><br/><strong>If you liked this episode, check out the rest of our series: </strong><a href="https://lnk.to/1HeeOp"target="_blank"   ><strong>where carbon came from</strong></a><strong> and </strong><a href="http://lnk.to/5DxpT5"target="_blank"   ><strong>what’s wrong with the carbon cycle</strong></a><strong>. Or take a listen to another episode with Mike, about </strong><a href="http://lnk.to/Z9w6hQ"target="_blank"   ><strong>whether the world of Dune</strong></a><strong> could be possible.</strong><br/><br/><em>Interested in more earth (or extraterrestrial) science? Email us at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist [Mike Wong](https://carnegiescience.edu/bio/dr-michael-l-wong) walks us through carbon-based life forms – and whether NON-carbon-based aliens could exist.
+
+**If you liked this episode, check out the rest of our series:** [**where carbon came from**](https://lnk.to/1HeeOp) **and** [**what’s wrong with the carbon cycle**](http://lnk.to/5DxpT5) **. Or take a listen to another episode with Mike, about** [**whether the world of Dune**](http://lnk.to/Z9w6hQ) **could be possible.**
+
+_Interested in more earth (or extraterrestrial) science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/ec1682dd-c05a-4540-a760-40efcc576c4b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=ec1682dd-c05a-4540-a760-40efcc576c4b&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6050985&#38;p=510351&#38;d=857&#38;size=13729167" length="13729167" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://15223259-480f-4b3a-94cd-15e5dcd66f46</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</guid>
+      <pubDate>Mon, 21 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Intel’s long-lost Larrabee GPU turns up in storage unit with working drivers</title>
+      <link>https://www.osnews.com/story/146965/intels-long-lost-larrabee-gpu-turns-up-in-storage-unit-with-working-drivers/</link>
+      <description>
+        <![CDATA[We may have Intel Arc graphic cards now, but way back in the late 2000s, Intel also tried to bring a GPU to market to compete with Nvidia and AMD. Intel employed a rather unique approach, basing it on x86 and using far less dedicated graphics hardware, opting to perform many tasks in software instead. The project was cancelled due to delays and disappointing performance, but Larrabee&#8217;s technologies would eventually find their way to Xeon Phi. Finding working Larrabee cards is a rarity, and even if you did find one, they were basically useless since the drivers and additional software was never released &#8211; until now. A Reddit user bought the contents of a storage unit at auction and ended up with what looked like an old Intel desktop. Inside was a development machine labeled &#8220;Intel Visual Adrenaline,&#8221; containing an Intel DX58SO motherboard, a working Larrabee prototype and a separate diagnostic card.  According to the user, getting it to boot took some work. The card produced no image over HDMI and only worked over DVI. The GPU itself is a C0-stepping engineering sample, reportedly one of the later Larrabee revisions. The real find was two USB drives stored with the system that included graphics drivers and documentation. The owner has since backed them up and published them on the Internet Archive. ↫ Julio Franco at Techspot Performance of the prototype card isn&#8217;t great, according to tests, but did improve dramatically with newer driver builds found on the USB drives &#8211; which makes sense considering software played such a crucial role in the Larrabee concept. This find is amazing, and ensures future Larrabee cards that may be found can actually be used and explored.]]>
+      </description>
+      <source:markdown>We may have Intel Arc graphic cards now, but way back in the late 2000s, Intel also tried to bring a GPU to market to compete with Nvidia and AMD. Intel employed a rather unique approach, basing it on x86 and using far less dedicated graphics hardware, opting to perform many tasks in software instead. The project was cancelled due to delays and disappointing performance, but Larrabee’s technologies would eventually find their way to Xeon Phi. Finding working Larrabee cards is a rarity, and even if you did find one, they were basically useless since the drivers and additional software was never released – until now. A Reddit user bought the contents of a storage unit at auction and ended up with what looked like an old Intel desktop. Inside was a development machine labeled “Intel Visual Adrenaline,” containing an Intel DX58SO motherboard, a working Larrabee prototype and a separate diagnostic card. According to the user, getting it to boot took some work. The card produced no image over HDMI and only worked over DVI. The GPU itself is a C0-stepping engineering sample, reportedly one of the later Larrabee revisions. The real find was two USB drives stored with the system that included graphics drivers and documentation. The owner has since backed them up and published them on the Internet Archive. ↫ Julio Franco at Techspot Performance of the prototype card isn’t great, according to tests, but did improve dramatically with newer driver builds found on the USB drives – which makes sense considering software played such a crucial role in the Larrabee concept. This find is amazing, and ensures future Larrabee cards that may be found can actually be used and explored.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146965</guid>
+      <category>Intel</category>
+      <pubDate>Mon, 21 Dec 2026 00:04:51 +0000</pubDate>
+    </item>    <item>
+      <title>What code looks like when you’re blind</title>
+      <link>https://www.osnews.com/story/146961/what-code-looks-like-when-youre-blind/</link>
+      <description>
+        <![CDATA[Most of us have at least a vague idea of how a blind or otherwise visually impaired person uses a computer &#8211; a screen reader reads aloud the contents of the screen, with the user controlling which part is being read aloud. It&#8217;s much more complex and nuanced than that, of course, but that&#8217;s the basic gist. But what if you&#8217;re a programmer who happens to be blind or visually impaired? Quin Gillespie explains how they code wile being visually impaired, and what really jumped out at me was this: &#8220; spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like&#8221;. Gillespie uses a screen reader to read code aloud to them, but with a whole bunch of unique customisations and specific tricks that make sense to them. For instance, the level of indent of a line of code is indicated by the pitch of a tone that plays while the code is being read aloud, and certain characters are not read aloud at all because Gillespie just knows they&#8217;re going to be there regardless. I had never stopped to think about this specific topic, and I found it incredibly fascinating to read. Gillespie also uploaded a sound fragment of what code sounds like to them, and as anyone who has ever heard a blind or visually impaired person use a screen reader will know, it&#8217;s incredibly fast and basically impossible to understand for people not used to it. All of this highlights once again just how complex and deeply personal accessibility tools really are.]]>
+      </description>
+      <source:markdown>Most of us have at least a vague idea of how a blind or otherwise visually impaired person uses a computer – a screen reader reads aloud the contents of the screen, with the user controlling which part is being read aloud. It’s much more complex and nuanced than that, of course, but that’s the basic gist. But what if you’re a programmer who happens to be blind or visually impaired? Quin Gillespie explains how they code wile being visually impaired, and what really jumped out at me was this: “ spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like”. Gillespie uses a screen reader to read code aloud to them, but with a whole bunch of unique customisations and specific tricks that make sense to them. For instance, the level of indent of a line of code is indicated by the pitch of a tone that plays while the code is being read aloud, and certain characters are not read aloud at all because Gillespie just knows they’re going to be there regardless. I had never stopped to think about this specific topic, and I found it incredibly fascinating to read. Gillespie also uploaded a sound fragment of what code sounds like to them, and as anyone who has ever heard a blind or visually impaired person use a screen reader will know, it’s incredibly fast and basically impossible to understand for people not used to it. All of this highlights once again just how complex and deeply personal accessibility tools really are.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146961</guid>
+      <category>General Development</category>
+      <pubDate>Sun, 20 Dec 2026 19:37:51 +0000</pubDate>
+    </item>    <item>
+      <title>OpenType moves to the Unicode Consortium</title>
+      <link>https://www.osnews.com/story/146953/opentype-moves-to-the-unicode-consortium/</link>
+      <description>
+        <![CDATA[In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind. This milestone agreement will make the designing of typography easier to support a wider range of languages, platforms, and experiences. The incredible story of how we got here involves three of the industry’s leading tech companies, Microsoft, Adobe, and Apple, who each developed competing font technologies that eventually merged into OpenType. ↫ Si Daniels on the Microsoft Design website Yes, this post written by Microsoft&#8217;s Si Daniels is glazing the various companies involved a bit too much &#8211; as is to be expected &#8211; but it&#8217;s still a fun look at the history of typography on computers, how the various technologies evolved and why, and why it&#8217;s important that OpenType is now part of the Unicode Consortium.]]>
+      </description>
+      <source:markdown>In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind. This milestone agreement will make the designing of typography easier to support a wider range of languages, platforms, and experiences. The incredible story of how we got here involves three of the industry’s leading tech companies, Microsoft, Adobe, and Apple, who each developed competing font technologies that eventually merged into OpenType. ↫ Si Daniels on the Microsoft Design website Yes, this post written by Microsoft’s Si Daniels is glazing the various companies involved a bit too much – as is to be expected – but it’s still a fun look at the history of typography on computers, how the various technologies evolved and why, and why it’s important that OpenType is now part of the Unicode Consortium.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146953</guid>
+      <category>Graphics</category>
+      <pubDate>Sun, 20 Dec 2026 15:26:23 +0000</pubDate>
+    </item>    <item>
+      <title>LSX: the first UNIX on a microprocessor</title>
+      <link>https://www.osnews.com/story/146951/lsx-the-first-unix-on-a-microprocessor/</link>
+      <description>
+        <![CDATA[In 1977, Bell Labs’ researcher Dr Heinz Lycklama worked on a few of initiatives to scale down UNIX V6. One of them was LSX: a single-user version of UNIX for LSI-11 based computers. It is arguably the first UNIX that ran on a microprocessor. The actual machine he used to develop LSX was based on LSI-11 CPU, 40 KB RAM, a floppy disk and a terminal. With LSI-11 being compatible with PDP-11 instruction set, Lycklama did not have to worry about porting the C compiler and translating the assembly portion of the UNIX. The challenge was to cut UNIX down enough to be able to fit within the constrained environment. The goal was to reduce the memory size of the operating system to around 16 KB, so it could leave some 40 KB to user programs. ↫ Nemanja Trifunovic LSX came with a few limitations to fit everything onto LSI-11-based computers, but it did work &#8211; although I&#8217;m sure some will consider its single-user nature rather disqualifying. I know this horse is well and truly dead and beaten to a pulp by now, but it never ceases to amaze me what programmers used to manage to eek out of such limited hardware, while today, many &#8220;programmers&#8221; curl up in fetal position and cry whenever they run out of tokens for their pachinko machines.]]>
+      </description>
+      <source:markdown>In 1977, Bell Labs’ researcher Dr Heinz Lycklama worked on a few of initiatives to scale down UNIX V6. One of them was LSX: a single-user version of UNIX for LSI-11 based computers. It is arguably the first UNIX that ran on a microprocessor. The actual machine he used to develop LSX was based on LSI-11 CPU, 40 KB RAM, a floppy disk and a terminal. With LSI-11 being compatible with PDP-11 instruction set, Lycklama did not have to worry about porting the C compiler and translating the assembly portion of the UNIX. The challenge was to cut UNIX down enough to be able to fit within the constrained environment. The goal was to reduce the memory size of the operating system to around 16 KB, so it could leave some 40 KB to user programs. ↫ Nemanja Trifunovic LSX came with a few limitations to fit everything onto LSI-11-based computers, but it did work – although I’m sure some will consider its single-user nature rather disqualifying. I know this horse is well and truly dead and beaten to a pulp by now, but it never ceases to amaze me what programmers used to manage to eek out of such limited hardware, while today, many “programmers” curl up in fetal position and cry whenever they run out of tokens for their pachinko machines.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146951</guid>
+      <category>Unix</category>
+      <pubDate>Sun, 20 Dec 2026 15:15:20 +0000</pubDate>
+    </item>    <item>
       <title>Go vs. Rust: PlanetScale programmer helps you pick your poison</title>
       <link>https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840</link>
       <description>
@@ -37,7 +194,7 @@
       </description>
       <source:markdown>Turntag is the tenth known strain of ICS malware</source:markdown>
       <dc:creator>Jessica Lyons</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5294407&#38;width=800" length="0" type="image/jpeg" />
+      <enclosure url="https://image.theregister.com/?imageId=5317885&#38;width=800" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5317848</guid>
       <category>security</category>
       <pubDate>Sat, 19 Dec 2026 10:39:00 +0000</pubDate>
@@ -179,9 +336,13 @@
       <dc:creator>Diana Fitzgerald</dc:creator>
       <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1074930</guid>
       <category>Aeronautics</category>
+      <category>Advanced Air Vehicles Program</category>
+      <category>Aeronautics Research Mission Directorate</category>
       <category>Ames Research Center</category>
       <category>Armstrong Flight Research Center</category>
+      <category>Flight Demonstrations and Capabilities</category>
       <category>Glenn Research Center</category>
+      <category>Integrated Aviation Systems Program</category>
       <category>Research and Technology Mission Directorate</category>
       <pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
     </item>    <item>
@@ -8153,75 +8314,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5313239</guid>
       <category>ai and ml</category>
       <pubDate>Mon, 30 Nov 2026 00:09:45 +0000</pubDate>
-    </item>    <item>
-      <title>Windows Server 2028 axes WSUS, BIOS support; Windows 11 loses its Telnet client</title>
-      <link>https://www.osnews.com/story/146461/windows-server-2028-axes-wsus-bios-support-windows-11-loses-its-telnet-client/</link>
-      <description>
-        <![CDATA[Support for 32bit applications isn&#8217;t the only thing on the chopping block for Windows Server 2028 &#8211; in fact, there&#8217;s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You&#8217;d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you&#8217;re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there&#8217;s no upgrade path or alternative offered by Microsoft, but they do state they are &#8220;invested in supporting these scenarios&#8221;. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.]]>
-      </description>
-      <source:markdown>Support for 32bit applications isn’t the only thing on the chopping block for Windows Server 2028 – in fact, there’s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You’d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you’re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there’s no upgrade path or alternative offered by Microsoft, but they do state they are “invested in supporting these scenarios”. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146461</guid>
-      <category>Windows</category>
-      <pubDate>Sun, 29 Nov 2026 22:16:36 +0000</pubDate>
-    </item>    <item>
-      <title>Another NetBSD installation guide</title>
-      <link>https://www.osnews.com/story/146459/another-netbsd-installation-guide/</link>
-      <description>
-        <![CDATA[I&#8217;m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I&#8217;d like to install it perhaps on my primary laptop. I&#8217;m going to start with a VM first, and I&#8217;ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I&#8217;ll try to point out options beyond the base install as well. ↫ Rachel (&#8220;Moose&#8221;) I hope the Americans among us had a great holiday weekend.]]>
-      </description>
-      <source:markdown>I’m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I’d like to install it perhaps on my primary laptop. I’m going to start with a VM first, and I’ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I’ll try to point out options beyond the base install as well. ↫ Rachel (“Moose”) I hope the Americans among us had a great holiday weekend.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146459</guid>
-      <category>NetBSD</category>
-      <pubDate>Sun, 29 Nov 2026 21:55:09 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25</title>
-      <link>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/</link>
-      <description>
-        <![CDATA[NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday [&#8230;]]]>
-      </description>
-      <source:markdown>NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday \[…\]</source:markdown>
-      <dc:creator>Gerelle Q. Dodson</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1068427</guid>
-      <category>International Space Station (ISS)</category>
-      <category>Humans in Space</category>
-      <category>Northrop Grumman Commercial Resupply</category>
-      <pubDate>Sun, 29 Nov 2026 20:17:39 +0000</pubDate>
-    </item>    <item>
-      <title>Bus display knows its name, but not when any services are arriving</title>
-      <link>https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337</link>
-      <description>
-        <![CDATA[The modern world is great: even bus stops can get stuck booting]]>
-      </description>
-      <source:markdown>The modern world is great: even bus stops can get stuck booting</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5312342&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312337</guid>
-      <category>offbeat</category>
-      <pubDate>Sun, 29 Nov 2026 10:13:00 +0000</pubDate>
-    </item>    <item>
-      <title>BOFH: I&#39;ve started, so I&#39;ll blame someone else</title>
-      <link>https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478</link>
-      <description>
-        <![CDATA[Our unfriendly neighborhood sysadmin takes the hot seat for two minutes]]>
-      </description>
-      <source:markdown>Our unfriendly neighborhood sysadmin takes the hot seat for two minutes</source:markdown>
-      <dc:creator>Simon Travaglia</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=228300&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312478</guid>
-      <category>bofh</category>
-      <pubDate>Sun, 29 Nov 2026 09:08:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
-      <category>APOD</category>
-      <pubDate>Sun, 29 Nov 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

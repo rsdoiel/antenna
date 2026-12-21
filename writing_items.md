@@ -1,18 +1,26 @@
 ---
 title: "Writing"
 description: "Writing and writing tools."
-pubDate: Tue, 15 Dec 2026 16:10:42 GMT
+pubDate: Sun, 20 Dec 2026 17:38:05 GMT
 aggregateOf: "writing.md"
-dateModified: Wed, 16 Dec 2026 14:58:20 GMT
-itemCount: 10
+dateModified: Mon, 21 Dec 2026 14:53:54 GMT
+itemCount: 11
 generator: antenna/0.2.3
 ---
 
 # Writing
 
+## [Frontier models are now good at jigsaw puzzles](https://johnaugust.com/2026/frontier-models-are-now-good-at-jigsaw-puzzles)
+
+via John August blog · 2026-12-20
+
+Back in July, I wrote about how the frontier models were surprisingly terrible at solving jigsaw puzzles. By that point, we’d already seen frontier models making breakthroughs in math and cybersecurity. It seemed like solving a kid’s jigsaw puzzle would be, well, child’s play for powerful AI. But I was wrong: As of July 2026, \[…\]
+
+The post [Frontier models are now good at jigsaw puzzles](https://johnaugust.com/2026/frontier-models-are-now-good-at-jigsaw-puzzles) first appeared on [John August](https://johnaugust.com).
+
 ## [Writers vs Actors with Jesse Eisenberg](https://johnaugust.com/2026/writers-vs-actors-with-jesse-eisenberg)
 
-via John August blog · 2026-12-15
+via John August blog · 2026-12-15, updated 2026-12-20
 
 Jesse Eisenberg returns for the debut of his newest film, The Debut. In honor of the film’s subject matter, John, Craig and Jesse talk about the tripartite relationship between writers, actors and directors. They discuss everything from Julianne Moore as Jesse’s inspiration to the impact of community theater on his life to growing up in \[…\]
 
@@ -54,7 +62,7 @@ Especially don't use an AI agent to email us.
 
 ## [How to get your trash cans fixed in LA](https://johnaugust.com/2026/how-to-get-your-trash-cans-fixed-in-la)
 
-via John August blog · 2026-12-08, updated 2026-12-15
+via John August blog · 2026-12-08, updated 2026-12-20
 
 The city will replace or repair your trash bins for free if you call 311 or fill out an online form. Here’s how.
 
@@ -68,7 +76,7 @@ Authors Alliance and the Engelberg Center on Innovation Law & Policy at NYU Scho
 
 ## [Supporting Character Energy](https://johnaugust.com/2026/supporting-character-energy)
 
-via John August blog · 2026-12-08, updated 2026-12-15
+via John August blog · 2026-12-08, updated 2026-12-20
 
 Enough about heroes and villains. What about the characters that are there purely for the assist? John and Craig examine supporting characters. What is their purpose? And how can you make them shine without overshadowing the hero? They also discuss the consideration of shootability when writing. When (if ever) is it okay to write something \[…\]
 
@@ -88,7 +96,7 @@ IFDB has a new "cover art description" field. You can edit any game page (not ju
 
 ## [Mailbag](https://johnaugust.com/2026/mailbag)
 
-via John August blog · 2026-12-01, updated 2026-12-15
+via John August blog · 2026-12-01, updated 2026-12-20
 
 John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
 

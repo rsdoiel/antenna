@@ -1,14 +1,90 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Fri, 18 Dec 2026 15:33:52 GMT
+pubDate: Mon, 21 Dec 2026 06:59:44 GMT
 aggregateOf: "journalism.md"
-dateModified: Sun, 20 Dec 2026 14:57:01 GMT
-itemCount: 403
+dateModified: Mon, 21 Dec 2026 14:52:09 GMT
+itemCount: 404
 generator: antenna/0.2.3
 ---
 
 # Student Paper
+
+## [Gallery: John Summit lights up Los Angeles to close out ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/20/gallery-john-summit-lights-up-los-angeles-to-close-out-ctrl-escape-north-america-tour/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21
+
+DJ and producer John Summit performed at the Los Angeles Memorial Coliseum to close out his “CTRL ESCAPE North America Tour” on Dec. 11 and 12.
+
+## [OPINION: Grieving the living](https://sundial.csun.edu/227307/opinions/opinion-grieving-the-living/)
+
+via The Sundail (CSUN Student Newspaper) · 2026-12-21
+
+“How can you mourn someone who is still alive?” This is a question I often ask myself whenever I’m in the presence of my great-grandmother, who I call Grandma or...
+
+## [UCLA women’s basketball commits 28 turnovers in 63-52 loss to Texas](https://dailybruin.com/2026/12/20/ucla-womens-basketball-commits-28-turnovers-in-63-52-loss-to-texas/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21
+
+_This post was updated Dec. 20 at 6:25 p.m._
+The last time coach Cori Close’s side lost three games in a row, former Bruin Kiki Rice was a freshman.
+
+## [Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program](https://dailybruin.com/2026/12/20/bergfelds-beat-incoming-coach-megan-moenoa-can-save-a-stumbling-womens-volleyball-program/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+
+Most people wouldn’t associate TV-like drama with collegiate sports.
+But in Los Angeles, the current women’s volleyball scene is comparable to a soap opera.
+Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on both the coaching and playing sides.
+
+## [UCLA women’s basketball falls to South Carolina in first losing streak since 2023](https://dailybruin.com/2026/12/19/ucla-womens-basketball-falls-to-south-carolina-in-first-losing-streak-since-2023/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+
+_This post was updated Dec. 19 at 9:07 p.m._
+Forward Joyce Edwards walked away from the 2026 NCAA national championship with eight points and a loss.
+
+## [Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac](https://dailybruin.com/2026/12/19/jaylen-pettys-hot-hand-fuels-ucla-mens-basketballs-114-46-win-over-quinnipiac/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+
+Returning to Pauley Pavilion for the first time in just over two weeks, it was a next-man-up mentality for the Bruins.
+Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday – being ruled out prior to the game for precautionary reasons, No.
+
+## [‘Dune: Part Three’ delivers another triumph of space opera](https://dailybruin.com/2026/12/19/dune-part-three-delivers-another-triumph-of-space-opera/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+
+Warning: Spoilers ahead.
+A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dune: Part Three” proves that breakup flicks can be equally devastating in outer space.
+
+## [‘Avengers: Doomsday’ is all spectacle and no substance](https://dailybruin.com/2026/12/18/avengers-doomsday-is-all-spectacle-and-no-substance/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+
+Warning: Spoilers ahead
+The multiverse is an abomination. All hail God Emperor Doom for finally putting an end to it.
+In “Avengers: Doomsday,” directors Anthony Russo and Joe Russo pit Robert Downey Jr.’s Doctor Doom against Earth’s Mightiest Heroes as they loosely adapt writer Jonathan Hickman’s “Time Runs Out.” Released Friday, the film acts as a direct sequel to “Avengers: Endgame” and is the penultimate film of the Marvel Cinematic Universe’s Multiverse Saga.
+
+## [Scouting Report: UCLA women’s basketball vs. Texas](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-texas-2/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+
+_This post was updated Dec. 19 at 9:05 p.m._
+No. 10 UCLA women’s basketball (10-2, 1-0 Big Ten) will face No. 3 Texas (14-0) on Sunday at the Michelob Ultra Arena in the Players Era Women’s Championship.
+
+## [Scouting Report: UCLA women’s basketball vs. South Carolina](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-south-carolina-2/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+
+No. 10 UCLA women’s basketball (10-1, 1-0 Big Ten) is set to face No. 1 South Carolina (13-0) Saturday at Michelob Ultra Arena in the Players Era Women’s Championship.
+
+## [Star defensive back Scooter Jackson re-signs with UCLA football](https://dailybruin.com/2026/12/18/star-defensive-back-scooter-jackson-re-signs-with-ucla-football/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+
+One of the country’s premier secondary specialists returns to Westwood.
+Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, On3 reported Friday afternoon.
 
 ## [The boss has to use the bot](https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/)
 
@@ -162,7 +238,7 @@ Change is a dialectic process. When real-world factors or transformative inventi
 
 ## [UCLA women’s basketball seeks bounce-back weekend against South Carolina, Texas](https://dailybruin.com/2026/12/17/ucla-womens-basketball-seeks-bounce-back-weekend-against-south-carolina-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-21
 
 The last team to beat the Bruins before Wednesday is waiting in Las Vegas.
 So is the team the Bruins beat for a national championship.
@@ -290,7 +366,7 @@ Last year, I predicted that journalists would start asking what it really means 
 
 ## [Offensive woes snap Bruins’ 41-game win streak in 65-56 loss to Blue Devils](https://dailybruin.com/2026/12/16/offensive-woes-snap-bruins-41-game-win-streak-in-65-56-loss-to-blue-devils/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-21
 
 _This post was updated Dec. 16 at 8:55 p.m._
 The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
@@ -418,7 +494,7 @@ In 2027, the news organizations with the biggest advantage will be the ones that
 
 ## [‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds](https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-21
 
 _This post was updated Dec. 17 at 2:50 p.m._
 Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
@@ -426,13 +502,13 @@ Mary Osako – who has been in her role since 2019 – likely violated UC polici
 
 ## [Scouting Report: UCLA’s women’s basketball vs. Duke](https://dailybruin.com/2026/12/15/scouting-report-uclas-womens-basketball-vs-duke/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-21
 
 No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women’s Basketball Showcase.
 
 ## [UCLA women’s basketball’s 41-game win streak meets Duke’s 3-game skid](https://dailybruin.com/2026/12/15/ucla-womens-basketballs-41-game-win-streak-meets-dukes-3-game-skid/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-21
 
 A top 10 team with a year-long win streak.
 A top 20 team trying to bounce back from three straight losses.
@@ -560,7 +636,7 @@ The first rule of Breaker is don’t be boring. The second is know your punters 
 
 ## [UCLA gymnastics introduces new members, routines at energy-filled Meet the Bruins](https://dailybruin.com/2026/12/14/ucla-gymnastics-introduces-new-members-routines-at-energy-filled-meet-the-bruins/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-21
 
 The crowd roared again and again Saturday afternoon in Westwood.
 The occasion felt like a March Madness showdown, not a friendly gymnastics showcase.
@@ -568,14 +644,14 @@ And the Bruin faithful brought the energy.
 
 ## [UCLA administrators dispute DOJ claims of campus antisemitism in court filing](https://dailybruin.com/2026/12/14/ucla-administrators-dispute-doj-claims-of-campus-antisemitism-in-court-filing/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-21
 
 UCLA administrators filed a motion Monday disputing several claims made by the Department of Justice in a lawsuit alleging the university allowed discrimination against Jewish and Israeli students.
 The motion asked a judge to dismiss the lawsuit, which the DOJ brought against the University in May.
 
 ## [Sinclairity: UCLA men’s soccer’s fighting mentality may be the assist it needs next year](https://dailybruin.com/2026/12/14/sinclairity-ucla-mens-soccers-fighting-mentality-may-be-the-assist-it-needs-next-year/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-21
 
 “The team that wants it most will win.”
 I used to hate it when my coach said that.
@@ -583,7 +659,7 @@ It never made sense to me – both teams want to win, so that can never truly be
 
 ## [Sinclairity: With tough matches ahead, now is the time for UCLA women’s basketball to make mistakes](https://dailybruin.com/2026/12/14/sinclairity-with-tough-matches-ahead-now-is-the-time-for-ucla-womens-basketball-to-make-mistakes/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-15, updated 2026-12-21
 
 _This post was updated Dec. 14 at 7:40 p.m._
 Facing three top-16 opponents in a row is a challenging task on its own.
@@ -651,7 +727,7 @@ The last fifteen years have seen an admirable progression in newsrooms from payi
 
 ## [Recent LA earthquake should serve as a reminder to prepare, experts say](https://dailybruin.com/2026/12/13/recent-la-earthquake-should-serve-as-a-reminder-to-prepare-experts-say/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-18
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-14, updated 2026-12-21
 
 The biggest earthquake in the past 10 years impacted Los Angeles in late November, spurring more than 230 aftershocks since.
 A magnitude 5 earthquake ruptured off the coast of Manhattan Beach on Nov.
@@ -749,7 +825,7 @@ The council, which represents UCLA and Westwood Village, meets on the first Wedn
 
 ## [MLB lockout begins as negotiations between players’ union and ownership rage on](https://sundial.csun.edu/227088/sports/mlb-lockout-begins-as-negotiations-between-players-union-and-ownership-rage-on/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-12, updated 2026-12-21
 
 After the Major League Baseball Players Association (MLBPA) failed to reach a new bargaining agreement with the league, a full lockout began after the previous agreement expired on Dec. 2....
 
@@ -997,7 +1073,7 @@ Each fall, some of the most inspiring minds in audio and radio come together for
 
 ## [NEWSLETTER: 2027 California laws CSUN students should know about](https://sundial.csun.edu/227054/featured/newsletter-2027-california-laws-csun-students-should-know-about/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-10, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-10, updated 2026-12-21
 
 Starting Jan. 1, 2027, many bills have been passed into law and will go into effect. The impact of these laws ranges from the workplace and health to transportation and...
 
@@ -1123,19 +1199,19 @@ What do we need to get sh\*t done? The blessing and the curse of being a creativ
 
 ## [The colorful personas of the CSUN Matafurs Club](https://sundial.csun.edu/227043/arts-entertainment/the-colorful-personas-of-the-csun-matafurs-club/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-21
 
 Donning their paws, tails, headdresses of dyed hair and plastic on top of their balaclavas, the Matafurs gathered for an afternoon of judgment-free expression of their love for animals and...
 
 ## [CSUN men’s basketball edges out Cal Poly in Big West Opener](https://sundial.csun.edu/227036/sports/csun-mens-basketball-edges-out-cal-poly-in-big-west-opener/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-21
 
 The Matadors(2-4) faced off against the Cal Poly Mustangs (3-3) for their first Big West Conference game of the season. Both teams were looking to continue their win streak of...
 
 ## [OPINION: Where’s all the student buzz?](https://sundial.csun.edu/227031/opinions/wheres-all-the-student-buzz/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-09, updated 2026-12-21
 
 In an over-digitized society, some may feel inclined to break the cycle of algorithms and apps by exploring forms of human curation. Radio continues to thrive as one of the...
 
@@ -1281,7 +1357,7 @@ UCPD recorded 661 unique entries in its Nov.
 
 ## [CSUN students keep Persian Traditions alive through Shab-e Yalda](https://sundial.csun.edu/227001/arts-entertainment/csun-students-keep-persian-traditions-alive-through-shab-e-yalda/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-07, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-07, updated 2026-12-21
 
 With the longest night of the year approaching, many people gather with loved ones to observe this ancient Persian tradition, Shab-e Yalda. However, CSUN students cherish this day not only...
 
@@ -1425,7 +1501,7 @@ No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.
 
 ## [President Trump greeted by supporters and protesters in Simi Valley](https://sundial.csun.edu/226959/news/president-trump-greeted-by-supporters-and-protesters/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-06, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-06, updated 2026-12-21
 
 Tensions began to build as President Donald Trump was scheduled to deliver a keynote speech regarding national defense at the 2026 Reagan National Defense Forum in Simi Valley, Calif., on...
 
@@ -1468,7 +1544,7 @@ The last time UCLA matched up against Princeton with a trip to the national titl
 
 ## [CSUN dancers on energy and collaboration for ‘Colaboratoria’](https://sundial.csun.edu/226940/arts-entertainment/csun-dancers-on-energy-and-collaboration-for-colaboratoria/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-05, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-05, updated 2026-12-21
 
 Dancers from the CSUN Dance and Kinesiology Department graced the Plaza del Sol Performance Hall stage during the fall dance showcase, “Colaboratoria,” on Nov. 18 and 19. In this annual...
 
@@ -1703,7 +1779,7 @@ The post [Five video games to gift yourself this holiday season](https://dailytr
 
 ## [Entre la universidad y la crianza: los retos y satisfacciones de estudiar con hijos en CSUN](https://sundial.csun.edu/226895/espanol/entre-la-universidad-y-la-crianza-los-retos-y-satisfacciones-de-estudiar-con-hijos-en-csun/)
 
-via The Sundail (CSUN Student Newspaper) · 2026-12-04, updated 2026-12-12
+via The Sundail (CSUN Student Newspaper) · 2026-12-04, updated 2026-12-21
 
 El Programa de Recursos para Padres Estudiantes (PSRC) apoya cada semestre a unos 500 estudiantes que combinan sus estudios universitarios con la crianza de sus hijos. Sus recursos y encuentros...
 
@@ -2579,79 +2655,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-01
 
 _This post was updated Nov. 30 at 12:31 a.m._
 The aroma of charcoal and charred meat fills the senses with an intoxicating familiarity as Farhod Food brings its kebabs to the streets of Westwood.
-
-## [Undergraduates shouldn’t need cold emails to land research at an R1 university like UCLA](https://dailybruin.com/2026/11/29/undergraduates-shouldnt-need-cold-emails-to-land-research-at-an-r1-university-like-ucla/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-Two weeks, 50 open tabs and over 100 emails sent to professors in hopes of joining their laboratory.
-No replies.
-For many students attempting to pursue undergraduate research, this is a canonical experience.
-
-## [CalFresh can ease grocery costs for UCLA students, and there’s no shame in using it](https://dailybruin.com/2026/11/29/calfresh-can-ease-grocery-costs-for-ucla-students-and-theres-no-shame-in-using-it/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-Venturing out to buy groceries is a marker of adulthood: People stand in store aisles with blank stares, children cry and your total has somehow jumped by an extra $100.
-
-## [USAC Recap – Nov. 24](https://dailybruin.com/2026/11/28/usac-recap-nov-24-3/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-_This post was updated Nov. 29 at 3:06 p.m._
-The Undergraduate Students Association Council approved a letter rejecting Chancellor Julio Frenk’s request to amend or remove several bylaw provisions related to divestment from companies associated with the Israeli military at its Nov.
-
-## [UCLA’s Greek life can’t audit itself, and Sigma Nu’s $100,000 misreport proves it](https://dailybruin.com/2026/11/28/uclas-greek-life-cant-audit-itself-and-sigma-nus-100000-misreport-proves-it/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-The difference between $950 and $100,000 is stark.
-That’s why UCLA’s Sigma Nu chapter is under scrutiny after misreporting its 2025-26 philanthropy fundraising as $100,000 instead of the true $950.
-
-## [Some things matter more than college rankings, even though UCLA is No. 1](https://dailybruin.com/2026/11/28/some-things-matter-more-than-college-rankings-even-though-ucla-is-no-1/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-Valedictorians, class presidents and varsity captains are often drawn to the prestige of the country’s top schools. But next fall, high school students applying to college should prioritize their comfort and happiness above apparent prestige.
-
-## [3 USC marching band members arrested following campus vandalism](https://dailybruin.com/2026/11/28/3-usc-marching-band-members-arrested-following-campus-vandalism/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-_This post was updated Nov. 30 at 1:04 a.m._
-UCPD arrested three members of the University of Southern California’s Trojan Marching Band for allegedly vandalizing a part of UCLA’s campus ahead of the universities’ rivalry football game, said Associate Vice Chancellor Steve Lurie.
-The Trojan Marching Band did not hold its traditional pregame and halftime performances at the rivalry game, following a Wednesday campuswide email from USC President Beong-Soo Kim that said some members of the band vandalized UCLA’s campus.
-
-## [The Weekly Frame III: Rainy Days](https://dailytrojan.com/2026/11/28/the-weekly-frame-iii-rainy-days/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-13
-
-Trojans have braved the elements for the past few weeks: Normally blue skies turned gray, and outdoor spaces usually packed with students quickly vacated. The usual t-shirt and shorts were swapped for hoodies and umbrellas. But despite all the changes, life went on.
-
-The post [The Weekly Frame III: Rainy Days](https://dailytrojan.com/2026/11/28/the-weekly-frame-iii-rainy-days/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA men’s soccer takes down No. 1 overall seed Georgetown in NCAA third round](https://dailybruin.com/2026/11/28/ucla-mens-soccer-takes-down-no-1-overall-seed-georgetown-in-ncaa-third-round/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-12-01
-
-_This post was updated Nov. 29 at 11:11 p.m._
-The response to a goal can be more important than the goal itself.
-And the Bruins put this on full display.
-
-## [USC football annihilates UCLA 45-10 at Rose Bowl](https://dailytrojan.com/2026/11/28/usc-football-annihilates-ucla-45-10-at-rose-bowl/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-11-29, updated 2026-12-13
-
-In the final game of the regular season, the Trojans ran away with a massive victory over the Bruins.
-
-The post [USC football annihilates UCLA 45-10 at Rose Bowl](https://dailytrojan.com/2026/11/28/usc-football-annihilates-ucla-45-10-at-rose-bowl/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA football devastated in rivalry game, concedes most points all season to USC](https://dailybruin.com/2026/11/28/ucla-football-devastated-in-rivalry-game-concedes-most-points-all-season-to-usc/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-29, updated 2026-11-30
-
-_This post was updated Nov. 30 at 12:58 a.m._
-A sold-out Rose Bowl.
-A shot at the program’s first Big Ten title game.
-And what could have been the first time in three years that the Victory Bell was painted blue.
 

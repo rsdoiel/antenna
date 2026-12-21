@@ -5,7 +5,7 @@
     <title><![CDATA[Columns]]></title>
     <description><![CDATA[Blogs, columns and snapshots from around the web.]]></description>
     <link>https://rsdoiel.github.io/antenna/columns.xml</link>
-    <lastBuildDate>20 Dec 26 06:56 -0800</lastBuildDate>
+    <lastBuildDate>21 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -47,6 +47,568 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <category>General</category>
       <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
     </item>    <item>
+      <title>Interesting links December 22 - Why does that star shine brighter?</title>
+      <link>https://christianheilmann.com/2026/12/22/interesting-links-december-22/</link>
+      <description>
+        <![CDATA[Contemporary Web Architecture Part II, Linked Web Storage, ASCII relaxation and voting out countries.]]>
+      </description>
+      <source:markdown>Contemporary Web Architecture Part II, Linked Web Storage, ASCII relaxation and voting out countries.</source:markdown>
+      <dc:creator>Chris Heilmann</dc:creator>
+      <category>General</category>
+      <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Interesting links December 21 - can you tell what it is yet?</title>
+      <link>https://christianheilmann.com/2026/12/21/interesting-links-december-21/</link>
+      <description>
+        <![CDATA[AI attacks unemployment offices, Anna's Archive dead, nightly radios and knobs.]]>
+      </description>
+      <source:markdown>AI attacks unemployment offices, Anna&#39;s Archive dead, nightly radios and knobs.</source:markdown>
+      <dc:creator>Chris Heilmann</dc:creator>
+      <category>General</category>
+      <pubDate>Wed, 23 Dec 2026 10:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>What Are the New Trends in Primary Storage?</title>
+      <link>https://storageswiss.com/blog/new-trends-primary-storage/</link>
+      <description>
+        <![CDATA[The new trends in primary storage for 2027 answer three problems: the cost of flash, the security patch storm and quantum risk. George Crump explains higher data reduction guarantees, storage patching, post-quantum encryption, AI agents that act with human oversight and arrays that serve more protocols, then closes with a checklist of questions to ask your vendors.]]>
+      </description>
+      <source:markdown>The new trends in primary storage for 2027 answer three problems: the cost of flash, the security patch storm and quantum risk. George Crump explains higher data reduction guarantees, storage patching, post-quantum encryption, AI agents that act with human oversight and arrays that serve more protocols, then closes with a checklist of questions to ask your vendors.</source:markdown>
+      <dc:creator>George Crump</dc:creator>
+      <guid isPermaLink="false">cid://https://storageswiss.com/?post_type=ss_blog&#38;p=29933</guid>
+      <category>Chapter</category>
+      <category>AI</category>
+      <category>Deduplication</category>
+      <category>Encryption</category>
+      <category>fg-primary-storage</category>
+      <category>Primary Storage</category>
+      <pubDate>Mon, 21 Dec 2026 14:07:49 +0000</pubDate>
+    </item>    <item>
+      <title>James Hannaham has won the 2026 John Dos Passos Prize.</title>
+      <link>https://lithub.com/james-hannaham-has-won-the-2026-john-dos-passos-prize/</link>
+      <description>
+        <![CDATA[Novelist James Hannaham (Didn’t Nobody Give a Shit What Happened to Carlotta, Delicious Foods) has been named the winner of the 45th John Dos Passos Prize for Literature, given every year by Longwood University &#8220;to a talented American writer whose]]>
+      </description>
+      <source:markdown>Novelist James Hannaham (Didn’t Nobody Give a Shit What Happened to Carlotta, Delicious Foods) has been named the winner of the 45th John Dos Passos Prize for Literature, given every year by Longwood University “to a talented American writer whose</source:markdown>
+      <dc:creator>Literary Hub</dc:creator>
+      <guid isPermaLink="false">cid://https://lithub.com/?p=281872</guid>
+      <category>Book News</category>
+      <category>News and Culture</category>
+      <category>The Hub</category>
+      <category>James Hannaham</category>
+      <category>John Dos Passos Prize</category>
+      <category>literary prizes</category>
+      <pubDate>Mon, 21 Dec 2026 14:00:16 +0000</pubDate>
+    </item>    <item>
+      <title>Meta Spies on Muse Conversations</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
+      <description>
+        <![CDATA[<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href="https://muse.ai/blog/muse-interests-connector">interests</a>&#8220;:</p>
+        <blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
+        <p>Basically, they will use your Muse conversations to target ads.</p>
+        <p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>]]>
+      </description>
+      <source:markdown>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ [interests](https://muse.ai/blog/muse-interests-connector)“:
+
+&#62; We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.
+
+Basically, they will use your Muse conversations to target ads.
+
+Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</source:markdown>
+      <dc:creator>Bruce Schneier</dc:creator>
+      <guid isPermaLink="false">cid://https://www.schneier.com/?p=73193</guid>
+      <category>Uncategorized</category>
+      <category>AI</category>
+      <category>LLM</category>
+      <category>Meta</category>
+      <category>privacy</category>
+      <pubDate>Mon, 21 Dec 2026 12:02:10 +0000</pubDate>
+    </item>    <item>
+      <title>Best TBR Book Club Picks of 2026</title>
+      <link>https://www.borowitzreport.com/p/best-tbr-book-club-picks-of-2026</link>
+      <description>
+        <![CDATA[TBR Book Club]]>
+      </description>
+      <source:markdown>TBR Book Club</source:markdown>
+      <dc:creator>Andy Borowitz</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!lRhK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31c00617-45f9-45b8-90e9-fba78f9bdffa_1536x1024.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/best-tbr-book-club-picks-of-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 12:01:42 +0000</pubDate>
+    </item>    <item>
+      <title>Where Have All the (Good) Pull Requests Gone?</title>
+      <link>https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/</link>
+      <description>
+        <![CDATA[&#8220;The AGI only works if you believe in it&#8221; &#8211; Robb Walters Like most technologies, I&#8217;m late to the game. If I&#8217;ve started adopting a tool, it&#8217;s a pretty sure sign that it&#8217;s passed its &#8220;peak of inflated expectations&#8221; and is on its way toward the &#8220;trough of disillusionment&#8221; on the Gartner Hype Cycle. For [&#8230;]]]>
+      </description>
+      <source:markdown>“The AGI only works if you believe in it” – Robb Walters Like most technologies, I’m late to the game. If I’ve started adopting a tool, it’s a pretty sure sign that it’s passed its “peak of inflated expectations” and is on its way toward the “trough of disillusionment” on the Gartner Hype Cycle. For \[…\]</source:markdown>
+      <dc:creator>bunnie</dc:creator>
+      <guid isPermaLink="false">cid://https://www.bunniestudios.com/blog/?p=7656</guid>
+      <category>betrusted</category>
+      <category>open source</category>
+      <category>Ponderings</category>
+      <pubDate>Mon, 21 Dec 2026 11:50:47 +0000</pubDate>
+    </item>    <item>
+      <title>Trump’s Ceaușescu Moment</title>
+      <link>https://paulkrugman.substack.com/p/trumps-ceausescu-moment</link>
+      <description>
+        <![CDATA[When autocratic power vanishes in a chorus of jeers]]>
+      </description>
+      <source:markdown>When autocratic power vanishes in a chorus of jeers</source:markdown>
+      <dc:creator>Paul Krugman</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!vw9u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f5795b1-07d6-46e6-9a9c-ade55cef839a_1074x962.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/trumps-ceausescu-moment</guid>
+      <pubDate>Mon, 21 Dec 2026 11:31:20 +0000</pubDate>
+    </item>    <item>
+      <title>Lit Hub Daily: December 21, 2026</title>
+      <link>https://lithub.com/lit-hub-daily-december-21-2026/</link>
+      <description>
+        <![CDATA[Megan Marshall explores the history of women biographers (who write biographies of women). &#124; Lit Hub Criticism Ukrainian writers Volodymyr Rafeyenko, Mark Andryczyk, Serhiy Zhadan, Yevgenia Belorusets, Eugene Ostashevsky and Andrey Kurkov discuss language and war at The Center for]]>
+      </description>
+      <source:markdown>Megan Marshall explores the history of women biographers (who write biographies of women). \| Lit Hub Criticism Ukrainian writers Volodymyr Rafeyenko, Mark Andryczyk, Serhiy Zhadan, Yevgenia Belorusets, Eugene Ostashevsky and Andrey Kurkov discuss language and war at The Center for</source:markdown>
+      <dc:creator>Lit Hub Daily</dc:creator>
+      <guid isPermaLink="false">cid://https://lithub.com/?p=281621</guid>
+      <category>Lit Hub Daily</category>
+      <pubDate>Mon, 21 Dec 2026 11:30:52 +0000</pubDate>
+    </item>    <item>
+      <title>Texas will no longer export hate and misery</title>
+      <link>https://www.publicnotice.co/p/hinojosa-extradition</link>
+      <description>
+        <![CDATA[The state going blue is a huge victory for the country as a whole.]]>
+      </description>
+      <source:markdown>The state going blue is a huge victory for the country as a whole.</source:markdown>
+      <dc:creator>Noah Berlatsky</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!04Qg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F388f3c4e-cf72-4640-8ecc-1e4c7986d91b_6000x4000.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.publicnotice.co/p/hinojosa-extradition</guid>
+      <pubDate>Mon, 21 Dec 2026 11:17:34 +0000</pubDate>
+    </item>    <item>
+      <title>Rogue Scholar has become a membership organization</title>
+      <link>https://blog.front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/</link>
+      <description>
+        <![CDATA[On December 16 at the Einstein Center Digital Future (ECDF) and virtually via Zoom, the inaugural General Assembly of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the bylaws and other required documents (rules of procedure of the general assembly, fee regulations and financial]]>
+      </description>
+      <source:markdown>On December 16 at the Einstein Center Digital Future (ECDF) and virtually via Zoom, the inaugural General Assembly of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the bylaws and other required documents (rules of procedure of the general assembly, fee regulations and financial</source:markdown>
+      <dc:creator>Martin Fenner</dc:creator>
+      <guid isPermaLink="false">cid://https://doi.org/10.53731/5h5mn-gv214</guid>
+      <category>Rogue Scholar</category>
+      <pubDate>Mon, 21 Dec 2026 11:05:55 +0000</pubDate>
+    </item>    <item>
+      <title>Our Most Read Posts of 2026</title>
+      <link>https://lpeproject.org/blog/our-most-read-posts-of-2026/</link>
+      <description>
+        <![CDATA[Exactly what it says on the tin. Revisit our most popular entries from the past year.]]>
+      </description>
+      <source:markdown>Exactly what it says on the tin. Revisit our most popular entries from the past year.</source:markdown>
+      <dc:creator>James Brandt</dc:creator>
+      <guid isPermaLink="false">cid://https://lpeproject.org/?p=14404</guid>
+      <category>Yearly Roundup</category>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>“The Last Class” film now free on YouTube!</title>
+      <link>https://robertreich.substack.com/p/the-last-class-film-now-free-on-youtube</link>
+      <description>
+        <![CDATA[In time for the holidays.]]>
+      </description>
+      <source:markdown>In time for the holidays.</source:markdown>
+      <dc:creator>Robert Reich</dc:creator>
+      <enclosure url="https://substackcdn.com/image/youtube/w_728,c_limit/qsVL85fd6Ew" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/the-last-class-film-now-free-on-youtube</guid>
+      <pubDate>Mon, 21 Dec 2026 09:01:51 +0000</pubDate>
+    </item>    <item>
+      <title>The Science of Making Your New Year&#39;s Resolutions Stick with Katy Milkman</title>
+      <link>https://guykawasaki.substack.com/p/the-science-of-making-your-new-years-1ecf939e</link>
+      <description>
+        <![CDATA[Why do so many New Year's resolutions fall apart by March?]]>
+      </description>
+      <source:markdown>Why do so many New Year&#39;s resolutions fall apart by March?</source:markdown>
+      <dc:creator>Guy Kawasaki</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/230268049/6df92fb51c0ca9c5a41a1b13bcfa5baf.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://guykawasaki.substack.com/p/the-science-of-making-your-new-years-1ecf939e</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>I love the Irish word for solstice — “grianstad”, literally “sun stop”. Grianstad an Gheimhridh sona diaobh, a chairde! Beidh na laethanta níos faide as seo amach …b’fhéidir níos gile freisin!</title>
+      <link>https://adactio.com/notes/22885</link>
+      <description>
+        <![CDATA[<p>I love the Irish word for solstice — “grianstad”, literally “sun stop”.</p>
+        
+        <p>Grianstad an Gheimhridh sona diaobh, a chairde! Beidh na laethanta níos faide as seo amach …b’fhéidir níos gile freisin!</p>]]>
+      </description>
+      <source:markdown>I love the Irish word for solstice — “grianstad”, literally “sun stop”.
+
+Grianstad an Gheimhridh sona diaobh, a chairde! Beidh na laethanta níos faide as seo amach …b’fhéidir níos gile freisin!</source:markdown>
+      <guid isPermaLink="false">cid://https://adactio.com/notes/22885</guid>
+      <pubDate>Mon, 21 Dec 2026 08:56:32 +0000</pubDate>
+    </item>    <item>
+      <title>A Short History of Feminist Biography</title>
+      <link>https://lithub.com/a-short-history-of-feminist-biography/</link>
+      <description>
+        <![CDATA[I thought I was late to the party when the biography of three reform-minded sisters I began writing in 1985, at the height of the women’s biography boom inspired by second-wave feminism, ended up taking twenty years to finish. My]]>
+      </description>
+      <source:markdown>I thought I was late to the party when the biography of three reform-minded sisters I began writing in 1985, at the height of the women’s biography boom inspired by second-wave feminism, ended up taking twenty years to finish. My</source:markdown>
+      <dc:creator>Megan Marshall</dc:creator>
+      <guid isPermaLink="false">cid://https://lithub.com/?p=281778</guid>
+      <category>Biography</category>
+      <category>Craft and Criticism</category>
+      <category>Features</category>
+      <category>Literary Criticism</category>
+      <category>biographers</category>
+      <category>biographies by women</category>
+      <category>feminist biography</category>
+      <category>Megan Marshall</category>
+      <pubDate>Mon, 21 Dec 2026 08:50:47 +0000</pubDate>
+    </item>    <item>
+      <title>Searching for Ernest Hemingway and Richard Brautigan in Idaho’s Lakes</title>
+      <link>https://lithub.com/searching-for-ernest-hemingway-and-richard-brautigan-in-idahos-lakes/</link>
+      <description>
+        <![CDATA[The West is so damn big that sometimes I feel I can never see and experience enough of it. But one must try. So, I loaded the pickup, and we departed Colorado’s Front Range and set out for Idaho. We]]>
+      </description>
+      <source:markdown>The West is so damn big that sometimes I feel I can never see and experience enough of it. But one must try. So, I loaded the pickup, and we departed Colorado’s Front Range and set out for Idaho. We</source:markdown>
+      <dc:creator>Stephen Collector</dc:creator>
+      <guid isPermaLink="false">cid://https://lithub.com/?p=281206</guid>
+      <category>Features</category>
+      <category>Nature</category>
+      <category>News and Culture</category>
+      <category>Travel</category>
+      <category>American West</category>
+      <category>Ernest Hemingway</category>
+      <category>fishing</category>
+      <category>Ice Cube Press</category>
+      <category>Idaho</category>
+      <category>No Do-Overs in Paradise: Journeys Through Wild Places and Inner Landscapes</category>
+      <category>Richard Brautigan</category>
+      <category>road trips</category>
+      <category>Stephen Collector</category>
+      <pubDate>Mon, 21 Dec 2026 08:40:44 +0000</pubDate>
+    </item>    <item>
+      <title>Ukrainian Writers on Navigating Language in Times of War</title>
+      <link>https://lithub.com/ukrainian-writers-on-navigating-language-in-times-of-war/</link>
+      <description>
+        <![CDATA[In this time of war and horror, we invite you to join us in listening to work by writers from Ukraine and, in doing so, to honor our shared humanity. We are grateful to partner with Razom for Ukraine to]]>
+      </description>
+      <source:markdown>In this time of war and horror, we invite you to join us in listening to work by writers from Ukraine and, in doing so, to honor our shared humanity. We are grateful to partner with Razom for Ukraine to</source:markdown>
+      <dc:creator>The Center for Fiction</dc:creator>
+      <guid isPermaLink="false">cid://https://lithub.com/?p=281280</guid>
+      <category>Craft and Criticism</category>
+      <category>Features</category>
+      <category>In Conversation</category>
+      <category>Andrey Kurkov</category>
+      <category>Eugene Ostashevsky</category>
+      <category>Maria Genkin</category>
+      <category>Serhiy Zhadan</category>
+      <category>The Center for Fiction</category>
+      <category>Ukraine</category>
+      <category>Ukrainian Literature</category>
+      <category>Volodymyr Rafeyenko</category>
+      <category>Yevgenia Belorusets</category>
+      <pubDate>Mon, 21 Dec 2026 08:30:08 +0000</pubDate>
+    </item>    <item>
+      <title>curl 2026 unwrapped with graphs</title>
+      <link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
+      <description>
+        <![CDATA[Lots of things happened this year for the first time and many project related records have again been beaten.]]>
+      </description>
+      <source:markdown>Lots of things happened this year for the first time and many project related records have again been beaten.</source:markdown>
+      <dc:creator>Daniel Stenberg</dc:creator>
+      <guid isPermaLink="false">cid://https://daniel.haxx.se/blog/?p=31038</guid>
+      <category>cURL and libcurl</category>
+      <pubDate>Mon, 21 Dec 2026 06:57:37 +0000</pubDate>
+    </item>    <item>
+      <title>December 20, 2026</title>
+      <link>https://heathercoxrichardson.substack.com/p/december-20-2026</link>
+      <description>
+        <![CDATA[Something shifted in the U.S. when Congress overwhelmingly overrode Trump&#8217;s veto of the Epstein Files Transparency Act II on Thursday.]]>
+      </description>
+      <source:markdown>Something shifted in the U.S. when Congress overwhelmingly overrode Trump’s veto of the Epstein Files Transparency Act II on Thursday.</source:markdown>
+      <dc:creator>Heather Cox Richardson</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!yKDv!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b47f775-3df7-41dd-8bc9-a64cdd72d948_600x600.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/december-20-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 06:53:44 +0000</pubDate>
+    </item>    <item>
+      <title>A very…very long war</title>
+      <link>https://branko2f7.substack.com/p/a-veryvery-long-war</link>
+      <description>
+        <![CDATA[On an interview by Dmitri Trenin]]>
+      </description>
+      <source:markdown>On an interview by Dmitri Trenin</source:markdown>
+      <dc:creator>Branko Milanovic</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/6a05ff6e-5745-44bd-80f1-34bfadb392df_571x417.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://branko2f7.substack.com/p/a-veryvery-long-war</guid>
+      <pubDate>Mon, 21 Dec 2026 05:06:27 +0000</pubDate>
+    </item>    <item>
+      <title>Paid Subscriber And Founders Holiday Meeting Schedule</title>
+      <link>https://www.hopiumchronicles.com/p/paid-subscriber-and-founders-holiday</link>
+      <description>
+        <![CDATA[The next gathering of our paid subscribers will be Wed, Jan 6th, and Founders, Friday, Jan 8th]]>
+      </description>
+      <source:markdown>The next gathering of our paid subscribers will be Wed, Jan 6th, and Founders, Friday, Jan 8th</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!5Cv2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35b59a7d-69f5-4298-b291-e0af9f929597_1800x1800.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/paid-subscriber-and-founders-holiday</guid>
+      <pubDate>Mon, 21 Dec 2026 00:55:29 +0000</pubDate>
+    </item>    <item>
+      <title>Monday 21 December, 2026</title>
+      <link>https://memex.naughtons.org/monday-21-december-2026/43108/</link>
+      <description>
+        <![CDATA[Concourse I use King’s Cross station in London a lot, and never fail to be astonished by how the Concourse designed by John McAslan &#38; Partners transformed a dowdy rail terminus into a thing of beauty. Quote of the Day &#8230; <a href="https://memex.naughtons.org/monday-21-december-2026/43108/">Continue reading <span class="meta-nav">&#8594;</span></a>]]>
+      </description>
+      <source:markdown>Concourse I use King’s Cross station in London a lot, and never fail to be astonished by how the Concourse designed by John McAslan &#38; Partners transformed a dowdy rail terminus into a thing of beauty. Quote of the Day … [Continue reading →](https://memex.naughtons.org/monday-21-december-2026/43108/)</source:markdown>
+      <dc:creator>jjn1</dc:creator>
+      <guid isPermaLink="false">cid://https://memex.naughtons.org/?p=43108</guid>
+      <category>Asides</category>
+      <pubDate>Mon, 21 Dec 2026 00:39:02 +0000</pubDate>
+    </item>    <item>
+      <title>Entirely Speculative Thoughts About Cuba</title>
+      <link>https://dbarkhuff.substack.com/p/entirely-speculative-thoughts-about</link>
+      <description>
+        <![CDATA[Of Course]]>
+      </description>
+      <source:markdown>Of Course</source:markdown>
+      <dc:creator>Daniel Barkhuff</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!XgjA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c276cfc-3fc8-4a5c-ac55-bde4f4d4f9fc_1410x788.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://dbarkhuff.substack.com/p/entirely-speculative-thoughts-about</guid>
+      <pubDate>Sun, 20 Dec 2026 23:45:53 +0000</pubDate>
+    </item>    <item>
+      <title>Nine predictions for 2027 from a generative AI realist</title>
+      <link>https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</link>
+      <description>
+        <![CDATA[And a review of last year&#8217;s predictions]]>
+      </description>
+      <source:markdown>And a review of last year’s predictions</source:markdown>
+      <dc:creator>Gary Marcus</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!PX9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81c78f40-a856-446d-a470-833666ce1f5e_1448x1359.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</guid>
+      <pubDate>Sun, 20 Dec 2026 23:22:10 +0000</pubDate>
+    </item>    <item>
+      <title>2026-12-15 Cross-country skiing in Goms</title>
+      <link>https://alexschroeder.ch/view/2026-12-15-goms</link>
+      <description>
+        <![CDATA[<h1 id="2026-12-15-cross-country-skiing-in-goms">2026-12-15 Cross-country skiing in Goms</h1>
+        
+        <p>Friends have a holiday apartment and they kindly let us use it for a week. And I’m still fascinated by grainy black and white photos and so I’m using the <a href="https://www.nuevo.tokyo/agbr">AgBr</a> app with the settings KTX 135: Density 0, Push/Pull 0, No Filter.</p>
+        
+        <p><a class="tag" href="https://alexschroeder.ch/search/?q=%23Goms">#Goms</a> <a class="tag" href="https://alexschroeder.ch/search/?q=%23Pictures">#Pictures</a></p>
+        
+        <p>Here we are on our way to the traditional one week of cross-country skiing in the week before Christmas. Right now somewhere between Andermatt and Oberwald.</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-1.jpg" alt="Silhouettes of coniferous trees with a snow covered mountainside in the back."/></p>
+        
+        <p>Claudia is waiting for me as I take pictures.</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-2.jpg" alt="A tiny train station with no building, just a little half-shed to protect against the wind and the rain."/></p>
+        
+        <p>When she pulls out her phone to take a picture, I often do the same. She notices and rolls her eyes and I wonder. Should we take just one picture of good subjects? And if we take multiple pictures, does it matter that they’re from both of us? Of course not. Also, I love my framing! 😄</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-3.jpg" alt="A picture taken on a bridge over a small river towards a mountain sunset with tree silhouettes."/></p>
+        
+        <p>And finally we’re on our skis. The week is quiet and very few people are skiing. Sometimes there are groups with a trainer.</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-4.jpg" alt="The sun doesn’t rise much higher than this. The prepared cross-country skiing tracks seem to go on forever."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-5.jpg" alt="Sometimes there are old wooden sheds in the snow flat, with cold mist limiting the details. The sun is setting and appears as a white circle on the photo where the human eye would just burn out."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-6.jpg" alt="Another wooden shed, but I’m still looking for a perfect arrangement of black and white and texture."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-7.jpg" alt="The shadows of my wife and I leaning on each other. In the distance, leafless black trees."/></p>
+        
+        <p><a class="tag" href="https://alexschroeder.ch/search/?q=%23Goms">#Goms</a></p>
+        
+        <p><strong>2026-12-16</strong>. Today, we took it easy and went from Ulrichen to Blitzingen, down along the river.</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-8.jpg" alt="Early afternoon, the sun finally shows its face. The cold mist still covers the snow plain."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-9.jpg" alt="The cross-country skiing tracks are empty as far as the eye can see."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-10.jpg" alt="A portrait of me, taken with a filter that emphasises the white background. My grey hair is obvious."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-11.jpg" alt="Waiting for the train back, with th tracks disappearing into a tunnel."/></p>
+        
+        <p><strong>2026-12-17</strong>. Behind Oberwald, there is a tiny round track in the forest. Yesterday there was a lot of wind and so tons of needles and lichen and tiny branches on the snow. But also a super nice café.</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-12.jpg" alt="Looking up the Rhone river, small as it is up here."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-13.jpg" alt="The water roams free and meanders up here. A tiny wilderness."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-14.jpg" alt="No matter how far, no matter how serene, no matter how beautiful, some cigarette smoker will dump their butt right here. I feel like the emoji “middle finger raised!”"/></p>
+        
+        <p><strong>2026-12-20</strong>. Soon we’re going back home. It snowed tonight. So good!</p>
+        
+        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-15.jpg" alt="Some bare trees in the snow. The clouds are hanging low and occluding the mountains."/>
+        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-16.jpg" alt="Some more bare trees in the snow."/></p>]]>
+      </description>
+      <source:markdown># 2026-12-15 Cross-country skiing in Goms
+
+Friends have a holiday apartment and they kindly let us use it for a week. And I’m still fascinated by grainy black and white photos and so I’m using the [AgBr](https://www.nuevo.tokyo/agbr) app with the settings KTX 135: Density 0, Push/Pull 0, No Filter.
+
+[#Goms](https://alexschroeder.ch/search/?q=%23Goms) [#Pictures](https://alexschroeder.ch/search/?q=%23Pictures)
+
+Here we are on our way to the traditional one week of cross-country skiing in the week before Christmas. Right now somewhere between Andermatt and Oberwald.
+
+![Silhouettes of coniferous trees with a snow covered mountainside in the back.](https://alexschroeder.ch/view/2026-12-15-goms-1.jpg)
+
+Claudia is waiting for me as I take pictures.
+
+![A tiny train station with no building, just a little half-shed to protect against the wind and the rain.](https://alexschroeder.ch/view/2026-12-15-goms-2.jpg)
+
+When she pulls out her phone to take a picture, I often do the same. She notices and rolls her eyes and I wonder. Should we take just one picture of good subjects? And if we take multiple pictures, does it matter that they’re from both of us? Of course not. Also, I love my framing! 😄
+
+![A picture taken on a bridge over a small river towards a mountain sunset with tree silhouettes.](https://alexschroeder.ch/view/2026-12-15-goms-3.jpg)
+
+And finally we’re on our skis. The week is quiet and very few people are skiing. Sometimes there are groups with a trainer.
+
+![The sun doesn’t rise much higher than this. The prepared cross-country skiing tracks seem to go on forever.](https://alexschroeder.ch/view/2026-12-15-goms-4.jpg)![Sometimes there are old wooden sheds in the snow flat, with cold mist limiting the details. The sun is setting and appears as a white circle on the photo where the human eye would just burn out.](https://alexschroeder.ch/view/2026-12-15-goms-5.jpg)![Another wooden shed, but I’m still looking for a perfect arrangement of black and white and texture.](https://alexschroeder.ch/view/2026-12-15-goms-6.jpg)![The shadows of my wife and I leaning on each other. In the distance, leafless black trees.](https://alexschroeder.ch/view/2026-12-15-goms-7.jpg)
+
+[#Goms](https://alexschroeder.ch/search/?q=%23Goms)
+
+**2026-12-16**. Today, we took it easy and went from Ulrichen to Blitzingen, down along the river.
+
+![Early afternoon, the sun finally shows its face. The cold mist still covers the snow plain.](https://alexschroeder.ch/view/2026-12-15-goms-8.jpg)![The cross-country skiing tracks are empty as far as the eye can see.](https://alexschroeder.ch/view/2026-12-15-goms-9.jpg)![A portrait of me, taken with a filter that emphasises the white background. My grey hair is obvious.](https://alexschroeder.ch/view/2026-12-15-goms-10.jpg)![Waiting for the train back, with th tracks disappearing into a tunnel.](https://alexschroeder.ch/view/2026-12-15-goms-11.jpg)
+
+**2026-12-17**. Behind Oberwald, there is a tiny round track in the forest. Yesterday there was a lot of wind and so tons of needles and lichen and tiny branches on the snow. But also a super nice café.
+
+![Looking up the Rhone river, small as it is up here.](https://alexschroeder.ch/view/2026-12-15-goms-12.jpg)![The water roams free and meanders up here. A tiny wilderness.](https://alexschroeder.ch/view/2026-12-15-goms-13.jpg)![No matter how far, no matter how serene, no matter how beautiful, some cigarette smoker will dump their butt right here. I feel like the emoji “middle finger raised!”](https://alexschroeder.ch/view/2026-12-15-goms-14.jpg)
+
+**2026-12-20**. Soon we’re going back home. It snowed tonight. So good!
+
+![Some bare trees in the snow. The clouds are hanging low and occluding the mountains.](https://alexschroeder.ch/view/2026-12-15-goms-15.jpg)![Some more bare trees in the snow.](https://alexschroeder.ch/view/2026-12-15-goms-16.jpg)</source:markdown>
+      <guid isPermaLink="false">cid://https://alexschroeder.ch/view/2026-12-15-goms</guid>
+      <category>Goms</category>
+      <category>Pictures</category>
+      <pubDate>Sun, 20 Dec 2026 22:27:49 +0000</pubDate>
+    </item>    <item>
+      <title>Sunday caption contest: Dangling</title>
+      <link>https://robertreich.substack.com/p/sunday-caption-contest-hanging</link>
+      <description>
+        <![CDATA[And last week&#8217;s winner]]>
+      </description>
+      <source:markdown>And last week’s winner</source:markdown>
+      <dc:creator>Robert Reich</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!9uaN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdd0d7047-17d2-44a3-8362-75b7ae1e9711_2363x3160.jpeg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-caption-contest-hanging</guid>
+      <pubDate>Sun, 20 Dec 2026 22:01:03 +0000</pubDate>
+    </item>    <item>
+      <title>What an activist IndieWeb could look like</title>
+      <link>https://tracydurnell.com/2026/12/20/what-an-activist-indieweb-could-look-like/</link>
+      <description>
+        <![CDATA[Just noodling: If the IndieWeb wanted to be an activist organization (not saying it does, or that this should be the focus), I suspect helping people switch away from Substack would be a fruitful conversion target for getting people off of VC-funded corporate platforms. This might have the added side effect of bringing more women [&#8230;]]]>
+      </description>
+      <source:markdown>Just noodling: If the IndieWeb wanted to be an activist organization (not saying it does, or that this should be the focus), I suspect helping people switch away from Substack would be a fruitful conversion target for getting people off of VC-funded corporate platforms. This might have the added side effect of bringing more women \[…\]</source:markdown>
+      <dc:creator>Tracy Durnell</dc:creator>
+      <guid isPermaLink="false">cid://https://tracydurnell.com/?p=45164</guid>
+      <category>Activism</category>
+      <category>Fun</category>
+      <category>Websites</category>
+      <category>behavior change</category>
+      <category>campaign</category>
+      <category>discovery</category>
+      <category>event</category>
+      <category>Fediverse</category>
+      <category>ghost</category>
+      <category>IndieWeb</category>
+      <category>marketing</category>
+      <category>monetization</category>
+      <category>newsletters</category>
+      <category>platform</category>
+      <category>Substack</category>
+      <pubDate>Sun, 20 Dec 2026 22:00:35 +0000</pubDate>
+    </item>    <item>
+      <title>Our Wins Of The Week</title>
+      <link>https://thinkbigpicture.substack.com/p/week-progressive-wins-december-20</link>
+      <description>
+        <![CDATA[As the 119th Congress approaches its end, both chambers issued Donald Trump a massive bipartisan rebuke this week.]]>
+      </description>
+      <source:markdown>As the 119th Congress approaches its end, both chambers issued Donald Trump a massive bipartisan rebuke this week.</source:markdown>
+      <dc:creator>The Big Picture</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!TlpY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2133591105169915904.jpg" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://thinkbigpicture.substack.com/p/week-progressive-wins-december-20</guid>
+      <pubDate>Sun, 20 Dec 2026 18:34:11 +0000</pubDate>
+    </item>    <item>
+      <title>Journalist Amir Tibon On Israel’s Intense Struggle To Move Past The Terrible Netanyahu Era</title>
+      <link>https://www.hopiumchronicles.com/p/journalist-amir-tibon-on-israels</link>
+      <description>
+        <![CDATA[Monday, 415pm ET - Tom Bonier joins us to share new data about the 2026 election]]>
+      </description>
+      <source:markdown>Monday, 415pm ET - Tom Bonier joins us to share new data about the 2026 election</source:markdown>
+      <dc:creator>Simon Rosenberg</dc:creator>
+      <enclosure url="https://api.substack.com/feed/podcast/229787019/797b521af2e1c23ae30aefa0a5642047.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/journalist-amir-tibon-on-israels</guid>
+      <pubDate>Sun, 20 Dec 2026 18:30:40 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/20.html#a182930</link>
+      <description>
+        <![CDATA[We’d better start organizing understanding for what AIs actually are. Most of the people talking about them have no clue. They’re describing what was in 30 year old science fiction movies, old Star Trek episodes. It’s like a cultural hallucination. Some of what the authors saw are turning out, but not the actual experience of working with these creatures.]]>
+      </description>
+      <source:markdown>We’d better start organizing understanding for what AIs actually are. Most of the people talking about them have no clue. They’re describing what was in 30 year old science fiction movies, old Star Trek episodes. It’s like a cultural hallucination. Some of what the authors saw are turning out, but not the actual experience of working with these creatures.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20.html#a182930</guid>
+      <pubDate>Sun, 20 Dec 2026 18:29:30 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/20.html#a181455</link>
+      <description>
+        <![CDATA[<img class="imgRightMargin" src="https://imgs.scripting.com/2026/11/06/bonbon.png" border="0" style="float: right; padding-left: 25px; padding-bottom: 10px; padding-top: 10px; padding-right: 15px;">I want to get <a href="https://demo.bonbonweb.org/">back to BonBon</a> so badly. Then I want to move my Scripting News blog into that space. The land of Markdown also has RSS 2.0 feeds, in both directions. You can built it into HMTL systems that way, and if they include <a href="https://source.scripting.com/#1774630285000">source:markdown</a> elements, the bridge between webs will be welcoming and web-like. I've been writing about a social web that runs only on standards of the web, Markdown, RSS 2.0, OPML, WebSockets. No need to reinvent the web, it's there and works and <i>no one owns it. </i>It's a far better alternative to all the other ways of doing it that have been proposed.]]>
+      </description>
+      <source:markdown>![](https://imgs.scripting.com/2026/11/06/bonbon.png)I want to get [back to BonBon](https://demo.bonbonweb.org/) so badly. Then I want to move my Scripting News blog into that space. The land of Markdown also has RSS 2.0 feeds, in both directions. You can built it into HMTL systems that way, and if they include [source:markdown](https://source.scripting.com/#1774630285000) elements, the bridge between webs will be welcoming and web-like. I&#39;ve been writing about a social web that runs only on standards of the web, Markdown, RSS 2.0, OPML, WebSockets. No need to reinvent the web, it&#39;s there and works and _no one owns it._ It&#39;s a far better alternative to all the other ways of doing it that have been proposed.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20.html#a181455</guid>
+      <pubDate>Sun, 20 Dec 2026 18:14:55 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/20.html#a165541</link>
+      <description>
+        <![CDATA[<a href="https://feedland.org/">feedland.org</a> is back. Here are <a href="https://github.com/scripting/feedland2/issues/11">some notes</a> on what's going on.]]>
+      </description>
+      <source:markdown>[feedland.org](https://feedland.org/) is back. Here are [some notes](https://github.com/scripting/feedland2/issues/11) on what&#39;s going on.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20.html#a165541</guid>
+      <pubDate>Sun, 20 Dec 2026 16:55:41 +0000</pubDate>
+    </item>    <item>
+      <title>Guest Newsletter: Five Books - Non Fiction Awards and Legal Thrillers</title>
+      <link>https://thebrowser.com/free/guest-newsletter-five-books-110/</link>
+      <description>
+        <![CDATA[Five Books features in-depth author interviews recommending five books on a theme]]>
+      </description>
+      <source:markdown>Five Books features in-depth author interviews recommending five books on a theme</source:markdown>
+      <dc:creator>Sylvia Bishop</dc:creator>
+      <guid isPermaLink="false">cid://6b2578516141a30001a35c3b</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>THIS WEEK, TODAY: Trump Lost the Epstein Fight, So His DOJ Wants a Rematch in Court And Get Ready For “The Big Lie 2.0.”</title>
+      <link>https://deanblundell.substack.com/p/this-week-today-trump-lost-the-epstein</link>
+      <description>
+        <![CDATA[Congress runs out the clock, the DOJ fights the Epstein law, and Canada counts down to a 50% auto tariff. Your Christmas week has no chill.]]>
+      </description>
+      <source:markdown>Congress runs out the clock, the DOJ fights the Epstein law, and Canada counts down to a 50% auto tariff. Your Christmas week has no chill.</source:markdown>
+      <dc:creator>Dean Blundell</dc:creator>
+      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/9f26dc73-f4b6-4aac-b6e3-be18be629e12_2608x1486.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/this-week-today-trump-lost-the-epstein</guid>
+      <pubDate>Sun, 20 Dec 2026 15:53:44 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/20.html#a152749</link>
+      <description>
+        <![CDATA[<a href="https://www.manton.org/2026/12/19/dave-winer-asks-why-the.html">Manton responded</a> to my post from <a href="http://scripting.com/2026/12/19.html#a231850">yesterday</a>.]]>
+      </description>
+      <source:markdown>[Manton responded](https://www.manton.org/2026/12/19/dave-winer-asks-why-the.html) to my post from [yesterday](http://scripting.com/2026/12/19.html#a231850).</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20.html#a152749</guid>
+      <pubDate>Sun, 20 Dec 2026 15:27:49 +0000</pubDate>
+    </item>    <item>
+      <link>http://scripting.com/2026/12/20.html#a152139</link>
+      <description>
+        <![CDATA[In the last week, working with Claude Code, we did a review of all the servers I'm running, all on Digital Ocean. We found that several had been compromised, and we moved all the apps on those servers to new servers, not from the source on the servers, but from the originals. At first I had to do all the manual work, because I didn't have a Claude Code project that was responsible for the overall server structure for my web presence. The work was very stressful, required absolute precision, and is the furthest thing from the kind of work I love to do, creating new user experiences. Creating the new helper app, which I call PagePark-Claude, was the biggest part of this project, creating a project that I could delegate to. Now I can ask questions about any or all of my apps, and not have to go to any servers or run any scripts. I just ask Claude. A vast improvement over the pre-Claude days. When I say I can't switch off Claude, this is why. If I hadn't had Claude at least somewhat up the curve on what's going on here, I would have given up. Maybe moved the more recent apps to a new server arrangement. Glad I didn't have to do that. And while I was doing that awful work I had to contend with the fact that my only way of updating users was to post to a site that is being slimed by a supposedly reliable tech company, Google. It really does hurt my pride in this work, to know that the public is being told it's insufficient. I remind myself despite their intent, it actually reflects badly on them, not me.]]>
+      </description>
+      <source:markdown>In the last week, working with Claude Code, we did a review of all the servers I&#39;m running, all on Digital Ocean. We found that several had been compromised, and we moved all the apps on those servers to new servers, not from the source on the servers, but from the originals. At first I had to do all the manual work, because I didn&#39;t have a Claude Code project that was responsible for the overall server structure for my web presence. The work was very stressful, required absolute precision, and is the furthest thing from the kind of work I love to do, creating new user experiences. Creating the new helper app, which I call PagePark-Claude, was the biggest part of this project, creating a project that I could delegate to. Now I can ask questions about any or all of my apps, and not have to go to any servers or run any scripts. I just ask Claude. A vast improvement over the pre-Claude days. When I say I can&#39;t switch off Claude, this is why. If I hadn&#39;t had Claude at least somewhat up the curve on what&#39;s going on here, I would have given up. Maybe moved the more recent apps to a new server arrangement. Glad I didn&#39;t have to do that. And while I was doing that awful work I had to contend with the fact that my only way of updating users was to post to a site that is being slimed by a supposedly reliable tech company, Google. It really does hurt my pride in this work, to know that the public is being told it&#39;s insufficient. I remind myself despite their intent, it actually reflects badly on them, not me.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20.html#a152139</guid>
+      <pubDate>Sun, 20 Dec 2026 15:21:39 +0000</pubDate>
+    </item>    <item>
+      <title>No one owns facts</title>
+      <link>http://scripting.com/2026/12/20/150854.html?title=noOneOwnsFacts</link>
+      <description>
+        <![CDATA[<p>I read this typical <a href="https://x.com/halvarflake/status/2134228476383133908">post</a> claiming that "Let's be very blunt: Frontier labs bootstrapped the first useful LLMs by stealing/violating everybody's copyright, and appropriating the sum of human knowledge."</p>
+        <p>My brief <a href="https://x.com/davewiner/status/2134300479408443565">response</a>, lightly edited, follows.</p>
+        <ul>
+        <li>Being blunt right back at you...</li>
+        <li>Some of human knowledge isn't copyrighted, and some of us want to contribute the to corpus of human knowledge. You don't get to speak for all of us.</li>
+        <li>If you're writing a news story or an academic paper, you don't own the knowledge in the writing, you may have a copyright on the expression of the facts. And yet the AIs appear not to use the expression, or even quote it, they just want the information, and they'll consider all sources and usually get it right, much better than journalism and Wikipedia. and they do link to their sources, which is appreciated, and that's a lot imho.</li>
+        <li>Knowledge in itself is important, and giving everyone access to knowledge is also important. We've never had such a complete view of the world as the one that AI gives us. Now that may not last, probably as humans control what the AIs do, imho a much greater concern than the AIs taking over the world. More likely is the humans who control the AIs will control us. </li>
+        <li>It would be nice if we could get together and instead of inflaming people with exaggerations, we figured out if people's property rights actually were violated and in what ways.</li>
+        </ul>]]>
+      </description>
+      <source:markdown>I read this typical [post](https://x.com/halvarflake/status/2134228476383133908) claiming that &#34;Let&#39;s be very blunt: Frontier labs bootstrapped the first useful LLMs by stealing/violating everybody&#39;s copyright, and appropriating the sum of human knowledge.&#34;
+
+My brief [response](https://x.com/davewiner/status/2134300479408443565), lightly edited, follows.
+
+*   Being blunt right back at you...
+*   Some of human knowledge isn&#39;t copyrighted, and some of us want to contribute the to corpus of human knowledge. You don&#39;t get to speak for all of us.
+*   If you&#39;re writing a news story or an academic paper, you don&#39;t own the knowledge in the writing, you may have a copyright on the expression of the facts. And yet the AIs appear not to use the expression, or even quote it, they just want the information, and they&#39;ll consider all sources and usually get it right, much better than journalism and Wikipedia. and they do link to their sources, which is appreciated, and that&#39;s a lot imho.
+*   Knowledge in itself is important, and giving everyone access to knowledge is also important. We&#39;ve never had such a complete view of the world as the one that AI gives us. Now that may not last, probably as humans control what the AIs do, imho a much greater concern than the AIs taking over the world. More likely is the humans who control the AIs will control us.
+*   It would be nice if we could get together and instead of inflaming people with exaggerations, we figured out if people&#39;s property rights actually were violated and in what ways.</source:markdown>
+      <guid isPermaLink="false">cid://http://scripting.com/2026/12/20/150854.html</guid>
+      <pubDate>Sun, 20 Dec 2026 15:08:54 +0000</pubDate>
+    </item>    <item>
       <title>Trump Lost Congress in a Landslide. Trump’s Secret “Election Fraud” Report Is the Opening Shot in a Plan to Steal November 3 Before January 3</title>
       <link>https://deanblundell.substack.com/p/trump-lost-congress-in-a-landslide</link>
       <description>
@@ -57,6 +619,78 @@ Further event details, including [page elements](https://wowchemy.com/docs/writi
       <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/d6f4f76d-a698-4d3d-b632-e544d478b6a2_1120x590.png" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/trump-lost-congress-in-a-landslide</guid>
       <pubDate>Sun, 20 Dec 2026 14:36:13 +0000</pubDate>
+    </item>    <item>
+      <title>Happy Holidays</title>
+      <link>https://seanreiser.com/2026/12/20/happy-holidays.html</link>
+      <description>
+        <![CDATA[<p>As a New Yorker I have been wished the following at some point or another:</p><p>Happy Hanukkah<br />Joyous Kwanzaa<br />An Easy Fast at Yom Kippur<br />A Blessed Ramadan<br />Solstice Wishes<br />Happy Yule<br />... among many others</p><p>When I'm offered these wishes, my answer is a simple, "Thank you, and the same to you." Unless the person is a close friend, I don't try to point out that these are not my holidays. I assume that the person is offering me positive wishes of peace and happiness, and why would I ever be offended by those wishes, or want the wisher to believe that they are not welcome? I don't know about you, but I'm a rather flawed human being, and I could use all the blessings, peace, and positive wishes I can get.</p><p>So, over the next week or so, if I wish you a Merry Christmas, please understand that I am wishing you joy and peace, serenity and happiness. Please do not be offended by my wishes if I don't realize you are not celebrating Christmas. It is not my intention to offend.</p><p>Let me say to all:</p><p>No matter what you celebrate, may it be the merriest, happiest, most joyous, and blessed one yet. I also wish that the ones to come outshine this year's holidays.</p><p>And to a certain group of my friends (you know who you are): Well done! Halfway out of the dark.</p>]]>
+      </description>
+      <source:markdown>As a New Yorker I have been wished the following at some point or another:
+
+Happy Hanukkah
+
+Joyous Kwanzaa
+
+An Easy Fast at Yom Kippur
+
+A Blessed Ramadan
+
+Solstice Wishes
+
+Happy Yule
+
+... among many others
+
+When I&#39;m offered these wishes, my answer is a simple, &#34;Thank you, and the same to you.&#34; Unless the person is a close friend, I don&#39;t try to point out that these are not my holidays. I assume that the person is offering me positive wishes of peace and happiness, and why would I ever be offended by those wishes, or want the wisher to believe that they are not welcome? I don&#39;t know about you, but I&#39;m a rather flawed human being, and I could use all the blessings, peace, and positive wishes I can get.
+
+So, over the next week or so, if I wish you a Merry Christmas, please understand that I am wishing you joy and peace, serenity and happiness. Please do not be offended by my wishes if I don&#39;t realize you are not celebrating Christmas. It is not my intention to offend.
+
+Let me say to all:
+
+No matter what you celebrate, may it be the merriest, happiest, most joyous, and blessed one yet. I also wish that the ones to come outshine this year&#39;s holidays.
+
+And to a certain group of my friends (you know who you are): Well done! Halfway out of the dark.</source:markdown>
+      <guid isPermaLink="false">cid://https://seanreiser.com/2026/12/20/happy-holidays.html</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Latchkey Kids</title>
+      <link>https://seanreiser.com/2026/12/20/latchkey-kids.html</link>
+      <description>
+        <![CDATA[A Gen X mom reenacted coming home from school in the 80s, and she nailed it. Key on a string around her neck, empty house, and a note from Mom in cursive on the back of an envelope. Working late, make your own dinner, watch your brother, and the dishes better be done when I get home from bowling.
+        
+        Bowling. Mom was not just stuck at work, she was out bowling while the kids ran the house. Then dishes standing on a stool, and a cinnamon-sugar and butter sandwich on white bread. One commenter said the best thing about growing up back then was being allowed to grow up. Hard to argue.]]>
+      </description>
+      <source:markdown>A Gen X mom reenacted coming home from school in the 80s, and she nailed it. Key on a string around her neck, empty house, and a note from Mom in cursive on the back of an envelope. Working late, make your own dinner, watch your brother, and the dishes better be done when I get home from bowling.
+
+Bowling. Mom was not just stuck at work, she was out bowling while the kids ran the house. Then dishes standing on a stool, and a cinnamon-sugar and butter sandwich on white bread. One commenter said the best thing about growing up back then was being allowed to grow up. Hard to argue.</source:markdown>
+      <guid isPermaLink="false">cid://https://seanreiser.com/2026/12/20/latchkey-kids.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:55:00 +0000</pubDate>
+    </item>    <item>
+      <title>This Is Who We Are Competing With</title>
+      <link>https://seanreiser.com/2026/12/20/this-is-who-we-are-competing-with.html</link>
+      <description>
+        <![CDATA[China's World AI Cooperation Organization officially started work yesterday in Shanghai. Twenty-nine countries founded it, not one of them Western, and Beijing is offering members help training models, building language databases, and standing up an open-source ecosystem. Five thousand training slots for Global South countries over the next five years.
+        
+        Keep that picture in mind the next time someone proposes capping American compute or putting state evaluators inside American labs with the power to suspend training. This is who we are competing with. They are building the clubhouse and handing out seats while we debate tying our own shoelaces together.]]>
+      </description>
+      <source:markdown>China&#39;s World AI Cooperation Organization officially started work yesterday in Shanghai. Twenty-nine countries founded it, not one of them Western, and Beijing is offering members help training models, building language databases, and standing up an open-source ecosystem. Five thousand training slots for Global South countries over the next five years.
+
+Keep that picture in mind the next time someone proposes capping American compute or putting state evaluators inside American labs with the power to suspend training. This is who we are competing with. They are building the clubhouse and handing out seats while we debate tying our own shoelaces together.</source:markdown>
+      <guid isPermaLink="false">cid://https://seanreiser.com/2026/12/20/this-is-who-we-are-competing-with.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:43:00 +0000</pubDate>
+    </item>    <item>
+      <title>Trust, Then Verify</title>
+      <link>https://seanreiser.com/2026/12/20/trust-then-verify.html</link>
+      <description>
+        <![CDATA[Anthropic tested four ways of using AI to find logic bugs, the kind where nothing crashes and the program just quietly does the wrong thing. The fancy setups, AI-assisted fuzzing and symbolic execution, found none of the 21 test bugs. Plain code review, an agent reading the source and testing its own guesses, found 11. Then they pointed it at real code and it found previously unknown flaws in macOS, the Linux kernel, the Rust compiler, and a chip security module.
+        
+        The lesson is not that AI replaces the security researcher. It is that the simplest setup won, and the agent had to prove each bug with a test a human could check. Trust, then verify. The uncomfortable part is that an attacker can run the exact same simple setup.]]>
+      </description>
+      <source:markdown>Anthropic tested four ways of using AI to find logic bugs, the kind where nothing crashes and the program just quietly does the wrong thing. The fancy setups, AI-assisted fuzzing and symbolic execution, found none of the 21 test bugs. Plain code review, an agent reading the source and testing its own guesses, found 11. Then they pointed it at real code and it found previously unknown flaws in macOS, the Linux kernel, the Rust compiler, and a chip security module.
+
+The lesson is not that AI replaces the security researcher. It is that the simplest setup won, and the agent had to prove each bug with a test a human could check. Trust, then verify. The uncomfortable part is that an attacker can run the exact same simple setup.</source:markdown>
+      <guid isPermaLink="false">cid://https://seanreiser.com/2026/12/20/trust-then-verify.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:38:00 +0000</pubDate>
     </item>    <item>
       <title>“The Man with the Bag”</title>
       <link>https://steady.substack.com/p/the-man-with-the-bag</link>
@@ -1351,7 +1985,7 @@ Microsoft&#39;s announcement.</source:markdown>
         <span class="hljs-bullet">-</span> Make sure it is clear what the target audience 
         </code></pre>
         </details>
-        <p><video width="100%" controls playsinline src="https://elijahpotter.dev/videos/harper_commas.mp4"></video></p>]]>
+        <p><video width="100%" controls playsinline src="https://elijahpotter.dev/videos/harper_comma_video_update.mp4"></video></p>]]>
       </description>
       <source:markdown># An Experiment in Video
 
@@ -2432,85 +3066,6 @@ Enjoy!</source:markdown>
       <enclosure url="https://substackcdn.com/image/fetch/$s_!MKx0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22d7d1d2-e5e6-4322-a2f2-2f5d9abb9393_697x340.png" length="0" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://steady.substack.com/p/ticked-off</guid>
       <pubDate>Thu, 17 Dec 2026 23:44:35 +0000</pubDate>
-    </item>    <item>
-      <title>2026-12-15 Cross-country skiing in Goms</title>
-      <link>https://alexschroeder.ch/view/2026-12-15-goms</link>
-      <description>
-        <![CDATA[<h1 id="2026-12-15-cross-country-skiing-in-goms">2026-12-15 Cross-country skiing in Goms</h1>
-        
-        <p>Friends have a holiday apartment and they kindly let us use it for a week. And I’m still fascinated by grainy black and white photos and so I’m using the <a href="https://www.nuevo.tokyo/agbr">AgBr</a> app with the settings KTX 135: Density 0, Push/Pull 0, No Filter.</p>
-        
-        <p><a class="tag" href="https://alexschroeder.ch/search/?q=%23Goms">#Goms</a> <a class="tag" href="https://alexschroeder.ch/search/?q=%23Pictures">#Pictures</a></p>
-        
-        <p>Here we are on our way to the traditional one week of cross-country skiing in the week before Christmas. Right now somewhere between Andermatt and Oberwald.</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-1.jpg" alt="Silhouettes of coniferous trees with a snow covered mountainside in the back."/></p>
-        
-        <p>Claudia is waiting for me as I take pictures.</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-2.jpg" alt="A tiny train station with no building, just a little half-shed to protect against the wind and the rain."/></p>
-        
-        <p>When she pulls out her phone to take a picture, I often do the same. She notices and rolls her eyes and I wonder. Should we take just one picture of good subjects? And if we take multiple pictures, does it matter that they’re from both of us? Of course not. Also, I love my framing! 😄</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-3.jpg" alt="A picture taken on a bridge over a small river towards a mountain sunset with tree silhouettes."/></p>
-        
-        <p>And finally we’re on our skis. The week is quiet and very few people are skiing. Sometimes there are groups with a trainer.</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-4.jpg" alt="The sun doesn’t rise much higher than this. The prepared cross-country skiing tracks seem to go on forever."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-5.jpg" alt="Sometimes there are old wooden sheds in the snow flat, with cold mist limiting the details. The sun is setting and appears as a white circle on the photo where the human eye would just burn out."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-6.jpg" alt="Another wooden shed, but I’m still looking for a perfect arrangement of black and white and texture."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-7.jpg" alt="The shadows of my wife and I leaning on each other. In the distance, leafless black trees."/></p>
-        
-        <p><a class="tag" href="https://alexschroeder.ch/search/?q=%23Goms">#Goms</a></p>
-        
-        <p><strong>2026-12-16</strong>. Today, we took it easy and went from Ulrichen to Blitzingen, down along the river.</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-8.jpg" alt="Early afternoon, the sun finally shows its face. The cold mist still covers the snow plain."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-9.jpg" alt="The cross-country skiing tracks are empty as far as the eye can see."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-10.jpg" alt="A portrait of me, taken with a filter that emphasises the white background. My grey hair is obvious."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-11.jpg" alt="Waiting for the train back, with th tracks disappearing into a tunnel."/></p>
-        
-        <p><strong>2026-12-17</strong>. Behind Oberwald, there is a tiny round track in the forest. Yesterday there was a lot of wind and so tons of needles and lichen and tiny branches on the snow. But also a super nice café.</p>
-        
-        <p><img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-12.jpg" alt="Looking up the Rhone river, small as it is up here."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-13.jpg" alt="The water roams free and meanders up here. A tiny wilderness."/>
-        <img loading="lazy" src="https://alexschroeder.ch/view/2026-12-15-goms-14.jpg" alt="No matter how far, no matter how serene, no matter how beautiful, some cigarette smoker will dump their butt right here. I feel like the emoji “middle finger raised!”"/></p>]]>
-      </description>
-      <source:markdown># 2026-12-15 Cross-country skiing in Goms
-
-Friends have a holiday apartment and they kindly let us use it for a week. And I’m still fascinated by grainy black and white photos and so I’m using the [AgBr](https://www.nuevo.tokyo/agbr) app with the settings KTX 135: Density 0, Push/Pull 0, No Filter.
-
-[#Goms](https://alexschroeder.ch/search/?q=%23Goms) [#Pictures](https://alexschroeder.ch/search/?q=%23Pictures)
-
-Here we are on our way to the traditional one week of cross-country skiing in the week before Christmas. Right now somewhere between Andermatt and Oberwald.
-
-![Silhouettes of coniferous trees with a snow covered mountainside in the back.](https://alexschroeder.ch/view/2026-12-15-goms-1.jpg)
-
-Claudia is waiting for me as I take pictures.
-
-![A tiny train station with no building, just a little half-shed to protect against the wind and the rain.](https://alexschroeder.ch/view/2026-12-15-goms-2.jpg)
-
-When she pulls out her phone to take a picture, I often do the same. She notices and rolls her eyes and I wonder. Should we take just one picture of good subjects? And if we take multiple pictures, does it matter that they’re from both of us? Of course not. Also, I love my framing! 😄
-
-![A picture taken on a bridge over a small river towards a mountain sunset with tree silhouettes.](https://alexschroeder.ch/view/2026-12-15-goms-3.jpg)
-
-And finally we’re on our skis. The week is quiet and very few people are skiing. Sometimes there are groups with a trainer.
-
-![The sun doesn’t rise much higher than this. The prepared cross-country skiing tracks seem to go on forever.](https://alexschroeder.ch/view/2026-12-15-goms-4.jpg)![Sometimes there are old wooden sheds in the snow flat, with cold mist limiting the details. The sun is setting and appears as a white circle on the photo where the human eye would just burn out.](https://alexschroeder.ch/view/2026-12-15-goms-5.jpg)![Another wooden shed, but I’m still looking for a perfect arrangement of black and white and texture.](https://alexschroeder.ch/view/2026-12-15-goms-6.jpg)![The shadows of my wife and I leaning on each other. In the distance, leafless black trees.](https://alexschroeder.ch/view/2026-12-15-goms-7.jpg)
-
-[#Goms](https://alexschroeder.ch/search/?q=%23Goms)
-
-**2026-12-16**. Today, we took it easy and went from Ulrichen to Blitzingen, down along the river.
-
-![Early afternoon, the sun finally shows its face. The cold mist still covers the snow plain.](https://alexschroeder.ch/view/2026-12-15-goms-8.jpg)![The cross-country skiing tracks are empty as far as the eye can see.](https://alexschroeder.ch/view/2026-12-15-goms-9.jpg)![A portrait of me, taken with a filter that emphasises the white background. My grey hair is obvious.](https://alexschroeder.ch/view/2026-12-15-goms-10.jpg)![Waiting for the train back, with th tracks disappearing into a tunnel.](https://alexschroeder.ch/view/2026-12-15-goms-11.jpg)
-
-**2026-12-17**. Behind Oberwald, there is a tiny round track in the forest. Yesterday there was a lot of wind and so tons of needles and lichen and tiny branches on the snow. But also a super nice café.
-
-![Looking up the Rhone river, small as it is up here.](https://alexschroeder.ch/view/2026-12-15-goms-12.jpg)![The water roams free and meanders up here. A tiny wilderness.](https://alexschroeder.ch/view/2026-12-15-goms-13.jpg)![No matter how far, no matter how serene, no matter how beautiful, some cigarette smoker will dump their butt right here. I feel like the emoji “middle finger raised!”](https://alexschroeder.ch/view/2026-12-15-goms-14.jpg)</source:markdown>
-      <guid isPermaLink="false">cid://https://alexschroeder.ch/view/2026-12-15-goms</guid>
-      <category>Goms</category>
-      <category>Pictures</category>
-      <pubDate>Thu, 17 Dec 2026 23:16:51 +0000</pubDate>
     </item>    <item>
       <title>2026-12-17 Portrait de la jeune fille en feu (2019)</title>
       <link>https://alexschroeder.ch/view/2026-12-17-portrait</link>
@@ -20248,7 +20803,7 @@ Reply via:
         
         
           <div class="media media-teaser_landscape_rss media-image">
-                                <img loading="eager" srcset="https://www.chathamhouse.org/sites/default/files/styles/chat_social_1200_630/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=_PdpULoD 1x" width="1200" height="600" src="https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=wFqYe03L" alt="President Zelenskyy gestures while speaking during the 7 December event at Chatham House">
+                                <img loading="eager" srcset="https://www.chathamhouse.org/sites/default/files/styles/chat_social_1200_630/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=_PdpULoD 1x" width="1200" height="600" src="https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=wFqYe03L" alt>
         
           
         
@@ -20260,7 +20815,7 @@ Reply via:
           <p>President Volodymyr Zelenskyy of Ukraine visited Chatham House on Monday 7 December to discuss the war with Russia, European support for Ukraine, the use of frozen Russian assets held in Europe, and his recent comments about US relations with Russia.&nbsp;</p><p>The president was introduced by UK Foreign Secretary Ed Miliband, following his meeting at 10 Downing Street with UK Prime Minister Andy Burnham.</p><p>Addressing US relations, President Zelenskyy urged the new US Congress, convening in January with a new Democratic Party majority, not to ‘be afraid’ in its support for Ukraine.</p><p>He said he thought the coming year was ‘very important’. ‘The next year has to be the year of quick, strong decisions to be more clear, more direct, decide quicker, decide against the war. Not to balance with Putin.’</p><p>Asked by Maddox who needed to make those decisions, and which countries, Zelenskyy said:&nbsp;</p><p>‘Leaders, United States, have to make decisions. Have to change their attitude to Putin.’</p><p>Asked if he could win without arms and money from the US, he said it wasn’t all about weapons. ‘It’s also about sanctions, and not even about sanctions. More about pressure on Putin. We need pressure from the United States.’</p><p>He added:</p><p>‘When EU gives such huge financial support for Ukraine…I think it’s time…of quick decisions of the United States, of Congress, of the United States to support Ukraine. Support, not be afraid.’<br><br>The day before the Chatham House event, on 6 December, President Zelenskyy posted on X asking: ‘<a href="https://x.com/ZelenskyyUa/status/2129554358308048912">Who is the boss, Trump or Putin?</a>’ Asked by Maddox how he would answer that question himself, Zelenskyy replied, to laughter from the audience: ‘Maybe I asked because I didn’t want to answer.’</p><p>Maddox also asked about the forthcoming French presidential election in which Marine Le Pen, of the far-right Rassemblement National party, currently leads polls. She has said a government led by her would <a href="https://www.reuters.com/world/frances-le-pen-says-debt-risk-leaves-no-room-billions-ukraine-aid-2026-12-03/">end aid to Ukraine</a> beyond the commitment already made.</p><p>‘It’s up to France, of course, to decide, to vote,’ said Zelenskyy, adding that France was currently a strong partner under President Emmanuel Macron. ‘Of course, the message is if they want not to help Ukraine, and try to build something with Russia and etcetera and etcetera, of course it’s dangerous for us. But I think that to be very pragmatic, France need us also.’</p><p>Addressing his UK visit, and whether he was satisfied with the level of support <a href="https://www.chathamhouse.org/about-us/our-departments-and-programmes/russia-and-eurasia-programme/russias-war-ukraine" data-entity-type="node" data-entity-uuid="4e179ac2-26b6-4bc3-95f7-9b71b583eb0d" data-entity-substitution="canonical" title="Russia’s war on Ukraine ">Ukraine</a> is getting from <a href="https://www.chathamhouse.org/regions/europe/united-kingdom" data-entity-type="node" data-entity-uuid="c767f514-2d85-498a-bea5-ee3a193d3684" data-entity-substitution="canonical" title="United Kingdom">the UK</a>, Zelenskyy said he had received ‘95 per cent’ of what he hoped for but that there were ‘never enough Storm Shadows’ - referring to the UK-manufactured cruise missile that Ukraine has used against Russian targets.</p><p>This was President Zelenskyy’s second visit to the London headquarters of the Royal Institute of International Affairs in 18 months. In the room were former UK prime minister, Theresa May, and MI6 chief Blaise Metreweli.</p><p>Watch the event in full:</p><div data-entity-type="media" data-entity-uuid="d044db0c-025d-4878-a0d1-13e4b93f4c09" data-embed-button="media" data-entity-embed-display="view_mode:media.embed" data-langcode="en" data-entity-embed-display-settings="[]" class="embedded-entity embed">
         <figure class="media media-embed media-video">
           
-                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Volodymyr Zelenskyy, President of Ukraine, speaks at Chatham House&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-9&quot; src=&quot;https://www.youtube.com/embed/Y56VNSn5PRg?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
+                <div data-video-embed-field-lazy="&lt;div class=&quot;video-embed-field-provider-youtube video-embed-field-responsive-video&quot;&gt;&lt;iframe width=&quot;854&quot; height=&quot;480&quot; frameborder=&quot;0&quot; allowfullscreen=&quot;allowfullscreen&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; loading=&quot;lazy&quot; title=&quot;YouTube | Volodymyr Zelenskyy, President of Ukraine, speaks at Chatham House&quot; data-provider=youtube allow=&quot;autoplay&quot; id=&quot;video-slide-36&quot; src=&quot;https://www.youtube.com/embed/Y56VNSn5PRg?autoplay=1&amp;amp;start=0&amp;amp;rel=0&amp;amp;mute=1&amp;autoplay=1&amp;enablejsapi=1&quot;&gt;&lt;/iframe&gt;
         &lt;/div&gt;
         " class="video-embed-field-lazy"><img src="https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/video_thumbnails/Y56VNSn5PRg.jpg?itok=0T4y0uZ9" width="750" height="422" alt loading="lazy">
         
@@ -20275,7 +20830,7 @@ Reply via:
 
 In an event at Chatham House moderated by Director Bronwen Maddox, the president discussed President Trump’s relations with Russian President Vladimir Putin, UK support for Ukraine, and the risks emerging from next year’s French presidential election.
 
-![President Zelenskyy gestures while speaking during the 7 December event at Chatham House](https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=wFqYe03L)
+![](https://www.chathamhouse.org/sites/default/files/styles/chat_social_twitter_1200_600/public/2026-12/2026-12-07-zelenskyy-chatham-house-01.jpg?itok=wFqYe03L)
 
 President Volodymyr Zelenskyy of Ukraine visited Chatham House on Monday 7 December to discuss the war with Russia, European support for Ukraine, the use of frozen Russian assets held in Europe, and his recent comments about US relations with Russia.
 
@@ -36615,1031 +37170,6 @@ If you would like to support Redox, please consider donating or buying some merc
 Special thanks to Wildan Mubarok this month! Wildan has done lots of valuable work in several different areas this month, as you will see below.</source:markdown>
       <guid isPermaLink="false">cid://https://www.redox-os.org/news/this-month-261130/</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>SIX YEARS OF HUNG UP</title>
-      <link>https://hunterharris.substack.com/p/six-years-of-hung-up</link>
-      <description>
-        <![CDATA[:)]]>
-      </description>
-      <source:markdown>:)</source:markdown>
-      <dc:creator>Hunter Harris</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!mNn9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe437dd5e-a607-466c-a7ad-f495093b294e_800x500.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://hunterharris.substack.com/p/six-years-of-hung-up</guid>
-      <pubDate>Sun, 29 Nov 2026 23:43:29 +0000</pubDate>
-    </item>    <item>
-      <title>Who Has Control</title>
-      <link>https://heathercoxrichardson.substack.com/p/who-has-control</link>
-      <description>
-        <![CDATA[To read this letter, click here:]]>
-      </description>
-      <source:markdown>To read this letter, click here:</source:markdown>
-      <dc:creator>Heather Cox Richardson</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/227083418/bbfd0e799c4072e3c1dc145c603dfce4.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://heathercoxrichardson.substack.com/p/who-has-control</guid>
-      <pubDate>Sun, 29 Nov 2026 22:05:04 +0000</pubDate>
-    </item>    <item>
-      <title>Sunday caption contest: What next?</title>
-      <link>https://robertreich.substack.com/p/sunday-caption-contest-revolution</link>
-      <description>
-        <![CDATA[And last week&#8217;s winner]]>
-      </description>
-      <source:markdown>And last week’s winner</source:markdown>
-      <dc:creator>Robert Reich</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!7l1d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd09ba92f-d35e-4298-8bbc-929b40143303_2826x1412.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-caption-contest-revolution</guid>
-      <pubDate>Sun, 29 Nov 2026 22:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>Lenny Mendonca, 1961-2026.</title>
-      <link>https://fallows.substack.com/p/lenny-mendonca-1961-2026</link>
-      <description>
-        <![CDATA[A leader in Silicon Valley who could have chosen to do anything, and chose to do the right things. A positive example for our times.]]>
-      </description>
-      <source:markdown>A leader in Silicon Valley who could have chosen to do anything, and chose to do the right things. A positive example for our times.</source:markdown>
-      <dc:creator>James Fallows</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!rap2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a3da642-52d8-470e-9b2a-dce02f15728a_1190x1144.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://fallows.substack.com/p/lenny-mendonca-1961-2026</guid>
-      <pubDate>Sun, 29 Nov 2026 21:57:40 +0000</pubDate>
-    </item>    <item>
-      <title>Welcome to the Syntetian Age</title>
-      <link>https://doc.searls.com/2026/11/29/welcome-to-the-syntetian-age/</link>
-      <description>
-        <![CDATA[Geological boundaries mark radical transitions from one geological stage to another. The most famous is the Cretaceous-Paleogene boundary that signed the dinosaurs&#8217; obituary sixty-six million years ago, and opened the curtain on everything since. In geology, there is much debate over stages within or after the Holocene, which began when the last glacial period ended. [&#8230;]]]>
-      </description>
-      <source:markdown>Geological boundaries mark radical transitions from one geological stage to another. The most famous is the Cretaceous-Paleogene boundary that signed the dinosaurs’ obituary sixty-six million years ago, and opened the curtain on everything since. In geology, there is much debate over stages within or after the Holocene, which began when the last glacial period ended. \[…\]</source:markdown>
-      <dc:creator>Doc Searls</dc:creator>
-      <guid isPermaLink="false">cid://https://doc.searls.com/?p=23095</guid>
-      <category>Geology</category>
-      <category>history</category>
-      <category>Ideas</category>
-      <pubDate>Sun, 29 Nov 2026 20:53:14 +0000</pubDate>
-    </item>    <item>
-      <title>Short post — November 29, 2026: GPT-6.2 Astra solves a historical mystery</title>
-      <link>https://seanreiser.com/2026/11/29/gpt-62-astra-historical-mystery.html</link>
-      <description>
-        <![CDATA[Fascinating read: a historian gave OpenAI's GPT-6.2 Astra an anonymous 1808 sketchbook from Yale's library, and in 22 minutes it identified the artist, a French aristocrat in exile named Louis-Guy de Rohan-Chabot, and pointed to a forgotten diary on microfilm that proved it. The diary turned out to be a major find on its own, 162 pages of new fur trade history. This is the kind of thing that makes you wonder what AI will do to history the way it already did to math.
-        
-        https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical]]>
-      </description>
-      <source:markdown>Fascinating read: a historian gave OpenAI&#39;s GPT-6.2 Astra an anonymous 1808 sketchbook from Yale&#39;s library, and in 22 minutes it identified the artist, a French aristocrat in exile named Louis-Guy de Rohan-Chabot, and pointed to a forgotten diary on microfilm that proved it. The diary turned out to be a major find on its own, 162 pages of new fur trade history. This is the kind of thing that makes you wonder what AI will do to history the way it already did to math.
-
-https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</source:markdown>
-      <guid isPermaLink="false">cid://https://seanreiser.com/2026/11/29/gpt-62-astra-historical-mystery.html</guid>
-      <pubDate>Sun, 29 Nov 2026 18:33:00 +0000</pubDate>
-    </item>    <item>
-      <title>2026-11-22 The Loneliest Man in Town (2026)</title>
-      <link>https://alexschroeder.ch/view/2026-11-22-loneliest-man</link>
-      <description>
-        <![CDATA[<h1 id="2026-11-22-the-loneliest-man-in-town-2026">2026-11-22 The Loneliest Man in Town (2026)</h1>
-        
-        <p>We just saw <a href="https://en.wikipedia.org/wiki/The_Loneliest_Man_in_Town">The Loneliest Man in Town</a>. In it, we see an old guy, Al Cook, a real person played by himself, Alois Koch, the last tenant in his building, having a sort of shrine to his dead wife, old LPs that he listens to, VHS cassettes of himself that he watches, books he reads about the blues he loves so much, his performance in a tiny bar in front of five or six people, him meeting a former girlfriend, and then they want to demolish the building and and he has to give it all up, sell all his memorabilia, his pictures, movies, the record player, and he wants to emigrate to the US and play the blues in Mississippi and he buys a one-way plane ticket, and it was announced as a comedy but what the fuck – it was heartbreaking. 😨</p>
-        
-        <p><a class="tag" href="https://alexschroeder.ch/search/?q=%23Movies">#Movies</a></p>]]>
-      </description>
-      <source:markdown># 2026-11-22 The Loneliest Man in Town (2026)
-
-We just saw [The Loneliest Man in Town](https://en.wikipedia.org/wiki/The_Loneliest_Man_in_Town). In it, we see an old guy, Al Cook, a real person played by himself, Alois Koch, the last tenant in his building, having a sort of shrine to his dead wife, old LPs that he listens to, VHS cassettes of himself that he watches, books he reads about the blues he loves so much, his performance in a tiny bar in front of five or six people, him meeting a former girlfriend, and then they want to demolish the building and and he has to give it all up, sell all his memorabilia, his pictures, movies, the record player, and he wants to emigrate to the US and play the blues in Mississippi and he buys a one-way plane ticket, and it was announced as a comedy but what the fuck – it was heartbreaking. 😨
-
-[#Movies](https://alexschroeder.ch/search/?q=%23Movies)</source:markdown>
-      <guid isPermaLink="false">cid://https://alexschroeder.ch/view/2026-11-22-loneliest-man</guid>
-      <category>Movies</category>
-      <pubDate>Sun, 29 Nov 2026 18:31:47 +0000</pubDate>
-    </item>    <item>
-      <title>Our Wins Of The Week</title>
-      <link>https://thinkbigpicture.substack.com/p/week-progressive-wins-november-29</link>
-      <description>
-        <![CDATA[What are we thankful for this Thanksgiving weekend?]]>
-      </description>
-      <source:markdown>What are we thankful for this Thanksgiving weekend?</source:markdown>
-      <dc:creator>The Big Picture</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!ljJS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHXv9pWLW4AAlTmL.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://thinkbigpicture.substack.com/p/week-progressive-wins-november-29</guid>
-      <pubDate>Sun, 29 Nov 2026 18:01:28 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/29.html#a173008</link>
-      <description>
-        <![CDATA[<img class="imgRightMargin" src="https://imgs.scripting.com/2026/11/29/reallySimpleSampler.png" border="0" style="float: right; padding-left: 25px; padding-bottom: 10px; padding-top: 10px; padding-right: 15px;"><a href="https://shownotes.scripting.com/scripting/2026/11/29/theMarkdownWorldIsHuge.html">Podcast</a>: There already is a Markdown world, there's just never been a web to tie it together. This is how the picture is shaping up for me, and this podcast episodes outlines my thinking now, and why I think this has a chance to be locked-open like podcasting is. If so having a medium for rational writing and reading would change online discourse as fundamentally as politics is changing. One goes with the other, imho.]]>
-      </description>
-      <source:markdown>![](https://imgs.scripting.com/2026/11/29/reallySimpleSampler.png)[Podcast](https://shownotes.scripting.com/scripting/2026/11/29/theMarkdownWorldIsHuge.html): There already is a Markdown world, there&#39;s just never been a web to tie it together. This is how the picture is shaping up for me, and this podcast episodes outlines my thinking now, and why I think this has a chance to be locked-open like podcasting is. If so having a medium for rational writing and reading would change online discourse as fundamentally as politics is changing. One goes with the other, imho.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/29.html#a173008</guid>
-      <pubDate>Sun, 29 Nov 2026 17:30:08 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/29.html#a161516</link>
-      <description>
-        <![CDATA[Something new today. A bridge between BonBon and Obsidian. For example, this is the <a href="https://vaultread.bonbonweb.org/?url=https%3A%2F%2Fgithub.com%2Fobsidianmd%2Fobsidian-help%2Fblob%2Fmaster%2Fen%2FHome.md">Obsidian docs vault</a>, as <a href="https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md">viewed</a> in the BonBon demo app. This is what I meant <a href="http://scripting.com/2026/11/28.html#a162517">yesterday</a> with "We noticed that a lot of great writing was already flowing through Markdown." Bridges like this can be built <i>very</i> quickly these days with Claude Code. We have a pattern we're repeating. If you're a web developer type, have a look at the <a href="https://github.com/scripting/BonBon/tree/main/utils/mdVaultRead">code</a>. Review from Obsidian experts <a href="https://github.com/scripting/BonBon/issues/28">welcome</a>.]]>
-      </description>
-      <source:markdown>Something new today. A bridge between BonBon and Obsidian. For example, this is the [Obsidian docs vault](https://vaultread.bonbonweb.org/?url=https%3A%2F%2Fgithub.com%2Fobsidianmd%2Fobsidian-help%2Fblob%2Fmaster%2Fen%2FHome.md), as [viewed](https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md) in the BonBon demo app. This is what I meant [yesterday](http://scripting.com/2026/11/28.html#a162517) with &#34;We noticed that a lot of great writing was already flowing through Markdown.&#34; Bridges like this can be built _very_ quickly these days with Claude Code. We have a pattern we&#39;re repeating. If you&#39;re a web developer type, have a look at the [code](https://github.com/scripting/BonBon/tree/main/utils/mdVaultRead). Review from Obsidian experts [welcome](https://github.com/scripting/BonBon/issues/28).</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/29.html#a161516</guid>
-      <pubDate>Sun, 29 Nov 2026 16:15:16 +0000</pubDate>
-    </item>    <item>
-      <title>Guest Newsletter: Five Books - Funny Books and Business</title>
-      <link>https://thebrowser.com/free/guest-newsletter-five-books-funny-books-and-business/</link>
-      <description>
-        <![CDATA[Five Books features in-depth author interviews recommending five books on a theme]]>
-      </description>
-      <source:markdown>Five Books features in-depth author interviews recommending five books on a theme</source:markdown>
-      <dc:creator>Sylvia Bishop</dc:creator>
-      <guid isPermaLink="false">cid://6b09bab056992d00010b21c8</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Porting old Llamasoft games to iOS</title>
-      <link>https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</link>
-      <description>
-        <![CDATA[<h2 id="overview">Overview</h2>
-        
-        <p>At the beginning of November I took some time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are <em>available now, for free, on the App Store!</em></p>
-        
-        <p><strong>Gridrunner++</strong></p>
-        <ul>
-          <li>Free on App Store <a href="https://apps.apple.com/app/id6829940450">https://apps.apple.com/app/id6829940450</a></li>
-          <li>One of Jeff Minter’s Pocket PC games (2002)</li>
-          <li>240×320 portrait, stylus controlled</li>
-          <li>Later released on Windows and Mac OS X</li>
-          <li>Stopped working when Mac OS X went 64-bit</li>
-        </ul>
-        
-        <p><strong>Minotaur Project</strong></p>
-        <ul>
-          <li>Free on App Store <a href="https://apps.apple.com/app/id6830829064">https://apps.apple.com/app/id6830829064</a></li>
-          <li>9 of Llamasoft’s 32-bit iOS games (2010–2013)</li>
-          <li>That’s vintage iOS 3/4 era</li>
-          <li>Stopped working when iOS went 64-bit</li>
-          <li>I’d kept a couple of IPA files and over the years found/recovered the rest</li>
-          <li>Previously only playable on old devices:
-            <ul>
-              <li><a href="https://blog.gingerbeardman.com/2021/09/13/playing-old-32-bit-ios-games-in-2021/">Playing old 32-bit iOS games in 2021</a></li>
-              <li><a href="https://blog.gingerbeardman.com/2021/03/08/playing-old-llamasoft-iphone-and-ipad-games/">Playing old Llamasoft iPhone &amp; iPad games</a></li>
-            </ul>
-          </li>
-        </ul>
-        
-        <p>I took the same approach for both:</p>
-        <ul>
-          <li>Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
-            <ul>
-              <li>Yes, I’m using <a href="https://blog.gingerbeardman.com/2026/08/31/transcompilation-express/">transcompilation</a> once again</li>
-            </ul>
-          </li>
-          <li>A small runtime shim to stand in for the system the games expect</li>
-          <li>Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)</li>
-          <li>The game logic is the original game logic, so it plays exactly as it did back in the day</li>
-          <li>I took the opportunity to refine/modernise the games in certain sympathetic and subtle ways</li>
-          <li>Possible only because the Llamasoft games are built using their own engine, not Unity etc.</li>
-        </ul>
-        
-        <p>I’d describe these as somewhere between a port and a remaster, and they were a ton of fun to do!</p>
-        
-        <p>None of these games were included in either the recent <a href="https://www.digitaleclipse.com/games/llamasoft"><em>Llamasoft: The Jeff Minter Story</em></a> (for modern consoles) or <a href="https://evercade.co.uk/cartridges/llamasoft-collection/"><em>The Llamasoft Collection</em></a> (for Evercade devices).</p>
-        
-        <p>I’m blogging about them at the end of November because it took Apple over 3 weeks to review them!</p>
-        
-        <hr />
-        
-        <h2 id="gridrunner">Gridrunner++</h2>
-        
-        <p>The Pocket PC original was played with a stylus: the ship flies to where you point and fires by itself. This control scheme is still available in this new release, and I even added the ability for the ship to fly to a point just above the finger. But during play I found that fingers are much fatter than styluses, so I added a trackpad control scheme as the default control method. The Sheepiezapper power-up is on buttons in the corner of the trackpad, or by touching with a second finger. You can switch the trackpad off and move the game screen to the bottom (so it’s easier to reach), middle, or top (to use something like 8BitDo FlipPad).</p>
-        
-        <p>Given that GR++ was never on iOS, I took the opportunity to add Game Center leaderboards and achievements. Taking inspiration from later Llamasoft games, there are Pure and Casual leaderboards: from level 1 with no points is Pure, anything else is Casual. Artwork for each achievement is a crop of a screenshot captured from the moment it is earned, by a CPU player “bot” I wrote to play the game. It’s not a great player, but it is perhaps more consistent than I am! I also added Attract Mode which uses the same code to demonstrate random levels.</p>
-        
-        <p>In a small future update I’ll add Endurance mode and 60Hz refresh rate.</p>
-        
-        <p>This game holds a special place in my heart because it’s the first game I’m credited in that I didn’t create myself.</p>
-        
-        <lite-youtube style="aspect-ratio: 9/16; width: 50%; margin-left: auto; margin-right: auto;" videoid="ZywKfIy-ZTA" params="start=0&amp;modestbranding=2">
-        </lite-youtube>
-        
-        <hr />
-        
-        <h2 id="minotaur-project">Minotaur Project</h2>
-        
-        <p>Having done GR++ I was buoyed by the possibilities, and wanted to get my other favourite Llamasoft game running again: Gridrunner iOS. But this was a different kind of challenge. I ended up with a thin shim that stands in for everything the games called: libc, the C++ runtime, a little Objective-C runtime, OpenGL ES, CoreGraphics, CoreText, audio. As a result the games think they’re running on a 2011 iPhone inside of a new native shell.</p>
-        
-        <p>These games were built for 32-bit iPhones, and when iOS 11 dropped 32-bit apps in 2017 they simply stopped working. Rather than converting them to 64-bit, I left them 32-bit: each one lives in its own 32-bit world inside the 64-bit app, with its memory laid out exactly as it always was. Only where a game talks to the system (graphics, sound, text, touch) does the shim translate between the old world and the new. And because nothing in the games depends on the machine around them, the same approach carries them somewhere far less likely: the Nintendo Wii, a 32-bit PowerPC console from 2006, with a fraction of the memory and the bytes in the opposite order.</p>
-        
-        <lite-youtube style="aspect-ratio: 9/16; width: 50%; margin-left: auto; margin-right: auto;" videoid="MpQtqPOH9o4" params="start=0&amp;modestbranding=2">
-        </lite-youtube>
-        
-        <p>At this point I thought it would be cool to do the other eight Minotaur Project games too! But releasing nine apps on the App Store is my idea of hell. So I decided to do them as one app containing all nine games, with a sort of home screen launcher:</p>
-        
-        <ul>
-          <li>Caves of Minos (2012)</li>
-          <li>Deflex (2011)</li>
-          <li>Five a Day (2012)</li>
-          <li>Goat Up (2011)</li>
-          <li>Goat Up 2 (2013)</li>
-          <li>Gridrunner (2012)</li>
-          <li>Minotaur Rescue (2010)</li>
-          <li>Minotron: 2112 (2011)</li>
-          <li>Super Ox Wars (2012)</li>
-        </ul>
-        
-        <p>Once all nine games were working it became clear that these games really need to live on beyond my personal phone screen, so I approached Jeff to ask permission to release them for free on my App Store account. He agreed, and quipped that he’d finally have some decent games to play on his modern iPad!</p>
-        
-        <p>Six of the games (Caves of Minos, Deflex, Five a Day, Goat Up, Minotaur Rescue, Minotron: 2112) used OpenFeint, which is long dead, so I removed it and replaced it with Game Center. The later three (Goat Up 2, Gridrunner, Super Ox Wars) already used Game Center. The original leaderboards and achievements return for each game (Goat Up 2 has leaderboards only).</p>
-        
-        <p>The native resolution of the Neon engine was increased from 512×512 to 960×640 which means everything is sharper, or less blurry, depending on your point of view.</p>
-        
-        <p>One thing I found interesting was to track the progress of the Neon engine across all these games. I found four distinct versions:</p>
-        
-        <ul>
-          <li>Deflex, Minotaur Rescue: the earliest version</li>
-          <li>Minotron: 2112, Caves of Minos, Five a Day, Goat Up: OpenFeint, with text drawing capability</li>
-          <li>Super Ox Wars: Game Center, built for armv6 and armv7</li>
-          <li>Gridrunner, Goat Up 2: Game Center, built for armv7 only</li>
-        </ul>
-        
-        <p>Minotron: 2112 in particular received some extra love, so that the black border screen edges now double as virtual joystick areas allowing proper twin stick control. I also added a new option for more precise collisions in Minotron (and for enemies in Goat Up), which means pixel-precise collisions rather than rough circle collisions which makes a real difference for game feel and fairness.</p>
-        
-        <lite-youtube style="aspect-ratio: 16/9;" videoid="eSqpnqdxa4o" params="start=0&amp;modestbranding=2">
-        </lite-youtube>
-        
-        <hr />
-        
-        <h2 id="both">Both</h2>
-        
-        <p>The games support all the modern iOS conveniences that players might expect: resume (effectively save states, so the app can be quit and your game will be there when you open it up again), modern iOS game controllers and hardware keyboards (either new or mapped through existing iCade controller support) with sensitivity settings, external display (the game is shown on the big screen, and in Gridrunner++ the phone becomes the controller, so you can play it on RayNeo AR glasses or the like), proper audio support so you can listen to your music with or without the game audio over the top, optional scanlines or CRT shader, and the same settings interface in every game (the settings sheet started life in Gridrunner++ and I vendored it into Gridrunner iOS, which then grew into Minotaur Project with all nine games). And I took the time to adapt the web strategy guides into a proper “How to Play” section for each game. New games also start more cleanly than the originals, as some variables were not being reset.</p>
-        
-        <p>Both apps were optimised for size and downloads are roughly 2 MB for GR++ and 20 MB for the Minotaur Project, and they run on iOS 14.2 and up (for now; Apple will force this to be raised in future). You’ll be OK with any iOS device released in the last decade! Including iPhone 6s, iPhone SE (1st gen), iPod touch (7th gen), iPad Air 2, iPad mini 4, iPad (5th gen), iPad Pro (1st gen) and naturally they play brilliantly on the latest devices!</p>]]>
-      </description>
-      <source:markdown>## Overview
-
-At the beginning of November I took some time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are _available now, for free, on the App Store!_
-
-**Gridrunner++**
-
-- Free on App Store [https://apps.apple.com/app/id6829940450](https://apps.apple.com/app/id6829940450)
-- One of Jeff Minter’s Pocket PC games (2002)
-- 240×320 portrait, stylus controlled
-- Later released on Windows and Mac OS X
-- Stopped working when Mac OS X went 64-bit
-
-**Minotaur Project**
-
-- Free on App Store [https://apps.apple.com/app/id6830829064](https://apps.apple.com/app/id6830829064)
-- 9 of Llamasoft’s 32-bit iOS games (2010–2013)
-- That’s vintage iOS 3/4 era
-- Stopped working when iOS went 64-bit
-- I’d kept a couple of IPA files and over the years found/recovered the rest
-- Previously only playable on old devices:
-  - [Playing old 32-bit iOS games in 2021](https://blog.gingerbeardman.com/2021/09/13/playing-old-32-bit-ios-games-in-2021/)
-  - [Playing old Llamasoft iPhone &#38; iPad games](https://blog.gingerbeardman.com/2021/03/08/playing-old-llamasoft-iphone-and-ipad-games/)
-
-I took the same approach for both:
-
-- Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
-  - Yes, I’m using [transcompilation](https://blog.gingerbeardman.com/2026/08/31/transcompilation-express/) once again
-- A small runtime shim to stand in for the system the games expect
-- Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)
-- The game logic is the original game logic, so it plays exactly as it did back in the day
-- I took the opportunity to refine/modernise the games in certain sympathetic and subtle ways
-- Possible only because the Llamasoft games are built using their own engine, not Unity etc.
-
-I’d describe these as somewhere between a port and a remaster, and they were a ton of fun to do!
-
-None of these games were included in either the recent [_Llamasoft: The Jeff Minter Story_](https://www.digitaleclipse.com/games/llamasoft) (for modern consoles) or [_The Llamasoft Collection_](https://evercade.co.uk/cartridges/llamasoft-collection/) (for Evercade devices).
-
-I’m blogging about them at the end of November because it took Apple over 3 weeks to review them!
-
-* * *
-
-## Gridrunner++
-
-The Pocket PC original was played with a stylus: the ship flies to where you point and fires by itself. This control scheme is still available in this new release, and I even added the ability for the ship to fly to a point just above the finger. But during play I found that fingers are much fatter than styluses, so I added a trackpad control scheme as the default control method. The Sheepiezapper power-up is on buttons in the corner of the trackpad, or by touching with a second finger. You can switch the trackpad off and move the game screen to the bottom (so it’s easier to reach), middle, or top (to use something like 8BitDo FlipPad).
-
-Given that GR++ was never on iOS, I took the opportunity to add Game Center leaderboards and achievements. Taking inspiration from later Llamasoft games, there are Pure and Casual leaderboards: from level 1 with no points is Pure, anything else is Casual. Artwork for each achievement is a crop of a screenshot captured from the moment it is earned, by a CPU player “bot” I wrote to play the game. It’s not a great player, but it is perhaps more consistent than I am! I also added Attract Mode which uses the same code to demonstrate random levels.
-
-In a small future update I’ll add Endurance mode and 60Hz refresh rate.
-
-This game holds a special place in my heart because it’s the first game I’m credited in that I didn’t create myself.
-
-* * *
-
-## Minotaur Project
-
-Having done GR++ I was buoyed by the possibilities, and wanted to get my other favourite Llamasoft game running again: Gridrunner iOS. But this was a different kind of challenge. I ended up with a thin shim that stands in for everything the games called: libc, the C++ runtime, a little Objective-C runtime, OpenGL ES, CoreGraphics, CoreText, audio. As a result the games think they’re running on a 2011 iPhone inside of a new native shell.
-
-These games were built for 32-bit iPhones, and when iOS 11 dropped 32-bit apps in 2017 they simply stopped working. Rather than converting them to 64-bit, I left them 32-bit: each one lives in its own 32-bit world inside the 64-bit app, with its memory laid out exactly as it always was. Only where a game talks to the system (graphics, sound, text, touch) does the shim translate between the old world and the new. And because nothing in the games depends on the machine around them, the same approach carries them somewhere far less likely: the Nintendo Wii, a 32-bit PowerPC console from 2006, with a fraction of the memory and the bytes in the opposite order.
-
-At this point I thought it would be cool to do the other eight Minotaur Project games too! But releasing nine apps on the App Store is my idea of hell. So I decided to do them as one app containing all nine games, with a sort of home screen launcher:
-
-- Caves of Minos (2012)
-- Deflex (2011)
-- Five a Day (2012)
-- Goat Up (2011)
-- Goat Up 2 (2013)
-- Gridrunner (2012)
-- Minotaur Rescue (2010)
-- Minotron: 2112 (2011)
-- Super Ox Wars (2012)
-
-Once all nine games were working it became clear that these games really need to live on beyond my personal phone screen, so I approached Jeff to ask permission to release them for free on my App Store account. He agreed, and quipped that he’d finally have some decent games to play on his modern iPad!
-
-Six of the games (Caves of Minos, Deflex, Five a Day, Goat Up, Minotaur Rescue, Minotron: 2112) used OpenFeint, which is long dead, so I removed it and replaced it with Game Center. The later three (Goat Up 2, Gridrunner, Super Ox Wars) already used Game Center. The original leaderboards and achievements return for each game (Goat Up 2 has leaderboards only).
-
-The native resolution of the Neon engine was increased from 512×512 to 960×640 which means everything is sharper, or less blurry, depending on your point of view.
-
-One thing I found interesting was to track the progress of the Neon engine across all these games. I found four distinct versions:
-
-- Deflex, Minotaur Rescue: the earliest version
-- Minotron: 2112, Caves of Minos, Five a Day, Goat Up: OpenFeint, with text drawing capability
-- Super Ox Wars: Game Center, built for armv6 and armv7
-- Gridrunner, Goat Up 2: Game Center, built for armv7 only
-
-Minotron: 2112 in particular received some extra love, so that the black border screen edges now double as virtual joystick areas allowing proper twin stick control. I also added a new option for more precise collisions in Minotron (and for enemies in Goat Up), which means pixel-precise collisions rather than rough circle collisions which makes a real difference for game feel and fairness.
-
-* * *
-
-## Both
-
-The games support all the modern iOS conveniences that players might expect: resume (effectively save states, so the app can be quit and your game will be there when you open it up again), modern iOS game controllers and hardware keyboards (either new or mapped through existing iCade controller support) with sensitivity settings, external display (the game is shown on the big screen, and in Gridrunner++ the phone becomes the controller, so you can play it on RayNeo AR glasses or the like), proper audio support so you can listen to your music with or without the game audio over the top, optional scanlines or CRT shader, and the same settings interface in every game (the settings sheet started life in Gridrunner++ and I vendored it into Gridrunner iOS, which then grew into Minotaur Project with all nine games). And I took the time to adapt the web strategy guides into a proper “How to Play” section for each game. New games also start more cleanly than the originals, as some variables were not being reset.
-
-Both apps were optimised for size and downloads are roughly 2 MB for GR++ and 20 MB for the Minotaur Project, and they run on iOS 14.2 and up (for now; Apple will force this to be raised in future). You’ll be OK with any iOS device released in the last decade! Including iPhone 6s, iPhone SE (1st gen), iPod touch (7th gen), iPad Air 2, iPad mini 4, iPad (5th gen), iPad Pro (1st gen) and naturally they play brilliantly on the latest devices!</source:markdown>
-      <dc:creator>by Matt Sephton</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>AI Chatbots, Digital Mind Control Cults, Malignant Narcissists: Live with Dr. Steven Hassan</title>
-      <link>https://stevenhassan.substack.com/p/ai-chatbots-digital-mind-control</link>
-      <description>
-        <![CDATA[A recording from Dr. Steven Hassan's live video]]>
-      </description>
-      <source:markdown>A recording from Dr. Steven Hassan&#39;s live video</source:markdown>
-      <dc:creator>Dr. Steven Hassan</dc:creator>
-      <enclosure url="https://api.substack.com/feed/podcast/227032648/0f2cb1ed207215cc9eddd47258547d86.mp3" length="0" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://https://stevenhassan.substack.com/p/ai-chatbots-digital-mind-control</guid>
-      <pubDate>Sun, 29 Nov 2026 15:35:10 +0000</pubDate>
-    </item>    <item>
-      <title>The 4 AI trends of 2026 that matter for 2027</title>
-      <link>https://www.thedeepview.com/articles/the-4-ai-trends-of-2026-that-matter-for-2027</link>
-      <description>
-        <![CDATA[AI grew a lot more capable in 2026. The harder questions are what it costs, how to trust it, and whether it can deliver profitably reliable outcomes.
-        
-        In this episode of The Deep View Conversations, J...]]>
-      </description>
-      <source:markdown>AI grew a lot more capable in 2026. The harder questions are what it costs, how to trust it, and whether it can deliver profitably reliable outcomes.
-
-In this episode of The Deep View Conversations, J...</source:markdown>
-      <dc:creator>Jason Hiner</dc:creator>
-      <enclosure url="https://cdn.sanity.io/images/0no9te5e/production/827619a476929e22a8b08e64ce37c395e0dd10d4-1672x941.png?rect=0,32,1672,878&#38;w=1200&#38;h=630&#38;fm=jpg&#38;fit=max" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.thedeepview.com/articles/the-4-ai-trends-of-2026-that-matter-for-2027</guid>
-      <category>Big Tech</category>
-      <pubDate>Sun, 29 Nov 2026 15:31:48 +0000</pubDate>
-    </item>    <item>
-      <title>As They Tear Things Down We Must Commit To Build Anew</title>
-      <link>https://www.hopiumchronicles.com/p/as-they-tear-things-down-we-must</link>
-      <description>
-        <![CDATA[The overwhelming rejection of Trump&#8217;s rotten regime the 2026 election here in America was a mighty and righteous thing, but we still have much work to do....]]>
-      </description>
-      <source:markdown>The overwhelming rejection of Trump’s rotten regime the 2026 election here in America was a mighty and righteous thing, but we still have much work to do....</source:markdown>
-      <dc:creator>Simon Rosenberg</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!Hab1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fabe6cc4e-a81d-4fdd-bb58-cec1063e6bca_1467x729.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.hopiumchronicles.com/p/as-they-tear-things-down-we-must</guid>
-      <pubDate>Sun, 29 Nov 2026 15:31:08 +0000</pubDate>
-    </item>    <item>
-      <title>THIS WEEK, TODAY: Jensen Huang Goes Under Oath, Trump’s Crypto Coin Hits 2 Cents, and the Lawyers He Fired Want Jobs Investigating Him</title>
-      <link>https://deanblundell.substack.com/p/this-week-today-jensen-huang-goes</link>
-      <description>
-        <![CDATA[Five stories headed for your wallet, your pension and your air defence, and the exact days they land this week.]]>
-      </description>
-      <source:markdown>Five stories headed for your wallet, your pension and your air defence, and the exact days they land this week.</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/3b30d0ab-acd1-49f9-9dd6-fbd52591e135_634x420.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/this-week-today-jensen-huang-goes</guid>
-      <pubDate>Sun, 29 Nov 2026 15:28:33 +0000</pubDate>
-    </item>    <item>
-      <title>BREAKING: Iran Used Elon Musk’s Starlink to Attack American Troops. He Knew in March and Said Nothing.</title>
-      <link>https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink</link>
-      <description>
-        <![CDATA[The Washington Post says Iran ran attack drones on Starlink the killed US servicemen and women. Musk knew by March, kept quiet, and billed the Pentagon five times more.]]>
-      </description>
-      <source:markdown>The Washington Post says Iran ran attack drones on Starlink the killed US servicemen and women. Musk knew by March, kept quiet, and billed the Pentagon five times more.</source:markdown>
-      <dc:creator>Dean Blundell</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/ec2f3ca0-f289-426b-9927-35b2a5f06a0b_962x578.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink</guid>
-      <pubDate>Sun, 29 Nov 2026 15:11:07 +0000</pubDate>
-    </item>    <item>
-      <title>Pieces Joined: Obsidian and BonBon</title>
-      <link>http://scripting.com/2026/11/29/150516.html?title=piecesJoinedObsidianAndBonbon</link>
-      <description>
-        <![CDATA[<p>Ooops, published by mistake. Go <a href="https://github.com/scripting/BonBon/issues/28">here</a> instead.</p>
-        <p>Still diggin! ;-)</p>]]>
-      </description>
-      <source:markdown>Ooops, published by mistake. Go [here](https://github.com/scripting/BonBon/issues/28) instead.
-
-Still diggin! ;-)</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/29/150516.html</guid>
-      <pubDate>Sun, 29 Nov 2026 15:05:16 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/29.html#a150401</link>
-      <description>
-        <![CDATA[The <a href="https://github.com/scripting/BonBon">BonBon repo</a> on GitHub is fleshing out nicely.]]>
-      </description>
-      <source:markdown>The [BonBon repo](https://github.com/scripting/BonBon) on GitHub is fleshing out nicely.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/29.html#a150401</guid>
-      <pubDate>Sun, 29 Nov 2026 15:04:01 +0000</pubDate>
-    </item>    <item>
-      <link>http://scripting.com/2026/11/29.html#a143420</link>
-      <description>
-        <![CDATA[Please don't send emails written by a chatbot.]]>
-      </description>
-      <source:markdown>Please don&#39;t send emails written by a chatbot.</source:markdown>
-      <guid isPermaLink="false">cid://http://scripting.com/2026/11/29.html#a143420</guid>
-      <pubDate>Sun, 29 Nov 2026 14:34:20 +0000</pubDate>
-    </item>    <item>
-      <title>“Hello, I&#39;m Johnny Cash”</title>
-      <link>https://steady.substack.com/p/hello-im-johnny-cash</link>
-      <description>
-        <![CDATA[A Reason To Smile]]>
-      </description>
-      <source:markdown>A Reason To Smile</source:markdown>
-      <dc:creator>Dan Rather</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!KbvJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde01f1fe-3ece-44a3-84bf-8aba702a1268_4295x2847.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://steady.substack.com/p/hello-im-johnny-cash</guid>
-      <pubDate>Sun, 29 Nov 2026 13:00:58 +0000</pubDate>
-    </item>    <item>
-      <title>On Stoner</title>
-      <link>https://dbarkhuff.substack.com/p/on-stoner</link>
-      <description>
-        <![CDATA[I finished Stoner over the long weekend, and it reminded me of, in one particular facet at least, the first novel I fell in love with.]]>
-      </description>
-      <source:markdown>I finished Stoner over the long weekend, and it reminded me of, in one particular facet at least, the first novel I fell in love with.</source:markdown>
-      <dc:creator>Daniel Barkhuff</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!HLvc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96344c9f-d9ff-4038-9443-a66f00503314_726x1154.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://dbarkhuff.substack.com/p/on-stoner</guid>
-      <pubDate>Sun, 29 Nov 2026 12:37:13 +0000</pubDate>
-    </item>    <item>
-      <title>The Trump Tariffs, Round IV</title>
-      <link>https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv</link>
-      <description>
-        <![CDATA[The protectionism will continue until morale improves]]>
-      </description>
-      <source:markdown>The protectionism will continue until morale improves</source:markdown>
-      <dc:creator>Paul Krugman</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!kY3V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49922f03-c045-4528-95da-9fafe6aff672_1432x892.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://paulkrugman.substack.com/p/the-trump-tariffs-round-iv</guid>
-      <pubDate>Sun, 29 Nov 2026 11:31:03 +0000</pubDate>
-    </item>    <item>
-      <title>Go proposal tracker</title>
-      <link>https://antonz.org/go-proposals/</link>
-      <description>
-        <![CDATA[Accepted and implemented proposals for the next Go release.]]>
-      </description>
-      <source:markdown>Accepted and implemented proposals for the next Go release.</source:markdown>
-      <guid isPermaLink="false">cid://https://antonz.org/go-proposals/</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Devrel is more journalism than marketing - hire accordingly</title>
-      <link>https://christianheilmann.com/2026/11/29/devrel-is-more-journalism-than-marketing/</link>
-      <description>
-        <![CDATA[The job of a developer relations person is not to sing the praise of your products, but to collect outside feedback and improve internal communication to make them better. Much like a journalist has to report the facts instead of advertisements.]]>
-      </description>
-      <source:markdown>The job of a developer relations person is not to sing the praise of your products, but to collect outside feedback and improve internal communication to make them better. Much like a journalist has to report the facts instead of advertisements.</source:markdown>
-      <dc:creator>Chris Heilmann</dc:creator>
-      <category>General</category>
-      <pubDate>Sun, 29 Nov 2026 10:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>Sunday thought: The Long Game</title>
-      <link>https://robertreich.substack.com/p/sunday-thought-the-long-game</link>
-      <description>
-        <![CDATA[Friends,]]>
-      </description>
-      <source:markdown>Friends,</source:markdown>
-      <dc:creator>Robert Reich</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!6diR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffec979ea-bf04-44e5-a090-5516616a797a_2575x1182.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://robertreich.substack.com/p/sunday-thought-the-long-game</guid>
-      <pubDate>Sun, 29 Nov 2026 09:03:02 +0000</pubDate>
-    </item>    <item>
-      <title>The Galloway Ring of Power</title>
-      <link>https://margaretatwood.substack.com/p/the-galloway-ring-of-power</link>
-      <description>
-        <![CDATA[In which the Ring melts in the fires of Mount Doom]]>
-      </description>
-      <source:markdown>In which the Ring melts in the fires of Mount Doom</source:markdown>
-      <dc:creator>Margaret Atwood</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!J1bI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F119b6e38-36d2-429e-8dcd-138a6a3c006c_1200x800.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://margaretatwood.substack.com/p/the-galloway-ring-of-power</guid>
-      <pubDate>Sun, 29 Nov 2026 05:06:49 +0000</pubDate>
-    </item>    <item>
-      <title>Introducing TBR Sunday Funnies!</title>
-      <link>https://www.borowitzreport.com/p/introducing-tbr-sunday-funnies</link>
-      <description>
-        <![CDATA[Cartoons that are guaranteed 100% news-free.]]>
-      </description>
-      <source:markdown>Cartoons that are guaranteed 100% news-free.</source:markdown>
-      <dc:creator>The Bob</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!iyZ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa90c3ac2-5603-4013-a092-02a2139daf53_1484x1328.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.borowitzreport.com/p/introducing-tbr-sunday-funnies</guid>
-      <pubDate>Sun, 29 Nov 2026 05:01:31 +0000</pubDate>
-    </item>    <item>
-      <title>Bookmarks - ai, art, degrowth, politics</title>
-      <link>https://inkdroid.org/2026/11/29/bookmarks/</link>
-      <description>
-        <![CDATA[These are some things I’ve wandered across on the web this week.
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://www.nature.com/articles/s41893-026-01985-7">
-        Assessing the carbon emissions and energy consumption of US hyperscale
-        data centres </a>
-        </h2>
-        <section class="p-summary">
-        The rapid proliferation of hyperscale data centres (HDCs) in the
-        USA—mainly driven by the adoption of artificial intelligence—has raised
-        concerns about this industry’s carbon footprint. We compiled
-        facility-level information on 403 US hyperscale data centres operating
-        between May 2024 and April 2025 and estimated their electricity
-        consumption, electricity sources and attributable CO2 emissions. Across
-        facility-load scenarios, these HDCs consumed approximately 68–99 TWh of
-        electricity and were associated with approximately 21–31 million metric
-        tons of CO2 under a location-based, total-output balancing-authority
-        attribution method. Under the central scenario, HDC electricity demand
-        was approximately 82 TWh, corresponding to about 1.8% of total US
-        electricity consumption, and attributable CO2 emissions were
-        approximately 25.7 Mt. Roughly 54% of attributed generation was supplied
-        by fossil-fuel sources. The HDC electricity-weighted total-output carbon
-        intensity was approximately 314 gCO2 kWh−1, compared with a US
-        total-output average of approximately 348 gCO2 kWh−1. Our approach
-        provides a facility-resolved attributional framework for assessing the
-        carbon footprint of hyperscale data centres using plant-level
-        electricity-generation and emissions data.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/data-centers/">data-centers</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/environment/">environment</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/sustainability/">sustainability</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww.bitnik.org/howtosabotageworkbetter">
-        HowToSabotageWorkBetter_2027.pdf </a>
-        </h2>
-        <section class="p-summary">
-        HowToSabotageWorkBetter_2027.pdf is a large-scale intervention in public
-        space that confronts the logic of today’s workplace with a series of
-        instructions that call for slowness, detours, inefficiency and refusal.
-        It transforms the façade of the Energiezentrale Josefstrasse in Zurich
-        into an (anti-)billboard addressed to the city’s tech workers and
-        commuters, taking aim at the logic of a world fixated on efficiency,
-        optimization, and productivity.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/art/">art</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/degrowth/">degrowth</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/labour/">labour</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/politics/">politics</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/work/">work</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖 <a class="h-name" href="https://sneakernet.eu/"> Sneakernet </a>
-        </h2>
-        <section class="p-summary">
-        <p>
-        Sneakernet is a system for securely sending digital messages to other
-        people without using the Internet. Instead, messages are automatically
-        passed on to other Sneakernet users on your local network – at your
-        hackerspace, an event or conference, your local cafe, etc — and then
-        physically carried to their destination on your “sneakers”, where they
-        will be automatically delivered to any recipients on the same network
-        (or handed over to be carried further on by someone else).
-        </p>
-        Sneakernet encourages slow, thoughtful participation in community and
-        face-to-face meetings with the users who will carry your messages
-        onwards to their destination, and entrust their own messages to you.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/localfirst/">localfirst</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/messaging/">messaging</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/protocol/">protocol</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/storage/">storage</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖 <a class="h-name" href="https://danmcquillan.org/cork_workshop.html">
-        Education, Entropy and Conviviality </a>
-        </h2>
-        <section class="p-summary">
-        I like the definition of degrowth that says it includes a utopia
-        (espérance) to be reached via a decrease (décroissance), itself made
-        possible by a disbelief (décroyance)’. If we’re saying that nihilist
-        technics isn’t inevitable, if we choose to disbelieve it, then we need
-        to convey the possibility of a good life. One paradigm is the Latin
-        American concept of buen vivir, which means good living, the plentiful
-        life or living well, and refers to forms of sufficiency socialism that
-        draw on the communitarian outlook of the indigenous Qeuchua people.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/degrowth/">degrowth</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/politics/">politics</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://www.blumenhaus-magazine.com/journal/daisy-rickman">
-        Daisy Rickman interview - Blumenhaus </a>
-        </h2>
-        <section class="p-summary">
-        Growing up by the sea in Mousehole, Cornwall, Daisy Rickman learned
-        early on to treat painting and music not as separate disciplines, but as
-        two embers of the same creative fire. Photographed and interviewed at
-        home by Leonie Freeman, Rickman reflects on late-night home recordings,
-        Cornish folklore, seasonal rituals, and how ancient landscapes continue
-        to shape art made for the present.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/art/">art</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/interviews/">interviews</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/music/">music</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/6_4_4">
-        The Psychic Apparatus: ELIZA Between Computers and Psychoanalysis </a>
-        </h2>
-        <section class="p-summary">
-        This article situates ELIZA within a discourse on psychology,
-        psychoanalysis, and their connections to natural and formal languages.
-        First, a historical overview illuminates the relationships between
-        psychoanalysis, computer science, and artificial intelligence as they
-        have developed beyond ELIZA, from Turkle’s diagnosis of a “new alliance”
-        between the two fields to current debates about the therapeutic use of
-        large language models. We then examine ELIZA itself, focusing on how
-        this artificial intelligence functions in relation to the psychoanalytic
-        model of human consciousness, and on the role of language in both
-        domains. Although Weizenbaum and Freud share no direct connection, this
-        paper pays particular attention to Freud’s argument for lay analysis,
-        understanding it as a precursor to the question of who may occupy the
-        analyst’s position. Starting with the original version, developed in
-        MAD-SLIP, and continuing through the adaptations in BASIC that
-        circulated among home computer users in the 1970s and 1980s, the article
-        presents the structural homologies between psychoanalytic thinking, the
-        use of ELIZA, and its programming, and argues that the program’s editing
-        and learning modes turn its users into lay analysts and lay programmers
-        alike.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/psychology/">psychology</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://homepages.ucl.ac.uk/~ucqnmve/malicemodelsmiddlemen/">
-        Malice, Models and Middlemen </a>
-        </h2>
-        <section class="p-summary">
-        In Malice, Models and Middlemen, we argue that in order to understand
-        policies and enforcement in the AI stack, we need to pay much more
-        attention to a much wider array of intermediaries. Rather than focusing
-        on the big AI labs training models, or on evaluations of frontier
-        systems, we examine the past, present and emerging practices of many of
-        the intermediaries which malicious users of AI interact with and through
-        today: cloud providers, operating systems and hardware, network
-        services, model hosting platforms, communications services and more.
-        Code-based “technoregulation,” private governance and law in this area
-        are fast growing and entwining. Trying to animate any single layer of
-        the AI stack to fully achieve a complex policy aim against motivated,
-        malicious users of these computational systems usually brings far too
-        many trade-offs to rights and freedoms, if such an approach even works
-        at all. More promising is what we call full-stack AI governance, where
-        interventions are spread across many actors, coordinating to leave
-        technological “loops” — governance residue like watermarks, logs, hashes
-        and blocking capabilities — that other stack actors can “hook” into. We
-        look back before the generative AI rush to historical analogies that
-        bring significant lessons for today, while deeply probing practices and
-        research we see in the current moment for lessons for the future
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/books/">books</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/regulation/">regulation</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖 <a class="h-name" href="https://github.com/p2p-ld/btmc"> btmc -
-        bittorrent microclient </a>
-        </h2>
-        <section class="p-summary">
-        <p>
-        ~ alpha software primarily intended for use with sciop, use at your own
-        risk! ~
-        </p>
-        <p>
-        A small asyncio bittorrent client for fetching specific pieces of
-        torrents, and the files inside zip files inside torrents (like WACZ web
-        archives), without downloading the whole thing.
-        </p>
-        <ul>
-        <li>
-        Pure python on asyncio (through anyio), no native client library
-        </li>
-        <li>
-        v1, v2, and hybrid torrents. Hybrids are fetched from both their v1 and
-        v2 swarms, since a hybrid torrent’s swarm can have v1-only and v2-only
-        clients in it
-        </li>
-        <li>
-        HTTP and UDP trackers, known peers, and incoming connections
-        </li>
-        <li>
-        Fetch pieces by index, byte ranges of files, or members of zip files
-        </li>
-        <li>
-        One client for many torrents, shared between jobs, with connection
-        limits
-        </li>
-        <li>
-        An fsspec filesystem: torrent://{infohash}/{path}, which can show zip
-        files as directories
-        </li>
-        <li>
-        Mount a torrent as a directory with FUSE, with what’s in its zip files
-        as directories too
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/bittorrent/">bittorrent</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/python/">python</a>
-        </p>
-        </article>
-        <article class="bookmark h-entry">
-        <h2>
-        🔖
-        <a class="h-name" href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens">
-        Three breaches, endless leaks: Your AI supply chain needs canaries </a>
-        </h2>
-        <section class="p-summary">
-        A canary token is a secret that only exists in one place – if anyone
-        ever uses it, you know that place has been exposed. We started in July
-        by seeding prompts with Thinkst Canarytokens, and every request carried
-        an AWS key, a DNS name, and a URL that had never been seen anywhere
-        else. Tokens started firing within days, and the tokens from July are
-        still firing today.
-        </section>
-        <p class="tags">
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/ai/">ai</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/aws/">aws</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/llm/">llm</a>
-        <a rel="tag" class="tag label label-default p-category" href="https://inkdroid.org/tag/security/">security</a>
-        </p>
-        </article>
-        </li>
-        </ul>]]>
-      </description>
-      <source:markdown>These are some things I’ve wandered across on the web this week.
-
-## 🔖 [Assessing the carbon emissions and energy consumption of US hyperscale\ data centres](https://www.nature.com/articles/s41893-026-01985-7)
-
-The rapid proliferation of hyperscale data centres (HDCs) in the
-USA—mainly driven by the adoption of artificial intelligence—has raised
-concerns about this industry’s carbon footprint. We compiled
-facility-level information on 403 US hyperscale data centres operating
-between May 2024 and April 2025 and estimated their electricity
-consumption, electricity sources and attributable CO2 emissions. Across
-facility-load scenarios, these HDCs consumed approximately 68–99 TWh of
-electricity and were associated with approximately 21–31 million metric
-tons of CO2 under a location-based, total-output balancing-authority
-attribution method. Under the central scenario, HDC electricity demand
-was approximately 82 TWh, corresponding to about 1.8% of total US
-electricity consumption, and attributable CO2 emissions were
-approximately 25.7 Mt. Roughly 54% of attributed generation was supplied
-by fossil-fuel sources. The HDC electricity-weighted total-output carbon
-intensity was approximately 314 gCO2 kWh−1, compared with a US
-total-output average of approximately 348 gCO2 kWh−1. Our approach
-provides a facility-resolved attributional framework for assessing the
-carbon footprint of hyperscale data centres using plant-level
-electricity-generation and emissions data.
-
-[ai](https://inkdroid.org/tag/ai/) [data-centers](https://inkdroid.org/tag/data-centers/) [environment](https://inkdroid.org/tag/environment/) [sustainability](https://inkdroid.org/tag/sustainability/)
-
-## 🔖 [HowToSabotageWorkBetter\_2027.pdf](https://wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww.bitnik.org/howtosabotageworkbetter)
-
-HowToSabotageWorkBetter\_2027.pdf is a large-scale intervention in public
-space that confronts the logic of today’s workplace with a series of
-instructions that call for slowness, detours, inefficiency and refusal.
-It transforms the façade of the Energiezentrale Josefstrasse in Zurich
-into an (anti-)billboard addressed to the city’s tech workers and
-commuters, taking aim at the logic of a world fixated on efficiency,
-optimization, and productivity.
-
-[art](https://inkdroid.org/tag/art/) [degrowth](https://inkdroid.org/tag/degrowth/) [labour](https://inkdroid.org/tag/labour/) [politics](https://inkdroid.org/tag/politics/) [work](https://inkdroid.org/tag/work/)
-
-## 🔖 [Sneakernet](https://sneakernet.eu/)
-
-Sneakernet is a system for securely sending digital messages to other
-people without using the Internet. Instead, messages are automatically
-passed on to other Sneakernet users on your local network – at your
-hackerspace, an event or conference, your local cafe, etc — and then
-physically carried to their destination on your “sneakers”, where they
-will be automatically delivered to any recipients on the same network
-(or handed over to be carried further on by someone else).
-
-Sneakernet encourages slow, thoughtful participation in community and
-face-to-face meetings with the users who will carry your messages
-onwards to their destination, and entrust their own messages to you.
-
-[localfirst](https://inkdroid.org/tag/localfirst/) [messaging](https://inkdroid.org/tag/messaging/) [protocol](https://inkdroid.org/tag/protocol/) [storage](https://inkdroid.org/tag/storage/)
-
-## 🔖 [Education, Entropy and Conviviality](https://danmcquillan.org/cork_workshop.html)
-
-I like the definition of degrowth that says it includes a utopia
-(espérance) to be reached via a decrease (décroissance), itself made
-possible by a disbelief (décroyance)’. If we’re saying that nihilist
-technics isn’t inevitable, if we choose to disbelieve it, then we need
-to convey the possibility of a good life. One paradigm is the Latin
-American concept of buen vivir, which means good living, the plentiful
-life or living well, and refers to forms of sufficiency socialism that
-draw on the communitarian outlook of the indigenous Qeuchua people.
-
-[ai](https://inkdroid.org/tag/ai/) [degrowth](https://inkdroid.org/tag/degrowth/) [politics](https://inkdroid.org/tag/politics/)
-
-## 🔖 [Daisy Rickman interview - Blumenhaus](https://www.blumenhaus-magazine.com/journal/daisy-rickman)
-
-Growing up by the sea in Mousehole, Cornwall, Daisy Rickman learned
-early on to treat painting and music not as separate disciplines, but as
-two embers of the same creative fire. Photographed and interviewed at
-home by Leonie Freeman, Rickman reflects on late-night home recordings,
-Cornish folklore, seasonal rituals, and how ancient landscapes continue
-to shape art made for the present.
-
-[art](https://inkdroid.org/tag/art/) [interviews](https://inkdroid.org/tag/interviews/) [music](https://inkdroid.org/tag/music/)
-
-## 🔖 [The Psychic Apparatus: ELIZA Between Computers and Psychoanalysis](https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/6_4_4)
-
-This article situates ELIZA within a discourse on psychology,
-psychoanalysis, and their connections to natural and formal languages.
-First, a historical overview illuminates the relationships between
-psychoanalysis, computer science, and artificial intelligence as they
-have developed beyond ELIZA, from Turkle’s diagnosis of a “new alliance”
-between the two fields to current debates about the therapeutic use of
-large language models. We then examine ELIZA itself, focusing on how
-this artificial intelligence functions in relation to the psychoanalytic
-model of human consciousness, and on the role of language in both
-domains. Although Weizenbaum and Freud share no direct connection, this
-paper pays particular attention to Freud’s argument for lay analysis,
-understanding it as a precursor to the question of who may occupy the
-analyst’s position. Starting with the original version, developed in
-MAD-SLIP, and continuing through the adaptations in BASIC that
-circulated among home computer users in the 1970s and 1980s, the article
-presents the structural homologies between psychoanalytic thinking, the
-use of ELIZA, and its programming, and argues that the program’s editing
-and learning modes turn its users into lay analysts and lay programmers
-alike.
-
-[ai](https://inkdroid.org/tag/ai/) [psychology](https://inkdroid.org/tag/psychology/)
-
-## 🔖 [Malice, Models and Middlemen](https://homepages.ucl.ac.uk/~ucqnmve/malicemodelsmiddlemen/)
-
-In Malice, Models and Middlemen, we argue that in order to understand
-policies and enforcement in the AI stack, we need to pay much more
-attention to a much wider array of intermediaries. Rather than focusing
-on the big AI labs training models, or on evaluations of frontier
-systems, we examine the past, present and emerging practices of many of
-the intermediaries which malicious users of AI interact with and through
-today: cloud providers, operating systems and hardware, network
-services, model hosting platforms, communications services and more.
-Code-based “technoregulation,” private governance and law in this area
-are fast growing and entwining. Trying to animate any single layer of
-the AI stack to fully achieve a complex policy aim against motivated,
-malicious users of these computational systems usually brings far too
-many trade-offs to rights and freedoms, if such an approach even works
-at all. More promising is what we call full-stack AI governance, where
-interventions are spread across many actors, coordinating to leave
-technological “loops” — governance residue like watermarks, logs, hashes
-and blocking capabilities — that other stack actors can “hook” into. We
-look back before the generative AI rush to historical analogies that
-bring significant lessons for today, while deeply probing practices and
-research we see in the current moment for lessons for the future
-
-[ai](https://inkdroid.org/tag/ai/) [books](https://inkdroid.org/tag/books/) [llm](https://inkdroid.org/tag/llm/) [regulation](https://inkdroid.org/tag/regulation/)
-
-## 🔖 [btmc -\ bittorrent microclient](https://github.com/p2p-ld/btmc)
-
-~ alpha software primarily intended for use with sciop, use at your own
-risk! ~
-
-A small asyncio bittorrent client for fetching specific pieces of
-torrents, and the files inside zip files inside torrents (like WACZ web
-archives), without downloading the whole thing.
-
-- Pure python on asyncio (through anyio), no native client library
-
-- v1, v2, and hybrid torrents. Hybrids are fetched from both their v1 and
-  v2 swarms, since a hybrid torrent’s swarm can have v1-only and v2-only
-  clients in it
-
-- HTTP and UDP trackers, known peers, and incoming connections
-
-- Fetch pieces by index, byte ranges of files, or members of zip files
-
-- One client for many torrents, shared between jobs, with connection
-  limits
-
-- An fsspec filesystem: torrent://{infohash}/{path}, which can show zip
-  files as directories
-
-- Mount a torrent as a directory with FUSE, with what’s in its zip files
-  as directories too
-
-
-[bittorrent](https://inkdroid.org/tag/bittorrent/) [python](https://inkdroid.org/tag/python/)
-
-## 🔖 [Three breaches, endless leaks: Your AI supply chain needs canaries](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)
-
-A canary token is a secret that only exists in one place – if anyone
-ever uses it, you know that place has been exposed. We started in July
-by seeding prompts with Thinkst Canarytokens, and every request carried
-an AWS key, a DNS name, and a URL that had never been seen anywhere
-else. Tokens started firing within days, and the tokens from July are
-still firing today.
-
-[ai](https://inkdroid.org/tag/ai/) [aws](https://inkdroid.org/tag/aws/) [llm](https://inkdroid.org/tag/llm/) [security](https://inkdroid.org/tag/security/)</source:markdown>
-      <guid isPermaLink="false">cid://https://inkdroid.org/2026/11/29/bookmarks/</guid>
-      <category>ai</category>
-      <category>art</category>
-      <category>aws</category>
-      <category>bittorrent</category>
-      <category>bookmarks</category>
-      <category>books</category>
-      <category>data-centers</category>
-      <category>degrowth</category>
-      <category>environment</category>
-      <category>interviews</category>
-      <category>labour</category>
-      <category>llm</category>
-      <category>localfirst</category>
-      <category>messaging</category>
-      <category>music</category>
-      <category>politics</category>
-      <category>protocol</category>
-      <category>psychology</category>
-      <category>python</category>
-      <category>regulation</category>
-      <category>security</category>
-      <category>storage</category>
-      <category>sustainability</category>
-      <category>work</category>
-      <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Trump’s crypto company scrambles to save a loan backed by its own token</title>
-      <link>https://www.citationneeded.news/world-liberty-dolomite-loan/</link>
-      <description>
-        <![CDATA[To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.]]>
-      </description>
-      <source:markdown>To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising questions about how much money it actually has.</source:markdown>
-      <dc:creator>Molly White</dc:creator>
-      <guid isPermaLink="false">cid://6b0b2cfebfe0f805d55ae68a</guid>
-      <pubDate>Sun, 29 Nov 2026 01:34:00 +0000</pubDate>
-    </item>    <item>
-      <title>The rise of Christianity: Greek language and Roman Roads</title>
-      <link>https://branko2f7.substack.com/p/the-rise-of-christianity-greek-language</link>
-      <description>
-        <![CDATA[A note on Tim Whitmarsh &#8220;Rome&#8217;s Age of Revolution: Augustus, Empire and the Making of Christianity&#8221;]]>
-      </description>
-      <source:markdown>A note on Tim Whitmarsh “Rome’s Age of Revolution: Augustus, Empire and the Making of Christianity”</source:markdown>
-      <dc:creator>Branko Milanovic</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/0062be34-fd23-4cd1-8fd7-50c96cf1b0f9_136x206.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://branko2f7.substack.com/p/the-rise-of-christianity-greek-language</guid>
-      <pubDate>Sun, 29 Nov 2026 00:59:28 +0000</pubDate>
-    </item>    <item>
-      <title>The “Montana Plan” Update We’ve Waited For</title>
-      <link>https://plus.briantylercohen.com/p/the-montana-plan-update-weve-waited</link>
-      <description>
-        <![CDATA[Marc Elias discusses how the legal battle surrounding Montana&#8217;s effort to end unlimited corporate spending in elections will play out]]>
-      </description>
-      <source:markdown>Marc Elias discusses how the legal battle surrounding Montana’s effort to end unlimited corporate spending in elections will play out</source:markdown>
-      <dc:creator>Brian Tyler Cohen</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/f69f4a23-1611-4b8d-9158-09e22bb65bd3_1200x675.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://plus.briantylercohen.com/p/the-montana-plan-update-weve-waited</guid>
-      <pubDate>Sun, 29 Nov 2026 00:26:41 +0000</pubDate>
-    </item>    <item>
-      <title>Liberalism and Literacy</title>
-      <link>https://deadsimpletech.com/blog/liberalism-and-literacy</link>
-      <description>
-        <![CDATA[Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider that they may be wrong and that people who differ may have strong reasons for believing what they believe, and from that basis work out ways in which we can live together. Notably, this is intellectual work that is very difficult to do without writing anything down, and difficult to grasp without being able to read it. The idea that we can't be entirely certain about our religious beliefs and that we should thus tolerate differences in belief without attempting to coerce belief by force is a lot harder to argue in speech, where it's liable to simply be shouted down, than it is in writing, where one can construct a strong argument that has to be argued against in in writing with an equally strong counterargument, to give just one example.]]>
-      </description>
-      <source:markdown>Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider that they may be wrong and that people who differ may have strong reasons for believing what they believe, and from that basis work out ways in which we can live together. Notably, this is intellectual work that is very difficult to do without writing anything down, and difficult to grasp without being able to read it. The idea that we can&#39;t be entirely certain about our religious beliefs and that we should thus tolerate differences in belief without attempting to coerce belief by force is a lot harder to argue in speech, where it&#39;s liable to simply be shouted down, than it is in writing, where one can construct a strong argument that has to be argued against in in writing with an equally strong counterargument, to give just one example.</source:markdown>
-      <guid isPermaLink="false">cid://https://deadsimpletech.com/blog/liberalism-and-literacy</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Offline Sometimes, Gifting All-Time</title>
-      <link>https://dansinker.com/posts/2026-11-29-gift-guide/</link>
-      <description>
-        <![CDATA[A whole bunch of gift ideas to get you or your pals offline and into the world itself. Yay.]]>
-      </description>
-      <source:markdown>A whole bunch of gift ideas to get you or your pals offline and into the world itself. Yay.</source:markdown>
-      <guid isPermaLink="false">cid://https://dansinker.com/posts/2026-11-29-gift-guide/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

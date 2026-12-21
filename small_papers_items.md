@@ -3,8 +3,8 @@ title: "Small Papers"
 description: "Small regional papers, blogs and news."
 pubDate: Sat, 19 Dec 2026 13:00:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sat, 19 Dec 2026 14:54:41 GMT
-itemCount: 76
+dateModified: Mon, 21 Dec 2026 14:53:52 GMT
+itemCount: 75
 generator: antenna/0.2.3
 ---
 
@@ -731,14 +731,4 @@ via Long Beach Post · 2026-11-30, updated 2026-12-03
 Here’s what to do if you notice a fire hydrant missing in your neighborhood.
 
 The post [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-11-29, updated 2026-12-02
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/11/JaKhai-Johnson-4th-quarter.png?fit=1024%2C439&ssl=1)
-
-By Matthew Robinson LAKE BALBOA-Football can be so cruel sometimes. There were three plays in Friday’s Division II Championship game between the San Fernando Tigers (SF) and the Marquez Gladiators \[…\]
-
-The post [San Fernando Closes Season with Heartbreaking 21-20 Loss to Marquez in Division II Championship Game](https://sanfernandosun.com/2026/11/28/san-fernando-closes-season-with-heartbreaking-21-20-loss-to-marquez-in-division-ii-championship-game/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

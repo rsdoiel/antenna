@@ -1,14 +1,20 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Fri, 18 Dec 2026 10:30:26 GMT
+pubDate: Mon, 21 Dec 2026 11:05:55 GMT
 aggregateOf: "libraries.md"
-dateModified: Sun, 20 Dec 2026 14:57:12 GMT
-itemCount: 88
+dateModified: Mon, 21 Dec 2026 14:52:17 GMT
+itemCount: 89
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Rogue Scholar has become a membership organization](https://blog.front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/)
+
+via Front Matter Blog · 2026-12-21
+
+On December 16 at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ( [rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)
 
 ## [Happy Holidays, We Are Going On an Extended (Working) Break](https://scholarlykitchen.sspnet.org/2026/12/18/happy-holidays-we-are-going-on-an-extended-working-break/)
 
@@ -20,7 +26,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-20
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-21
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -66,7 +72,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-20
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-21
 
 A monthly guide to writing on records, evidence and AI
 
@@ -259,7 +265,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-20
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-21
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -319,7 +325,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-20
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-21
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -446,7 +452,7 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
 
 ## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-18
+via Front Matter Blog · 2026-12-10, updated 2026-12-21
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
@@ -474,7 +480,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-20
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-21
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -874,7 +880,7 @@ Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funde
 
 ## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
 
-via Front Matter Blog · 2026-12-02, updated 2026-12-18
+via Front Matter Blog · 2026-12-02, updated 2026-12-21
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
 

@@ -1,14 +1,102 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sun, 20 Dec 2026 13:30:00 GMT
+pubDate: Mon, 21 Dec 2026 14:28:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sun, 20 Dec 2026 14:58:42 GMT
-itemCount: 671
+dateModified: Mon, 21 Dec 2026 14:53:48 GMT
+itemCount: 678
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Royal College of Surgeons scrubs IT systems after cyberattack](https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+Trainee doctors face weeks without access to training records as assessments are postponed
+
+## [ESA BepiColombo suffers sunshield attachment issues](https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+There's nothing worse than that guest who won't take the hint
+
+## [Eurostar passengers taken for a ride in pre-Christmas data breach](https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+Rail operator warns customer and booking details may have been exposed in third-party software compromise
+
+## [It's not the end of the world as we know it, and we don't feel fine](https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+The Kettle crew looks back at all the apocalypses that didn't happen in 2026
+
+## [Santa has a database... But how does it work?](https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+El Reg recruits experts to answer every year's thorniest computer challenge: making the naughty-vs-nice list and getting presents under the right trees. For 2 billion children. In 1 day
+
+## [Hey, AI labs. We have something you need and this time you can't steal it](https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+Make us an offer. It's payback time
+
+## [Tech support chap built The Great Wall of Floppy Disks to hide his boss](https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193)
+
+via The Register (UK I.T. News) · 2026-12-21
+
+Another reader played God with floppies
+
+## [We need carbon for life on earth. Do aliens need it too?](https://www.npr.org/2026/12/21/nx-s1-6050985/life-earth-alien-space-nasa)
+
+via NPR Short Wave · 2026-12-21
+
+How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist [Mike Wong](https://carnegiescience.edu/bio/dr-michael-l-wong) walks us through carbon-based life forms – and whether NON-carbon-based aliens could exist.
+
+**If you liked this episode, check out the rest of our series:** [**where carbon came from**](https://lnk.to/1HeeOp) **and** [**what’s wrong with the carbon cycle**](http://lnk.to/5DxpT5) **. Or take a listen to another episode with Mike, about** [**whether the world of Dune**](http://lnk.to/Z9w6hQ) **could be possible.**
+
+_Interested in more earth (or extraterrestrial) science? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/)
+
+via NASA breaking news · 2026-12-21
+
+APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: \[…\]
+
+## [Intel’s long-lost Larrabee GPU turns up in storage unit with working drivers](https://www.osnews.com/story/146965/intels-long-lost-larrabee-gpu-turns-up-in-storage-unit-with-working-drivers/)
+
+via OS News · 2026-12-21
+
+We may have Intel Arc graphic cards now, but way back in the late 2000s, Intel also tried to bring a GPU to market to compete with Nvidia and AMD. Intel employed a rather unique approach, basing it on x86 and using far less dedicated graphics hardware, opting to perform many tasks in software instead. The project was cancelled due to delays and disappointing performance, but Larrabee’s technologies would eventually find their way to Xeon Phi. Finding working Larrabee cards is a rarity, and even if you did find one, they were basically useless since the drivers and additional software was never released – until now. A Reddit user bought the contents of a storage unit at auction and ended up with what looked like an old Intel desktop. Inside was a development machine labeled “Intel Visual Adrenaline,” containing an Intel DX58SO motherboard, a working Larrabee prototype and a separate diagnostic card. According to the user, getting it to boot took some work. The card produced no image over HDMI and only worked over DVI. The GPU itself is a C0-stepping engineering sample, reportedly one of the later Larrabee revisions. The real find was two USB drives stored with the system that included graphics drivers and documentation. The owner has since backed them up and published them on the Internet Archive. ↫ Julio Franco at Techspot Performance of the prototype card isn’t great, according to tests, but did improve dramatically with newer driver builds found on the USB drives – which makes sense considering software played such a crucial role in the Larrabee concept. This find is amazing, and ensures future Larrabee cards that may be found can actually be used and explored.
+
+## [What code looks like when you’re blind](https://www.osnews.com/story/146961/what-code-looks-like-when-youre-blind/)
+
+via OS News · 2026-12-20, updated 2026-12-21
+
+Most of us have at least a vague idea of how a blind or otherwise visually impaired person uses a computer – a screen reader reads aloud the contents of the screen, with the user controlling which part is being read aloud. It’s much more complex and nuanced than that, of course, but that’s the basic gist. But what if you’re a programmer who happens to be blind or visually impaired? Quin Gillespie explains how they code wile being visually impaired, and what really jumped out at me was this: “ spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like”. Gillespie uses a screen reader to read code aloud to them, but with a whole bunch of unique customisations and specific tricks that make sense to them. For instance, the level of indent of a line of code is indicated by the pitch of a tone that plays while the code is being read aloud, and certain characters are not read aloud at all because Gillespie just knows they’re going to be there regardless. I had never stopped to think about this specific topic, and I found it incredibly fascinating to read. Gillespie also uploaded a sound fragment of what code sounds like to them, and as anyone who has ever heard a blind or visually impaired person use a screen reader will know, it’s incredibly fast and basically impossible to understand for people not used to it. All of this highlights once again just how complex and deeply personal accessibility tools really are.
+
+## [OpenType moves to the Unicode Consortium](https://www.osnews.com/story/146953/opentype-moves-to-the-unicode-consortium/)
+
+via OS News · 2026-12-20, updated 2026-12-21
+
+In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind. This milestone agreement will make the designing of typography easier to support a wider range of languages, platforms, and experiences. The incredible story of how we got here involves three of the industry’s leading tech companies, Microsoft, Adobe, and Apple, who each developed competing font technologies that eventually merged into OpenType. ↫ Si Daniels on the Microsoft Design website Yes, this post written by Microsoft’s Si Daniels is glazing the various companies involved a bit too much – as is to be expected – but it’s still a fun look at the history of typography on computers, how the various technologies evolved and why, and why it’s important that OpenType is now part of the Unicode Consortium.
+
+## [LSX: the first UNIX on a microprocessor](https://www.osnews.com/story/146951/lsx-the-first-unix-on-a-microprocessor/)
+
+via OS News · 2026-12-20, updated 2026-12-21
+
+In 1977, Bell Labs’ researcher Dr Heinz Lycklama worked on a few of initiatives to scale down UNIX V6. One of them was LSX: a single-user version of UNIX for LSI-11 based computers. It is arguably the first UNIX that ran on a microprocessor. The actual machine he used to develop LSX was based on LSI-11 CPU, 40 KB RAM, a floppy disk and a terminal. With LSI-11 being compatible with PDP-11 instruction set, Lycklama did not have to worry about porting the C compiler and translating the assembly portion of the UNIX. The challenge was to cut UNIX down enough to be able to fit within the constrained environment. The goal was to reduce the memory size of the operating system to around 16 KB, so it could leave some 40 KB to user programs. ↫ Nemanja Trifunovic LSX came with a few limitations to fit everything onto LSI-11-based computers, but it did work – although I’m sure some will consider its single-user nature rather disqualifying. I know this horse is well and truly dead and beaten to a pulp by now, but it never ceases to amaze me what programmers used to manage to eek out of such limited hardware, while today, many “programmers” curl up in fetal position and cry whenever they run out of tokens for their pachinko machines.
 
 ## [Go vs. Rust: PlanetScale programmer helps you pick your poison](https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840)
 
@@ -18,7 +106,7 @@ Sluggish builds or garbage-collected chaos
 
 ## [APOD: 2026 December 20 – Solstice: A Year of California Sunsets](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/)
 
-via NASA breaking news · 2026-12-20
+via NASA breaking news · 2026-12-20, updated 2026-12-21
 
 APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year \[…\]
 
@@ -36,31 +124,31 @@ Tiny wrigglers return from ISS as part of UK project to help improve human healt
 
 ## [APOD: 2026 December 19 – Pinhole Panorama Solargraph](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/)
 
-via NASA breaking news · 2026-12-19, updated 2026-12-20
+via NASA breaking news · 2026-12-19, updated 2026-12-21
 
 APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama \[…\]
 
 ## [Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/)
 
-via NASA breaking news · 2026-12-19, updated 2026-12-20
+via NASA breaking news · 2026-12-19, updated 2026-12-21
 
 Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due \[…\]
 
 ## [Space Technology Early Stage Innovations Smallsat Technology Partnerships Released](https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”
 
 ## [Google at least tries to improve the Googlebook experience](https://www.osnews.com/story/146882/google-at-least-tries-to-improve-the-googlebook-experience/)
 
-via OS News · 2026-12-18
+via OS News · 2026-12-18, updated 2026-12-21
 
 Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they’re flying off the shelves, doubly so since they cost as much as a MacBook. Google is still trying though, and has released some updates to their new(ish) platform. The first big update came in November, and while it didn’t contain any new features, the list of bug fixes was considerable. The December update came recently, and does, in fact, contain new features, like adding gamepad support so you can play touchscreen Android games with a controller, which is one of those things you’d expect to be there from day one, but alas. It also contains improvements for managing windows and virtual desktops. You can now pin folders to the sidebar in the file manager, and they added support for SMB network shares, another one of those features that should’ve been there on release day. You can now remap the custom Google and quick key on the Googlebook keyboards, the lack of which would’ve driven me crazy for sure. The Text application has been redesigned, and gets some really basic features like a minimap, a status bar, syntax highlighting for more languages, and more. Resetting and disaster recovery have also been improved. On top of these two updates, there’s also an update to “Better Together”, the set of features pertaining to the integration between your Googlebook and your Android phone. I don’t know how many people genuinely bought a Googlebook, but if you did, it seems you’re getting at least a few updates before Google inevitably throws in the towel.
 
 ## [Linux Mint 27 released, finally goes Wayland](https://www.osnews.com/story/146880/linux-mint-27-released-finally-goes-wayland/)
 
-via OS News · 2026-12-18
+via OS News · 2026-12-18, updated 2026-12-21
 
 I don’t normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint’s popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I’m making an exception for Mint 27. The move to Wayland finally adds a ton of features to Cinnamon, like one-to-one gestures, improved HiDPI support, improved fractional scaling, and much more. Aside from the move to Wayland, Mint 27 comes with a ton of new applications, like a new calendar, a dedicated system management application for lower-level settings, including panels for managing kernels and environment variables, a new terminal, a new system monitor, and much more. Cinnamon also got a bunch of new features aside from the move to Wayland, including a bunch of nice cosmetic touch-ups. This is a major release for Linux Mint, and it’s good to see that one of the more oft-recommended distributions for newcomers now uses Wayland.
 
@@ -84,7 +172,7 @@ Turns out LLMs are far better at pinning down problems when the clues are alread
 
 ## [NASA-Supported Mission to Test Cryogenic Propellant Technologies](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, \[…\]
 
@@ -96,7 +184,7 @@ Hundreds of thousands of Eskimo curlews once flew the skies above North, Central
 
 ## [NASA Takes Quantum Communications to Skies](https://www.nasa.gov/aeronautics/quantum-communications-first/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum \[…\]
 
@@ -120,7 +208,7 @@ Researchers found major differences between cut marks on Neanderthal and reindee
 
 ## [Space Station Festivities](https://www.nasa.gov/image-article/space-station-festivities/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA
 
@@ -134,7 +222,7 @@ The post [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Free
 
 ## [NASA’s Dragonfly Gears Up to Probe Titan, Element by Element](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July \[…\]
 
@@ -152,7 +240,7 @@ AI biz enlists scientists to test hundreds of unproven theories about the natura
 
 ## [EIC: Earth Science Technology Office](https://science.nasa.gov/svs/eic-earth-science-technology-office/)
 
-via NASA breaking news · 2026-12-18, updated 2026-12-20
+via NASA breaking news · 2026-12-18, updated 2026-12-21
 
 The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the \[…\]
 
@@ -244,7 +332,7 @@ Support chap missed team drinks and made sure the client got a dose of humbug
 
 ## [How realistic is Dune? Scientists weigh in](https://www.npr.org/2026/12/18/nx-s1-6080216/dune-three-planet-aliens)
 
-via NPR Short Wave · 2026-12-18
+via NPR Short Wave · 2026-12-18, updated 2026-12-21
 
 _Dune: Part Three_ is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or at least, parts of reality). This episode was an encore from March 2024.
 
@@ -544,13 +632,13 @@ After cost increases hurt margins, move brings 'a sustainable cloud service infr
 
 ## [FreeBSD 15.2 released, pkgbase now the default](https://www.osnews.com/story/146825/freebsd-15-2-released-pkgbase-now-the-default/)
 
-via OS News · 2026-12-16, updated 2026-12-18
+via OS News · 2026-12-16, updated 2026-12-21
 
 The FreeBSD team has released version 15.2, and as the version number implies, this isn’t a major, groundbreaking release. Still, it improves its post-quantum support, improved suspend/resume for Wi-Fi, the usual list of updated open source tools and components, and much more. The most important change in 15.2, however, is that base system packages are no longer in preview, but are now the recommended way of installing FreeBSD. Distribution sets are now legacy, and starting with FreeBSD 16.0, this installation option will be disabled by default. In case you’re unaware what this means: Installing FreeBSD with distribution sets is inflexible as the users must take all possible components available for the base system, whether they need them or not.  Creating minor release updates or security updates for the installed FreeBSD binaries was a separate process which required the Release Engineering Team and the Security Team to produce individual binary diffs. Instead, a packaged base system means that the base system is provided as a group of packages which can be managed using the package manager, pkg, similar to the way the Ports Collection is currently managed. Installing also becomes more flexible, thanks to the composable nature of packages (for example, users do not need to install the 32 bit support packages unless they are running legacy applications). Updating also becomes more sustainable for the Release Engineering Team and the Security Team as they can rely on users being able to update through pkg, which replaces whole packages, rather than by using freebsd-update which applies diffs. This significantly simplifies, speeds up, and improves the reliability of updating FreeBSD. ↫ The FreeBSD Foundation blog I definitely think this is an improvement, as it greatly simplifies managing a FreeBSD system, and since the FreeBSD team has been focusing a lot on general purpose computing lately, this move makes total sense. If you’re currently running an existing installation installed using the old method, you’ll have to perform a one-time migration using pkgbasify.
 
 ## [Realtime Linux beyond PREEMPT\_RT: a gentle introduction to Xenomai](https://www.osnews.com/story/146823/realtime-linux-beyond-preempt_rt-a-gentle-introduction-to-xenomai/)
 
-via OS News · 2026-12-16, updated 2026-12-18
+via OS News · 2026-12-16, updated 2026-12-21
 
 PREEMPT\_RT has been part of the mainline kernel since Linux v6.12. So is realtime on Linux a solved problem now? For many projects, yes. But PREEMPT\_RT is not the only way to turn Linux into a realtime operating system. In this post we give a gentle introduction to Xenomai. It takes a different route and puts a second, small realtime kernel next to Linux. We explain how this dual-kernel approach works, how to get a first program running, and where it differs from PREEMPT\_RT. Both Xenomai and PREEMPT\_RT have pros and cons. Depending on your use case, one or the other gives better results. The important point is that you know about both. ↫ Sigma star’s website This effort runs a realtime kernel called Cobalt alongside the Linux kernel, and as long as your realtime code path does not use any Linux system calls, it will continue to run in realtime. Cobalt offers its own system calls, CPU scheduler, device drivers, and IPC to make it possible for your realtime code to remain realtime, but Xenomai can gracefully move threads between the two “domains”, as it calls them, and inform you of such switches. Cobalt also offers four different userspace APIs – POSIX, VxWorks, pSOS, and its own Alchemy API – to facilitate in porting existing code and programs. They’re also already working on the next version of Xenomai, which sadly isn’t compatible with the current version, and they make it very clear that for most situations, Linux’ own PREEMPT\_RT is probably the most optimal choice, since it’s in mainline. Still, it’s an interesting idea.
 
@@ -758,7 +846,7 @@ Until we adopt radical transparency, the security beatings will continue
 
 ## [2027 science to watch, plus 2026's biggest stories](https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak)
 
-via NPR Short Wave · 2026-12-16, updated 2026-12-18
+via NPR Short Wave · 2026-12-16, updated 2026-12-21
 
 What are NPR’s science reporters keeping an eye on for 2027? Host [Regina G. Barber](https://www.npr.org/people/1082526815/regina-g-barber) chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year.
 
@@ -810,13 +898,13 @@ Meet 'dynamic weird machine programming'
 
 ## [Microsoft drops BIOS support from Windows preview builds](https://www.osnews.com/story/146775/microsoft-drops-bios-support-from-windows-preview-builds/)
 
-via OS News · 2026-12-15, updated 2026-12-18
+via OS News · 2026-12-15, updated 2026-12-21
 
 Windows’ march towards ending support for machines with a BIOS instead of UEFI is about to reach a pretty clear point of no return. Starting in January 2027, Windows Insider Preview builds will drop support for the venerable BIOS. Starting in early January 2027, Windows Insider Preview builds will support only UEFI firmware. Devices that use Legacy BIOS, including Hyper-V Generation 1 virtual machines, will no longer be offered new builds, and new builds will not start up on these devices. ↫ Windows Blogs This shouldn’t come as a surprise. BIOS support was already marked as a deprecated feature by Microsoft, and recently, the company announced Windows Server 2028 would drop support for it as well. I don’t think there are many PCs left in use that are both capable of booting Windows 11 and do not have EFI; we’re over two decades into the transition from BIOS to EFI now, and I think it’s well past the point where Microsoft can take this step.
 
 ## [Oracle may kill VirtualBox](https://www.osnews.com/story/146772/oracle-may-kill-virtualbox/)
 
-via OS News · 2026-12-15, updated 2026-12-18
+via OS News · 2026-12-15, updated 2026-12-21
 
 Oracle is not done killing Sun products quite yet, as they still have a few things left from its acquisition of Sun that it’s still working on to this day. It seems that one of those vestiges is on the chopping block. Oracle VirtualBox hasn’t seen much vigor in recent years and even for the VirtualBox 7.2 series has just been seeing more and more point releases, currently at VirtualBox 7.2.22. With other virtualization solutions like Linux’s KVM taking the spotlight and with improved GPU support in the open-source virtualization stack replacing some of the former benefit of VirtualBox from years ago, there isn’t much modern advantage to VirtualBox. After being tipped off today by a Phoronix reader about VirtualBox development potentially ceasing, unfortunately, the outlook is dim for another open-source project under Oracle’s hands. ↫ Michael Larabel Now, technically speaking, Sun didn’t create VirtualBox, but got it through its own acquisition of InnoTek Systemberatung GmbH in 2008, two years before Oracle acquired Sun. VirtualBox has been languishing a bit lately, and if the above report is correct, it may be the end of the line for the venerable virtualisation software. With so many competing solutions, though, I wonder just how much sense it makes for any company – Oracle or not – to keep investing in VirtualBox. Every major operating systems comes with its own virtualisation technologies built right in now, after all. Even if Oracle kills VirtualBox, though, it won’t be the end. The main VirtualBox package has been open source under the GPL since 2010, so anyone interested in its continued existence could fork the code and keep it alive. There is, however, also a proprietary addon package for VirtualBox, which adds support for things like USB 2 and 3, NVMe drives, and so on – this component would have to be released as open source for the whole of VirtualBox as most people know it to continue to be developed by the community.
 
@@ -998,7 +1086,7 @@ Another British investment platform falls victim to a security breach in less th
 
 ## [They tried psychedelics. The complications lingered](https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating)
 
-via NPR Short Wave · 2026-12-15, updated 2026-12-18
+via NPR Short Wave · 2026-12-15, updated 2026-12-21
 
 Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles.
 
@@ -1036,7 +1124,7 @@ Brings its serverless platform on-prem but only for big buyers
 
 ## [Making Windows Phone devices useful in 2026](https://www.osnews.com/story/146734/making-windows-phone-devices-useful-in-2026/)
 
-via OS News · 2026-12-15, updated 2026-12-18
+via OS News · 2026-12-15, updated 2026-12-21
 
 A hill I will die on: Windows Phone was the best mobile operating system. It was better than iOS, it was better than Android, but it failed because absolutely nobody made applications for it. Windows Phone might feel like a relic from a past long gone – and it is – but you can still make your Windows Phone devices useful in 2026. This guide covers the process of upgrading a supported Windows Phone 8.1 device to Windows 10 Mobile and jailbreaking it, together with installing an alternative app store and enabling Windows Phone 8.1 app support. ↫ Xyla There’s an additional guide for jailbreaking a supported Windows Phone 8.1 device and installing an alternative application store, this time without upgrading to Windows 10 Mobile. The word “supported” here means that the guides are for Lumia devices only, and don’t seem to cover any devices not made by Nokia or Microsoft. The guys are made by Xyla, and are very welcome for those of us trying to squeeze some more juice out of our favourite platform.
 
@@ -1048,7 +1136,7 @@ We'll stream your screen to our AI model and operate your computer for you
 
 ## [Haiku’s November progress report](https://www.osnews.com/story/146731/haikus-november-progress-report/)
 
-via OS News · 2026-12-14, updated 2026-12-18
+via OS News · 2026-12-14, updated 2026-12-21
 
 Haiku’s November progress report is out, and going through the long list of changes, there doesn’t really seem to be any big-ticket items in there. There’s a reason for that, as the report explains: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or “fixed”, i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this “fair game”. ↫ Haiku Activity & Contract Report, November 2026 The report further notes that they are not a little bit behind on dealing with the deluge of bugs discovered by LLMs, but not by much and they don’t feel they can’t handle it. Haiku actually employs a developer, and he’s handling this boring grind – his words – so that other contributors aren’t forced to deal with it.
 
@@ -1060,13 +1148,13 @@ Regional internet registry still faces 40 unresolved court cases
 
 ## [“How I made Plasma speak to you”](https://www.osnews.com/story/146729/how-i-made-plasma-speak-to-you/)
 
-via OS News · 2026-12-14, updated 2026-12-18
+via OS News · 2026-12-14, updated 2026-12-21
 
 Ritchie, a legally blind game developer, accessibility advocate, and KDE accessibility engineer, published a blog post detailing how they figured out how to make changing desktops in KDE accessible (as in, make the screenreader announce the change). I mean… how hard could it really be? Just listen for virtual desktop changes, grab the new name and maybe some other properties, and… speak it. That’s only a few lines of code. Of course that’s not including the code I’d need to write a KWin plugin, but even then, those aren’t exactly big. And surely, there’s a way to get a screen reader to speak when something in the background happens. We do it already for notification popups. Perhaps there is merit in having KWin do it too when you switch workspaces. Maybe, just maybe, the Linux accessibility stack will… just… behave… this time. Right? ↫ Ritchie “acidic light” It did, in fact, not behave.
 
 ## [DR DOS 9.0 Revision 1564 released, for some reason](https://www.osnews.com/story/146645/dr-dos-9-0-revision-1564-released-for-some-reason/)
 
-via OS News · 2026-12-14, updated 2026-12-18
+via OS News · 2026-12-14, updated 2026-12-21
 
 Apparently, a company called Whitehorn Ltd. Co. registered the DR DOS trademark in 2022, which had lapsed in the late ’90s. Trademark in hand, the company then did what they call a “clean-room re-implement” of DR DOS, and after a few months of beta testing, they just released DR DOS 9.0 Revision 1564. DR DOS dates back to 1988, when Digital Research shipped it as the sharper, more capable alternative to MS-DOS. Version 9.0 is a modern, all-new build, ready to run on everything from vintage PCs to today’s virtual machines. ↫ DR DOS website It comes with everything you’d expect of a DOS installation, and the company claims they focused on accuracy and compatibility for this release. They’re targeting retrocomputing and retrogaming enthusiasts, developers, and students and educators, which is about as much you can really do with DOS these days. It’s free, but not open source, so there’s no way to check the source code to figure out just how clean this supposed clean-room reimplementation really is – or how sloppy this is. I’m definitely a bit confused about this effort, since FreeDOS exists, and old DOS releases are widely and easily available, so I’m not entirely sure who this is for. Still, software doesn’t need a purpose, and if a bunch of people wanted to make this, that’s more than reason enough for it to exist.
 
@@ -1254,7 +1342,7 @@ AI does Apple better than Apple does AI
 
 ## [What's wrong with the carbon cycle?](https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel)
 
-via NPR Short Wave · 2026-12-14, updated 2026-12-18
+via NPR Short Wave · 2026-12-14, updated 2026-12-21
 
 Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist [Emily Zakem](https://carnegiescience.edu/dr-emily-zakem) introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that.
 
@@ -1354,13 +1442,13 @@ APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissio
 
 ## [Visually Antiquated Graphical User Environment: a new CDE fork](https://www.osnews.com/story/146604/visually-antiquated-graphical-user-environment-a-new-cde-fork/)
 
-via OS News · 2026-12-11, updated 2026-12-18
+via OS News · 2026-12-11, updated 2026-12-21
 
 My love for CDE is not a secret, and to this day I’ve been hoping for the ancient desktop to be properly modernised – within reason – to make it easier to use in a modern environment, and perhaps entice some people to write new Motif applications again. Motif has been getting some renewed attention lately, and now it’s CDE’s turn. VAGUE is a fork of the Common Desktop Environment (CDE) that is explicitly no-AI. It is a desktop environment that has been dragged, kicking and screaming, into the modern Linux/UNIX landscape. As such, it has a visual style that some may call “dated”, and its use of technology like X.org may be seen as “obsolete”, but for us, this is comfort and it is home. ↫ VAGUE’s website VAGUE – the Visually Antiquated Graphical User Environment – is barely out the door at this point, but it’s already seen some worthwhile contributions. It comes from the same general circles as the Motif news I linked to above, so I have faith this project will be more than just an abandoned repository and a stale website. CDE is still being developed, somewhat, but the pace is slow and it doesn’t seem the project is particularly interested in making any potentially breaking changes. I hope VAGUE can move beyond that, because I desperately want a CDE and Motif environment that can make use of some of the niceties of modern computing, like support for modern icon formats and various useful FreeDesktop standards, like .desktop files and menu standards to make managing applications easier. Beyond that, it’d be great to get some affordances for things like HiDPI displays. That’s all dreams for now, though, but one may hope.
 
 ## [Hiren’s BootCD PE 2.0 released](https://www.osnews.com/story/146601/hirens-bootcd-pe-2-0-released/)
 
-via OS News · 2026-12-11, updated 2026-12-18
+via OS News · 2026-12-11, updated 2026-12-21
 
 Apparently, Hiren’s BootCD is still being actively developed, and the project just released a a major new version. The new version, 2.0.0, released this week and is said to be a complete rebuild that moves the project to a newer Windows 11 PE foundation. Alongside that there’s a redesigned desktop UX, improved hardware compatibility, and several new diagnostic and recovery utilities. It brings a Taskbar, a classic Start menu, File Explorer and Control Panel, making it feel more like a traditional Windows installation. It should also automatically pick up regional settings, keyboard layout, display resolution and scaling from the installed Windows environment. ↫ Sayan Sen at Neowin Version 2.0 also brings vastly improved hardware support for things like networking devices, storage drivers, and more, that you really want working in a recovery environment. It also contain a ton of additional utilities, like tools to manage the Windows bootloader, examine crash dumps, remote desktops, and more. Of course, it contains various diagnostic tools, Sysinternals applications, and more. I seem to remember Hiren’s BootCD was a favourite among system administrators in Windows environments, so it’s great to see a new release after almost ten years. I like that it just boots to a desktop now, which is kind of neat for the PE environment it’s based on.
 
@@ -1640,7 +1728,7 @@ They ran CD-ROMs backwards, too
 
 ## [Two surprising ways your sleep changes your health](https://www.npr.org/2026/12/11/nx-s1-6069765/health-sleep-weight-loss)
 
-via NPR Short Wave · 2026-12-11, updated 2026-12-18
+via NPR Short Wave · 2026-12-11, updated 2026-12-21
 
 Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regularity. NPR health correspondent Will Stone shares more on why that may be a powerful predictor of health. Plus, we hear from health correspondent Maria Godoy on how sleep can change what we eat.
 
@@ -2068,7 +2156,7 @@ Data stuck in application silos holds up everything. And it really holds up AI s
 
 ## [The big problem with using AI in science](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt)
 
-via NPR Short Wave · 2026-12-09, updated 2026-12-18
+via NPR Short Wave · 2026-12-09, updated 2026-12-21
 
 In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
 
@@ -2278,7 +2366,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-20
+via Public AI blog · 2026-12-08, updated 2026-12-21
 
 Rethinking AI “progress” on our own terms
 
@@ -2350,7 +2438,7 @@ APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submission
 
 ## [Trouble hearing in a crowd? You might have ‘hidden’ hearing loss](https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise)
 
-via NPR Short Wave · 2026-12-08, updated 2026-12-18
+via NPR Short Wave · 2026-12-08, updated 2026-12-21
 
 Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
 
@@ -2678,7 +2766,7 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 ## [Fluffy stars, space rainbows, and the origin of carbon](https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa)
 
-via NPR Short Wave · 2026-12-07, updated 2026-12-18
+via NPR Short Wave · 2026-12-07, updated 2026-12-21
 
 Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
 
@@ -2776,7 +2864,7 @@ Parliamentary committee wants to know what supersized bit barns will mean for en
 
 ## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
 
-via NPR Short Wave · 2026-12-05, updated 2026-12-18
+via NPR Short Wave · 2026-12-05, updated 2026-12-21
 
 _Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
 
@@ -3002,7 +3090,7 @@ The reinstated Nvidia CEO's amnesia over important details did not sit well with
 
 ## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
 
-via NPR Short Wave · 2026-12-04, updated 2026-12-18
+via NPR Short Wave · 2026-12-04, updated 2026-12-21
 
 The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
 
@@ -3576,7 +3664,7 @@ AI-generated propaganda joins brain rot and rage bait in the linguistic hall of 
 
 ## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
 
-via NPR Short Wave · 2026-12-02, updated 2026-12-18
+via NPR Short Wave · 2026-12-02, updated 2026-12-21
 
 It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
 
@@ -3878,7 +3966,7 @@ Free firmware update adds aircraft tracking, while airport listings and larger r
 
 ## [Are mushroom supplements legit?](https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science)
 
-via NPR Short Wave · 2026-12-01, updated 2026-12-18
+via NPR Short Wave · 2026-12-01, updated 2026-12-21
 
 Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?
 
@@ -4118,7 +4206,7 @@ Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some u
 
 ## [Use your dreams to get unstuck \| Your Turn](https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious)
 
-via NPR Short Wave · 2026-11-30, updated 2026-12-18
+via NPR Short Wave · 2026-11-30, updated 2026-12-21
 
 Recently, we’ve been listening to NPR’s newest podcast, [Your Turn](https://www.npr.org/podcasts/g-s1-143389/your-turn-with-allison-aubrey). Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.
 
@@ -4173,40 +4261,4 @@ PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; 
 via The Register (UK I.T. News) · 2026-11-30
 
 PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!
-
-## [Windows Server 2028 axes WSUS, BIOS support; Windows 11 loses its Telnet client](https://www.osnews.com/story/146461/windows-server-2028-axes-wsus-bios-support-windows-11-loses-its-telnet-client/)
-
-via OS News · 2026-11-29, updated 2026-12-07
-
-Support for 32bit applications isn’t the only thing on the chopping block for Windows Server 2028 – in fact, there’s a long list of longstanding features that are getting the axe in this release. A lot of the removed features are deep cuts in the legacy department, such as WINS support, version 1 of the SMB protocol, MultiPoint Services, and more. Administrators of networks with legacy components might be affected, but I doubt any of these will impact many networks. Two other removed features might be a bit more impactful. Server 2028 marks the end of the road for legacy BIOS support, and from Server 2028 onward, every installation is going to require UEFI. I find it a bit more difficult to determine how many people this might affect. You’d think nobody uses BIOS-based servers anymore, but the enterprise hardware market is weird enough that there might still be recent-ish machines in this category. If you run your own Windows Update server to manage updates for Windows client machines, you’re going to be out of luck with Server 2028: Microsoft is removing WSUS, the server role that more or less serves as a local Windows Update server under your own control. For now, there’s no upgrade path or alternative offered by Microsoft, but they do state they are “invested in supporting these scenarios”. Meanwhile, the company also announced that it intends to remove the built-in Telnet client from Windows 11.
-
-## [Another NetBSD installation guide](https://www.osnews.com/story/146459/another-netbsd-installation-guide/)
-
-via OS News · 2026-11-29, updated 2026-12-07
-
-I’m still in the mood for more NetBSD guides. I set up NetBSD on my Acer Aspire One, but beyond that I’d like to install it perhaps on my primary laptop. I’m going to start with a VM first, and I’ll put the steps here. With my first NetBSD install, I followed How to Install NetBSD (2027 Edition) by tony, but not everything was super explained well and I deviated from a lot of the steps outside of the installation itself. So, I’ll try to point out options beyond the base install as well. ↫ Rachel (“Moose”) I hope the Americans among us had a great holiday weekend.
-
-## [NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/)
-
-via NASA breaking news · 2026-11-29, updated 2026-12-01
-
-NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday \[…\]
-
-## [Bus display knows its name, but not when any services are arriving](https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337)
-
-via The Register (UK I.T. News) · 2026-11-29
-
-The modern world is great: even bus stops can get stuck booting
-
-## [BOFH: I've started, so I'll blame someone else](https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478)
-
-via The Register (UK I.T. News) · 2026-11-29
-
-Our unfriendly neighborhood sysadmin takes the hot seat for two minutes
-
-## [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/)
-
-via NASA breaking news · 2026-11-29, updated 2026-12-01
-
-APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark \[…\]
 

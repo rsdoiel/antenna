@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Fri, 18 Dec 2026 19:00:10 GMT
+pubDate: Sun, 20 Dec 2026 22:47:46 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sat, 19 Dec 2026 14:54:45 GMT
-itemCount: 8
+dateModified: Mon, 21 Dec 2026 14:53:55 GMT
+itemCount: 9
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [Nemesis at Raynham Parva](https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva)
+
+via Standard Books · 2026-12-20
+
+A recently retired chief constable is drawn into the investigation of a sudden spate of murders, only to find himself and his family embroiled in a more sinister plot.
 
 ## [Outdoor Pastimes of an American Hunter](https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter)
 
