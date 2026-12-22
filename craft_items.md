@@ -1,14 +1,30 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Mon, 21 Dec 2026 08:00:00 GMT
+pubDate: Mon, 21 Dec 2026 17:17:42 GMT
 aggregateOf: "craft.md"
-dateModified: Mon, 21 Dec 2026 14:52:03 GMT
-itemCount: 38
+dateModified: Tue, 22 Dec 2026 14:52:31 GMT
+itemCount: 39
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [What Splitting Firewood Teaches a Woodworker](https://www.popularwoodworking.com/editors-blog/what-splitting-firewood-teaches-a-woodworker/)
+
+via Popular Woodworking · 2026-12-21
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/18095648/img_0116-1024x768.jpeg)On a cold December morning, I reached for my lined work pants for the first time this season. I wear my unlined Duluth pants through most of the year, but...
+
+[Source](https://www.popularwoodworking.com/editors-blog/what-splitting-firewood-teaches-a-woodworker/)
+
+## [Temple Tool Replacement Plane Blades](https://www.popularwoodworking.com/toolreviews/temple-tool-replacement-plane-blades/)
+
+via Popular Woodworking · 2026-12-21
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/21100633/newtools-4-copy-1024x768.jpg)Tool: Replacement Plane Blade — Japanese Laminated Blue Paper Steel Shop Now Manufacturer: Temple Tool MSRP: $129 Over the last several years, Temple Tool Co. has been bringing high-quality, Japanese-made tools...
+
+[Source](https://www.popularwoodworking.com/toolreviews/temple-tool-replacement-plane-blades/)
 
 ## [Revisiting ‘The Long Night’](https://blog.lostartpress.com/2026/12/21/revisiting-the-long-night/)
 
@@ -30,7 +46,7 @@ I’m working on the last item that will occupy a noticeable footprint in my kit
 
 ## [The Splinter Report: December 18th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
 
-via Popular Woodworking · 2026-12-18
+via Popular Woodworking · 2026-12-18, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18150346/splinter-report-12-18-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved cherub head and...
 
@@ -38,7 +54,7 @@ via Popular Woodworking · 2026-12-18
 
 ## [Wood: The Final Frontier](https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/)
 
-via Popular Woodworking · 2026-12-18
+via Popular Woodworking · 2026-12-18, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18123808/ajblog-1280-image-copy-1024x841.jpg)Astronauts aboard the International Space Station deployed Lignosat in December 2024, making it the first wooden satellite ever successfully launched Long-time readers will know that my mind is sometimes out...
 
@@ -46,7 +62,7 @@ via Popular Woodworking · 2026-12-18
 
 ## [A Fabulous Brush-On / Wipe-On Finish](https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/)
 
-via Popular Woodworking · 2026-12-17, updated 2026-12-18
+via Popular Woodworking · 2026-12-17, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/aw_13357_001-1024x768.jpg)A Disposable Brush And A Few Rags Build An Awesome Finish. Finishing is a challenging aspect of woodworking. There are many finishing materials and methods of application; within a single...
 
@@ -54,7 +70,7 @@ via Popular Woodworking · 2026-12-17, updated 2026-12-18
 
 ## [8 Tips for Milling Rough Lumber](https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-18
+via Popular Woodworking · 2026-12-16, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2009/10/16111059/aw06may_123_53_003-copy-1024x768.jpg)Get the best yield from the least-expensive wood. Cut Big Boards into Small Pieces You might think the best strategy for milling rough lumber is to flatten as large a piece...
 
@@ -62,7 +78,7 @@ via Popular Woodworking · 2026-12-16, updated 2026-12-18
 
 ## [Clamping Edges with Wedges](https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-18
+via Popular Woodworking · 2026-12-16, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2021/12/16104039/0810-trx-edgewedgeclamp-copy-1024x1024.jpg)I made a built-in bookcase for my daughter that required attaching the face frame after installing the case. I didn’t want to mar the face frame with nail holes, but...
 
@@ -70,7 +86,7 @@ via Popular Woodworking · 2026-12-16, updated 2026-12-18
 
 ## [The Mystery Puzzle Mallet](https://www.popularwoodworking.com/projects/its-a-mystery/)
 
-via Popular Woodworking · 2026-12-15, updated 2026-12-18
+via Popular Woodworking · 2026-12-15, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10151156/1204-mallet-3-01-1-1024x768.jpg)_This puzzle mallet is seemingly made by magic._
 
@@ -93,7 +109,7 @@ Legend has it that Abraham Lincoln invented this mysterious mallet. The trouble 
 
 ## [Grex P635L 23ga Headless Pinner Review](https://www.popularwoodworking.com/toolreviews/grex-p635l-23ga-headless-pinner-review/)
 
-via Popular Woodworking · 2026-12-15, updated 2026-12-18
+via Popular Woodworking · 2026-12-15, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/15103643/newtools-copy-1024x768.jpg)Tool: P635L 23ga Headless Pinner Shop Now Manufacturer: Grex MSRP: $218 One of my favorite fasteners in the shop is the humble 23-gauge pin nail. They’re small, inconspicuous, and solve all...
 
@@ -101,7 +117,7 @@ via Popular Woodworking · 2026-12-15, updated 2026-12-18
 
 ## [Kick the Can](https://www.popularwoodworking.com/woodworking-mistakes/kick-the-can/)
 
-via Popular Woodworking · 2026-12-14, updated 2026-12-18
+via Popular Woodworking · 2026-12-14, updated 2026-12-21
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_15619_001-1024x652.jpg)Kick the Can When I was a boy, my dad taught me a great way to re-seal a can of stain. He would place the open can on the floor...
 
@@ -304,12 +320,4 @@ via Popular Woodworking · 2026-12-01, updated 2026-12-07
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/01102455/december-to-remember-1024x768.png)
 
 [Source](https://www.popularwoodworking.com/article/december-to-remember-2026/)
-
-## [22 Great DIY Woodworking Gift Ideas](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
-
-via Popular Woodworking · 2026-11-30, updated 2026-12-07
-
-![](https://media.popularwoodworking.com/app/uploads/2018/11/26130913/aw05feb_113_52_043-1024x819.jpg)There’s something undeniably special about a gift made by hand; especially when it’s crafted from wood. DIY woodworking gifts are a way to share your skill, creativity, and time with...
-
-[Source](https://www.popularwoodworking.com/article/great-woodworking-gifts/)
 

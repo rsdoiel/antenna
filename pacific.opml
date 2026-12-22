@@ -2,13 +2,13 @@
 <opml version="2.0">
     <head>
         <title>Pacific</title>
-        <dateCreated>25 Nov 26 10:33 -0800</dateCreated>
+        <dateCreated>22 Dec 26 06:53 -0800</dateCreated>
     </head>
     <body>
         <outline text="CDR Salamander" type="rss" xmlUrl="https://cdrsalamander.substack.com/feed" htmlUrl="https://cdrsalamander.substack.com,https://cdrsalamander.substack.com/feed" description="National security, maritime challenges, naval issues with a flavoring of other things I find interesting. " url="https://cdrsalamander.substack.com/feed"></outline>
         <outline text="CNA" type="rss" xmlUrl="https://feeds.feedburner.com/rsscna/engnews/" htmlUrl="https://focustaiwan.tw/news" description="As Taiwan&#39;s national news agency, Focus Taiwan (focustaiwan.tw) to provide real-time news related to Taiwan to the English-reading public at home and abroad."></outline>
         <outline text="De Spiegel" type="rss" xmlUrl="https://www.spiegel.de/schlagzeilen/index.rss" htmlUrl="https://www.spiegel.de/,https://www.spiegel.de/schlagzeilen/index.rss" description="Deutschlands führende Nachrichtenseite. Alles Wichtige aus Politik, Wirtschaft, Sport, Kultur, Wissenschaft, Technik und mehr." url="https://www.spiegel.de/schlagzeilen/index.rss"></outline>
-        <outline text="FSM Development Bank News" type="rss" xmlUrl="http://www.fsmdb.fm/feed/" htmlUrl="https://www.fsmdb.fm,https://www.fsmdb.fm/feed/" description="FSM Development Bank" url="https://www.fsmdb.fm/feed/"></outline>
+        <outline text="FSM Development Bank News" type="rss" xmlUrl="http://www.fsmdb.fm/feed/" htmlUrl="https://fsmdb.fm,https://fsmdb.fm/feed/" description="FSM Development Bank" url="https://fsmdb.fm/feed/"></outline>
         <outline text="FSM National Government" type="rss" xmlUrl="https://gov.fm/feed/" htmlUrl="https://gov.fm,https://gov.fm/feed/" description="FSM Government" url="https://gov.fm/feed/"></outline>
         <outline text="HIKI NŌ ON PBS HAWAIʻI" type="rss" xmlUrl="https://www.pbshawaii.org/programs/hiki-no/feed/" htmlUrl="https://www.pbshawaii.org/programs/hiki-no/,https://www.pbshawaii.org/programs/hiki-no/feed/" description="Home is here." url="https://www.pbshawaii.org/programs/hiki-no/feed/"></outline>
         <outline text="Hawai&#39;i Pacific Review (HPU Literary Magazine)" type="rss" xmlUrl="https://hawaiipacificreview.org/feed/" htmlUrl="https://hawaiipacificreview.org,https://hawaiipacificreview.org/feed/" description="Literary Journal of Hawaii Pacific University" url="https://hawaiipacificreview.org/feed/"></outline>

@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Sun, 20 Dec 2026 22:47:46 GMT
 aggregateOf: "ebooks.md"
-dateModified: Mon, 21 Dec 2026 14:53:55 GMT
-itemCount: 9
+dateModified: Tue, 22 Dec 2026 14:54:19 GMT
+itemCount: 8
 generator: antenna/0.2.3
 ---
 
@@ -54,13 +54,7 @@ A collection of children’s poems dedicated to and prominently featuring the au
 
 ## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
 
-via Standard Books · 2026-12-01, updated 2026-12-15
+via Standard Books · 2026-12-01, updated 2026-12-21
 
 The union of two young lovers is threatened by a scheming monk.
-
-## [An Enquiry Concerning the Principles of Morals](https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals)
-
-via Standard Books · 2026-11-30
-
-Philosopher David Hume argues that the general principles of morality are to be understood not in terms of reason but rather in terms of the “sentiment of humanity.”
 

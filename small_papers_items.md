@@ -1,18 +1,28 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Sat, 19 Dec 2026 13:00:00 GMT
+pubDate: Mon, 21 Dec 2026 23:21:46 GMT
 aggregateOf: "small_papers.md"
-dateModified: Mon, 21 Dec 2026 14:53:52 GMT
-itemCount: 75
+dateModified: Tue, 22 Dec 2026 14:54:16 GMT
+itemCount: 74
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides)
+
+via Long Beach Post · 2026-12-21
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140658/21nov26-sandbag-7944-370775-fiyb36sh-270789-PfzIY3jU-1024x686.jpg)
+
+Some of the year’s highest tides will arrive this week, threatening to flood low-lying neighborhoods like Naples.
+
+The post [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported)
 
-via Long Beach Post · 2026-12-19
+via Long Beach Post · 2026-12-19, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/17125323/081825-fresno-city-college-lv-cm-14-059091-v3pblm7b-073161-xsu5m771-1024x682.webp)
 
@@ -22,7 +32,7 @@ The post [Financial aid scams may be costing California community colleges more 
 
 ## [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-19
+via Long Beach Post · 2026-12-18, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18152221/airport-ice-protest-2-010462-rqxbst43-343533-qG9oKpCw-1024x683.jpg)
 
@@ -42,7 +52,7 @@ The post [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s
 
 ## [Hit-and-run driver showed ‘wanton disregard for human life’ and will now face a murder charge, prosecutors say](https://lbpost.com/news/song-tate-hit-and-run-murder-charge-driver-bail)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-19
+via Long Beach Post · 2026-12-18, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155122/img-4935-896366-djvjijah-712616-UfU3xlFE-1024x768.jpeg)
 
@@ -52,7 +62,7 @@ The post [Hit-and-run driver showed ‘wanton disregard for human life’ and wi
 
 ## [Newsom’s homelessness task force hasn’t cleared an encampment since 2025](https://lbpost.com/news/state/homeless-task-force-hasnt-cleared-encampments-since-2025)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-19
+via Long Beach Post · 2026-12-18, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18081212/121626-task-force-jch-ap-cm-01-017317-rtyqzrm1-795248-qzG5NbGe-1024x682.jpg)
 
@@ -62,7 +72,7 @@ The post [Newsom’s homelessness task force hasn’t cleared an encampment sinc
 
 ## [Families in the 90813 ZIP code can get free Christmas gifts at this holiday festival in Gumbiner Park](https://lbpost.com/news/christmas-gift-giveaway-gumbiner-park-90813)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-19
+via Long Beach Post · 2026-12-17, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/12/16140916/Screenshot-2023-12-16-at-1.00.19-PM-1024x738.png)
 
@@ -72,7 +82,7 @@ The post [Families in the 90813 ZIP code can get free Christmas gifts at this ho
 
 ## [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-19
+via Long Beach Post · 2026-12-17, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/09151008/9094378725-01-645385-ilnre6pl-925176-BJWQwQ4c-1024x532.jpg)
 
@@ -82,7 +92,7 @@ The post [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-p
 
 ## [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-19
+via Long Beach Post · 2026-12-17, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/03/18163749/18mar24-resident-9-961427-qqlzkzuj-384022-jO2rrtLS-1024x718.jpg)
 
@@ -156,7 +166,7 @@ The post [Defensores públicos de L.A., ACLU y una coalición urgen al fiscal Ho
 
 ## [Runoff from the Lineage warehouse fire spiked bacteria levels in the LA River](https://lbpost.com/news/runoff-from-the-lineage-warehouse-fire-spiked-bacteria-levels-in-the-la-river)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-19
+via Long Beach Post · 2026-12-17, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16212835/d25a8740-scaled-670374-a74ueln3-553103-AvDP2uYP-1024x683.webp)
 
@@ -194,7 +204,7 @@ The post [Burbank Senior elegido para el Programa de la Juventud del Senado de E
 
 ## [LA County deputy public defenders say crushing workloads are denying their clients justice](https://lbpost.com/news/public-defenders-workload-overwhelemed-la-county)
 
-via Long Beach Post · 2026-12-16, updated 2026-12-19
+via Long Beach Post · 2026-12-16, updated 2026-12-21
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/16062416/pub-def-scprbrightspotcdn-931846-wcpxkgdl-945081-XkRLDwRK-1024x676.webp)
 
@@ -711,24 +721,4 @@ via Long Beach Post · 2026-12-01, updated 2026-12-04
 Here’s some advice if you find yourself in a tricky situation.
 
 The post [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare)
-
-via Long Beach Post · 2026-11-30, updated 2026-12-03
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/01080248/ea147b7f-8a78-49bc-a7f4-244eb0d5f4ef-308506-evu2hngt-764046-lAJUncqq-1024x610.jpg)
-
-Thunderstorms, hail, waterspouts and rainfall rates of up to two inches per hour are all possible, forecasters say.
-
-The post [Long Beach braces for a fast, fierce storm that could bring a month’s rain in a day](https://lbpost.com/news/el-nino/storm-long-beach-forecast-thunder-how-to-prepare) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do)
-
-via Long Beach Post · 2026-11-30, updated 2026-12-03
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/30122255/hydrant-theftjpg-275852-ccpd81wz-271274-nb8aqq4q-scaled-e1796070232849-1024x641.jpg)
-
-Here’s what to do if you notice a fire hydrant missing in your neighborhood.
-
-The post [People are stealing fire hydrants. Dozens have gone missing from Long Beach streets](https://lbpost.com/news/crime/people-stealing-fire-hydrants-missing-what-to-do) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

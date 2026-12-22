@@ -1,14 +1,38 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Mon, 21 Dec 2026 11:05:55 GMT
+pubDate: Mon, 21 Dec 2026 22:24:15 GMT
 aggregateOf: "libraries.md"
-dateModified: Mon, 21 Dec 2026 14:52:17 GMT
-itemCount: 89
+dateModified: Tue, 22 Dec 2026 14:52:46 GMT
+itemCount: 88
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
+
+via Internet Archive Blog · 2026-12-21
+
+As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
+
+The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/)
+
+via Internet Archive Blog · 2026-12-21
+
+The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
+
+The post [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/)
+
+via Library Jounral · 2026-12-21
+
+From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from \[…\]
+
+The post [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
 
 ## [Rogue Scholar has become a membership organization](https://blog.front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/)
 
@@ -26,7 +50,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-21
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-22
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -72,13 +96,13 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-21
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-22
 
 A monthly guide to writing on records, evidence and AI
 
 ## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
 
-via Library Jounral · 2026-12-16
+via Library Jounral · 2026-12-16, updated 2026-12-21
 
 Note: The EPA’s archive site will be taken offline on December 31, 2026.  EPA Archive Search from the Internet Archive’s Wayback Labs provides access by page title, name, and web address to over 2.5 million EPA web pages. Additionally. over 2.4 million can also be searched by the text found on the web page or \[…\]
 
@@ -265,7 +289,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-21
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-22
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -279,7 +303,7 @@ The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-i
 
 ## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
 
-via Internet Archive Blog · 2026-12-14
+via Internet Archive Blog · 2026-12-14, updated 2026-12-21
 
 When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
 
@@ -287,7 +311,7 @@ The post [Coming January 1: A Culinary Classic Enters the Public Domain](https:/
 
 ## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-16
+via Library Jounral · 2026-12-14, updated 2026-12-21
 
 The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
 
@@ -303,7 +327,7 @@ The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-cont
 
 ## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-16
+via Library Jounral · 2026-12-14, updated 2026-12-21
 
 From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
 
@@ -325,13 +349,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-21
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-22
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-16
+via Library Jounral · 2026-12-11, updated 2026-12-21
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -349,7 +373,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-16
+via Library Jounral · 2026-12-11, updated 2026-12-21
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -480,7 +504,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-21
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-22
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -554,7 +578,7 @@ Much of the repository community works together through video calls, mailing lis
 
 ## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
 
-via Internet Archive Blog · 2026-12-09, updated 2026-12-14
+via Internet Archive Blog · 2026-12-09, updated 2026-12-21
 
 Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
 
@@ -562,7 +586,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-16
+via Library Jounral · 2026-12-09, updated 2026-12-21
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -586,7 +610,7 @@ The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scient
 
 ## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-16
+via Library Jounral · 2026-12-09, updated 2026-12-21
 
 The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
 
@@ -630,7 +654,7 @@ Crossref is a not-for-profit membership organisation that runs open infrastructu
 
 ## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-16
+via Library Jounral · 2026-12-08, updated 2026-12-21
 
 From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
 
@@ -646,7 +670,7 @@ The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit
 
 ## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
 
-via Library Jounral · 2026-12-08, updated 2026-12-16
+via Library Jounral · 2026-12-08, updated 2026-12-21
 
 New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
 
@@ -704,7 +728,7 @@ The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-in
 
 ## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
 
-via Internet Archive Blog · 2026-12-07, updated 2026-12-14
+via Internet Archive Blog · 2026-12-07, updated 2026-12-21
 
 In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
 
@@ -965,7 +989,7 @@ The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)
 
 ## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-14
+via Internet Archive Blog · 2026-12-01, updated 2026-12-21
 
 Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
 
@@ -1001,7 +1025,7 @@ The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0
 
 ## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
 
-via Internet Archive Blog · 2026-12-01, updated 2026-12-14
+via Internet Archive Blog · 2026-12-01, updated 2026-12-21
 
 The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
 
@@ -1062,34 +1086,4 @@ Have you made the move to Metadata Manager already and would like to share your 
 1. Bowman, S. (2021). Next steps for Content Registration. Crossref. [https://doi.org/10.64000/30vzx-r5x16](https://doi.org/10.64000/30vzx-r5x16)
 2. Stoll, L. (2026). Registering rich metadata for books, chapters, reports, dissertations, and updates just got easier. Crossref. [https://doi.org/10.64000/8pqqa-kg818](https://doi.org/10.64000/8pqqa-kg818)
 3. Cousijn, H., Hendricks, G., Ofiesh, L., Tkaczyk, D. (2026). Investing $4.9 million of our surplus in rebuilding the Crossref system. Crossref. [https://doi.org/10.64000/enn8e-31771](https://doi.org/10.64000/enn8e-31771)
-
-## [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/)
-
-via Association of Research Libraries News · 2026-11-30, updated 2026-12-17
-
-Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
-
-via SciELO in Perspective · 2026-11-30, updated 2026-12-11
-
-Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
-
-The post [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
-
-## [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/)
-
-via Scholarly Kitchen · 2026-11-30, updated 2026-12-18
-
-STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
-
-The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
-
-via Open Citation blog at Hypotheses.org · 2026-11-30, updated 2026-12-02
-
-“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)
 

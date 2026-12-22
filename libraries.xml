@@ -5,10 +5,58 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>21 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>22 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation</title>
+      <link>https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/</link>
+      <description>
+        <![CDATA[<p>As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting [&#8230;]</p>
+        <p>The post <a href="https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/">Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
+      </description>
+      <source:markdown>As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
+
+The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
+      <dc:creator>Mark Graham</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31374</guid>
+      <category>Announcements</category>
+      <category>Wayback Machine - Web Archive</category>
+      <pubDate>Mon, 21 Dec 2026 22:24:15 +0000</pubDate>
+    </item>    <item>
+      <title>LISTEN: Legal Risks in Web Preservation</title>
+      <link>https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/</link>
+      <description>
+        <![CDATA[<p>The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content [&#8230;]</p>
+        <p>The post <a href="https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/">LISTEN: Legal Risks in Web Preservation</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
+      </description>
+      <source:markdown>The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
+
+The post [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
+      <dc:creator>Chris Freeland</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31363</guid>
+      <category>Wayback Machine - Web Archive</category>
+      <pubDate>Mon, 21 Dec 2026 18:24:46 +0000</pubDate>
+    </item>    <item>
+      <title>National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”</title>
+      <link>https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/</link>
+      <description>
+        <![CDATA[<p>From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from [&#8230;]</p>
+        <p>The post <a href="https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/">National Library of Korea: &#8220;Old Newspapers Become Games, AI Recommends Books&#8230; How Library Data is Changing Everyday Life&#8221;</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
+      </description>
+      <source:markdown>From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from \[…\]
+
+The post [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
+      <dc:creator>Gary Price</dc:creator>
+      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169418</guid>
+      <category>Companies (Publishers/Vendors)</category>
+      <category>Data Files</category>
+      <category>Libraries</category>
+      <category>National Libraries</category>
+      <category>News</category>
+      <category>Publishing</category>
+      <pubDate>Mon, 21 Dec 2026 14:57:35 +0000</pubDate>
+    </item>    <item>
       <title>Rogue Scholar has become a membership organization</title>
       <link>https://blog.front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/</link>
       <description>
@@ -2176,88 +2224,6 @@ Have you made the move to Metadata Manager already and would like to share your 
       <dc:creator>Lena Stoll</dc:creator>
       <guid isPermaLink="false">cid://https://www.crossref.org/blog/the-web-deposit-form-is-planning-its-retirement/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>ARL Daily Intelligence (November 30–December 3)</title>
-      <link>https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/</link>
-      <description>
-        <![CDATA[<p>Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...</p>
-        <p>The post <a href="https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/">ARL Daily Intelligence (November 30–December 3)</a> appeared first on <a href="https://www.arl.org">Association of Research Libraries</a>.</p>]]>
-      </description>
-      <source:markdown>Last Updated on December 3, 2026, 3:22 pm ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (November 30–December 3)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-november-30-december-3/) appeared first on [Association of Research Libraries](https://www.arl.org).</source:markdown>
-      <dc:creator>Kaylyn Groves, ARL, and Gary Price, infoDOCKET</dc:creator>
-      <guid isPermaLink="false">cid://https://www.arl.org/?p=50643</guid>
-      <category>ARL Daily Intelligence</category>
-      <pubDate>Mon, 30 Nov 2026 21:31:12 +0000</pubDate>
-    </item>    <item>
-      <title>A pioneer in open access, Chile consolidates its leadership with the open science law</title>
-      <link>https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/</link>
-      <description>
-        <![CDATA[<p>Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. <span class="ellipsis">&#8230;</span> <span class="more-link-wrap"><a href="https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/" class="more-link"><span>Read More &#8594;</span></a></span></p>
-        <p>The post <a href="https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/">A pioneer in open access, Chile consolidates its leadership with the open science law</a> first appeared on <a href="https://blog.scielo.org/en">SciELO in Perspective</a>.</p>]]>
-      </description>
-      <source:markdown>Chile’s new law on technology and knowledge transfer is also an open science law. Its implementation offers an opportunity to examine the relationship between obligations to make knowledge openly available, research funding and evaluation instruments, and mechanisms for accountability to Congress. …[Read More →](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/)
-
-The post [A pioneer in open access, Chile consolidates its leadership with the open science law](https://blog.scielo.org/en/2026/11/30/a-pioneer-in-open-access-chile-consolidates-its-leadership-with-the-open-science-law/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).</source:markdown>
-      <dc:creator>Ricardo Concha</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.scielo.org/en/?p=6029</guid>
-      <category>Analysis</category>
-      <category>Internationalization</category>
-      <category>Open Science</category>
-      <category>Science Communication</category>
-      <pubDate>Mon, 30 Nov 2026 18:00:14 +0000</pubDate>
-    </item>    <item>
-      <title>From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/</link>
-      <description>
-        <![CDATA[<p>STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.</p>
-        <p>The post <a href="https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/">From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text</a> appeared first on <a href="https://scholarlykitchen.sspnet.org">The Scholarly Kitchen</a>.</p>]]>
-      </description>
-      <source:markdown>STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible.
-
-The post [From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text](https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).</source:markdown>
-      <dc:creator>Beth Richard, Lorna Notsch, Hong Zhou</dc:creator>
-      <guid isPermaLink="false">cid://https://scholarlykitchen.sspnet.org/?p=63389</guid>
-      <category>Diversity, Equity, Inclusion, and Accessibility</category>
-      <category>Infrastructure</category>
-      <category>Innovation</category>
-      <category>Research</category>
-      <category>Tools</category>
-      <category>User Experience</category>
-      <category>Accessibility</category>
-      <category>alt-text</category>
-      <category>alternative text</category>
-      <category>image accessibility</category>
-      <category>image description</category>
-      <category>industry best practices</category>
-      <category>STM Alt Text Group</category>
-      <pubDate>Mon, 30 Nov 2026 10:30:27 +0000</pubDate>
-    </item>    <item>
-      <title>Director’s cut #2: a mission, lots of artefacts</title>
-      <link>https://opencitations.hypotheses.org/4403</link>
-      <description>
-        <![CDATA[“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) &#8230; <a href="https://opencitations.hypotheses.org/4403" class="more-link">Continue reading <span class="screen-reader-text">Director’s cut #2: a mission, lots of artefacts</span></a>]]>
-      </description>
-      <source:markdown>“Director’s cut” is a new bimonthly blog series launched on the OpenCitations blog to share the Director’s point of view on the hidden work happening within our infrastructure. OpenCitations’ mission states explicitly that one of its distinctive marks and founding principles is that everything we provide – data, services and software – is open and free, and will stay as such forever. OpenCitations makes what it offers available equitably to all interested parties at no cost, regardless of whether the user (e.g. an institution) … [Continue reading Director’s cut #2: a mission, lots of artefacts](https://opencitations.hypotheses.org/4403)</source:markdown>
-      <dc:creator>Silvio Peroni</dc:creator>
-      <guid isPermaLink="false">cid://https://opencitations.hypotheses.org/?p=4403</guid>
-      <category>Bibliographic references</category>
-      <category>Citations as First-Class Data Entities</category>
-      <category>Data publication</category>
-      <category>Director&#39;s cut</category>
-      <category>Open Citations</category>
-      <category>Open Science</category>
-      <category>OpenCitations</category>
-      <category>OpenCitations Indexes</category>
-      <category>OpenCitations Meta</category>
-      <category>LODE</category>
-      <category>membership</category>
-      <category>mission statement</category>
-      <category>Open Citation Corpus</category>
-      <category>SKG-IF</category>
-      <category>SPAR ontologies</category>
-      <pubDate>Mon, 30 Nov 2026 08:34:38 +0000</pubDate>
     </item>
   </channel>
 </rss>

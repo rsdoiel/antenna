@@ -1,18 +1,55 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Mon, 21 Dec 2026 06:59:44 GMT
+pubDate: Tue, 22 Dec 2026 06:35:23 GMT
 aggregateOf: "journalism.md"
-dateModified: Mon, 21 Dec 2026 14:52:09 GMT
-itemCount: 404
+dateModified: Tue, 22 Dec 2026 14:52:36 GMT
+itemCount: 400
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Five Things: UCLA women’s basketball’s 3-game losing streak](https://dailybruin.com/2026/12/21/five-things-ucla-womens-basketballs-3-game-losing-streak/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+
+No. 14 UCLA women’s basketball (10-3, 1-0 Big Ten) took home three straight losses for the first time since the 2022-23 season after falling to No.
+
+## [Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first](https://dailybruin.com/2026/12/21/mayor-nithya-raman-has-big-goals-for-la-shell-have-to-face-its-bureaucracy-first/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+
+Nithya Raman took over Los Angeles’ city hall Dec. 14, boasting an extensive agenda that experts said could face obstacles in its enactment over the next four years.
+
+## [UCLA men’s basketball looks to uphold undefeated home record against UC Riverside](https://dailybruin.com/2026/12/21/ucla-mens-basketball-looks-to-uphold-undefeated-home-record-against-uc-riverside/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+
+Deep into December, both holiday cheer and the men’s college basketball season are in full swing.
+But now, the Bruins’ neighbors from the Inland Empire have the chance to fill Westwood’s stockings with lumps of coal.
+
+## [UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS](https://dailybruin.com/2026/12/21/ucla-mens-soccer-players-francis-bonsu-logan-hall-drafted-to-mls/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+
+Over two weeks after the conclusion of UCLA men’s soccer’s season, two players who donned the blue and gold were selected in the MLS SuperDraft 2027 on Monday afternoon.
+
+## [Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students](https://dailybruin.com/2026/12/21/why-californians-still-cant-play-online-casino-games-and-what-canadas-rules-show-students/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+
+Ask a room full of UCLA students whether online casinos are legal in California, and the answers will probably range from a confident yes to a shrug.
+
+## [Why Our Brains Love a Near Miss: The Psychology of Almost Winning](https://dailybruin.com/2026/12/21/near-miss-psychology-why-almost-winning-motivates-us/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+
+**Psychologists have spent years studying the impact of a near miss on human behavior, and it goes a long way toward explaining why losing can sometimes leave us more determined to try again.**
+
 ## [Gallery: John Summit lights up Los Angeles to close out ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/20/gallery-john-summit-lights-up-los-angeles-to-close-out-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
 
 DJ and producer John Summit performed at the Los Angeles Memorial Coliseum to close out his “CTRL ESCAPE North America Tour” on Dec. 11 and 12.
 
@@ -24,14 +61,14 @@ via The Sundail (CSUN Student Newspaper) · 2026-12-21
 
 ## [UCLA women’s basketball commits 28 turnovers in 63-52 loss to Texas](https://dailybruin.com/2026/12/20/ucla-womens-basketball-commits-28-turnovers-in-63-52-loss-to-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
 
 _This post was updated Dec. 20 at 6:25 p.m._
 The last time coach Cori Close’s side lost three games in a row, former Bruin Kiki Rice was a freshman.
 
 ## [Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program](https://dailybruin.com/2026/12/20/bergfelds-beat-incoming-coach-megan-moenoa-can-save-a-stumbling-womens-volleyball-program/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
 
 Most people wouldn’t associate TV-like drama with collegiate sports.
 But in Los Angeles, the current women’s volleyball scene is comparable to a soap opera.
@@ -39,28 +76,28 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
 
 ## [UCLA women’s basketball falls to South Carolina in first losing streak since 2023](https://dailybruin.com/2026/12/19/ucla-womens-basketball-falls-to-south-carolina-in-first-losing-streak-since-2023/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
 
 _This post was updated Dec. 19 at 9:07 p.m._
 Forward Joyce Edwards walked away from the 2026 NCAA national championship with eight points and a loss.
 
 ## [Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac](https://dailybruin.com/2026/12/19/jaylen-pettys-hot-hand-fuels-ucla-mens-basketballs-114-46-win-over-quinnipiac/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
 
 Returning to Pauley Pavilion for the first time in just over two weeks, it was a next-man-up mentality for the Bruins.
 Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday – being ruled out prior to the game for precautionary reasons, No.
 
 ## [‘Dune: Part Three’ delivers another triumph of space opera](https://dailybruin.com/2026/12/19/dune-part-three-delivers-another-triumph-of-space-opera/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
 
 Warning: Spoilers ahead.
 A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dune: Part Three” proves that breakup flicks can be equally devastating in outer space.
 
 ## [‘Avengers: Doomsday’ is all spectacle and no substance](https://dailybruin.com/2026/12/18/avengers-doomsday-is-all-spectacle-and-no-substance/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
 
 Warning: Spoilers ahead
 The multiverse is an abomination. All hail God Emperor Doom for finally putting an end to it.
@@ -68,20 +105,20 @@ In “Avengers: Doomsday,” directors Anthony Russo and Joe Russo pit Robert Do
 
 ## [Scouting Report: UCLA women’s basketball vs. Texas](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-texas-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
 
 _This post was updated Dec. 19 at 9:05 p.m._
 No. 10 UCLA women’s basketball (10-2, 1-0 Big Ten) will face No. 3 Texas (14-0) on Sunday at the Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Scouting Report: UCLA women’s basketball vs. South Carolina](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-south-carolina-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
 
 No. 10 UCLA women’s basketball (10-1, 1-0 Big Ten) is set to face No. 1 South Carolina (13-0) Saturday at Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Star defensive back Scooter Jackson re-signs with UCLA football](https://dailybruin.com/2026/12/18/star-defensive-back-scooter-jackson-re-signs-with-ucla-football/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
 
 One of the country’s premier secondary specialists returns to Westwood.
 Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, On3 reported Friday afternoon.
@@ -238,7 +275,7 @@ Change is a dialectic process. When real-world factors or transformative inventi
 
 ## [UCLA women’s basketball seeks bounce-back weekend against South Carolina, Texas](https://dailybruin.com/2026/12/17/ucla-womens-basketball-seeks-bounce-back-weekend-against-south-carolina-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-22
 
 The last team to beat the Bruins before Wednesday is waiting in Las Vegas.
 So is the team the Bruins beat for a national championship.
@@ -366,7 +403,7 @@ Last year, I predicted that journalists would start asking what it really means 
 
 ## [Offensive woes snap Bruins’ 41-game win streak in 65-56 loss to Blue Devils](https://dailybruin.com/2026/12/16/offensive-woes-snap-bruins-41-game-win-streak-in-65-56-loss-to-blue-devils/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-22
 
 _This post was updated Dec. 16 at 8:55 p.m._
 The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
@@ -494,7 +531,7 @@ In 2027, the news organizations with the biggest advantage will be the ones that
 
 ## [‘Belittled, berated, blamed’: In unsealed report, UCLA employees allege vice chancellor abused staff and funds](https://dailybruin.com/2026/12/16/belittled-berated-blamed-in-unsealed-report-ucla-employees-allege-vice-chancellor-abused-staff-and-funds/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-22
 
 _This post was updated Dec. 17 at 2:50 p.m._
 Employees alleged that UCLA’s vice chancellor for strategic communications belittled them, threw objects at them, used them to complete her personal errands, directed consulting firms paid hundreds of thousands of dollars to complete internal tasks meant for UCLA employees and failed to keep track of spending for Chancellor Julio Frenk’s June 2025 inauguration, according to a December 2025 internal investigative report obtained by the Daily Bruin.
@@ -502,7 +539,7 @@ Mary Osako – who has been in her role since 2019 – likely violated UC polici
 
 ## [Scouting Report: UCLA’s women’s basketball vs. Duke](https://dailybruin.com/2026/12/15/scouting-report-uclas-womens-basketball-vs-duke/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-21
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-16, updated 2026-12-22
 
 No. 10 UCLA women’s basketball (10-0, 1-0 Big Ten) will face off against No. 16 Duke (6-3, 0-1 ACC) on Wednesday at Mortgage Matchup Center in Phoenix as part of the Scripps Sports Women’s Basketball Showcase.
 
@@ -2589,70 +2626,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
 
 Immigrant students have started to disappear from California’s K-12 public classrooms.
 In the 2025-26 school year, 8,178 fewer immigrant students enrolled in California schools than in 2024-25.
-
-## [California’s online casino landscape in November 2026 has no legal real-money play yet, but the foundations are taking shape](https://dailybruin.com/2026/11/30/california-online-casinos-laws-and-2028-outlook/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-02
-
-**California still doesn’t have any licensed online casinos. Sweepstakes-style platforms have been illegal since January, and tribal leaders are already eyeing a ballot measure in 2028.**
-
-## [Meet the first-ever senior editor of talent partnerships at The Guardian U.S.](https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/)
-
-via Nieman Journalism Lab · 2026-11-30, updated 2026-12-03
-
-As the first-ever senior editor for talent partnerships at The Guardian U.S., Louise Bokkenheuser has been charged with finding new readers by collaborating with outside writers with large followings. That includes a lot of work and cross promotion on Substack, where The Guardian U.S. has collected more than 22,000 subscribers in its first month. The...
-
-## [Apple will pay publishers to feature news in Siri AI answers](https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/)
-
-via Nieman Journalism Lab · 2026-11-30, updated 2026-12-03
-
-To make Siri AI responses “more timely and accurate,” Apple will begin paying publishers for news content, the tech company announced on Monday. “Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI,” according to a press release. Publishers will...
-
-## [Matadors volleyball keep their postseason hopes alive with a win against Utah Valley](https://sundial.csun.edu/226666/sports/matadors-volleyball-keep-their-postseason-hopes-alive-with-a-win-against-utah-valley/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-07
-
-The CSUN women’s volleyball team (13-14) won a 3-1 match against the Utah Valley Wolverines (9-21) Friday night. The Matadors started the first set scoring the first few points, but...
-
-## [Matadors men’s basketball lost a thriller match against the Delaware Blue Hens in overtime](https://sundial.csun.edu/226661/sports/matadors-mens-basketball-lost-a-thriller-match-against-the-delaware-blue-hens-in-overtime/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-11-30, updated 2026-12-07
-
-The CSUN Men’s basketball team (1-4) played in a physical thriller match against the Delaware Hens (4-2) that ended in overtime 97-92. The first five minutes of the first half...
-
-## [Daily Bruin Print Issue – Nov. 30, 2026](https://dailybruin.com/2026/11/30/daily-bruin-print-issue-nov-30-2026/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-02
-
-_The Daily Bruin publishes print issues every Monday, Wednesday and Friday during the school year. You can view the online version of The Bruin here._
-﻿
-
-## [UCLA Office of Inclusive Excellence discusses $3 million federal grant at forum](https://dailybruin.com/2026/11/29/ucla-office-of-inclusive-excellence-discusses-3-million-federal-grant-at-forum/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-02
-
-UCLA’s Office of Inclusive Excellence received a three-year, $3 million grant from the United States Department of Education to support student programming.
-The office met at their Organizational Change Forum on Nov.
-
-## [A doctor by trade, Spencer Adams has become a celebrated mule deer photographer](https://dailybruin.com/2026/11/29/a-doctor-by-trade-spencer-adams-has-become-a-celebrated-mule-deer-photographer/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-02
-
-_This post was updated Nov. 30 at 1:30 a.m._
-Dr. Spencer Adams spends most of his time serving as director of perioperative medicine at the UCLA Santa Monica Hospital.
-
-## [UCLA women’s basketball clinches victory against Pennsylvania in tight match](https://dailybruin.com/2026/11/29/ucla-womens-basketball-clinches-victory-against-pennsylvania-in-tight-match/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-02
-
-_This post was updated Nov. 30 at 11:41 p.m._
-It has been over a year since the Bruins last lost.
-But Sunday’s game tested that streak.
-
-## [Farhod Food fans flames of flavor in Westwood with smoky skewers, generous servings](https://dailybruin.com/2026/11/29/farhod-food-fans-flames-of-flavor-in-westwood-with-smoky-skewers-generous-servings/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-11-30, updated 2026-12-01
-
-_This post was updated Nov. 30 at 12:31 a.m._
-The aroma of charcoal and charred meat fills the senses with an intoxicating familiarity as Farhod Food brings its kebabs to the streets of Westwood.
 
