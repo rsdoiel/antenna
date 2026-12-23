@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Sun, 20 Dec 2026 22:47:46 GMT
 aggregateOf: "ebooks.md"
-dateModified: Tue, 22 Dec 2026 14:54:19 GMT
-itemCount: 8
+dateModified: Wed, 23 Dec 2026 14:51:51 GMT
+itemCount: 7
 generator: antenna/0.2.3
 ---
 
@@ -51,10 +51,4 @@ A young biracial woman becomes the target of a wealthy white man’s advances in
 via Standard Books · 2026-12-05
 
 A collection of children’s poems dedicated to and prominently featuring the author’s son.
-
-## [The Italian](https://standardebooks.org/ebooks/ann-radcliffe/the-italian)
-
-via Standard Books · 2026-12-01, updated 2026-12-21
-
-The union of two young lovers is threatened by a scheming monk.
 

@@ -1,42 +1,60 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Mon, 21 Dec 2026 21:15:07 GMT
+pubDate: Wed, 23 Dec 2026 09:27:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Tue, 22 Dec 2026 14:54:09 GMT
+dateModified: Wed, 23 Dec 2026 14:51:42 GMT
 itemCount: 56
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [R-Comp releases new RISC OS machines](http://www.iconbar.com/comments/rss/news2450.html)
+
+via Icon Bar, RISC OS News · 2026-12-23, updated 2026-12-09
+
+If you are looking for a last minute Christmas present, R-Comp have released a really nice range of RISC OS systems based around the Pi5.
+
+## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
+
+via Richard Murray's blog · 2026-12-22
+
+Parrot shower.
+
+## [Impression finally becomes 32-bit](https://www.riscository.com/2026/impression-becomes-32-bit/)
+
+via RiscOS Story · 2026-12-22
+
+A new version of Impression has been released by RISC OS Developments, and it’s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers – because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different ‘editions’ of Impression, none of which ever achieved 32-bit compatibility under their time – because 32-bit RISC OS itself didn’t appear until after CC had…
+
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21
+via Richard Murray's blog · 2026-12-21, updated 2026-12-22
 
 TeaCompress a little harder, Presents!
 
 ## [Prophet puts customers and suppliers in their place in version 4.16](https://www.riscository.com/2026/prophet-4-16/)
 
-via RiscOS Story · 2026-12-21
+via RiscOS Story · 2026-12-21, updated 2026-12-22
 
 A new version of professional accounting software Prophet is now available from Elesar. Version 4.16 is available as a free update to anyone who has version 3.93 or later from the company – you should have received an updated installer by email – and these are amongst the changes: The customer and supplier databases have gained a new ‘show on map’ button, which can be used to look up their location using Sine Nomine’s Nominatim application. If you sort the ledger, there has been a simple user interface improvement whereby…
 
 ## [Price reduction for older AMCOG titles](https://www.riscository.com/2026/amcog-price-reductions/)
 
-via RiscOS Story · 2026-12-21
+via RiscOS Story · 2026-12-21, updated 2026-12-22
 
 If there are any older titles from AMCOG Games that you haven’t yet added to your games collection, it’s worth taking a look at them now because, as of November 2026, some have been reduced in price. The announcement from Tony Bartram mentioned these titles specifically: CyborgReduced from £9.99 to £4.99, in this game you play a cyborg treasure hunter who has arrived at Castle Cyberdroid in search of ancient treasures. XeroidReduced from £6.99 to £4.99, this game sees you travelling along a perilous hyperspace highway, where any deviation or…
 
 ## [RISC OS 'Advent' Calendar 2026 - Elesar gives Prophet users an early Christmas present](http://www.iconbar.com/comments/rss/news2449.html)
 
-via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-09
 
 Many thanks to Rob for the scoop on new Prophet release and reminder of the excellent RiscOSM integration. (It's not too late to send us yours).
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-21
+via Richard Murray's blog · 2026-12-20, updated 2026-12-22
 
 TeaCompress, Gimp weirdness.
 
@@ -469,7 +487,7 @@ via FreeDOS News · 2026-12-19
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-21
+via Richard Murray's blog · 2026-12-19, updated 2026-12-22
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -487,67 +505,67 @@ This article tells part of the story of the Infinity Engine games. Baldur’s Ga
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits introduces AndroLink](http://www.iconbar.com/comments/rss/news2448.html)
 
-via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-09
 
 Many thanks to Andy for introducing us to AndroLink. (It's not too late to send us yours).
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-21
+via Richard Murray's blog · 2026-12-17, updated 2026-12-22
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-22
+via Linux Magazine · 2026-12-17, updated 2026-12-23
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
 ## [RISC OS 'Advent' Calendar 2026 - Sprow gets up to speed with Desk library](http://www.iconbar.com/comments/rss/news2447.html)
 
-via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-09
 
 Many thanks to Sprow for flagging up the latest Desk library release.(It's not too late to send us yours).
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-21
+via Richard Murray's blog · 2026-12-16, updated 2026-12-22
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-22
+via Linux Magazine · 2026-12-16, updated 2026-12-23
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
 ## [RISC OS 'Advent' Calendar 2026 - R-Comp updated MPro](http://www.iconbar.com/comments/rss/news2445.html)
 
-via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-09
 
 One of my personal highlights from 2026 has been MPro 10 (with support for Office365 which allows me to do email on RISC OS again). Here's some more of its features. (It's not too late to send us yours).
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-22
+via Linux Magazine · 2026-12-14, updated 2026-12-23
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
-via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-09
 
 Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-21
+via Richard Murray's blog · 2026-12-12, updated 2026-12-22
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-21
+via Richard Murray's blog · 2026-12-11, updated 2026-12-22
 
 TeaBASIC v0.11.
 
@@ -559,7 +577,7 @@ Opus 8: The Two Gentlemen of Verona
 
 ## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
 
-via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-09
 
 The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
 
@@ -571,25 +589,25 @@ DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can r
 
 ## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
 
-via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-09
 
 Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-22
+via Linux Magazine · 2026-12-09, updated 2026-12-23
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
 ## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-09
 
 Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
 
 ## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
 
-via Icon Bar, RISC OS News · 2026-12-09, updated 2026-12-08
+via Icon Bar, RISC OS News · 2026-12-09
 
 Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
 
@@ -607,13 +625,13 @@ Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's
 
 ## [Developers’ fireside chat – 12th December](https://www.riscository.com/2026/developers-fireside-chat-12th-december/)
 
-via RiscOS Story · 2026-12-07, updated 2026-12-21
+via RiscOS Story · 2026-12-07, updated 2026-12-22
 
 If you are involved in software development in any way on or for RISC OS, your next opportunity to chat with a group of other like-minded people will be on Saturday, 12th December, when the next ‘fireside chat’ will take place. The meeting will take place over the Zoom video conferencing system, and will kick off at around 7:30pm. These online gatherings take place on a fairly regular basis, and the provide a way for anyone who programs on or for RISC OS – or anyone who is thinking about…
 
 ## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
 
-via Richard Murray's blog · 2026-12-07, updated 2026-12-21
+via Richard Murray's blog · 2026-12-07, updated 2026-12-22
 
 Last night did not go as planned, You couldn't make this up.
 
@@ -631,13 +649,13 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06, updated 2026-12-21
+via Richard Murray's blog · 2026-12-06, updated 2026-12-22
 
 TeaBASIC v0.10, Winter cold.
 
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05, updated 2026-12-21
+via Richard Murray's blog · 2026-12-05, updated 2026-12-22
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -649,7 +667,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-22
+via Linux Magazine · 2026-12-04, updated 2026-12-23
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -667,7 +685,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-22
+via Linux Magazine · 2026-12-03, updated 2026-12-23
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -685,25 +703,25 @@ Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for yo
 
 ## [Messenger Pro updated again](https://www.riscository.com/2026/messenger-pro-10-1/)
 
-via RiscOS Story · 2026-12-02, updated 2026-12-21
+via RiscOS Story · 2026-12-02, updated 2026-12-22
 
 A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…
 
 ## [RISCOSbits engages in some festive counting](https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/)
 
-via RiscOS Story · 2026-12-02, updated 2026-12-21
+via RiscOS Story · 2026-12-02, updated 2026-12-22
 
 It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…
 
 ## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-22
+via Linux Magazine · 2026-12-02, updated 2026-12-23
 
 If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
 
 ## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
 
-via Linux Magazine · 2026-12-02, updated 2026-12-22
+via Linux Magazine · 2026-12-02, updated 2026-12-23
 
 KaOS Linux has dropped KDE Plasma, but the name remains the same.
 
@@ -718,22 +736,4 @@ What you're seeing is a legacy 32bit version of Techwriter showing the original 
 via Icon Bar, RISC OS News · 2026-12-02
 
 If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).
-
-## [b.log 2026/12/01 - Another bug splattered on the wall.](https://heyrick.eu/blog/entry/20261201)
-
-via Richard Murray's blog · 2026-12-01, updated 2026-12-21
-
-Another bug splattered on the wall.
-
-## [RISC OS 'Advent' Calendar 2026 - Mark Stephens vibe codes !Claude](http://www.iconbar.com/comments/rss/news2433.html)
-
-via Icon Bar, RISC OS News · 2026-12-01, updated 2026-11-28
-
-I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....
-
-## [FreeDOS development in "DOScember"](https://sourceforge.net/p/freedos/news/2026/12/freedos-development-in-doscember/)
-
-via FreeDOS News · 2026-12-01, updated 2026-12-19
-
-For "DOScember," I want to celebrate _real people_ writing programs for DOS! This month, share a DOS program you're working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but "classic" tools are also fine. I don't have a "prize" for this, but I'll make a new page on the FreeDOS website to highlight any "DOScember" entries. Maybe it's a small DOS tool (like this) or maybe it's a larger app or game. Big or small! Useful or just for fun! There are only few "rules" to get highlighted on the "DOScember" page: 1. Must run on FreeDOS (I'd be surprised if it doesn't) 2. Must be open source 3. Must be 100% written by a human (let's make this "DOScember" about real people writing for DOS, not bots writing code for you)
 

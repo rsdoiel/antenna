@@ -5,10 +5,42 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>22 Dec 26 06:54 -0800</lastBuildDate>
+    <lastBuildDate>23 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>R-Comp releases new RISC OS machines</title>
+      <link>http://www.iconbar.com/comments/rss/news2450.html</link>
+      <description>
+        <![CDATA[If you are looking for a last minute Christmas present, R-Comp have released a really nice range of RISC OS systems based around the Pi5.]]>
+      </description>
+      <source:markdown>If you are looking for a last minute Christmas present, R-Comp have released a really nice range of RISC OS systems based around the Pi5.</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2450.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:27:00 +0000</pubDate>
+    </item>    <item>
+      <title>b.log 2026/12/22 - Parrot shower.</title>
+      <link>https://heyrick.eu/blog/entry/20261222</link>
+      <description>
+        <![CDATA[Parrot shower.]]>
+      </description>
+      <source:markdown>Parrot shower.</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 19:09:13 +0000</pubDate>
+    </item>    <item>
+      <title>Impression finally becomes 32-bit</title>
+      <link>https://www.riscository.com/2026/impression-becomes-32-bit/</link>
+      <description>
+        <![CDATA[A new version of Impression has been released by RISC OS Developments, and it&#8217;s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers &#8211; because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different &#8216;editions&#8217; of Impression, none of which ever achieved 32-bit compatibility under their time &#8211; because 32-bit RISC OS itself didn&#8217;t appear until after CC had&#8230;]]>
+      </description>
+      <source:markdown>A new version of Impression has been released by RISC OS Developments, and it’s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers – because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different ‘editions’ of Impression, none of which ever achieved 32-bit compatibility under their time – because 32-bit RISC OS itself didn’t appear until after CC had…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11168</guid>
+      <category>Software</category>
+      <category>DTP</category>
+      <category>Impression</category>
+      <category>Impression-X</category>
+      <pubDate>Tue, 22 Dec 2026 17:31:52 +0000</pubDate>
+    </item>    <item>
       <title>b.log 2026/12/21 - TeaCompress a little harder, Presents!</title>
       <link>https://heyrick.eu/blog/entry/20261221</link>
       <description>
@@ -1329,34 +1361,6 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
       <source:markdown>If you are a WROCC subscriber, you should have received the December edition of WROCC&#39;s mini magazine (bit of an early Christmas present for you).</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2434.html</guid>
       <pubDate>Wed, 02 Dec 2026 06:51:00 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/12/01 - Another bug splattered on the wall.</title>
-      <link>https://heyrick.eu/blog/entry/20261201</link>
-      <description>
-        <![CDATA[Another bug splattered on the wall.]]>
-      </description>
-      <source:markdown>Another bug splattered on the wall.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261201</guid>
-      <pubDate>Tue, 01 Dec 2026 20:34:32 +0000</pubDate>
-    </item>    <item>
-      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Mark Stephens vibe codes !Claude</title>
-      <link>http://www.iconbar.com/comments/rss/news2433.html</link>
-      <description>
-        <![CDATA[I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....]]>
-      </description>
-      <source:markdown>I wanted an experiment to explore the pros and cons of vibe coding and and I wanted to be able to use AI on RISC OS - the solution was obviously....</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2433.html</guid>
-      <pubDate>Tue, 01 Dec 2026 07:56:00 +0000</pubDate>
-    </item>    <item>
-      <title>FreeDOS development in &#34;DOScember&#34;</title>
-      <link>https://sourceforge.net/p/freedos/news/2026/12/freedos-development-in-doscember/</link>
-      <description>
-        <![CDATA[<div class="markdown_content"><p>For "DOScember," I want to celebrate <em>real people</em> writing programs for DOS! This month, share a DOS program you're working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but "classic" tools are also fine. I don't have a "prize" for this, but I'll make a new page on the FreeDOS website to highlight any "DOScember" entries.  Maybe it's a small DOS tool (like this) or maybe it's a larger app or game. Big or small! Useful or just for fun! There are only few "rules" to get highlighted on the "DOScember" page: 1. Must run on FreeDOS (I'd be surprised if it doesn't) 2. Must be open source 3. Must be 100% written by a human (let's make this "DOScember" about real people writing for DOS, not bots writing code for you)</p></div>]]>
-      </description>
-      <source:markdown>For &#34;DOScember,&#34; I want to celebrate _real people_ writing programs for DOS! This month, share a DOS program you&#39;re working on -- ideally, something written with the tools we provide with the FreeDOS distribution, but &#34;classic&#34; tools are also fine. I don&#39;t have a &#34;prize&#34; for this, but I&#39;ll make a new page on the FreeDOS website to highlight any &#34;DOScember&#34; entries. Maybe it&#39;s a small DOS tool (like this) or maybe it&#39;s a larger app or game. Big or small! Useful or just for fun! There are only few &#34;rules&#34; to get highlighted on the &#34;DOScember&#34; page: 1. Must run on FreeDOS (I&#39;d be surprised if it doesn&#39;t) 2. Must be open source 3. Must be 100% written by a human (let&#39;s make this &#34;DOScember&#34; about real people writing for DOS, not bots writing code for you)</source:markdown>
-      <dc:creator>Jim Hall</dc:creator>
-      <guid isPermaLink="false">cid://https://sourceforge.netc53822bcca641e8c1e914194fa7dd1c3bb8b4ecd</guid>
-      <pubDate>Tue, 01 Dec 2026 01:10:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

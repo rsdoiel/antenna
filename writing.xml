@@ -5,10 +5,24 @@
     <title><![CDATA[Writing]]></title>
     <description><![CDATA[Writing and writing tools.]]></description>
     <link>https://rsdoiel.github.io/antenna/writing.xml</link>
-    <lastBuildDate>22 Dec 26 06:54 -0800</lastBuildDate>
+    <lastBuildDate>23 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Holiday TV Movies</title>
+      <link>https://johnaugust.com/2026/holiday-tv-movies</link>
+      <description>
+        <![CDATA[<p>Light the fire and curl up with a warm blanket as we celebrate the season by talking to three writers of holiday TV movies. We get into the format, the tropes, pitching loglines, and how to turn Christmas up to eleven. In our bonus segment for premium subscribers, John and Craig receive the gift of [&#8230;]</p>
+        The post <a href="https://johnaugust.com/2026/holiday-tv-movies">Holiday TV Movies</a> first appeared on <a href="https://johnaugust.com">John August</a>.]]>
+      </description>
+      <source:markdown>Light the fire and curl up with a warm blanket as we celebrate the season by talking to three writers of holiday TV movies. We get into the format, the tropes, pitching loglines, and how to turn Christmas up to eleven. In our bonus segment for premium subscribers, John and Craig receive the gift of \[…\]
+
+The post [Holiday TV Movies](https://johnaugust.com/2026/holiday-tv-movies) first appeared on [John August](https://johnaugust.com).</source:markdown>
+      <dc:creator>JA Producer</dc:creator>
+      <guid isPermaLink="false">cid://https://johnaugust.com/?p=29471</guid>
+      <category>Scriptnotes</category>
+      <pubDate>Tue, 22 Dec 2026 16:10:33 +0000</pubDate>
+    </item>    <item>
       <title>Web images quietly leak private information</title>
       <link>https://johnaugust.com/2026/web-images-quietly-leak-private-information</link>
       <description>
@@ -144,38 +158,6 @@ The post [Supporting Character Energy](https://johnaugust.com/2026/supporting-ch
       <guid isPermaLink="false">cid://https://johnaugust.com/?p=28155</guid>
       <category>Scriptnotes</category>
       <pubDate>Tue, 08 Dec 2026 16:10:53 +0000</pubDate>
-    </item>    <item>
-      <title>Markdown works in more places</title>
-      <link>https://ifdb.org/news?item=172</link>
-      <description>
-        <![CDATA[You can now use <a href="https://ifdb.org/help-formatting">Markdown</a> in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.]]>
-      </description>
-      <source:markdown>You can now use [Markdown](https://ifdb.org/help-formatting) in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.</source:markdown>
-      <guid isPermaLink="false">cid://https://ifdb.org/news?item=172</guid>
-      <pubDate>Tue, 01 Dec 2026 20:28:07 +0000</pubDate>
-    </item>    <item>
-      <title>Cover art descriptions for screen readers</title>
-      <link>https://ifdb.org/news?item=171</link>
-      <description>
-        <![CDATA[IFDB has a new &quot;cover art description&quot; field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can&#039;t view the image.]]>
-      </description>
-      <source:markdown>IFDB has a new &#34;cover art description&#34; field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can&#39;t view the image.</source:markdown>
-      <guid isPermaLink="false">cid://https://ifdb.org/news?item=171</guid>
-      <pubDate>Tue, 01 Dec 2026 20:14:14 +0000</pubDate>
-    </item>    <item>
-      <title>Mailbag</title>
-      <link>https://johnaugust.com/2026/mailbag</link>
-      <description>
-        <![CDATA[<p>John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. [&#8230;]</p>
-        The post <a href="https://johnaugust.com/2026/mailbag">Mailbag</a> first appeared on <a href="https://johnaugust.com">John August</a>.]]>
-      </description>
-      <source:markdown>John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
-
-The post [Mailbag](https://johnaugust.com/2026/mailbag) first appeared on [John August](https://johnaugust.com).</source:markdown>
-      <dc:creator>JA Producer</dc:creator>
-      <guid isPermaLink="false">cid://https://johnaugust.com/?p=27824</guid>
-      <category>Scriptnotes</category>
-      <pubDate>Tue, 01 Dec 2026 16:15:30 +0000</pubDate>
     </item>
   </channel>
 </rss>

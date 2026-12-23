@@ -1,18 +1,38 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Mon, 21 Dec 2026 23:21:46 GMT
+pubDate: Tue, 22 Dec 2026 23:06:43 GMT
 aggregateOf: "small_papers.md"
-dateModified: Tue, 22 Dec 2026 14:54:16 GMT
-itemCount: 74
+dateModified: Wed, 23 Dec 2026 14:51:48 GMT
+itemCount: 73
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Two notoriously dangerous intersections will get traffic signals, left-turn arrows](https://lbpost.com/news/traffic-safety/dangerous-intersections-new-traffic-signals-left-turn-pacific-atlantic)
+
+via Long Beach Post · 2026-12-22
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22142220/pacificmotionblur-145306-iy6bjtic-636365-ZJqdleWx-1024x683.jpg)
+
+They’ve been the site of dozens of crashes and multiple deaths over the past few years.
+
+The post [Two notoriously dangerous intersections will get traffic signals, left-turn arrows](https://lbpost.com/news/traffic-safety/dangerous-intersections-new-traffic-signals-left-turn-pacific-atlantic) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Southern California’s bad blood with El Niño goes back decades](https://lbpost.com/news/southern-californias-bad-blood-with-el-nino-goes-back-decades)
+
+via Long Beach Post · 2026-12-22
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22072755/ap98020301971-435876-flacwxzs-577799-YStqYJWZ-1024x649.jpg)
+
+Los Angeles and Long Beach have had their fair share of strong El Niños. If our shaky history has a lesson, it’s to heed the warnings.
+
+The post [Southern California’s bad blood with El Niño goes back decades](https://lbpost.com/news/southern-californias-bad-blood-with-el-nino-goes-back-decades) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides)
 
-via Long Beach Post · 2026-12-21
+via Long Beach Post · 2026-12-21, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140658/21nov26-sandbag-7944-370775-fiyb36sh-270789-PfzIY3jU-1024x686.jpg)
 
@@ -22,7 +42,7 @@ The post [Coastal neighborhoods brace for 8-foot tides predicted through Christm
 
 ## [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported)
 
-via Long Beach Post · 2026-12-19, updated 2026-12-21
+via Long Beach Post · 2026-12-19, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/17125323/081825-fresno-city-college-lv-cm-14-059091-v3pblm7b-073161-xsu5m771-1024x682.webp)
 
@@ -32,7 +52,7 @@ The post [Financial aid scams may be costing California community colleges more 
 
 ## [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-21
+via Long Beach Post · 2026-12-18, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18152221/airport-ice-protest-2-010462-rqxbst43-343533-qG9oKpCw-1024x683.jpg)
 
@@ -52,7 +72,7 @@ The post [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s
 
 ## [Hit-and-run driver showed ‘wanton disregard for human life’ and will now face a murder charge, prosecutors say](https://lbpost.com/news/song-tate-hit-and-run-murder-charge-driver-bail)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-21
+via Long Beach Post · 2026-12-18, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155122/img-4935-896366-djvjijah-712616-UfU3xlFE-1024x768.jpeg)
 
@@ -62,7 +82,7 @@ The post [Hit-and-run driver showed ‘wanton disregard for human life’ and wi
 
 ## [Newsom’s homelessness task force hasn’t cleared an encampment since 2025](https://lbpost.com/news/state/homeless-task-force-hasnt-cleared-encampments-since-2025)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-21
+via Long Beach Post · 2026-12-18, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18081212/121626-task-force-jch-ap-cm-01-017317-rtyqzrm1-795248-qzG5NbGe-1024x682.jpg)
 
@@ -72,7 +92,7 @@ The post [Newsom’s homelessness task force hasn’t cleared an encampment sinc
 
 ## [Families in the 90813 ZIP code can get free Christmas gifts at this holiday festival in Gumbiner Park](https://lbpost.com/news/christmas-gift-giveaway-gumbiner-park-90813)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-21
+via Long Beach Post · 2026-12-17, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/12/16140916/Screenshot-2023-12-16-at-1.00.19-PM-1024x738.png)
 
@@ -82,7 +102,7 @@ The post [Families in the 90813 ZIP code can get free Christmas gifts at this ho
 
 ## [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-photos-of-the-year-2026)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-21
+via Long Beach Post · 2026-12-17, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/09151008/9094378725-01-645385-ilnre6pl-925176-BJWQwQ4c-1024x532.jpg)
 
@@ -92,7 +112,7 @@ The post [Photos that defined Long Beach in 2026](https://lbpost.com/news/best-p
 
 ## [LBCC is taking applications to be on its board, a major political position with significant power](https://lbpost.com/news/education/lbcc-board-of-trustees-vacancy-application-how-to-apply)
 
-via Long Beach Post · 2026-12-17, updated 2026-12-21
+via Long Beach Post · 2026-12-17, updated 2026-12-22
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/03/18163749/18mar24-resident-9-961427-qqlzkzuj-384022-jO2rrtLS-1024x718.jpg)
 
@@ -691,34 +711,4 @@ via Long Beach Post · 2026-12-02, updated 2026-12-07
 The strong, compact storm brought especially intense downpours. At times, it dumped more than an inch of rain per hour.
 
 The post [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket)
-
-via Long Beach Post · 2026-12-01, updated 2026-12-04
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/07122147/07oct26-speed-639-437045-hujhf5ws-599983-DRiUQNDJ-1024x600.jpg)
-
-We’re publishing updates on Long Beach’s new speed cameras each Tuesday. Follow along at LBPost.com/speedcameras.
-
-The post [If two cars blow past a speed camera, who gets the ticket? You asked; we found out](https://lbpost.com/news/traffic-safety/speed-cameras/two-cars-speed-camera-who-gets-ticket) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules)
-
-via Long Beach Post · 2026-12-01, updated 2026-12-04
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/06210901/06oct26-voice-7176-354199-ykdqzpxb-191227-VfEDbuNf-1024x663.jpg)
-
-People are disrupting meetings, shouting expletives and making other attendees feel unsafe, city officials say. Others argue the response is stifling legitimate criticism.
-
-The post [Long Beach lays groundwork to kick more people out of rowdy City Council meetings](https://lbpost.com/news/kicked-out-city-council-long-beach-decorum-rules) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area)
-
-via Long Beach Post · 2026-12-01, updated 2026-12-04
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2024/02/01093403/flooding-feb-1-2024-952209-7d58wcmx-379370-VhbzvHfn-1024x636.jpg)
-
-Here’s some advice if you find yourself in a tricky situation.
-
-The post [What you should do if you end up driving in a flooded area](https://lbpost.com/news/el-nino/what-you-should-do-if-you-end-up-driving-in-a-flooded-area) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

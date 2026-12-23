@@ -1,14 +1,22 @@
 ---
 title: "Writing"
 description: "Writing and writing tools."
-pubDate: Mon, 21 Dec 2026 18:11:01 GMT
+pubDate: Tue, 22 Dec 2026 16:10:33 GMT
 aggregateOf: "writing.md"
-dateModified: Tue, 22 Dec 2026 14:54:19 GMT
-itemCount: 12
+dateModified: Wed, 23 Dec 2026 14:51:51 GMT
+itemCount: 10
 generator: antenna/0.2.3
 ---
 
 # Writing
+
+## [Holiday TV Movies](https://johnaugust.com/2026/holiday-tv-movies)
+
+via John August blog · 2026-12-22, updated 2026-12-21
+
+Light the fire and curl up with a warm blanket as we celebrate the season by talking to three writers of holiday TV movies. We get into the format, the tropes, pitching loglines, and how to turn Christmas up to eleven. In our bonus segment for premium subscribers, John and Craig receive the gift of \[…\]
+
+The post [Holiday TV Movies](https://johnaugust.com/2026/holiday-tv-movies) first appeared on [John August](https://johnaugust.com).
 
 ## [Web images quietly leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
 
@@ -89,24 +97,4 @@ via John August blog · 2026-12-08, updated 2026-12-21
 Enough about heroes and villains. What about the characters that are there purely for the assist? John and Craig examine supporting characters. What is their purpose? And how can you make them shine without overshadowing the hero? They also discuss the consideration of shootability when writing. When (if ever) is it okay to write something \[…\]
 
 The post [Supporting Character Energy](https://johnaugust.com/2026/supporting-character-energy) first appeared on [John August](https://johnaugust.com).
-
-## [Markdown works in more places](https://ifdb.org/news?item=172)
-
-via IF Database News · 2026-12-01
-
-You can now use [Markdown](https://ifdb.org/help-formatting) in many more places on the site, including game descriptions, user profiles, comments, poll/competition descriptions, and recommended lists. Existing content is unchanged, but when you go to edit stuff, it will be treated as Markdown.
-
-## [Cover art descriptions for screen readers](https://ifdb.org/news?item=171)
-
-via IF Database News · 2026-12-01
-
-IFDB has a new "cover art description" field. You can edit any game page (not just your own!) to add a description of what the cover art looks like. Users of screen readers can read these descriptions, even if they can't view the image.
-
-## [Mailbag](https://johnaugust.com/2026/mailbag)
-
-via John August blog · 2026-12-01, updated 2026-12-21
-
-John and Craig dig into the mailbag to answer a backlog of listener questions. They cover everything from business cards to the etiquette of asking for favors to the current difficulty scoring tickets for a box office hit. We also hear advice from a listener regarding what to reasonably expect from a film festival circuit. \[…\]
-
-The post [Mailbag](https://johnaugust.com/2026/mailbag) first appeared on [John August](https://johnaugust.com).
 

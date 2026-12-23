@@ -1,14 +1,92 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Tue, 22 Dec 2026 13:08:42 GMT
+pubDate: Wed, 23 Dec 2026 14:04:00 GMT
 aggregateOf: "food.md"
-dateModified: Tue, 22 Dec 2026 14:52:32 GMT
-itemCount: 326
+dateModified: Wed, 23 Dec 2026 14:50:03 GMT
+itemCount: 311
 generator: antenna/0.2.3
 ---
 
 # Healthy Eats
+
+## [The Power of the Playlist](https://freshcup.com/the-power-of-the-playlist/)
+
+via The Fresh Cup · 2026-12-23
+
+The soundtrack of a space influences its ambiance and can shape customer behavior. Here’s how to approach your cafe playlist thoughtfully.
+
+The post [The Power of the Playlist](https://freshcup.com/the-power-of-the-playlist/) appeared first on [Fresh Cup](https://freshcup.com).
+
+## [The Little Swedish Candy I Can’t Stop Keeping Around](https://www.bonappetit.com/story/bonbon-swedish-candy-highly-recommend)
+
+via Bon Appetet · 2026-12-23
+
+My childhood sweet-tooth has grown with me into adulthood, but thankfully the candy is better
+
+## [Seattle Restaurants Think Big by Going Small](https://www.bonappetit.com/story/small-seattle-restaurants-alley-bars)
+
+via Bon Appetet · 2026-12-23
+
+Chefs and owners in one of the country’s most expensive markets are doing more with less.
+
+## [Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)](https://www.bonappetit.com/story/fresh-meal-plan-review)
+
+via Bon Appetet · 2026-12-23
+
+I tried the fully-prepared meal delivery service for a week—here are my first impressions.
+
+## [43 Best Soup Recipes for Every Season](https://www.bonappetit.com/gallery/soup-recipes-ideas)
+
+via Bon Appetet · 2026-12-22, updated 2026-12-23
+
+From saffron-scented bouillabaisse to a 20-minute frozen-tortellini soup.
+
+## [The Trick to Opening Champagne Like a Pro Is in the Bottle, Not the Cork](https://www.tasteofhome.com/article/how-to-open-champagne-safely/)
+
+via Taste of Home · 2026-12-22
+
+Champagne corks can travel up to 34 miles per hour, so you're definitely going to want to learn how to open a bottle safely!
+
+The post [The Trick to Opening Champagne Like a Pro Is in the Bottle, Not the Cork](https://www.tasteofhome.com/article/how-to-open-champagne-safely/) appeared first on [Taste of Home](https://www.tasteofhome.com).
+
+## [I Can’t Stop Thinking About This Grab-and-Go Snack I Ate in Hawaii](https://www.tasteofhome.com/article/spam-musubi-in-hawaii/)
+
+via Taste of Home · 2026-12-22
+
+Spam musubi is the salty, satisfying, very customizable handheld meal I didn't know I was missing.
+
+The post [I Can’t Stop Thinking About This Grab-and-Go Snack I Ate in Hawaii](https://www.tasteofhome.com/article/spam-musubi-in-hawaii/) appeared first on [Taste of Home](https://www.tasteofhome.com).
+
+## [The Purple Marconi Pepper Planting Guide](https://pepperscale.com/purple-marconi-pepper-planting/)
+
+via Pepper Scale · 2026-12-22
+
+How to grow Purple Marconi peppers, from starting seeds to picking them purple or red, with planting dates for your zip code and a county map of where they ripen.
+
+## [Purple Marconi Peppers: Heat, Flavor, Ingredient Pairings](https://pepperscale.com/purple-marconi-pepper/)
+
+via Pepper Scale · 2026-12-22
+
+The Purple Marconi is a sweet Italian frying pepper with long, dark purple pods and no heat, 0 SHU. How it tastes, whether it stays purple when cooked, what to pair it with, how to use it and how to grow it.
+
+## [Butternut Squash Tortellini Sausage Soup](https://www.tasteofhome.com/recipes/butternut-squash-tortellini-sausage-soup/)
+
+via Taste of Home · 2026-12-22
+
+I love the flavors and ingredients of fall—especially squash. I also really love coming home to a house that smells of dinner that's ready for me, so slow-cooker recipes are right up my alley. My recipe calls for cooking the butternut squash whole in the slow cooker, but you could also bake it in the oven. If you prefer, the soup could likely be made on the stove as well. —Alison Peterson, Milwaukee, Wisconsin
+
+## [Strawberry Crunch Bread](https://www.tasteofhome.com/recipes/strawberry-crunch-bread/)
+
+via Taste of Home · 2026-12-22
+
+Imagine the nostalgic strawberry shortcake frozen dessert bars, but in quick bread form! The secret to the iconic brightly pink color in the crunch topping is crushing up finely chopped strawberries and combining them with Golden Oreos and melted butter. If you can't find Golden Oreos, you can replace them with shortbread cookies or vanilla wafers. —Kim Shupe, Lake City, Michigan
+
+## [Peppermint Taffy](https://www.tasteofhome.com/recipes/peppermint-taffy/)
+
+via Taste of Home · 2026-12-22
+
+Chewy peppermint taffy is a nostalgic Christmas treat. Make a batch for DIY holiday gifts or to set out on a Christmas cookie tray.
 
 ## [2026 in Review: 10 Standout New Coffee Shops in the Midwest](https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/)
 
@@ -36,7 +114,7 @@ Two of the more intriguing coffee shop concepts we encountered in New York City 
 
 ## [Is Big Coffee Skipping the Coffee?](https://freshcup.com/is-big-coffee-skipping-the-coffee/)
 
-via The Fresh Cup · 2026-12-22, updated 2026-12-20
+via The Fresh Cup · 2026-12-22, updated 2026-12-23
 
 Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers. Independent cafes are following.
 
@@ -44,19 +122,19 @@ The post [Is Big Coffee Skipping the Coffee?](https://freshcup.com/is-big-coffee
 
 ## [My Go-To Instant Meals From H Mart](https://www.bonappetit.com/story/best-instant-meals-h-mart)
 
-via Bon Appetet · 2026-12-22
+via Bon Appetet · 2026-12-22, updated 2026-12-23
 
 Tofu soup kits, cheesy tteokbokki, superlative dumplings, and more.
 
 ## [What to Throw Out in Your Kitchen Before the End of the Year](https://www.bonappetit.com/story/what-to-throw-out-in-your-kitchen-before-the-end-of-the-year)
 
-via Bon Appetet · 2026-12-22
+via Bon Appetet · 2026-12-22, updated 2026-12-23
 
 Unless it’s still in good shape, then donate it!
 
 ## [I Tested Chai Lattes from 6 of the Most Popular Coffee Shops—Here’s My Favorite](https://www.tasteofhome.com/collection/best-coffee-shop-chai-lattes-ranked/)
 
-via Taste of Home · 2026-12-21
+via Taste of Home · 2026-12-21, updated 2026-12-22
 
 Chai lattes have made their way onto nearly every coffee shop menu. I tested as many as I could find to see which one strikes the perfect balance of sweet and spiced.
 
@@ -64,7 +142,7 @@ The post [I Tested Chai Lattes from 6 of the Most Popular Coffee Shops—Here’
 
 ## [Crispy Chicken for $2.29? Taco Bell’s New Value Menu Is Coming](https://www.tasteofhome.com/article/taco-bell-value-menu-2027/)
 
-via Taste of Home · 2026-12-21
+via Taste of Home · 2026-12-21, updated 2026-12-22
 
 It's a great day to be hungry and on a budget.
 
@@ -72,13 +150,13 @@ The post [Crispy Chicken for $2.29? Taco Bell’s New Value Menu Is Coming](http
 
 ## [The Best Groceries Bon Appétit Editors Ate In 2026](https://www.bonappetit.com/story/best-groceries-2026)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-22
+via Bon Appetet · 2026-12-21, updated 2026-12-23
 
 Freeze-dried curry blocks, chocolate-crowned ice cream cups, and more products we couldn't stop buying this year.
 
 ## [Martha Stewart Swears by These 2 Love-It-or-Hate-It Holiday Treats](https://www.tasteofhome.com/article/martha-stewart-fruitcake-eggnog-christmas/)
 
-via Taste of Home · 2026-12-21
+via Taste of Home · 2026-12-21, updated 2026-12-22
 
 Fruitcake and eggnog might not be the biggest crowd-pleasers at a Christmas party, but Martha insists they're worth making from scratch.
 
@@ -86,13 +164,13 @@ The post [Martha Stewart Swears by These 2 Love-It-or-Hate-It Holiday Treats](ht
 
 ## [The Most Anticipated Restaurant Openings This Winter](https://www.bonappetit.com/story/best-new-restaurant-openings-winter-2026)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-22
+via Bon Appetet · 2026-12-21, updated 2026-12-23
 
 A permanent home for a tortas pop-up in Oakland, region-hopping Indian cooking in DC, and more reasons to dine out this season.
 
 ## [The FDA Just Announced Another Lettuce Recall—Here’s What You Need to Know](https://www.tasteofhome.com/article/fda-lettuce-recall-organicgirl/)
 
-via Taste of Home · 2026-12-21
+via Taste of Home · 2026-12-21, updated 2026-12-22
 
 The FDA says this lettuce was possibly contaminated with listeria monocytogenes, which can cause serious sickness.
 
@@ -100,7 +178,7 @@ The post [The FDA Just Announced Another Lettuce Recall—Here’s What You Need
 
 ## [What a Professional Santa Eats in Baltimore, Maryland](https://www.bonappetit.com/story/what-a-professional-santa-eats-in-baltimore-maryland)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-22
+via Bon Appetet · 2026-12-21, updated 2026-12-23
 
 During the Christmas season he works 12-hour days fueled by McDonald’s breakfast sandwiches and leftovers.
 
@@ -116,13 +194,13 @@ The post [Green Seasoning Recipe (Caribbean Herb Marinade)](https://www.chilipep
 
 ## [The Humble Nutmeg Grater Is My Platonic Ideal of a Gift](https://www.bonappetit.com/story/nutmeg-grater-highly-recommend)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-22
+via Bon Appetet · 2026-12-21, updated 2026-12-23
 
 It’s as much a philosophical totem as it is a kitchen tool.
 
 ## [Coffee News Club: December 21st](https://freshcup.com/coffee-news-club-december-21st/)
 
-via The Fresh Cup · 2026-12-21, updated 2026-12-20
+via The Fresh Cup · 2026-12-21, updated 2026-12-23
 
 The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age.
 
@@ -138,7 +216,7 @@ South Korean coffee retail giant Mega MGC Coffee has entered the United States, 
 
 ## [Lindsey Weber and Bobby Finger of 'Who? Weekly' on the 9 Food Trends That Broke Our Brains in 2026](https://www.bonappetit.com/story/who-weekly-absurd-2026-food-trends)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-22
+via Bon Appetet · 2026-12-21, updated 2026-12-23
 
 The very online hosts of the Who? Weekly podcast unpack a weird year of discourse.
 
@@ -156,7 +234,7 @@ The post [Holiday Cookbook Sale](https://www.closetcooking.com/holiday-cookbook-
 
 ## [Keurig Alta Review: This Single-Serve Coffee and Espresso Maker Transformed My Kitchen into a Café](https://www.tasteofhome.com/article/keurig-alta-review/)
 
-via Taste of Home · 2026-12-21
+via Taste of Home · 2026-12-21, updated 2026-12-22
 
 We tested the latest single-cup coffee and espresso maker from the editor-loved brand. It's an investment, but it's worth it if you're looking to level-up your café setup at home.
 
@@ -182,31 +260,31 @@ The post [Holiday Recipes](https://www.closetcooking.com/holiday-recipes/) appea
 
 ## [The Elephant Ears Pepper Planting Guide](https://pepperscale.com/elephant-ears-pepper-planting/)
 
-via Pepper Scale · 2026-12-19, updated 2026-12-21
+via Pepper Scale · 2026-12-19, updated 2026-12-22
 
 How to grow Elephant Ears peppers: starting seeds, when to plant out where you live, spacing and staking, containers, watering and feeding, and when to pick the big red pods.
 
 ## [The Black Hungarian Pepper Planting Guide](https://pepperscale.com/black-hungarian-pepper-planting/)
 
-via Pepper Scale · 2026-12-19, updated 2026-12-21
+via Pepper Scale · 2026-12-19, updated 2026-12-22
 
 How to grow Black Hungarian peppers: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick the black and red pods.
 
 ## [Cinnamon Roll Cottage Cheese Breakfast Bake](https://www.tasteofhome.com/recipes/cinnamon-roll-cottage-cheese-breakfast-bake/)
 
-via Taste of Home · 2026-12-19, updated 2026-12-21
+via Taste of Home · 2026-12-19, updated 2026-12-22
 
 This cinnamon roll cottage cheese breakfast bake has all the flavor of the classic pastry without all the fuss of kneading and rolling dough.
 
 ## [29 Puff Pastry Recipes, Both Sweet and Savory](https://www.bonappetit.com/gallery/puff-pastry-recipes)
 
-via Bon Appetet · 2026-12-19, updated 2026-12-22
+via Bon Appetet · 2026-12-19, updated 2026-12-23
 
 Store-bought puff pastry rises to the occasion in these easy appetizers, dramatic desserts, and more.
 
 ## [These Are the Best Frozen Tater Tots, According to Midwesterners](https://www.tasteofhome.com/collection/best-frozen-tater-tots/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 I asked my midwestern colleagues which frozen Tater Tots they swear by, then put seven brands to the test. The winner was a brand I'd never even heard of.
 
@@ -214,13 +292,13 @@ The post [These Are the Best Frozen Tater Tots, According to Midwesterners](http
 
 ## [BA’s Best Chicken and Dumplings](https://www.bonappetit.com/recipe/best-chicken-and-dumplings)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Velvety chicken stew and pillowy dumplings join forces in this bowl of pure comfort.
 
 ## [The Best Store-Bought Foods for Holiday Entertaining, According to Taste of Home Editors](https://www.tasteofhome.com/collection/best-holiday-grocery-finds-2026/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 From Shirley Temple 7Up to a stuffing mix with the most delightful wintery twist, these are the seasonal grocery store finds our staffers are keeping on hand for hosting this holiday season.
 
@@ -228,7 +306,7 @@ The post [The Best Store-Bought Foods for Holiday Entertaining, According to Tas
 
 ## [These 2-Ingredient Homemade Thin Mints Are Seriously Similar to the Original](https://www.tasteofhome.com/article/2-ingredient-thin-mints/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 Thanks to two unlikely ingredients, there's no need to wait for Girl Scout cookie season to get a taste of Thin Mints.
 
@@ -244,19 +322,19 @@ Global green coffee exports reached a record 123.91 million 60-kilogram bags in 
 
 ## [The Best Meal Delivery Services for Families in 2027, Cranky 5-Year-Old-Approved](https://www.bonappetit.com/story/best-meal-delivery-services-families)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Because those kids aren’t going to feed themselves.
 
 ## [How the Michelin Guide Is Influenced By Tourism Money](https://www.bonappetit.com/story/michelin-guide-tourism-money-contracts-south)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Michelin's new business Is based on sponsorships from tourism agencies, but payments don't guarantee a place in the guide.
 
 ## [Move Over, Instant Ramen—This Frozen Version Is Worth a Spot in Your Freezer](https://www.tasteofhome.com/article/crafty-ramen/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 I knew I'd have to stock up before I reached the bottom of my first bowl. That's why this ramen noodle soup is a Taste of Home Award winner.
 
@@ -280,7 +358,7 @@ via The Sprudge · 2026-12-18
 
 ## [A Copper Bowl is the Perfect Gift for the Most Beloved Baker in Your Life](https://www.bonappetit.com/story/copper-bowl-is-the-perfect-gift-bakers)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Giving one is in fact, a truly pure gifting act.
 
@@ -300,7 +378,7 @@ via The Sprudge · 2026-12-18
 
 ## [New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service](https://freshcup.com/new-product-frankes-new-a800-fresh-brew-supports-larger-beverages-and-high-volume-coffee-service/)
 
-via The Fresh Cup · 2026-12-18, updated 2026-12-20
+via The Fresh Cup · 2026-12-18, updated 2026-12-23
 
 Franke's New A800 Fresh Brew introduces enhanced brewing capabilities, larger
 
@@ -310,43 +388,43 @@ The post [New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages 
 
 ## [A Black Chef on Jacky Liang’s Death and the Politics of Division](https://www.bonappetit.com/story/black-asian-solidarity-jacky-liang-death-chef-kurt-evans)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 After the tragic death of chef Jacky Jie Cai Liang, chef Kurt Evans pushes back against divisive narratives and traces 157 years of Black-Asian solidarity.
 
 ## [All Restaurant Workers Walk In Jacky Liang's Shoes](https://www.bonappetit.com/story/jacky-liang-restaurant-workers-commute)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 The tragic death of the Chinese chef is a reminder of the burden the industry endures to get home from work.
 
 ## ["Transcendent" Cookies and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Like chicken meatballs and a sticky date sandwich.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 Like gingerbread swirls and curried lentil soup.
 
 ## [Cranberry Glogg](https://www.tasteofhome.com/recipes/cranberry-glogg/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 Fun to say and even easier to make, cranberry glogg is the Swedish-inspired holiday sipper your stovetop and your gatherings have been waiting for.
 
 ## [Eggnog Blondies](https://www.tasteofhome.com/recipes/eggnog-blondies/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 These tender blondies are glazed with real eggnog, so you can enjoy the flavors without ever taking a sip.
 
 ## [The Best Protein Coffee for Flavor and Function, Tested by a Dietitian](https://www.tasteofhome.com/collection/best-protein-coffee/)
 
-via Taste of Home · 2026-12-18, updated 2026-12-21
+via Taste of Home · 2026-12-18, updated 2026-12-22
 
 Your morning coffee just got a protein boost. The best protein coffee makes it easy to work more protein into your routine, with options for every taste and preference.
 
@@ -354,13 +432,13 @@ The post [The Best Protein Coffee for Flavor and Function, Tested by a Dietitian
 
 ## [Broccoli Cheddar Soup](https://www.bonappetit.com/recipe/broccoli-cheddar-soup)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-22
+via Bon Appetet · 2026-12-18, updated 2026-12-23
 
 A lighter, brighter take on the classic with a velvety base and cheesy croutons on top.
 
 ## [Little Debbie Just Announced a New Treat Coming to Your Local Grocery Store, and It’s Blowing Our Minds](https://www.tasteofhome.com/article/little-debbie-nutty-buddy-chewy-granola-bars/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 Little Debbie is teaming up with Sunbelt Bakery for a delicious new twist on some of their favorite flavors.
 
@@ -368,13 +446,13 @@ The post [Little Debbie Just Announced a New Treat Coming to Your Local Grocery 
 
 ## [Curried Red Lentil Soup With Coconut Milk](https://www.bonappetit.com/recipe/curried-lentil-tomato-and-coconut-soup)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-22
+via Bon Appetet · 2026-12-17, updated 2026-12-23
 
 A creamy, curried soup you can make on a weeknight, no sweat.
 
 ## [10 Best Trader Joe’s Holiday Finds for Last-Minute Hosting](https://www.tasteofhome.com/collection/trader-joes-winter-finds-2026/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 Take the stress out of hosting and sprinkle in some store-bought holiday favorites from Trader Joe's. These are the appetizers and desserts everyone will be asking you about.
 
@@ -382,7 +460,7 @@ The post [10 Best Trader Joe’s Holiday Finds for Last-Minute Hosting](https://
 
 ## [Caviar from Aldi, Anyone? The Chain’s Bougiest Find Yet Is Under $10](https://www.tasteofhome.com/article/aldi-salmon-caviar/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 It's not the sturgeon kind, but your guests won't be complaining.
 
@@ -390,7 +468,7 @@ The post [Caviar from Aldi, Anyone? The Chain’s Bougiest Find Yet Is Under $10
 
 ## [The Kitchen Products BA Readers Bought Most in 2026](https://www.bonappetit.com/story/top-sold-products-2026)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-22
+via Bon Appetet · 2026-12-17, updated 2026-12-23
 
 Nontoxic cookware, hard-to-break wine glasses, and more of the bestselling products of the year.
 
@@ -402,7 +480,7 @@ My family really enjoys everything bagels, but when our son had to change his di
 
 ## [Chocolate Cherry Upside-Down Cheesecake](https://www.tasteofhome.com/recipes/chocolate-cherry-upside-down-cheesecake/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 This Black Forest–inspired no-bake cheesecake is intentionally served upside down. Invert it in front of guests for dessert _and_ a show.
 
@@ -428,7 +506,7 @@ Seattle-based green coffee trading company Sustainable Harvest is bringing its l
 
 ## [Do Pine Nuts Really Come from Pine Cones?](https://www.tasteofhome.com/article/do-pine-nuts-come-from-pine-cones/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 Knowing where pine nuts come from is one thing; knowing where to find them is another.
 
@@ -444,7 +522,7 @@ Global coffee production is forecast to rise by 6.1% to a record 191.6 million 6
 
 ## [How to Make Better Coffee at Home According to the Man Behind One of NYC’s Most Interesting Cafes](https://www.bonappetit.com/story/how-to-make-better-coffee-at-home-rohith-ram)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-22
+via Bon Appetet · 2026-12-17, updated 2026-12-23
 
 Rohith Ram of Cafe Wands tells us about the best gear.
 
@@ -458,13 +536,13 @@ Boutique coffee accessory maker CremaLoop is rolling out a new device called the
 
 ## [Taraji P. Henson’s New Netflix Movie Turns a Shocking Real-Life Reunion Into Magic](https://www.bonappetit.com/story/give-me-some-sugah-taraji-p-henson-netflix-tyler-perry)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-22
+via Bon Appetet · 2026-12-17, updated 2026-12-23
 
 A Chicago woman put her son up for adoption at 17. Decades later, he walked into her South Shore bakery for a cookie—but it was years before either of them learned the truth.
 
 ## [Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year](https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/)
 
-via The Fresh Cup · 2026-12-17, updated 2026-12-20
+via The Fresh Cup · 2026-12-17, updated 2026-12-23
 
 In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably.
 
@@ -484,43 +562,43 @@ The post [Fudgy Peppermint Brownie Cookies](https://www.closetcooking.com/fudgy-
 
 ## [10 Magnesium-Rich Foods That Are Better Than Supplements](https://www.bonappetit.com/story/magnesium-rich-foods)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-22
+via Bon Appetet · 2026-12-17, updated 2026-12-23
 
 Upping your intake of this energy-boosting nutrient is easy with the right recipes.
 
 ## [Sheet-Pan Spicy Peanut Chicken](https://www.tasteofhome.com/recipes/sheet-pan-spicy-peanut-chicken/)
 
-via Taste of Home · 2026-12-17, updated 2026-12-21
+via Taste of Home · 2026-12-17, updated 2026-12-22
 
 This sheet-pan spicy peanut chicken is coated in a gochujang-and–peanut butter sauce. It's creamy, spicy and rich, and requires minimal cleanup.
 
 ## [10 Time-Saving Pantry Staples BA Editors Swear By for Easy Weeknight Dinners](https://www.bonappetit.com/story/time-saving-pantry-staples)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-22
+via Bon Appetet · 2026-12-16, updated 2026-12-23
 
 These pantry essentials make weeknight meals quick and craveable.
 
 ## [The Best Canned Black Beans, According to Our Taste Test](https://www.bonappetit.com/story/best-canned-black-beans-taste-test)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-22
+via Bon Appetet · 2026-12-16, updated 2026-12-23
 
 In a brand-concealed taste test, editors tried 14 varieties, including Trader Joe’s, Bush’s, and Goya.
 
 ## [19 Lasagna Recipes, From Sunday Projects to Weeknight Shortcuts](https://www.bonappetit.com/gallery/lasagna-recipes)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-22
+via Bon Appetet · 2026-12-16, updated 2026-12-23
 
 Including one you can make in a microwave.
 
 ## [Brown Butter Chocolate Chip Cookies](https://www.bonappetit.com/recipe/brown-butter-and-toffee-chocolate-chip-cookies)
 
-via Bon Appetet · 2026-12-16, updated 2026-12-22
+via Bon Appetet · 2026-12-16, updated 2026-12-23
 
 Prepare for these toffee-and-chocolate-laced brown butter cookies to ruin you for all others.
 
 ## [The Best Bread Subscriptions, Tested for Freshness and Taste](https://www.tasteofhome.com/collection/best-bread-subscriptions/)
 
-via Taste of Home · 2026-12-16, updated 2026-12-21
+via Taste of Home · 2026-12-16, updated 2026-12-22
 
 We tested bread subscription boxes to find the best. Here are our top three.
 
@@ -528,7 +606,7 @@ The post [The Best Bread Subscriptions, Tested for Freshness and Taste](https://
 
 ## [The Silk & Snow End of Year Sale Is Here—And It’s the Perfect Excuse to Refresh Your Space](https://www.tasteofhome.com/article/silk-snow-end-of-year-sale/)
 
-via Taste of Home · 2026-12-16, updated 2026-12-21
+via Taste of Home · 2026-12-16, updated 2026-12-22
 
 Want to give your home a refresh in the new year? Save up to 35% on bundles during the Silk & Snow sale.
 
@@ -590,7 +668,7 @@ A specialty canephora coffee from the Brazilian Amazon fetched $700 per kilogram
 
 ## [Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates](https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/)
 
-via The Fresh Cup · 2026-12-16, updated 2026-12-20
+via The Fresh Cup · 2026-12-16, updated 2026-12-23
 
 Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance.
 
@@ -598,7 +676,7 @@ The post [Mothering the Land: How Two Women Producers Are Transforming Coffee Fa
 
 ## [Don’t Let the January Sales Slump Get You Down](https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/)
 
-via The Fresh Cup · 2026-12-16, updated 2026-12-20
+via The Fresh Cup · 2026-12-16, updated 2026-12-23
 
 Every year there is a rush of online conversation among coffee operators asking if anyone else is experiencing a sales slump. Yes, the answer is almost always yes.
 
@@ -620,19 +698,19 @@ Like make-ahead brisket, cheesy cabbage wedges, a staff-favorite salmon, and mor
 
 ## [Orange Almond Poppy Seed Cake](https://www.tasteofhome.com/recipes/orange-almond-poppy-seed-cake/)
 
-via Taste of Home · 2026-12-16, updated 2026-12-21
+via Taste of Home · 2026-12-16, updated 2026-12-22
 
 This naturally gluten-free orange almond poppy seed cake is tender, moist and perfect for celebrations.
 
 ## [The Cheiro Roxa Pepper Planting Guide](https://pepperscale.com/cheiro-roxa-planting/)
 
-via Pepper Scale · 2026-12-16, updated 2026-12-21
+via Pepper Scale · 2026-12-16, updated 2026-12-22
 
 How to grow cheiro roxa peppers: starting the slow seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick the pink and peach pods.
 
 ## [Coupe Cakes Are the Most Festive Way to Serve a Sheet Cake](https://www.tasteofhome.com/article/coupe-glass-dessert-cake/)
 
-via Taste of Home · 2026-12-16, updated 2026-12-21
+via Taste of Home · 2026-12-16, updated 2026-12-22
 
 A sheet cake, a few cocktail glasses and absolutely no piping skills are all you need to make these charming Christmas desserts.
 
@@ -646,7 +724,7 @@ DC's Rye Bunny gets a rare honor, and more takeaways from the newest Michelin Gu
 
 ## [Sheetz Is Bringing Back Its Dial-A-Granny Hotline for a Little Christmas Wisdom](https://www.tasteofhome.com/article/sheetz-grandma-hotline-christmas/)
 
-via Taste of Home · 2026-12-15, updated 2026-12-21
+via Taste of Home · 2026-12-15, updated 2026-12-22
 
 Sheetz's Dial-A-Granny hotline has received 2,500 calls since November. Now, callers can get live holiday advice from grandma C on December 16.
 
@@ -660,7 +738,7 @@ A crackly spice crust, a glistening brown sugar glaze, and plenty of leftovers f
 
 ## [This Is What Christmas Dinner in the Late Middle Ages Looked Like](https://www.tasteofhome.com/article/medieval-christmas-dinner/)
 
-via Taste of Home · 2026-12-15, updated 2026-12-21
+via Taste of Home · 2026-12-15, updated 2026-12-22
 
 From elaborately dressed peacocks to enormous meat pies, Christmas dinner in the 1300s and 1400s was quite an undertaking.
 
@@ -724,7 +802,7 @@ With much rejoicing, Saint Drogo’s Coffee & Bake House has spread to a second 
 
 ## [Peace Coffee and Blue Bottle Face Union Accusations](https://freshcup.com/peace-coffee-and-blue-bottle-face-union-accusations/)
 
-via The Fresh Cup · 2026-12-15, updated 2026-12-20
+via The Fresh Cup · 2026-12-15, updated 2026-12-23
 
 Peace Coffee workers authorize a strike over alleged surveillance during bargaining, and Blue Bottle's union calls a cafe closure union-busting.
 
@@ -826,7 +904,7 @@ Climate change threatens to undermine the economic value of coffee for farmers n
 
 ## [Coffee News Club: December 14th](https://freshcup.com/coffee-news-club-december-14th/)
 
-via The Fresh Cup · 2026-12-14, updated 2026-12-20
+via The Fresh Cup · 2026-12-14, updated 2026-12-23
 
 Caffree wants to decaffeinate your coffee—after brewing. Plus, labor disputes at Peace Coffee and Blue Bottle, and a new study finds coffee could lower the risk of recurring blood clots.
 
@@ -860,19 +938,19 @@ The post [Creamy Tex-Mex Beef Pasta](https://www.closetcooking.com/creamy-tex-me
 
 ## [The Chilaca Pepper Planting Guide](https://pepperscale.com/chilaca-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-21
+via Pepper Scale · 2026-12-13, updated 2026-12-22
 
 How to grow chilaca peppers, the fresh form of the pasilla: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick for fresh pods or drying.
 
 ## [The Malagueta Pepper Planting Guide](https://pepperscale.com/malagueta-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-21
+via Pepper Scale · 2026-12-13, updated 2026-12-22
 
 How to grow malagueta peppers, Brazil’s favorite hot chili: starting seeds early, when to plant out where you live, spacing and staking, containers and overwintering, and when to pick.
 
 ## [The Cajun Belle Pepper Planting Guide](https://pepperscale.com/cajun-belle-pepper-planting/)
 
-via Pepper Scale · 2026-12-13, updated 2026-12-21
+via Pepper Scale · 2026-12-13, updated 2026-12-22
 
 How to grow Cajun Belle peppers, the mildly hot mini bell: starting seeds, when to plant out where you live, spacing, containers, watering and feeding, and when to pick.
 
@@ -918,13 +996,13 @@ The post [How Do Italians Actually Use Balsamic Vinegar?](https://www.tasteofhom
 
 ## [The Habanada Pepper Planting Guide](https://pepperscale.com/habanada-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-21
+via Pepper Scale · 2026-12-12, updated 2026-12-22
 
 How to grow Habanada peppers, the heatless habanero: starting the slow seeds, when to plant out where you live, spacing, light feeding, containers, when to pick and how to save seed.
 
 ## [The Purple Beauty Pepper Planting Guide](https://pepperscale.com/purple-beauty-pepper-planting/)
 
-via Pepper Scale · 2026-12-12, updated 2026-12-21
+via Pepper Scale · 2026-12-12, updated 2026-12-22
 
 How to grow Purple Beauty bell peppers: starting seeds, when to plant out where you live, spacing, containers, watering, feeding, when to pick for purple or red and how to save seed.
 
@@ -1076,7 +1154,7 @@ via The Sprudge · 2026-12-11, updated 2026-12-16
 
 ## [Hojicha’s Cafe Takeover Is Just Getting Started](https://freshcup.com/hojichas-cafe-takeover-is-just-getting-started/)
 
-via The Fresh Cup · 2026-12-11, updated 2026-12-20
+via The Fresh Cup · 2026-12-11, updated 2026-12-23
 
 Matcha may have been first on the scene, but its roasted green tea companion is cementing its place in coffee shop culture.
 
@@ -2111,184 +2189,4 @@ The decor is bad. The clothes, worse. But the croissants? Exceptional.
 via Pepper Scale · 2026-12-02, updated 2026-12-09
 
 How to grow Black Cobra peppers: when to start seeds, when to transplant where you live, spacing, containers, watering and when to pick the jet-black pods.
-
-## [A Brand-New Costco Bakery Find Is Stealing the Show This Holiday Season](https://www.tasteofhome.com/article/costco-bakery-item-holiday-season/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-09
-
-One fan says the new Costco coffee cake tastes like "a pancake, a doughnut, a cake and a pie had a baby."
-
-The post [A Brand-New Costco Bakery Find Is Stealing the Show This Holiday Season](https://www.tasteofhome.com/article/costco-bakery-item-holiday-season/) appeared first on [Taste of Home](https://www.tasteofhome.com).
-
-## [Kenya Coffee Flavor Map & Origin Expo Draws 3,000 Visitors As Country Builds Its First National Coffee Flavor Atlas](https://sprudge.com/kenya-coffee-flavor-map-origin-expo-draws-3000-visitors-as-country-builds-its-first-national-coffee-flavor-atlas-1716261.html)
-
-via The Sprudge · 2026-12-01, updated 2026-12-04
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. Kenyan coffee professionals came together to document the country’s coffee diversity and lay the foundations for its first publicly accessible national coffee flavor atlas, planned for 2027.**
-
-## [In Italy, Babysitting Panettone Is a Full-Time Job](https://www.bonappetit.com/story/in-italy-babysitting-panettone-is-a-full-time-job)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-05
-
-Giacomo and his apprentice, Marco, have learned how to watch over Olivieri 1882’s mother yeast after years of practice.
-
-## [CYA Cover Your Assets Launches Comprehensive System Upgrade](https://sprudge.com/cya-cover-your-assets-launches-comprehensive-system-upgrade-1715897.html)
-
-via The Sprudge · 2026-12-01, updated 2026-12-04
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. CYA Cover Your Assets releases version 7 of their system.**
-
-## [89 Christmas Cookies Full of Sparkly Holiday Cheer](https://www.bonappetit.com/recipes/desserts/slideshow/cookies-cookies-cookies)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-05
-
-Keep spirits high and ovens warm with a big batch of our best holiday cookies.
-
-## [Copycat Starbucks Chestnut Praline Latte](https://www.tasteofhome.com/recipes/copycat-starbucks-chestnut-praline-latte/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-09
-
-We loved the Starbucks chestnut praline latte so much that we created our own recipe. Our hot latte tastes just like the original—down to the praline topping.
-
-## [Oreo Is Releasing a Brand New Cereal, and I Got to Try It First](https://www.tasteofhome.com/article/golden-oreo-puffs-cereal/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-09
-
-Oreo's latest cereal was a hit in my house—and not just with the kids.
-
-The post [Oreo Is Releasing a Brand New Cereal, and I Got to Try It First](https://www.tasteofhome.com/article/golden-oreo-puffs-cereal/) appeared first on [Taste of Home](https://www.tasteofhome.com).
-
-## [A Popular Granola Has Been Recalled Over Potential Undeclared Peanuts—Here’s What to Look For](https://www.tasteofhome.com/article/kind-granola-recall-2026/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-09
-
-Before you sprinkle that KIND granola over your morning yogurt, take a closer look at the packaging.
-
-The post [A Popular Granola Has Been Recalled Over Potential Undeclared Peanuts—Here’s What to Look For](https://www.tasteofhome.com/article/kind-granola-recall-2026/) appeared first on [Taste of Home](https://www.tasteofhome.com).
-
-## [Taco Bell Just Gave Fans a Whole New Reason to Hoard Its Sauce Packets](https://www.tasteofhome.com/article/taco-bell-sauce-packet-plushies/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-09
-
-Mild, Hot, Fire and Diablo are trading the to-go bag for a permanent spot on your shelf.
-
-The post [Taco Bell Just Gave Fans a Whole New Reason to Hoard Its Sauce Packets](https://www.tasteofhome.com/article/taco-bell-sauce-packet-plushies/) appeared first on [Taste of Home](https://www.tasteofhome.com).
-
-## [Fluffy Cheese Rolls](https://www.tasteofhome.com/recipes/fluffy-cheese-rolls/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-07
-
-These fluffy cheese rolls are like savory cinnamon buns. Pillowy yeast dough is swirled with melted butter, cheddar and herbs then baked to golden brown perfection.
-
-## [Trader Joe’s Coveted Mini Totes Are Getting a Holiday Makeover—Here’s How to Get Yours](https://www.tasteofhome.com/article/trader-joes-holiday-mini-totes/)
-
-via Taste of Home · 2026-12-01, updated 2026-12-07
-
-The retailer’s coveted canvas bags are getting a luxurious jewel-toned upgrade just in time for the holidays.
-
-The post [Trader Joe’s Coveted Mini Totes Are Getting a Holiday Makeover—Here’s How to Get Yours](https://www.tasteofhome.com/article/trader-joes-holiday-mini-totes/) appeared first on [Taste of Home](https://www.tasteofhome.com).
-
-## [The 18 Best New Cookbooks of 2026](https://www.bonappetit.com/story/best-new-cookbooks-2026)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-This year’s titles included multiple debut authors, tons of baking, and essays as memorable as the recipes.
-
-## [20 Recipes From Our Favorite Cookbooks of 2026](https://www.bonappetit.com/gallery/recipes-from-the-best-new-cookbooks-of-2026)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-Miso-peanut chicken, plantain and black bean salad, malted pound cake, and more recipes that kept us turning pages throughout the year.
-
-## [The Kunz Spoon Is Beloved By The Entire BA Test Kitchen](https://www.bonappetit.com/story/kunz-spoon-review)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-Professional cooks (including the ones in BA’s very own Test Kitchen) swear by it—and no, it’s not a soup spoon.
-
-## [The Sprudge Gift Guide For Coffee Nerds (And Those Who Love Them)](https://sprudge.com/the-sprudge-gift-guide-for-coffee-nerds-and-those-who-love-them-1697205.html)
-
-via The Sprudge · 2026-12-01, updated 2026-12-04
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. Gift ideas for the coffee particular.**
-
-## [Small Study Finds Mood Improves After Five Minutes of Coffee Aroma](https://dailycoffeenews.com/2026/12/01/small-study-finds-mood-improves-after-five-minutes-of-coffee-aroma/)
-
-via Daily Coffee News · 2026-12-01, updated 2026-12-07
-
-![coffee aroma](https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-aroma-1-620x451.jpg)
-
-The life-affirming aroma of freshly brewed coffee was followed by reduced feelings of anxiety, fatigue and other negative moods among young adults in a new small-scale study. The findings of...
-
-## [Design Details: The Essence of Gemstones at The Facets in Chiang Mai](https://dailycoffeenews.com/2026/12/01/design-details-the-essence-of-gemstones-at-the-facets-in-chiang-mai/)
-
-via Daily Coffee News · 2026-12-01, updated 2026-12-07
-
-![028_THE FACETS© Rungkit Charoenwat](https://dailycoffeenews.com/wp-content/uploads/2026/10/028_THE-FACETS©-Rungkit-Charoenwat-620x414.jpg)
-
-Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...
-
-## [Jamila Robinson Holiday Editor Letter](https://www.bonappetit.com/story/the-holiday-editors-letter)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-Editor in chief Jamila Robinson reflects on a conversation with Meghan, Duchess of Sussex, and the joy of making the people we love feel at home.
-
-## [Sparrow Coffee Spares No Details at Second Cafe Outside Chicago](https://dailycoffeenews.com/2026/12/01/sparrow-coffee-spares-no-details-at-second-cafe-outside-chicago/)
-
-via Daily Coffee News · 2026-12-01, updated 2026-12-07
-
-![Sparrow Coffee Clarendon Hills Chicago 1](https://dailycoffeenews.com/wp-content/uploads/2026/11/Sparrow-Coffee-Clarendon-Hills-Chicago-1-620x414.jpg)
-
-Flying to new heights in coffee quality and precision, Chicago-based Sparrow Coffee opened its expansive second cafe Oct. 21 in suburban Clarendon Hills. Black steel I-beams and backlit golden accent...
-
-## [Accademia Del Caffé Espresso & Toddy Go Deep On Cold Brew](https://sprudge.com/accademia-del-caffe-espresso-toddy-go-deep-on-cold-brew-1683901.html)
-
-via The Sprudge · 2026-12-01, updated 2026-12-03
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. What makes cold brew so caffeinated?**
-
-## [‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds](https://freshcup.com/the-everyday-consumer-took-the-brunt-blueprint-coffee-returns-tariff-refunds/)
-
-via The Fresh Cup · 2026-12-01, updated 2026-12-09
-
-Blueprint’s Nora Brady said the St. Louis roaster is passing importer refunds to customers, with bigger coupons for its top spenders.
-
-The post [‘The Everyday Consumer Took the Brunt’: Blueprint Coffee Returns Tariff Refunds](https://freshcup.com/the-everyday-consumer-took-the-brunt-blueprint-coffee-returns-tariff-refunds/) appeared first on [Fresh Cup](https://freshcup.com).
-
-## [BA Bake Club’s December Drop Is a Holiday Showstopper](https://www.bonappetit.com/story/bake-club)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-Count down to the new year with this triple layer chocolate mousse cake.
-
-## [Dal Makhani](https://www.bonappetit.com/recipe/dal-makhani)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-04
-
-Thanks to the combination of legumes and the liberal use of ghee, butter, and cream, this is a particularly thick, creamy, rich, and comforting dal.
-
-## [Blackberry Pound Cakes](https://www.bonappetit.com/recipe/blackberry-pound-cakes)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-03
-
-These jam-swirled little loaves are highly giftable.
-
-## [Honey-Roasted Spiced Nuts](https://www.bonappetit.com/recipe/honey-roasted-spiced-nuts)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-03
-
-Perfect for jarring and gifting. Or just enjoying yourself with a glass of wine.
-
-## [How Meghan, Duchess of Sussex Hosts for the Holidays: ‘It Doesn’t Have to Be Over the Top’](https://www.bonappetit.com/story/meghan-duchess-of-sussex-holidays-hosting)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-03
-
-For the Duchess of Sussex, “It’s less about the present and more about how you present it.”
-
-## [23 Easy Weeknight Dinners for December](https://www.bonappetit.com/gallery/easy-weeknight-dinner-recipes)
-
-via Bon Appetet · 2026-12-01, updated 2026-12-03
-
-Broiled teriyaki salmon, kale Reubens, cheeseburger fried rice, and more dinners to ease you into winter.
 

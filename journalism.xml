@@ -5,10 +5,42 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>22 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>23 Dec 26 06:50 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Judge orders restoration of $1.2B in federal grants for UC-affiliated research</title>
+      <link>https://dailybruin.com/2026/12/22/judge-orders-restoration-of-1-2b-in-federal-grants-for-uc-affiliated-research/</link>
+      <description>
+        <![CDATA[A federal judge ordered the Trump administration Friday to restore more than $1.2 billion of Department of Energy grants for UC-affiliated research. 
+        UC researchers sued the federal government in June 2025 after it cancelled 283 renewable energy grants nationwide.]]>
+      </description>
+      <source:markdown>A federal judge ordered the Trump administration Friday to restore more than $1.2 billion of Department of Energy grants for UC-affiliated research.
+UC researchers sued the federal government in June 2025 after it cancelled 283 renewable energy grants nationwide.</source:markdown>
+      <dc:creator>Diana Corona</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522187</guid>
+      <category>California</category>
+      <category>National</category>
+      <category>News</category>
+      <category>UC</category>
+      <pubDate>Wed, 23 Dec 2026 05:24:33 +0000</pubDate>
+    </item>    <item>
+      <title>UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home</title>
+      <link>https://dailybruin.com/2026/12/22/ucla-mens-basketball-freezes-out-uc-riverside-82-50-to-remain-undefeated-at-home/</link>
+      <description>
+        <![CDATA[Three days before Christmas, the Highlanders appeared to be late for holiday shopping, unable to buy consistent shots over the Bruins.
+        No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 at Pauley Pavilion, holding the Highlanders to a season-low in points.]]>
+      </description>
+      <source:markdown>Three days before Christmas, the Highlanders appeared to be late for holiday shopping, unable to buy consistent shots over the Bruins.
+No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 at Pauley Pavilion, holding the Highlanders to a season-low in points.</source:markdown>
+      <dc:creator>Jacob Nguyen</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522182</guid>
+      <category>Men&#39;s Basketball</category>
+      <category>Sports</category>
+      <category>breaking</category>
+      <category>db-story-a</category>
+      <pubDate>Tue, 22 Dec 2026 23:49:10 +0000</pubDate>
+    </item>    <item>
       <title>Five Things: UCLA women’s basketball’s 3-game losing streak</title>
       <link>https://dailybruin.com/2026/12/21/five-things-ucla-womens-basketballs-3-game-losing-streak/</link>
       <description>
@@ -20,6 +52,7 @@
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
+      <category>db-story-b</category>
       <pubDate>Tue, 22 Dec 2026 06:35:23 +0000</pubDate>
     </item>    <item>
       <title>Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first</title>
@@ -31,6 +64,7 @@
       <dc:creator>Evan Kretschmer</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522162</guid>
       <category>The Quad</category>
+      <category>db-story-a</category>
       <pubDate>Tue, 22 Dec 2026 05:10:09 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball looks to uphold undefeated home record against UC Riverside</title>
@@ -45,6 +79,7 @@ But now, the Bruins’ neighbors from the Inland Empire have the chance to fill 
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522156</guid>
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
+      <category>db-story-c1</category>
       <pubDate>Tue, 22 Dec 2026 04:04:57 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS</title>
@@ -58,7 +93,7 @@ But now, the Bruins’ neighbors from the Inland Empire have the chance to fill 
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-g</category>
       <pubDate>Mon, 21 Dec 2026 23:05:57 +0000</pubDate>
     </item>    <item>
       <title>Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students</title>
@@ -123,7 +158,7 @@ The last time coach Cori Close’s side lost three games in a row, former Bruin 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-c1</category>
+      <category>db-story-c2</category>
       <pubDate>Mon, 21 Dec 2026 01:05:42 +0000</pubDate>
     </item>    <item>
       <title>Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program</title>
@@ -141,7 +176,7 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Volleyball</category>
-      <category>db-story-b</category>
+      <category>db-story-f1</category>
       <pubDate>Sun, 20 Dec 2026 18:55:54 +0000</pubDate>
     </item>    <item>
       <title>UCLA women’s basketball falls to South Carolina in first losing streak since 2023</title>
@@ -157,7 +192,7 @@ Forward Joyce Edwards walked away from the 2026 NCAA national championship with 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-h</category>
       <pubDate>Sun, 20 Dec 2026 04:19:26 +0000</pubDate>
     </item>    <item>
       <title>Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac</title>
@@ -173,7 +208,7 @@ Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-f2</category>
       <pubDate>Sun, 20 Dec 2026 00:20:05 +0000</pubDate>
     </item>    <item>
       <title>‘Dune: Part Three’ delivers another triumph of space opera</title>
@@ -251,7 +286,7 @@ Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, O
       <category>Football</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-c2</category>
+      <category>db-story-i</category>
       <pubDate>Sat, 19 Dec 2026 01:18:50 +0000</pubDate>
     </item>    <item>
       <title>The boss has to use the bot</title>
@@ -825,7 +860,7 @@ So returning to the hardwood that had been covered in confetti in the not-so-dis
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-f1</category>
+      <category>db-story-j</category>
       <pubDate>Thu, 17 Dec 2026 03:10:40 +0000</pubDate>
     </item>    <item>
       <title>You’ll know the news. But will you know who reported it?</title>
@@ -5155,572 +5190,6 @@ But for many first-year and transfer students, that affirmation can quickly turn
       <category>db-story-d2</category>
       <category>db-story-op</category>
       <pubDate>Wed, 02 Dec 2026 01:05:31 +0000</pubDate>
-    </item>    <item>
-      <title>Bird Scooters discontinues rental operations throughout UCLA</title>
-      <link>https://dailybruin.com/2026/12/01/bird-scooters-discontinues-rental-operations-throughout-ucla/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 2 at 6:17 p.m.</em>
-        Bird Scooters stopped offering e-scooter rental services on UCLA’s campus starting Monday, according to UCLA Transportation’s website.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 2 at 6:17 p.m._
-Bird Scooters stopped offering e-scooter rental services on UCLA’s campus starting Monday, according to UCLA Transportation’s website.</source:markdown>
-      <dc:creator>Keira Perkin</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521358</guid>
-      <category>Campus</category>
-      <category>News</category>
-      <category>breaking</category>
-      <category>db-story-a</category>
-      <pubDate>Tue, 01 Dec 2026 21:58:15 +0000</pubDate>
-    </item>    <item>
-      <title>Newsletters kept alive by death-of-newsletters discourse</title>
-      <link>https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/</link>
-      <description>
-        <![CDATA[Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that &#8220;the newsletter boom is losing steam,&#8221; citing declining open rates, Substack&#8217;s reportedly slow revenue growth, and the rise of AI agents. On Monday, New York&#8217;s Charlotte Klein reported...]]>
-      </description>
-      <source:markdown>Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that “the newsletter boom is losing steam,” citing declining open rates, Substack’s reportedly slow revenue growth, and the rise of AI agents. On Monday, New York’s Charlotte Klein reported...</source:markdown>
-      <dc:creator>Hanaa&#39; Tameez</dc:creator>
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255595</guid>
-      <category>Link post</category>
-      <category>New York magazine</category>
-      <category>newsletters</category>
-      <category>Substack</category>
-      <category>Wall Street Journal</category>
-      <pubDate>Tue, 01 Dec 2026 21:38:39 +0000</pubDate>
-    </item>    <item>
-      <title>Flooding hits Pritzker Hall, Bruin Plaza amid high-risk storm</title>
-      <link>https://dailybruin.com/2026/12/01/flooding-hits-pritzker-hall-bruin-plaza-amid-high-risk-storm/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 3 at 12:28 a.m.</em>
-        Multiple parts of campus flooded Tuesday afternoon – including the outside of Pritzker Hall, the Court of Sciences Student Center and a part of Bruin Plaza – amid a high-risk storm affecting Los Angeles County.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 3 at 12:28 a.m._
-Multiple parts of campus flooded Tuesday afternoon – including the outside of Pritzker Hall, the Court of Sciences Student Center and a part of Bruin Plaza – amid a high-risk storm affecting Los Angeles County.</source:markdown>
-      <dc:creator>Amanda Velasco</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521355</guid>
-      <category>Campus</category>
-      <category>News</category>
-      <category>db-story-c2</category>
-      <pubDate>Tue, 01 Dec 2026 21:33:01 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA instructors move classes online, libraries close ahead of storm</title>
-      <link>https://dailybruin.com/2026/12/01/ucla-instructors-move-classes-online-libraries-close-ahead-of-storm/</link>
-      <description>
-        <![CDATA[Multiple UCLA instructors canceled their classes or moved them online, and the university temporarily closed several campus libraries ahead of an anticipated high-risk storm in Los Angeles on Tuesday.]]>
-      </description>
-      <source:markdown>Multiple UCLA instructors canceled their classes or moved them online, and the university temporarily closed several campus libraries ahead of an anticipated high-risk storm in Los Angeles on Tuesday.</source:markdown>
-      <dc:creator>Nicholas Mouchawar</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521346</guid>
-      <category>Campus</category>
-      <category>News</category>
-      <pubDate>Tue, 01 Dec 2026 21:03:39 +0000</pubDate>
-    </item>    <item>
-      <title>Inside the rise of AI-native newsrooms run by autonomous agents</title>
-      <link>https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/</link>
-      <description>
-        <![CDATA[The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals. They already exist. While many outlets are still figuring out how to integrate AI into their workflows, a new breed of projects is building those workflows around AI from the ground up. Unlike...]]>
-      </description>
-      <source:markdown>The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals. They already exist. While many outlets are still figuring out how to integrate AI into their workflows, a new breed of projects is building those workflows around AI from the ground up. Unlike...</source:markdown>
-      <dc:creator>Gretel Kahn</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/desk-adobe-stock-990x591.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255585</guid>
-      <category>Regular post</category>
-      <category>AI</category>
-      <category>Croatia</category>
-      <category>Emilio Salmeri</category>
-      <category>Hugging Face</category>
-      <category>Jindex.ai</category>
-      <category>Journal Metro</category>
-      <category>Katya Gorchinskaya</category>
-      <category>Moj Kraj</category>
-      <category>Nicholas De Leon</category>
-      <category>Olivier Robichaud</category>
-      <category>Pierre-Antoine Fradet</category>
-      <category>Redazione Zero</category>
-      <category>RuntimeWire</category>
-      <category>Ryan Merket</category>
-      <category>Tihomir Jauk</category>
-      <category>Tucson Daily Brief</category>
-      <pubDate>Tue, 01 Dec 2026 20:40:19 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA football coach Bob Chesney signs 6-year contract extension to stay in Westwood</title>
-      <link>https://dailybruin.com/2026/12/01/ucla-football-coach-bob-chesney-signs-6-year-contract-extension-to-stay-in-westwood/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 1 at 12:15 p.m.</em>
-        Westwood’s premier head honcho is not a one-and-done rental.
-        No. 9 UCLA football coach Bob Chesney has agreed to return on a new six-year contract extension, UCLA Athletics announced Tuesday.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 1 at 12:15 p.m._
-Westwood’s premier head honcho is not a one-and-done rental.
-No. 9 UCLA football coach Bob Chesney has agreed to return on a new six-year contract extension, UCLA Athletics announced Tuesday.</source:markdown>
-      <dc:creator>Jacob Nguyen</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521340</guid>
-      <category>Football</category>
-      <category>Sports</category>
-      <category>breaking</category>
-      <category>db-story-a</category>
-      <pubDate>Tue, 01 Dec 2026 20:07:51 +0000</pubDate>
-    </item>    <item>
-      <title>ASCIT December Updates</title>
-      <link>https://tech.caltech.edu/ascit-december-updates</link>
-      <description>
-        <![CDATA[Google Doc Link President: Bisrat Kassahun General Updates Working to create faculty board presentation discussing student workload, look out for upcoming student surveys and CCEQs! Vice President of Academic Affairs (ARC Chair): Jonathan Dawit General Updates Released Course…]]>
-      </description>
-      <source:markdown>Google Doc Link President: Bisrat Kassahun General Updates Working to create faculty board presentation discussing student workload, look out for upcoming student surveys and CCEQs! Vice President of Academic Affairs (ARC Chair): Jonathan Dawit General Updates Released Course…</source:markdown>
-      <dc:creator>ASCIT Secretary</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/ascit-december-updates</guid>
-      <category>News</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>This Week in Tech History</title>
-      <link>https://tech.caltech.edu/this-week-in-tech-history-5</link>
-      <description>
-        <![CDATA[December 1, 2008
-        December 6, 2004
-        November 30, 2001
-        December 1, 1960
-        December 2, 1954
-        December 4, 1952]]>
-      </description>
-      <source:markdown>December 1, 2008
-December 6, 2004
-November 30, 2001
-December 1, 1960
-December 2, 1954
-December 4, 1952</source:markdown>
-      <dc:creator>The California Tech</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/this-week-in-tech-history-5</guid>
-      <category>From the Archives</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Past and Future of Summer Storage</title>
-      <link>https://tech.caltech.edu/the-past-and-future-of-summer-storage</link>
-      <description>
-        <![CDATA[tl;dr Housing does not provide a large-scale on-campus summer storage option for personal items. Last year’s Student Life and Experience Conference (SLEC) survey found that a majority of respondents said they were very or somewhat likely to use an on-campus summer storage…]]>
-      </description>
-      <source:markdown>tl;dr Housing does not provide a large-scale on-campus summer storage option for personal items. Last year’s Student Life and Experience Conference (SLEC) survey found that a majority of respondents said they were very or somewhat likely to use an on-campus summer storage…</source:markdown>
-      <dc:creator>Emily Yu</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/the-past-and-future-of-summer-storage</guid>
-      <category>News</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Minds ‌Without ‌Borders</title>
-      <link>https://tech.caltech.edu/minds-without-borders</link>
-      <description>
-        <![CDATA[Caltech has been the most influential research institution in the world for a century. That was the first of three assertions that David Zierler, Caltech's institutional historian, made on Nov. 19 in the Hameetman Multipurpose Room at a lunch talk titled "Minds Without Borders:…]]>
-      </description>
-      <source:markdown>Caltech has been the most influential research institution in the world for a century. That was the first of three assertions that David Zierler, Caltech&#39;s institutional historian, made on Nov. 19 in the Hameetman Multipurpose Room at a lunch talk titled &#34;Minds Without Borders:…</source:markdown>
-      <dc:creator>Camilla Fezzi</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/minds-without-borders</guid>
-      <category>The Inside World</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Motorcycle Diaries: Before Che, There Was Ernesto</title>
-      <link>https://tech.caltech.edu/the-motorcycle-diaries-before-che-there-was-ernesto</link>
-      <description>
-        <![CDATA[As with any revolutionary story, staying in people's memories depends on the ability to capture their dreams and hopes for the future. While past revolutions were built on copper and gunpowder, connecting with the masses often depended on shared causes, carried through…]]>
-      </description>
-      <source:markdown>As with any revolutionary story, staying in people&#39;s memories depends on the ability to capture their dreams and hopes for the future. While past revolutions were built on copper and gunpowder, connecting with the masses often depended on shared causes, carried through…</source:markdown>
-      <dc:creator>Robert (Otis) Otieno</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/the-motorcycle-diaries-before-che-there-was-ernesto</guid>
-      <category>Culture</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>How Does AI-Driven Materials Discovery Impact Research and Energy Sustainability?</title>
-      <link>https://tech.caltech.edu/how-does-ai-driven-materials-discovery-impact-research-and-energy-sustainability</link>
-      <description>
-        <![CDATA[The discovery of new materials for applications, from energy conversion and storage devices to catalysts for agriculture and transportation needs, is significant. For generations, researchers have studied the fundamentals of materials to develop new battery chemistries,…]]>
-      </description>
-      <source:markdown>The discovery of new materials for applications, from energy conversion and storage devices to catalysts for agriculture and transportation needs, is significant. For generations, researchers have studied the fundamentals of materials to develop new battery chemistries,…</source:markdown>
-      <dc:creator>Victoria Davis</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/how-does-ai-driven-materials-discovery-impact-research-and-energy-sustainability</guid>
-      <category>Science &#38; Tech</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Of Exploration and Belonging — My Exchange Quarter at UChicago</title>
-      <link>https://tech.caltech.edu/of-exploration-and-belonging-my-exchange-quarter-at-uchicago</link>
-      <description>
-        <![CDATA[Editor's note: This article was submitted by the Fellowships Advising and Study Abroad (FASA) Office and written by Yingying Gong '26, who applied through FASA to study for one term at the University of Chicago. At the end of the article, the FASA Office provides additional…]]>
-      </description>
-      <source:markdown>Editor&#39;s note: This article was submitted by the Fellowships Advising and Study Abroad (FASA) Office and written by Yingying Gong &#39;26, who applied through FASA to study for one term at the University of Chicago. At the end of the article, the FASA Office provides additional…</source:markdown>
-      <dc:creator>Yingying Gong</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/of-exploration-and-belonging-my-exchange-quarter-at-uchicago</guid>
-      <category>The Outside World</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Justin Levitt on Keeping the Republic</title>
-      <link>https://tech.caltech.edu/justin-levitt-on-keeping-the-republic</link>
-      <description>
-        <![CDATA[Besides connecting students with volunteer opportunities, the Caltech Y hosts the Student Activism Speaker Series (SASS), which brings to campus experts “who challenge the community through the exchange of thought-provoking ideas.” Two weeks before the midterm elections, its…]]>
-      </description>
-      <source:markdown>Besides connecting students with volunteer opportunities, the Caltech Y hosts the Student Activism Speaker Series (SASS), which brings to campus experts “who challenge the community through the exchange of thought-provoking ideas.” Two weeks before the midterm elections, its…</source:markdown>
-      <dc:creator>Camilla Fezzi</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/justin-levitt-on-keeping-the-republic</guid>
-      <category>The Outside World</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>The First McDonald’s on the Moon</title>
-      <link>https://tech.caltech.edu/the-first-mcdonalds-on-the-moon</link>
-      <description>
-        <![CDATA[The first McDonald’s on the Moon was inaugurated on June 24, 2036. The partnership to bring tourists to the Moon unites the American government and the Big Tech company Socrates, owned by tetrabillionaire Linh Lee. In China, he created the humanoid Zoenia, which mediated…]]>
-      </description>
-      <source:markdown>The first McDonald’s on the Moon was inaugurated on June 24, 2036. The partnership to bring tourists to the Moon unites the American government and the Big Tech company Socrates, owned by tetrabillionaire Linh Lee. In China, he created the humanoid Zoenia, which mediated…</source:markdown>
-      <dc:creator>Raquel Maldonado</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/the-first-mcdonalds-on-the-moon</guid>
-      <category>Arts</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>A Back Room at Christmas: In Praise of Solitudo</title>
-      <link>https://tech.caltech.edu/a-back-room-at-christmas-in-praise-of-solitudo</link>
-      <description>
-        <![CDATA[Last Tuesday, around one in the morning, I was sitting in my room, trying to work on biochemistry and at the same time doing research for my lab. Somebody had hung fairy lights over the doorway. Somebody else was playing Mariah Carey for what I am fairly sure was the ninth time…]]>
-      </description>
-      <source:markdown>Last Tuesday, around one in the morning, I was sitting in my room, trying to work on biochemistry and at the same time doing research for my lab. Somebody had hung fairy lights over the doorway. Somebody else was playing Mariah Carey for what I am fairly sure was the ninth time…</source:markdown>
-      <dc:creator>Camilla Fezzi</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/a-back-room-at-christmas-in-praise-of-solitudo</guid>
-      <category>Inner Voices</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>The Children of Piazza Duomo</title>
-      <link>https://tech.caltech.edu/the-children-of-piazza-duomo</link>
-      <description>
-        <![CDATA[The first video reached me on a Saturday morning in Pasadena. I was still in pajamas. The sun was doing its usual, slightly arrogant thing over the San Gabriels, and in Milan, Piazza Duomo was full of smoke. I know that piazza. I've eaten too many panini standing up there,…]]>
-      </description>
-      <source:markdown>The first video reached me on a Saturday morning in Pasadena. I was still in pajamas. The sun was doing its usual, slightly arrogant thing over the San Gabriels, and in Milan, Piazza Duomo was full of smoke. I know that piazza. I&#39;ve eaten too many panini standing up there,…</source:markdown>
-      <dc:creator>Camilla Fezzi</dc:creator>
-      <guid isPermaLink="false">cid://https://tech.caltech.edu/the-children-of-piazza-duomo</guid>
-      <category>Opinion</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Food businesses dominate Westwood openings, residents call for more variety</title>
-      <link>https://dailybruin.com/2026/12/01/food-businesses-dominate-westwood-openings-residents-call-for-more-variety/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 1 at 3:25 p.m.</em>
-        Westwood Village saw several new business openings in 2026, most of them food and drink.
-        In February, Liu’s Cafe opened on Gayley Avenue, and Sana’a Cafe and CITEADRINKS opened this fall.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 1 at 3:25 p.m._
-Westwood Village saw several new business openings in 2026, most of them food and drink.
-In February, Liu’s Cafe opened on Gayley Avenue, and Sana’a Cafe and CITEADRINKS opened this fall.</source:markdown>
-      <dc:creator>Julia Divers</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521323</guid>
-      <category>A Closer Look</category>
-      <category>News</category>
-      <category>Westwood</category>
-      <category>db-story-a</category>
-      <pubDate>Tue, 01 Dec 2026 08:39:07 +0000</pubDate>
-    </item>    <item>
-      <title>A glimpse into the future</title>
-      <link>https://dailybruin.com/2026/12/01/a-glimpse-into-the-future/</link>
-      <description>
-        <![CDATA[My first brush with fortune-telling came on a quiet Thursday afternoon in the historic Ciqikou neighborhood of  Chongqing, China.
-        I sat beside my mother in a booth off the tourist site&#8217;s beaten path, watching wordlessly as the old woman in front of us calculated my identity through a series of astrological equations based on my birth date and time.]]>
-      </description>
-      <source:markdown>My first brush with fortune-telling came on a quiet Thursday afternoon in the historic Ciqikou neighborhood of Chongqing, China.
-I sat beside my mother in a booth off the tourist site’s beaten path, watching wordlessly as the old woman in front of us calculated my identity through a series of astrological equations based on my birth date and time.</source:markdown>
-      <dc:creator>Bettina Wu</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521316</guid>
-      <category>Prime</category>
-      <category>db-story-g</category>
-      <pubDate>Tue, 01 Dec 2026 08:29:32 +0000</pubDate>
-    </item>    <item>
-      <title>Stop optimizing academic burnout</title>
-      <link>https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/</link>
-      <description>
-        <![CDATA[<p>Universities run on productivity but treat students’ exhaustion as a personal problem.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/">Stop optimizing academic burnout</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Universities run on productivity but treat students’ exhaustion as a personal problem.
-
-The post [Stop optimizing academic burnout](https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Charlotte Dekle</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265131</guid>
-      <category>Opinion</category>
-      <category>Opinion General</category>
-      <category>fall-2026</category>
-      <category>jia-kim</category>
-      <category>mental-health</category>
-      <category>milan-hoang</category>
-      <category>opinion</category>
-      <pubDate>Tue, 01 Dec 2026 08:01:19 +0000</pubDate>
-    </item>    <item>
-      <title>Lincoln Riley to return as 2027 football season opens against Texas Tech</title>
-      <link>https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/</link>
-      <description>
-        <![CDATA[<p>USC’s head coach will continue for his sixth season, which begins against the Red Raiders at Allegiant Stadium.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/">Lincoln Riley to return as 2027 football season opens against Texas Tech</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>USC’s head coach will continue for his sixth season, which begins against the Red Raiders at Allegiant Stadium.
-
-The post [Lincoln Riley to return as 2027 football season opens against Texas Tech](https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Bennett Christofferson</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265138</guid>
-      <category>Football</category>
-      <category>Sports</category>
-      <category>Sports sub-main feature</category>
-      <category>dillon-zamperin</category>
-      <category>fall-2026</category>
-      <category>football</category>
-      <category>luis-ochea</category>
-      <category>sports</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:51 +0000</pubDate>
-    </item>    <item>
-      <title>USC sells the dream; who can afford it?</title>
-      <link>https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/</link>
-      <description>
-        <![CDATA[<p>Behind the promise of interdisciplinary education, financial aid requirements determine which academic opportunities students pursue.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/">USC sells the dream; who can afford it?</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Behind the promise of interdisciplinary education, financial aid requirements determine which academic opportunities students pursue.
-
-The post [USC sells the dream; who can afford it?](https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Charlotte Dekle</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265132</guid>
-      <category>Opinion</category>
-      <category>Opinion General</category>
-      <category>catherine-flores</category>
-      <category>fall-2026</category>
-      <category>krystal-rose-uduma</category>
-      <category>opinion</category>
-      <category>pdp-requirements</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:48 +0000</pubDate>
-    </item>    <item>
-      <title>USC student Sophia Suzanne sings for social change</title>
-      <link>https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/</link>
-      <description>
-        <![CDATA[<p>The music production major fundraises for underprivileged groups in Los Angeles through performances. </p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/">USC student Sophia Suzanne sings for social change</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The music production major fundraises for underprivileged groups in Los Angeles through performances.
-
-The post [USC student Sophia Suzanne sings for social change](https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Marina Yazbek</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265159</guid>
-      <category>Arts &#38; Entertainment</category>
-      <category>Museums</category>
-      <category>a&#38;e</category>
-      <category>brooke-mendes</category>
-      <category>fall-2026</category>
-      <category>philanthropy</category>
-      <category>sophia-suzanne</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:43 +0000</pubDate>
-    </item>    <item>
-      <title>USC study finds extra school could lead to lower dementia risk</title>
-      <link>https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/</link>
-      <description>
-        <![CDATA[<p>A study by USC-affiliated researchers found a 1972 schooling law tied to fewer dementia cases.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/">USC study finds extra school could lead to lower dementia risk</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>A study by USC-affiliated researchers found a 1972 schooling law tied to fewer dementia cases.
-
-The post [USC study finds extra school could lead to lower dementia risk](https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Lizzy Liautaud</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265123</guid>
-      <category>Featured</category>
-      <category>News</category>
-      <category>News Sub-Main Feature</category>
-      <category>aani-nagaiah</category>
-      <category>dementia</category>
-      <category>education</category>
-      <category>fall-2026</category>
-      <category>news</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:32 +0000</pubDate>
-    </item>    <item>
-      <title>The Victory Bell matters beyond playoff math</title>
-      <link>https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/</link>
-      <description>
-        <![CDATA[<p>USC’s rout of UCLA proved the Victory Bell is about more than postseason stakes.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/">The Victory Bell matters beyond playoff math</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>USC’s rout of UCLA proved the Victory Bell is about more than postseason stakes.
-
-The post [The Victory Bell matters beyond playoff math](https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Bennett Christofferson</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265142</guid>
-      <category>Football</category>
-      <category>Sports</category>
-      <category>Sports Columns</category>
-      <category>beyond-the-whistle</category>
-      <category>fall-2026</category>
-      <category>football</category>
-      <category>luis-ochea</category>
-      <category>Riya-Kalra</category>
-      <category>sports</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:29 +0000</pubDate>
-    </item>    <item>
-      <title>South Central park carries former senator’s legacy forward</title>
-      <link>https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/</link>
-      <description>
-        <![CDATA[<p>The new gathering space replaces a long-vacant lot and offers a place for recreation and neighborhood events. </p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/">South Central park carries former senator’s legacy forward</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The new gathering space replaces a long-vacant lot and offers a place for recreation and neighborhood events.
-
-The post [South Central park carries former senator’s legacy forward](https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Lizzy Liautaud</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265127</guid>
-      <category>Featured</category>
-      <category>News</category>
-      <category>News Main Feature</category>
-      <category>DTLA</category>
-      <category>fall-2026</category>
-      <category>news</category>
-      <category>padmavathi-narayanan</category>
-      <category>park</category>
-      <category>senator-bill-greene</category>
-      <category>south LA</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:22 +0000</pubDate>
-    </item>    <item>
-      <title>USC women’s basketball cruises past Iowa State</title>
-      <link>https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/</link>
-      <description>
-        <![CDATA[<p>The Trojans recorded their fourth straight win and 900th win in program history.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/">USC women’s basketball cruises past Iowa State</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The Trojans recorded their fourth straight win and 900th win in program history.
-
-The post [USC women’s basketball cruises past Iowa State](https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Bennett Christofferson</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265136</guid>
-      <category>Basketball</category>
-      <category>Sports</category>
-      <category>aminah-crew</category>
-      <category>basketball</category>
-      <category>fall-2026</category>
-      <category>luis-ochea</category>
-      <category>sports</category>
-      <category>womens-basketball</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:17 +0000</pubDate>
-    </item>    <item>
-      <title>Weird girl winter movies to warm you up</title>
-      <link>https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/</link>
-      <description>
-        <![CDATA[<p>These quirky films and their unconventional characters are the perfect festive and relatable picks for the holiday season.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/">Weird girl winter movies to warm you up</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>These quirky films and their unconventional characters are the perfect festive and relatable picks for the holiday season.
-
-The post [Weird girl winter movies to warm you up](https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Marina Yazbek</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265147</guid>
-      <category>A&#38;E General</category>
-      <category>Arts &#38; Entertainment</category>
-      <category>Music</category>
-      <category>a&#38;e</category>
-      <category>bridget-jones&#39;s-diary</category>
-      <category>fall-2026</category>
-      <category>jane-eyre</category>
-      <category>lars-and-the-real-girl</category>
-      <category>little-women</category>
-      <category>sophia-kang</category>
-      <category>while-you-were-sleeping</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:15 +0000</pubDate>
-    </item>    <item>
-      <title>USC shakes up playoff race with seismic win over UCLA</title>
-      <link>https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/</link>
-      <description>
-        <![CDATA[<p>The No. 15 Trojans earned their largest margin of victory in a Big Ten game.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/">USC shakes up playoff race with seismic win over UCLA</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The No. 15 Trojans earned their largest margin of victory in a Big Ten game.
-
-The post [USC shakes up playoff race with seismic win over UCLA](https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Bennett Christofferson</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265135</guid>
-      <category>Football</category>
-      <category>Sports</category>
-      <category>Sports Main Feature</category>
-      <category>bennett-christofferson</category>
-      <category>fall-2026</category>
-      <category>football</category>
-      <category>luis-ochea</category>
-      <category>sports</category>
-      <pubDate>Tue, 01 Dec 2026 08:00:04 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA men’s basketball aims to overcome illness against Oregon</title>
-      <link>https://dailybruin.com/2026/11/30/ucla-mens-basketball-aims-to-overcome-illness-against-oregon/</link>
-      <description>
-        <![CDATA[Buckets of flu medication may not have been the baskets coach Mick Cronin was expecting to think about heading into the Rady Children&#8217;s Invitational in San Diego on Nov.]]>
-      </description>
-      <source:markdown>Buckets of flu medication may not have been the baskets coach Mick Cronin was expecting to think about heading into the Rady Children’s Invitational in San Diego on Nov.</source:markdown>
-      <dc:creator>Zach King</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521285</guid>
-      <category>Men&#39;s Basketball</category>
-      <category>Sports</category>
-      <category>db-story-c1</category>
-      <pubDate>Tue, 01 Dec 2026 07:07:38 +0000</pubDate>
-    </item>    <item>
-      <title>LauLima Giving Tree Brings Holiday Giving to Campus</title>
-      <link>https://thesilversword.com/news/2026/11/30/laulima-giving-tree-brings-holiday-giving-to-campus/</link>
-      <description>
-        <![CDATA[The holiday season is often associated with giving, but for families facing financial hardships, even the smallest act of generosity can make a lasting difference. At Chaminade University, the LauLima Giving Tree in the Sullivan Family Library is giving students, faculty and staff an opportunity to help make the holidays brighter for children and families...]]>
-      </description>
-      <source:markdown>The holiday season is often associated with giving, but for families facing financial hardships, even the smallest act of generosity can make a lasting difference. At Chaminade University, the LauLima Giving Tree in the Sullivan Family Library is giving students, faculty and staff an opportunity to help make the holidays brighter for children and families...</source:markdown>
-      <dc:creator>By Maddy Weaver, Staff Writer</dc:creator>
-      <guid isPermaLink="false">cid://https://thesilversword.com/?p=26060</guid>
-      <category>News</category>
-      <category>Top Stories</category>
-      <pubDate>Tue, 01 Dec 2026 03:47:24 +0000</pubDate>
-    </item>    <item>
-      <title>World Cinema Club at UCLA expands access to international film</title>
-      <link>https://dailybruin.com/2026/11/30/world-cinema-club-at-ucla-expands-access-to-international-film/</link>
-      <description>
-        <![CDATA[Three exchange students are bringing international films and networking opportunities to UCLA through a new student organization.
-        Founded in fall 2026, the World Cinema Club aims to broaden UCLA students&#8217; exposure to international cinema through film screenings, cultural discussions and networking events.]]>
-      </description>
-      <source:markdown>Three exchange students are bringing international films and networking opportunities to UCLA through a new student organization.
-Founded in fall 2026, the World Cinema Club aims to broaden UCLA students’ exposure to international cinema through film screenings, cultural discussions and networking events.</source:markdown>
-      <dc:creator>Sofia Hesling</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521271</guid>
-      <category>Arts</category>
-      <category>Film &#38; TV</category>
-      <pubDate>Tue, 01 Dec 2026 03:44:54 +0000</pubDate>
-    </item>    <item>
-      <title>It’s college – have some fun! Not all the clubs you’re in need to fit your resume</title>
-      <link>https://dailybruin.com/2026/11/30/its-college-have-some-fun-not-all-the-clubs-youre-in-need-to-fit-your-resume/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 1 at 11:08 p.m.</em>
-        Another student is sharing photos from a networking event you didn’t even know about.
-        It’s time to close LinkedIn and go to sleep.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 1 at 11:08 p.m._
-Another student is sharing photos from a networking event you didn’t even know about.
-It’s time to close LinkedIn and go to sleep.</source:markdown>
-      <dc:creator>Sophia White</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521267</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-d1</category>
-      <category>db-story-op</category>
-      <pubDate>Tue, 01 Dec 2026 03:30:08 +0000</pubDate>
-    </item>    <item>
-      <title>Gallery: Bruins put their 4s up ahead of rivalry game at annual Beat ‘SC rally</title>
-      <link>https://dailybruin.com/2026/11/30/gallery-bruins-put-their-4s-up-ahead-of-rivalry-game-at-annual-beat-sc-rally/</link>
-      <description>
-        <![CDATA[The annual Beat ‘SC Rally took place at Wilson Plaza on Nov. 23. The event featured activity booths, a performance from The Situations and an appearance from No.]]>
-      </description>
-      <source:markdown>The annual Beat ‘SC Rally took place at Wilson Plaza on Nov. 23. The event featured activity booths, a performance from The Situations and an appearance from No.</source:markdown>
-      <dc:creator>William Gauvin</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521254</guid>
-      <category>Daily Bruin: In Focus</category>
-      <category>Sports: In Focus</category>
-      <category>db-story-m1</category>
-      <pubDate>Tue, 01 Dec 2026 02:54:07 +0000</pubDate>
-    </item>    <item>
-      <title>As immigrant students disappear from classrooms, UCLA must open its doors</title>
-      <link>https://dailybruin.com/2026/11/30/as-immigrant-students-disappear-from-classrooms-ucla-must-open-its-doors/</link>
-      <description>
-        <![CDATA[Immigrant students have started to disappear from California&#8217;s K-12 public classrooms.
-        In the 2025-26 school year, 8,178 fewer immigrant students enrolled in California schools than in 2024-25.]]>
-      </description>
-      <source:markdown>Immigrant students have started to disappear from California’s K-12 public classrooms.
-In the 2025-26 school year, 8,178 fewer immigrant students enrolled in California schools than in 2024-25.</source:markdown>
-      <dc:creator>Jamie Concha</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521246</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-c2</category>
-      <category>db-story-op</category>
-      <pubDate>Tue, 01 Dec 2026 01:03:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

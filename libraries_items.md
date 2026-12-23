@@ -1,14 +1,36 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Mon, 21 Dec 2026 22:24:15 GMT
+pubDate: Tue, 22 Dec 2026 17:49:35 GMT
 aggregateOf: "libraries.md"
-dateModified: Tue, 22 Dec 2026 14:52:46 GMT
-itemCount: 88
+dateModified: Wed, 23 Dec 2026 14:50:16 GMT
+itemCount: 81
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries (ITAL) is Now Available Online](https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/)
+
+via Library Jounral · 2026-12-22
+
+A new issue (Vol. 45 No. 4 (2026)) of Information Technology and Libraries (ITAL) has been published and available online. ITAL is a, “peer-reviewed, open-access journal of ALA’s Core Division, ITALAs a peer-reviewed, open-access journal of ALA’s Core Division” Table of Contents EDITORIALS Letter from the Editors December 2026 Kenneth J. Varnum, Joanna DiPasquale FROM \[…\]
+
+The post [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries (ITAL) is Now Available Online](https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [USAID, Rebuilt: Another New Resource From The Internet Archive’s Wayback Machine Labs](https://www.infodocket.com/2026/12/22/usaid-rebuilt-another-new-resource-from-the-internet-archives-wayback-machine-labs/)
+
+via Library Jounral · 2026-12-22
+
+Recently, we posted about the release of EPA Archive Search from The Internet Archive’s Wayback Labs. It’s one of the many tools Mark Graham and The Wayback Machine’s team have developed and made available during 2026.  Another recently released resource (it’s actually a collection of many resources) from Wayback Labs is USAID \[U.S. Agency for \[…\]
+
+The post [USAID, Rebuilt: Another New Resource From The Internet Archive’s Wayback Machine Labs](https://www.infodocket.com/2026/12/22/usaid-rebuilt-another-new-resource-from-the-internet-archives-wayback-machine-labs/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
+## [Uniting Revolutionary Era Data: How Cross-Agency Collaboration is Fostering AI Innovation](https://blogs.loc.gov/thesignal/2026/12/uniting-revolutionary-era-data/)
+
+via Library of Congress · 2026-12-22
+
+This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Director of Digital Strategy at the Library of Congress, and Kelly Revak, Project Specialist, Office of Digital and Innovation in the Smithsonian Institution. In honor of America’s 250th birthday, the Smithsonian Institution and the Library of Congress have been examining how artificial intelligence might uncover new stories in founding era archival materials. The Revolution Crossroads initiative is exploring connections, relationships, and context using advanced technologies and some of the nation’s founding treasures.
 
 ## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
 
@@ -28,7 +50,7 @@ The post [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026
 
 ## [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/)
 
-via Library Jounral · 2026-12-21
+via Library Jounral · 2026-12-21, updated 2026-12-22
 
 From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from \[…\]
 
@@ -50,7 +72,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-22
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-23
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -96,13 +118,13 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-22
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-23
 
 A monthly guide to writing on records, evidence and AI
 
 ## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
 
-via Library Jounral · 2026-12-16, updated 2026-12-21
+via Library Jounral · 2026-12-16, updated 2026-12-22
 
 Note: The EPA’s archive site will be taken offline on December 31, 2026.  EPA Archive Search from the Internet Archive’s Wayback Labs provides access by page title, name, and web address to over 2.5 million EPA web pages. Additionally. over 2.4 million can also be searched by the text found on the web page or \[…\]
 
@@ -144,7 +166,7 @@ Aligning with established metadata practices is key for the interoperability of 
 
 ## [The One with the Hard to Say Acronyms: JUMBF, TOML and More Entries Join the Sustainability of Digital Formats](https://blogs.loc.gov/thesignal/2026/12/jumbf_toml_and_more/)
 
-via Library of Congress · 2026-12-15, updated 2026-12-16
+via Library of Congress · 2026-12-15, updated 2026-12-22
 
 This post is the 10th in the File Format Friends series and highlights new entries in the Sustainability of Digital Formats resource throughout 2026. These include entries broadly supporting AI-documentation efforts as well as updates to some long time favorites.
 
@@ -289,7 +311,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-22
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-23
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -311,7 +333,7 @@ The post [Coming January 1: A Culinary Classic Enters the Public Domain](https:/
 
 ## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-21
+via Library Jounral · 2026-12-14, updated 2026-12-22
 
 The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
 
@@ -327,7 +349,7 @@ The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-cont
 
 ## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-21
+via Library Jounral · 2026-12-14, updated 2026-12-22
 
 From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
 
@@ -349,13 +371,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-22
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-23
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-21
+via Library Jounral · 2026-12-11, updated 2026-12-22
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -373,7 +395,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-21
+via Library Jounral · 2026-12-11, updated 2026-12-22
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -490,7 +512,7 @@ The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.or
 
 ## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
 
-via Library of Congress · 2026-12-10, updated 2026-12-16
+via Library of Congress · 2026-12-10, updated 2026-12-22
 
 Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
 
@@ -504,7 +526,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-22
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-23
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -586,7 +608,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-21
+via Library Jounral · 2026-12-09, updated 2026-12-22
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -610,7 +632,7 @@ The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scient
 
 ## [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-21
+via Library Jounral · 2026-12-09, updated 2026-12-22
 
 The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
 
@@ -768,7 +790,7 @@ The post [Biden’s Presidential Center to Be Housed at Wilmington Public Librar
 
 ## [Surfacing Memories of the Early Internet In Our Web Archives](https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/)
 
-via Library of Congress · 2026-12-07, updated 2026-12-16
+via Library of Congress · 2026-12-07, updated 2026-12-22
 
 In this guest post by Digital Collection Specialist Amanda Lehman, learn about examples of National Book Festival attendees' early Internet memories found in the Library's web archives.
 
@@ -970,120 +992,4 @@ What happens when filmmakers take works from the public domain and transform the
 In this episode, Internet Archive researcher Sterling Dudley talks with the creative teams behind two winning films from the 2026 contest and one of its judges. They explore what draws artists to the public domain, how archival materials spark new creative possibilities, and what judges look for in a winning submission.
 
 Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
-
-## [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/)
-
-via Association of Research Libraries News · 2026-12-01, updated 2026-12-17
-
-Last Updated on December 1, 2026, 3:32 pm ET November is Native American Heritage Month, a time to celebrate the culture and history of Native American communities and individuals. ARL...
-
-The post [ARL Libraries Celebrate Native American Heritage Month 2026](https://www.arl.org/blog/arl-libraries-celebrate-native-american-heritage-month-2026/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/)
-
-via Library Jounral · 2026-12-01, updated 2026-12-07
-
-New from Ithaka S+R. From the Introduction to the Report: Academic libraries build collections in the context of their parent institutions, primarily to support their research, teaching, and learning missions. They also serve a broader societal role by documenting and preserving cultural and scientific heritage to ensure that collections reflect a wide range of perspectives, \[…\]
-
-The post [Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/)
-
-via Internet Archive Blog · 2026-12-01, updated 2026-12-21
-
-Digitizing years of city, county and regional government publications is a big task – with big returns. Easy access to public documents, such as budgets and planning documents, can help \[…\]
-
-The post [Democracy’s Library Enriched with Addition of Local Government Documents](https://blog.archive.org/2026/12/01/democracys-library-october-stage/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [On the Digital Campaign Trail: An Interview with Cassie Vaden, AHHA Intern](https://blogs.loc.gov/thesignal/2026/12/on-the-digital-campaign-trail-an-interview-with-cassie-vaden-ahha-intern/)
-
-via Library of Congress · 2026-12-01, updated 2026-12-16
-
-In this interview, Cassie Vaden recounts her experience working with the Web Archiving Section as an Archives, History and Heritage Advanced (AHHA) Intern. She describes what sparked her interest in digital preservation, what she’s learned about web archiving, and what it was like working with a web archives data set.
-
-## [CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
-
-via CORE blog · 2026-12-01, updated 2026-12-15
-
-From 14 to 16 October 2026, CORE’s Founder & CEO, Professor Petr Knoth, joined around 500 members of the European Open Science Cloud community at the EOSC Symposium 2026 in Florence, Italy. Organised by the EOSC Association with support from the EOSC Gravity project, the symposium brought together policymakers, funders, researchers, infrastructure leaders and data … [Continue reading CORE at the EOSC Symposium 2026 as the EOSC Federation moves into operations](https://blog.core.ac.uk/2026/12/01/core-at-the-eosc-symposium-2026-as-the-eosc-federation-moves-into-operations/)
-
-## [The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science)](https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/)
-
-via Library Jounral · 2026-12-01, updated 2026-12-04
-
-From a Joint Release: A new report analyzing more than 44,000 articles published in Nature Communications shows researchers are more than twice as likely to share data where communities have made sharing an established part of research practice.\[1\] The State of Open Data 2026: Turning Progress into Community Practice has been published today, produced in \[…\]
-
-The post [The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science)](https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/)
-
-via Scholarly Kitchen · 2026-12-01, updated 2026-12-18
-
-A new and more restrictive vision of open access is now competing with the original one. Which will win?
-
-The post [A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0](https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/)
-
-via Internet Archive Blog · 2026-12-01, updated 2026-12-21
-
-The Internet Archive is a nonprofit research library dedicated to Universal Access to All Knowledge. Our employees—librarians, engineers, technicians, archivists, researchers, administrative staff, facilities workers, and many others—are essential to \[…\]
-
-The post [Petition to Unionize](https://blog.archive.org/2026/11/30/petition-to-unionize/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [A Federated Network of Lending Libraries](https://blog.openlibrary.org/2026/12/01/a-federated-network-of-lending-libraries/)
-
-via Open Library (blog) · 2026-12-01
-
-For twenty years, the Open Library’s mission has remained constant: to be the Internet’s open catalog of every book published. For more than a decade the Open Library has increased the public value of this catalog by linking to readable and borrowable books from the Internet Archive’s lending library. This library consists of millions of \[…\]
-
-## [The web deposit form is planning its retirement](https://www.crossref.org/blog/the-web-deposit-form-is-planning-its-retirement/)
-
-via Crossref Blog · 2026-12-01
-
-After decades of loyal service, the [web deposit form](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/) will retire at the end of 2027. Members who are still using it are encouraged to revisit their workflows over the coming months and to switch to an alternative content registration method, such as our new Metadata Manager tool, which will replace the key functionalities of the web deposit form.
-
-### Consolidating our helper tools
-
-In the past few years, we have been [developing a modern content registration helper tool](https://doi.org/10.64000/30vzx-r5x16) with the aim of creating a single interface where members can create and update various types of DOI metadata records, rather than having to rely on multiple disparate tools to fulfil this key [obligation of Crossref membership](https://www.crossref.org/membership/terms/). The new [Metadata Manager](https://www.crossref.org/documentation/register-maintain-records/metadata-manager/) allows members to register [all the content types supported by the web deposit form, and then some](https://doi.org/10.64000/8pqqa-kg818).
-
-As part of our [system redesign](https://doi.org/10.64000/enn8e-31771) effort, we are looking to deprecate outdated services, so that we can focus our time and resources on the ones that really add value to our members and community.
-
-### Switching to Metadata Manager makes registering richer metadata and maintaining records over time more straightforward
-
-![Comparison of the Web Deposit Form and Metadata Manager.](https://www.crossref.org/images/blog/2026/wdf-vs-mm-v6.png)
-
-Comparison of the Web Deposit Form and Metadata Manager.
-
-It does not take a professional designer’s eye to see that the web deposit form is not a child of this decade. But the effects of its advancing age are more than skin-deep: the technologies that the form is built on are outdated, it’s difficult to update or extend, and it is inextricably linked with parts of our legacy system that need to be replaced as part of our system redesign.
-
-While the trusty web deposit form has generally had good uptime and not too many bugs, its technical limitations and dated user experience have been the cause of some metadata quality issues. By far the biggest shortcoming of the form is that it does not allow members to register [references](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/references/), unlike the new Metadata Manager.
-
-Another major drawback of the web deposit form is the fact that it does not support the editing of existing records: if the metadata associated with an existing DOI has changed, a web deposit form user has to re-enter all the metadata from scratch to overwrite the record, rather than just updating the fields that have changed. The same applies when a submission from the web deposit form fails: as it submits metadata deposits asynchronously, users have to start over from scratch whenever our deposit system returns an error, e.g. due to a [typo in a journal title](https://community.crossref.org/t/ticket-of-the-month-may-2024-journal-title-management-and-best-practices/5936).
-
-By contrast, members using the new Metadata Manager can load in the latest metadata for any of their journal article, book, chapter, proceeding, conference paper, report/working paper, dissertation, or grant records—including those that were originally registered in the web deposit form.
-
-![The Edit Record feature in Crossref's Metadata Manager](https://www.crossref.org/images/documentation/record-form-edit.png)
-
-The Edit Record feature in Crossref’s Metadata Manager.
-
-As of November 2026, the web deposit form is still being used by members to register about 1100 records per day. The new Metadata Manager tool already took it over and supports roughly 1200 submissions per day. When a new member joins Crossref and tells us that they’re going to need a manual content registration helper tool, we routinely point them at the Metadata Manager now. So the transition is already well underway, but there is more to be done.
-
-### What happens next
-
-We are announcing the plan to retire the web deposit form early so that members have enough time to revisit their workflows. If your organisation still uses the web deposit form to register metadata records, we recommend that you start this process sooner rather than later: consider registering your next record in [Metadata Manager](https://manage.crossref.org/records), use the tool to [update an existing record](https://manage.crossref.org/records/edit), or have a look at the [alternative content registration methods](https://www.crossref.org/documentation/register-maintain-records/choose-content-registration-method/) available to you.
-
-You can already [register to join our upcoming webinar](https://crossref.zoom.us/webinar/register/WN_FJYmwip-Tu6zcIi9NR4HJQ) about switching from the web deposit form to Metadata Manager on 27 January 2027, 12:00 PM (UTC) (which will be recorded for those who miss it).
-
-Meanwhile, we will work throughout 2027 to add more functionality to Metadata Manager to ensure it offers a suitable replacement for all the key workflows supported by the web deposit form, such as registering journal content without an ISSN or uploading .csv files for [supplemental metadata deposits](https://www.crossref.org/documentation/register-maintain-records/web-deposit-form/#00318).
-
-The web deposit form will no longer be accessible from January 2028. We will be sending reminders about the form’s retirement and updates about alternative registration methods through the coming months.
-
-Have you made the move to Metadata Manager already and would like to share your feedback? Or are you still using the web deposit form and want to tell us what you value about it? Join the discussion in our [community forum](https://community.crossref.org/t/feedback-on-new-helper-tool/1721).
-
-### References
-
-1. Bowman, S. (2021). Next steps for Content Registration. Crossref. [https://doi.org/10.64000/30vzx-r5x16](https://doi.org/10.64000/30vzx-r5x16)
-2. Stoll, L. (2026). Registering rich metadata for books, chapters, reports, dissertations, and updates just got easier. Crossref. [https://doi.org/10.64000/8pqqa-kg818](https://doi.org/10.64000/8pqqa-kg818)
-3. Cousijn, H., Hendricks, G., Ofiesh, L., Tkaczyk, D. (2026). Investing $4.9 million of our surplus in rebuilding the Crossref system. Crossref. [https://doi.org/10.64000/enn8e-31771](https://doi.org/10.64000/enn8e-31771)
 

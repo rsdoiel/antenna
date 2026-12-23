@@ -1,55 +1,69 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Tue, 22 Dec 2026 06:35:23 GMT
+pubDate: Wed, 23 Dec 2026 05:24:33 GMT
 aggregateOf: "journalism.md"
-dateModified: Tue, 22 Dec 2026 14:52:36 GMT
-itemCount: 400
+dateModified: Wed, 23 Dec 2026 14:50:07 GMT
+itemCount: 367
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Judge orders restoration of $1.2B in federal grants for UC-affiliated research](https://dailybruin.com/2026/12/22/judge-orders-restoration-of-1-2b-in-federal-grants-for-uc-affiliated-research/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-23
+
+A federal judge ordered the Trump administration Friday to restore more than $1.2 billion of Department of Energy grants for UC-affiliated research.
+UC researchers sued the federal government in June 2025 after it cancelled 283 renewable energy grants nationwide.
+
+## [UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home](https://dailybruin.com/2026/12/22/ucla-mens-basketball-freezes-out-uc-riverside-82-50-to-remain-undefeated-at-home/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
+
+Three days before Christmas, the Highlanders appeared to be late for holiday shopping, unable to buy consistent shots over the Bruins.
+No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 at Pauley Pavilion, holding the Highlanders to a season-low in points.
+
 ## [Five Things: UCLA women’s basketball’s 3-game losing streak](https://dailybruin.com/2026/12/21/five-things-ucla-womens-basketballs-3-game-losing-streak/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
 
 No. 14 UCLA women’s basketball (10-3, 1-0 Big Ten) took home three straight losses for the first time since the 2022-23 season after falling to No.
 
 ## [Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first](https://dailybruin.com/2026/12/21/mayor-nithya-raman-has-big-goals-for-la-shell-have-to-face-its-bureaucracy-first/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
 
 Nithya Raman took over Los Angeles’ city hall Dec. 14, boasting an extensive agenda that experts said could face obstacles in its enactment over the next four years.
 
 ## [UCLA men’s basketball looks to uphold undefeated home record against UC Riverside](https://dailybruin.com/2026/12/21/ucla-mens-basketball-looks-to-uphold-undefeated-home-record-against-uc-riverside/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
 
 Deep into December, both holiday cheer and the men’s college basketball season are in full swing.
 But now, the Bruins’ neighbors from the Inland Empire have the chance to fill Westwood’s stockings with lumps of coal.
 
 ## [UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS](https://dailybruin.com/2026/12/21/ucla-mens-soccer-players-francis-bonsu-logan-hall-drafted-to-mls/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
 
 Over two weeks after the conclusion of UCLA men’s soccer’s season, two players who donned the blue and gold were selected in the MLS SuperDraft 2027 on Monday afternoon.
 
 ## [Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students](https://dailybruin.com/2026/12/21/why-californians-still-cant-play-online-casino-games-and-what-canadas-rules-show-students/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
 
 Ask a room full of UCLA students whether online casinos are legal in California, and the answers will probably range from a confident yes to a shrug.
 
 ## [Why Our Brains Love a Near Miss: The Psychology of Almost Winning](https://dailybruin.com/2026/12/21/near-miss-psychology-why-almost-winning-motivates-us/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
 
 **Psychologists have spent years studying the impact of a near miss on human behavior, and it goes a long way toward explaining why losing can sometimes leave us more determined to try again.**
 
 ## [Gallery: John Summit lights up Los Angeles to close out ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/20/gallery-john-summit-lights-up-los-angeles-to-close-out-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
 
 DJ and producer John Summit performed at the Los Angeles Memorial Coliseum to close out his “CTRL ESCAPE North America Tour” on Dec. 11 and 12.
 
@@ -61,14 +75,14 @@ via The Sundail (CSUN Student Newspaper) · 2026-12-21
 
 ## [UCLA women’s basketball commits 28 turnovers in 63-52 loss to Texas](https://dailybruin.com/2026/12/20/ucla-womens-basketball-commits-28-turnovers-in-63-52-loss-to-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
 
 _This post was updated Dec. 20 at 6:25 p.m._
 The last time coach Cori Close’s side lost three games in a row, former Bruin Kiki Rice was a freshman.
 
 ## [Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program](https://dailybruin.com/2026/12/20/bergfelds-beat-incoming-coach-megan-moenoa-can-save-a-stumbling-womens-volleyball-program/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
 
 Most people wouldn’t associate TV-like drama with collegiate sports.
 But in Los Angeles, the current women’s volleyball scene is comparable to a soap opera.
@@ -76,28 +90,28 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
 
 ## [UCLA women’s basketball falls to South Carolina in first losing streak since 2023](https://dailybruin.com/2026/12/19/ucla-womens-basketball-falls-to-south-carolina-in-first-losing-streak-since-2023/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
 
 _This post was updated Dec. 19 at 9:07 p.m._
 Forward Joyce Edwards walked away from the 2026 NCAA national championship with eight points and a loss.
 
 ## [Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac](https://dailybruin.com/2026/12/19/jaylen-pettys-hot-hand-fuels-ucla-mens-basketballs-114-46-win-over-quinnipiac/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
 
 Returning to Pauley Pavilion for the first time in just over two weeks, it was a next-man-up mentality for the Bruins.
 Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday – being ruled out prior to the game for precautionary reasons, No.
 
 ## [‘Dune: Part Three’ delivers another triumph of space opera](https://dailybruin.com/2026/12/19/dune-part-three-delivers-another-triumph-of-space-opera/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
 
 Warning: Spoilers ahead.
 A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dune: Part Three” proves that breakup flicks can be equally devastating in outer space.
 
 ## [‘Avengers: Doomsday’ is all spectacle and no substance](https://dailybruin.com/2026/12/18/avengers-doomsday-is-all-spectacle-and-no-substance/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
 
 Warning: Spoilers ahead
 The multiverse is an abomination. All hail God Emperor Doom for finally putting an end to it.
@@ -105,20 +119,20 @@ In “Avengers: Doomsday,” directors Anthony Russo and Joe Russo pit Robert Do
 
 ## [Scouting Report: UCLA women’s basketball vs. Texas](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-texas-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
 
 _This post was updated Dec. 19 at 9:05 p.m._
 No. 10 UCLA women’s basketball (10-2, 1-0 Big Ten) will face No. 3 Texas (14-0) on Sunday at the Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Scouting Report: UCLA women’s basketball vs. South Carolina](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-south-carolina-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
 
 No. 10 UCLA women’s basketball (10-1, 1-0 Big Ten) is set to face No. 1 South Carolina (13-0) Saturday at Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Star defensive back Scooter Jackson re-signs with UCLA football](https://dailybruin.com/2026/12/18/star-defensive-back-scooter-jackson-re-signs-with-ucla-football/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
 
 One of the country’s premier secondary specialists returns to Westwood.
 Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, On3 reported Friday afternoon.
@@ -275,7 +289,7 @@ Change is a dialectic process. When real-world factors or transformative inventi
 
 ## [UCLA women’s basketball seeks bounce-back weekend against South Carolina, Texas](https://dailybruin.com/2026/12/17/ucla-womens-basketball-seeks-bounce-back-weekend-against-south-carolina-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-23
 
 The last team to beat the Bruins before Wednesday is waiting in Las Vegas.
 So is the team the Bruins beat for a national championship.
@@ -403,7 +417,7 @@ Last year, I predicted that journalists would start asking what it really means 
 
 ## [Offensive woes snap Bruins’ 41-game win streak in 65-56 loss to Blue Devils](https://dailybruin.com/2026/12/16/offensive-woes-snap-bruins-41-game-win-streak-in-65-56-loss-to-blue-devils/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-22
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-17, updated 2026-12-23
 
 _This post was updated Dec. 16 at 8:55 p.m._
 The last time the Bruins played at Mortgage Matchup Center they walked away national champions.
@@ -2380,250 +2394,4 @@ But for many first-year and transfer students, that affirmation can quickly turn
 via The Daily Bruin (UCLA Student Newspaper) · 2026-12-02, updated 2026-12-03
 
 As a teacher, the best feeling is when a student who’s struggled with a concept for so long finally gets it, said Anna Markowitz, an education professor at UCLA.
-
-## [Bird Scooters discontinues rental operations throughout UCLA](https://dailybruin.com/2026/12/01/bird-scooters-discontinues-rental-operations-throughout-ucla/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-_This post was updated Dec. 2 at 6:17 p.m._
-Bird Scooters stopped offering e-scooter rental services on UCLA’s campus starting Monday, according to UCLA Transportation’s website.
-
-## [Newsletters kept alive by death-of-newsletters discourse](https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/)
-
-via Nieman Journalism Lab · 2026-12-01, updated 2026-12-03
-
-Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that “the newsletter boom is losing steam,” citing declining open rates, Substack’s reportedly slow revenue growth, and the rise of AI agents. On Monday, New York’s Charlotte Klein reported...
-
-## [Flooding hits Pritzker Hall, Bruin Plaza amid high-risk storm](https://dailybruin.com/2026/12/01/flooding-hits-pritzker-hall-bruin-plaza-amid-high-risk-storm/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-_This post was updated Dec. 3 at 12:28 a.m._
-Multiple parts of campus flooded Tuesday afternoon – including the outside of Pritzker Hall, the Court of Sciences Student Center and a part of Bruin Plaza – amid a high-risk storm affecting Los Angeles County.
-
-## [UCLA instructors move classes online, libraries close ahead of storm](https://dailybruin.com/2026/12/01/ucla-instructors-move-classes-online-libraries-close-ahead-of-storm/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-Multiple UCLA instructors canceled their classes or moved them online, and the university temporarily closed several campus libraries ahead of an anticipated high-risk storm in Los Angeles on Tuesday.
-
-## [Inside the rise of AI-native newsrooms run by autonomous agents](https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/)
-
-via Nieman Journalism Lab · 2026-12-01, updated 2026-12-03
-
-The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals. They already exist. While many outlets are still figuring out how to integrate AI into their workflows, a new breed of projects is building those workflows around AI from the ground up. Unlike...
-
-## [UCLA football coach Bob Chesney signs 6-year contract extension to stay in Westwood](https://dailybruin.com/2026/12/01/ucla-football-coach-bob-chesney-signs-6-year-contract-extension-to-stay-in-westwood/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-_This post was updated Dec. 1 at 12:15 p.m._
-Westwood’s premier head honcho is not a one-and-done rental.
-No. 9 UCLA football coach Bob Chesney has agreed to return on a new six-year contract extension, UCLA Athletics announced Tuesday.
-
-## [ASCIT December Updates](https://tech.caltech.edu/ascit-december-updates)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-04
-
-Google Doc Link President: Bisrat Kassahun General Updates Working to create faculty board presentation discussing student workload, look out for upcoming student surveys and CCEQs! Vice President of Academic Affairs (ARC Chair): Jonathan Dawit General Updates Released Course…
-
-## [This Week in Tech History](https://tech.caltech.edu/this-week-in-tech-history-5)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-December 1, 2008
-December 6, 2004
-November 30, 2001
-December 1, 1960
-December 2, 1954
-December 4, 1952
-
-## [The Past and Future of Summer Storage](https://tech.caltech.edu/the-past-and-future-of-summer-storage)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-tl;dr Housing does not provide a large-scale on-campus summer storage option for personal items. Last year’s Student Life and Experience Conference (SLEC) survey found that a majority of respondents said they were very or somewhat likely to use an on-campus summer storage…
-
-## [Minds ‌Without ‌Borders](https://tech.caltech.edu/minds-without-borders)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-Caltech has been the most influential research institution in the world for a century. That was the first of three assertions that David Zierler, Caltech's institutional historian, made on Nov. 19 in the Hameetman Multipurpose Room at a lunch talk titled "Minds Without Borders:…
-
-## [The Motorcycle Diaries: Before Che, There Was Ernesto](https://tech.caltech.edu/the-motorcycle-diaries-before-che-there-was-ernesto)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-As with any revolutionary story, staying in people's memories depends on the ability to capture their dreams and hopes for the future. While past revolutions were built on copper and gunpowder, connecting with the masses often depended on shared causes, carried through…
-
-## [How Does AI-Driven Materials Discovery Impact Research and Energy Sustainability?](https://tech.caltech.edu/how-does-ai-driven-materials-discovery-impact-research-and-energy-sustainability)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-The discovery of new materials for applications, from energy conversion and storage devices to catalysts for agriculture and transportation needs, is significant. For generations, researchers have studied the fundamentals of materials to develop new battery chemistries,…
-
-## [Of Exploration and Belonging — My Exchange Quarter at UChicago](https://tech.caltech.edu/of-exploration-and-belonging-my-exchange-quarter-at-uchicago)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-Editor's note: This article was submitted by the Fellowships Advising and Study Abroad (FASA) Office and written by Yingying Gong '26, who applied through FASA to study for one term at the University of Chicago. At the end of the article, the FASA Office provides additional…
-
-## [Justin Levitt on Keeping the Republic](https://tech.caltech.edu/justin-levitt-on-keeping-the-republic)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-Besides connecting students with volunteer opportunities, the Caltech Y hosts the Student Activism Speaker Series (SASS), which brings to campus experts “who challenge the community through the exchange of thought-provoking ideas.” Two weeks before the midterm elections, its…
-
-## [The First McDonald’s on the Moon](https://tech.caltech.edu/the-first-mcdonalds-on-the-moon)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-The first McDonald’s on the Moon was inaugurated on June 24, 2036. The partnership to bring tourists to the Moon unites the American government and the Big Tech company Socrates, owned by tetrabillionaire Linh Lee. In China, he created the humanoid Zoenia, which mediated…
-
-## [A Back Room at Christmas: In Praise of Solitudo](https://tech.caltech.edu/a-back-room-at-christmas-in-praise-of-solitudo)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-Last Tuesday, around one in the morning, I was sitting in my room, trying to work on biochemistry and at the same time doing research for my lab. Somebody had hung fairy lights over the doorway. Somebody else was playing Mariah Carey for what I am fairly sure was the ninth time…
-
-## [The Children of Piazza Duomo](https://tech.caltech.edu/the-children-of-piazza-duomo)
-
-via California Tech (Caltech Student Newspaper) · 2026-12-01, updated 2026-12-03
-
-The first video reached me on a Saturday morning in Pasadena. I was still in pajamas. The sun was doing its usual, slightly arrogant thing over the San Gabriels, and in Milan, Piazza Duomo was full of smoke. I know that piazza. I've eaten too many panini standing up there,…
-
-## [Food businesses dominate Westwood openings, residents call for more variety](https://dailybruin.com/2026/12/01/food-businesses-dominate-westwood-openings-residents-call-for-more-variety/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-_This post was updated Dec. 1 at 3:25 p.m._
-Westwood Village saw several new business openings in 2026, most of them food and drink.
-In February, Liu’s Cafe opened on Gayley Avenue, and Sana’a Cafe and CITEADRINKS opened this fall.
-
-## [A glimpse into the future](https://dailybruin.com/2026/12/01/a-glimpse-into-the-future/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-My first brush with fortune-telling came on a quiet Thursday afternoon in the historic Ciqikou neighborhood of Chongqing, China.
-I sat beside my mother in a booth off the tourist site’s beaten path, watching wordlessly as the old woman in front of us calculated my identity through a series of astrological equations based on my birth date and time.
-
-## [Stop optimizing academic burnout](https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-Universities run on productivity but treat students’ exhaustion as a personal problem.
-
-The post [Stop optimizing academic burnout](https://dailytrojan.com/2026/12/01/stop-optimizing-academic-burnout/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Lincoln Riley to return as 2027 football season opens against Texas Tech](https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-USC’s head coach will continue for his sixth season, which begins against the Red Raiders at Allegiant Stadium.
-
-The post [Lincoln Riley to return as 2027 football season opens against Texas Tech](https://dailytrojan.com/2026/12/01/lincoln-riley-to-return-as-2027-football-season-opens-against-texas-tech/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC sells the dream; who can afford it?](https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-Behind the promise of interdisciplinary education, financial aid requirements determine which academic opportunities students pursue.
-
-The post [USC sells the dream; who can afford it?](https://dailytrojan.com/2026/12/01/usc-sells-the-dream-who-can-afford-it/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC student Sophia Suzanne sings for social change](https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-The music production major fundraises for underprivileged groups in Los Angeles through performances.
-
-The post [USC student Sophia Suzanne sings for social change](https://dailytrojan.com/2026/12/01/usc-student-sophia-suzanne-sings-for-social-change/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC study finds extra school could lead to lower dementia risk](https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-A study by USC-affiliated researchers found a 1972 schooling law tied to fewer dementia cases.
-
-The post [USC study finds extra school could lead to lower dementia risk](https://dailytrojan.com/2026/12/01/usc-researchers-found-schooling-law-tied-to-fewer-dementia-cases/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [The Victory Bell matters beyond playoff math](https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-USC’s rout of UCLA proved the Victory Bell is about more than postseason stakes.
-
-The post [The Victory Bell matters beyond playoff math](https://dailytrojan.com/2026/12/01/the-victory-bell-matters-beyond-playoff-math/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [South Central park carries former senator’s legacy forward](https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-The new gathering space replaces a long-vacant lot and offers a place for recreation and neighborhood events.
-
-The post [South Central park carries former senator’s legacy forward](https://dailytrojan.com/2026/12/01/new-south-la-park-carries-senator-bill-greenes-legacy-forward/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC women’s basketball cruises past Iowa State](https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-The Trojans recorded their fourth straight win and 900th win in program history.
-
-The post [USC women’s basketball cruises past Iowa State](https://dailytrojan.com/2026/12/01/usc-womens-basketball-cruises-past-iowa-state/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Weird girl winter movies to warm you up](https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-These quirky films and their unconventional characters are the perfect festive and relatable picks for the holiday season.
-
-The post [Weird girl winter movies to warm you up](https://dailytrojan.com/2026/12/01/weird-girl-winter-movies-to-warm-you-up/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [USC shakes up playoff race with seismic win over UCLA](https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-01, updated 2026-12-13
-
-The No. 15 Trojans earned their largest margin of victory in a Big Ten game.
-
-The post [USC shakes up playoff race with seismic win over UCLA](https://dailytrojan.com/2026/12/01/usc-shakes-up-playoff-race-with-seismic-win-over-ucla/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA men’s basketball aims to overcome illness against Oregon](https://dailybruin.com/2026/11/30/ucla-mens-basketball-aims-to-overcome-illness-against-oregon/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-Buckets of flu medication may not have been the baskets coach Mick Cronin was expecting to think about heading into the Rady Children’s Invitational in San Diego on Nov.
-
-## [LauLima Giving Tree Brings Holiday Giving to Campus](https://thesilversword.com/news/2026/11/30/laulima-giving-tree-brings-holiday-giving-to-campus/)
-
-via Chaminade Silversword (Chaminade Univ. student newspaper) · 2026-12-01, updated 2026-12-13
-
-The holiday season is often associated with giving, but for families facing financial hardships, even the smallest act of generosity can make a lasting difference. At Chaminade University, the LauLima Giving Tree in the Sullivan Family Library is giving students, faculty and staff an opportunity to help make the holidays brighter for children and families...
-
-## [World Cinema Club at UCLA expands access to international film](https://dailybruin.com/2026/11/30/world-cinema-club-at-ucla-expands-access-to-international-film/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-Three exchange students are bringing international films and networking opportunities to UCLA through a new student organization.
-Founded in fall 2026, the World Cinema Club aims to broaden UCLA students’ exposure to international cinema through film screenings, cultural discussions and networking events.
-
-## [It’s college – have some fun! Not all the clubs you’re in need to fit your resume](https://dailybruin.com/2026/11/30/its-college-have-some-fun-not-all-the-clubs-youre-in-need-to-fit-your-resume/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-_This post was updated Dec. 1 at 11:08 p.m._
-Another student is sharing photos from a networking event you didn’t even know about.
-It’s time to close LinkedIn and go to sleep.
-
-## [Gallery: Bruins put their 4s up ahead of rivalry game at annual Beat ‘SC rally](https://dailybruin.com/2026/11/30/gallery-bruins-put-their-4s-up-ahead-of-rivalry-game-at-annual-beat-sc-rally/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-The annual Beat ‘SC Rally took place at Wilson Plaza on Nov. 23. The event featured activity booths, a performance from The Situations and an appearance from No.
-
-## [As immigrant students disappear from classrooms, UCLA must open its doors](https://dailybruin.com/2026/11/30/as-immigrant-students-disappear-from-classrooms-ucla-must-open-its-doors/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-01, updated 2026-12-02
-
-Immigrant students have started to disappear from California’s K-12 public classrooms.
-In the 2025-26 school year, 8,178 fewer immigrant students enrolled in California schools than in 2024-25.
 
