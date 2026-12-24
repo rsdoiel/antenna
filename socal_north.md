@@ -50,4 +50,4 @@
 ## Indepent News
 
 - [L. A. Taco](https://lataco.com/feed)
-- [San Fernando Sun](https://sanfernandosun.com/feed/)
+- San Fernando Sun <https://sanfernandosun.com/feed/>, moved to small papers collection
