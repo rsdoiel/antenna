@@ -1,20 +1,170 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Wed, 23 Dec 2026 13:20:00 GMT
+pubDate: Thu, 24 Dec 2026 13:30:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Wed, 23 Dec 2026 14:51:45 GMT
-itemCount: 653
+dateModified: Thu, 24 Dec 2026 14:57:56 GMT
+itemCount: 635
 generator: antenna/0.2.3
 ---
 
 # STEM
 
-## [A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleansed](https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/)
+## [Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent](https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+The carrier didn’t ask for a PIN
+
+## [Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix](https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+New Year's Resolution: I will test more stuff before deploying to production
+
+## [Solaris gets closer to a final sunset as Oracle ends support for all but one version](https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+Version 11.4 will become the only one to get updates as of January, but Big Red is close to delivering a 100th set of fixes
+
+## [The rules of the internet are made by people who show up. You should show up](https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+The governance community is welcoming, engaging, and wants your help
+
+## [Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries](https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+The next in our series of festive database solutions for Christmas present delivery
+
+## [The AI-pilled are freaking out about recursive self-improvement, but you shouldn't](https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?
+
+## [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
+
+via NASA breaking news · 2026-12-24
+
+Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.
+
+## [HPE digs not-so-secret escape tunnel for VMware inmates](https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345)
+
+via The Register (UK I.T. News) · 2026-12-24
+
+Once a side project for peripheral workloads, VME now has 1.8 million cores and a taste for the main course
+
+## [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/)
+
+via NASA breaking news · 2026-12-24
+
+APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + \[…\]
+
+## [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/)
+
+via NASA breaking news · 2026-12-23, updated 2026-12-24
+
+Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. \[…\]
+
+## [Developers share 3 ways to keep your AI agents from going rogue](https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331)
+
+via The Register (UK I.T. News) · 2026-12-23
+
+QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes
+
+## [Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great](https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/)
 
 via Smithsonian Magazine · 2026-12-23
 
-Restorers at the Vatican are working to determine if the spots are caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls
+The floor's design is "one of the finest, if not the finest" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate
+
+## [Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026](https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/)
+
+via Smithsonian Magazine · 2026-12-23
+
+A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns
+
+## [Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague](https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/)
+
+via Smithsonian Magazine · 2026-12-23
+
+Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away
+
+## [Nvidia appoints interim crisis team for the next time something goes Huang](https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310)
+
+via The Register (UK I.T. News) · 2026-12-23
+
+If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running
+
+## [Train schedule board derails to demand an update](https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288)
+
+via The Register (UK I.T. News) · 2026-12-23
+
+Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?
+
+## [8 Questions You’re Probably Asking About the Librem 5 v2](https://puri.sm/posts/8-questions-youre-probably-asking-about-the-librem-5-v2/)
+
+via Purism News · 2026-12-23, updated 2026-12-24
+
+RISC-V smartphone. A Linux operating system. A removable battery. And a social purpose company that doesn't want to monetize your digital life.
+
+Sounds intriguing. But we know you have questions. So let's answer your frequently asked questions.
+
+The post [8 Questions You’re Probably Asking About the Librem 5 v2](https://puri.sm/posts/8-questions-youre-probably-asking-about-the-librem-5-v2/) appeared first on [Purism](https://puri.sm/).
+
+## [NASA’s MoonFall Lunar Drones Taking Shape at JPL](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
+
+via NASA breaking news · 2026-12-23, updated 2026-12-24
+
+Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s \[…\]
+
+## [Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics](https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/)
+
+via Smithsonian Magazine · 2026-12-23
+
+For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them
+
+## [NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
+
+via NASA breaking news · 2026-12-23, updated 2026-12-24
+
+On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more \[…\]
+
+## [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/)
+
+via NASA breaking news · 2026-12-23, updated 2026-12-24
+
+NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up \[…\]
+
+## [The Year Mathematics Changed Forever](https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/)
+
+via Quanta Magazine · 2026-12-23
+
+This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.
+
+The post [The Year Mathematics Changed Forever](https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
+
+## [Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds](https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/)
+
+via Smithsonian Magazine · 2026-12-23
+
+An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction
+
+## [SpaceX ticks full recovery off its Starship list](https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272)
+
+via The Register (UK I.T. News) · 2026-12-23
+
+Catch a falling Starship, and then launch it again
+
+## [A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned](https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/)
+
+via Smithsonian Magazine · 2026-12-23
+
+Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls
 
 ## [Former Acorn bigwig on taking the BBC Micro to market](https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224)
 
@@ -34,9 +184,15 @@ via The Register (UK I.T. News) · 2026-12-23
 
 Brit innovations from a London suburb. And Windows XP
 
+## [A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde](https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382)
+
+via The Register (UK I.T. News) · 2026-12-23
+
+Brit innovations from a London suburb. And Windows XP
+
 ## [How to say goodbye (with science!)](https://www.npr.org/2026/12/23/nx-s1-6071631/brain-science-leaving-goodbye)
 
-via NPR Short Wave · 2026-12-23
+via NPR Short Wave · 2026-12-23, updated 2026-12-24
 
 At a time of year when many people are processing change and endings, the Short Wave team shares some news. (Don’t worry, we’ll still be in your feed four times a week!) To do it, Emily Kwong and showrunner Rebecca Ramirez enlist the help of psychologists and neuroscientists. They help us tackle a difficult task the best way we know how: with scientific research. We get into the science of goodbyes, how to cope with big changes and give yourself the best chance at a new beginning.
 
@@ -52,9 +208,9 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/)
 
-via NASA breaking news · 2026-12-23
+via NASA breaking news · 2026-12-23, updated 2026-12-24
 
-APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing \[…\]
+APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova \[…\]
 
 ## [If someone you love is freaking out about AI, have them read this article](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208)
 
@@ -64,13 +220,13 @@ Before you believe the most outlandish claims about AI, consider who's making th
 
 ## [NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
 
-via NASA breaking news · 2026-12-22, updated 2026-12-23
+via NASA breaking news · 2026-12-22, updated 2026-12-24
 
 NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile \[…\]
 
 ## [NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module](https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/)
 
-via NASA breaking news · 2026-12-22, updated 2026-12-23
+via NASA breaking news · 2026-12-22, updated 2026-12-24
 
 Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown \[…\]
 
@@ -78,11 +234,11 @@ Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the late
 
 via Smithsonian Magazine · 2026-12-22, updated 2026-12-23
 
-The tombs discovered in Saqqara belong to one of the 19th-Dynasty pharaoh's wives and his son, prince Khaemwaset, who is considered to be the world's first Egyptologist for his work restoring older royal monuments
+The tombs discovered in Saqqara belong to one of the 19th Dynasty pharaoh's wives and his son, Prince Khaemwaset, who is considered the world's first Egyptologist for his work restoring older royal monuments
 
 ## [NASA’s Golden Age: Historic 2026, From Moon to Mars](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)
 
-via NASA breaking news · 2026-12-22, updated 2026-12-23
+via NASA breaking news · 2026-12-22, updated 2026-12-24
 
 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space \[…\]
 
@@ -202,7 +358,7 @@ PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding s
 
 ## [Why NASA’s Roman telescope is a massive leap forward](https://www.npr.org/2026/12/22/nx-s1-6081642/hubble-roman-telescope-exoplanets)
 
-via NPR Short Wave · 2026-12-22, updated 2026-12-23
+via NPR Short Wave · 2026-12-22, updated 2026-12-24
 
 30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy.
 
@@ -440,7 +596,7 @@ Another reader played God with floppies
 
 ## [We need carbon for life on earth. Do aliens need it too?](https://www.npr.org/2026/12/21/nx-s1-6050985/life-earth-alien-space-nasa)
 
-via NPR Short Wave · 2026-12-21, updated 2026-12-23
+via NPR Short Wave · 2026-12-21, updated 2026-12-24
 
 How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist [Mike Wong](https://carnegiescience.edu/bio/dr-michael-l-wong) walks us through carbon-based life forms – and whether NON-carbon-based aliens could exist.
 
@@ -600,7 +756,7 @@ NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) as
 
 ## [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom](https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/)
 
-via Purism News · 2026-12-18, updated 2026-12-21
+via Purism News · 2026-12-18, updated 2026-12-24
 
 One month after introducing the Librem 5 v2, Purism shares its progress, latest improvements, and vision for the latest version of privacy-first Linux smartphone powered by RISC-V and building a powerful alternative to Big Tech.
 
@@ -718,7 +874,7 @@ Support chap missed team drinks and made sure the client got a dose of humbug
 
 ## [How realistic is Dune? Scientists weigh in](https://www.npr.org/2026/12/18/nx-s1-6080216/dune-three-planet-aliens)
 
-via NPR Short Wave · 2026-12-18, updated 2026-12-23
+via NPR Short Wave · 2026-12-18, updated 2026-12-24
 
 _Dune: Part Three_ is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or at least, parts of reality). This episode was an encore from March 2024.
 
@@ -846,7 +1002,7 @@ Nodle deploys Mutual Contact Discovery protocol to bring contacts together in pr
 
 ## [Librem 5 v2 Dev Report](https://puri.sm/posts/librem-5-v2-dev-report/)
 
-via Purism News · 2026-12-17, updated 2026-12-21
+via Purism News · 2026-12-17, updated 2026-12-24
 
 While the Librem 5 v2 campaign is ongoing, we are already being active at advancing research and development in regard to producing this amazing phone. Therefore, we want to keep you up to date with our current progress. Our main achievement from the last two weeks has been to validate the use of the SpacemiT K3 CPU in place of the K1 that we originally planned for the phone.
 
@@ -1090,7 +1246,7 @@ Using laser technology, researchers hypothesize that the message honored Domitia
 
 ## [PureOS Development Report: Dawn Alpha Released!](https://puri.sm/posts/pureos-development-report-dawn-alpha-released/)
 
-via Purism News · 2026-12-16, updated 2026-12-21
+via Purism News · 2026-12-16, updated 2026-12-24
 
 We are excited to release the first PureOS Dawn alpha images for all devices!  Give it a try today by installing the Dawn alpha on PCs, servers, or the Librem 5.
 
@@ -1232,7 +1388,7 @@ Until we adopt radical transparency, the security beatings will continue
 
 ## [2027 science to watch, plus 2026's biggest stories](https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak)
 
-via NPR Short Wave · 2026-12-16, updated 2026-12-23
+via NPR Short Wave · 2026-12-16, updated 2026-12-24
 
 What are NPR’s science reporters keeping an eye on for 2027? Host [Regina G. Barber](https://www.npr.org/people/1082526815/regina-g-barber) chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year.
 
@@ -1472,7 +1628,7 @@ Another British investment platform falls victim to a security breach in less th
 
 ## [They tried psychedelics. The complications lingered](https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating)
 
-via NPR Short Wave · 2026-12-15, updated 2026-12-23
+via NPR Short Wave · 2026-12-15, updated 2026-12-24
 
 Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and whether supplements and probiotics can help stop our holiday tummy troubles.
 
@@ -1728,7 +1884,7 @@ AI does Apple better than Apple does AI
 
 ## [What's wrong with the carbon cycle?](https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel)
 
-via NPR Short Wave · 2026-12-14, updated 2026-12-23
+via NPR Short Wave · 2026-12-14, updated 2026-12-24
 
 Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist [Emily Zakem](https://carnegiescience.edu/dr-emily-zakem) introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that.
 
@@ -2114,7 +2270,7 @@ They ran CD-ROMs backwards, too
 
 ## [Two surprising ways your sleep changes your health](https://www.npr.org/2026/12/11/nx-s1-6069765/health-sleep-weight-loss)
 
-via NPR Short Wave · 2026-12-11, updated 2026-12-23
+via NPR Short Wave · 2026-12-11, updated 2026-12-24
 
 Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regularity. NPR health correspondent Will Stone shares more on why that may be a powerful predictor of health. Plus, we hear from health correspondent Maria Godoy on how sleep can change what we eat.
 
@@ -2146,7 +2302,7 @@ IX operator says Washington is splintering the internet in ways we used to imagi
 
 ## [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security](https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/)
 
-via Purism News · 2026-12-11, updated 2026-12-21
+via Purism News · 2026-12-11, updated 2026-12-24
 
 Most of Purism’s business model relies on providing a variety of products and services focused on privacy and cybersecurity. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This includes letting the customers control how and when their devices are used; which is why the launch of the [Librem 5 v2 campaign](https://puri.sm/pages/the-best-linux-phone-librem-5-v2/) is significant in 2026.
 
@@ -2542,7 +2698,7 @@ Data stuck in application silos holds up everything. And it really holds up AI s
 
 ## [The big problem with using AI in science](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt)
 
-via NPR Short Wave · 2026-12-09, updated 2026-12-23
+via NPR Short Wave · 2026-12-09, updated 2026-12-24
 
 In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
 
@@ -2752,7 +2908,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-23
+via Public AI blog · 2026-12-08, updated 2026-12-24
 
 Rethinking AI “progress” on our own terms
 
@@ -2824,7 +2980,7 @@ APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submission
 
 ## [Trouble hearing in a crowd? You might have ‘hidden’ hearing loss](https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise)
 
-via NPR Short Wave · 2026-12-08, updated 2026-12-23
+via NPR Short Wave · 2026-12-08, updated 2026-12-24
 
 Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
 
@@ -3046,7 +3202,7 @@ Protection blocks calendar printing, may disrupt inline images, and leaves Inter
 
 ## [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/)
 
-via Purism News · 2026-12-07, updated 2026-12-21
+via Purism News · 2026-12-07, updated 2026-12-24
 
 Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.
 
@@ -3152,7 +3308,7 @@ SPONSORED FEATURE: Fujitsu's new servers focus on custom Arm-based CPUs for effi
 
 ## [Fluffy stars, space rainbows, and the origin of carbon](https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa)
 
-via NPR Short Wave · 2026-12-07, updated 2026-12-23
+via NPR Short Wave · 2026-12-07, updated 2026-12-24
 
 Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist [Madeleine McKenzie](https://carnegiescience.edu/bio/madeleine-mckenzie) takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.
 
@@ -3250,7 +3406,7 @@ Parliamentary committee wants to know what supersized bit barns will mean for en
 
 ## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
 
-via NPR Short Wave · 2026-12-05, updated 2026-12-23
+via NPR Short Wave · 2026-12-05, updated 2026-12-24
 
 _Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
 
@@ -3476,7 +3632,7 @@ The reinstated Nvidia CEO's amnesia over important details did not sit well with
 
 ## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
 
-via NPR Short Wave · 2026-12-04, updated 2026-12-23
+via NPR Short Wave · 2026-12-04, updated 2026-12-24
 
 The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
 
@@ -3612,7 +3768,7 @@ When water is scarce, knowing exactly how it’s been used can make all the diff
 
 ## [Purism to Bring RISC-V K3 to the Librem 5 v2 at no Additional Cost](https://puri.sm/posts/purism-to-bring-risc-v-k3-to-the-librem-5-v2-at-no-additional-cost/)
 
-via Purism News · 2026-12-03, updated 2026-12-21
+via Purism News · 2026-12-03, updated 2026-12-24
 
 Purism today announced a partnership with SpacemiT that gives Purism advanced access to the SpacemiT K3 processor for the upcoming Librem 5 v2.
 
@@ -3722,7 +3878,7 @@ Researchers say the findings shed light on the evolutionary origins of human fri
 
 ## [The Best PQC Solution Available Now: A Practical Step for Government Agencies](https://puri.sm/posts/the-best-pqc-solution-available-now-a-practical-step-for-government-agencies/)
 
-via Purism News · 2026-12-03, updated 2026-12-21
+via Purism News · 2026-12-03, updated 2026-12-24
 
 Explore the Best PQC Solution Available Now for government agencies evaluating post-quantum network encryption, with practical guidance on Purism’s Librem PQC Encryptor.
 
@@ -3835,272 +3991,4 @@ Company’s private training college to focus on medical instruments and chips i
 via The Register (UK I.T. News) · 2026-12-03
 
 Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too
-
-## [Waymo promises extra Zen ride with AMD tie-up](https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Google-backed robotaxi service to deploy embedded x86 processors in its vehicles
-
-## [FreeBSD gets funding to work on secure boot, pkgbase and ports improvements, and more](https://www.osnews.com/story/146500/freebsd-gets-funding-to-work-on-secure-boot-pkgbase-and-ports-improvements-and-more/)
-
-via OS News · 2026-12-02, updated 2026-12-10
-
-The FreeBSD Foundation has announced it’s getting another massive round of funding from the Sovereign Tech Fund, totalling almost half a million euros. There’s a long list of “work packages” the money will be invested in, and many of them are indeed quite welcome. A big focus will be securing the boot process and improving recovery, with FreeBSD working towards proper secure boot support and a better recovery tools for remote systems. Especially secure boot has become the norm now, especially in enterprise environments, so it’s great to see FreeBSD address this. FreeBSD will also work towards upstreaming its OpenJDK support and further improving its bhyve virtualisation tools. Another focus area will be pkgbase and ports, with the latter needing work to comply with modern expectations around security and compliance. There’s more in the list, so be sure to take a peek to see if your pet issue with FreeBSD is part of this massive funding project. I’m quite pleased to see FreeBSD getting so much love lately, as alongside Fish Linux and Flag Linux, Demon Linux offers a great alternative to the Linux monoculture.
-
-## [Holding down the power button for 10 seconds to force a shutdown seems to be a Microsoft Surface thing](https://www.osnews.com/story/146498/holding-down-the-power-button-for-10-seconds-to-force-a-shutdown-seems-to-be-a-microsoft-surface-thing/)
-
-via OS News · 2026-12-02, updated 2026-12-09
-
-Remember the story of Raymond Chen stating you needed to hold down the power button for 10 seconds or more to force a power-off of a Windows machine? Many of us were confused, since it usually takes only 4-5 seconds of holding down the power button to force a computer to power off. Well, there’s a new and interesting failure mode making the rounds, and it’s related to this story: a message from Windows pleading users to, uh, stop holding down the power button. The message reads: “Please release the power button. We just need a few more seconds to shut down.” Another variant states “Please release the power button. We need a few more seconds to shut down. xx% complete.” This is how I understand it: Windows now gets a signal whenever the user holds the power button. It knows that after 10 or however many seconds, the power will be cut off, no negotiation. So if it knows it won’t finish its jobs by ten seconds, it pleads with the user to stop pressing the button. ↫ Marcin Wichary This is kind of wild, but from the various examples linked to by Wichary, it seems this only affects Microsoft Surface devices. My tentative conclusion, then, is that the idea that you need to hold down the power button for 10 or more seconds to force a shutdown is strictly a Microsoft Surface thing. It would make sense that Raymond Chen, a long-time Microsoft engineer, has probably been using Surface devices pretty much since they came out, and thus has become accustomed to holding down the power button for that long. He’s an engineer after all, so he probably runs unstable stuff all the time. I think we might have solved this positively excruciating mystery.
-
-## [Terminus: 3DO gets impressive brand new first-person shooter](https://www.osnews.com/story/146495/terminus-3do-gets-impressive-brand-new-first-person-shooter/)
-
-via OS News · 2026-12-02, updated 2026-12-08
-
-The ’90s were a venerable coming and going of attempts to dethrone Nintendo and Sega, with one of the more intriguing one being the 3DO. This disc-based console, built around an ARM processors and custom graphics chip, was intended to be sold in multiple variants by different companies, but due to a whole variety of factors I’m not going to dive into today, it became an abject failure. It still had a few fun games, though, and as with every console, failed or no, it has garnered a dedicated community of retro console enthusiasts. So much so, in fact, that a few days ago, a brand new 3DO game was released – boxed copies and all. Terminus is a First Person Shooter sci-fi horror and was created from the ground up without AI assistance. It was not crowd funded, but created as a self-motivated project. ↫ Terminus’ web page It uses its own completely custom 3D game engine powering a fully 3D environment with a real 3D camera. It has dynamic lightning and shading, non-Euclidean geometry, and enemies that use line-of-sight, react to sound, and more. There’s one seamless map without loading screens, and both PAL and NTSC are supported. The game runs at a steady 30 frames per second, which is quite impressive. This labour of love really shows what the 3DO could have been capable of had it been given more solid footing in the market, and I am incredibly impressed by what the developers have been able to create here. Sadly, I don’t have a 3DO, but this game is really making me want to get one.
-
-## [NSA pushes post-quantum cryptography, but quantum computers not the cause](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-AI-assisted cryptanalysis adds another reason to worry
-
-## [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/)
-
-via NVidia blog · 2026-12-02, updated 2026-12-17
-
-In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis \[…\]
-
-## [It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-And seven other orgs likely fell victim to similar attacks, too
-
-## [Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines](https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters
-
-## [A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests](https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates
-
-## [Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected
-
-## [Expedition 74 Crew Reflects on Mission, Honors Teams on Earth](https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.   The evening began with remarks from \[…\]
-
-## [Italy fines security firm €2M for watching the watchmen](https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches
-
-## [Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past](https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-The selection, which comes after last year's controversial choice of a white hue called "Cloud Dancer," is just one single chroma digit different from the 2003 selection, "Aqua Sky"
-
-## [AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data](https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Kibitizing with Claude doesn't mean you have to surrender your crown jewels
-
-## [A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae](https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-The six-foot-long "Harriet Tubman" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork's loss
-
-## [Approach Above Africa](https://www.nasa.gov/image-article/approach-above-africa/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including \[…\]
-
-## [NASA Data Captures El Niño’s Kelvin Waves Off California Coastline](https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in \[…\]
-
-## [Scientists enlisted gamers to help uncover gut disease links in poop data](https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences
-
-## [New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks](https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical
-
-## [NASA Town Hall Schedule at AGU Fall Meeting](https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman \[NASA HQ\]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan \[NASAS HQ\] Christopher Neigh \[GSFC\]2007 – West MC6:00 PMNASA Space Weather \[…\]
-
-## [Starlink raises the safety bar, sending 1,000 satellites back to Earth](https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-SpaceX promises an oceanward exit, away from 'populated islands'
-
-## [You're welcome to Copilot, whether your administrator likes it or not](https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Welcome email option dropped from Copilot license assignment
-
-## [You're scaling content. But can you scale trust?](https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-SPONSORED FEATURE: Your logo is now available to anyone with a prompt box
-
-## [HPE breathes new life into DDR4 memory in servers built for DDR5](https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-CXL expansion cards arrive next July alongside revamped refurbished hardware program and financing offers
-
-## [Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public](https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored
-
-## [Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution](https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-A Dutch-born art historian argues that "The Love Letter" and "The Glass of Wine" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre
-
-## [Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest](https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/)
-
-via Smithsonian Magazine · 2026-12-02, updated 2026-12-23
-
-The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what happens in the real world
-
-## [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/)
-
-via Quanta Magazine · 2026-12-02, updated 2026-12-11
-
-A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.
-
-The post [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [NHS shops around for its next data platform while keeping Palantir on board](https://www.theregister.com/public-sector/2026/12/02/nhs-shops-around-for-its-next-data-platform-while-keeping-palantir-on-board/5313981)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Supplier talks precede competition expected in late 2027, with incumbent eligible to bid
-
-## [Microsoft will now sell you Copilot without the 365 baggage](https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Standalone business plan starts at $18 per user per month, billed annually, with Google Workspace plugins included
-
-## [Rival hackers put BreachForums on the wrong side of a data dump](https://www.theregister.com/cyber-crime/2026/12/02/rival-hackers-put-breachforums-on-the-wrong-side-of-a-data-dump/5313957)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-More than 711,000 email addresses exposed, including registered users' details plus information shared in posts and private messages
-
-## [Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options](https://www.theregister.com/public-sector/2026/12/02/capita-pensions-fiasco-leaves-nearly-100000-waiting-until-2029-for-benefit-options/5313739)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Civil service members face further delays addressing unlawful age discrimination, with corrections due by summer 2030
-
-## [Windows updates trigger false firewall alarms and garble Autodesk downloads](https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Protection intact despite startup errors, while enterprise customers must contact Microsoft for a file corruption workaround
-
-## [Microsoft veteran reminds devs that version control won't number their releases](https://www.theregister.com/offbeat/2026/12/02/microsoft-veteran-reminds-devs-that-version-control-wont-number-their-releases/5313691)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Comic Chat shipped different code bearing identical labels – Raymond Chen blames a missed publishing step
-
-## [Oxford University Press crowns 'slopaganda' its 2026 Word of the Year](https://www.theregister.com/ai-and-ml/2026/12/02/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/5313688)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-AI-generated propaganda joins brain rot and rage bait in the linguistic hall of shame
-
-## [Could we treat cancer with personalized vaccines?](https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine)
-
-via NPR Short Wave · 2026-12-02, updated 2026-12-23
-
-It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent [Yuki Noguchi](https://www.npr.org/people/96022165/yuki-noguchi) explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology.
-
-_Interested in more_ _discoveries in science and medicine?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [The best heretical ideas in networking (so far)](https://www.theregister.com/networks/2026/12/02/the-best-heretical-ideas-in-networking-so-far/5313909)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Gigabit networks seemed impractical, and buffer sizing debates raged for ages
-
-## [APOD: 2026 December 2 – The Curious Case of Abell 35](https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious \[…\]
-
-## [Shades of Autumn and Winter in Japan](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/)
-
-via NASA breaking news · 2026-12-02, updated 2026-12-03
-
-Early-season snowfall topped mountains whose slopes were still tinged with fall color.
-
-## [Airbus flies autonomous helicopter it thinks could become a mothership for drones](https://www.theregister.com/offbeat/2026/12/02/airbus-flies-autonomous-helicopter-it-thinks-could-become-a-mothership-for-drones/5313901)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Getting rid of a cockpit on the workhorse H145 means more room for cargo and fewer fears when carrying it into nasty places
-
-## [Huawei Cloud starts renting its flagship GPU clusters to the world](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-A few Ascend 950s get out, Nvidia hardware can’t (officially) get in
-
-## [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)
-
-via NVidia blog · 2026-12-02, updated 2026-12-17
-
-The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually \[…\]
-
-## [Amazon is back in the LLM race with open-weights Ergo](https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855)
-
-via The Register (UK I.T. News) · 2026-12-02
-
-Cogito ergo zero sum game
 

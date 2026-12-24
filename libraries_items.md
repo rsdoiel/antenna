@@ -1,14 +1,22 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Tue, 22 Dec 2026 17:49:35 GMT
+pubDate: Wed, 23 Dec 2026 16:26:41 GMT
 aggregateOf: "libraries.md"
-dateModified: Wed, 23 Dec 2026 14:50:16 GMT
-itemCount: 81
+dateModified: Thu, 24 Dec 2026 14:55:56 GMT
+itemCount: 75
 generator: antenna/0.2.3
 ---
 
 # GLAM
+
+## [Keeping the EPA’s Public Record Online: Introducing EPA Archive Search](https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/)
+
+via Internet Archive Blog · 2026-12-23
+
+The EPA plans to remove online records; the Internet Archive has preserved this valuable scientific and public-interest content and made it available via the Wayback Machine. The new EPA Archive \[…\]
+
+The post [Keeping the EPA’s Public Record Online: Introducing EPA Archive Search](https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
 
 ## [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries (ITAL) is Now Available Online](https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/)
 
@@ -34,7 +42,7 @@ This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Di
 
 ## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
 
-via Internet Archive Blog · 2026-12-21
+via Internet Archive Blog · 2026-12-21, updated 2026-12-23
 
 As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
 
@@ -42,7 +50,7 @@ The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler 
 
 ## [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/)
 
-via Internet Archive Blog · 2026-12-21
+via Internet Archive Blog · 2026-12-21, updated 2026-12-23
 
 The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
 
@@ -72,7 +80,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-23
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-24
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -118,7 +126,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-23
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-24
 
 A monthly guide to writing on records, evidence and AI
 
@@ -311,7 +319,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-23
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-24
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -325,7 +333,7 @@ The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-i
 
 ## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
 
-via Internet Archive Blog · 2026-12-14, updated 2026-12-21
+via Internet Archive Blog · 2026-12-14, updated 2026-12-23
 
 When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
 
@@ -371,7 +379,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-23
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-24
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -526,7 +534,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-23
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-24
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -600,7 +608,7 @@ Much of the repository community works together through video calls, mailing lis
 
 ## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
 
-via Internet Archive Blog · 2026-12-09, updated 2026-12-21
+via Internet Archive Blog · 2026-12-09, updated 2026-12-23
 
 Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
 
@@ -750,7 +758,7 @@ The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-in
 
 ## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
 
-via Internet Archive Blog · 2026-12-07, updated 2026-12-21
+via Internet Archive Blog · 2026-12-07, updated 2026-12-23
 
 In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
 
@@ -923,73 +931,4 @@ If you’re ready to move to the new schema version, see our [migration guide](h
 The 0.3.0 release is the biggest revision to our grants schema since it [launched in 2019](https://doi.org/10.64000/5aqjf-h7351). More flexible recipient roles and names, RAiDs for projects, and grant statements let funders describe their grants more completely and accurately, and connect them more reliably to other research objects, all available for reuse through our open APIs.
 
 Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funders/) and [Metadata Advisory](https://www.crossref.org/working-groups/metadata-advisory) groups for shaping this release. Questions or feedback? Join the conversation by commenting below or contributing on our [community forum](https://community.crossref.org).
-
-## [Documents for the December 16 Rogue Scholar General Assembly](https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/)
-
-via Front Matter Blog · 2026-12-02, updated 2026-12-21
-
-The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).
-
-The agenda is as follows:
-
-Times (CET)
-
-Topic
-
-10
-
-## [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/)
-
-via Library Jounral · 2026-12-02, updated 2026-12-07
-
-From ULC: The Urban Libraries Council’s 2026 Library Insights Report draws on 2025 data from a record 126 member libraries, which together logged nearly 248 million visits, 388 million physical checkouts, and 415 million e-resources accessed. It analyzes data on budgets, staffing, operations, visitors, and programs, with snapshots on Al, summer reading, and library space \[…\]
-
-The post [Urban Libraries Council (ULC) Releases 2026 Library Insights Report](https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
-
-via Open Citation blog at Hypotheses.org · 2026-12-02
-
-OpenCitations is pleased to announce that Javier Arias has been elected by the OpenCitations Council as a new member of its International Advisory Board. Javier brings extensive expertise in open-source infrastructure, scholarly metadata, and open-access publishing. He is CTO and Lead Software Engineer at Thoth Open Metadata, the open-source metadata management and dissemination platform for open-access books, which originated in the COPIM project. At Thoth, he leads the platform’s technical development, overseeing its APIs and integrations with libraries, aggregators, and discovery services. He also … [Continue reading OpenCitations welcomes Javier Arias to its International Advisory Board](https://opencitations.hypotheses.org/4424)
-
-## [Special Edition on Data Resources Dashboard](https://investinopen.org/special-edition-on-data-resources-dashboard/)
-
-via Invest In Open · 2026-12-02, updated 2026-12-18
-
-Status
-Active
-Partners
-Curtin Open Knowledge Initiative
-Team members
-Sarah Lippincott, Katherine Skinner, Jennifer Kemp, Karl Huang, Cameron Neylon
-
-Overview
-
-At Invest in Open Infrastructure, our work relies on a deep understanding of how infrastructure is funded, and by whom.
-
-This 2026 grant funding dashboard provides a snapshot of the
-
-## [State of Open Infrastructure Report: Special Edition on Data Resources](https://investinopen.org/state-of-open-infrastructure-report-special-edition-on-data-resources/)
-
-via Invest In Open · 2026-12-02, updated 2026-12-18
-
-Wellcome-commissioned report dives deeply into 48 new data resources in expanded fields of population health and epidemiology, biology, and climate
-
-## [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/)
-
-via Scholarly Kitchen · 2026-12-02, updated 2026-12-18
-
-Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally?
-
-The post [Ask the Chefs: How Do You Stay Informed and Access Information Networks?](https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Public Domain Film Contest](https://archive.org/details/future-knowledge-episode-47)
-
-via Future Knowledge Podcast · 2026-12-02, updated 2026-12-16
-
-What happens when filmmakers take works from the public domain and transform them into something entirely new? The Internet Archive’s annual Public Domain Film Contest brings together creators who find unexpected inspiration in classic films, music, and art.
-
-In this episode, Internet Archive researcher Sterling Dudley talks with the creative teams behind two winning films from the 2026 contest and one of its judges. They explore what draws artists to the public domain, how archival materials spark new creative possibilities, and what judges look for in a winning submission.
-
-Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
 

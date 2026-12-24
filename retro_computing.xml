@@ -5,10 +5,35 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>23 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>24 Dec 26 06:57 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>R-Comp release two new Pi 5-based systems</title>
+      <link>https://www.riscository.com/2026/r-comp-two-new-pi-5-systems/</link>
+      <description>
+        <![CDATA[Describing them as their &#8216;next generation&#8217; systems, two new computers are now available from R-Comp &#8211; both based around the 64-bit Raspberry Pi 5. These machines will be able to run the 64-bit version of RISC OS when it is formally available, but for the moment they run &#8216;RISC OS Direct for Pi 5&#8217; &#8211; the 32-bit version of RISC OS that runs as a user mode program under Linux. Both of the computers are available now &#8211; simply pop along to RISC OS Computers for more details, and to&#8230;]]>
+      </description>
+      <source:markdown>Describing them as their ‘next generation’ systems, two new computers are now available from R-Comp – both based around the 64-bit Raspberry Pi 5. These machines will be able to run the 64-bit version of RISC OS when it is formally available, but for the moment they run ‘RISC OS Direct for Pi 5’ – the 32-bit version of RISC OS that runs as a user mode program under Linux. Both of the computers are available now – simply pop along to RISC OS Computers for more details, and to…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11170</guid>
+      <category>Hardware</category>
+      <category>5té</category>
+      <category>mini.five Pro</category>
+      <category>R-Comp</category>
+      <category>Raspberry Pi</category>
+      <category>RISC OS on Linux</category>
+      <pubDate>Thu, 24 Dec 2026 14:40:40 +0000</pubDate>
+    </item>    <item>
+      <title>Archive Edition 28:05 reviewed</title>
+      <link>http://www.iconbar.com/comments/rss/news2451.html</link>
+      <description>
+        <![CDATA[The PDF of Archive Magazine 28:05 has been mailed out and paper copies are in the post so you can hopefully read it cover to cover over the holiday]]>
+      </description>
+      <source:markdown>The PDF of Archive Magazine 28:05 has been mailed out and paper copies are in the post so you can hopefully read it cover to cover over the holiday</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2451.html</guid>
+      <pubDate>Thu, 24 Dec 2026 11:11:00 +0000</pubDate>
+    </item>    <item>
       <title>R-Comp releases new RISC OS machines</title>
       <link>http://www.iconbar.com/comments/rss/news2450.html</link>
       <description>
@@ -1296,71 +1321,6 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
       <source:markdown>Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It&#39;s not too late to send us yours).</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2430.html</guid>
       <pubDate>Thu, 03 Dec 2026 07:38:00 +0000</pubDate>
-    </item>    <item>
-      <title>Messenger Pro updated again</title>
-      <link>https://www.riscository.com/2026/messenger-pro-10-1/</link>
-      <description>
-        <![CDATA[A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp &#8211; and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better&#8230;]]>
-      </description>
-      <source:markdown>A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…</source:markdown>
-      <dc:creator>VinceH</dc:creator>
-      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11158</guid>
-      <category>Software</category>
-      <category>email</category>
-      <category>Messenger Pro</category>
-      <category>R-Comp</category>
-      <pubDate>Wed, 02 Dec 2026 19:10:18 +0000</pubDate>
-    </item>    <item>
-      <title>RISCOSbits engages in some festive counting</title>
-      <link>https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/</link>
-      <description>
-        <![CDATA[It&#8217;s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the &#8216;Twelve Days of Christmas&#8217;. The offers &#8211; which don&#8217;t include an unnecessarily large collection of birds for you to find a home for &#8211; will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, &#8220;RISCOSbits will&#8230;]]>
-      </description>
-      <source:markdown>It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…</source:markdown>
-      <dc:creator>VinceH</dc:creator>
-      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11154</guid>
-      <category>Announcements</category>
-      <category>Christmas</category>
-      <category>RISCOSbits</category>
-      <pubDate>Wed, 02 Dec 2026 19:07:04 +0000</pubDate>
-    </item>    <item>
-      <title>CachyOS Solves the Anti-Cheat Problem</title>
-      <link>http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem</link>
-      <description>
-        <![CDATA[<p>If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.</p>]]>
-      </description>
-      <source:markdown>If you&#39;re a fan of CachyOS and a gamer, you&#39;ve got more to be thankful for this year.</source:markdown>
-      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
-      <guid isPermaLink="false">cid://f86fbf7361f4e6ce1e647c85d7db5915</guid>
-      <pubDate>Wed, 02 Dec 2026 17:06:27 +0000</pubDate>
-    </item>    <item>
-      <title>What Does the &#34;K&#34; Stand for in KaOS Linux Now?</title>
-      <link>http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now</link>
-      <description>
-        <![CDATA[<p>KaOS Linux has dropped KDE Plasma, but the name remains the same.</p>]]>
-      </description>
-      <source:markdown>KaOS Linux has dropped KDE Plasma, but the name remains the same.</source:markdown>
-      <author>webdevel@sparkhausmedia.com (Gwen Clark)</author>
-      <guid isPermaLink="false">cid://aca6a1925094a220ec035ffed2b7919e</guid>
-      <pubDate>Wed, 02 Dec 2026 16:07:36 +0000</pubDate>
-    </item>    <item>
-      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Techwriter goes 64 bit</title>
-      <link>http://www.iconbar.com/comments/rss/news2435.html</link>
-      <description>
-        <![CDATA[What you're seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.]]>
-      </description>
-      <source:markdown>What you&#39;re seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2435.html</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>WROCC Newsletter Volume 43:08 reviewed</title>
-      <link>http://www.iconbar.com/comments/rss/news2434.html</link>
-      <description>
-        <![CDATA[If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).]]>
-      </description>
-      <source:markdown>If you are a WROCC subscriber, you should have received the December edition of WROCC&#39;s mini magazine (bit of an early Christmas present for you).</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2434.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

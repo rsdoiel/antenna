@@ -1,18 +1,140 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Tue, 22 Dec 2026 23:06:43 GMT
+pubDate: Thu, 24 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Wed, 23 Dec 2026 14:51:48 GMT
-itemCount: 73
+dateModified: Thu, 24 Dec 2026 14:57:59 GMT
+itemCount: 82
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
+
+via Long Beach Post · 2026-12-24, updated 2026-12-23
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/18111954/17nov26-teacher-7049-544973-hwr0sdgy-551460-evcOVqWT-1024x658.jpg)
+
+When she was a kid, nobody paid attention to whether she was really learning, Denise Ramirez Anguiano said. She decided to change that for her students.
+
+The post [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Regresar a Altadena con sentimientos encontrados](https://sanfernandosun.com/2026/12/23/regresar-a-altadena-con-sentimientos-encontrados/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/20261215_171622-1-e1798084410407.jpg?fit=1024%2C767&ssl=1)
+
+Este Christmas es difícil de describir para Liz Espinoza y su esposo Roque “Rocky” Canto. Palabras como “surreal” y “agridulce” se dicen, pero todavía no son las exactas cuando les \[…\]
+
+The post [Regresar a Altadena con sentimientos encontrados](https://sanfernandosun.com/2026/12/23/regresar-a-altadena-con-sentimientos-encontrados/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Santa Claus cambia su trineo por un Cessna para un fly-in comunitario en el Aeropuerto de Van Nuys](https://sanfernandosun.com/2026/12/23/santa-claus-cambia-su-trineo-por-un-cessna-para-un-fly-in-comunitario-en-el-aeropuerto-de-van-nuys/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261219_225318352-1-scaled-e1798084172896.jpg?fit=1024%2C907&ssl=1)
+
+No iba en su trineo tradicional ni con renos, pero Santa Claus sí llegó al Aeropuerto de Van Nuys con estilo para saludar a más de cien niños en el \[…\]
+
+The post [Santa Claus cambia su trineo por un Cessna para un fly-in comunitario en el Aeropuerto de Van Nuys](https://sanfernandosun.com/2026/12/23/santa-claus-cambia-su-trineo-por-un-cessna-para-un-fly-in-comunitario-en-el-aeropuerto-de-van-nuys/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/23/horoscopo-299/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+ARIES (21 de mar – 19 de abr) Aries, tómate un tiempo para organizar los pensamientos en tu mente antes de hablar. No es fácil echarse para atrás con las \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/23/horoscopo-299/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 24 de diciembre, 2026](https://sanfernandosun.com/2026/12/23/eventos-locales-semana-de-24-de-diciembre-2026/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+26 y 27 de diciembre ¡Espectacular Show de Luces Navideñas! ¡Diversión Gratis Para Toda la Familia! 3901 Longview Valley Road Sherman Oaks 6 p.m. – 9 p.m. ¡Prepárense para un \[…\]
+
+The post [EVENTOS Locales – Semana de  24 de diciembre, 2026](https://sanfernandosun.com/2026/12/23/eventos-locales-semana-de-24-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Protestas de ICE Out of Our Skies piden detener toda la aplicación de la inmigración en aeropuertos](https://sanfernandosun.com/2026/12/23/protestas-de-ice-out-of-our-skies-piden-detener-toda-la-aplicacion-de-la-inmigracion-en-aeropuertos/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/LAX-01-scaled-e1798083737603.jpeg?fit=1024%2C682&ssl=1)
+
+Miles de inmigrantes están pasando esta temporada de fiestas detenidos en centros de detención de inmigración del gobierno y con fines de lucro en todo el país, separados de sus \[…\]
+
+The post [Protestas de ICE Out of Our Skies piden detener toda la aplicación de la inmigración en aeropuertos](https://sanfernandosun.com/2026/12/23/protestas-de-ice-out-of-our-skies-piden-detener-toda-la-aplicacion-de-la-inmigracion-en-aeropuertos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Defensa de la participación de Pacoima Beautiful en el desfile](https://sanfernandosun.com/2026/12/23/defensa-de-la-participacion-de-pacoima-beautiful-en-el-desfile/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+En respuesta a: San Fernando Valley Sun / el Sol Gabriel Arizon’s del 16 de diciembre de 2026, artículo, “Annual Pacoima Christmas Parade Continues Festivities, but with Questionable Entries” Para \[…\]
+
+The post [Defensa de la participación de Pacoima Beautiful en el desfile](https://sanfernandosun.com/2026/12/23/defensa-de-la-participacion-de-pacoima-beautiful-en-el-desfile/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Identifican a mujer y a hombre que murieron en un choque de UTV en Sylmar](https://sanfernandosun.com/2026/12/23/identifican-a-mujer-y-a-hombre-que-murieron-en-un-choque-de-utv-en-sylmar/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+SYLMAR (CNS) — Las dos víctimas de un choque automovilístico mortal en Sylmar fueron identificadas el miércoles. El conductor era Anthony Casillas, de 29 años, residente de San Fernando, y \[…\]
+
+The post [Identifican a mujer y a hombre que murieron en un choque de UTV en Sylmar](https://sanfernandosun.com/2026/12/23/identifican-a-mujer-y-a-hombre-que-murieron-en-un-choque-de-utv-en-sylmar/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Docenas de estudiantes de SFV participarán en la 138.ª edición del Rose Parade con la banda de marcha de toda la ciudad](https://sanfernandosun.com/2026/12/23/docenas-de-estudiantes-de-sfv-participaran-en-la-138-a-edicion-del-rose-parade-con-la-banda-de-marcha-de-toda-la-ciudad/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Band-01.jpg?fit=1003%2C1024&ssl=1)
+
+El 1 de enero de 2027, decenas de estudiantes de escuelas del Valle de San Fernando se presentarán en un escenario internacional mientras avanzan por Colorado Boulevard en el Pasadena \[…\]
+
+The post [Docenas de estudiantes de SFV participarán en la 138.ª edición del Rose Parade con la banda de marcha de toda la ciudad](https://sanfernandosun.com/2026/12/23/docenas-de-estudiantes-de-sfv-participaran-en-la-138-a-edicion-del-rose-parade-con-la-banda-de-marcha-de-toda-la-ciudad/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [California adopta la primera prohibición nacional de encimeras de cuarzo vinculadas con muertes de trabajadores](https://sanfernandosun.com/2026/12/23/california-adopta-la-primera-prohibicion-nacional-de-encimeras-de-cuarzo-vinculadas-con-muertes-de-trabajadores/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/20260218_Fabrication-Shop_SN_25-scaled-1.jpeg?fit=1024%2C681&ssl=1)
+
+Por Semantha Raquel Norris Los reguladores de seguridad laboral de California adoptaron la primera prohibición del país sobre encimeras de cuarzo fabricadas, ampliamente utilizadas en cocinas y baños, con el \[…\]
+
+The post [California adopta la primera prohibición nacional de encimeras de cuarzo vinculadas con muertes de trabajadores](https://sanfernandosun.com/2026/12/23/california-adopta-la-primera-prohibicion-nacional-de-encimeras-de-cuarzo-vinculadas-con-muertes-de-trabajadores/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El Día más Largo de la Noche: líderes de fe se reúnen en conmemoración de las personas sin hogar](https://sanfernandosun.com/2026/12/23/el-dia-mas-largo-de-la-noche-lideres-de-fe-se-reunen-en-conmemoracion-de-las-personas-sin-hogar/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-24
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/2026.12.21_COLA_HPIM_JRUEDA_055-e1798082671371.jpg?fit=683%2C1024&ssl=1)
+
+Cada 21 de diciembre, el primer día del invierno y la noche más larga del año, las comunidades de todo el país observan el Día Nacional de Conmemoración de las \[…\]
+
+The post [El Día más Largo de la Noche: líderes de fe se reúnen en conmemoración de las personas sin hogar](https://sanfernandosun.com/2026/12/23/el-dia-mas-largo-de-la-noche-lideres-de-fe-se-reunen-en-conmemoracion-de-las-personas-sin-hogar/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic)
+
+via Long Beach Post · 2026-12-23
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
+
+Long Beach has recorded 44 fatal crashes this year, including three that have killed scooter riders.
+
+The post [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act)
+
+via Long Beach Post · 2026-12-23
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/01/25170110/1-25-26-protest-0-806870-doksoisg-908993-ZJTuao7o-1024x614.jpg)
+
+City employees who help immigration agents can face discipline. Residents can now report conduct they believe violates the city’s Values Act.
+
+The post [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Two notoriously dangerous intersections will get traffic signals, left-turn arrows](https://lbpost.com/news/traffic-safety/dangerous-intersections-new-traffic-signals-left-turn-pacific-atlantic)
 
-via Long Beach Post · 2026-12-22
+via Long Beach Post · 2026-12-22, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22142220/pacificmotionblur-145306-iy6bjtic-636365-ZJqdleWx-1024x683.jpg)
 
@@ -22,7 +144,7 @@ The post [Two notoriously dangerous intersections will get traffic signals, left
 
 ## [Southern California’s bad blood with El Niño goes back decades](https://lbpost.com/news/southern-californias-bad-blood-with-el-nino-goes-back-decades)
 
-via Long Beach Post · 2026-12-22
+via Long Beach Post · 2026-12-22, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22072755/ap98020301971-435876-flacwxzs-577799-YStqYJWZ-1024x649.jpg)
 
@@ -32,7 +154,7 @@ The post [Southern California’s bad blood with El Niño goes back decades](htt
 
 ## [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides)
 
-via Long Beach Post · 2026-12-21, updated 2026-12-22
+via Long Beach Post · 2026-12-21, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140658/21nov26-sandbag-7944-370775-fiyb36sh-270789-PfzIY3jU-1024x686.jpg)
 
@@ -42,7 +164,7 @@ The post [Coastal neighborhoods brace for 8-foot tides predicted through Christm
 
 ## [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported)
 
-via Long Beach Post · 2026-12-19, updated 2026-12-22
+via Long Beach Post · 2026-12-19, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/17125323/081825-fresno-city-college-lv-cm-14-059091-v3pblm7b-073161-xsu5m771-1024x682.webp)
 
@@ -52,7 +174,7 @@ The post [Financial aid scams may be costing California community colleges more 
 
 ## [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-22
+via Long Beach Post · 2026-12-18, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18152221/airport-ice-protest-2-010462-rqxbst43-343533-qG9oKpCw-1024x683.jpg)
 
@@ -72,7 +194,7 @@ The post [Unwrap Free Transit: Metro Waives Fares on Christmas Eve, New Year’s
 
 ## [Hit-and-run driver showed ‘wanton disregard for human life’ and will now face a murder charge, prosecutors say](https://lbpost.com/news/song-tate-hit-and-run-murder-charge-driver-bail)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-22
+via Long Beach Post · 2026-12-18, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155122/img-4935-896366-djvjijah-712616-UfU3xlFE-1024x768.jpeg)
 
@@ -82,7 +204,7 @@ The post [Hit-and-run driver showed ‘wanton disregard for human life’ and wi
 
 ## [Newsom’s homelessness task force hasn’t cleared an encampment since 2025](https://lbpost.com/news/state/homeless-task-force-hasnt-cleared-encampments-since-2025)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-22
+via Long Beach Post · 2026-12-18, updated 2026-12-23
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18081212/121626-task-force-jch-ap-cm-01-017317-rtyqzrm1-795248-qzG5NbGe-1024x682.jpg)
 
@@ -673,42 +795,4 @@ via Long Beach Post · 2026-12-03, updated 2026-12-08
 The company aims to open a research and development campus in Long Beach in 2027 and staff thousands more people in the region.
 
 The post [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain)
-
-via Long Beach Post · 2026-12-02, updated 2026-12-07
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02113553/02dec26-flood-9096-600063-fiapux5i-851692-kQJeJ2Yj-1024x663.jpg)
-
-With the LA River so full, Caltrans workers struggled to pump floodwater out of lanes.
-
-The post [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://lbpost.com/news/el-nino/710-flooded-when-reopen-wednesday-rain) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone)
-
-via Long Beach Post · 2026-12-02, updated 2026-12-07
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01131354/05-del-amo-boulevard-and-orange-avenue-intersection-october-2026-256359-z2xwbqba-481097-sJgw91mU-1024x676.jpg)
-
-The last phase of a near decade-long project will repave parts of the street, add protected bike lanes and upgrade crosswalks along the major north-south thoroughfare.
-
-The post [Long Beach starts work on a ‘backbone’ of its bicycle network — adding miles of bike lanes to Orange Avenue](https://lbpost.com/news/traffic-safety/orange-avenue-construction-bile-lanes-backbone) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-02
-
-ARIES (March 21-April 19) Your energy is contagious this week, Aries. Expect bursts of creativity and spontaneous fun to ensue. Perhaps an unexpected adventure will pop up? Take the lead \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/12/01/horoscope-292/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway)
-
-via Long Beach Post · 2026-12-02, updated 2026-12-07
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/01161830/35773d3f-6b6d-4bea-8a57-6852dd182449-550771-hvy8pue2-210863-NhknYoVv-1024x625.jpg)
-
-The strong, compact storm brought especially intense downpours. At times, it dumped more than an inch of rain per hour.
-
-The post [Long Beach gets over 3.5 inches of rain in 24 hours, flooding 710 Freeway, trapping cars](https://lbpost.com/news/rainfall-totals-flooding-710-freeway) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

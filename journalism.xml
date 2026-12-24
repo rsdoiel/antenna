@@ -5,7 +5,7 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>23 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>24 Dec 26 06:55 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
@@ -23,6 +23,7 @@ UC researchers sued the federal government in June 2025 after it cancelled 283 r
       <category>National</category>
       <category>News</category>
       <category>UC</category>
+      <category>db-story-c1</category>
       <pubDate>Wed, 23 Dec 2026 05:24:33 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home</title>
@@ -52,7 +53,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
-      <category>db-story-b</category>
+      <category>db-story-c2</category>
       <pubDate>Tue, 22 Dec 2026 06:35:23 +0000</pubDate>
     </item>    <item>
       <title>Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first</title>
@@ -64,7 +65,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <dc:creator>Evan Kretschmer</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522162</guid>
       <category>The Quad</category>
-      <category>db-story-a</category>
+      <category>db-story-b</category>
       <pubDate>Tue, 22 Dec 2026 05:10:09 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball looks to uphold undefeated home record against UC Riverside</title>
@@ -79,7 +80,6 @@ But now, the Bruins’ neighbors from the Inland Empire have the chance to fill 
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522156</guid>
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
-      <category>db-story-c1</category>
       <pubDate>Tue, 22 Dec 2026 04:04:57 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS</title>
@@ -158,7 +158,7 @@ The last time coach Cori Close’s side lost three games in a row, former Bruin 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-c2</category>
+      <category>db-story-f1</category>
       <pubDate>Mon, 21 Dec 2026 01:05:42 +0000</pubDate>
     </item>    <item>
       <title>Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program</title>
@@ -176,7 +176,7 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Volleyball</category>
-      <category>db-story-f1</category>
+      <category>db-story-f2</category>
       <pubDate>Sun, 20 Dec 2026 18:55:54 +0000</pubDate>
     </item>    <item>
       <title>UCLA women’s basketball falls to South Carolina in first losing streak since 2023</title>
@@ -192,7 +192,7 @@ Forward Joyce Edwards walked away from the 2026 NCAA national championship with 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-h</category>
+      <category>db-story-i</category>
       <pubDate>Sun, 20 Dec 2026 04:19:26 +0000</pubDate>
     </item>    <item>
       <title>Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac</title>
@@ -208,7 +208,7 @@ Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-f2</category>
+      <category>db-story-h</category>
       <pubDate>Sun, 20 Dec 2026 00:20:05 +0000</pubDate>
     </item>    <item>
       <title>‘Dune: Part Three’ delivers another triumph of space opera</title>
@@ -224,7 +224,7 @@ A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dun
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Film &#38; TV</category>
-      <category>db-story-d1</category>
+      <category>db-story-j</category>
       <pubDate>Sat, 19 Dec 2026 16:35:39 +0000</pubDate>
     </item>    <item>
       <title>‘Avengers: Doomsday’ is all spectacle and no substance</title>
@@ -242,7 +242,7 @@ In “Avengers: Doomsday,” directors Anthony Russo and Joe Russo pit Robert Do
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Film &#38; TV</category>
-      <category>db-story-h</category>
+      <category>db-story-l</category>
       <pubDate>Sat, 19 Dec 2026 06:20:22 +0000</pubDate>
     </item>    <item>
       <title>Scouting Report: UCLA women’s basketball vs. Texas</title>
@@ -286,7 +286,7 @@ Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, O
       <category>Football</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-i</category>
+      <category>db-story-k</category>
       <pubDate>Sat, 19 Dec 2026 01:18:50 +0000</pubDate>
     </item>    <item>
       <title>The boss has to use the bot</title>
@@ -4610,586 +4610,6 @@ Filmed and edited by Malaika Fawzi Music by Sascha Ende Executive Producers: Max
       <category>Cartoons</category>
       <category>db-story-m1</category>
       <pubDate>Thu, 03 Dec 2026 00:01:40 +0000</pubDate>
-    </item>    <item>
-      <title>Editorial Cartoon: “Week 10 F26”</title>
-      <link>https://dailybruin.com/2026/12/02/editorial-cartoon-week-10-f26/</link>
-      <description>
-        <![CDATA[&#160;]]>
-      </description>
-      <dc:creator>Naomi Tsang</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521412</guid>
-      <category>Cartoons</category>
-      <category>db-story-m1</category>
-      <pubDate>Wed, 02 Dec 2026 23:56:29 +0000</pubDate>
-    </item>    <item>
-      <title>CSUN Powwow honors Native heritage through traditional celebrations</title>
-      <link>https://sundial.csun.edu/226802/arts-entertainment/csun-powwow-honors-native-heritage-through-traditional-celebrations/</link>
-      <description>
-        <![CDATA[CSUN celebrated its 41st annual Powwow on Nov. 28 on the Sierra Quad. Held in collaboration with the American Indian Studies (AIS) program, American Indian Student Association (AISA) and local...]]>
-      </description>
-      <source:markdown>CSUN celebrated its 41st annual Powwow on Nov. 28 on the Sierra Quad. Held in collaboration with the American Indian Studies (AIS) program, American Indian Student Association (AISA) and local...</source:markdown>
-      <dc:creator>Emily  Velasquez, Managing and Co-News Editor</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=226802</guid>
-      <category>Culture</category>
-      <category>Featured</category>
-      <pubDate>Wed, 02 Dec 2026 22:12:25 +0000</pubDate>
-    </item>    <item>
-      <title>USC professor Nik Lewis values student connections</title>
-      <link>https://dailytrojan.com/2026/12/02/usc-professor-nik-lewis-values-student-connections/</link>
-      <description>
-        <![CDATA[<p>The post <a href="https://dailytrojan.com/2026/12/02/usc-professor-nik-lewis-values-student-connections/">USC professor Nik Lewis values student connections</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The post [USC professor Nik Lewis values student connections](https://dailytrojan.com/2026/12/02/usc-professor-nik-lewis-values-student-connections/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Nina Kremer</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265344</guid>
-      <category>Podcasts</category>
-      <category>The Soapbox</category>
-      <category>fall-2026</category>
-      <category>soapbox</category>
-      <category>the-soapbox</category>
-      <pubDate>Wed, 02 Dec 2026 21:45:25 +0000</pubDate>
-    </item>    <item>
-      <title>USAC External Vice President Cecilia Choy to resign from position</title>
-      <link>https://dailybruin.com/2026/12/02/usac-external-vice-president-cecilia-choy-to-resign-from-position/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 2 at 1:00 p.m.</em>
-        External Vice President Cecilia Choy plans to resign from her position since she will graduate at the end of fall quarter, she said at the Undergraduate Students Association Council’s Tuesday meeting.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 2 at 1:00 p.m._
-External Vice President Cecilia Choy plans to resign from her position since she will graduate at the end of fall quarter, she said at the Undergraduate Students Association Council’s Tuesday meeting.</source:markdown>
-      <dc:creator>Nicholas Mouchawar</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521408</guid>
-      <category>Campus</category>
-      <category>News</category>
-      <category>Student Government</category>
-      <category>breaking</category>
-      <category>db-story-g</category>
-      <pubDate>Wed, 02 Dec 2026 20:49:16 +0000</pubDate>
-    </item>    <item>
-      <title>The year AI upends the natural order</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/</link>
-      <description>
-        <![CDATA[2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they&#8217;ve already changed. While we&#8217;ve been focused on the every-two-week cycle of new! and better! and astonishing! capabilities of AI systems, we&#8217;ve been paying less attention to how much they&#8217;ve started to upend the structures and...]]>
-      </description>
-      <source:markdown>2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they’ve already changed. While we’ve been focused on the every-two-week cycle of new! and better! and astonishing! capabilities of AI systems, we’ve been paying less attention to how much they’ve started to upend the structures and...</source:markdown>
-      <dc:creator>Gina Chua</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/gina-chua.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255625</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:30 +0000</pubDate>
-    </item>    <item>
-      <title>Newsroom AI agents should help people talk about the news</title>
-      <link>https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/</link>
-      <description>
-        <![CDATA[In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context on stories, deepening understanding and engagement. Unlike existing chatbots on webpages, or MCP connectors to a newsroom&#8217;s archives, the new agents will go beyond...]]>
-      </description>
-      <source:markdown>In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context on stories, deepening understanding and engagement. Unlike existing chatbots on webpages, or MCP connectors to a newsroom’s archives, the new agents will go beyond...</source:markdown>
-      <dc:creator>Robin Kwong</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/robin-kwong-headshot-2026-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255579</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:29 +0000</pubDate>
-    </item>    <item>
-      <title>Everyone will try to credential news creators in 2027. Nobody should.</title>
-      <link>https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/</link>
-      <description>
-        <![CDATA[In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It&#8217;s a conversation happening across the journalism industry, in creator networks, inside statehouses and political parties, at tech platforms, in academia — and yes, even with the consumers we&#8217;re all trying desperately...]]>
-      </description>
-      <source:markdown>In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It’s a conversation happening across the journalism industry, in creator networks, inside statehouses and political parties, at tech platforms, in academia — and yes, even with the consumers we’re all trying desperately...</source:markdown>
-      <dc:creator>Liz Kelly Nelson</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Lizkellynelson2027-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255566</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:25 +0000</pubDate>
-    </item>    <item>
-      <title>A critical year for keeping the opposition honest</title>
-      <link>https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/</link>
-      <description>
-        <![CDATA[For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater chaos as Trump ages in place. But other forces are ascendant, seemingly more powerfully...]]>
-      </description>
-      <source:markdown>For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater chaos as Trump ages in place. But other forces are ascendant, seemingly more powerfully...</source:markdown>
-      <dc:creator>Richard Tofel</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/dicktofel2027-1.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255555</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:23 +0000</pubDate>
-    </item>    <item>
-      <title>Local news learns to finish the job</title>
-      <link>https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/</link>
-      <description>
-        <![CDATA[Before I started Planet Detroit, I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation, land conservation, and multimodal transportation. Most of that job came down to getting information about local resources into the hands of...]]>
-      </description>
-      <source:markdown>Before I started Planet Detroit, I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation, land conservation, and multimodal transportation. Most of that job came down to getting information about local resources into the hands of...</source:markdown>
-      <dc:creator>Nina Ignaczak</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/ninaignaczak2027.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255572</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:20 +0000</pubDate>
-    </item>    <item>
-      <title>Mistrust of national outlets will grow</title>
-      <link>https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/</link>
-      <description>
-        <![CDATA[During the evening of November 13th, a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was chatting with several of my journalistic colleagues and asked what they thought caused the outage. Their response was...]]>
-      </description>
-      <source:markdown>During the evening of November 13th, a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was chatting with several of my journalistic colleagues and asked what they thought caused the outage. Their response was...</source:markdown>
-      <dc:creator>Celeste Headlee</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/190708_Celeste_Headlee_headshot_086_rev_screen-1024x683-1.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255588</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:19 +0000</pubDate>
-    </item>    <item>
-      <title>Creator collaborations will price out most of news media</title>
-      <link>https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/</link>
-      <description>
-        <![CDATA[Newsrooms that didn&#8217;t collaborate with creators last year, or the year before, now have a bit of a pickle on their hands. Why? Because they missed the moment when a lot of this audience-grabbing talent was actually affordable. As creator infrastructure grows and top talent bulks out their teams, the kinds of deals newsrooms could...]]>
-      </description>
-      <source:markdown>Newsrooms that didn’t collaborate with creators last year, or the year before, now have a bit of a pickle on their hands. Why? Because they missed the moment when a lot of this audience-grabbing talent was actually affordable. As creator infrastructure grows and top talent bulks out their teams, the kinds of deals newsrooms could...</source:markdown>
-      <dc:creator>Sophia Smith Galer</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Sophia-Smith-Galer-latest-headshot-2026-photographer-credit-Jordan-Rose-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255643</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:17 +0000</pubDate>
-    </item>    <item>
-      <title>A California policy byproduct toughens up independent publishers</title>
-      <link>https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/</link>
-      <description>
-        <![CDATA[One of my long-running pieces of advice for LION members and those we help with our Audits program has been a boring piece of business blocking and tackling: Carry media liability insurance. Our data shows that about 40 percent of the publishers we help don&#8217;t take this critical step to indemnify their news business —...]]>
-      </description>
-      <source:markdown>One of my long-running pieces of advice for LION members and those we help with our Audits program has been a boring piece of business blocking and tackling: Carry media liability insurance. Our data shows that about 40 percent of the publishers we help don’t take this critical step to indemnify their news business —...</source:markdown>
-      <dc:creator>Chris Krewson</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/chriskrewson.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255617</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:16 +0000</pubDate>
-    </item>    <item>
-      <title>Artisanal, organic, all-natural news</title>
-      <link>https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/</link>
-      <description>
-        <![CDATA[In 2027, the digital spaces we inhabit will continue their descent into slop-filled madness. Social feeds that once promised to provide genuine connection with loved ones or civil dialogue across communities (however rarely they succeeded in either respect) will accelerate their transformations into utterly soulless factories of fake photos, viral videos, and automated ads —...]]>
-      </description>
-      <source:markdown>In 2027, the digital spaces we inhabit will continue their descent into slop-filled madness. Social feeds that once promised to provide genuine connection with loved ones or civil dialogue across communities (however rarely they succeeded in either respect) will accelerate their transformations into utterly soulless factories of fake photos, viral videos, and automated ads —...</source:markdown>
-      <dc:creator>Benjamin Toff</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/BenToff2024.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255636</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:14 +0000</pubDate>
-    </item>    <item>
-      <title>AI detectors become must-have software for anyone working in journalism</title>
-      <link>https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/</link>
-      <description>
-        <![CDATA[In my job as the editor of a small nonprofit news outlet, I&#8217;m using a growing suite of AI tools on a regular basis, for things like research, data analysis, audio transcription and video editing. But there&#8217;s one new piece of software that stands out to me as important for the future. It&#8217;s called Pangram,...]]>
-      </description>
-      <source:markdown>In my job as the editor of a small nonprofit news outlet, I’m using a growing suite of AI tools on a regular basis, for things like research, data analysis, audio transcription and video editing. But there’s one new piece of software that stands out to me as important for the future. It’s called Pangram,...</source:markdown>
-      <dc:creator>Sam Mintz</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/sam_mintz_2024-e1796158833321.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255638</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:13 +0000</pubDate>
-    </item>    <item>
-      <title>Publishers unbundle their newsletters</title>
-      <link>https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/</link>
-      <description>
-        <![CDATA[Savoy Hotel, London, 1995. Jim Barksdale, the CEO of Netscape, meets with investment bankers as part of an IPO roadshow. &#8220;Gentlemen&#8221;, he says, &#8220;there are only two ways I know of to make money: bundling and unbundling.&#8221; Thirty-two years later, we have another proof to this statement. The New York Times started the unbundling process...]]>
-      </description>
-      <source:markdown>Savoy Hotel, London, 1995. Jim Barksdale, the CEO of Netscape, meets with investment bankers as part of an IPO roadshow. “Gentlemen”, he says, “there are only two ways I know of to make money: bundling and unbundling.” Thirty-two years later, we have another proof to this statement. The New York Times started the unbundling process...</source:markdown>
-      <dc:creator>Lior Kodner</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/liorkodner-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255594</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:11 +0000</pubDate>
-    </item>    <item>
-      <title>No more “-gates”</title>
-      <link>https://www.niemanlab.org/2026/12/no-more-gates/</link>
-      <description>
-        <![CDATA[Reporters and editors are humble people who often stew about their work and acknowledge their mistakes. They are always willing to question their actions and seek ways to improve. In the coming year, they will take part in a momentous shift to end a lazy practice. They will stop using the suffix &#8220;gate&#8221; to refer...]]>
-      </description>
-      <source:markdown>Reporters and editors are humble people who often stew about their work and acknowledge their mistakes. They are always willing to question their actions and seek ways to improve. In the coming year, they will take part in a momentous shift to end a lazy practice. They will stop using the suffix “gate” to refer...</source:markdown>
-      <dc:creator>Bill Adair</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Bill_Adair_at_WikiConference_North_America_2026-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255575</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 02 Dec 2026 20:17:09 +0000</pubDate>
-    </item>    <item>
-      <title>Redadas migratorias alejan familias de parques</title>
-      <link>https://dailytrojan.com/2026/12/02/redadas-migratorias-alejan-a-familias-y-vendedores-de-parques/</link>
-      <description>
-        <![CDATA[<p>Visitantes y vendedores locales describen cómo el temor afecta la comunidad.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/redadas-migratorias-alejan-a-familias-y-vendedores-de-parques/">Redadas migratorias alejan familias de parques</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Visitantes y vendedores locales describen cómo el temor afecta la comunidad.
-
-The post [Redadas migratorias alejan familias de parques](https://dailytrojan.com/2026/12/02/redadas-migratorias-alejan-a-familias-y-vendedores-de-parques/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265288</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>exposition-park</category>
-      <category>fall-2026</category>
-      <category>los-angeles</category>
-      <category>natural-history-museum-of-los-angeles</category>
-      <category>noticias</category>
-      <category>sofia-peña</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <pubDate>Wed, 02 Dec 2026 12:13:41 +0000</pubDate>
-    </item>    <item>
-      <title>El amor debe durar más allá de nuestro mañana</title>
-      <link>https://dailytrojan.com/2026/12/02/el-amor-tiene-que-durar-mas-alla-de-nuestro-propio-manana/</link>
-      <description>
-        <![CDATA[<p>“The Hunger Games” muestra el poder del amor para moldear un futuro más allá del nuestro.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/el-amor-tiene-que-durar-mas-alla-de-nuestro-propio-manana/">El amor debe durar más allá de nuestro mañana</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>“The Hunger Games” muestra el poder del amor para moldear un futuro más allá del nuestro.
-
-The post [El amor debe durar más allá de nuestro mañana](https://dailytrojan.com/2026/12/02/el-amor-tiene-que-durar-mas-alla-de-nuestro-propio-manana/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265302</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>andrew-cardenas</category>
-      <category>esp-opinion</category>
-      <category>fall-2026</category>
-      <category>no-straight-answers</category>
-      <category>opinion-esp</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>suplemento-en-español</category>
-      <pubDate>Wed, 02 Dec 2026 12:12:01 +0000</pubDate>
-    </item>    <item>
-      <title>La música en español me reconectó con mi identidad</title>
-      <link>https://dailytrojan.com/2026/12/02/la-musica-en-espanol-me-ayudo-a-reconectarme-con-mi-identidad/</link>
-      <description>
-        <![CDATA[<p>Escuchar música en español me enseñó a sentir orgullo en mi idioma y mi latinidad.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/la-musica-en-espanol-me-ayudo-a-reconectarme-con-mi-identidad/">La música en español me reconectó con mi identidad</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Escuchar música en español me enseñó a sentir orgullo en mi idioma y mi latinidad.
-
-The post [La música en español me reconectó con mi identidad](https://dailytrojan.com/2026/12/02/la-musica-en-espanol-me-ayudo-a-reconectarme-con-mi-identidad/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265300</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>daniela-mattson</category>
-      <category>esp-opinion</category>
-      <category>fall-2026</category>
-      <category>opinion-esp</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>suplemento-en-español</category>
-      <pubDate>Wed, 02 Dec 2026 12:09:39 +0000</pubDate>
-    </item>    <item>
-      <title>Solo es el comienzo para Sara Okeke</title>
-      <link>https://dailytrojan.com/2026/12/02/solo-es-en-comienzo-para-sara-okeke/</link>
-      <description>
-        <![CDATA[<p>La alera española nació en Madrid y vino a USC a jugar baloncesto este año.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/solo-es-en-comienzo-para-sara-okeke/">Solo es el comienzo para Sara Okeke</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>La alera española nació en Madrid y vino a USC a jugar baloncesto este año.
-
-The post [Solo es el comienzo para Sara Okeke](https://dailytrojan.com/2026/12/02/solo-es-en-comienzo-para-sara-okeke/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265292</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>david-rendon</category>
-      <category>deportes</category>
-      <category>fall-2026</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>usc-womens-basketball</category>
-      <category>womens-basketball</category>
-      <pubDate>Wed, 02 Dec 2026 12:09:06 +0000</pubDate>
-    </item>    <item>
-      <title>Rey Sanchez: Una herencia mexicana, un sueño americano</title>
-      <link>https://dailytrojan.com/2026/12/02/rey-sanchez-una-herencia-mexicana-un-sueno-americano/</link>
-      <description>
-        <![CDATA[<p>Rey Sanchez ha construido un camino largo marcado por el apoyo de su familia.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/rey-sanchez-una-herencia-mexicana-un-sueno-americano/">Rey Sanchez: Una herencia mexicana, un sueño americano</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Rey Sanchez ha construido un camino largo marcado por el apoyo de su familia.
-
-The post [Rey Sanchez: Una herencia mexicana, un sueño americano](https://dailytrojan.com/2026/12/02/rey-sanchez-una-herencia-mexicana-un-sueno-americano/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265295</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>deportes</category>
-      <category>fall-2026</category>
-      <category>football</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>usc-football</category>
-      <pubDate>Wed, 02 Dec 2026 12:08:20 +0000</pubDate>
-    </item>    <item>
-      <title>Hermanas Unidas crea comunidad para latinas en USC</title>
-      <link>https://dailytrojan.com/2026/12/02/hermanas-unidas-crea-un-lugar-de-pertenencia-para-las-latinas-en-usc/</link>
-      <description>
-        <![CDATA[<p>La organización estudiantil ofrece oportunidades y un sentido de amistad en USC.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/hermanas-unidas-crea-un-lugar-de-pertenencia-para-las-latinas-en-usc/">Hermanas Unidas crea comunidad para latinas en USC</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>La organización estudiantil ofrece oportunidades y un sentido de amistad en USC.
-
-The post [Hermanas Unidas crea comunidad para latinas en USC](https://dailytrojan.com/2026/12/02/hermanas-unidas-crea-un-lugar-de-pertenencia-para-las-latinas-en-usc/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265306</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>artes-y-entretenimiento</category>
-      <category>emma-kahn</category>
-      <category>fall-2026</category>
-      <category>hermanas-unidas</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>suplemento-en-español</category>
-      <pubDate>Wed, 02 Dec 2026 11:48:26 +0000</pubDate>
-    </item>    <item>
-      <title>Cómo USC, Sur Centro votaron en las elecciones de medio término</title>
-      <link>https://dailytrojan.com/2026/12/02/como-usc-sur-centro-votaron-en-las-elecciones-de-medio-termino/</link>
-      <description>
-        <![CDATA[<p>Nithya Raman ganó en el vecindario de University Park en la carrera a alcalde.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/como-usc-sur-centro-votaron-en-las-elecciones-de-medio-termino/">Cómo USC, Sur Centro votaron en las elecciones de medio término</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Nithya Raman ganó en el vecindario de University Park en la carrera a alcalde.
-
-The post [Cómo USC, Sur Centro votaron en las elecciones de medio término](https://dailytrojan.com/2026/12/02/como-usc-sur-centro-votaron-en-las-elecciones-de-medio-termino/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>David Rendon</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265285</guid>
-      <category>Supplement</category>
-      <category>Supplements</category>
-      <category>duo-yang</category>
-      <category>elections</category>
-      <category>fall-2026</category>
-      <category>haydée-cepeda</category>
-      <category>midterm-elections-2026</category>
-      <category>noticias</category>
-      <category>sp-12-2-2026</category>
-      <category>spanish-supplement</category>
-      <category>sydney-litt</category>
-      <pubDate>Wed, 02 Dec 2026 11:44:08 +0000</pubDate>
-    </item>    <item>
-      <title>Classifieds – December 2, 2026</title>
-      <link>https://dailytrojan.com/2026/12/02/classifieds-december-2-2026/</link>
-      <description>
-        <![CDATA[<p>The Daily Trojan features Classified advertising in each day's edition.  Here you can read, search, and even print out each day's edition of the Classifieds.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/classifieds-december-2-2026/">Classifieds &#8211; December 2, 2026</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The Daily Trojan features Classified advertising in each day&#39;s edition. Here you can read, search, and even print out each day&#39;s edition of the Classifieds.
-
-The post [Classifieds – December 2, 2026](https://dailytrojan.com/2026/12/02/classifieds-december-2-2026/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Sheri Brundage</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265210</guid>
-      <category>Classifieds</category>
-      <pubDate>Wed, 02 Dec 2026 08:30:33 +0000</pubDate>
-    </item>    <item>
-      <title>Treat life how you would treat a road trip</title>
-      <link>https://dailytrojan.com/2026/12/02/treat-life-how-you-would-treat-a-road-trip/</link>
-      <description>
-        <![CDATA[<p>Approaching your life in an earnest but detached way is beneficial in many accounts.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/treat-life-how-you-would-treat-a-road-trip/">Treat life how you would treat a road trip</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Approaching your life in an earnest but detached way is beneficial in many accounts.
-
-The post [Treat life how you would treat a road trip](https://dailytrojan.com/2026/12/02/treat-life-how-you-would-treat-a-road-trip/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Charlotte Dekle</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265238</guid>
-      <category>Opinion</category>
-      <category>Opinion General</category>
-      <category>Opinion Main Feature</category>
-      <category>fall-2026</category>
-      <category>Katherine Zeng</category>
-      <category>odysseus-jang</category>
-      <category>opinion</category>
-      <category>road-trip</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:56 +0000</pubDate>
-    </item>    <item>
-      <title>USG announces resignation of two senators</title>
-      <link>https://dailytrojan.com/2026/12/02/usg-announces-resignation-of-two-senators/</link>
-      <description>
-        <![CDATA[<p>The post <a href="https://dailytrojan.com/2026/12/02/usg-announces-resignation-of-two-senators/">USG announces resignation of two senators</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The post [USG announces resignation of two senators](https://dailytrojan.com/2026/12/02/usg-announces-resignation-of-two-senators/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Sophia Kang</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265272</guid>
-      <category>News</category>
-      <category>News Main Feature</category>
-      <category>USG</category>
-      <category>#news</category>
-      <category>adrian-jao</category>
-      <category>daniel-esqueda</category>
-      <category>fall-2026</category>
-      <category>usg</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:51 +0000</pubDate>
-    </item>    <item>
-      <title>Do not overlook your screen addiction</title>
-      <link>https://dailytrojan.com/2026/12/02/do-not-overlook-your-screen-addiction/</link>
-      <description>
-        <![CDATA[<p>Young adults are addicted to their screens; we need to deter this unhealthy habit.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/do-not-overlook-your-screen-addiction/">Do not overlook your screen addiction</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Young adults are addicted to their screens; we need to deter this unhealthy habit.
-
-The post [Do not overlook your screen addiction](https://dailytrojan.com/2026/12/02/do-not-overlook-your-screen-addiction/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Charlotte Dekle</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265231</guid>
-      <category>Opinion</category>
-      <category>Opinion General</category>
-      <category>allegra-bai</category>
-      <category>fall-2026</category>
-      <category>opinion</category>
-      <category>screen-addiction</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:34 +0000</pubDate>
-    </item>    <item>
-      <title>Which team is going to win the CFP this year?</title>
-      <link>https://dailytrojan.com/2026/12/02/which-team-is-going-to-win-the-cfp-this-year/</link>
-      <description>
-        <![CDATA[<p>The College Football Playoff picture is clearing up following the release of the penultimate rankings. </p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/which-team-is-going-to-win-the-cfp-this-year/">Which team is going to win the CFP this year?</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The College Football Playoff picture is clearing up following the release of the penultimate rankings.
-
-The post [Which team is going to win the CFP this year?](https://dailytrojan.com/2026/12/02/which-team-is-going-to-win-the-cfp-this-year/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Bennett Christofferson</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265230</guid>
-      <category>Football</category>
-      <category>Sports</category>
-      <category>Sports Columns</category>
-      <category>caleb-olguin</category>
-      <category>fall-2026</category>
-      <category>football</category>
-      <category>luis-ochea</category>
-      <category>sports</category>
-      <category>the-redshirt-report</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:23 +0000</pubDate>
-    </item>    <item>
-      <title>Student filmmaker Elsa Krapf brings Tulare to the screen in ‘Local Joint’</title>
-      <link>https://dailytrojan.com/2026/12/02/student-filmmaker-elsa-krapf-brings-tulare-to-the-screen-in-local-joint/</link>
-      <description>
-        <![CDATA[<p>The School of Cinematic Arts student’s short comedy follows a weed dealer losing customers to a new dispensary.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/student-filmmaker-elsa-krapf-brings-tulare-to-the-screen-in-local-joint/">Student filmmaker Elsa Krapf brings Tulare to the screen in ‘Local Joint’</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The School of Cinematic Arts student’s short comedy follows a weed dealer losing customers to a new dispensary.
-
-The post [Student filmmaker Elsa Krapf brings Tulare to the screen in ‘Local Joint’](https://dailytrojan.com/2026/12/02/student-filmmaker-elsa-krapf-brings-tulare-to-the-screen-in-local-joint/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Sophia Kang</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265228</guid>
-      <category>A&#38;E General</category>
-      <category>Arts &#38; Entertainment</category>
-      <category>Film</category>
-      <category>a&#38;e</category>
-      <category>elsa-krapf</category>
-      <category>fall-2026</category>
-      <category>local-joint</category>
-      <category>Riya-Kalra</category>
-      <category>sca</category>
-      <category>short film</category>
-      <category>student-filmmaker</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:17 +0000</pubDate>
-    </item>    <item>
-      <title>Toranj offers tasty chicken and a rice time</title>
-      <link>https://dailytrojan.com/2026/12/02/toranj-offers-tasty-chicken-and-a-rice-time/</link>
-      <description>
-        <![CDATA[<p>The restaurant has delicious authentic Persian food that’s great to eat with a group.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/toranj-offers-tasty-chicken-and-a-rice-time/">Toranj offers tasty chicken and a rice time</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The restaurant has delicious authentic Persian food that’s great to eat with a group.
-
-The post [Toranj offers tasty chicken and a rice time](https://dailytrojan.com/2026/12/02/toranj-offers-tasty-chicken-and-a-rice-time/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Sophia Kang</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265244</guid>
-      <category>Arts &#38; Entertainment</category>
-      <category>Columns</category>
-      <category>Food</category>
-      <category>Reviews</category>
-      <category>a&#38;e</category>
-      <category>fall-2026</category>
-      <category>global-gastronomy</category>
-      <category>pablo-rodriguez</category>
-      <category>persian-food</category>
-      <category>Toranj</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:16 +0000</pubDate>
-    </item>    <item>
-      <title>USC’s Southern California Environmental Health Sciences Center receives $8 million NIH grant</title>
-      <link>https://dailytrojan.com/2026/12/02/usc-southern-california-environmental-health-sciences-center-receives-8-million-nih-grant/</link>
-      <description>
-        <![CDATA[<p>The grant was given to a collaborative research center between USC and UC Irvine.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/02/usc-southern-california-environmental-health-sciences-center-receives-8-million-nih-grant/">USC’s Southern California Environmental Health Sciences Center receives $8 million NIH grant</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>The grant was given to a collaborative research center between USC and UC Irvine.
-
-The post [USC’s Southern California Environmental Health Sciences Center receives $8 million NIH grant](https://dailytrojan.com/2026/12/02/usc-southern-california-environmental-health-sciences-center-receives-8-million-nih-grant/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Adam Young</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265216</guid>
-      <category>News</category>
-      <category>News Sub-Main Feature</category>
-      <category>amandine-galama</category>
-      <category>fall-2026</category>
-      <category>Katherine Zeng</category>
-      <category>news</category>
-      <pubDate>Wed, 02 Dec 2026 08:00:11 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA men’s basketball sinks Oregon in 88-73 takedown</title>
-      <link>https://dailybruin.com/2026/12/01/ucla-mens-basketball-sinks-oregon-in-88-73-takedown/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 2 at 9:22 p.m.</em>
-        Waterfowl tend to thrive in the rain.
-        But the downpour in Westwood would do nothing to help the visiting Ducks.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 2 at 9:22 p.m._
-Waterfowl tend to thrive in the rain.
-But the downpour in Westwood would do nothing to help the visiting Ducks.</source:markdown>
-      <dc:creator>Kate Bergfeld</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521379</guid>
-      <category>Men&#39;s Basketball</category>
-      <category>Sports</category>
-      <category>breaking</category>
-      <category>db-story-c1</category>
-      <pubDate>Wed, 02 Dec 2026 06:02:55 +0000</pubDate>
-    </item>    <item>
-      <title>Wine bar gilligilli is a novel social space in Westwood, but food fails to impress</title>
-      <link>https://dailybruin.com/2026/12/01/wine-bar-gilligilli-is-a-novel-social-space-in-westwood-but-food-fails-to-impress/</link>
-      <description>
-        <![CDATA[Whine no more &#8211; Westwood&#8217;s newest wine bar offers guests a little something to chew on.
-        Operating within Egg Tuck on Gayley Avenue, gilligilli opened Nov.]]>
-      </description>
-      <source:markdown>Whine no more – Westwood’s newest wine bar offers guests a little something to chew on.
-Operating within Egg Tuck on Gayley Avenue, gilligilli opened Nov.</source:markdown>
-      <dc:creator>Parsa Arshi</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521380</guid>
-      <category>Arts</category>
-      <category>Arts Columns</category>
-      <category>Lifestyle</category>
-      <category>db-story-b</category>
-      <pubDate>Wed, 02 Dec 2026 05:37:34 +0000</pubDate>
-    </item>    <item>
-      <title>Learning is not linear: UCLA students deserve more support in math</title>
-      <link>https://dailybruin.com/2026/12/01/learning-is-not-linear-ucla-students-deserve-more-support-in-math/</link>
-      <description>
-        <![CDATA[An acceptance to UCLA is meant to confirm a student&#8217;s hard work and abilities.
-        But for many first-year and transfer students, that affirmation can quickly turn to doubt.]]>
-      </description>
-      <source:markdown>An acceptance to UCLA is meant to confirm a student’s hard work and abilities.
-But for many first-year and transfer students, that affirmation can quickly turn to doubt.</source:markdown>
-      <dc:creator>Lawrence Dzhandzhugazov</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521372</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-d1</category>
-      <category>db-story-op</category>
-      <pubDate>Wed, 02 Dec 2026 02:12:14 +0000</pubDate>
-    </item>    <item>
-      <title>AI reliance in K-12 classrooms threatens the future of higher education</title>
-      <link>https://dailybruin.com/2026/12/01/ai-reliance-in-k-12-classrooms-threatens-the-future-of-higher-education/</link>
-      <description>
-        <![CDATA[As a teacher, the best feeling is when a student who&#8217;s struggled with a concept for so long finally gets it,  said Anna Markowitz, an education professor at UCLA.]]>
-      </description>
-      <source:markdown>As a teacher, the best feeling is when a student who’s struggled with a concept for so long finally gets it, said Anna Markowitz, an education professor at UCLA.</source:markdown>
-      <dc:creator>Kotomi Jones</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521368</guid>
-      <category>Opinion</category>
-      <category>Opinion Columns</category>
-      <category>db-story-d2</category>
-      <category>db-story-op</category>
-      <pubDate>Wed, 02 Dec 2026 01:05:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,14 +1,30 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 23 Dec 2026 11:00:00 GMT
+pubDate: Wed, 23 Dec 2026 18:00:00 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 23 Dec 2026 14:50:01 GMT
+dateModified: Thu, 24 Dec 2026 14:55:45 GMT
 itemCount: 38
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [A Better Way to Sharpen Scrapers](https://www.popularwoodworking.com/techniques/a_better_way_to_sharpen_scrapers/)
+
+via Popular Woodworking · 2026-12-23
+
+![](https://media.popularwoodworking.com/app/uploads/2021/07/22131039/3-scrapersharpening-819x1024.jpg)We compared 14 methods to find the fastest way to prepare this useful tool.
+
+[Source](https://www.popularwoodworking.com/techniques/a_better_way_to_sharpen_scrapers/)
+
+## [Shaker-Style Coffee Table](https://www.popularwoodworking.com/projects/coffee-with-the-brethren/)
+
+via Popular Woodworking · 2026-12-23
+
+![](https://media.popularwoodworking.com/app/uploads/2020/03/23095534/1108_3_coffeetable_opnr-1024x768.jpg)Build a Shaker-inspired coffee table with through-drawers. Coffee tables didn’t exist as a furniture form until the 1920s  (when they were known as cocktail tables). So while there is no...
+
+[Source](https://www.popularwoodworking.com/projects/coffee-with-the-brethren/)
 
 ## [Mind Upon Mind: Chair Leg Elevator](https://blog.lostartpress.com/2026/12/23/mind-upon-mind-chair-leg-elevator/)
 
@@ -18,7 +34,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chi
 
 ## [Glue Now, Screw Later](https://www.popularwoodworking.com/tricks/glue-now-screw-later/)
 
-via Popular Woodworking · 2026-12-22
+via Popular Woodworking · 2026-12-22, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/02/22112825/aw_16812_-005-copy-1024x768.jpg)Initially lining up the edges of two boards for gluing up a jig is pretty easy. But when you add clamps or screws, one board often shifts out of place....
 
@@ -26,7 +42,7 @@ via Popular Woodworking · 2026-12-22
 
 ## [What Splitting Firewood Teaches a Woodworker](https://www.popularwoodworking.com/editors-blog/what-splitting-firewood-teaches-a-woodworker/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-22
+via Popular Woodworking · 2026-12-21, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18095648/img_0116-1024x768.jpeg)On a cold December morning, I reached for my lined work pants for the first time this season. I wear my unlined Duluth pants through most of the year, but...
 
@@ -34,7 +50,7 @@ via Popular Woodworking · 2026-12-21, updated 2026-12-22
 
 ## [Temple Tool Replacement Plane Blades](https://www.popularwoodworking.com/toolreviews/temple-tool-replacement-plane-blades/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-22
+via Popular Woodworking · 2026-12-21, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/21100633/newtools-4-copy-1024x768.jpg)Tool: Replacement Plane Blade — Japanese Laminated Blue Paper Steel Shop Now Manufacturer: Temple Tool MSRP: $129 Over the last several years, Temple Tool Co. has been bringing high-quality, Japanese-made tools...
 
@@ -60,7 +76,7 @@ I’m working on the last item that will occupy a noticeable footprint in my kit
 
 ## [The Splinter Report: December 18th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
 
-via Popular Woodworking · 2026-12-18, updated 2026-12-22
+via Popular Woodworking · 2026-12-18, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18150346/splinter-report-12-18-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved cherub head and...
 
@@ -68,7 +84,7 @@ via Popular Woodworking · 2026-12-18, updated 2026-12-22
 
 ## [Wood: The Final Frontier](https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/)
 
-via Popular Woodworking · 2026-12-18, updated 2026-12-22
+via Popular Woodworking · 2026-12-18, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18123808/ajblog-1280-image-copy-1024x841.jpg)Astronauts aboard the International Space Station deployed Lignosat in December 2024, making it the first wooden satellite ever successfully launched Long-time readers will know that my mind is sometimes out...
 
@@ -76,7 +92,7 @@ via Popular Woodworking · 2026-12-18, updated 2026-12-22
 
 ## [A Fabulous Brush-On / Wipe-On Finish](https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/)
 
-via Popular Woodworking · 2026-12-17, updated 2026-12-22
+via Popular Woodworking · 2026-12-17, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/aw_13357_001-1024x768.jpg)A Disposable Brush And A Few Rags Build An Awesome Finish. Finishing is a challenging aspect of woodworking. There are many finishing materials and methods of application; within a single...
 
@@ -84,7 +100,7 @@ via Popular Woodworking · 2026-12-17, updated 2026-12-22
 
 ## [8 Tips for Milling Rough Lumber](https://www.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-22
+via Popular Woodworking · 2026-12-16, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2009/10/16111059/aw06may_123_53_003-copy-1024x768.jpg)Get the best yield from the least-expensive wood. Cut Big Boards into Small Pieces You might think the best strategy for milling rough lumber is to flatten as large a piece...
 
@@ -92,7 +108,7 @@ via Popular Woodworking · 2026-12-16, updated 2026-12-22
 
 ## [Clamping Edges with Wedges](https://www.popularwoodworking.com/tricks/clamping-edges-with-wedges/)
 
-via Popular Woodworking · 2026-12-16, updated 2026-12-22
+via Popular Woodworking · 2026-12-16, updated 2026-12-23
 
 ![](https://media.popularwoodworking.com/app/uploads/2021/12/16104039/0810-trx-edgewedgeclamp-copy-1024x1024.jpg)I made a built-in bookcase for my daughter that required attaching the face frame after installing the case. I didn’t want to mar the face frame with nail holes, but...
 
@@ -294,20 +310,4 @@ via Popular Woodworking · 2026-12-03, updated 2026-12-09
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
 
 [Source](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
-
-## [Bread Board](https://www.popularwoodworking.com/projects/bread-board/)
-
-via Popular Woodworking · 2026-12-02, updated 2026-12-09
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/02122719/breadboard-33-1024x768.jpg)This bread board features a lattice work cutting surface and shop-made plywood for the crumb tray. I firmly believe that, like every good super hero, every project has an origin...
-
-[Source](https://www.popularwoodworking.com/projects/bread-board/)
-
-## [DIY Belt Sander/Grinder Combo](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
-
-via Popular Woodworking · 2026-12-02, updated 2026-12-08
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/02102036/2jun00-belt-sander-grinder-copy-1024x1024.jpg)Getting one tool to do the work of two is a great space saver. I’ve discovered that my belt sander and a 120-grit belt make an excellent substitute for a...
-
-[Source](https://www.popularwoodworking.com/tricks/diy-belt-sander-grinder-combo/)
 

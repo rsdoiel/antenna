@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Wed, 23 Dec 2026 09:27:00 GMT
+pubDate: Thu, 24 Dec 2026 14:40:40 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Wed, 23 Dec 2026 14:51:42 GMT
-itemCount: 56
+dateModified: Thu, 24 Dec 2026 14:57:51 GMT
+itemCount: 52
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [R-Comp release two new Pi 5-based systems](https://www.riscository.com/2026/r-comp-two-new-pi-5-systems/)
+
+via RiscOS Story · 2026-12-24
+
+Describing them as their ‘next generation’ systems, two new computers are now available from R-Comp – both based around the 64-bit Raspberry Pi 5. These machines will be able to run the 64-bit version of RISC OS when it is formally available, but for the moment they run ‘RISC OS Direct for Pi 5’ – the 32-bit version of RISC OS that runs as a user mode program under Linux. Both of the computers are available now – simply pop along to RISC OS Computers for more details, and to…
+
+## [Archive Edition 28:05 reviewed](http://www.iconbar.com/comments/rss/news2451.html)
+
+via Icon Bar, RISC OS News · 2026-12-24, updated 2026-12-09
+
+The PDF of Archive Magazine 28:05 has been mailed out and paper copies are in the post so you can hopefully read it cover to cover over the holiday
 
 ## [R-Comp releases new RISC OS machines](http://www.iconbar.com/comments/rss/news2450.html)
 
@@ -24,7 +36,7 @@ Parrot shower.
 
 ## [Impression finally becomes 32-bit](https://www.riscository.com/2026/impression-becomes-32-bit/)
 
-via RiscOS Story · 2026-12-22
+via RiscOS Story · 2026-12-22, updated 2026-12-24
 
 A new version of Impression has been released by RISC OS Developments, and it’s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers – because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different ‘editions’ of Impression, none of which ever achieved 32-bit compatibility under their time – because 32-bit RISC OS itself didn’t appear until after CC had…
 
@@ -36,13 +48,13 @@ TeaCompress a little harder, Presents!
 
 ## [Prophet puts customers and suppliers in their place in version 4.16](https://www.riscository.com/2026/prophet-4-16/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-22
+via RiscOS Story · 2026-12-21, updated 2026-12-24
 
 A new version of professional accounting software Prophet is now available from Elesar. Version 4.16 is available as a free update to anyone who has version 3.93 or later from the company – you should have received an updated installer by email – and these are amongst the changes: The customer and supplier databases have gained a new ‘show on map’ button, which can be used to look up their location using Sine Nomine’s Nominatim application. If you sort the ledger, there has been a simple user interface improvement whereby…
 
 ## [Price reduction for older AMCOG titles](https://www.riscository.com/2026/amcog-price-reductions/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-22
+via RiscOS Story · 2026-12-21, updated 2026-12-24
 
 If there are any older titles from AMCOG Games that you haven’t yet added to your games collection, it’s worth taking a look at them now because, as of November 2026, some have been reduced in price. The announcement from Tony Bartram mentioned these titles specifically: CyborgReduced from £9.99 to £4.99, in this game you play a cyborg treasure hunter who has arrived at Castle Cyberdroid in search of ancient treasures. XeroidReduced from £6.99 to £4.99, this game sees you travelling along a perilous hyperspace highway, where any deviation or…
 
@@ -517,7 +529,7 @@ What does this look like to you?, A wild ride, The dumbest soup pack I have ever
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-23
+via Linux Magazine · 2026-12-17, updated 2026-12-24
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -535,7 +547,7 @@ Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-23
+via Linux Magazine · 2026-12-16, updated 2026-12-24
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -547,7 +559,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-23
+via Linux Magazine · 2026-12-14, updated 2026-12-24
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -595,7 +607,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-23
+via Linux Magazine · 2026-12-09, updated 2026-12-24
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -625,7 +637,7 @@ Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's
 
 ## [Developers’ fireside chat – 12th December](https://www.riscository.com/2026/developers-fireside-chat-12th-december/)
 
-via RiscOS Story · 2026-12-07, updated 2026-12-22
+via RiscOS Story · 2026-12-07, updated 2026-12-24
 
 If you are involved in software development in any way on or for RISC OS, your next opportunity to chat with a group of other like-minded people will be on Saturday, 12th December, when the next ‘fireside chat’ will take place. The meeting will take place over the Zoom video conferencing system, and will kick off at around 7:30pm. These online gatherings take place on a fairly regular basis, and the provide a way for anyone who programs on or for RISC OS – or anyone who is thinking about…
 
@@ -667,7 +679,7 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-23
+via Linux Magazine · 2026-12-04, updated 2026-12-24
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
@@ -685,7 +697,7 @@ Christmas starts early for RISCOSbits customers with 12 days of special festive 
 
 ## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
 
-via Linux Magazine · 2026-12-03, updated 2026-12-23
+via Linux Magazine · 2026-12-03, updated 2026-12-24
 
 The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
 
@@ -700,40 +712,4 @@ WROCC's December speaker was Andrew Youll making his debut.
 via Icon Bar, RISC OS News · 2026-12-03
 
 Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
-
-## [Messenger Pro updated again](https://www.riscository.com/2026/messenger-pro-10-1/)
-
-via RiscOS Story · 2026-12-02, updated 2026-12-22
-
-A little over a month after the significant version number change for Messenger Pro, which saw it reach the ripe old version of 10, another update has been released by R-Comp – and anyone who has purchased v10 is able to update to the new version free of charge. The software can be found on !Store. The update to version 10.1 builds on the new functionality that came with the v10 release, with improved HTML rendering for emails (including now being an option for RISC OS 4.xx users), and better…
-
-## [RISCOSbits engages in some festive counting](https://www.riscository.com/2026/riscosbits-twelve-days-of-deals/)
-
-via RiscOS Story · 2026-12-02, updated 2026-12-22
-
-It’s that time of year when people throw up decorations and become all festive, and RISCOSbits is getting in on the act with a dose a special offers to celebrate the ‘Twelve Days of Christmas’. The offers – which don’t include an unnecessarily large collection of birds for you to find a home for – will begin on 5th December and run through to 19th December1, with the closing date chosen to allow any goodies you order that day to arrive in time for Christmas. Between those dates, “RISCOSbits will…
-
-## [CachyOS Solves the Anti-Cheat Problem](http://www.linux-magazine.com/Online/News/CachyOS-Solves-the-Anti-Cheat-Problem)
-
-via Linux Magazine · 2026-12-02, updated 2026-12-23
-
-If you're a fan of CachyOS and a gamer, you've got more to be thankful for this year.
-
-## [What Does the "K" Stand for in KaOS Linux Now?](http://www.linux-magazine.com/Online/News/What-Does-the-K-Stand-for-in-KaOS-Linux-Now)
-
-via Linux Magazine · 2026-12-02, updated 2026-12-23
-
-KaOS Linux has dropped KDE Plasma, but the name remains the same.
-
-## [RISC OS 'Advent' Calendar 2026 - Techwriter goes 64 bit](http://www.iconbar.com/comments/rss/news2435.html)
-
-via Icon Bar, RISC OS News · 2026-12-02
-
-What you're seeing is a legacy 32bit version of Techwriter showing the original equations, and the document saved into LibreOffice.
-
-## [WROCC Newsletter Volume 43:08 reviewed](http://www.iconbar.com/comments/rss/news2434.html)
-
-via Icon Bar, RISC OS News · 2026-12-02
-
-If you are a WROCC subscriber, you should have received the December edition of WROCC's mini magazine (bit of an early Christmas present for you).
 
