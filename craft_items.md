@@ -1,14 +1,22 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 23 Dec 2026 18:00:00 GMT
+pubDate: Thu, 24 Dec 2026 19:08:40 GMT
 aggregateOf: "craft.md"
-dateModified: Thu, 24 Dec 2026 14:55:45 GMT
-itemCount: 38
+dateModified: Fri, 25 Dec 2026 14:51:21 GMT
+itemCount: 37
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [The Woodworking Side of Data Centers](https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/)
+
+via Popular Woodworking · 2026-12-24, updated 2026-12-23
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/23141108/ajblog-1281-image-copy-1024x648.jpg)It’s interesting to see — and a bit scary — how AI and data centers can impact those of us who make things out wood Love them or hate them,...
+
+[Source](https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/)
 
 ## [A Better Way to Sharpen Scrapers](https://www.popularwoodworking.com/techniques/a_better_way_to_sharpen_scrapers/)
 
@@ -294,20 +302,4 @@ via Popular Woodworking · 2026-12-04, updated 2026-12-10
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
 
 [Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
-
-## [Rules for Sanding Wood](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
-
-via Popular Woodworking · 2026-12-03, updated 2026-12-09
-
-![](https://media.popularwoodworking.com/app/uploads/2020/01/0710-ff-3-6_block_sanding-1-1024x768.jpg)Material and finish choice help dictate grit progression. The objective of sanding wood is to remove mill marks, which are caused by woodworking machines, and to remove other flaws such...
-
-[Source](https://www.popularwoodworking.com/finishing/rules-for-sanding-wood/)
-
-## [Working with Purpose](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
-
-via Popular Woodworking · 2026-12-03, updated 2026-12-09
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/02100629/edletter-copy-1024x768.jpg)Looking at my everyday life, almost everyone I know, interact with, and surround myself with came into my life through woodworking, one way or another. I consider myself pretty fortunate...
-
-[Source](https://www.popularwoodworking.com/editors-blog/working-with-purpose/)
 

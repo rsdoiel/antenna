@@ -1,14 +1,76 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Thu, 24 Dec 2026 13:00:00 GMT
+pubDate: Fri, 25 Dec 2026 14:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Thu, 24 Dec 2026 14:58:02 GMT
-itemCount: 295
+dateModified: Fri, 25 Dec 2026 14:52:49 GMT
+itemCount: 278
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [11 new California laws parents and educators should know about in 2027](https://laist.com/news/education/11-new-california-laws-parents-and-educators-should-know-about-in-2027)
+
+via The LAist · 2026-12-25
+
+New laws will curb social media addiction, address AI and electronic devices.
+
+## [Rep. Whitesides Statement on State of Emergency Proclamation at Chiquita Canyon Landfill](https://whitesides.house.gov/2026/12/24/rep-whitesides-statement-on-state-of-emergency-proclamation-at-chiquita-canyon-landfill/)
+
+via Congressman George Whitesides, district 27 · 2026-12-24
+
+CASTAIC, CA – Today, Rep. George Whitesides (CA-27) released the following statement in response to Governor Gavin Newsom’s proclamation of a state of emergency at the Chiquita Canyon Landfill: “I am grateful to the Governor for proclaiming a state of emergency at the Chiquita Canyon Landfill. We must use this proclamation to deliver the immediate and meaningful relief \[…\]
+
+## [California bans child marriage as new law takes effect, culminating decade-long push](https://laist.com/news/criminal-justice/california-bans-child-marriage-as-new-law-takes-effect-culminating-decade-long-push)
+
+via The LAist · 2026-12-24
+
+Starting Jan. 1, new marriages with anyone under the age of 18 will be illegal.
+
+## [Ready to take down your live Christmas tree soon? Here’s how to recycle it](https://laist.com/news/climate-environment/los-angeles-orange-county-christmas-tree-disposal-recycling-guide)
+
+via The LAist · 2026-12-24
+
+For such a simple thing, you’d be surprised at how much the deadlines and rules vary for L.A. and Orange counties.
+
+## [Some classic cars no longer need smog checks under a new California law. Thank Jay Leno](https://laist.com/news/transportation/some-classic-cars-no-longer-need-smog-checks-under-a-new-california-law-thank-jay-leno)
+
+via The LAist · 2026-12-24
+
+Under a new law, signed in September and known as “Jay Leno’s Law,” qualifying collector cars from 1976-1985 model years will begin aging out of smog checks in 2028.
+
+## [The night sky will change dramatically if SpaceX launches 1 million AI data centers](https://laist.com/news/climate-environment/spacex-launches-1-million-ai-data-centers-change-night-sky)
+
+via The LAist · 2026-12-24
+
+With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy.
+
+## [How Coca-Cola helped develop the modern image of Santa Claus](https://laist.com/news/food/how-coca-cola-helped-develop-the-modern-image-of-santa-claus)
+
+via The LAist · 2026-12-24
+
+Few of us have spotted Santa Claus in person — the real one, that is — but we know exactly what he looks like. For that, thank the Coca-Cola Co.
+
+## [Reps. Whitesides, Fong, Min Secure First-Ever Respiratory Protections for Federal Wildland Firefighters, Celebrate Bipartisan Bill Signed Into Law](https://whitesides.house.gov/2026/12/24/reps-whitesides-fong-min-secure-first-ever-respiratory-protections-for-federal-wildland-firefighters-celebrate-bipartisan-bill-signed-into-law/)
+
+via Congressman George Whitesides, district 27 · 2026-12-24
+
+WASHINGTON D.C. – Late yesterday, President Donald Trump signed a bill led by Reps. George Whitesides (D-CA), Vince Fong (R-CA), and Dave Min (D-CA) to mandate the first-ever respiratory protection standards for wildland firefighters. The House bill is companion legislation to a bipartisan Senate bill introduced by Senators Adam Schiff (D-CA) and John Curtis (R-UT). For decades, federal firefighters were prohibited from wearing respiratory protection \[…\]
+
+## [ICE Watch: Two Men Died the Weekend Before Christmas After Suffering Critical Medical Emergencies In ICE Detention](https://lataco.com/ice-watch-two-men-died)
+
+via L. A. Taco · 2026-12-24, updated 2026-12-23
+
+Spanish-language media were the first to report on Wilmer Omar Rivera Yáñez in Louisiana and Ricardo Rojas Morales in Tennessee. Both were arrested by local law enforcement who served as immigration task force partners via the 287(g) program.
+
+The post [ICE Watch: Two Men Died the Weekend Before Christmas After Suffering Critical Medical Emergencies In ICE Detention](https://lataco.com/ice-watch-two-men-died) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Students say Pasadena City College's nursing program is failing them](https://laist.com/news/education/pasadena-city-college-nursing-program-students-say-failing-them)
+
+via The LAist · 2026-12-24
+
+The school is under pressure to fix compliance issues in its nursing program, or risk being shut down. School administrators say they are working to make fixes.
 
 ## [How one California district increased students’ reading proficiency by third grade](https://laist.com/news/education/how-one-california-district-increased-students-reading-proficiency-by-third-grade)
 
@@ -162,6 +224,12 @@ via The LAist · 2026-12-23
 
 High tides are expected to peak Wednesday through Friday, according to the National Weather Service.
 
+## [From beef tongue in Chino to pizza in Dana Point: the best things I ate in 2026](https://laist.com/news/food/from-beef-tongue-in-chino-to-pizza-in-dana-point-the-best-things-i-ate-in-2026)
+
+via The LAist · 2026-12-23
+
+LAist food and culture writer Gab Chabran looks back on 12 months of eating and drinking across SoCal.
+
 ## [Three Artists, One Exhibit](https://santaclarita.gov/blog/2026/12/23/three-artists-one-exhibit/)
 
 via City of Santa Clarita · 2026-12-23
@@ -178,7 +246,7 @@ Cinema United released its 2026 Strength of Theatrical Exhibition report which s
 
 ## [Rep. Whitesides Announces Winners of the 2026 Congressional App Challenge](https://whitesides.house.gov/2026/12/23/rep-whitesides-announces-winners-of-the-2026-congressional-app-challenge/)
 
-via Congressman George Whitesides, district 27 · 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-23, updated 2026-12-24
 
 AGUA DULCE, CA – Today, Rep. George Whitesides (CA-27), announced the winners of the 2026 Congressional App Challenge for California’s 27th Congressional District. This year’s first-place winner is FingerSpeak, a real-time American Sign Language translation tool developed by Avantika Jangeesh of Valencia. “Congratulations to Avantika Jangeesh on winning this year’s Congressional App Challenge with an \[…\]
 
@@ -204,7 +272,7 @@ The post [‘We Were Always Flowers’: A Night to Honor Sex Workers We’ve Los
 
 ## [Best things to do around Christmas in LA and SoCal: Dec. 23-29](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles)
 
-via The LAist · 2026-12-23
+via The LAist · 2026-12-23, updated 2026-12-24
 
 Scrooge! on stage, CONTRA-TIEMPO dance at the Wallis, celebrate Kwanzaa in Long Beach, Santa Monica's new Arte Museum, and more of the best things to do this holiday week.
 
@@ -213,6 +281,12 @@ Scrooge! on stage, CONTRA-TIEMPO dance at the Wallis, celebrate Kwanzaa in Long 
 via The LAist · 2026-12-23
 
 The Breathing Room program will support low- and moderate-income households rebuilding with zero-interest loans of $100,000.
+
+## [10 creative cookbooks of 2026 — and a book of cocktails, too](https://laist.com/news/food/10-creative-cookbooks-of-2026-and-a-book-of-cocktails-too)
+
+via The LAist · 2026-12-23
+
+Beyond recipes that work, the year's best cookbooks display astonishing culinary creativity; they're border-crossing, genre-smashing and ingenious with technique.
 
 ## [Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96](https://laist.com/news/arts-and-entertainment/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96)
 
@@ -316,7 +390,7 @@ Producers may start paying about $1.1 billion in fees next year.
 
 ## [Reps. Whitesides and Lieu Introduce Bill to Help Workers Facing AI-Related Job Losses, Paid for by the AI Industry](https://whitesides.house.gov/2026/12/21/reps-whitesides-and-lieu-introduce-bill-to-help-workers-facing-ai-related-job-losses-paid-for-by-the-ai-industry/)
 
-via Congressman George Whitesides, district 27 · 2026-12-21, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-21, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27) and Ted Lieu (CA-36) introduced the AI Wage Insurance and Worker Transition Act to help workers in AI-exposed occupations find new jobs after layoffs by partially covering any loss in pay. The legislation would help cover lost wages for workers who take lower-paying jobs and provide resources for career training, paid for by the \[…\]
 
@@ -515,7 +589,7 @@ via The Source MTA blog · 2026-12-18, updated 2026-12-22
 
 ## [Reps. Whitesides, Hurd, Pettersen Introduce Bill to Support the Development of Innovative Wildfire-Related Technologies](https://whitesides.house.gov/2026/12/18/reps-whitesides-hurd-pettersen-introduce-bill-to-support-the-development-of-innovative-wildfire-related-technologies/)
 
-via Congressman George Whitesides, district 27 · 2026-12-18, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-18, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA), Jeff Hurd (R-CO),  and Brittany Pettersen (D-CO) introduced the Next-Gen Tools for Wildfire Resilience Act to support the development of innovative technologies to combat wildfires. Wildfires pose a major risk to communities across California, with over one million homessitting in areas that can be directly impacted by wildfires. As risk continues to grow, it has \[…\]
 
@@ -627,7 +701,7 @@ A bill designed to force the release of more Jeffrey Epstein records became law 
 
 ## [Rep. Whitesides Introduces Bill to Lower Costs for Everyday Electronics Through Rebates of Up to $200](https://whitesides.house.gov/2026/12/17/rep-whitesides-introduces-bill-to-lower-costs-for-everyday-electronics-through-rebates-of-up-to-200/)
 
-via Congressman George Whitesides, district 27 · 2026-12-17, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-17, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Rep. George Whitesides (D-CA) introduced the Everyday Electronics Affordability Act, legislation that lowers the cost of smartphones, laptops, and other everyday electronics by providing consumers with an instant rebate at checkout. As growing demand from AI data centers drives up the price of memory chips used in everyday devices, the legislation \[…\]
 
@@ -828,7 +902,7 @@ Google said Wednesday it will let schools using its search tool opt out of artif
 
 ## [Whitesides, Moulton Introduce PAUSE Act To Ensure Regulators Favor America Instead of Their Future Job Prospects](https://whitesides.house.gov/2026/12/16/whitesides-moulton-introduce-pause-act-to-ensure-regulators-favor-america-instead-of-their-future-job-prospects/)
 
-via Congressman George Whitesides, district 27 · 2026-12-16, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-16, updated 2026-12-24
 
 WASHINGTON, DC — Today, Reps. George Whitesides (CA-27) and Seth Moulton (MA-06) introduced the PAUSE (Preventing Abuse Upon Separation by Executives) Act to ensure independent regulators cannot leave the government and immediately help companies navigate the rules they wrote. This bill addresses a longstanding problem in Washington: independent regulators putting corporate interests before the interests of \[…\]
 
@@ -924,7 +998,7 @@ Math, and first-year college students’ preparation for it, was a hot topic for
 
 ## [Reps. Whitesides and Min Introduce Bill to Strengthen Wildfire Prevention by Combating Destructive Invasive Species](https://whitesides.house.gov/2026/12/15/reps-whitesides-and-min-introduce-bill-to-strengthen-wildfire-prevention-by-combating-destructive-invasive-species/)
 
-via Congressman George Whitesides, district 27 · 2026-12-15, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-15, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Dave Min (D-CA) introduced the Gold-Spotted Oak Borer Eradication and Control Act of 2026, legislation that would establish a federal grant program to help states combat the spread of the gold-spotted oak borer, an invasive beetle that is killing native oak trees, threatening local ecosystems, and \[…\]
 
@@ -986,7 +1060,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-24
+via Vandenberg Base News · 2026-12-15, updated 2026-12-25
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1006,7 +1080,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-24
+via Vandenberg Base News · 2026-12-14, updated 2026-12-25
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1266,7 +1340,7 @@ Gadi Eisenkot, a retired general, will be the next Israeli prime minister after 
 
 ## [Reps. George Whitesides and Carol Miller Introduce Bipartisan Bill to Accelerate Deployment of Affordable, Clean, and Reliable Electricity](https://whitesides.house.gov/2026/12/10/reps-george-whitesides-and-carol-miller-introduce-bipartisan-bill-to-accelerate-deployment-of-affordable-clean-and-reliable-electricity/)
 
-via Congressman George Whitesides, district 27 · 2026-12-10, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-10, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (D-CA) and Carol Miller (R-WV) introduced the bipartisan Investment and Workforce for a Modernized Electrical Grid Act, legislation that lowers the cost of building new nuclear power plants, strengthens America’s energy supply, and trains the skilled workforce needed to build and operate them. Under current law, privately owned \[…\]
 
@@ -1296,7 +1370,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-24
+via Vandenberg Base News · 2026-12-10, updated 2026-12-25
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1450,7 +1524,7 @@ Former Councilmember Jessie Lopez was elected to the California State Assembly i
 
 ## [Reps. Whitesides, Goodlander, Houlahan Introduce Bill to Stop Misuse of Military Housing by the Trump Administration](https://whitesides.house.gov/2026/12/09/reps-whitesides-goodlander-houlahan-introduce-bill-to-stop-misuse-of-military-housing-by-the-trump-administration/)
 
-via Congressman George Whitesides, district 27 · 2026-12-09, updated 2026-12-23
+via Congressman George Whitesides, district 27 · 2026-12-09, updated 2026-12-24
 
 WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27), Maggie Goodlander (NH-02), and Chrissy Houlahan (PA-06) introduced the Preventing Abuse of Military Housing Act to increase transparency around Trump Administration officials’ use of military housing intended for servicemembers and their families. While the Secretary of Defense is required by law to pay fair market value rent, \[…\]
 
@@ -1558,7 +1632,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-24
+via Vandenberg Base News · 2026-12-08, updated 2026-12-25
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1640,7 +1714,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-24
+via Vandenberg Base News · 2026-12-07, updated 2026-12-25
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1716,7 +1790,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-24
+via Vandenberg Base News · 2026-12-05, updated 2026-12-25
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -1799,222 +1873,4 @@ Unsanctioned dumpsites have fouled the Antelope Valley for decades. Officials ha
 via The Source MTA blog · 2026-12-04, updated 2026-12-22
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/IMG_4352-scaled.jpg?fit=1200%2C900&ssl=1)Deorro turns Gloria Molina Grand Park into a dance floor, Latino Comics Expo fills MOLAA in Long Beach and Metro Art hosts an artist talk and a poster signing. Hanukkah celebrations and Kings hockey round out the weekend. Metro can get you to all of it. Here’s what’s happening. All Weekend Deorro mixes EDM and \[…\]
-
-## [Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe](https://laist.com/news/politics/justice-department-withdraws-subpoenas-for-los-angeles-county-election-officials-in-criminal-probe)
-
-via The LAist · 2026-12-03
-
-Los Angeles elections officials no longer have to testify as part of a federal criminal investigation the U.S. Department of Justice launched on the eve of the midterms.
-
-## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://laist.com/news/climate-environment/senate-votes-to-revoke-california-law-port-ship-pollution)
-
-via The LAist · 2026-12-03
-
-It's the latest Trump administration attack on the state's clean air rules.
-
-## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
-
-LOS ANGELES (CNS) – President Donald Trump will make a rare visit to Southern California on Friday, to deliver the keynote speech at the 2026 Reagan National Defense Forum at \[…\]
-
-The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [The secret ingredient at LA's best bars? A bottle you can't buy](https://laist.com/news/food/night-on-earth-bar-secret-ingredient)
-
-via The LAist · 2026-12-03
-
-Mike Capoferri works with distillers from New York to Oaxaca to make spirits that exist only at his bars.
-
-## [The El Niño storms battering California's coast are a window into its climate future](https://laist.com/news/climate-environment/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future)
-
-via The LAist · 2026-12-03
-
-Climate scientists say the unusually strong El Niño-driven storms battering California offer a glimpse into the future reality on a warming planet.
-
-## [Vandenberg Hosts Operation Secret Santa Event](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4668523/vandenberg-hosts-operation-secret-santa-event/)
-
-via Vandenberg Base News · 2026-12-03, updated 2026-12-24
-
-Space Launch Delta 30 leadership, base chapel staff, first sergeants, and Central Coast volunteers gathered at Vandenberg Space Force Base on Nov. 30, 2026, to meet with representatives for Operation Vandenberg Secret Santa. During the event, U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, personally met with and thanked volunteers for their service to the community.
-
-![A group of people stand and some hold a banner](https://media.defense.gov/2026/Dec/03/2004040365/300/300/0/261130-X-DW038-1014.JPG)
-
-## [A quake with a 4.0 magnitude struck near Manhattan Beach days after larger earthquake](https://laist.com/news/climate-environment/earthquake-manhattan-beach-4-0)
-
-via The LAist · 2026-12-03
-
-We have the details on the shaking you just felt.
-
-## [New deal on LAX People Mover dodges key deadline. Opening for long-delayed train still unclear](https://laist.com/news/transportation/lax-people-mover-deadline)
-
-via The LAist · 2026-12-03, updated 2026-12-04
-
-The agreement pushes back a Dec. 8 deadline that could have led to the contractor being fired.
-
-## [Trump suit is latest in California’s long fight over in-state tuition for undocumented students](https://laist.com/news/education/trump-lawsuit-california-fight-in-state-tuition-undocumented-students)
-
-via The LAist · 2026-12-03
-
-The Trump administration is suing California over a law that allows undocumented students to pay in-state college tuition.
-
-## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://laist.com/news/politics/california-attorney-general-rob-bonta-death-penalty-unconstitutional)
-
-via The LAist · 2026-12-03
-
-Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
-
-## [Preserving a Passage Through History: Beale’s Cut](https://santaclarita.gov/blog/2026/12/03/preserving-a-passage-through-history-beales-cut/)
-
-via City of Santa Clarita · 2026-12-03, updated 2026-12-15
-
-By Mayor Laurene Weste There are places in Santa Clarita where history is not simply something we read about in books. It is something we can see, touch and experience firsthand. Tucked away in the rugged hills of Newhall Pass is one of our Valley’s most remarkable historical treasures, Beale’s Cut. This extraordinary passage through \[…\]
-
-The post [Preserving a Passage Through History: Beale’s Cut](https://santaclarita.gov/blog/2026/12/03/preserving-a-passage-through-history-beales-cut/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Immigration advocates are turning to an obscure law to try to sue the Trump administration](https://laist.com/news/politics/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration)
-
-via The LAist · 2026-12-03
-
-People who say they were harmed by President Trump's immigration crackdown are turning to an obscure law from the 1940s in hopes of eventually suing the federal government.
-
-## [Trump administration proposes new school lunch rules and a definition of ultraprocessed food](https://laist.com/news/health/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food)
-
-via The LAist · 2026-12-03
-
-The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.
-
-## [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen)
-
-via L. A. Taco · 2026-12-03, updated 2026-12-10
-
-We think storms. They think tuna.
-
-The post [El Niño’s Warm Waters ‘Terrify’ Scientists, While These L.A. Fishermen Find Manta Rays, Hammerheads, and Brotherhood](https://lataco.com/el-nino-fishermen) appeared first on [L.A. TACO](https://lataco.com).
-
-## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring)
-
-via The LAist · 2026-12-03
-
-A California panel on Wednesday approved a $50 million tax credit for Anduril Industries, the fast-growing maker of artificial intelligence-powered weapons.
-
-## [Boba Bear in Koreatown is opening the door to your favorite geek franchises](https://laist.com/news/los-angeles-activities/boba-bear-in-koreatown-is-opening-the-door-to-your-favorite-geek-franchises)
-
-via The LAist · 2026-12-03
-
-Boba Bear and its sister business Bearology host immersive buildouts from popular franchises such as Critical Role, Attack on Titan, Godzilla and K/DA
-
-## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26335603596393-1-scaled-e1796274211689.jpg?fit=1024%2C683&ssl=1)
-
-Una tormenta cargada de El Niño entró en el sur de California a finales del lunes y golpeó con fuerza toda la región durante gran parte del martes. Las lluvias \[…\]
-
-The post [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Soorya-Foundation-scaled-e1796273550910.jpg?fit=1024%2C454&ssl=1)
-
-Noviembre fue un mes importante para la comunidad de artes del valle de San Fernando, ya que dos teatros en lados opuestos del valle celebraron su centenario: el Teatro Madrid, \[…\]
-
-The post [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-Aries (21 de mar – 19 de abr) Tu energía es contagiosa esta semana, Aries. Prepárate para estallidos de creatividad y diversión espontánea. ¿Quizá aparezca una aventura inesperada? Toma la \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-Viernes, 4 de diciembre Encendido del Arbol Navideño de Sherman Oaks Galleria Sherman Oaks Galleria 15301 Ventura Blvd. Sherman Oaks 6 p.m. – 8 p.m. Acompáñenos en Sherman Oaks Galleria \[…\]
-
-The post [EVENTOS Locales – Semana de  3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/RV-Removal-01-1-e1796272322125.jpg?fit=1024%2C614&ssl=1)
-
-Se han retirado docenas de vehículos recreativos (RV) de San Fernando Road en Pacoima, y más de 100 personas que vivían en el campamento han sido canalizadas a vivienda, anunció \[…\]
-
-The post [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Ph.-Alex-Bolcsak-141-e1796272134685.jpg?fit=753%2C1024&ssl=1)
-
-Imagina una mesa de fiestas con tres generaciones alrededor. Un nieto está encorvado sobre el teléfono. Un padre o una madre se frota el cuello rígido después de una larga \[…\]
-
-The post [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26307639493814-1-scaled-e1796271774107.jpg?fit=1024%2C768&ssl=1)
-
-Ahora que el polvo se ha asentado sobre los resultados de las elecciones de medio término, las conversaciones han girado a la pregunta: “¿Qué sigue?” “La historia no trata de \[…\]
-
-The post [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/)
-
-via San Fernando Sun · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_7526.jpg?fit=1024%2C755&ssl=1)
-
-En su último partido de la temporada, el equipo de fútbol del Valley Oaks Center for Enriched Studies (VOCES) Magnet alzó el trofeo que los declaró campeones del torneo de \[…\]
-
-The post [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/)
-
-via San Fernando Sun · 2026-12-03
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Kesean-Leslie-2nd-quarter-e1796271448196.png?fit=500%2C374&ssl=1)
-
-Por Matthew RobinsonEscritor contribuyente para el Sol   LAKE BALBOA—Tres jugadas de equipos especiales el viernes en el juego por el campeonato de la División II entre los San Fernando \[…\]
-
-The post [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/)
-
-via San Fernando Sun · 2026-12-03
-
-SACRAMENTO – La temporada 2026–2027 de influenza (gripe) comenzó temprano este año, y la actividad de gripe ya ha alcanzado niveles muy altos en todo California. Esta actividad temprana sirve \[…\]
-
-The post [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [LA City Council moves $1.5M to motel vouchers after major storm left many without shelter beds](https://laist.com/news/housing-homelessness/la-city-council-moves-1-5m-to-motel-vouchers-after-major-storm-left-many-without-shelter-beds)
-
-via The LAist · 2026-12-03
-
-The City Council voted to spend $1.5 million on motel vouchers for unhoused people.
-
-## [Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides](https://laist.com/news/transportation/stubborn-flooding-keeps-710-freeway-closed-even-after-record-breaking-storm-subsides)
-
-via The LAist · 2026-12-03
-
-With the L.A. River full, Caltrans workers struggled to pump floodwater out of lanes.
-
-## [Santa Ana Police Chief Robert Rodriguez to retire as department faces use-of-force scrutiny](https://laist.com/news/criminal-justice/santa-ana-police-chief-robert-rodriguez-to-retire-as-department-faces-use-of-force-scrutiny)
-
-via The LAist · 2026-12-03
-
-The announcement on Wednesday follows heavy criticism of the department's use of force.
 

@@ -1,14 +1,24 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 24 Dec 2026 13:30:00 GMT
+pubDate: Fri, 25 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Thu, 24 Dec 2026 14:57:59 GMT
-itemCount: 82
+dateModified: Fri, 25 Dec 2026 14:52:47 GMT
+itemCount: 69
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb)
+
+via Long Beach Post · 2026-12-25, updated 2026-12-23
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/21113939/02nov26-think-beach-6200-044795-meqq8tm9-835831-KhOJkqyt-1024x757.jpg)
+
+“Families often think that their child or their adolescent, because of their disability, wouldn’t think of going to college. We want to reframe that and say, ‘Yes. Think about it,’” one of the program's leaders said.
+
+The post [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
 
@@ -661,138 +671,4 @@ via Long Beach Post · 2026-12-04, updated 2026-12-10
 Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
 
 The post [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/330px-Backstage_Pass_at_the_Ronald_Reagan_Presidential_Library_20.jpg?fit=330%2C247&ssl=1)
-
-LOS ANGELES (CNS) – President Donald Trump will make a rare visit to Southern California on Friday, to deliver the keynote speech at the 2026 Reagan National Defense Forum at \[…\]
-
-The post [Trump to Make Rare Southland Visit for Reagan Library Event](https://sanfernandosun.com/2026/12/03/trump-to-make-rare-southland-visit-for-reagan-library-event/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting)
-
-via Long Beach Post · 2026-12-03, updated 2026-12-08
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03131442/4ee18ea0-4b37-47cd-9a72-6fee6117df9b-931981-dogbxjf5-305177-8tZdmViF-1024x625.jpg)
-
-The suspect refused to come out but came to the window to give officers the finger.
-
-The post [SWAT officers arrest gunman after hours-long standoff, police say. No injuries reported](https://lbpost.com/news/crime/swat-standoff-orizaba-artesia-police-shooting) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges)
-
-via Long Beach Post · 2026-12-03, updated 2026-12-08
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02135140/ap26335777409337-501059-jyehq19n-040747-LVTfUKK0-1024x682.jpg)
-
-It’s the first big case for the state’s gas-market watchdog, created in 2023. Pilot, a Berkshire Hathaway company, denies wrongdoing.
-
-The post [Gas market manipulation cost Californians millions, state lawsuit alleges](https://lbpost.com/news/state/gas-market-manipulation-cost-californians-millions-state-lawsuit-alleges) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26335603596393-1-scaled-e1796274211689.jpg?fit=1024%2C683&ssl=1)
-
-Una tormenta cargada de El Niño entró en el sur de California a finales del lunes y golpeó con fuerza toda la región durante gran parte del martes. Las lluvias \[…\]
-
-The post [¿Listos para más tormentas de El Niño y terremotos?](https://sanfernandosun.com/2026/12/02/listos-para-mas-tormentas-de-el-nino-y-terremotos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Soorya-Foundation-scaled-e1796273550910.jpg?fit=1024%2C454&ssl=1)
-
-Noviembre fue un mes importante para la comunidad de artes del valle de San Fernando, ya que dos teatros en lados opuestos del valle celebraron su centenario: el Teatro Madrid, \[…\]
-
-The post [Dos teatros del valle de San Fernando celebran 100 años](https://sanfernandosun.com/2026/12/02/dos-teatros-del-valle-de-san-fernando-celebran-100-anos/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-Aries (21 de mar – 19 de abr) Tu energía es contagiosa esta semana, Aries. Prepárate para estallidos de creatividad y diversión espontánea. ¿Quizá aparezca una aventura inesperada? Toma la \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/12/02/horoscopo-296/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-Viernes, 4 de diciembre Encendido del Arbol Navideño de Sherman Oaks Galleria Sherman Oaks Galleria 15301 Ventura Blvd. Sherman Oaks 6 p.m. – 8 p.m. Acompáñenos en Sherman Oaks Galleria \[…\]
-
-The post [EVENTOS Locales – Semana de  3 de diciembre, 2026](https://sanfernandosun.com/2026/12/02/eventos-locales-semana-de-3-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/RV-Removal-01-1-e1796272322125.jpg?fit=1024%2C614&ssl=1)
-
-Se han retirado docenas de vehículos recreativos (RV) de San Fernando Road en Pacoima, y más de 100 personas que vivían en el campamento han sido canalizadas a vivienda, anunció \[…\]
-
-The post [La concejal Mónica Rodríguez anuncia la finalización de la limpieza de vehículos recreativos (RV) en Pacoima](https://sanfernandosun.com/2026/12/02/la-concejal-monica-rodriguez-anuncia-la-finalizacion-de-la-limpieza-de-vehiculos-recreativos-rv-en-pacoima/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Ph.-Alex-Bolcsak-141-e1796272134685.jpg?fit=753%2C1024&ssl=1)
-
-Imagina una mesa de fiestas con tres generaciones alrededor. Un nieto está encorvado sobre el teléfono. Un padre o una madre se frota el cuello rígido después de una larga \[…\]
-
-The post [Una buena postura es un hábito familiar, y empieza temprano](https://sanfernandosun.com/2026/12/02/una-buena-postura-es-un-habito-familiar-y-empieza-temprano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/AP26307639493814-1-scaled-e1796271774107.jpg?fit=1024%2C768&ssl=1)
-
-Ahora que el polvo se ha asentado sobre los resultados de las elecciones de medio término, las conversaciones han girado a la pregunta: “¿Qué sigue?” “La historia no trata de \[…\]
-
-The post [Las comunidades étnicas votaron por el cambioy buscarán resultados](https://sanfernandosun.com/2026/12/02/las-comunidades-etnicas-votaron-por-el-cambioy-buscaran-resultados/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03, updated 2026-12-08
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_7526.jpg?fit=1024%2C755&ssl=1)
-
-En su último partido de la temporada, el equipo de fútbol del Valley Oaks Center for Enriched Studies (VOCES) Magnet alzó el trofeo que los declaró campeones del torneo de \[…\]
-
-The post [El equipo de VOCES gana el primer campeonato de la escuela](https://sanfernandosun.com/2026/12/02/el-equipo-de-voces-gana-el-primer-campeonato-de-la-escuela/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Kesean-Leslie-2nd-quarter-e1796271448196.png?fit=500%2C374&ssl=1)
-
-Por Matthew RobinsonEscritor contribuyente para el Sol   LAKE BALBOA—Tres jugadas de equipos especiales el viernes en el juego por el campeonato de la División II entre los San Fernando \[…\]
-
-The post [San Fernando cierra la temporada con dolorosa derrota 21-20 ante Marquez en el Juego por el Campeonato de la División II](https://sanfernandosun.com/2026/12/02/san-fernando-cierra-la-temporada-con-dolorosa-derrota-21-20-ante-marquez-en-el-juego-por-el-campeonato-de-la-division-ii/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-03
-
-SACRAMENTO – La temporada 2026–2027 de influenza (gripe) comenzó temprano este año, y la actividad de gripe ya ha alcanzado niveles muy altos en todo California. Esta actividad temprana sirve \[…\]
-
-The post [Temporada de influenza empezó antes, pero aún hay tiempo para protegerse vacunándose](https://sanfernandosun.com/2026/12/02/temporada-de-influenza-empezo-antes-pero-aun-hay-tiempo-para-protegerse-vacunandose/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach)
-
-via Long Beach Post · 2026-12-03, updated 2026-12-08
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/02163735/ap26262098703382-833877-jyorocni-027359-qApuX4ba-1024x683.jpg)
-
-The company aims to open a research and development campus in Long Beach in 2027 and staff thousands more people in the region.
-
-The post [AI weapons maker Anduril gets $50 million tax break to finish Long Beach campus, spur hiring](https://lbpost.com/news/anduril-tax-credit-california-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

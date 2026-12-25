@@ -1,18 +1,156 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Thu, 24 Dec 2026 01:19:38 GMT
+pubDate: Fri, 25 Dec 2026 01:17:51 GMT
 aggregateOf: "home.md"
-dateModified: Thu, 24 Dec 2026 14:55:47 GMT
-itemCount: 366
+dateModified: Fri, 25 Dec 2026 14:51:24 GMT
+itemCount: 362
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
 
+## [What Most Colorado Residents Don’t Know About the Strange Squirrels With Long Tufts on Their Ears](https://ownyardlife.com/what-most-colorado-residents-dont-know-about-the-strange-squirrels-with-long-tufts-on-their-ears/)
+
+via Yard Life blog · 2026-12-25
+
+Two pointed tufts of fur rise above the ears of a squirrel moving through Colorado’s ponderosa pine forests, making the ...
+
+[Read more](https://ownyardlife.com/what-most-colorado-residents-dont-know-about-the-strange-squirrels-with-long-tufts-on-their-ears/#more-72006 "What Most Colorado Residents Don’t Know About the Strange Squirrels With Long Tufts on Their Ears")
+
+The post [What Most Colorado Residents Don’t Know About the Strange Squirrels With Long Tufts on Their Ears](https://ownyardlife.com/what-most-colorado-residents-dont-know-about-the-strange-squirrels-with-long-tufts-on-their-ears/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Florida Residents Don’t Know About the Strange Short-Winged Mole Crickets Hiding Beneath Their Lawns](https://ownyardlife.com/what-most-florida-residents-dont-know-about-the-strange-short-winged-mole-crickets-hiding-beneath-their-lawns/)
+
+via Yard Life blog · 2026-12-25
+
+Beneath Florida’s sandy lawns, coastal grasslands, and landscaped properties, an unusual insect spends much of its life moving through underground ...
+
+[Read more](https://ownyardlife.com/what-most-florida-residents-dont-know-about-the-strange-short-winged-mole-crickets-hiding-beneath-their-lawns/#more-72000 "What Most Florida Residents Don’t Know About the Strange Short-Winged Mole Crickets Hiding Beneath Their Lawns")
+
+The post [What Most Florida Residents Don’t Know About the Strange Short-Winged Mole Crickets Hiding Beneath Their Lawns](https://ownyardlife.com/what-most-florida-residents-dont-know-about-the-strange-short-winged-mole-crickets-hiding-beneath-their-lawns/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most California Residents Don’t Know About the Rough-Scaled Lizards That Give Birth to Live Young](https://ownyardlife.com/what-most-california-residents-dont-know-about-the-rough-scaled-lizards-that-give-birth-to-live-young/)
+
+via Yard Life blog · 2026-12-25
+
+A small brown lizard slipping beneath a rock in a California woodland might look like an ordinary reptile at first. ...
+
+[Read more](https://ownyardlife.com/what-most-california-residents-dont-know-about-the-rough-scaled-lizards-that-give-birth-to-live-young/#more-71994 "What Most California Residents Don’t Know About the Rough-Scaled Lizards That Give Birth to Live Young")
+
+The post [What Most California Residents Don’t Know About the Rough-Scaled Lizards That Give Birth to Live Young](https://ownyardlife.com/what-most-california-residents-dont-know-about-the-rough-scaled-lizards-that-give-birth-to-live-young/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Giant Crickets With Shovel-Shaped Front Legs in Oklahoma Actually Are](https://ownyardlife.com/what-those-giant-crickets-with-shovel-shaped-front-legs-in-oklahoma-actually-are/)
+
+via Yard Life blog · 2026-12-25
+
+Something unusual happens across Oklahoma’s remaining native prairies when spring evenings begin to warm. A deep, rhythmic cricket call rises ...
+
+[Read more](https://ownyardlife.com/what-those-giant-crickets-with-shovel-shaped-front-legs-in-oklahoma-actually-are/#more-71988 "What Those Giant Crickets With Shovel-Shaped Front Legs in Oklahoma Actually Are")
+
+The post [What Those Giant Crickets With Shovel-Shaped Front Legs in Oklahoma Actually Are](https://ownyardlife.com/what-those-giant-crickets-with-shovel-shaped-front-legs-in-oklahoma-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Red Tentacles Emerging From Washington’s Armored Sea Creatures Actually Are](https://ownyardlife.com/what-those-strange-red-tentacles-emerging-from-washingtons-armored-sea-creatures-actually-are/)
+
+via Yard Life blog · 2026-12-25
+
+At first glance, the strange red structures emerging from an armored creature beneath Washington’s coastal waters might look like the ...
+
+[Read more](https://ownyardlife.com/what-those-strange-red-tentacles-emerging-from-washingtons-armored-sea-creatures-actually-are/#more-71982 "What Those Strange Red Tentacles Emerging From Washington’s Armored Sea Creatures Actually Are")
+
+The post [What Those Strange Red Tentacles Emerging From Washington’s Armored Sea Creatures Actually Are](https://ownyardlife.com/what-those-strange-red-tentacles-emerging-from-washingtons-armored-sea-creatures-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Virginia Residents Don’t Know About the Strange Giant Salamanders With Loose Folds of Skin](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-the-strange-giant-salamanders-with-loose-folds-of-skin/)
+
+via Yard Life blog · 2026-12-25
+
+Deep beneath the rushing water of Virginia’s Appalachian streams, an unusual amphibian can spend years hiding beneath the same enormous ...
+
+[Read more](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-the-strange-giant-salamanders-with-loose-folds-of-skin/#more-71976 "What Most Virginia Residents Don’t Know About the Strange Giant Salamanders With Loose Folds of Skin")
+
+The post [What Most Virginia Residents Don’t Know About the Strange Giant Salamanders With Loose Folds of Skin](https://ownyardlife.com/what-most-virginia-residents-dont-know-about-the-strange-giant-salamanders-with-loose-folds-of-skin/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Pennsylvania Residents Don’t Know About the Two-Horned Insects Crawling Across Decaying Logs](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-the-two-horned-insects-crawling-across-decaying-logs/)
+
+via Yard Life blog · 2026-12-25
+
+Pennsylvania’s forests contain a hidden world that becomes easier to notice when fallen trees begin to soften and strange shelf-shaped ...
+
+[Read more](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-the-two-horned-insects-crawling-across-decaying-logs/#more-71970 "What Most Pennsylvania Residents Don’t Know About the Two-Horned Insects Crawling Across Decaying Logs")
+
+The post [What Most Pennsylvania Residents Don’t Know About the Two-Horned Insects Crawling Across Decaying Logs](https://ownyardlife.com/what-most-pennsylvania-residents-dont-know-about-the-two-horned-insects-crawling-across-decaying-logs/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Beetles With Two Curved Horns on Their Backs Actually Are](https://ownyardlife.com/what-those-strange-beetles-with-two-curved-horns-on-their-backs-actually-are/)
+
+via Yard Life blog · 2026-12-25
+
+Deep inside eastern North America’s forests, strange black beetles spend much of their lives on something most people barely notice. ...
+
+[Read more](https://ownyardlife.com/what-those-strange-beetles-with-two-curved-horns-on-their-backs-actually-are/#more-71964 "What Those Strange Beetles With Two Curved Horns on Their Backs Actually Are")
+
+The post [What Those Strange Beetles With Two Curved Horns on Their Backs Actually Are](https://ownyardlife.com/what-those-strange-beetles-with-two-curved-horns-on-their-backs-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Black Creatures With Giant Pincers and Whip-Like Tails Actually Are in Arizona](https://ownyardlife.com/what-those-strange-black-creatures-with-giant-pincers-and-whip-like-tails-actually-are-in-arizona/)
+
+via Yard Life blog · 2026-12-25
+
+In the grasslands of southeastern Arizona, some of the most unusual predators spend much of the year completely out of ...
+
+[Read more](https://ownyardlife.com/what-those-strange-black-creatures-with-giant-pincers-and-whip-like-tails-actually-are-in-arizona/#more-71957 "What Those Strange Black Creatures With Giant Pincers and Whip-Like Tails Actually Are in Arizona")
+
+The post [What Those Strange Black Creatures With Giant Pincers and Whip-Like Tails Actually Are in Arizona](https://ownyardlife.com/what-those-strange-black-creatures-with-giant-pincers-and-whip-like-tails-actually-are-in-arizona/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Happy Holidays from Secretary Ross](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/24/happy-holidays-from-secretary-ross/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-24
+
+Happy Holidays and a Happy New Year. Thank you for another incredible year.
+
+The post [Happy Holidays from Secretary Ross](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/24/happy-holidays-from-secretary-ross/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
+## [How to Grow and Care for Aeonium Succulents](https://gardenerspath.com/plants/succulents/grow-aeonium/)
+
+via The Gardener's Path · 2026-12-24
+
+Aeoniums are beautiful succulents that you can grow as houseplants or in the garden if you live in the right USDA Hardiness Zones. These plants have a bonsai-like appeal and are available in a wide range of colors, including an almost-black burgundy hue. Learn how to grow and care for aeoniums in this guide. Read more.
+
+The post [How to Grow and Care for Aeonium Succulents](https://gardenerspath.com/plants/succulents/grow-aeonium/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [5 Decorating Rules Serial Hosts Always Follow](https://sunset.com/home-garden/design/decorating-rules-for-hosting)
+
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+
+If you want to make your home more hospitable, avid entertainers share their go-to decorating tips for creating a welcoming environment.
+
+## [California Grants Entry Permit for Santa’s Reindeer Ahead of Holiday Deliveries](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/24/california-grants-entry-permit-for-santas-reindeer-ahead-of-holiday-deliveries/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-24
+
+California Department of Food and Agriculture (CDFA) Secretary Karen Ross and California State Veterinarian Dr. Amanda “Mandy” Murray have approved a 24-hour permit clearing all brand inspection and animal health requirements for nine reindeer scheduled to enter California on the … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/24/california-grants-entry-permit-for-santas-reindeer-ahead-of-holiday-deliveries/)
+
+The post [California Grants Entry Permit for Santa’s Reindeer Ahead of Holiday Deliveries](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/24/california-grants-entry-permit-for-santas-reindeer-ahead-of-holiday-deliveries/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
+## [These Are the Best Books of 2026—How Many Have You Read?](https://sunset.com/lifestyle/best-books-of-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+
+Amazon Editors took a look back this year’s new releases and named the Best Books of the Year, which range from fiction to mystery to romantasy.
+
+## [Diehl Gallery](https://sunset.com/travel/insider-guides/diehl-gallery-jackson-hole)
+
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+
+The best après-ski scene isn’t out at Jackson Hole Mountain Resort … or anywhere near the slopes. From 5 until 8 on Fridays through ski season, stop by Diehl Gallery for a glass of wine and a taste of fine
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+
+Travel, Travel Tips People Are ‘Soft Traveling’—Here Are the Best Places to Relax Out West Slow down and soak up those OOO days. Read more: People Are ‘Soft Traveling’—Here Are the Best… [Read More](https://sunset.com/)
+
 ## [What Those Unusual Whip-Tailed Creatures Found in New Mexico Actually Are](https://ownyardlife.com/what-those-unusual-whip-tailed-creatures-found-in-new-mexico-actually-are/)
 
-via Yard Life blog · 2026-12-24
+via Yard Life blog · 2026-12-24, updated 2026-12-25
 
 Summer storms can transform the appearance of New Mexico’s dry landscapes in a surprisingly short time. Rain darkens the desert ...
 
@@ -49,12 +187,6 @@ Something that looks more like an animal from prehistoric oceans than a modern c
 [Read more](https://ownyardlife.com/what-those-strange-10-eyed-sea-creatures-with-multiple-legs-washing-up-on-virginia-beaches-actually-are/#more-71932 "What Those Strange 10-Eyed Sea Creatures With Multiple Legs Washing Up on Virginia Beaches Actually Are")
 
 The post [What Those Strange 10-Eyed Sea Creatures With Multiple Legs Washing Up on Virginia Beaches Actually Are](https://ownyardlife.com/what-those-strange-10-eyed-sea-creatures-with-multiple-legs-washing-up-on-virginia-beaches-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [These Are the Best Books of 2026—How Many Have You Read?](https://sunset.com/lifestyle/best-books-of-2026)
-
-via Sunset Magazine - Living in the West · 2026-12-24
-
-Amazon Editors took a look back this year’s new releases and named the Best Books of the Year, which range from fiction to mystery to romantasy.
 
 ## [What Those 22 Pink Fingers Growing From This New York Animal’s Face Actually Are](https://ownyardlife.com/what-those-22-pink-fingers-growing-from-this-new-york-animals-face-actually-are/)
 
@@ -98,13 +230,13 @@ The post [What Those Unusual Dark Flatworms With Rows of Tiny Eyes in Georgia Ac
 
 ## [The Holiday Decor You Can Easily Keep out All Year Long (Without Judgment)](https://sunset.com/home-garden/design/year-round-holiday-decor)
 
-via Sunset Magazine - Living in the West · 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
 
 You don't have to put the holiday decor away when December ends. Designers share the holiday decor pieces you can keep on display year-round.
 
 ## [A Bainbridge Island Home Was Redesigned to Feel Deeply Connected to Its Surroundings](https://sunset.com/home-garden/home-tours/bainbridge-island-eagle-harbor-house)
 
-via Sunset Magazine - Living in the West · 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
 
 Rather than have their Bainbridge Island house stand out on the waterfront, the owners wanted it to fit in seamlessly with its surroundings.
 
@@ -118,6 +250,14 @@ Heavy rain can reveal some surprisingly unfamiliar creatures around North Caroli
 
 The post [What Those Unusual Brown Worm-Like Creatures Slithering Across North Carolina Sidewalks After Rain Actually Are](https://ownyardlife.com/what-those-unusual-brown-worm-like-creatures-slithering-across-north-carolina-sidewalks-after-rain-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
+## [A Season of Gratitude and Reflection at CDFA](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/23/a-season-of-gratitude-and-reflection-at-cdfa/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-24
+
+As 2026 comes to a close, CDFA Secretary Karen Ross and members of the department’s executive leadership team have continued a cherished holiday tradition, visiting Sacramento-area offices and laboratory facilities to connect with employees across the department. Sharing a meal, … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/23/a-season-of-gratitude-and-reflection-at-cdfa/)
+
+The post [A Season of Gratitude and Reflection at CDFA](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/23/a-season-of-gratitude-and-reflection-at-cdfa/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
 ## [What Those Slender, Striped Worm-Like Creatures Crawling Across Kentucky Walkways After Rain Actually Are](https://ownyardlife.com/what-those-slender-striped-worm-like-creatures-crawling-across-kentucky-walkways-after-rain-actually-are/)
 
 via Yard Life blog · 2026-12-23, updated 2026-12-24
@@ -130,85 +270,85 @@ The post [What Those Slender, Striped Worm-Like Creatures Crawling Across Kentuc
 
 ## [These Small Appliances That Will Save Your Sanity During the Holidays](https://sunset.com/food-wine/best-small-appliances-for-hosting)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 To handle the challenging moments of holiday hosting, we’ve curated a guide of small appliances that will make cleanup, cooking, and more easieer.
 
 ## [2027 Container Gardening Trends: 5 Ways to Create Bolder, More Colorful Planters](https://sunset.com/home-garden/garden-basics/container-gardening-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 From unexpected plant pairings to foliage-first palettes, these 2027 container gardening trends will help you rethink the humble garden pot.
 
 ## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
 
 ## [Gold Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 Expert judges tasted and evaluated hundreds of spirits and named the Gold winners of the 2026 Sunset International Spirits Competition.
 
 ## [Double Gold Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 The judges have spoken. These spirits won Double Gold in the 2026 Sunset International Spirits Competition.
 
 ## [These Are the Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 Our expert judges tasted and evaluated various spirits brands and declared the winners of the 2026 Sunset International Spirits Competition.
 
 ## [Gold Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 The judges have spoken. These are the Gold winners of the 2026 Sunset International Wine Competition. Enjoy one of these recommendations.
 
 ## [Double Gold Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-double-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 These wines come highly recommended by the judges. They're the Double Gold winners of the 2026 Sunset International Wine Competition.
 
 ## [Best of Class Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-best-of-class-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 The judges tasted hundreds of bottles of wine and named these the Best of Class winners of the 2026 Sunset International Wine Competition.
 
 ## [Announcing the Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 Let's raise a glass to the honorees of the 2026 Sunset International Wine Competition. These were the wine bottles that stood out.
 
 ## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
 
 ## [These 2027 Calendars Will Help You Start the New Year off Right](https://sunset.com/lifestyle/shopping/2027-calendars)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
 
 ## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 From wearing white in Brazil to and setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
 
 ## [These Holiday Candles Are the Quickest Way to Make Your House Feel Festive](https://sunset.com/lifestyle/shopping/these-holiday-candles-are-the-quickest-way-to-make-your-house-feel-festive)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-24
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
 
 The easiest, quickest way to set the scene at home is by lighting a candle. Set the scene this Christmas season with these holiday candles.
 
@@ -342,13 +482,29 @@ Something unusual can happen in an Alabama flower bed after a stretch of humid w
 
 The post [What Those Unusual Dark Worms Slithering Through Alabama Flower Beds Actually Are](https://ownyardlife.com/what-those-unusual-dark-worms-slithering-through-alabama-flower-beds-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
+## [CDFA Establishes Guiding Principles to Advance Agricultural Biodiversity](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/cdfa-establishes-guiding-principles-to-advance-agricultural-biodiversity/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-22, updated 2026-12-24
+
+CDFA has developed Guiding Principles for Biodiversity. From small microbes to large animals, biodiversity supports processes like nutrient cycling, pest control, pollination, soil formation, water and air purification, and climate regulation, ensuring ecosystems remain healthy and resilient to natural and … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/cdfa-establishes-guiding-principles-to-advance-agricultural-biodiversity/)
+
+The post [CDFA Establishes Guiding Principles to Advance Agricultural Biodiversity](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/cdfa-establishes-guiding-principles-to-advance-agricultural-biodiversity/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
+
 ## [What Are the Different Types of Holiday Cacti?](https://gardenerspath.com/plants/succulents/holiday-cactus-types/)
 
-via The Gardener's Path · 2026-12-22
+via The Gardener's Path · 2026-12-22, updated 2026-12-24
 
 It's confusing trying to figure out the difference between a Christmas, Easter, or Thanksgiving cactus. Sometimes even reputable retailers mislabel these plants because they look so similar. Learn about the different types of holiday cacti most commonly find in stores and how to tell them apart in this guide. Read more.
 
 The post [What Are the Different Types of Holiday Cacti?](https://gardenerspath.com/plants/succulents/holiday-cactus-types/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [Essential Flood Preparedness for California Farms and Ranches](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/essential-flood-preparedness-for-california-farms-and-ranches/)
+
+via Calfifornia Dept. Aggriculture blog · 2026-12-22, updated 2026-12-24
+
+The winter season is upon us. Weather reports across California forecast record rainfall, brought in part by what is described as historic El Niño climate patterns, meaning many farmers and ranchers will face wet weather and hazardous conditions. California’s climate … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/essential-flood-preparedness-for-california-farms-and-ranches/)
+
+The post [Essential Flood Preparedness for California Farms and Ranches](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/22/essential-flood-preparedness-for-california-farms-and-ranches/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
 
 ## [If You See a Zip Tie On Your Luggage, This Is What It Means](https://www.familyhandyman.com/article/zip-tie-luggage/)
 
@@ -393,12 +549,6 @@ via Family Handyman Blog · 2026-12-22
 Heat-pumps are environmental heroes that can also cut heating and cooling bills by thousands annually. But they’re not the perfect fit for every situation. Here’s how to know if a heat pump is the right choice for your home.
 
 The post [The Hidden Costs of Upgrading to a Heat Pump, and Whether They Pay Off](https://www.familyhandyman.com/article/heat-pump-systems-cost/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-22, updated 2026-12-23
-
-Travel, Camping, Culinary Travel, Outdoor Adventure, Road Trips, Travel Tips These Are the Best Places to Travel in 2027, According to Your Zodiac Sign Here’s… [Read More](https://sunset.com/)
 
 ## [The Must-Visit Hidden Gems in Breckenridge, According to a Local](https://sunset.com/travel/insider-guides/breckenridge-things-to-do)
 
@@ -480,7 +630,7 @@ The post [What Those Flattened, Dark-Striped Creatures Crawling Across South Car
 
 ## [11 Vegetables, Herbs, and More to Grow for Christmas Dinner](https://gardenerspath.com/plants/vegetables/christmas-dinner/)
 
-via The Gardener's Path · 2026-12-22
+via The Gardener's Path · 2026-12-22, updated 2026-12-24
 
 When it’s time to gather with your loved ones for Christmas dinner, you can’t beat the food you grew yourself in your own backyard. With some simple planning, your holiday table can bear the fruits of your garden when snow is on the ground. Learn about 11 delicious foods for your Christmas dinner in this guide.
 
@@ -528,7 +678,7 @@ The post [What Those Thin, Striped Worms Slithering Across Texas Driveways After
 
 ## [California’s Agritourism Industry Matters. Here’s why.](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/21/californias-agritourism-industry-matters-heres-why/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-21
+via Calfifornia Dept. Aggriculture blog · 2026-12-21, updated 2026-12-24
 
 Agritourism is incredibly important – both to small family farms across California and to the state’s economy. Farm stands, farm tours, and on-farm events foster economic stability and diversification. With an industry-wide increase of 184% over 15 years, both Visit … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/21/californias-agritourism-industry-matters-heres-why/)
 
@@ -552,7 +702,7 @@ The post [The Manzanita](https://www.cnps.org/gardening/the-manzanita/) appeared
 
 ## [CDFA Produce Safety Program Offers Flooding Response Resources for California Produce Growers](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/21/cdfa-produce-safety-program-offers-flooding-response-resources-for-california-produce-growers/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-21
+via Calfifornia Dept. Aggriculture blog · 2026-12-21, updated 2026-12-24
 
 As weather forecasts continue to report the possibility of high rainfall across California this El Nino season, it is important for farmers to consider a plan for facing wet weather and hazardous conditions. The California Department of Food and Agriculture … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/21/cdfa-produce-safety-program-offers-flooding-response-resources-for-california-produce-growers/)
 
@@ -698,7 +848,7 @@ Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs s
 
 ## [What Are Cactus Glochid Spines?](https://gardenerspath.com/plants/succulents/cactus-glochid-spines/)
 
-via The Gardener's Path · 2026-12-20, updated 2026-12-22
+via The Gardener's Path · 2026-12-20, updated 2026-12-24
 
 All cacti are succulents, but not all succulents are cacti. Cacti have sharp, prominent spines that inhibit moisture loss and provide shade and protection for the fleshy stems. Many species also have clusters of smaller spines called glochids. Learn about these small yet troublesome ones so you're not caught unawares.
 
@@ -812,7 +962,7 @@ With a full agenda of gathering around the tree to unwrap gifts, you'll want to
 
 ## [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/)
 
-via The Gardener's Path · 2026-12-19, updated 2026-12-22
+via The Gardener's Path · 2026-12-19, updated 2026-12-24
 
 Christmas cactus is a low-maintenance flowering houseplant that thrives in bright, indirect sunlight with low to moderate moisture. Knowing when it is time to water and how much is needed is often challenging. Read on to discover ways to avoid overwatering and get instructions on how to rescue a soggy Christmas cactus.
 
@@ -936,7 +1086,7 @@ The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiag
 
 ## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
 
-via The Gardener's Path · 2026-12-18, updated 2026-12-22
+via The Gardener's Path · 2026-12-18, updated 2026-12-24
 
 Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
 
@@ -966,7 +1116,7 @@ A professional organizer shares how to make your home feel like a meticulously o
 
 ## [CDFA encourages volunteering, participating in food drives this holiday season](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-18, updated 2026-12-21
+via Calfifornia Dept. Aggriculture blog · 2026-12-18, updated 2026-12-24
 
 California produces nearly half of the nation’s fruits and vegetables, yet more than 1 in 5 Californians – about 8.8 million – currently struggle with food insecurity. To help our neighbors this holiday season, CDFA encourages everyone to participate in … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/18/cdfa-encourages-volunteering-participating-in-food-drives-this-holiday-season/)
 
@@ -1098,7 +1248,7 @@ The post [What Those Giant Wasps Carrying Cicadas Reveal About a Hidden Survival
 
 ## [Women Who Lead: Celebrating Five Women in Agricultural Leadership](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-17, updated 2026-12-21
+via Calfifornia Dept. Aggriculture blog · 2026-12-17, updated 2026-12-24
 
 In recognition of the International Year of the Woman Farmer, CDFA featured five women who have served as Agricultural Commissioners across California through our Women Who Lead video series. The series spotlighted the experiences, perspectives and career journeys of Marcie … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/17/women-who-lead-celebrating-five-women-in-agricultural-leadership/)
 
@@ -1248,7 +1398,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16, updated 2026-12-22
+via The Gardener's Path · 2026-12-16, updated 2026-12-24
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -1386,7 +1536,7 @@ This summer road trips are trending. An expert from Hertz shares how to save mon
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-22
+via The Gardener's Path · 2026-12-15, updated 2026-12-24
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -1566,7 +1716,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14, updated 2026-12-22
+via The Gardener's Path · 2026-12-14, updated 2026-12-24
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -1720,7 +1870,7 @@ Being a good visitor means understanding that your presence has real impact. Her
 
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-22
+via The Gardener's Path · 2026-12-13, updated 2026-12-24
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -2832,7 +2982,7 @@ The post [How to Use a Light Meter for Houseplants](https://gardenerspath.com/ge
 
 ## [CDFA Connects with California’s Ranching Community on New World Screwworm Preparedness](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
-via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-21
+via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-24
 
 Protecting California’s livestock begins with partnership, preparedness and communication. This week, staff from the California Department of Food and Agriculture’s (CDFA) Animal Health Branch joined ranchers and agricultural leaders at the 110th Annual California Cattlemen’s Association (CCA) and California CattleWomen … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
 
@@ -2953,182 +3103,4 @@ In Michigan, a small black-and-red insect moving across a sandy path, a garden b
 [Read more](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/#more-70693 "What Most Michigan Homeowners Don’t Know About Velvet Ant Venom")
 
 The post [What Most Michigan Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-03, updated 2026-12-04
-
-Velvet ants belong to the family Mutillidae, a group of solitary wasps found in many parts of the world. Their ...
-
-[Read more](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/#more-70685 "What Most Virginia Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Virginia Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-virginia-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/)
-
-via The Gardener's Path · 2026-12-03, updated 2026-12-14
-
-Forget shade- and sun-loving plants – are you looking for houseplants that do best in medium light? Discover 23 of the best plants to grow in moderate light exposure indoors, from striking African violets and orchids to elegant weeping figs and satin pothos. We’ll also explain exactly what “medium light” means!
-
-The post [23 of the Best Medium-Light Houseplants](https://gardenerspath.com/plants/houseplants/medium-light/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [What Are Those Grooves in the Road Actually For?](https://www.familyhandyman.com/article/roads-grooves-cut-into-them/)
-
-via Family Handyman Blog · 2026-12-03, updated 2026-12-22
-
-Grooves cut into roads and highways serve several purposes, from improving tire traction in wet weather to helping prevent certain accidents.
-
-The post [What Are Those Grooves in the Road Actually For?](https://www.familyhandyman.com/article/roads-grooves-cut-into-them/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [The Real Reason Some Airplane Wings Curl Up at the End](https://www.familyhandyman.com/article/airplanes-winglets-tips-wings/)
-
-via Family Handyman Blog · 2026-12-03, updated 2026-12-22
-
-Ever wonder why some airplanes have curved tips on their wings? Learn how winglets reduce drag, save fuel, and improve aircraft performance.
-
-The post [The Real Reason Some Airplane Wings Curl Up at the End](https://www.familyhandyman.com/article/airplanes-winglets-tips-wings/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027](https://www.familyhandyman.com/list/auto-trends-2027/)
-
-via Family Handyman Blog · 2026-12-03, updated 2026-12-21
-
-Adiós subscription fees and frivolous modifications. In 2027, it’s all about downsizing and maintenance — plus the return of dashboard control buttons!
-
-The post [Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027](https://www.familyhandyman.com/list/auto-trends-2027/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2025)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-08
-
-Congratulations to the Gold honorees of the 2025 Sunset International Spirits Competition, decided by a panel of expert judges.
-
-## [Double Gold Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2025)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
-
-The Double Gold winners of the 2025 Sunset International Spirits Competition include exceptional tequilas, whiskeys, gin, and more.
-
-## [Congratulations to the Winners of the 2025 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2025)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
-
-The winners of the 2025 Sunset International Spirits Competition represent the remarkable range and creativity of today’s spirits industry.
-
-## [Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2024)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
-
-The judges have decided. These are the Gold winners of the 2024 Sunset International Spirits Competition.
-
-## [Double Gold Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2024)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-07
-
-Cheers to the Double Gold winners of the 2024 Sunset International Spirits Competition.
-
-## [These Are the Winners of the 2024 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2024)
-
-via Sunset Magazine - Living in the West · 2026-12-03, updated 2026-12-06
-
-Congratulations to this year’s winners of the 2024 Sunset International Spirits Competition.
-
-## [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/)
-
-via Yard Life blog · 2026-12-03, updated 2026-12-04
-
-Wyoming’s rugged landscape creates plenty of places where wild predators and household pets can cross paths without their owners realizing ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/#more-70675 "What Happens When Bobcats and Domestic Cats Meet in Wyoming")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Wyoming](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-wyoming/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Montana](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-montana/)
-
-via Yard Life blog · 2026-12-03, updated 2026-12-04
-
-Montana’s wildlife does not always stay in the mountains or far beyond the boundaries of rural communities. Along the Yellowstone ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-montana/#more-70668 "What Happens When Bobcats and Domestic Cats Meet in Montana")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Montana](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-montana/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Idaho](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-idaho/)
-
-via Yard Life blog · 2026-12-03
-
-Idaho’s wild landscapes change dramatically over relatively short distances. A rocky canyon outside Boise may lead into a strip of ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-idaho/#more-70660 "What Happens When Bobcats and Domestic Cats Meet in Idaho")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Idaho](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-idaho/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in West Virginia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-west-virginia/)
-
-via Yard Life blog · 2026-12-03
-
-West Virginia’s mountain landscape is full of places where wildlife can move without ever crossing an open road or appearing ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-west-virginia/#more-70653 "What Happens When Bobcats and Domestic Cats Meet in West Virginia")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in West Virginia](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-west-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in New Hampshire](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-hampshire/)
-
-via Yard Life blog · 2026-12-03
-
-New Hampshire’s winter landscape can reveal a hidden side of its wildlife. After fresh snow settles across the White Mountains, ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-hampshire/#more-70646 "What Happens When Bobcats and Domestic Cats Meet in New Hampshire")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in New Hampshire](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-new-hampshire/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Bobcats and Domestic Cats Meet in Vermont](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-vermont/)
-
-via Yard Life blog · 2026-12-03
-
-Vermont’s quiet rural properties often sit just beyond the boundary of a much wilder world. Behind an old stone wall, ...
-
-[Read more](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-vermont/#more-70639 "What Happens When Bobcats and Domestic Cats Meet in Vermont")
-
-The post [What Happens When Bobcats and Domestic Cats Meet in Vermont](https://ownyardlife.com/what-happens-when-bobcats-and-domestic-cats-meet-in-vermont/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Coyotes Encounter Your Dog in Indiana](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-indiana/)
-
-via Yard Life blog · 2026-12-03
-
-Indiana’s landscape can make an encounter between a domestic dog and a wild coyote feel surprisingly close to home. A ...
-
-[Read more](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-indiana/#more-70632 "What Happens When Coyotes Encounter Your Dog in Indiana")
-
-The post [What Happens When Coyotes Encounter Your Dog in Indiana](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-indiana/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Coyotes Encounter Your Dog in Colorado](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-colorado/)
-
-via Yard Life blog · 2026-12-03
-
-Colorado’s Front Range creates an unusual setting for encounters between coyotes and domestic dogs. Neighborhoods in Boulder, Denver, Fort Collins, ...
-
-[Read more](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-colorado/#more-70625 "What Happens When Coyotes Encounter Your Dog in Colorado")
-
-The post [What Happens When Coyotes Encounter Your Dog in Colorado](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-colorado/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Coyotes Encounter Your Dog in California](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-california/)
-
-via Yard Life blog · 2026-12-03
-
-California’s relationship with coyotes is more complicated than simply sharing space with wild animals. Along the edges of Los Angeles ...
-
-[Read more](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-california/#more-70618 "What Happens When Coyotes Encounter Your Dog in California")
-
-The post [What Happens When Coyotes Encounter Your Dog in California](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-california/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Happens When Coyotes Encounter Your Dog in Florida](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-florida/)
-
-via Yard Life blog · 2026-12-03
-
-In Florida, a quiet backyard can become an unexpected meeting place for two closely related but very different canines. A ...
-
-[Read more](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-florida/#more-70609 "What Happens When Coyotes Encounter Your Dog in Florida")
-
-The post [What Happens When Coyotes Encounter Your Dog in Florida](https://ownyardlife.com/what-happens-when-coyotes-encounter-your-dog-in-florida/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

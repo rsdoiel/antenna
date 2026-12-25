@@ -1,14 +1,151 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Thu, 24 Dec 2026 14:40:40 GMT
+pubDate: Fri, 25 Dec 2026 08:16:59 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Thu, 24 Dec 2026 14:57:51 GMT
+dateModified: Fri, 25 Dec 2026 14:52:40 GMT
 itemCount: 52
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [This Week on The Analog Antiquarian](https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/)
+
+via Digital Antiquarian · 2026-12-25
+
+The Sonnets, Part 1 (127-154) I wish you happy holidays and a joyous new year! The next article will appear here in a fortnight, once I’ve recovered from far too much candy, cookies, beer, and schnapps. ;)
+
+## [Another Southern Hemisphere classic computer Christmas](https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html)
+
+via Old Ventage Computing Research · 2026-12-24
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc4aw2AV_2PNG_S94eyoKDL__d3AvSlKhzk8kIYJBu0Edttb4v0y4oBfQzOYlKxHOGJkFuJzZNlNTXItHN2Ba3t2zupRpAyX09yxQeQGuzLwZF9C4xRACAYJE5WL9f1YkHbDBCR3LPfTyq-_YkaPS9KLurkddeuoe88Aeoph9SWCW-qpNMVev5q2KhwAE/s320/PXL_20261219_224227282.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc4aw2AV_2PNG_S94eyoKDL__d3AvSlKhzk8kIYJBu0Edttb4v0y4oBfQzOYlKxHOGJkFuJzZNlNTXItHN2Ba3t2zupRpAyX09yxQeQGuzLwZF9C4xRACAYJE5WL9f1YkHbDBCR3LPfTyq-_YkaPS9KLurkddeuoe88Aeoph9SWCW-qpNMVev5q2KhwAE/s4080/PXL_20261219_224227282.jpg)
+
+You know, I could get used to this down under business of Christmas in summer, even though much of Australia is currently experiencing its coolest Christmas in years (around 20 C/68 F, so basically Christmas in Southern California but more daylight hours). Here we are again with my wife's family in regional New South Wales, where once again there is visible, tangible Christmas proof I married well:
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzkwQ4fM0l0FPsi3NhE2RZZQVXGiF6M-z_ZmEhewqAsUDiyBEozyb8bzZlOURYq8DsDqskXHgRTxSQXIvGZNj7LiMQmZOiqc9FeY8qnGrRMV_TTeC0BBboEp8IlA75rYknGOlfJRz2p4yHDMaCQhmMwgFM6MZvkTL9Hmrtni9DqSXqIVsLpXMsevFJ98/s320/PXL_20261224_091102397~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzkwQ4fM0l0FPsi3NhE2RZZQVXGiF6M-z_ZmEhewqAsUDiyBEozyb8bzZlOURYq8DsDqskXHgRTxSQXIvGZNj7LiMQmZOiqc9FeY8qnGrRMV_TTeC0BBboEp8IlA75rYknGOlfJRz2p4yHDMaCQhmMwgFM6MZvkTL9Hmrtni9DqSXqIVsLpXMsevFJ98/s4080/PXL_20261224_091102397~2.jpg)
+
+And these new additions will get on famously with the new toys and old friends to be worked on from this side of the Pacific: the Dick Smith VZ-300 a/k/a VTech Laser 310, which I have now relocated back to its native land; another go at fixing our ailing PAL Commodore 128DCR; and a new arrival — a Dick Smith Wizzard, known elsewhere as the VTech CreatiVision, with an actual CreatiVision to go with it. Let's dig in.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSh27H1y_nlxWjbEQ4OBOnhgWrFqb_LNqaMW65PensT7xy1-a9jod4sHye4hqDaFGJQxEKFAle_v_iHWDcuIVU3_FEnXAGAciQsmdlLYywPpt0Gkw1wakyVg8C9UBEHkXw8CcAvby_FAZ5ZdZBTeEpYVV2mG4o0-rO_XQITIwE1zamey2jsrEUFbprGYY/s320/PXL_20261219_224011001.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSh27H1y_nlxWjbEQ4OBOnhgWrFqb_LNqaMW65PensT7xy1-a9jod4sHye4hqDaFGJQxEKFAle_v_iHWDcuIVU3_FEnXAGAciQsmdlLYywPpt0Gkw1wakyVg8C9UBEHkXw8CcAvby_FAZ5ZdZBTeEpYVV2mG4o0-rO_XQITIwE1zamey2jsrEUFbprGYY/s4080/PXL_20261219_224011001.jpg)
+
+I got the Dick Smith VZ300 set up with my wife's old(er) HDTV, which still has analogue aerial and composite inputs, and ensures the entire house can see its munificence. This was DSE's 1985 followup to the highly successful Dick Smith VZ-200 (an 8K version of [the original VTech VZ200](https://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html) which VTech sold outside Australia and New Zealand as the VTech Laser 210) with a substantially better keyboard, a cost-reduced design by combining much of its logic into a couple custom gate arrays, and 18K of RAM divided up as 16K for BASIC and 2K video RAM for the Motorola 6847 VDG. And that means we have enough memory for those 16K-required DSE cassettes my wife got me!
+
+The VZ-300 is definitely better to use than the VZ-200 (the keyboard alone is a huge improvement), but it is not an unalloyed upgrade. Being PAL-only there was no video-related reason to preserve the 3.5795454MHz (i.e., 315/88 NTSC colourburst) CPU frequency of the VZ-200, so the VZ-300 runs slightly slower by dividing its 17.734475MHz master crystal (i.e., four times the PAL colourburst) by five to yield 3.546895MHz. VTech also missed some chances to make other meaningful upgrades: the VZ-300 has no reset button despite being a common hack by VZ-200 users, and it also still lacks support for lowercase, a serious omission given that its better keyboard makes productivity applications plausible. Such an upgrade could easily have been implemented with a switchable VDG piggyback font ROM (cf. [the Super Micro Script](https://oldvcr.blogspot.com/2026/02/the-scriptovision-super-micro-script.html), which has one). If VTech didn't want to add any extra logic to the video latch register for toggling the ROM — though we already know they didn't care _that_ much about backwards compatibility — they could have simply added a physical switch, and they didn't even do that. On the whole the VZ-300 is only as much as it needed to be and thus less than it really should have been.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsiCRUhYcz-h7IjGcCII0RsY0RAaypKXcpivq4aPs1PL9bdA5eC1Ttt0dnKQthct7TKCWtDanM81CWvfaQa9JaNXtlUBkjZPNYhXQgLmROqFzYGqa9rYIvmCau1a4VujcHUQbQwg_fVnIvu8o4Auck-dWXel_4px6j8b1zfRichxcXJNbQi1a3GuSn3NI/s320/PXL_20261220_231143475.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsiCRUhYcz-h7IjGcCII0RsY0RAaypKXcpivq4aPs1PL9bdA5eC1Ttt0dnKQthct7TKCWtDanM81CWvfaQa9JaNXtlUBkjZPNYhXQgLmROqFzYGqa9rYIvmCau1a4VujcHUQbQwg_fVnIvu8o4Auck-dWXel_4px6j8b1zfRichxcXJNbQi1a3GuSn3NI/s4080/PXL_20261220_231143475.jpg)
+
+The project here was to see if [the Bush Food Loader](https://github.com/classilla/bushfood), my cycle-counted high speed serial autoloader from our long read on [the American VTech VZ200](https://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html), would work on the lower-speed Australian VZ-300 because of its clock speed difference. That meant assembling another [BennVenn SD card loader](https://bennvenn.myshopify.com/products/vz300-sd-loader) with an expansion header, and _that_ meant a trip to Jaycar in Wagga with a shopping list. Why don't we have stores like this in the United States anymore? When I was growing up we had Radio Shack and Heathkit, and later we had Fry's, and now all we have are dropshippers and Shenzhen crap on eBay. You can't just pop down to the store most places and grab some wire and a pushbutton switch. Where did we go wrong?
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_WoePQe_rvvc4-eC_NfrHK9AsN-xo0HQ955syMG805PAasN1PTe2oV_NNOM7gPSJeztjFOAbjUtOgxNRR2fiUMT6Z2d-4GRCPPvRvg2yuNu01HHGBq-H4pPNAC06KbjkP0Kf3fWd-FpN_Bqf2X5V9estuLW2VshWYUa06Yw2pv9PiHJ3u4tnDDRC3eLg/s320/PXL_20261221_112700357~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_WoePQe_rvvc4-eC_NfrHK9AsN-xo0HQ955syMG805PAasN1PTe2oV_NNOM7gPSJeztjFOAbjUtOgxNRR2fiUMT6Z2d-4GRCPPvRvg2yuNu01HHGBq-H4pPNAC06KbjkP0Kf3fWd-FpN_Bqf2X5V9estuLW2VshWYUa06Yw2pv9PiHJ3u4tnDDRC3eLg/s4080/PXL_20261221_112700357~2.jpg)
+
+I soldered on the expansion header and wires to the ground and reset lines, connected a button to the ground and reset wires, and plugged in a USB-to-TTL serial adapter. The expansion header fortunately was wired the same way as my VZ200's.
+
+I was able to confirm it was connected properly with [the "bits" sample](https://github.com/classilla/bushfood/blob/main/bits.a80). [The "ASCII" sample](https://github.com/classilla/bushfood/blob/main/ascii.a80), which is a ASCII receive test at 300bps, indeed needed modification. On the VZ-200 with a 3.58MHz CPU, cycle-counting for 300bps is 11931 cycles per bit (rounded down), which minus the time to clock in a bit is 5953 and 5954 cycles on either side. Using this value on the VZ-300 yielded mangled characters. Recalculating for its lower clock speed, the VZ-300 should be 11822 cycles per bit, 5899 cycles per side. That worked.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg17hh0PBCuVW7Z41gzai9ODnhMkhCRiUlUiHJSKSEAuv8hyhOgzm0aBJa8Ibm56m1uQZtJLRTcR3A6-GhVQI65dNpqut7jv-vzQSPQeu81nX-MD65_9Gz4M-vcHJe00vrbmzmm43cNBnYl_x0dvAhWAZwjAx5eqt2d_5e4s6CRoqTS2vxQVEKi-hzkSyw/s320/PXL_20261221_112748715.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg17hh0PBCuVW7Z41gzai9ODnhMkhCRiUlUiHJSKSEAuv8hyhOgzm0aBJa8Ibm56m1uQZtJLRTcR3A6-GhVQI65dNpqut7jv-vzQSPQeu81nX-MD65_9Gz4M-vcHJe00vrbmzmm43cNBnYl_x0dvAhWAZwjAx5eqt2d_5e4s6CRoqTS2vxQVEKi-hzkSyw/s4080/PXL_20261221_112748715.jpg)
+
+But interestingly enough, adjustment was _not_ necessary for the Bush Food Loader. On the VZ-200, 57.6kbps is ~62.144 cycles per bit, rounded down as 19 cycles per side. For the VZ-300, this figure is ~61.578 cycles per bit. If we round that down, that would be 18 and 19 cycles per side, but subtracting that one cycle messed everything up. So I just ran it at the same speed of the VZ-200 ... and it worked. In fact, it was enough to transfer my cobbled-together version of VZ-300 Wordpro in its entirety with no errors. (My wife found Wordpro's use of inverse video to distinguish capital letters notable. How much of a difference lower case might have made!)
+
+I'm guessing that the figures are so close and the half-duplex packet nature of Xmodem conducive enough to self-synchronisation that the half-cycle difference between systems doesn't matter practically _for this application_. For other cycle-counted work, however, we've shown here we'll have to at least test both ways. At any rate, I altered the BFL documentation to say it works on the VZ-300 and pushed that along with my "ASCII" sample change to [the Github project](https://github.com/classilla/bushfood).
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrAQD9uJJm9ph4MfJ2D3oN1BYy1141erYEMcKur8ApcrterdQZ5xjJZaYJntCvch4K9A_LCq3_i-HIX3tnVf9moJ-FrV5vQDxUqfI2sZYnYXqQmpIAeTt8nkYbGTFxTvu4te-93yApeZhBYaflVVLBdrTSK6l-y8yMtrYmtrGf6qtWpOhH5r39zy_qjLc/s320/PXL_20261222_235619989.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrAQD9uJJm9ph4MfJ2D3oN1BYy1141erYEMcKur8ApcrterdQZ5xjJZaYJntCvch4K9A_LCq3_i-HIX3tnVf9moJ-FrV5vQDxUqfI2sZYnYXqQmpIAeTt8nkYbGTFxTvu4te-93yApeZhBYaflVVLBdrTSK6l-y8yMtrYmtrGf6qtWpOhH5r39zy_qjLc/s4080/PXL_20261222_235619989.jpg)
+
+The second project was to continue the long-playing, long-distance rehabilitation of this PAL Commodore 128DCR, a gift from a family member (if I could fix it) and the [best 8-bit computer Commodore ever made](https://oldvcr.blogspot.com/2023/05/refurb-weekend-commodore-128dcr.html).
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtFw7sPo4jZXi-qrLLvIfmdkwdbq_jxlrBFpKpMTXeKPqs7tDdl7avdija8dNuMbdAiIRX316aDyIyAT55DF5lt-rOiiQeIhmSWUnH7oSOPHh4rn_9WiG5H5ku50HTTE7Gf4SkJoYYG6dBcSJ1WGeX4l20ca-PN6BlPGJsMjtITn-iMiY85t7f1Y0f1c8/s320/PXL_20251009_074155753.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtFw7sPo4jZXi-qrLLvIfmdkwdbq_jxlrBFpKpMTXeKPqs7tDdl7avdija8dNuMbdAiIRX316aDyIyAT55DF5lt-rOiiQeIhmSWUnH7oSOPHh4rn_9WiG5H5ku50HTTE7Gf4SkJoYYG6dBcSJ1WGeX4l20ca-PN6BlPGJsMjtITn-iMiY85t7f1Y0f1c8/s4080/PXL_20251009_074155753.jpg)
+
+[When I first got it](https://oldvcr.blogspot.com/2024/12/a-mostly-merry-southern-hemisphere.html), it had really squirrely colour RAM that looked like bus noise and froze on any IEC serial bus access, including to the internal 1571 disk drive. The 128 dead test set looked like the above.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaJPTDy9TovZuBsMhVkCn510RGxQL0iMdpDz-EfY843gK3PsPNcEq0Nlnc2QEpMatdXHbjNDOqFZzxK1ygUyaJHteQKgOiP6uOCrjFur1KWmYjIobrat3FJZZQE7q7l-mIfZajdhaxAUIHyiELoyf9gIMYDnof1B1jht7Q0Bh6cx8tiw4N4nUbyXZPiMg/s320/PXL_20251010_114311089.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaJPTDy9TovZuBsMhVkCn510RGxQL0iMdpDz-EfY843gK3PsPNcEq0Nlnc2QEpMatdXHbjNDOqFZzxK1ygUyaJHteQKgOiP6uOCrjFur1KWmYjIobrat3FJZZQE7q7l-mIfZajdhaxAUIHyiELoyf9gIMYDnof1B1jht7Q0Bh6cx8tiw4N4nUbyXZPiMg/s4080/PXL_20251010_114311089.jpg)
+
+For the colour RAM, the obvious first suspect was the RAM chip itself. On the 128, this is an Oki 2128 2K SRAM (located on the 128DCR board at U19), their version of the 6116. [I replaced it](https://oldvcr.blogspot.com/2025/10/back-to-southern-hemisphere-commodore.html) and while the onscreen appearance became stable, it arguably looked worse.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijbL33b_bNuX94JMr0Ji1Lru9tSWEzS4jzxrnP8wBhMSjPCE0SbOlKkJyub7C2mgMvz2WpaitPOE-4wPy5dSxKff5nyGNfxIRRsSbf87e5WvuSOpDVFigv7j8tjcud3WxExpAQ5f7Tpdv50Dpxe8-2hyC5fvFNBoLqyDJlCT2GE34Q3L2h9nywO_ZRniY/s320/PXL_20261219_065915899~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijbL33b_bNuX94JMr0Ji1Lru9tSWEzS4jzxrnP8wBhMSjPCE0SbOlKkJyub7C2mgMvz2WpaitPOE-4wPy5dSxKff5nyGNfxIRRsSbf87e5WvuSOpDVFigv7j8tjcud3WxExpAQ5f7Tpdv50Dpxe8-2hyC5fvFNBoLqyDJlCT2GE34Q3L2h9nywO_ZRniY/s4080/PXL_20261219_065915899~2.jpg)
+
+I took the 2128 back to test it since I hadn't verified it was working, and of course it was fine, so that wasn't the (entire) problem. [The schematics](http://ftp.zimmers.net/anonftp/pub/cbm/schematics/computers/c128/) show two closely associated chips at U56, a 74LS74 flip-flop controlled by the MMU that controls its chip select and output enable lines, and a 4066 quad analogue switch at U20 that switches colour RAM onto the low four data lines when enabled. I brought over (tested!) samples of both. Another less likely possibility was the 74F205 octal bus transceiver at U55, but I don't have any of those in stock right now.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh368YHckfknPCXsqPE81JUjLgDdusn2577DX1WB9Kaz8Hql3v-5TnU1qBjiPQepwzW-CYdHmhp-IfAUwXLuWMyIhf-MvW3m_MKbgPrLgHntlKbHS14k9nePSWGRs0k-7TXwhX8oFUMOtjIcLz_UIdjk2ZwRL8Bz1bjTz0rZxrhcjC40JsZe7XlqOHU71g/s320/PXL_20261219_070744475~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh368YHckfknPCXsqPE81JUjLgDdusn2577DX1WB9Kaz8Hql3v-5TnU1qBjiPQepwzW-CYdHmhp-IfAUwXLuWMyIhf-MvW3m_MKbgPrLgHntlKbHS14k9nePSWGRs0k-7TXwhX8oFUMOtjIcLz_UIdjk2ZwRL8Bz1bjTz0rZxrhcjC40JsZe7XlqOHU71g/s4080/PXL_20261219_070744475~2.jpg)
+
+The very useful [Pictorial C64 Fault Guide](https://www.pictorial64.com/) has a fault not unlike what we're seeing here [for the 64's 4066](https://www.pictorial64.com/fault.htm?id=u16_1) (the 74LS74 is specific to the 128), so I decided to start with that one.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ_9tP_FcsnTpPwFn-BE44YRkVnXUfX0cDuphBdnwkSFe1Jk4kkMp2ltZvnyKaxDMSYeCbO8AhuVx3lhWwxvdJHZjW5FmMZYrZsQcahwo39pre02jp-utowoJIrdFhmRPhycdCzhNOZdb_QnKLKest5hNLvshd3WM3Nr9ckfgPqBVjgF6k8cH1MHfgTgw/s320/PXL_20261219_102841588.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ_9tP_FcsnTpPwFn-BE44YRkVnXUfX0cDuphBdnwkSFe1Jk4kkMp2ltZvnyKaxDMSYeCbO8AhuVx3lhWwxvdJHZjW5FmMZYrZsQcahwo39pre02jp-utowoJIrdFhmRPhycdCzhNOZdb_QnKLKest5hNLvshd3WM3Nr9ckfgPqBVjgF6k8cH1MHfgTgw/s4080/PXL_20261219_102841588.jpg)
+
+I don't know what I did wrong this time, but I lifted an incredible number of traces trying to get the 4066 out and a socket in. This required multiple bodge wires on the underside which I'm too embarrassed to show you. I also forgot to bring the 2128 back with me so I had to use a real 6116 that I happened to have here. Still, both chips are in, and both chips' connectivity matches the schematic.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinPSEUmj4ePKGoY28wp_6a76W8ccc8Eyi-z2ZxYYPdnF3gW1YQdXuiVvwKlGR_sGFiyJgUHR-GoNc-a0S1A_5OiP01YISK_B9EErUoV25J3UZSF5i8SyKTwQ-1NQWuVLd0rD7D2smtGbaccDB4VdTCLDoDXlhH-OqiT6eJ-ev96sOt4wgKDYqXNnKbTPs/s320/PXL_20261219_121236421.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinPSEUmj4ePKGoY28wp_6a76W8ccc8Eyi-z2ZxYYPdnF3gW1YQdXuiVvwKlGR_sGFiyJgUHR-GoNc-a0S1A_5OiP01YISK_B9EErUoV25J3UZSF5i8SyKTwQ-1NQWuVLd0rD7D2smtGbaccDB4VdTCLDoDXlhH-OqiT6eJ-ev96sOt4wgKDYqXNnKbTPs/s4080/PXL_20261219_121236421.jpg)
+
+And the payoff? A clean display and a good test for colour RAM. I therefore conclude that both chips had failed, and with their replacement our video problems appear to be solved.
+
+Now for the CIAs, which the dead test cartridge still claims are bad. I don't believe it for CIA #1 because the timer, IRQ, keyboard and joystick tests were fine, and if it marked it bad because of some irregularity with the lines CIA #1 exposes on the user port, I don't particularly care about that.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguYw8ooRGVw7_rYrd7MIdH4T4FRTL49IF1HCY_WlvgMo0lvcirXc-bjmlQ6k1gyXzTorAH5P_kSqcRKJzPAKchiqz0NYTpKlowb31025y1wnaygdJ3Nm_C5Dz9Mqt3keLbLLcNvkjpH79Hermz2NNI2eQf55KXkol8rj44Dz5oU6kPbiD0u5JTGNhZwTA/s320/PXL_20261223_060943888~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguYw8ooRGVw7_rYrd7MIdH4T4FRTL49IF1HCY_WlvgMo0lvcirXc-bjmlQ6k1gyXzTorAH5P_kSqcRKJzPAKchiqz0NYTpKlowb31025y1wnaygdJ3Nm_C5Dz9Mqt3keLbLLcNvkjpH79Hermz2NNI2eQf55KXkol8rj44Dz5oU6kPbiD0u5JTGNhZwTA/s4080/PXL_20261223_060943888~2.jpg)
+
+However, it might be right for CIA #2 (at U4). On the one hand, the VA14/15 VIC-II banking bits _are_ working correctly; in C64 mode I can switch to a hi-res screen at $5c00/$6000 with `POKE 53272,120:POKE 56576,6:POKE 53265,59` and clear and manipulate the screen normally. On the other, even with the internal 1571's ROM pulled and its ATN pin clipped, the machine still hangs on accessing any IEC serial device — even one that isn't present.
+
+When I check CIA #2 Port A (i.e., 56576, $dd00) from C64 mode, the normal value should be 151: VIC bank 0 (bits 0 and 1 set), clock on bit 4 set and data on bit 7 high. If you change 56576 to 255 and `PEEK()` it, you get 63, for VIC bank 0, user port M, and clock and serial data outputs high (but inputs low); `POKE` ing it to 3 yields 195. Here, the startup value is 23: VIC bank 0, but user port M also set _and_ clock, but not data. `POKE 56576,255` yields the expected 63, but `POKE 56576,3` yields three, not 195.
+
+Testing the IEC port with a multimeter, `POKE 56576,3` reads +5V on ATN, 0V on clock and +5V on data; `POKE 56576,255` reads 0V on ATN, 0V on clock and +5V on data. However, all three of those lines go through U30, a 74LS06 hex inverter. I modified the dead test user port dongle to expose an accessible wire from pin M, which is directly connected to PA2 on CIA #2. On startup that pin is +5V, as predicted from the value 23, but _both_ 255 and 0 make it 0V. `POKE` ing it to 23 makes it +5V again. That kind of inconsistent behaviour suggests the CIA itself is busted, since there's nothing between that pin and the user port, not even a diode or pull-up.
+
+I think I'm going to have to bite the bullet and replace the CIA, which isn't going to be fun _at all_ to extract and I don't have one handy here anyway, but I'm also wondering if the 74LS06 is shot too. Unfortunately both of these chips are very hard to debug in a running 128D(CR) because the power supply sits right over them. I'll track down working samples of both for the next trip. Jaycar has a hot air rework station on sale so I shouldn't need to schlep one over in my luggage. Anyone know if it's any good?
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfDMDSATQ3fAyelgaYaUrXyfT7pIdLFvifnKjykoQ8gplYCT70gWHcReM7yhusMfdTwiiQPlGvfjxBj-_Z0x-EusJLqIPL_bAzewJpapj5YFIUO7k8aGaV2DgR41sLT9QLeYrYbLxbtGveLjUGxn-C-6etS2T5DmGUYubR6VC17xWqy6pypSDhpZ_6n7I/s320/PXL_20261218_083225819.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfDMDSATQ3fAyelgaYaUrXyfT7pIdLFvifnKjykoQ8gplYCT70gWHcReM7yhusMfdTwiiQPlGvfjxBj-_Z0x-EusJLqIPL_bAzewJpapj5YFIUO7k8aGaV2DgR41sLT9QLeYrYbLxbtGveLjUGxn-C-6etS2T5DmGUYubR6VC17xWqy6pypSDhpZ_6n7I/s4080/PXL_20261218_083225819.jpg)
+
+The third project was a new arrival: a Dick Smith Wizzard, in its box, their rebadge of the VTech CreatiVision. The Wizzard/CreatiVision was a then-unusual pairing of a 2MHz 6502 CPU and a TMS9929 VDP, the 50Hz PAL version of the Texas Instruments 9918A (and TI SN76489AN sound chip). The 9918(A) is well-known for its complete ownership of video memory; there is no memory-mapped direct access, and all VRAM reads and writes must go byte-by-byte through its two control ports. While lately the 6502 and 9918A have become a more popular combination due to NOS chips and clones like the F18A, back in the day the Z80 was a far more common companion (e.g., MSX, ColecoVision/ADAM), even though the VDP's port method greatly constrained access to video RAM. None of the major 6502 machines (Commodore, Apple, Atari, Acorn) ever used the chip contemporarily except in various uncommon add-ons. For yours truly, the 9918A is very familiar to me as the video chip in my beloved [Tomy Tutor](https://oldvcr.blogspot.com/search/label/tomy%20tutor), which strongly derives from the unreleased TI 99/8.
+
+This Wizzard was already known to have video defects, for which I strongly suspected bad VDP RAM, but the fact it powered up at all suggested the power supply was good (a wackjob wallwart taking mains 50Hz 240VAC and emitting 9VAC at 1A and 16VAC at 250mA that I'd prefer not to [build from scratch](https://ilike8bits.com/power-supply-build-for-the-creativision/)). We already know from [our VZ200 article](https://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html) just how craptastic VTech logic boards of the era were and I wasn't relishing working on this one, so I also bought a pig-in-a-poke CreatiVision with no power supply to see if it worked (or to use for parts). The Wizzard didn't come with a manual, but it did come with a mess of cartridges, and the controllers looked like they were in good shape. I also found the BASIC cartridge for it.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUeBeO8YT69WsBOsd7nEGddrkv9n3qrG1yD2BitvA2crYCFg8hA3mKQ9F92VzZsPrU68O4UcGehKN5K5ibfUU2Kz8syz5yCKvTCrm3hwc2aMhW87AIe1pls1msIvklofejQcpP87jES6VEL4WP2Rbe6Ts0cxQcCWX8u1Hk3FUCrC1QrcguZbnFfy1dwiY/s320/PXL_20261218_091801335.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUeBeO8YT69WsBOsd7nEGddrkv9n3qrG1yD2BitvA2crYCFg8hA3mKQ9F92VzZsPrU68O4UcGehKN5K5ibfUU2Kz8syz5yCKvTCrm3hwc2aMhW87AIe1pls1msIvklofejQcpP87jES6VEL4WP2Rbe6Ts0cxQcCWX8u1Hk3FUCrC1QrcguZbnFfy1dwiY/s4080/PXL_20261218_091801335.jpg)
+
+This is what the Wizzard did (here with _Crazy Chicky_), consistent with its description from the seller, so this is not a reflection on them. This _could_ be a bad 9918A, but I'm still betting on video RAM, and I'll show you stronger proof in a moment. The Wizzard has no composite output and emits strictly on Australia VHF channel 1, which fortunately this TV accepts.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7pPKmzr0492Z6a2LFa5IhsWQgxGV0lums1dAbqZZNF67U1BCl2BOSQZyQpHrZL572NnLxuZ19MPvRuelm9JhTfUZuyxskT3S1AXITfRmfFyo_ivT8d5BQa38olxGmNoHLR-HkAxLXUvcZi5lJABYa5A8ohL3-zD44jmg2kYWS_2acsGManqPhhHr90rY/s320/PXL_20261218_095647681~2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7pPKmzr0492Z6a2LFa5IhsWQgxGV0lums1dAbqZZNF67U1BCl2BOSQZyQpHrZL572NnLxuZ19MPvRuelm9JhTfUZuyxskT3S1AXITfRmfFyo_ivT8d5BQa38olxGmNoHLR-HkAxLXUvcZi5lJABYa5A8ohL3-zD44jmg2kYWS_2acsGManqPhhHr90rY/s4080/PXL_20261218_095647681~2.jpg)
+
+But the CreatiVision didn't do anything other than play a tone, emit a carrier signal (on a different channel, indicating it's not an Aussie unit), and just sit there. I cracked it open as shown. The 16K of video RAM is the eight 4116 16Kx1 DRAMs on top (Hitachi HM4716AP clones). Other points of interest include the same TBA 520 colour encoder we saw in the VZ200, the same sort of voltage-regulator-on-heat-sink nonsense across the top, the ASTEC RF modulator with detachable cord and inputs we should be able to tap, and more of those miserably cheap cardboard washers. Near the bottom we see the SN76489AN sound chip, 6821 PIA (Hitachi HD6821 clone) for the controller inputs, an NEC D2716D EPROM containing the "BIOS," and two 2114 SRAMs making up the 1K used by the 6502 for zero page, stack and work RAM.
+
+Interestingly the 6502 is socketed _but glued in place_, a new reason for VTech to burn in hell, while the 9929 is heatsinked, glued _and_ soldered in. I did peel off the glue and managed to swap CPUs with the Dick Smith, but this didn't make a difference, suggesting it's not at fault. Since I got a carrier signal and an organized audio tone on the TV, I'm thinking the 9929 is probably okay too, so as a first guess I'm leaning towards one or both of the 2114s or possibly the system EPROM. (Unfortunately "Leaded" Mike "Solder"'s [DerivaVision](https://www.leadedsolder.com/2023/10/03/creativision-clone-v1.html) is NTSC and doesn't use the controllers, so it wouldn't be a direct board-swap substitute.)
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinSM68EsYmn7Kh2B7aELOj6jrAwb1ghgtEIPNurkDdVwk_3SgaPeUwEttcLQ4VWngCmjLCr5jTiYu_NznzwM-hykIiSWC0fBAdhS14Q0AfWfpsFM7oKpdrL5mZYVMx4RrGEZXwyHo5sbFjDHJuUzY0yNcLoMT-rs-lmn2FxDIOIn1lDcYwF8yC5CDlTZo/s320/PXL_20261218_093837916.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinSM68EsYmn7Kh2B7aELOj6jrAwb1ghgtEIPNurkDdVwk_3SgaPeUwEttcLQ4VWngCmjLCr5jTiYu_NznzwM-hykIiSWC0fBAdhS14Q0AfWfpsFM7oKpdrL5mZYVMx4RrGEZXwyHo5sbFjDHJuUzY0yNcLoMT-rs-lmn2FxDIOIn1lDcYwF8yC5CDlTZo/s4080/PXL_20261218_093837916.jpg)
+
+That's why the Wizzard could be an easier repair, since the 6502 can start up and games appear to work, just garbled. Dick Smith stuck the VRAM under a can (grr) but with this actual screen photograph of CreatiVision BASIC we should be able to guess which bit is bad. Hint: the text isn't some obscure Slavic language and should read "CREATIVISION BASIC BY VTL COPYRIGHT 1983" and then "PRINT 5." Post your guesses in the comments. If you get stuck, run the following Perl script, but no glory for you, cheater!
+
+```
+#!/usr/bin/perl
+
+@right = map { ord }
+        split(//, "CREATIVISION BASIC BY VTL COPYRIGHT 1983 PRINT 5");
+@wrong = map { ord }
+        split(//, "CRAAPIRISIKJ BASIC BY RPH CKPYRICHP 1983 PRIJP 1");
+
+foreach(@right) {
+        $j = shift @wrong;
+        printf("%08b %c %c %08b\n", $_, $_, $j, $j);
+}
+
+```
+
+Armed with this we can continuity-test the 9929's data bus lines and find out which chip has which bit. I'd do this now but I need to order some 4116s. Once we fix that, I can get into that book she got me.
+
+Finally, we'll close with some _Simpsons_-themed Telstra telephone booths.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-hKLzCx0ja8TPwl8jEaiYLlPNmExSAYTy4ptLLeL8i9pW_iPBLVHcje8gbaK-jwogNUKWP0IS7NqnuqX9iXjha9U5c7sjtm0sPYwQ8QtKgPKeZWDksoGsCw3eLKVURi-XNsLsL16QOaX6a1uZes0zOmp1oRJXHdvbI8rFwOhAmxe9gqTYnOWCiA7Qo5M/s320/PXL_20261222_012947025.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-hKLzCx0ja8TPwl8jEaiYLlPNmExSAYTy4ptLLeL8i9pW_iPBLVHcje8gbaK-jwogNUKWP0IS7NqnuqX9iXjha9U5c7sjtm0sPYwQ8QtKgPKeZWDksoGsCw3eLKVURi-XNsLsL16QOaX6a1uZes0zOmp1oRJXHdvbI8rFwOhAmxe9gqTYnOWCiA7Qo5M/s4080/PXL_20261222_012947025.jpg)
+
+Magpies vs. Moleman!
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieCrcgV48Ea7Sm10CgLpaHmbfvIY0nFbMihNfsaaZfri7PSEd_FOJwS6L-12dt2KZuRHHZSQi_Z_HKHzfxktgTIsGa-TT2yfjCAZAcmtoaNJXFTruoOVc9sEyzUajcJzVKzx2sWdBOHcpbw0XHCk5d7PkDG3ns3XROKeLJx0ynIsOVV3-vWyCjaT9qV6Y/s320/PXL_20261218_232545997.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieCrcgV48Ea7Sm10CgLpaHmbfvIY0nFbMihNfsaaZfri7PSEd_FOJwS6L-12dt2KZuRHHZSQi_Z_HKHzfxktgTIsGa-TT2yfjCAZAcmtoaNJXFTruoOVc9sEyzUajcJzVKzx2sWdBOHcpbw0XHCk5d7PkDG3ns3XROKeLJx0ynIsOVV3-vWyCjaT9qV6Y/s4080/PXL_20261218_232545997.jpg)
+
+However, this Sideshow Bob one is my favourite. Die bot, die.
+
+[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-F5xTH2u0bQyR56goYnLnY5nHcVSOGF_ZKwXjFAexhY1_iECr46faBxj58_buyj8pOl_ijk8sZ6zQt9v6Cx26wzeHZuzYELEShSq3FOEFyj2nombUtGEiUZREuWUVD5sT1BbLkWVFJVwjnHWEUkmUJ38J_oZytE1cVgrL3R5JRsBL8hmpIAoDOAinKd0/s320/PXL_20261220_064845565.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-F5xTH2u0bQyR56goYnLnY5nHcVSOGF_ZKwXjFAexhY1_iECr46faBxj58_buyj8pOl_ijk8sZ6zQt9v6Cx26wzeHZuzYELEShSq3FOEFyj2nombUtGEiUZREuWUVD5sT1BbLkWVFJVwjnHWEUkmUJ38J_oZytE1cVgrL3R5JRsBL8hmpIAoDOAinKd0/s4080/PXL_20261220_064845565.jpg)
+
+Merry Christmas to those of you who celebrate it, and a very happy holiday to all, especially to those who have and continue to support the blog. Your kindness is almost as good a gift as hers.
+
+## [b.log 2026/12/24 - Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.](https://heyrick.eu/blog/entry/20261224)
+
+via Richard Murray's blog · 2026-12-24
+
+Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.
 
 ## [R-Comp release two new Pi 5-based systems](https://www.riscository.com/2026/r-comp-two-new-pi-5-systems/)
 
@@ -30,7 +167,7 @@ If you are looking for a last minute Christmas present, R-Comp have released a r
 
 ## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
 
-via Richard Murray's blog · 2026-12-22
+via Richard Murray's blog · 2026-12-22, updated 2026-12-24
 
 Parrot shower.
 
@@ -42,7 +179,7 @@ A new version of Impression has been released by RISC OS Developments, and it’
 
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21, updated 2026-12-22
+via Richard Murray's blog · 2026-12-21, updated 2026-12-24
 
 TeaCompress a little harder, Presents!
 
@@ -66,7 +203,7 @@ Many thanks to Rob for the scoop on new Prophet release and reminder of the exce
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-22
+via Richard Murray's blog · 2026-12-20, updated 2026-12-24
 
 TeaCompress, Gimp weirdness.
 
@@ -499,7 +636,7 @@ via FreeDOS News · 2026-12-19
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-22
+via Richard Murray's blog · 2026-12-19, updated 2026-12-24
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -511,7 +648,7 @@ Bei diesem Blog-Post-Titel werden die Älteren denken: ah ja, damals „Levellin
 
 ## [Baldur’s Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 
-via Digital Antiquarian · 2026-12-18, updated 2026-12-19
+via Digital Antiquarian · 2026-12-18, updated 2026-12-25
 
 This article tells part of the story of the Infinity Engine games. Baldur’s Gate II was a classic case of scoping just running out of control. It got content packed in and packed in and packed in, because we were always adding stuff. If you had this area, it was, like, “Well, fill it up \[…\]
 
@@ -523,13 +660,13 @@ Many thanks to Andy for introducing us to AndroLink. (It's not too late to send 
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-22
+via Richard Murray's blog · 2026-12-17, updated 2026-12-24
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-24
+via Linux Magazine · 2026-12-17, updated 2026-12-25
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -541,13 +678,13 @@ Many thanks to Sprow for flagging up the latest Desk library release.(It's not t
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-22
+via Richard Murray's blog · 2026-12-16, updated 2026-12-24
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-24
+via Linux Magazine · 2026-12-16, updated 2026-12-25
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -559,7 +696,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-24
+via Linux Magazine · 2026-12-14, updated 2026-12-25
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -571,13 +708,13 @@ Many thanks to Anton Reiser for taking time out from working on a new version of
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-22
+via Richard Murray's blog · 2026-12-12, updated 2026-12-24
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-22
+via Richard Murray's blog · 2026-12-11, updated 2026-12-24
 
 TeaBASIC v0.11.
 
@@ -607,7 +744,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-24
+via Linux Magazine · 2026-12-09, updated 2026-12-25
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -643,7 +780,7 @@ If you are involved in software development in any way on or for RISC OS, your n
 
 ## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
 
-via Richard Murray's blog · 2026-12-07, updated 2026-12-22
+via Richard Murray's blog · 2026-12-07, updated 2026-12-24
 
 Last night did not go as planned, You couldn't make this up.
 
@@ -661,13 +798,13 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06, updated 2026-12-22
+via Richard Murray's blog · 2026-12-06, updated 2026-12-24
 
 TeaBASIC v0.10, Winter cold.
 
 ## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
 
-via Richard Murray's blog · 2026-12-05, updated 2026-12-22
+via Richard Murray's blog · 2026-12-05, updated 2026-12-24
 
 More bugs quashed, Church of England appointments, Big Town.
 
@@ -679,13 +816,13 @@ Here are some of the things that I spotted which happened in the RISC OS Open so
 
 ## [LaunchBox Launches for Linux](http://www.linux-magazine.com/Online/News/LaunchBox-Launches-for-Linux)
 
-via Linux Magazine · 2026-12-04, updated 2026-12-24
+via Linux Magazine · 2026-12-04, updated 2026-12-25
 
 The console-like game launcher is finally coming to Linux to make running games on the open source OS even easier.
 
 ## [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/)
 
-via Digital Antiquarian · 2026-12-04, updated 2026-12-19
+via Digital Antiquarian · 2026-12-04, updated 2026-12-25
 
 This article tells part of the story of the Infinity Engine games. Sometimes games become a little overwhelming. I remember when I turned on Baldur’s Gate II, I went, “Oh, my gosh.” There was so much to choose from right out of the chute. Perhaps because I’m involved in so many different things, my attention \[…\]
 
@@ -694,22 +831,4 @@ This article tells part of the story of the Infinity Engine games. Sometimes gam
 via Icon Bar, RISC OS News · 2026-12-04
 
 Christmas starts early for RISCOSbits customers with 12 days of special festive offers.
-
-## [Linux Mint 27 Beta Available for Testing](http://www.linux-magazine.com/Online/News/Linux-Mint-27-Beta-Available-for-Testing)
-
-via Linux Magazine · 2026-12-03, updated 2026-12-24
-
-The latest Linux Mint iteration is ready for testing, with a potential future surprise for those who'd prefer an alternative desktop.
-
-## [WROCC December 2026 meeting - Andrew Youll](http://www.iconbar.com/comments/rss/news2438.html)
-
-via Icon Bar, RISC OS News · 2026-12-03
-
-WROCC's December speaker was Andrew Youll making his debut.
-
-## [RISC OS 'Advent' Calendar 2026 - Michael Grunditz goes 64bit](http://www.iconbar.com/comments/rss/news2430.html)
-
-via Icon Bar, RISC OS News · 2026-12-03
-
-Many thanks to Michael Grunditz for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 

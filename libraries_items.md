@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Wed, 23 Dec 2026 16:26:41 GMT
 aggregateOf: "libraries.md"
-dateModified: Thu, 24 Dec 2026 14:55:56 GMT
-itemCount: 75
+dateModified: Fri, 25 Dec 2026 14:51:34 GMT
+itemCount: 68
 generator: antenna/0.2.3
 ---
 
@@ -80,7 +80,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-24
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-25
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -126,7 +126,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-24
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-25
 
 A monthly guide to writing on records, evidence and AI
 
@@ -319,7 +319,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-24
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-25
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -365,7 +365,7 @@ The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
-via Invest In Open · 2026-12-14, updated 2026-12-18
+via Invest In Open · 2026-12-14, updated 2026-12-23
 
 Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
 
@@ -379,7 +379,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-24
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-25
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -534,7 +534,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-24
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-25
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -833,102 +833,4 @@ via Scholarly Kitchen · 2026-12-04, updated 2026-12-18
 Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
 
 The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/)
-
-via Library Jounral · 2026-12-03, updated 2026-12-11
-
-Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote \[…\]
-
-The post [NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon](https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/)
-
-via Library Jounral · 2026-12-03, updated 2026-12-09
-
-From Rutgers University: More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support. The researchers, who examined how people use artificial intelligence (AI) in their daily lives, also found people rarely challenge the generative AI chatbot’s answers to questions involving politics, government and law. In an analysis \[…\]
-
-The post [What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)](https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/)
-
-via Library Jounral · 2026-12-03, updated 2026-12-09
-
-From Agence France Presse (AFP): Sketches and other documents used during the creation of global video game phenomenon “GTA VI” are set to join original manuscripts from France’s best-known authors and other literary treasures in the French National Library, the institution announced Thursday. The developer of Grand Theft Auto VI, Rockstar Games, has agreed to \[…\]
-
-The post [Hugo, Camus… GTA? French National Library (BnF) Expands Collection](https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/)
-
-via Library Jounral · 2026-12-03, updated 2026-12-08
-
-From STM: New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid \[…\]
-
-The post [Markers of Trust and Authority in Online Academic Sources (New Report From STM)](https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/)
-
-via Scholarly Kitchen · 2026-12-03, updated 2026-12-18
-
-Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected.
-
-The post [The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027](https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/)
-
-via Library Jounral · 2026-12-03, updated 2026-12-08
-
-From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid \[…\]
-
-The post [Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027](https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Better grants metadata: what's new in our 0.3.0 schema](https://www.crossref.org/blog/better-grants-metadata-whats-new-in-our-0.3.0-schema/)
-
-via Crossref Blog · 2026-12-03
-
-We’re ending 2026 with our second schema release of the year: version 0.3.0 of our community-designed grants schema. It adds some new metadata elements, and the biggest change is to how we record the people and organizations that receive a grant.
-
-### Grant recipients
-
-Earlier versions of our grants schema recorded ‘investigators’ in the project metadata. We’ve reworked this section to capture more about grant recipients and to answer a few questions clearly.
-
-### Who is awarded a grant?
-
-Grants are often awarded to investigators, but they can also go to organizations as beneficiaries of a project. Some funders also need to keep recipients anonymous, for data privacy or other reasons.
-
-### What is the recipient’s relationship to the project?
-
-Recipients can hold several roles: `investigator`, `lead investigator` and `co-lead investigator`. Version 0.3.0 adds `beneficiary`, for organizations and individuals who receive a grant but aren’t investigators on the project. We previously allowed one role per person; as with our [5.5 input schema update](https://doi.org/10.64000/6xx3c-nmp80), each recipient can now have multiple roles, and each role can have an optional date range. Together, these capture a recipient’s relationship to a project in much more detail.
-
-The new model also makes it easy to add roles as they emerge through community consultation and engagement.
-
-### What about names?
-
-We’ve retired our long-standing given name and surname structure in favor of a more flexible one. It aims to strike a balance between what’s needed to identify a person or organization and the full complexity of how names are made up.
-
-Marking up a name in metadata forces members to decide which part goes in which field, and sometimes which name or script to use. The new recipient section allows more flexible names, as well as multiple alternative names. The model is described in our [support documentation](https://www.crossref.org/documentation/schema-library/markup-guide-record-types/grants/), and we’ll apply it to future input schema updates so that publications and other records can follow the same approach.
-
-### What about confidentiality?
-
-We’ve added support for anonymous recipients. Many funders are prohibited from sharing recipient names for privacy or legal reasons, and for older grants, reliable recipient metadata may simply not exist. Each anonymous recipient carries a type that gives the reason no name is provided: `unknown`, `confidential` or `other`.
-
-### Project IDs
-
-Grant records include metadata about the project or projects a grant funds, so we’ve added support for project identifiers such as the [Research Activity Identifier (RAiD)](https://www.raid.org/). Including a RAiD helps identify and disambiguate a project, and connects it to the wider Research Nexus of open metadata and relationships.
-
-### Grant statements
-
-We’ve added an optional narrative section for acknowledgement, funding and conflict of interest statements. Statements are repeatable, so they can be provided in multiple languages. Funder members can use this section for any statements they want to include with their grants metadata, and it’s something downstream users of our open metadata, such as discovery, assessment and analytics tools, have asked for often.
-
-### Other changes
-
-We’ve also added a new funding type, `sponsorship`, requested by our grant-giving members. These include not just foundations and government agencies but also [universities, who support research too](https://www.researchagenda.news/articles/universities-need-to-claim-their-place-in-the-research-fundi.html).
-
-### Getting started
-
-If you’re ready to move to the new schema version, see our [migration guide](https://docs.google.com/document/d/1is_SlzwSubVpLAIE2WGnGbTvRHyTTS9Rc65eIqtF-h8/view).
-
-The 0.3.0 release is the biggest revision to our grants schema since it [launched in 2019](https://doi.org/10.64000/5aqjf-h7351). More flexible recipient roles and names, RAiDs for projects, and grant statements let funders describe their grants more completely and accurately, and connect them more reliably to other research objects, all available for reuse through our open APIs.
-
-Thank you to our [Funder Advisory](https://www.crossref.org/working-groups/funders/) and [Metadata Advisory](https://www.crossref.org/working-groups/metadata-advisory) groups for shaping this release. Questions or feedback? Join the conversation by commenting below or contributing on our [community forum](https://community.crossref.org).
 
