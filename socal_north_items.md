@@ -1,14 +1,44 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Fri, 25 Dec 2026 14:00:00 GMT
+pubDate: Sat, 26 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Fri, 25 Dec 2026 14:52:49 GMT
-itemCount: 278
+dateModified: Sat, 26 Dec 2026 14:50:06 GMT
+itemCount: 275
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [How to hack the Rose Parade: Alternative transport, late arrival and more ideas](https://laist.com/news/los-angeles-activities/rose-parade-hacks-tips-pasadena)
+
+via The LAist · 2026-12-26
+
+As someone who’s attended the Rose Parade dozens of times, I have tips to help you make the most of the day.
+
+## [Girl Scout cookies for dogs are coming in January. A Seal Beach police dog already approves](https://laist.com/news/food/girl-scout-cookies-for-dogs-coming-in-january)
+
+via The LAist · 2026-12-26
+
+Girl Scouts are expanding into dog cookies. Get yours this cookie season.
+
+## [A storm could soak SoCal by New Year's Day](https://laist.com/news/climate-environment/a-storm-could-soak-socal-by-new-years-day)
+
+via The LAist · 2026-12-26
+
+The National Weather Service says it’s too early to tell how much we could get and when,
+
+## [This teacher of the year built a tool to ensure each student got the help they needed](https://laist.com/news/education/long-beach-teacher-of-the-year-deniseramirez-a-nguiano)
+
+via The LAist · 2026-12-25
+
+Ramirez Anguiano is being honored as the Long Beach Unified School District’s Teacher of the Year.
+
+## [Warning period's over, folks. Some of LA’s new speed cameras will issue tickets Saturday](https://laist.com/news/transportation/la-speed-camera-tickets-start-christmas-weekend)
+
+via The LAist · 2026-12-25
+
+The warning period is ending for 26 of the speed cameras.
 
 ## [11 new California laws parents and educators should know about in 2027](https://laist.com/news/education/11-new-california-laws-parents-and-educators-should-know-about-in-2027)
 
@@ -1060,7 +1090,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-25
+via Vandenberg Base News · 2026-12-15, updated 2026-12-26
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1080,7 +1110,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-25
+via Vandenberg Base News · 2026-12-14, updated 2026-12-26
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1370,7 +1400,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-25
+via Vandenberg Base News · 2026-12-10, updated 2026-12-26
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1632,7 +1662,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-25
+via Vandenberg Base News · 2026-12-08, updated 2026-12-26
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1714,7 +1744,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-25
+via Vandenberg Base News · 2026-12-07, updated 2026-12-26
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1790,7 +1820,7 @@ Mike Waltz, who left a top national security post last year after he added a jou
 
 ## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
 
-via Vandenberg Base News · 2026-12-05, updated 2026-12-25
+via Vandenberg Base News · 2026-12-05, updated 2026-12-26
 
 U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
 
@@ -1821,56 +1851,4 @@ The post [Update on the Bouquet Canyon Business Assistance Grant Program](https:
 via The LAist · 2026-12-05
 
 Workers could strike any time as negotiations continue.
-
-## [Meet 5 of the new city leaders transforming Orange County politics](https://laist.com/news/politics/meet-5-of-the-new-city-leaders-transforming-orange-county-politics)
-
-via The LAist · 2026-12-04
-
-And here's what to watch for in their new terms.
-
-## [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured)
-
-via L. A. Taco · 2026-12-04, updated 2026-12-13
-
-For three days, Rafael Flores Martinez's wife did not know where her husband was. She even searched nearby hospitals, trying to locate him.
-
-The post [ICE Watch: Injured While Trying to Protect a Fellow Detainee, His Family Struggled To Get Answers](https://lataco.com/ice-watch-adelanto-detainee-injured) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Cal State faculty say strike begins February 1 if there’s no new contract](https://laist.com/news/education/cal-state-faculty-say-strike-begins-february-1)
-
-via The LAist · 2026-12-04, updated 2026-12-08
-
-Around 97% of the union voted to authorize a strike.
-
-## [Back Again – Build your FY28 Metro Budget!](https://thesource.metro.net/back-again-build-your-fy28-metro-budget/)
-
-via The Source MTA blog · 2026-12-04, updated 2026-12-22
-
-As an LA County resident, you should have a say in where transit dollars are spent. The  FY28 My Metro Budget Activity is back, giving you the opportunity to share your priorities for the upcoming fiscal year.   Safety and security?  Service?  Cleaning?  These spending priorities and more are on the Activity for you to decide. \[…\]
-
-## [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza)
-
-via L. A. Taco · 2026-12-04, updated 2026-12-11
-
-Plus fish and chips with a nori twist, Armenian shawarma in the Valley, and a new European-Californian restaurant by a Guatemalan, Grammy-winning sound-man.
-
-The post [L.A.’s Best ‘Secret Pizza’ Pop-Up Opens On La Brea With Mezcal and Marscapone Pies](https://lataco.com/weekend-eats-secret-pizza) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm](https://laist.com/news/housing-homelessness/unhoused-callers-211-la-shelter-hotline-wait-times-winter-storm)
-
-via The LAist · 2026-12-04, updated 2026-12-05
-
-211LA received around 5,000 calls on Monday and Tuesday as a dangerous storm hit Los Angeles.
-
-## [A 30-foot wall of trash looms in the Mojave Desert. Why won’t anyone clean it up?](https://laist.com/news/climate-environment/adobe-mountain-dumping-desert-antelope-valley)
-
-via The LAist · 2026-12-04, updated 2026-12-07
-
-Unsanctioned dumpsites have fouled the Antelope Valley for decades. Officials have been slow to intervene, saying they have limited tools to stop dumpers.
-
-## [Go Metro to Botas y Rave in the Park and the best December events in Los Angeles: December 4-6](https://thesource.metro.net/go-metro-to-botas-y-rave-in-the-park-and-the-best-december-events-in-los-angeles-december-4-6/)
-
-via The Source MTA blog · 2026-12-04, updated 2026-12-22
-
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/11/IMG_4352-scaled.jpg?fit=1200%2C900&ssl=1)Deorro turns Gloria Molina Grand Park into a dance floor, Latino Comics Expo fills MOLAA in Long Beach and Metro Art hosts an artist talk and a poster signing. Hanukkah celebrations and Kings hockey round out the weekend. Metro can get you to all of it. Here’s what’s happening. All Weekend Deorro mixes EDM and \[…\]
 

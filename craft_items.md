@@ -1,14 +1,20 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Thu, 24 Dec 2026 19:08:40 GMT
+pubDate: Sat, 26 Dec 2026 13:24:34 GMT
 aggregateOf: "craft.md"
-dateModified: Fri, 25 Dec 2026 14:51:21 GMT
+dateModified: Sat, 26 Dec 2026 14:48:37 GMT
 itemCount: 37
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [Yearly Shutdown Until Jan. 4](https://blog.lostartpress.com/2026/12/26/yearly-shutdown-until-jan-4/)
+
+via Lost Arg Press blog · 2026-12-26
+
+All Lost Art Press operations are closed until Jan. 4. We give all employees the week off (with pay) between Christmas and New Year’s Day. As a result, orders placed during this week will not be processed or shipped until we return on Jan. 4. Our retail Covington storefront will also be closed until 10...
 
 ## [The Woodworking Side of Data Centers](https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/)
 
@@ -36,7 +42,7 @@ via Popular Woodworking · 2026-12-23
 
 ## [Mind Upon Mind: Chair Leg Elevator](https://blog.lostartpress.com/2026/12/23/mind-upon-mind-chair-leg-elevator/)
 
-via Lost Arg Press blog · 2026-12-23, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-23, updated 2026-12-26
 
 Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chisel column in The Woodworker magazine in which Charles Hayward wrote, “The influence of mind upon mind is extraordinary.” The idea being there’s often room for improvement. To that end, we’ve asked you what else you have thought of,...
 
@@ -66,19 +72,19 @@ via Popular Woodworking · 2026-12-21, updated 2026-12-23
 
 ## [Revisiting ‘The Long Night’](https://blog.lostartpress.com/2026/12/21/revisiting-the-long-night/)
 
-via Lost Arg Press blog · 2026-12-21, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-21, updated 2026-12-26
 
 The Winter Solstice is tonight and I thought it was a good time to bring back this post from 2023. To tune out the noise of retailers and influencers that insist Halloween starts in September and Christmas begins the day after Halloween, I turn my focus to the changes in the natural world. In my...
 
 ## [To Make Do](https://blog.lostartpress.com/2026/12/20/to-make-do/)
 
-via Lost Arg Press blog · 2026-12-20, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-20, updated 2026-12-26
 
 “Eaton’s Boatyard” by Philip Booth To make do, make a living:to throw away nothing,practically nothing, nothing that maycome in handy:within an inertia of caked paintcans,frozen C-clamps, brown strips of tarp, andpulling-boat molds,to be able to find,for whatever it’s worth,what has to be there:the requisite toolin this clutch there’s no end to:the drawshave buried in potwarp,chain,...
 
 ## [Notes on a Small Island](https://blog.lostartpress.com/2026/12/19/notes-on-a-small-island/)
 
-via Lost Arg Press blog · 2026-12-19, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-19, updated 2026-12-26
 
 I’m working on the last item that will occupy a noticeable footprint in my kitchen layout, a relatively small island to provide some much-needed counter space, as well as storage for baking pans, cookie trays and the like. There are still plenty of other things to build (doors, drawer fronts and a ladder, and a...
 
@@ -163,7 +169,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-21
 
 ## [The Making of the Cover of ‘Axis Mundi’](https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/)
 
-via Lost Arg Press blog · 2026-12-14, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-14, updated 2026-12-26
 
 Usually a Lost Art Press book takes a couple years of work to make it from the idea stage to a finished product. We probably should streamline the process and make it easier and faster to get to books to market. Instead, we usually make things harder. Jarrod Dahl’s new book “Axis Mundi: A Guide...
 
@@ -185,7 +191,7 @@ via Popular Woodworking · 2026-12-14, updated 2026-12-18
 
 ## [LAP Open Wire, Dec. 12, 2026](https://blog.lostartpress.com/2026/12/12/lap-open-wire-dec-12-2026/)
 
-via Lost Arg Press blog · 2026-12-12, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-12, updated 2026-12-26
 
 The comments are now closed. Thanks for all your questions! And any that didn’t get answered, we will get to this evening or in the next day or so. See you back here on February 20, 2027! Welcome to Open Wire, our bi-monthly Woodworking Q&A session. Until 5 p.m. today, you can post your questions...
 
@@ -207,7 +213,7 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-17
 
 ## [For Sale: Two-Slat Side Chair](https://blog.lostartpress.com/2026/12/11/for-sale-two-slat-side-chair/)
 
-via Lost Arg Press blog · 2026-12-11, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-11, updated 2026-12-26
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
 
@@ -253,7 +259,7 @@ via Popular Woodworking · 2026-12-09, updated 2026-12-14
 
 ## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
 
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-09, updated 2026-12-26
 
 A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 
@@ -291,15 +297,7 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 
 ## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
 
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-22
+via Lost Arg Press blog · 2026-12-06, updated 2026-12-26
 
 This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
-
-## [The Splinter Report: December 4th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
-
-via Popular Woodworking · 2026-12-04, updated 2026-12-10
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)
 

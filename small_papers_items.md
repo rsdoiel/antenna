@@ -3,8 +3,8 @@ title: "Small Papers"
 description: "Small regional papers, blogs and news."
 pubDate: Fri, 25 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Fri, 25 Dec 2026 14:52:47 GMT
-itemCount: 69
+dateModified: Sat, 26 Dec 2026 14:50:05 GMT
+itemCount: 66
 generator: antenna/0.2.3
 ---
 
@@ -641,34 +641,4 @@ via Long Beach Post · 2026-12-07, updated 2026-12-10
 Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.
 
 The post [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract)
-
-via Long Beach Post · 2026-12-04, updated 2026-12-10
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/04125208/cfa-strike-scprbrightspotcdn-802398-6enfygw9-188181-KuhErrFo-1024x683.webp)
-
-Around 97% of the union voted to authorize a strike.
-
-The post [Cal State faculty say strike begins February 1 if there’s no new contract](https://lbpost.com/news/education/cal-state-faculty-say-strike-begins-february-1-if-theres-no-new-contract) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports)
-
-via Long Beach Post · 2026-12-04, updated 2026-12-10
-
-![](https://img.lbpost.com/wp-content/uploads/2020/10/14120903/0929-Helicopter-488.jpg)
-
-It's the latest Trump administration attack on the state's clean air rules.
-
-The post [Senate votes to revoke California rule that cuts pollution from ships at its ports](https://lbpost.com/news/climate-change/senate-votes-to-revoke-california-rule-that-cuts-pollution-from-ships-at-its-ports) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it)
-
-via Long Beach Post · 2026-12-04, updated 2026-12-10
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/03135238/020425-rob-bonta-presser-fg-cm-03-150067-yhsuihyp-250722-2O9pVRHI-1024x683.webp)
-
-Outgoing Gov. Gavin Newsom is seeking to commute hundreds of death sentences. Now, Attorney General Rob Bonta is asking a court not to let prosecutors seek any new sentences.
-
-The post [Bonta says California’s death penalty is unconstitutional, won’t defend it](https://lbpost.com/news/state/bonta-says-californias-death-penalty-is-unconstitutional-wont-defend-it) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

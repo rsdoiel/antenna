@@ -1,14 +1,26 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Fri, 25 Dec 2026 08:31:00 GMT
+pubDate: Sat, 26 Dec 2026 08:32:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Fri, 25 Dec 2026 14:52:44 GMT
-itemCount: 595
+dateModified: Sat, 26 Dec 2026 14:50:02 GMT
+itemCount: 556
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [If you must vibe code, here are some projects we'd like to see](https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528)
+
+via The Register (UK I.T. News) · 2026-12-26
+
+Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind
+
+## [APOD: 2026 December 26 – Starry Night by Jean-François Millet](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
+
+via NASA breaking news · 2026-12-26
+
+APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by \[…\]
 
 ## [BOFH: O Christmas tree, O Christmas tree, how lethal are your branches](https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958)
 
@@ -34,7 +46,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/)
 
-via NASA breaking news · 2026-12-25
+via NASA breaking news · 2026-12-25, updated 2026-12-26
 
 APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region \[…\]
 
@@ -112,7 +124,7 @@ Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?
 
 ## [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
 
-via NASA breaking news · 2026-12-24, updated 2026-12-25
+via NASA breaking news · 2026-12-24, updated 2026-12-26
 
 Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.
 
@@ -124,13 +136,13 @@ Once a side project for peripheral workloads, VME now has 1.8 million cores and 
 
 ## [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/)
 
-via NASA breaking news · 2026-12-24, updated 2026-12-25
+via NASA breaking news · 2026-12-24, updated 2026-12-26
 
 APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + \[…\]
 
 ## [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-25
+via NASA breaking news · 2026-12-23, updated 2026-12-26
 
 Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. \[…\]
 
@@ -182,7 +194,7 @@ The post [8 Questions You’re Probably Asking About the Librem 5 v2](https://pu
 
 ## [NASA’s MoonFall Lunar Drones Taking Shape at JPL](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-25
+via NASA breaking news · 2026-12-23, updated 2026-12-26
 
 Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s \[…\]
 
@@ -194,13 +206,13 @@ For centuries, astronomers have proposed various explanations for the Christmas 
 
 ## [NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-25
+via NASA breaking news · 2026-12-23, updated 2026-12-26
 
 On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more \[…\]
 
 ## [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-25
+via NASA breaking news · 2026-12-23, updated 2026-12-26
 
 NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up \[…\]
 
@@ -272,7 +284,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-25
+via NASA breaking news · 2026-12-23, updated 2026-12-26
 
 APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova \[…\]
 
@@ -284,7 +296,7 @@ Before you believe the most outlandish claims about AI, consider who's making th
 
 ## [NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
 
-via NASA breaking news · 2026-12-22, updated 2026-12-25
+via NASA breaking news · 2026-12-22, updated 2026-12-26
 
 NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile \[…\]
 
@@ -2972,7 +2984,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-25
+via Public AI blog · 2026-12-08, updated 2026-12-26
 
 Rethinking AI “progress” on our own terms
 
@@ -3497,264 +3509,4 @@ APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submission
 via NASA breaking news · 2026-12-05, updated 2026-12-07
 
 Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the \[…\]
-
-## [Attackers batter open source medical record system a day after bugs disclosed](https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-If you use OpenEMR, update to the latest fixed version ASAP
-
-## [Researchers try and pin down exactly how fickle AI is with its changing answers](https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility
-
-## [While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs](https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare "antenna sword" that may have belonged to a warrior and elaborate jewelry
-
-## [A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'](https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941
-
-## [This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman](https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E.
-
-## [The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction](https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.
-
-## [FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop](https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Although the environment is new, some of the components have been in the works for years
-
-## [Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats](https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-A set of reprinted 19th-century card designs shows that in Victorian England, season's greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today
-
-## [Latest brain-reading LLM can see into your mind's eye with startling accuracy](https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Model gets it right 36% of the time from individual 10-second recordings
-
-## [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/)
-
-via NASA breaking news · 2026-12-04, updated 2026-12-07
-
-In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests \[…\]
-
-## [Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness](https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Three-month deadline set to raise resilience of web infrastructure
-
-## [European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft](https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin, structure and evolutionary history
-
-## [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
-
-via Thunderbird Pro · 2026-12-04, updated 2026-12-17
-
-Thunderbird’s story has always been shaped by the people who believe in it.  Several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project within the Mozilla Foundation. Millions relied on it, but its future was far from secure. So, \[…\]
-
-The post [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
-
-## [Microsoft updates Teams with unexpected meeting avoidance feature](https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Desktop clients and browsers hit intermittent join failures, fix expected by December 9
-
-## [Your coding agents are burying you in pull requests. Now what?](https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases
-
-## [Good news, everyone! Fortnite on Linux is in beta](https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Commercial reality pushes for signed, sealed kernels and more
-
-## [NASA, Italy to Provide Update on Moon Base Plans](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/)
-
-via NASA breaking news · 2026-12-04, updated 2026-12-07
-
-NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all \[…\]
-
-## [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)
-
-via Quanta Magazine · 2026-12-04, updated 2026-12-15
-
-Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.
-
-The post [‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [NASA Volunteers Tracked Artemis II, Could Help Future Missions](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/)
-
-via NASA breaking news · 2026-12-04, updated 2026-12-07
-
-As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond \[…\]
-
-## [Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried](https://www.smithsonianmag.com/smart-news/government-approves-spacexs-plan-to-launch-one-million-satellites-to-support-space-based-data-centers-and-scientists-are-worried-180989977/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-The proposed megaconstellation would clutter the night sky, disrupting telescope observations and raising the risk of an orbital traffic jam, experts say. What’s more, the launches and re-entries into the atmosphere would pollute the air
-
-## [AI-wielding crooks help themselves to DoorDash user data](https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Delivery giant turns the same technology against intruders, but won't say how many people were affected
-
-## [Microsoft 365 phishers make themselves at home in hundreds of corporate networks](https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments
-
-## [NASA contractor's $2,000 lunar rover wheel deal could buy him ten years](https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-One small theft for man, one giant discount on Facebook
-
-## [After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries](https://www.smithsonianmag.com/smart-news/after-his-death-in-1492-lorenzo-de-medici-art-collection-was-scattered-across-the-world-this-florence-exhibition-is-bringing-it-back-together-for-the-first-time-in-centuries-180989980/)
-
-via Smithsonian Magazine · 2026-12-04, updated 2026-12-23
-
-"Magnifico 1492" reunites more than 100 treasures—including an epic triptych divided between Paris, London and Florence—that once adorned the Medici palace, revealing how the family staged its home as a monument to banking wealth and political influence
-
-## [Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4](https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions
-
-## [Project Gutenberg stuck offline after vandal turns book pages into smut link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear
-
-## [Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap](https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Scott Hanselman's open source Calendar and People alternatives offer somewhere to go after December 16 retirement
-
-## [NHS England faces tax bill over IR35 failings involving 4,500 contractors](https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-UK.gov still struggles to comply with law applying to freelance tech workers
-
-## [HPE Hybrid Cloud biz burns through quarterly AI budget in a month](https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Joins growing list of megacorps including Uber, Walmart, and others learning about tokenomics
-
-## [AWS European Sovereign Cloud: architecture, assurance, and compliance](https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications
-
-## [Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss](https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-'This is a strategic call to arms. It is not a tactical emergency'
-
-## [Jensen Huang did not wear a leather jacket for his Senate roasting](https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-The reinstated Nvidia CEO's amnesia over important details did not sit well with the US government's senior legislative body
-
-## [The math and magic of a Rubik’s cube](https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm)
-
-via NPR Short Wave · 2026-12-04, updated 2026-12-25
-
-The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. [Roman Chavez](https://romanqchavez.com/) loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a mathematics student at Cornell University, Roman talks to Short Wave host [Emily Kwong](https://www.npr.org/people/767284140/emily-kwong) about what life lessons he’s learned from the cube.
-
-**If you liked this episode, check out our episode on how** [**AI is changing math**](http://lnk.to/ZcosPI) **.**
-
-_Interested in more real world math? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [Working in an actual chocolate factory smelled great, but made maintenance a dark and bitter chore](https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Support chap kept being sent to locations with next-level dust problems
-
-## [Woolworths suspends loyalty program as 14 million members’ PII compromised](https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk
-
-## [Network operator RETN sues US government, alleging ban relies on \<span data-lab-font\_weight\_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold"\>REDACTED\</span\> and big mistakes](https://www.theregister.com/networks/2026/12/04/network-operator-retn-sues-us-government-alleging-ban-relies-on-redacted-and-big-mistakes/5314532)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Seeks injunction as ‘Prohibitions lack any rational connection to the facts’
-
-## [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/)
-
-via NASA breaking news · 2026-12-04, updated 2026-12-07
-
-APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from \[…\]
-
-## [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/)
-
-via NASA breaking news · 2026-12-04, updated 2026-12-07
-
-A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.
-
-## [Nutanix goes low with its own not-a-cloud server virtualization offering](https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-The ‘let’s win disgruntled VMware customers’ game continues
-
-## [Chinese open-weight models now about six months behind the leaders](https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Frontier labs' lead over open alternatives is shrinking
-
-## [Australian university and ad agency create a font AI can’t read](https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475)
-
-via The Register (UK I.T. News) · 2026-12-04
-
-Needs a Chrome extension to replace characters with random codes while preserving readabiilty for meatbags
 

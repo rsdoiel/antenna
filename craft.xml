@@ -6,10 +6,22 @@
     <description><![CDATA[Craft is a list of hand oriented craft and technology
 Do we really need all those power tools?]]></description>
     <link>https://rsdoiel.github.io/antenna/craft.xml</link>
-    <lastBuildDate>25 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>26 Dec 26 06:48 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Yearly Shutdown Until Jan. 4</title>
+      <link>https://blog.lostartpress.com/2026/12/26/yearly-shutdown-until-jan-4/</link>
+      <description>
+        <![CDATA[All Lost Art Press operations are closed until Jan. 4. We give all employees the week off (with pay) between Christmas and New Year&#8217;s Day. As a result, orders placed during this week will not be processed or shipped until we return on Jan. 4. Our retail Covington storefront will also be closed until 10...]]>
+      </description>
+      <source:markdown>All Lost Art Press operations are closed until Jan. 4. We give all employees the week off (with pay) between Christmas and New Year’s Day. As a result, orders placed during this week will not be processed or shipped until we return on Jan. 4. Our retail Covington storefront will also be closed until 10...</source:markdown>
+      <dc:creator>Lost Art Press</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.lostartpress.com/?p=71121</guid>
+      <category>Anthe Building</category>
+      <category>Lost Art Press Storefront</category>
+      <pubDate>Sat, 26 Dec 2026 13:24:34 +0000</pubDate>
+    </item>    <item>
       <title>The Woodworking Side of Data Centers</title>
       <link>https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/</link>
       <description>
@@ -622,24 +634,6 @@ Cheers Gary</source:markdown>
       <guid isPermaLink="false">cid://https://blog.lostartpress.com/?p=70982</guid>
       <category>Smalls</category>
       <pubDate>Sun, 06 Dec 2026 16:04:13 +0000</pubDate>
-    </item>    <item>
-      <title>The Splinter Report: December 4th</title>
-      <link>https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/</link>
-      <description>
-        <![CDATA[<img width="1024" height="768" src="https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg" class="attachment-large size-large wp-post-image" alt="" style="float:left; margin:0 15px 15px 0;" decoding="async" loading="lazy" srcset="https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg 1024w, https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-300x225.jpg 300w, https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-768x576.jpg 768w, https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4.jpg 1400w" sizes="(max-width: 1024px) 100vw, 1024px" itemprop="image" />Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I&#8217;ve seen in the woodworking world. This week I get angry about a tool. Tool News...
-        <p><a href="https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/" rel="nofollow">Source</a></p>]]>
-      </description>
-      <source:markdown>![](https://media.popularwoodworking.com/app/uploads/2026/12/04131258/splinter-report-12-4-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week I get angry about a tool. Tool News...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-4th/)</source:markdown>
-      <dc:creator>Collin Knoff</dc:creator>
-      <guid isPermaLink="false">cid://https://www.popularwoodworking.com/?p=699515</guid>
-      <category>Shop Blog</category>
-      <category>Kobalt</category>
-      <category>Leatherman</category>
-      <category>Multitool</category>
-      <category>The Splinter Report</category>
-      <pubDate>Fri, 04 Dec 2026 18:58:02 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Wed, 23 Dec 2026 16:26:41 GMT
 aggregateOf: "libraries.md"
-dateModified: Fri, 25 Dec 2026 14:51:34 GMT
-itemCount: 68
+dateModified: Sat, 26 Dec 2026 14:48:48 GMT
+itemCount: 65
 generator: antenna/0.2.3
 ---
 
@@ -80,7 +80,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-25
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-26
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -126,7 +126,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-25
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-26
 
 A monthly guide to writing on records, evidence and AI
 
@@ -319,7 +319,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-25
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-26
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -379,7 +379,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-25
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-26
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -534,7 +534,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-25
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-26
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -809,28 +809,4 @@ via Scholarly Kitchen · 2026-12-07, updated 2026-12-18
 It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
 
 The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/)
-
-via Library Jounral · 2026-12-04, updated 2026-12-12
-
-Direct to Primary Source: Sans AI Info Page (via RMIT) Media Reports From The Register Australia’s RMIT University has created a “machine resistant” font it claims AI scrapers can’t read. Launched in collaboration with ad agency TBWA and the Australian Writers’ Guild, SANS AI relies on a Chrome extension that swaps each on-screen character for \[…\]
-
-The post [Report: ‘AI-Proof’ Font Launched by Australian University](https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/)
-
-via Library Jounral · 2026-12-04, updated 2026-12-12
-
-From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. \[Clip\] When the University \[…\]
-
-The post [“Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility)](https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/)
-
-via Scholarly Kitchen · 2026-12-04, updated 2026-12-18
-
-Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed.
-
-The post [Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026](https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 

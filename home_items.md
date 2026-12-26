@@ -1,14 +1,114 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Fri, 25 Dec 2026 01:17:51 GMT
+pubDate: Sat, 26 Dec 2026 01:21:21 GMT
 aggregateOf: "home.md"
-dateModified: Fri, 25 Dec 2026 14:51:24 GMT
-itemCount: 362
+dateModified: Sat, 26 Dec 2026 14:48:40 GMT
+itemCount: 356
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Most Missouri Residents Don’t Know About the Brown Aquatic Snakes That Raid Crayfish Burrows](https://ownyardlife.com/what-most-missouri-residents-dont-know-about-the-brown-aquatic-snakes-that-raid-crayfish-burrows/)
+
+via Yard Life blog · 2026-12-26
+
+Along the muddy edges of Missouri’s ponds, marshes, and slow-moving streams, a brown snake sometimes disappears into an opening beside ...
+
+[Read more](https://ownyardlife.com/what-most-missouri-residents-dont-know-about-the-brown-aquatic-snakes-that-raid-crayfish-burrows/#more-72073 "What Most Missouri Residents Don’t Know About the Brown Aquatic Snakes That Raid Crayfish Burrows")
+
+The post [What Most Missouri Residents Don’t Know About the Brown Aquatic Snakes That Raid Crayfish Burrows](https://ownyardlife.com/what-most-missouri-residents-dont-know-about-the-brown-aquatic-snakes-that-raid-crayfish-burrows/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Long-Tailed Ghost Cats Roaming South Florida Actually Are](https://ownyardlife.com/what-those-long-tailed-ghost-cats-roaming-south-florida-actually-are/)
+
+via Yard Life blog · 2026-12-26
+
+Long-tailed shadows moving silently through the wetlands and forests of South Florida have earned a reputation as some of the ...
+
+[Read more](https://ownyardlife.com/what-those-long-tailed-ghost-cats-roaming-south-florida-actually-are/#more-72067 "What Those Long-Tailed Ghost Cats Roaming South Florida Actually Are")
+
+The post [What Those Long-Tailed Ghost Cats Roaming South Florida Actually Are](https://ownyardlife.com/what-those-long-tailed-ghost-cats-roaming-south-florida-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Minnesota Residents Don’t Know About the Unusual Wild Cats With Huge Paws and Short Tails](https://ownyardlife.com/what-most-minnesota-residents-dont-know-about-the-unusual-wild-cats-with-huge-paws-and-short-tails/)
+
+via Yard Life blog · 2026-12-26
+
+Deep in Minnesota’s northern forests, an unusual wild cat moves through snow-covered trees with a set of oversized paws that ...
+
+[Read more](https://ownyardlife.com/what-most-minnesota-residents-dont-know-about-the-unusual-wild-cats-with-huge-paws-and-short-tails/#more-72061 "What Most Minnesota Residents Don’t Know About the Unusual Wild Cats With Huge Paws and Short Tails")
+
+The post [What Most Minnesota Residents Don’t Know About the Unusual Wild Cats With Huge Paws and Short Tails](https://ownyardlife.com/what-most-minnesota-residents-dont-know-about-the-unusual-wild-cats-with-huge-paws-and-short-tails/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Spotted Wild Cats With Chain-Like Markings Seen Across Texas Actually Are](https://ownyardlife.com/what-those-strange-spotted-wild-cats-with-chain-like-markings-seen-across-texas-actually-are/)
+
+via Yard Life blog · 2026-12-26
+
+Strange spotted cats moving through the shadows of South Texas may look like miniature leopards, but they belong to a ...
+
+[Read more](https://ownyardlife.com/what-those-strange-spotted-wild-cats-with-chain-like-markings-seen-across-texas-actually-are/#more-72055 "What Those Strange Spotted Wild Cats With Chain-Like Markings Seen Across Texas Actually Are")
+
+The post [What Those Strange Spotted Wild Cats With Chain-Like Markings Seen Across Texas Actually Are](https://ownyardlife.com/what-those-strange-spotted-wild-cats-with-chain-like-markings-seen-across-texas-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Arizona Residents Don’t Know About the Reddish-Brown Hopi Chipmunks Living on High Plateaus](https://ownyardlife.com/what-most-arizona-residents-dont-know-about-the-reddish-brown-hopi-chipmunks-living-on-high-plateaus/)
+
+via Yard Life blog · 2026-12-26
+
+Across the rocky plateaus of northern Arizona, a small reddish-brown animal can disappear between juniper branches and sandstone crevices almost ...
+
+[Read more](https://ownyardlife.com/what-most-arizona-residents-dont-know-about-the-reddish-brown-hopi-chipmunks-living-on-high-plateaus/#more-72049 "What Most Arizona Residents Don’t Know About the Reddish-Brown Hopi Chipmunks Living on High Plateaus")
+
+The post [What Most Arizona Residents Don’t Know About the Reddish-Brown Hopi Chipmunks Living on High Plateaus](https://ownyardlife.com/what-most-arizona-residents-dont-know-about-the-reddish-brown-hopi-chipmunks-living-on-high-plateaus/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Chipmunks With Rust-Red Tails in Montana Actually Are](https://ownyardlife.com/what-those-chipmunks-with-rust-red-tails-in-montana-actually-are/)
+
+via Yard Life blog · 2026-12-26
+
+Rust-red fur flashing through the shadows of a mountain forest can make a small chipmunk look surprisingly different from the ...
+
+[Read more](https://ownyardlife.com/what-those-chipmunks-with-rust-red-tails-in-montana-actually-are/#more-72043 "What Those Chipmunks With Rust-Red Tails in Montana Actually Are")
+
+The post [What Those Chipmunks With Rust-Red Tails in Montana Actually Are](https://ownyardlife.com/what-those-chipmunks-with-rust-red-tails-in-montana-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Nevada Residents Don’t Know About the Strange Mountain Chipmunks Surviving in the Desert Ranges](https://ownyardlife.com/what-most-nevada-residents-dont-know-about-the-strange-mountain-chipmunks-surviving-in-the-desert-ranges/)
+
+via Yard Life blog · 2026-12-26
+
+Small movements among the granite rocks of Nevada’s desert mountains can reveal an animal that seems surprisingly out of place. ...
+
+[Read more](https://ownyardlife.com/what-most-nevada-residents-dont-know-about-the-strange-mountain-chipmunks-surviving-in-the-desert-ranges/#more-72037 "What Most Nevada Residents Don’t Know About the Strange Mountain Chipmunks Surviving in the Desert Ranges")
+
+The post [What Most Nevada Residents Don’t Know About the Strange Mountain Chipmunks Surviving in the Desert Ranges](https://ownyardlife.com/what-most-nevada-residents-dont-know-about-the-strange-mountain-chipmunks-surviving-in-the-desert-ranges/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Indiana Residents Don’t Know About the Jet-Black Squirrels With Pale Bellies](https://ownyardlife.com/what-most-indiana-residents-dont-know-about-the-jet-black-squirrels-with-pale-bellies/)
+
+via Yard Life blog · 2026-12-26
+
+Dark fur covers the back, head, and bushy tail of an unusual squirrel moving beneath the trees in southern Indiana. ...
+
+[Read more](https://ownyardlife.com/what-most-indiana-residents-dont-know-about-the-jet-black-squirrels-with-pale-bellies/#more-72031 "What Most Indiana Residents Don’t Know About the Jet-Black Squirrels With Pale Bellies")
+
+The post [What Most Indiana Residents Don’t Know About the Jet-Black Squirrels With Pale Bellies](https://ownyardlife.com/what-most-indiana-residents-dont-know-about-the-jet-black-squirrels-with-pale-bellies/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Unusual Black Fox Squirrels Seen Across Mississippi Reveal About Their Strange Color](https://ownyardlife.com/what-those-unusual-black-fox-squirrels-seen-across-mississippi-reveal-about-their-strange-color/)
+
+via Yard Life blog · 2026-12-26
+
+Across Mississippi’s woodlands, some squirrels look almost completely different from the familiar gray and reddish-brown animals climbing oak trees. Their ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-black-fox-squirrels-seen-across-mississippi-reveal-about-their-strange-color/#more-72025 "What Those Unusual Black Fox Squirrels Seen Across Mississippi Reveal About Their Strange Color")
+
+The post [What Those Unusual Black Fox Squirrels Seen Across Mississippi Reveal About Their Strange Color](https://ownyardlife.com/what-those-unusual-black-fox-squirrels-seen-across-mississippi-reveal-about-their-strange-color/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Most Illinois Residents Don’t Know About the Strange White Squirrels With Black Eyes](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-the-strange-white-squirrels-with-black-eyes/)
+
+via Yard Life blog · 2026-12-26
+
+In Illinois, an unusual white squirrel climbing a tree can catch the attention of anyone familiar with the state’s ordinary ...
+
+[Read more](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-the-strange-white-squirrels-with-black-eyes/#more-72018 "What Most Illinois Residents Don’t Know About the Strange White Squirrels With Black Eyes")
+
+The post [What Most Illinois Residents Don’t Know About the Strange White Squirrels With Black Eyes](https://ownyardlife.com/what-most-illinois-residents-dont-know-about-the-strange-white-squirrels-with-black-eyes/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
 ## [What Most Colorado Residents Don’t Know About the Strange Squirrels With Long Tufts on Their Ears](https://ownyardlife.com/what-most-colorado-residents-dont-know-about-the-strange-squirrels-with-long-tufts-on-their-ears/)
 
@@ -110,7 +210,7 @@ The post [Happy Holidays from Secretary Ross](https://plantingseedsblog.cdfa.ca.
 
 ## [How to Grow and Care for Aeonium Succulents](https://gardenerspath.com/plants/succulents/grow-aeonium/)
 
-via The Gardener's Path · 2026-12-24
+via The Gardener's Path · 2026-12-24, updated 2026-12-26
 
 Aeoniums are beautiful succulents that you can grow as houseplants or in the garden if you live in the right USDA Hardiness Zones. These plants have a bonsai-like appeal and are available in a wide range of colors, including an almost-black burgundy hue. Learn how to grow and care for aeoniums in this guide. Read more.
 
@@ -118,7 +218,7 @@ The post [How to Grow and Care for Aeonium Succulents](https://gardenerspath.com
 
 ## [5 Decorating Rules Serial Hosts Always Follow](https://sunset.com/home-garden/design/decorating-rules-for-hosting)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 If you want to make your home more hospitable, avid entertainers share their go-to decorating tips for creating a welcoming environment.
 
@@ -132,19 +232,19 @@ The post [California Grants Entry Permit for Santa’s Reindeer Ahead of Holiday
 
 ## [These Are the Best Books of 2026—How Many Have You Read?](https://sunset.com/lifestyle/best-books-of-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 Amazon Editors took a look back this year’s new releases and named the Best Books of the Year, which range from fiction to mystery to romantasy.
 
 ## [Diehl Gallery](https://sunset.com/travel/insider-guides/diehl-gallery-jackson-hole)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 The best après-ski scene isn’t out at Jackson Hole Mountain Resort … or anywhere near the slopes. From 5 until 8 on Fridays through ski season, stop by Diehl Gallery for a glass of wine and a taste of fine
 
 ## [Homepage 2025](https://sunset.com/)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 Travel, Travel Tips People Are ‘Soft Traveling’—Here Are the Best Places to Relax Out West Slow down and soak up those OOO days. Read more: People Are ‘Soft Traveling’—Here Are the Best… [Read More](https://sunset.com/)
 
@@ -230,13 +330,13 @@ The post [What Those Unusual Dark Flatworms With Rows of Tiny Eyes in Georgia Ac
 
 ## [The Holiday Decor You Can Easily Keep out All Year Long (Without Judgment)](https://sunset.com/home-garden/design/year-round-holiday-decor)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 You don't have to put the holiday decor away when December ends. Designers share the holiday decor pieces you can keep on display year-round.
 
 ## [A Bainbridge Island Home Was Redesigned to Feel Deeply Connected to Its Surroundings](https://sunset.com/home-garden/home-tours/bainbridge-island-eagle-harbor-house)
 
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 Rather than have their Bainbridge Island house stand out on the waterfront, the owners wanted it to fit in seamlessly with its surroundings.
 
@@ -270,85 +370,85 @@ The post [What Those Slender, Striped Worm-Like Creatures Crawling Across Kentuc
 
 ## [These Small Appliances That Will Save Your Sanity During the Holidays](https://sunset.com/food-wine/best-small-appliances-for-hosting)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 To handle the challenging moments of holiday hosting, we’ve curated a guide of small appliances that will make cleanup, cooking, and more easieer.
 
 ## [2027 Container Gardening Trends: 5 Ways to Create Bolder, More Colorful Planters](https://sunset.com/home-garden/garden-basics/container-gardening-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 From unexpected plant pairings to foliage-first palettes, these 2027 container gardening trends will help you rethink the humble garden pot.
 
 ## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
 
 ## [Gold Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 Expert judges tasted and evaluated hundreds of spirits and named the Gold winners of the 2026 Sunset International Spirits Competition.
 
 ## [Double Gold Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-double-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 The judges have spoken. These spirits won Double Gold in the 2026 Sunset International Spirits Competition.
 
 ## [These Are the Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 Our expert judges tasted and evaluated various spirits brands and declared the winners of the 2026 Sunset International Spirits Competition.
 
 ## [Gold Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 The judges have spoken. These are the Gold winners of the 2026 Sunset International Wine Competition. Enjoy one of these recommendations.
 
 ## [Double Gold Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-double-gold-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 These wines come highly recommended by the judges. They're the Double Gold winners of the 2026 Sunset International Wine Competition.
 
 ## [Best of Class Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-best-of-class-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 The judges tasted hundreds of bottles of wine and named these the Best of Class winners of the 2026 Sunset International Wine Competition.
 
 ## [Announcing the Winners of the 2026 Sunset International Wine Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-wine-competition-winners-2026)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 Let's raise a glass to the honorees of the 2026 Sunset International Wine Competition. These were the wine bottles that stood out.
 
 ## [These 7 Travel Trends Will Shape Your Getaways in 2027](https://sunset.com/travel/travel-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
 
 ## [These 2027 Calendars Will Help You Start the New Year off Right](https://sunset.com/lifestyle/shopping/2027-calendars)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
 
 ## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 From wearing white in Brazil to and setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
 
 ## [These Holiday Candles Are the Quickest Way to Make Your House Feel Festive](https://sunset.com/lifestyle/shopping/these-holiday-candles-are-the-quickest-way-to-make-your-house-feel-festive)
 
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-25
+via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 The easiest, quickest way to set the scene at home is by lighting a candle. Set the scene this Christmas season with these holiday candles.
 
@@ -492,7 +592,7 @@ The post [CDFA Establishes Guiding Principles to Advance Agricultural Biodiversi
 
 ## [What Are the Different Types of Holiday Cacti?](https://gardenerspath.com/plants/succulents/holiday-cactus-types/)
 
-via The Gardener's Path · 2026-12-22, updated 2026-12-24
+via The Gardener's Path · 2026-12-22, updated 2026-12-26
 
 It's confusing trying to figure out the difference between a Christmas, Easter, or Thanksgiving cactus. Sometimes even reputable retailers mislabel these plants because they look so similar. Learn about the different types of holiday cacti most commonly find in stores and how to tell them apart in this guide. Read more.
 
@@ -630,7 +730,7 @@ The post [What Those Flattened, Dark-Striped Creatures Crawling Across South Car
 
 ## [11 Vegetables, Herbs, and More to Grow for Christmas Dinner](https://gardenerspath.com/plants/vegetables/christmas-dinner/)
 
-via The Gardener's Path · 2026-12-22, updated 2026-12-24
+via The Gardener's Path · 2026-12-22, updated 2026-12-26
 
 When it’s time to gather with your loved ones for Christmas dinner, you can’t beat the food you grew yourself in your own backyard. With some simple planning, your holiday table can bear the fruits of your garden when snow is on the ground. Learn about 11 delicious foods for your Christmas dinner in this guide.
 
@@ -848,7 +948,7 @@ Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs s
 
 ## [What Are Cactus Glochid Spines?](https://gardenerspath.com/plants/succulents/cactus-glochid-spines/)
 
-via The Gardener's Path · 2026-12-20, updated 2026-12-24
+via The Gardener's Path · 2026-12-20, updated 2026-12-26
 
 All cacti are succulents, but not all succulents are cacti. Cacti have sharp, prominent spines that inhibit moisture loss and provide shade and protection for the fleshy stems. Many species also have clusters of smaller spines called glochids. Learn about these small yet troublesome ones so you're not caught unawares.
 
@@ -962,7 +1062,7 @@ With a full agenda of gathering around the tree to unwrap gifts, you'll want to
 
 ## [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/)
 
-via The Gardener's Path · 2026-12-19, updated 2026-12-24
+via The Gardener's Path · 2026-12-19, updated 2026-12-26
 
 Christmas cactus is a low-maintenance flowering houseplant that thrives in bright, indirect sunlight with low to moderate moisture. Knowing when it is time to water and how much is needed is often challenging. Read on to discover ways to avoid overwatering and get instructions on how to rescue a soggy Christmas cactus.
 
@@ -1086,7 +1186,7 @@ The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiag
 
 ## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
 
-via The Gardener's Path · 2026-12-18, updated 2026-12-24
+via The Gardener's Path · 2026-12-18, updated 2026-12-26
 
 Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
 
@@ -1398,7 +1498,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16, updated 2026-12-24
+via The Gardener's Path · 2026-12-16, updated 2026-12-26
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -1536,7 +1636,7 @@ This summer road trips are trending. An expert from Hertz shares how to save mon
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-24
+via The Gardener's Path · 2026-12-15, updated 2026-12-26
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -1716,7 +1816,7 @@ The post [What Those Strange Grubs Hiding Under Arizona Wild Rabbits’ Skin Act
 
 ## [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetables/ornamental-kale-edible/)
 
-via The Gardener's Path · 2026-12-14, updated 2026-12-24
+via The Gardener's Path · 2026-12-14, updated 2026-12-26
 
 Ornamental kale is the perfect option to add color to your fall and winter garden, as its leaves only get more vibrant when the weather gets colder. Kale is known for being a healthy, leafy green, rich in several types of nutrients and antioxidants. But is ornamental kale also as nutritious, and safe to eat? Read more.
 
@@ -1870,7 +1970,7 @@ Being a good visitor means understanding that your presence has real impact. Her
 
 ## [9 Medicinal Houseplants and Healing Herbs to Grow Indoors](https://gardenerspath.com/plants/houseplants/medicinal-houseplants/)
 
-via The Gardener's Path · 2026-12-13, updated 2026-12-24
+via The Gardener's Path · 2026-12-13, updated 2026-12-26
 
 Botanicals form the basis of many wellness practices, and growing houseplants with beneficial properties is one way to support your own good health all year long. They also bring a touch of green to your living space. Discover 9 medicinal houseplants and healing herbs to grow indoors in this guide. Read more now.
 
@@ -2971,136 +3071,4 @@ People are prioritizing their hobbies and getting rid of their guest rooms in fa
 via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-09
 
 Designers share simple ways to create a comfortable sleeping space, carve out privacy, and make room for visitors without a guest room.
-
-## [How to Use a Light Meter for Houseplants](https://gardenerspath.com/gear/tools-and-supplies/light-meter-houseplants/)
-
-via The Gardener's Path · 2026-12-04, updated 2026-12-15
-
-If your houseplant is failing to thrive, it could be that the two of you aren’t on the same page when it comes to light exposure. But with a quick wave of a magic wand – er, light meter – you’ll know whether your light is low, medium, or bright. Keep reading to learn more about using a light meter for houseplants.
-
-The post [How to Use a Light Meter for Houseplants](https://gardenerspath.com/gear/tools-and-supplies/light-meter-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [CDFA Connects with California’s Ranching Community on New World Screwworm Preparedness](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
-
-via Calfifornia Dept. Aggriculture blog · 2026-12-04, updated 2026-12-24
-
-Protecting California’s livestock begins with partnership, preparedness and communication. This week, staff from the California Department of Food and Agriculture’s (CDFA) Animal Health Branch joined ranchers and agricultural leaders at the 110th Annual California Cattlemen’s Association (CCA) and California CattleWomen … [Continue reading →](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/)
-
-The post [CDFA Connects with California’s Ranching Community on New World Screwworm Preparedness](https://plantingseedsblog.cdfa.ca.gov/index.php/2026/12/04/cdfa-connects-with-californias-ranching-community-on-new-world-screwworm-preparedness/) appeared first on [CDFA's Planting Seeds Blog](https://plantingseedsblog.cdfa.ca.gov).
-
-## [What Kitchen Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/kitchen-trends-2027/)
-
-via Family Handyman Blog · 2026-12-04, updated 2026-12-22
-
-Say goodbye to sterile grays and whites. This year is all about creating a healthy, welcoming sanctuary, brimming with natural materials and functionality.
-
-The post [What Kitchen Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/kitchen-trends-2027/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [8 New Ski Town Restaurants Worth Planning a Trip Around](https://sunset.com/food-wine/restaurants/best-new-ski-town-restaurants-in-the-west)
-
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-09
-
-These new ski town restaurants across the West, from Tahoe City to Taos Pueblo, are worth planning a trip around this winter.
-
-## [These Recipes Are New California Takes on Classic Comfort Dishes](https://sunset.com/food-wine/kitchen-assistant/la-copine-joshua-tree-recipes)
-
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-09
-
-The ultimate road trip destination diner, La Copine, comes alive in a beautiful book full of new takes on comfort classics. Make these recipes this holiday season.
-
-## [You’ve Chopped on a Cutting Board for Years, but Do You Know Why It Has Grooves?](https://www.familyhandyman.com/article/groove-edge-cutting-board/)
-
-via Family Handyman Blog · 2026-12-04, updated 2026-12-22
-
-The groove around a cutting board catches juices from meat and produce. Here's when this simple feature comes in handy and how to keep it clean.
-
-The post [You’ve Chopped on a Cutting Board for Years, but Do You Know Why It Has Grooves?](https://www.familyhandyman.com/article/groove-edge-cutting-board/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [The Secret to a Functional Yard This Spring? Smart Grading.](https://sunset.com/home-garden/landscaping/yard-grading)
-
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-09
-
-From muddy to magical, try these practical and water-smart landscaping and grading tips from Brit Sastrawidjaya, founder of Blueprint Earth.
-
-## [This Landscape Addition Is the Best Answer to a Smarter, Low-Water Garden](https://sunset.com/home-garden/landscaping/rain-garden-design)
-
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-08
-
-Want to a low-water garden? Design it so it saves water. Enter the rain garden, which is created to take advantage of every drop.
-
-## [How to Design Your Garden to Handle Extreme Weather](https://sunset.com/home-garden/landscaping/how-to-create-monsoon-garden)
-
-via Sunset Magazine - Living in the West · 2026-12-04, updated 2026-12-08
-
-Landscape designer Colin Cleland breaks down the key considerations when creating a monsoon garden rooted in resilience.
-
-## [What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-12-04, updated 2026-12-05
-
-In North Carolina, lifting an old flowerpot, moving a piece of firewood, or switching on a basement light can reveal ...
-
-[Read more](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70728 "What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most North Carolina Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-north-carolina-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/)
-
-via Yard Life blog · 2026-12-04, updated 2026-12-05
-
-When temperatures begin dropping across New York, many homeowners spend more time noticing what happens inside their houses. A basement ...
-
-[Read more](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/#more-70723 "What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes")
-
-The post [What Most New York Homeowners Don’t Know About the Hidden Lives of House Centipedes](https://ownyardlife.com/what-most-new-york-homeowners-dont-know-about-the-hidden-lives-of-house-centipedes/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Missouri Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-04, updated 2026-12-05
-
-A small, reddish insect moving across a Missouri lawn may seem easy to dismiss as an unusually large ant. But ...
-
-[Read more](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/#more-70718 "What Most Missouri Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Missouri Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-missouri-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Illinois Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-04
-
-Southern Illinois has landscapes where a patch of loose sand, a sunny trail, or a strip of bare ground can ...
-
-[Read more](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/#more-70712 "What Most Illinois Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Illinois Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-illinois-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-04
-
-Among the velvet ants recorded in Tennessee, the four-spotted velvet ant, Dasymutilla quadriguttata, offers an interesting example of how much ...
-
-[Read more](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/#more-70704 "What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Tennessee Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-tennessee-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Kansas Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-04
-
-Kansas has several velvet ant species, and not all of them look exactly alike. A field identification booklet prepared for ...
-
-[Read more](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/#more-70699 "What Most Kansas Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Kansas Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-kansas-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Michigan Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/)
-
-via Yard Life blog · 2026-12-04
-
-In Michigan, a small black-and-red insect moving across a sandy path, a garden border, or an open patch of lawn ...
-
-[Read more](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/#more-70693 "What Most Michigan Homeowners Don’t Know About Velvet Ant Venom")
-
-The post [What Most Michigan Homeowners Don’t Know About Velvet Ant Venom](https://ownyardlife.com/what-most-michigan-homeowners-dont-know-about-velvet-ant-venom/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

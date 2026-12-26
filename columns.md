@@ -449,3 +449,9 @@ description: Blogs, columns and snapshots from around the web.
 - [Dave Winer's Substack](https://drummernews.substack.com/feed/)
 - [Sean Reisner blog](https://seanreiser.com/feed.xml)
 - [Phil Windley blog](https://www.windley.com/rss.xml)
+- [The Podosphere](https://www.thepodosphere.com/rss.xml)
+- [The Evil Genius Chronicles](https://evilgeniuschronicles.org/feed.xml)
+- [The Curverse Mothership](https://murverse.com/feed/)
+- [World of Story Magic](https://fatherroderick.substack.com/feed/)
+- [Theness, Steven Novella blog](https://theness.com/neurologicablog/feed/)
+
