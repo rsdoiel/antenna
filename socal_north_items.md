@@ -1,14 +1,20 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sat, 26 Dec 2026 13:00:00 GMT
+pubDate: Sun, 27 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sat, 26 Dec 2026 14:50:06 GMT
-itemCount: 275
+dateModified: Sun, 27 Dec 2026 14:51:20 GMT
+itemCount: 265
 generator: antenna/0.2.3
 ---
 
 # SoCal North
+
+## [Skip traffic: 11 iconic places to visit in Los Angeles by Metro](https://laist.com/news/los-angeles-activities/skip-traffic-11-iconic-places-to-visit-in-los-angeles-by-metro)
+
+via The LAist · 2026-12-27
+
+Complete with the closest rail lines, ticket prices and money-saving tips — here is your guide to exploring Los Angeles by train.
 
 ## [How to hack the Rose Parade: Alternative transport, late arrival and more ideas](https://laist.com/news/los-angeles-activities/rose-parade-hacks-tips-pasadena)
 
@@ -1090,7 +1096,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-26
+via Vandenberg Base News · 2026-12-15, updated 2026-12-27
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1110,7 +1116,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-26
+via Vandenberg Base News · 2026-12-14, updated 2026-12-27
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1400,7 +1406,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-26
+via Vandenberg Base News · 2026-12-10, updated 2026-12-27
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1662,7 +1668,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-26
+via Vandenberg Base News · 2026-12-08, updated 2026-12-27
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1744,7 +1750,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-26
+via Vandenberg Base News · 2026-12-07, updated 2026-12-27
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1779,76 +1785,4 @@ L.A. has a lot of sports teams, and transit can be a good way to beat the traffi
 via The LAist · 2026-12-06
 
 The chicken and waffles joint was founded in Long Beach in 1975.
-
-## [Celebrating 39 Years of Santa Clarita](https://santaclarita.gov/blog/2026/12/05/celebrating-39-years-of-santa-clarita/)
-
-via City of Santa Clarita · 2026-12-05, updated 2026-12-17
-
-By City Manager Ken Striplin On December 15, 1987, Santa Clarita officially became a City, marking the beginning of a new chapter for our community. Our founders had a clear vision: local decisions should be made by the people who live here, with an emphasis on preserving our quality of life, protecting our neighborhoods and \[…\]
-
-The post [Celebrating 39 Years of Santa Clarita](https://santaclarita.gov/blog/2026/12/05/celebrating-39-years-of-santa-clarita/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [UCLA, Cal State LA under federal investigation for alleged housing discrimination](https://laist.com/news/education/ucla-cal-state-la-under-federal-investigation-for-alleged-housing-discrimination)
-
-via The LAist · 2026-12-05
-
-In letters to UCLA and Cal State LA, HUD flagged the university’s “living learning communities” as allegedly violating the Fair Housing Act.
-
-## [A P-22 statue is coming to Griffith Park. We take you inside the artist's studio](https://laist.com/news/los-angeles-activities/p-22-statue-griffith-park-inside-artists-studio)
-
-via The LAist · 2026-12-05, updated 2026-12-09
-
-The statue has been months in the making and is being covered in bronze to complete the piece.
-
-## [Neon glow from $5: The Museum of Neon Art is holding a garage sale Sunday](https://laist.com/news/los-angeles-activities/neon-glow-from-5-the-museum-of-neon-art-is-holding-a-garage-sale-sunday)
-
-via The LAist · 2026-12-05
-
-Prices run from $5 for small pieces to hundreds of dollars for original art, and some signs once hung outside Los Angeles businesses.
-
-## [For refugees, a blanket with a message: You are welcome here](https://laist.com/news/los-angeles-activities/refugees-arriving-in-the-us-gift-blanket)
-
-via The LAist · 2026-12-05
-
-Dozens of woven and knitted blankets on display at LAX terminals, through early 2027.
-
-## [Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary](https://laist.com/news/politics/trump-picks-mike-waltz-who-added-journalist-signal-chat-as-press-secretary)
-
-via The LAist · 2026-12-05
-
-Mike Waltz, who left a top national security post last year after he added a journalist to a sensitive chat on Signal, will be the next White House press secretary.
-
-## [VSFB leadership join Lompoc for Christmas Season Parade](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4669474/vsfb-leadership-join-lompoc-for-christmas-season-parade/)
-
-via Vandenberg Base News · 2026-12-05, updated 2026-12-26
-
-U.S. Space Force Col. James T. Horne III, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, joined local families and civic organizations to participate in the annual Lompoc Valley Children's Christmas Season Parade in Lompoc, California, Dec. 4, 2026.
-
-![People walk on a road](https://media.defense.gov/2026/Dec/04/2004040901/300/300/0/261204-X-DW038-1011.JPG)
-
-## [Judge strikes down Trump administration policy that allows detention of refugees in country legally](https://laist.com/news/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally)
-
-via The LAist · 2026-12-05
-
-A federal judge on Friday struck down a Trump administration policy that could have led to the detention of tens of thousands of refugees who are lawfully in the U.S.
-
-## [Hospice fraud: OC nurse gets 15 months in federal prison, LA-area doctor faces up to 10 years](https://laist.com/news/criminal-justice/hospice-fraud-oc-nurse-sentenced-la-doctor-plea)
-
-via The LAist · 2026-12-05
-
-The high-profile cases underscore persistent fraud in an industry that’s supposed to ease the pain and suffering of dying patients.
-
-## [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/)
-
-via City of Santa Clarita · 2026-12-05, updated 2026-12-17
-
-City of Santa Clarita Processing Nine Applications The City of Santa Clarita received nine applications for the Bouquet Canyon Business Assistance Grant Program. The program was implemented to provide temporary, prospective financial assistance to eligible businesses operating within the designated Bouquet Canyon commercial corridor that experienced a measurable decline in revenue during the Bouquet Canyon \[…\]
-
-The post [Update on the Bouquet Canyon Business Assistance Grant Program](https://santaclarita.gov/blog/2026/12/04/update-on-the-bouquet-canyon-business-assistance-grant-program/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Disneyland hotel workers authorize strike](https://laist.com/news/disneyland-hotel-workers-authorize-strike)
-
-via The LAist · 2026-12-05
-
-Workers could strike any time as negotiations continue.
 

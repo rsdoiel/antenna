@@ -1,14 +1,26 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Sun, 20 Dec 2026 22:47:46 GMT
+pubDate: Sun, 27 Dec 2026 04:17:29 GMT
 aggregateOf: "ebooks.md"
-dateModified: Wed, 23 Dec 2026 14:51:51 GMT
-itemCount: 7
+dateModified: Sun, 27 Dec 2026 14:51:22 GMT
+itemCount: 8
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [Tanar of Pellucidar](https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar)
+
+via Standard Books · 2026-12-27
+
+In the hollow interior of the Earth, a warrior tries to escape his captors and seek a route home.
+
+## [The Rise of David Levinsky](https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky)
+
+via Standard Books · 2026-12-27
+
+A Russian Jew recounts his life from his impoverished childhood in Russia to the present as a rich man in America.
 
 ## [Nemesis at Raynham Parva](https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva)
 
@@ -45,10 +57,4 @@ Nancy Prince, a free Black woman from Boston, narrates her experiences traveling
 via Standard Books · 2026-12-10
 
 A young biracial woman becomes the target of a wealthy white man’s advances in Reconstruction Era Virginia.
-
-## [When We Were Very Young](https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young)
-
-via Standard Books · 2026-12-05
-
-A collection of children’s poems dedicated to and prominently featuring the author’s son.
 

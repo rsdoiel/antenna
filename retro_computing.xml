@@ -5,10 +5,19 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>26 Dec 26 06:49 -0800</lastBuildDate>
+    <lastBuildDate>27 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>b.log 2026/12/26 - Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!</title>
+      <link>https://heyrick.eu/blog/entry/20261226</link>
+      <description>
+        <![CDATA[Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!]]>
+      </description>
+      <source:markdown>Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261226</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:01 +0000</pubDate>
+    </item>    <item>
       <title>RISC OS-Bescherung 2026</title>
       <link>http://riscosblog.huber-net.de/2026/12/risc-os-bescherung-2026/</link>
       <description>
@@ -1533,24 +1542,6 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
       <source:markdown>TeaBASIC v0.10, Winter cold.</source:markdown>
       <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261206</guid>
       <pubDate>Sun, 06 Dec 2026 15:30:15 +0000</pubDate>
-    </item>    <item>
-      <title>b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.</title>
-      <link>https://heyrick.eu/blog/entry/20261205</link>
-      <description>
-        <![CDATA[More bugs quashed, Church of England appointments, Big Town.]]>
-      </description>
-      <source:markdown>More bugs quashed, Church of England appointments, Big Town.</source:markdown>
-      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261205</guid>
-      <pubDate>Sat, 05 Dec 2026 19:45:08 +0000</pubDate>
-    </item>    <item>
-      <title>RISC OS open source developments weekly update (5th December 2026)</title>
-      <link>http://www.iconbar.com/comments/rss/news2442.html</link>
-      <description>
-        <![CDATA[Here are some of the things that I spotted which happened in the RISC OS Open source world this week...]]>
-      </description>
-      <source:markdown>Here are some of the things that I spotted which happened in the RISC OS Open source world this week...</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2442.html</guid>
-      <pubDate>Sat, 05 Dec 2026 17:12:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

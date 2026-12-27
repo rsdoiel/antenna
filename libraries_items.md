@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Wed, 23 Dec 2026 16:26:41 GMT
 aggregateOf: "libraries.md"
-dateModified: Sat, 26 Dec 2026 14:48:48 GMT
-itemCount: 65
+dateModified: Sun, 27 Dec 2026 14:49:43 GMT
+itemCount: 95
 generator: antenna/0.2.3
 ---
 
@@ -70,6 +70,203 @@ via Front Matter Blog · 2026-12-21
 
 On December 16 at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ( [rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)
 
+## [Behind the Scenes of Willem Elsschot’s Achter de Schermen. From CD-ROM to Static Website](https://journal.code4lib.org/articles/18740)
+
+via Cod4Lib Journal · 2026-12-20
+
+In 2007, Peter De Bruijn, Dirk Van Hulle, and I published a digital scholarly edition of Willem Elsschot’s Achter de Schermen and the “Opdracht” (dedication) to Tsjip on CD-ROM, combining TEI P4 XML transcriptions and digital facsimiles with a full critical apparatus. The edition has since become de facto inaccessible: optical drives have disappeared, and the software is obsolete. As part of my postdoctoral project Lots of Copies Keep Stuff Safe: Future-Proofing Digital Scholarly Editions (Research Foundation – Flanders, FWO, 2025–2028), I have revived this edition as a fully static website. The conversion worked directly with the original TEI XML and XSLT source files rather than scraping the live application, and included a comprehensive HTML sustainability review. The most significant challenge was combinatorial scale: the edition’s multiple witnesses and view modes require pre-generating around 55,000 HTML files. A generative Python script accounted for roughly 90% of these; the remainder were identified by scraping the live Cocoon application and cross-referencing its output against the manifest — illustrating that for a complex dynamic edition, the running application may itself be an irreplaceable witness to its own intended behaviour.
+
+## [Collaboration, Iteration, and Development. CB-Essay, a Static Web Template for Long-Form Multimodal Narratives](https://journal.code4lib.org/articles/18738)
+
+via Cod4Lib Journal · 2026-12-20
+
+Digital Humanities scholarship increasingly demands publishing formats that move beyond the monograph or the simple digital exhibit, weaving together long-form narrative writing with the primary source materials that animate and evidence scholarly arguments. Yet producing sustainable, accessible platforms for multimodal scholarship remains a challenge. Traditional CMS platforms impose infrastructure burdens, customization challenges, and maintenance costs that undermine long-term sustainability. Exploring alternative approaches, librarians at the University of Idaho’s Center for Digital Inquiry and Learning (CDIL) have been developing CB-Essay, an open-source static web template for publishing long-form multimodal scholarly essays integrated with digital collections of primary sources.
+
+CB-Essay is built on CollectionBuilder, a static web framework that generates rich digital collection websites without server-side processing or database dependencies. Following a minimal computing (Risam and Gil 2022) approach keeps the focus on plain text data and content, which, when combined with modular HTML components and templates, allows us to build highly customized projects – unique websites, reusable data formats, and digital-first print possibilities – all from the same source files.
+
+Rather than emerging from a top-down design process, CB-Essay developed organically through close collaboration between librarians and scholars over successive digital scholarship projects – a mode of template development we argue is both more responsive to actual research needs and more likely to produce broadly reusable tools.
+
+This report documents that iterative design process, describing how scholarly research needs drove template development, how each project contributed specific technical capabilities to the shared framework, and how the resulting template enables new projects to begin with a richer set of tools than any single collaboration could have produced in isolation.
+
+## [What is a Digital Edition, Really? The Electronic Cædmon’s Hymn at twenty-one](https://journal.code4lib.org/articles/18736)
+
+via Cod4Lib Journal · 2026-12-20
+
+Cædmon’s Hymn: A Multimedia Study, Edition, and Archive (2005; 2018) was released at a pivotal moment in digital scholarly editing. Originally published as a print book and CD-ROM, it was a successor to a generation of editions that appeared in the 1990s. But the project was designed in opposition to trends of the times. Where the majority of the earliest medieval editions were conceived of as multi-decade and multi-scholar experiments in the representation of long and complex texts, Cædmon’s Hymn focussed on an extremely short poem that could be encoded by a single scholar. It was also created as a largely processor-agnostic digital object, rather than a self-contained digital environment as was then popular – anticipating a later shift toward valuing digital editions more for their structured data and content than their interactivity. These conditions led to two key foci that became relevant for modern works: (i) the creation of a fundamental distinction between digital tools, digital resources, and digital interfaces; and (ii) an emphasis on longevity over code-based dynamism. Twenty-one years on, the web incarnation of this static edition remains the standard scholarly edition of the Hymn.
+
+## [The Day Edition: Reimagining an Important Campus History with Static Web Technology](https://journal.code4lib.org/articles/18734)
+
+via Cod4Lib Journal · 2026-12-20
+
+This article describes the planning, development, and technical components of The Day Edition, an annotated digital edition of The Iowa State University Campus and Its Buildings: 1859–1979 by H. Summerfield Day, built using a static web framework. The need for a more easily searchable, interactive, and shareable version of the book in addition to an interest in exploring other applications for static web technologies is what led to the development of this project. In this article, I elaborate on the selection and use of the Ed Jekyll theme (Gil 2016) while incorporating elements from CollectionBuilder (Becker, Wikle, and Williamson 2018) and building custom layouts and features to handle unique aspects of the text. I also discuss potential future developments for the project as a work in progress.
+
+## [Static, Portable, and Maintenance-Free: The Evolution of the EVT Client-Only Model for Digital Editions](https://journal.code4lib.org/articles/18732)
+
+via Cod4Lib Journal · 2026-12-20
+
+Just a year before the concept of “minimal computing” was defined within Global Outlook::Digital Humanities (http://globaloutlookdh.org), a Special Interest Group (SIG) of the Alliance of Digital Humanities Organizations (https://adho.org), the first version of Edition Visualization Technology (EVT) was being created at the University of Pisa (Italy) and presented at the “TEI Conference and Members’ Meeting 2013” in Rome. Initially developed as the browsing component of the Digital Vercelli Book project, EVT (https://evt-project.github.io) has since evolved into a flexible, open-source tool for navigating various types of digital editions. From the outset, EVT has embraced an approach closely aligned with the principles of minimal computing. Its most distinctive design choice has been the adoption of a client-only architecture, resulting in a lightweight, standards-based tool that minimizes technical barriers for editors and institutions. Setting up an edition requires no specialized technical skills: users simply extract the archive folder on their computer or copy it to any web server for immediate deployment. Once live, it requires virtually no maintenance, as there is no backend software to manage for security patches or version updates.
+
+The development team is currently working on a new version, EVT 3, designed to accommodate all major types of scholarly editions within a more modular and extensible framework. In addition to consolidating current features, EVT 3 introduces more advanced functionalities, including support for integrated editions and, in the future, the processing of TEI documents as semi-structured data. These advancements, however, place increasing pressure on the client-only model. Heavy tasks such as loading high-resolution images, advanced support for named entities, ‘integrated edition’ views, and processing TEI data can place significant strain on the user’s CPU and RAM capabilities. While introducing server-side components would overcome these limitations, doing so would compromise EVT’s signature ease of deployment and long-term sustainability. Future roadmap choices must therefore strike a delicate balance: preserving the simplicity and sustainability of minimal computing while supporting the growing complexity of next-generation Digital Scholarly Editions (DSE).
+
+## [Aldus@SFU. A Static Data-driven Site](https://journal.code4lib.org/articles/18730)
+
+via Cod4Lib Journal · 2026-12-20
+
+Aldus@SFU (https://alduslibsfu.ca) is a Public Humanities project contextualizing Simon Fraser University Library’s ca. 130 volumes from the 16th-century Venetian press of Aldus Manutius. In planning and developing the current iteration of the project we embraced a minimal computing methodology: not just a static website written in markdown, but also a kind of “static database” kept entirely in YAML. We have found YAML to be a convivial, human-scale technology for managing structured data with little more than a text editor; indeed we are able to work in a more ‘handcraft’ fashion, managing complexity while keeping focus on the material itself. In place of dynamic database queries, we are motivated to think proactively about permutations of the data that provide generous user interfaces to the collection. We explore the case of Aldus@SFU: the collection itself, its data, and the minimal/static tooling we have implemented to make it go, based on markdown, YAML, regular expressions, and the Eleventy static-site generator – as well as an exception to our minimal/static infrastructure: the use of an IIIF image repository and viewer.
+
+## [DigiMusTh: Combining pre-built tools for a static, multimodal text collection](https://journal.code4lib.org/articles/18728)
+
+via Cod4Lib Journal · 2026-12-20
+
+DigiMusTh is an open digital collection of texts on nineteenth-century German music theory funded by Text+. The project demonstrates how existing tools can be combined effectively to create a static and accessible scholarly resource within a limited timeframe. Given the project’s one-year duration, development focused on integrating existing tools and established solutions rather than creating new infrastructure. The project presents multimodal content, including text, images, music notation, mathematical expressions, and diagrams encoded in TEI, MEI, SVG, and PNG formats. The website is hosted on GitHub Pages and built with the Jekyll static site generator using the Ed template, enabling rapid deployment and facilitating long-term accessibility. To display the collection’s diverse content formats appropriately, the project uses a set of libraries and methods to render text, formulae, diagrams, and music notation. Challenges included formatting issues, conflicts in rendering order, and the dynamic display of musical examples on a static website. Custom solutions were developed to handle footnotes, improve navigation, and link the facsimiles.
+
+## [NakalaQuartoView: From Data Repository to Digital Library](https://journal.code4lib.org/articles/18726)
+
+via Cod4Lib Journal · 2026-12-20
+
+A common way to promote Digital Humanities corpora is to deposit them in a repository, then exhibit them through a website. Setting up such a tool often requires development skills and/or a budget. And when the program is finalized, it is just a matter of time before the site becomes dysfunctional, if based on evolving technologies. To cope with this, we present a simple workaround: a toolchain to create an HTML static website, based on a Python script, a converter tool (Quarto) and a hosting platform requiring no user maintenance (GitLab).
+
+## [MinDoc: Creating a Static Digital Documentary Editing Template for Historians](https://journal.code4lib.org/articles/18724)
+
+via Cod4Lib Journal · 2026-12-20
+
+Thanks to ubiquitous digital photography and communication, we live in a world where almost everyone captures and publishes historical documents. Yet the old division of labor between Humanities education and Information and Archival Sciences means that instruction in documentary editing – the craft of documentary publishing – largely exists on the margins of academic life, at least in the United States. This article describes how SourceLab – a Digital Humanities collaboratory at the University of Illinois Urbana-Champaign – is seeking to use static website technologies to help address this problem. For over a decade, SourceLab has published a peer-reviewed series of student-authored digital documentary editions, in collaboration with the Illinois Open Publishing Network (the open-source scholarly publishing division of our University Library). We are currently developing a new, minimal-computing-inspired template for these editions, called MinDoc. MinDoc is a GitHub-based Jekyll theme that can be used to generate a simple static website that meets the minimal standards for electronic editions created by the Association for Documentary Editing. Flexible, adaptable, and stable, MinDoc is meant for classroom use but can be modified to meet the needs of any author who would like to create a sturdy, scholarly, text-based publishing frame for their digitized source. This essay describes and contextualizes the efforts behind MinDoc’s development, while also providing its basic metadata scheme.
+
+## [From Dynamic to Static: Editorial and Technical Approaches Using Quire and GitHub Pages](https://journal.code4lib.org/articles/18721)
+
+via Cod4Lib Journal · 2026-12-20
+
+This article illustrates the republishing, using Quire and GitHub Pages, of four scholarly essays pertaining to The Early History of the Accademia di San Luca, a digital project led by Associate Dean Peter M. Lukehart, developed by the Center for Advanced Study in the Visual Arts at the National Gallery of Art, Washington, D.C. The four essays were originally published as independent articles in the form of web pages created with a dynamic web technology stack powered with the Adobe Experience Manager (AEM) system that used to host the digital project in its entirety on the National Gallery of Art’s website. When the National Gallery recently migrated to a new platform, the project team rethought the editorial structure of the publications and adopted Quire, an open-source tool for digital publishing created by the Getty. This article describes the publication’s preparation process, which took place locally on a computer, as well as the steps to convert the content into a static website. The publications were realized with minimal customization in order to be approachable and easy to work with for a team of non-developers. The sustainability and the longevity of these publications within the larger digital project were always in sight, and adopting Quire proved to be an optimal solution.
+
+## [Dynamic failure and static survival. The case of the CIMARCONET database](https://journal.code4lib.org/articles/18719)
+
+via Cod4Lib Journal · 2026-12-20
+
+Static site technologies have made it possible to rescue a database-driven project on French seafarers, CIMARCONET, initiated in 1998 and still ongoing. The dynamic website, backed by an SQL database, failed in 2022, apparently as the result of a security breach. The backed-up SQL database was converted through a Bash pipeline into XML-TEI files, from which a static website was generated in 2025; this static website is updated periodically as data entry continues. This paper examines the rationale behind this choice, along with its advantages, limitations, and the challenges encountered. It is intended for database developers facing choices in database modelling, for researchers with no technical background seeking to understand the stakes involved in choosing between static and dynamic solutions, and more generally for anyone faced with the task of converting an SQL/PHP project into a static one. Although the pipeline itself is project-specific, the decision criteria and conversion methodology are transferable to similar projects.
+
+## [Keeping the Text in Front: Design and Deployment Lessons from a Static Dante Workbench](https://journal.code4lib.org/articles/18717)
+
+via Cod4Lib Journal · 2026-12-20
+
+Antica Fiamma (https://anticafiamma.it) is a static, line-first reading workbench for Dante’s Divine Comedy. It connects commentary records, word-locus routes, cross-canto candidates, and authority evidence around stable canto-line coordinates, keeping the poem in view. Precomputed data and browser-side retrieval bring these heterogeneous materials into one interface, where labels and return paths preserve their distinct evidentiary roles. Developed by a philologist through AI-assisted coding and philological review, the project shows that scholarly density can coexist with lightweight infrastructure: a static publication can remain inspectable and maintainable by an individual researcher, with provenance and interpretive limits visible.
+
+## [Sustainably Static. The Forms of Academe project and Digital Scholarship Service Delivery](https://journal.code4lib.org/articles/18715)
+
+via Cod4Lib Journal · 2026-12-20
+
+The Forms of Academe project began as an idea for a catalogue raisonné of Ron Thom’s mid-century interior designs for Trent University. In its original conceptualization, it was envisioned to be a Drupal-based project that leveraged the pre-existing technical stack available at its host institution. Over the course of its development, the author experienced several setbacks (both technically as well as existentially) that spiralled into a complete reimagining of the project. These delays also called into question the service model delivery and sustainability of projects within the Digital Scholarship department.
+Drawing on the author’s experiences as a librarian running a digital scholarship unit in a small academic library, this paper reflects on the process of developing the project, moving from a Drupal-based approach to using Hugo to generate a static site with XML files based on the Linked Art metadata standard, and how static websites may be the technical solution to supporting complex faculty research projects and exhibits while maintaining a minimal computing approach that is ultimately more sustainable and allows for a better service model in under-resourced small institutions.
+
+## [The TEI ODD as Static-Build Configuration. Compiling the Processing Model into Edition Rendering](https://journal.code4lib.org/articles/18712)
+
+via Cod4Lib Journal · 2026-12-20
+
+A typical TEI edition keeps three artefacts in sync by hand: a schema, rendering rules, and an encoding guide. The ODD already encodes the schema and the documentation, and — through its Processing Model — much of the rendering. This report describes a generic pattern, define → generate → render: declare each element’s rendering once in the ODD, mechanically generate rendering artefacts for one or more desired targets, and run them at build time or in the browser. The result is a static edition with no application server. I illustrate this concept with an experimental proof-of-concept compiler and a few practical examples from Simler Digital, an ongoing diplomatic edition project at the University of Bern. The compiler was our playground for deciding how the project renders its TEI. Shared tooling for the pattern is now emerging with the Open Processing Model; common ground between implementations is a desideratum.
+
+## [From CMS to Static. One Library’s Approach to Website Migrations](https://journal.code4lib.org/articles/18710)
+
+via Cod4Lib Journal · 2026-12-20
+
+At Middle Tennessee State University, the library converted two digital project websites into static sites to ensure long-term sustainability. These digital history sites had minimal edits since project completion and using a content management system (CMS) when content no longer required management, felt excessive. More importantly, keeping these aging sites on a CMS had a growing potential for security vulnerabilities.
+
+During the process, it was important to the site owners that their content, styling, and functionality remain unchanged. We transformed WordPress and Drupal websites into static versions by carefully pulling out generated front-end content and reorganizing it into a static format. This process involved keeping the original design, layout, and interactive behaviors. It also removed the dependency on server-side CMS functionality. We optimized these static versions for long-term access, improved security, and simplified hosting requirements. Encouraged by the results of these conversions, the library has built two static-from-the-start sites to support sustained access to projects where multiple institutions provide content and share hosting responsibilities.
+
+In this paper, we will share both the challenges of our process and the success of how a small team worked together to support digital sustainability against an aging web infrastructure.
+
+## [Locally Hosted Static Sites as Tools for Scholarly Editing](https://journal.code4lib.org/articles/18708)
+
+via Cod4Lib Journal · 2026-12-20
+
+Static websites have many uses outside of the publication and presentation of a “finished” digital edition. Made with the static site generator Hugo, _History of Papyrology_, is an example of a static website for publication and as a tool for the work of scholarly editing. Hugo’s built-in development web server, templating language, and in-built user-defined taxonomies, allow team members to create a locally hosted instance of the webpage they can quickly adapt by editing the templates. In the development of _History of Papyrology_, these functionalities have been used to quickly get counts of letters containing certain tagged words, organize documents by different parameters, and change how transcriptions, images, and commentary are displayed to support different editorial tasks.
+
+## [Romantic Circles and the Texas A&M Cultural Heritage Archive (CHA)](https://journal.code4lib.org/articles/18706)
+
+via Cod4Lib Journal · 2026-12-20
+
+This article discusses preserving Romantic Circles, a digital publishing project founded in the late 90s and early aughts, that digitized primarily Romantic-Era documentary editions. Romantic Circles would now be called a “digital archive,” in the digital humanities sense of the term. It still receives resources for peer review, and it is still widely used. Over the long course of its existence, however, it was almost destroyed, paradoxically by adhering to what was believed to be “best practices” in the second decade of the Millennium. Originally simple web pages on a server, it was ported into a Content Management System (Drupal). This article describes what has been learned from that history and discusses the methods for recreating Romantic Circles editions as static websites that can preserve the history of their own digital publication – in effect, archiving Romantic Circles – while simultaneously enhancing the usability of these digital resources. Potentially relevant for Digital Archivists, this work may interest librarians supporting Digital Humanities projects as well.
+
+## [Sustainable Open and Minimal Archaeological Publication with Quarto](https://journal.code4lib.org/articles/18704)
+
+via Cod4Lib Journal · 2026-12-20
+
+The Library of the Institute for the Study of the Ancient World describes the adoption of the static-site generator and scholarly publishing platform Quarto for converting print editions of archaeological reports and other volumes from the ISAW Monographs series into more available and accessible online publications, as well as for creating new, born-digital scholarship. This article reviews the project’s motivations and implementation before discussing four specific affordances of a Quarto-based version of the monographs relating to bibliography, image handling, dynamic figures and tables, and cross-references.
+
+## [Gardening Tips. Using Hugo and GitHub to grow the Gardens of the Roman Empire project](https://journal.code4lib.org/articles/18702)
+
+via Cod4Lib Journal · 2026-12-20
+
+The Gardens of the Roman Empire (GRE) is a website that aims to catalog and describe every known garden from the Roman Empire at its greatest geographical extent. GRE uses GitHub to manage contributions from a worldwide group of scholars, and is published as a static website using Hugo via GitHub actions. GRE is continually updated with new garden descriptions, images, maps, plans, and interpretations as the scholarship of these gardens progresses. This article discusses some of the customizations we have developed to improve both our internal editing workflow and the website user experience.
+
+## [Going From XTF to a Static Site: Barriers to Consider from a Developer in the Middle of Migration](https://journal.code4lib.org/articles/18700)
+
+via Cod4Lib Journal · 2026-12-20
+
+For both researchers and developers, significant time and care go into crafting Digital Humanities projects. However, DH work is prone to technological obsolescence and staffing limitations, which puts the care, and research, at risk of disappearing. With this consideration, what sustainability efforts should be done for a project that continues to add new content, is built on a significantly out-of-date framework, cannot receive full-time maintenance, and still must stand the test of time?
+
+These conditions are true for the Dorr Letters project, a 2012 website which houses the correspondence of Thomas Wilson Dorr in TEI encoded XML files. At the Phillips Memorial Library, we are working towards improving the sustainability of our digital projects and made the choice to migrate the Dorr Letters from the eXtensible Text Framework (XTF) to an Endings Project-compliant static site using staticSearch for search functionality. By following the Endings Project principles, we limit our reliance on external libraries, mitigating the risk out-of-date dependencies can pose on long-term sustainability. Although these tools and principles are tremendously helpful, the Dorr Letters migration is still ongoing and has not been without its obstacles. This report highlights these barriers, and some reflections, from the perspective of an early-career developer at a smaller institution.
+
+## [Keep It Static, Stupid. A Static CMS Approach to Scholarly Web Publishing](https://journal.code4lib.org/articles/18697)
+
+via Cod4Lib Journal · 2026-12-20
+
+Scholarly web publishing often balances editorial richness against infrastructure burden. This paper advocates for Static Content Management Systems (Static CMS) as a pragmatic solution to simplify technical stacks and minimize long-term maintenance. By leveraging version control systems (e.g., GitLab, GitHub) for both storage and authentication, Static CMS tools eliminate the need for traditional databases and application servers, effectively collapsing the entire hosting environment into a single forge service. We demonstrate this approach through the Visual Arts in Europe (EVA) project, where we integrated Decap CMS with the Astro static site generator to manage a multilingual collection of 475 artworks. Our implementation highlights how institutions can reduce operational overhead by reusing existing infrastructure while still providing robust editorial workflows, draft management, and live previews. We argue that for small-to-medium digital humanities projects, adopting a Static CMS shifts the focus from server administration to content creation, offering a sustainable, low-cost architecture that ensures long-term archival stability without sacrificing the user experience required for scholarly editing.
+
+## [The Attic Oratory Database. Developing an Endings-compliant RDF-based Static Site](https://journal.code4lib.org/articles/18695)
+
+via Cod4Lib Journal · 2026-12-20
+
+The _Endings Principles for Digital Longevity_ guide the creation of sustainable Digital Humanities projects. These guidelines, however, are not tailored for the representation of RDF data. This article describes the application of the _Endings Principles_ to display RDF data as a static site, the _Attic Oratory Database_. I contrast static sites with conventional methods of displaying RDF data, concluding that while the static approach does not allow for SPARQL querying of data, this approach is a more reliable option for displaying RDF data long-term, as well as more accessible for users without LOD experience.
+
+## [A Static Infrastructure for Manuscript Research. Building the Unknown Hands Platform with Minimal Computing](https://journal.code4lib.org/articles/18693)
+
+via Cod4Lib Journal · 2026-12-20
+
+Unknown Hands is a digital research platform documenting female scribes active in premodern Christian Europe. Its dataset currently includes more than 1,300 scribes and connects scholarly metadata with manuscript images and handwritten text recognition transcriptions. This article presents an architecture that separates data curation in the relational research environment Heurist from public dissemination through a static Jekyll website hosted on GitHub Pages. Periodic JSON exports and computational preprocessing support client-side search, statistical summaries, geographic and network visualizations, manuscript structure analysis, and an automated catalogue of scribal hands. International Image Interoperability Framework manifests and Web Annotation connect manuscript images with transcriptions and enable movement between corpus-level analysis and individual folios. The approach reduces hosting costs and infrastructure requirements while allowing the publication to be archived and redeployed as static files. Limitations include browser performance as the transcription corpus grows, version management across platforms, and feature maintenance when the data model changes. The project illustrates both the potential of minimal computing for complex scholarly publication and the circumstances in which a hybrid architecture may become necessary.
+
+## [Static Websites for Site-Specific Digital Collections](https://journal.code4lib.org/articles/18690)
+
+via Cod4Lib Journal · 2026-12-20
+
+Our article reflects on the benefits and challenges for building a static website interface for digital collection of microblogging social media data. We discuss our strategies to overcome the technical limitations of working with large amounts of data (over 60 gigabytes) at the limits of client-side processing, and elaborate on considerations of creating a site-specific, offline archive for curatorial assessment. As a result, we complicate existing definitions of what constitutes a static site by developing a data-driven site using a well-established standard (IndexedDB) while adhering to our goals – aligned with Minimal Computing approaches – to adopt an “architecture of necessity” that centers longevity and maintainability, while also working to minimize server load and size of the site for fast access.
+
+## [Minimal Collections. Experiments with a static site approach for a collection of Buddhist art](https://journal.code4lib.org/articles/18688)
+
+via Cod4Lib Journal · 2026-12-20
+
+Static websites, originally focussing on text-centric content, have also been applied to cultural heritage collections. Two widely known systems for creating static websites for collections are Wax, which has been created in 2017, and CollectionBuilder. Both are based on Jekyll, a widely used static site generator that also powered the original version of GitHub Pages. For a digital collection of Buddhist art from Pakistan, we applied a similar approach to create an online presentation layer. Instead of applying an existing solution, we created a new collection builder framework, based on the Pelican static site builder. This article explains the background of the project, motivation for opting for a static site approach, as well as for creating a new system, and the technical approach underlying the implementation.
+
+## [Static Interfaces for Dynamic Textual Processes. A Genetic-Critical Audio Edition in Practice](https://journal.code4lib.org/articles/18686)
+
+via Cod4Lib Journal · 2026-12-20
+
+This article examines a genetic-critical digital edition of Paul Wühr’s radio play So eine Freiheit as a static website. The edition brings together manuscripts, typescripts, audio recordings, transcripts, and genetic relations across versions and media to represent a multimedia writing and production process. Its architecture separates data, transformation, and presentation: TEI/XML source data and project-specific models are processed in advance and made available through a SvelteKit frontend deployed as a static site. Using this case study, the article discusses the advantages of static publishing for smaller or individually maintained scholarly editions, including simpler deployment and fewer infrastructural dependencies. It also considers the trade-offs: interactive features require extensive modelling and preprocessing, and the long-term reproducibility of the build process remains a challenge. The project shows how static publication can support complex editorial interfaces by relocating much of their complexity to data modelling and build-time generation.
+
+## [How to Make a Digital Scholarly Edition. Online. Fast.](https://journal.code4lib.org/articles/18684)
+
+via Cod4Lib Journal · 2026-12-20
+
+This article presents _Schiller liest Kant_, a digital edition of Friedrich Schiller’s annotated copy of Kant’s _Critique of Judgment_, as a case study in producing sustainable scholarly editions with limited funding, infrastructure, and technical staff. The project reconstructs Schiller’s reading through marginal annotations and their inferred target passages, encoded in TEI XML and rendered as static HTML by XSLT. Its deliberately minimal architecture uses basic CSS and JavaScript, no external frameworks or libraries, and no server-side software. The result can be hosted on any standard web server or consulted offline as a self-contained “pocket edition.” Cross-references are resolved during transformation, while an annotation index and heat map support close and distant reading. Page-image previews are loaded on demand via IIIF, and GitHub-Zenodo integration provides versioning and preservation. Discussing editorial modelling, source integration, portability, and selectively omitted features, the article relates key design decisions to the Endings Principles and, more broadly, FAIR. It argues that constraints can function as productive design principles: reducing technical complexity while retaining semantically rich data can make a digital edition more portable, maintainable, and sustainable.
+
+## [Slow Down and Build Things. An Approach to Building Minimal and Sustainable Data Visualisations](https://journal.code4lib.org/articles/18682)
+
+via Cod4Lib Journal · 2026-12-20
+
+Modern web technologies enable impressive data visualizations in the digital humanities but often introduce challenges for maintainability and long-term sustainability. This paper examines how principles of minimal computing can support sustainable research software by reducing accidental complexity arising from tools, frameworks, and dependencies rather than from the problem itself. We explore these principles through a reimplementation of an archival visualization interface developed at the Saxon Academy of Sciences and Humanities. The interface visualizes the archive of Societas Jablonoviana (1774-1992), comprising approximately 3,200 documents and 35,000 digitized pages. We discuss how, through the use of the lower-level programming language Odin and technologies such as WebAssembly, we were able to create interactive visualization tools without relying on third-party frameworks and complex build tools. Furthermore, this approach allows us to compile the same codebase into native executables, extending preservation opportunities beyond web-based deployment. Although this approach entails trade-offs in development effort and accessibility, we argue that reducing accidental complexity can foster greater technical autonomy, flexibility, and understanding of the systems researchers build.
+
+## [From 6,000 Broken Links to Building a Sustainable Multilingual Link Validation Workflow. Lessons Learned at Programming Historian](https://journal.code4lib.org/articles/18680)
+
+via Cod4Lib Journal · 2026-12-20
+
+For Programming Historian, links are not ancillary to the publication infrastructure but core to it: connecting content across four languages, enabling readers to engage in the learning process, and sustaining access to references.
+
+Amassing approximately 6,000 broken links across our website was not the result of negligence but a case of cumulative institutional memory loss. Small technical decisions were made in good faith to keep our understaffed publishing pipeline moving, but compounded over time into a significant infrastructural debt. In this article, we document our experiences of remediation and share lessons learned.
+
+## [Complex editions, minimal stacks. Two static-site case studies from BBAW/TELOTA](https://journal.code4lib.org/articles/18678)
+
+via Cod4Lib Journal · 2026-12-20
+
+Digital editions require project-specific innovation, but diverse technology stacks create growing maintenance burdens. During server migrations, obsolete publications risk removal or conversion into simpler formats with reduced functionality. Informed by the minimal computing principles, we address these risks by designing editions for static publication from the outset. Ginzā Rabbā presents a historical-critical edition, German translation, and commentary of the Left Ginza, based on twelve manuscripts and one printed edition. Built only with HTML, vanilla JavaScript and CSS, it parses TEI-XML directly in the browser using native DOM APIs, without server-side logic. Features include dynamic synoptic manuscript comparison, visual links between lemma ranges and apparatus entries, automatic conversion between Mandaic script and scholarly transliteration, and interactive glossaries. OMAD (Online-Metadaten Altuigurischer Drucke) catalogs Old Uyghur prints from the northern Silk Road. Its lightweight XSLT pipeline generates static folio pages enriched with metadata and controlled vocabularies. Pagefind indexes the generated HTML, enabling client-side full-text search and faceted filtering across metadata categories without a database server. Together, these projects explore how static architectures can accommodate specialized scholarly requirements while reducing infrastructure dependencies and facilitating maintenance and archiving. Both require only static hosting and their code and data will be published through TELOTA’s GitHub account.
+
 ## [Happy Holidays, We Are Going On an Extended (Working) Break](https://scholarlykitchen.sspnet.org/2026/12/18/happy-holidays-we-are-going-on-an-extended-working-break/)
 
 via Scholarly Kitchen · 2026-12-18
@@ -80,7 +277,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-26
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-27
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -126,7 +323,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-26
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-27
 
 A monthly guide to writing on records, evidence and AI
 
@@ -319,7 +516,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-26
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-27
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -379,7 +576,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-26
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-27
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -534,7 +731,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-26
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-27
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 

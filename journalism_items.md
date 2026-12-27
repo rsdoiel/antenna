@@ -3,8 +3,8 @@ title: "Student Paper"
 description: "Student journalism and the fourth estate."
 pubDate: Wed, 23 Dec 2026 05:24:33 GMT
 aggregateOf: "journalism.md"
-dateModified: Sat, 26 Dec 2026 14:48:42 GMT
-itemCount: 261
+dateModified: Sun, 27 Dec 2026 14:49:35 GMT
+itemCount: 251
 generator: antenna/0.2.3
 ---
 
@@ -1592,70 +1592,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-09
 
 _This post was updated Dec. 6 at 3:03 p.m._
 The last time UCLA matched up against Princeton with a trip to the national title game on the line was in 2023, when UCLA came out on top and punched their ticket to the final round.
-
-## [CSUN dancers on energy and collaboration for ‘Colaboratoria’](https://sundial.csun.edu/226940/arts-entertainment/csun-dancers-on-energy-and-collaboration-for-colaboratoria/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-12-05, updated 2026-12-21
-
-Dancers from the CSUN Dance and Kinesiology Department graced the Plaza del Sol Performance Hall stage during the fall dance showcase, “Colaboratoria,” on Nov. 18 and 19. In this annual...
-
-## [Bigger shows, entitled crowds and rising prices: The evolution of concert culture](https://dailytrojan.com/2026/12/05/bigger-shows-entitled-crowds-and-rising-prices-the-evolution-of-concert-culture/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-05, updated 2026-12-13
-
-The post [Bigger shows, entitled crowds and rising prices: The evolution of concert culture](https://dailytrojan.com/2026/12/05/bigger-shows-entitled-crowds-and-rising-prices-the-evolution-of-concert-culture/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [Scouting Report: UCLA football vs. Indiana](https://dailybruin.com/2026/12/05/scouting-report-ucla-football-vs-indiana-2/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
-
-No. 14 UCLA football (10-2, 7-2 Big Ten) will make its first conference championship appearance since 2012 against No. 11 Indiana (10-2, 7-2) on Saturday night at Lucas Oil Stadium in the Big Ten Football Championship Game.
-
-## [Bruin to Bruin: Neha Anushka on dancing her way into Netflix’s ‘Best of the Best’](https://dailybruin.com/2026/12/05/bruin-to-bruin-neha-anushka-on-dancing-her-way-into-netflixs-best-of-the-best/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
-
-Listen to Podcasts contributor Anya Modi sit down with UCLA senior Neha Anushka to discuss her journey from dancer to actress, her film debut in Netflix’s “Best of the Best” and what it means to represent both her community and her school on screen.
-
-## [After 2 losses, UCLA football heads to Indiana for historic Big Ten championship](https://dailybruin.com/2026/12/04/after-2-losses-ucla-football-heads-to-indiana-for-historic-big-ten-championship/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-08
-
-In a gold rush, the first shovel in the ground may get a resounding round of applause, especially when that shovel strikes pay dirt.
-But over the course of history, those who are most remembered in a gold rush are the ones who forge the biggest and brightest paths.
-
-## [Despite clean production, Don Toliver’s ‘NITROUS’ has vaporous results](https://dailybruin.com/2026/12/04/despite-clean-production-don-tolivers-nitrous-has-vaporous-results/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
-
-Life is about breaking the rules until you learn how to follow them; art is about following the rules until you learn how to break them.
-
-## [UCLA School of Medicine faculty government condemns Darnell Hunt over handling of childcare center closures](https://dailybruin.com/2026/12/04/ucla-school-of-medicine-faculty-government-condemns-darnell-hunt-over-handling-of-childcare-center-closures/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-07
-
-The David Geffen School of Medicine’s faculty government formally condemned Executive Vice Chancellor and Provost Darnell Hunt on Wednesday for his refusal to answer questions about the closures of UCLA’s childcare centers.
-
-## [UCLA men’s soccer looks to clinch College Cup appearance against Cornell](https://dailybruin.com/2026/12/04/ucla-mens-soccer-looks-to-clinch-college-cup-appearance-against-cornell/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
-
-Some teams win by overwhelming their opponents.
-Others find ways to outlast them.
-On Saturday, a ball sailed just left of the goalpost – an errant penalty kick from a Hoya defender that secured the Bruins’ victory.
-
-## [UCLA women’s volleyball falls to ASU, season ends in straight-set loss](https://dailybruin.com/2026/12/04/ucla-womens-volleyball-falls-to-asu-season-ends-in-straight-set-loss/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
-
-_This post was updated Dec. 4 at 11:33 p.m._
-Last season, the second round proved too difficult for the Bruins to get through.
-And despite promising leads in each set, this year was no different.
-No.
-
-## [Westwood organizations urge Raman to improve public safety, assistance programs](https://dailybruin.com/2026/12/04/westwood-organizations-urge-raman-to-improve-public-safety-assistance-programs/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-05, updated 2026-12-06
-
-UCLA and Westwood organizations said they want Los Angeles Mayor-elect Nithya Raman to support the university’s childcare centers, advocate for renter protections and improve public safety ahead of the 2028 Olympics.
 

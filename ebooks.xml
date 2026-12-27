@@ -5,10 +5,55 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>23 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>27 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Tanar of Pellucidar</title>
+      <link>https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar</link>
+      <description>
+        <![CDATA[In the hollow interior of the Earth, a warrior tries to escape his captors and seek a route home.]]>
+      </description>
+      <source:markdown>In the hollow interior of the Earth, a warrior tries to escape his captors and seek a route home.</source:markdown>
+      <dc:creator>Edgar Rice Burroughs</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar/downloads/edgar-rice-burroughs_tanar-of-pellucidar.epub?source=feed" length="611557" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar/downloads/edgar-rice-burroughs_tanar-of-pellucidar_advanced.epub?source=feed" length="863267" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar/downloads/edgar-rice-burroughs_tanar-of-pellucidar.kepub.epub?source=feed" length="525977" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar/downloads/edgar-rice-burroughs_tanar-of-pellucidar.azw3?source=feed" length="667193" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar/text/single-page" length="533466" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar</guid>
+      <category>Science fiction</category>
+      <category>Adventure stories</category>
+      <category>Earth (Planet)--Core--Fiction</category>
+      <category>Science Fiction</category>
+      <pubDate>Sun, 27 Dec 2026 04:17:29 +0000</pubDate>
+    </item>    <item>
+      <title>The Rise of David Levinsky</title>
+      <link>https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky</link>
+      <description>
+        <![CDATA[A Russian Jew recounts his life from his impoverished childhood in Russia to the present as a rich man in America.]]>
+      </description>
+      <source:markdown>A Russian Jew recounts his life from his impoverished childhood in Russia to the present as a rich man in America.</source:markdown>
+      <dc:creator>Abraham Cahan</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky/downloads/abraham-cahan_the-rise-of-david-levinsky.epub?source=feed" length="984526" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky/downloads/abraham-cahan_the-rise-of-david-levinsky_advanced.epub?source=feed" length="1192036" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky/downloads/abraham-cahan_the-rise-of-david-levinsky.kepub.epub?source=feed" length="951804" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky/downloads/abraham-cahan_the-rise-of-david-levinsky.azw3?source=feed" length="1160133" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky/text/single-page" length="1106230" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/abraham-cahan/the-rise-of-david-levinsky</guid>
+      <category>Psychological fiction</category>
+      <category>Immigrants--Fiction</category>
+      <category>Jewish men--Fiction</category>
+      <category>Assimilation (Sociology)--Fiction</category>
+      <category>Clothing trade--Fiction</category>
+      <category>Millionaires--Fiction</category>
+      <category>Jewish fiction</category>
+      <category>Jews--New York (State)--New York--Fiction</category>
+      <category>Jews--Russia--Fiction</category>
+      <category>Lower East Side (New York, N.Y.)--Fiction</category>
+      <category>Fiction</category>
+      <pubDate>Sun, 27 Dec 2026 04:05:11 +0000</pubDate>
+    </item>    <item>
       <title>Nemesis at Raynham Parva</title>
       <link>https://standardebooks.org/ebooks/j-j-connington/nemesis-at-raynham-parva</link>
       <description>
@@ -137,24 +182,6 @@
       <category>African Americans--Fiction</category>
       <category>Fiction</category>
       <pubDate>Thu, 10 Dec 2026 20:47:44 +0000</pubDate>
-    </item>    <item>
-      <title>When We Were Very Young</title>
-      <link>https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young</link>
-      <description>
-        <![CDATA[A collection of children’s poems dedicated to and prominently featuring the author’s son.]]>
-      </description>
-      <source:markdown>A collection of children’s poems dedicated to and prominently featuring the author’s son.</source:markdown>
-      <dc:creator>A. A. Milne</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/a-a-milne_when-we-were-very-young.epub?source=feed" length="322111" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/a-a-milne_when-we-were-very-young_advanced.epub?source=feed" length="510132" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/a-a-milne_when-we-were-very-young.kepub.epub?source=feed" length="251669" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/a-a-milne_when-we-were-very-young.azw3?source=feed" length="314203" type="application/x-mobipocket-ebook" />
-      <enclosure url="https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/text/single-page" length="170951" type="application/xhtml+xml" />
-      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young</guid>
-      <category>Children&#39;s poetry, English</category>
-      <category>Children’s</category>
-      <category>Poetry</category>
-      <pubDate>Sat, 05 Dec 2026 22:32:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

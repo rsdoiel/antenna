@@ -5,10 +5,99 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>26 Dec 26 06:50 -0800</lastBuildDate>
+    <lastBuildDate>27 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Former Microsoft tester recalls the bugs that kept Windows printing on hold</title>
+      <link>https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834</link>
+      <description>
+        <![CDATA[Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong]]>
+      </description>
+      <source:markdown>Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=254867&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5309834</guid>
+      <category>software</category>
+      <pubDate>Sun, 27 Dec 2026 14:28:00 +0000</pubDate>
+    </item>    <item>
+      <title>Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades</title>
+      <link>https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276</link>
+      <description>
+        <![CDATA[Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry]]>
+      </description>
+      <source:markdown>Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry</source:markdown>
+      <dc:creator>Dan Olds</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313346&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313276</guid>
+      <category>hpc</category>
+      <pubDate>Sun, 27 Dec 2026 11:41:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/</guid>
+      <category>APOD</category>
+      <pubDate>Sun, 27 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Windows to finally get real NVMe support</title>
+      <link>https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/</link>
+      <description>
+        <![CDATA[So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface for personal computers &#8211; and beyond &#8211; Windows actually does not properly support the technology. Right now, Windows converts NVMe requests into SCSI blocks, which introduces considerable overhead and thus hampers performance quite a bit, because not only does this conversion not take advantage of NVMe&#8217;s various performance features, the it also requires CPU cycles. This seems to finally be changing. Around a year ago, Windows Server received native NVMe I/O support, cutting CPU usage by up to 47% and boosting random read performance by up to 78%. Within days, users discovered a registry tweak to bring the NVMe driver to consumer Windows. Within months, Microsoft blocked that registry tweak. Now, native NVMe support is working its way back to consumer Windows in an official capacity, with the driver targeting Windows Insider builds in the Canary channel with build number 29500 or greater this year. ↫ Jake Roach at Tom&#8217;s Hardware Somehow, I&#8217;m not surprised Windows doesn&#8217;t yet properly support NVMe storage. Using a conversion bridge seems like such a Microsoft thing to do, while leaving it in place for this long is even more of a Microsoft thing to do.]]>
+      </description>
+      <source:markdown>So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface for personal computers – and beyond – Windows actually does not properly support the technology. Right now, Windows converts NVMe requests into SCSI blocks, which introduces considerable overhead and thus hampers performance quite a bit, because not only does this conversion not take advantage of NVMe’s various performance features, the it also requires CPU cycles. This seems to finally be changing. Around a year ago, Windows Server received native NVMe I/O support, cutting CPU usage by up to 47% and boosting random read performance by up to 78%. Within days, users discovered a registry tweak to bring the NVMe driver to consumer Windows. Within months, Microsoft blocked that registry tweak. Now, native NVMe support is working its way back to consumer Windows in an official capacity, with the driver targeting Windows Insider builds in the Canary channel with build number 29500 or greater this year. ↫ Jake Roach at Tom’s Hardware Somehow, I’m not surprised Windows doesn’t yet properly support NVMe storage. Using a conversion bridge seems like such a Microsoft thing to do, while leaving it in place for this long is even more of a Microsoft thing to do.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147193</guid>
+      <category>Windows</category>
+      <pubDate>Sat, 26 Dec 2026 21:37:29 +0000</pubDate>
+    </item>    <item>
+      <title>Windows 3.1 source code leaked</title>
+      <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
+      <description>
+        <![CDATA[I&#8217;ve been hoping that Microsoft would, at some point, release Windows 3.x and Windows 9x as open source, and in a very roundabout way, that&#8217;s exactly what happened over Christmas &#8211; at least when it comes to Windows 3.x. Someone leaked the source code to Windows 3.1 to archive.org, or, to be more specific, the version of Windows 3.1 included in OS/2 2.x. The included description is terse: Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1. ↫ IBM OS/2 v2.x Windows 3.1 source code If you need a refresher: OS/2 was originally a project jointly-developed by IBM and Microsoft. This joint development project ran into a number of difficulties, and eventually the two companies parted ways, with IBM continuing development of OS/2 and Microsoft developing what would become Windows NT. As a leftover of this joint development, OS/2 2.x and later came with a full copy of Windows 3.x (and MS-DOS) that could be run inside OS/2 itself using VDMs. You could run multiple copies of Windows 3.x (and MS-DOS) at the same time, either in windows or fullscreen, which led IBM to use the marketing slogan &#8220;a better DOS than DOS and a better Windows than Windows&#8221; for OS/2. It does indeed feel like magic to run multiple copies of Windows and DOS inside OS/2, especially considering it was the mid-&#8217;90s. Even today, in ArcaOS, which still includes copies of Windows 3.x and MS-DOS, this functionality is incredibly cool and seamless, and a ton of fun to use. Anyway, this source code leak pertains the version of Windows 3.1 included in OS/2 2.x, and seems to include the source code for both the operating system and various applications, which is pretty neat. I hope we can get some interesting insights out of this, and perhaps a proper &#8220;open source&#8221; version of Windows 3.x that isn&#8217;t tied to OS/2 specifically. I&#8217;d love to play around with an improved Windows 3.x with a ton of affordances for modern hardware.]]>
+      </description>
+      <source:markdown>I’ve been hoping that Microsoft would, at some point, release Windows 3.x and Windows 9x as open source, and in a very roundabout way, that’s exactly what happened over Christmas – at least when it comes to Windows 3.x. Someone leaked the source code to Windows 3.1 to archive.org, or, to be more specific, the version of Windows 3.1 included in OS/2 2.x. The included description is terse: Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1. ↫ IBM OS/2 v2.x Windows 3.1 source code If you need a refresher: OS/2 was originally a project jointly-developed by IBM and Microsoft. This joint development project ran into a number of difficulties, and eventually the two companies parted ways, with IBM continuing development of OS/2 and Microsoft developing what would become Windows NT. As a leftover of this joint development, OS/2 2.x and later came with a full copy of Windows 3.x (and MS-DOS) that could be run inside OS/2 itself using VDMs. You could run multiple copies of Windows 3.x (and MS-DOS) at the same time, either in windows or fullscreen, which led IBM to use the marketing slogan “a better DOS than DOS and a better Windows than Windows” for OS/2. It does indeed feel like magic to run multiple copies of Windows and DOS inside OS/2, especially considering it was the mid-’90s. Even today, in ArcaOS, which still includes copies of Windows 3.x and MS-DOS, this functionality is incredibly cool and seamless, and a ton of fun to use. Anyway, this source code leak pertains the version of Windows 3.1 included in OS/2 2.x, and seems to include the source code for both the operating system and various applications, which is pretty neat. I hope we can get some interesting insights out of this, and perhaps a proper “open source” version of Windows 3.x that isn’t tied to OS/2 specifically. I’d love to play around with an improved Windows 3.x with a ton of affordances for modern hardware.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147188</guid>
+      <category>Windows</category>
+      <pubDate>Sat, 26 Dec 2026 21:25:56 +0000</pubDate>
+    </item>    <item>
+      <title>KDE working on tool to expose hidden settings useful for large-scale deployments</title>
+      <link>https://www.osnews.com/story/147182/kde-working-on-tool-to-expose-hidden-settings-useful-for-large-scale-deployments/</link>
+      <description>
+        <![CDATA[KDE is working on improving support for large-scale deployments within organisations, and one of the ways in which it&#8217;s doing that is by better exposing its KConfig framework. KConfig is KDE&#8217;s system to read and write grouped key-value pairs stored in INI files, used to store settings and options and countless other related things. In turn, KConfigXT sits on top of KConfig to enable managing KConfig, since dealing with it directly is not a great experience. While many of the settings in KConfig are exposed within applications and other GUIs, there are also a lot of possible settings that are effectively hidden, but which may be useful for large-scale deployments. It&#8217;s exactly these that KDE wants to make visible. KConfigXT is based on kcfg schema files. These are XML files that describe in a machine-readable form what configuration keys are available for a given component, what type (int, string, url, etc) they have, and what their built-in default value is. It also may contain additional labels and descriptions about the purpose of the config entry. Using a tool called kconfig_compiler we can also generate code for using the config from the interface description, greatly reducing the potential for programming errors when dealing with configuration. This system has existed for many years, and a few years ago there was a big push to adopt it in more places, particularly in Plasma. Generating code isn’t the only use case for these schema files though. We can also use them to discover which options are available, and build a graphical visualization of that. A few months ago I started prototyping something like that, and I’m happy to report that it’s turning into a useful product: KConfigEditor. ↫ Nicolas Fella With this new tool, you can browse and edit hidden settings for the current user, and intends to expand its scope in the future. It looks like a very useful tool, and reminds me of things like the Local Group Policy Editor in Windows, even if it&#8217;s not as full-featured or all-encompassing.]]>
+      </description>
+      <source:markdown>KDE is working on improving support for large-scale deployments within organisations, and one of the ways in which it’s doing that is by better exposing its KConfig framework. KConfig is KDE’s system to read and write grouped key-value pairs stored in INI files, used to store settings and options and countless other related things. In turn, KConfigXT sits on top of KConfig to enable managing KConfig, since dealing with it directly is not a great experience. While many of the settings in KConfig are exposed within applications and other GUIs, there are also a lot of possible settings that are effectively hidden, but which may be useful for large-scale deployments. It’s exactly these that KDE wants to make visible. KConfigXT is based on kcfg schema files. These are XML files that describe in a machine-readable form what configuration keys are available for a given component, what type (int, string, url, etc) they have, and what their built-in default value is. It also may contain additional labels and descriptions about the purpose of the config entry. Using a tool called kconfig\_compiler we can also generate code for using the config from the interface description, greatly reducing the potential for programming errors when dealing with configuration. This system has existed for many years, and a few years ago there was a big push to adopt it in more places, particularly in Plasma. Generating code isn’t the only use case for these schema files though. We can also use them to discover which options are available, and build a graphical visualization of that. A few months ago I started prototyping something like that, and I’m happy to report that it’s turning into a useful product: KConfigEditor. ↫ Nicolas Fella With this new tool, you can browse and edit hidden settings for the current user, and intends to expand its scope in the future. It looks like a very useful tool, and reminds me of things like the Local Group Policy Editor in Windows, even if it’s not as full-featured or all-encompassing.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147182</guid>
+      <category>KDE</category>
+      <pubDate>Sat, 26 Dec 2026 21:04:36 +0000</pubDate>
+    </item>    <item>
+      <title>The Shellvetica font operating system</title>
+      <link>https://www.osnews.com/story/147180/the-shellvetica-font-operating-system/</link>
+      <description>
+        <![CDATA[Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping. Unix users will feel at home with Shellvetica. It is appropriate for basic data processing (cut, grep, etc.) and text editing (using ed, the standard Unix text editor). It respects Unix conventions for file and directory permissions. Shellvetica is distributed entirely via a font file; there is no JavaScript on this page. ↫ Nolen Royalty I&#8217;ve seen some cursed things over the decades running OSNews, and this one goes right into the top 5. One the one hand, I can&#8217;t believe someone came up with this idea and then implemented it, but on the other hand, I&#8217;m not surprised at all. If something can run code, someone will make it run code. Now comes the fun part: trying to use Shelvetica in the oddest of applications that supports TrueType fonts.]]>
+      </description>
+      <source:markdown>Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping. Unix users will feel at home with Shellvetica. It is appropriate for basic data processing (cut, grep, etc.) and text editing (using ed, the standard Unix text editor). It respects Unix conventions for file and directory permissions. Shellvetica is distributed entirely via a font file; there is no JavaScript on this page. ↫ Nolen Royalty I’ve seen some cursed things over the decades running OSNews, and this one goes right into the top 5. One the one hand, I can’t believe someone came up with this idea and then implemented it, but on the other hand, I’m not surprised at all. If something can run code, someone will make it run code. Now comes the fun part: trying to use Shelvetica in the oddest of applications that supports TrueType fonts.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147180</guid>
+      <category>OS News</category>
+      <pubDate>Sat, 26 Dec 2026 20:45:30 +0000</pubDate>
+    </item>    <item>
+      <title>Guix deployed on Top-500 supercomputer Adastra</title>
+      <link>https://www.osnews.com/story/147178/guix-deployed-on-top-500-supercomputer-adastra/</link>
+      <description>
+        <![CDATA[As we’re wrapping up the year, we’d like to share great news: for a couple of months now, Guix has been available on Adastra, a 100&#160;PFlop/s supercomputer operated by CINES in France and ranked #10 in Top-500 when it came out in 2022. While we have been working for many years with HPC cluster system administrators who installed Guix, it goes without saying that having Guix on a Top-500 machine is a major milestone. This post goes into some detail as to what this entails, the challenges we had to overcome, and those that are still ahead. ↫ Ludovic Courtès Awesome work by the Guix team and everyone else involved. This is incredibly cool.]]>
+      </description>
+      <source:markdown>As we’re wrapping up the year, we’d like to share great news: for a couple of months now, Guix has been available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France and ranked #10 in Top-500 when it came out in 2022. While we have been working for many years with HPC cluster system administrators who installed Guix, it goes without saying that having Guix on a Top-500 machine is a major milestone. This post goes into some detail as to what this entails, the challenges we had to overcome, and those that are still ahead. ↫ Ludovic Courtès Awesome work by the Guix team and everyone else involved. This is incredibly cool.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147178</guid>
+      <category>Linux</category>
+      <pubDate>Sat, 26 Dec 2026 20:29:51 +0000</pubDate>
+    </item>    <item>
       <title>If you must vibe code, here are some projects we&#39;d like to see</title>
       <link>https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528</link>
       <description>
@@ -6656,84 +6745,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</guid>
       <category>APOD</category>
       <pubDate>Sun, 06 Dec 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Excel world title changes hands with less than a minute on the clock</title>
-      <link>https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686</link>
-      <description>
-        <![CDATA[China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt]]>
-      </description>
-      <source:markdown>China&#39;s Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports&#39; championship belt</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314689&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314686</guid>
-      <category>offbeat</category>
-      <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>In-flight entertainment chickens out halfway to Doha</title>
-      <link>https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332</link>
-      <description>
-        <![CDATA[Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet]]>
-      </description>
-      <source:markdown>Seatback game has merely &#39;stopped,&#39; which sounds much better than crashing at 38,000 feet</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314336&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314332</guid>
-      <category>offbeat</category>
-      <pubDate>Sat, 05 Dec 2026 12:33:00 +0000</pubDate>
-    </item>    <item>
-      <title>MPs probe the price of Britain&#39;s AI infrastructure ambitions</title>
-      <link>https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647</link>
-      <description>
-        <![CDATA[Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities]]>
-      </description>
-      <source:markdown>Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=222760&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314647</guid>
-      <category>on-prem</category>
-      <pubDate>Sat, 05 Dec 2026 09:24:00 +0000</pubDate>
-    </item>    <item>
-      <title>Superintelligence predictions + test-driving personal AI agents  | Machine Gods</title>
-      <link>https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods</link>
-      <description>
-        <![CDATA[<em>Machine Gods</em> is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. <br/><br/>Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi. <br/><br/>For more <em>Machine Gods</em>, follow the show on <a href="https://podcasts.apple.com/podcast/6812430636"target="_blank"   >Apple</a>, <a href="https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu"target="_blank"   >Spotify</a>, <a href="https://www.youtube.com/@machinegodspod"target="_blank"   >YouTube</a>, or wherever you watch or listen to podcasts. <br/><br/><em>Short Wave</em> returns with a new episode on Monday. <br/><br/>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at <a href="http://plus.npr.org/"target="_blank"   >plus.npr.org</a>.<br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>_Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we&#39;re sharing one their recent episodes.
-
-Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner&#39;s AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they&#39;ve been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin&#39;s money on Kalshi.
-
-For more _Machine Gods_, follow the show on [Apple](https://podcasts.apple.com/podcast/6812430636), [Spotify](https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu), [YouTube](https://www.youtube.com/@machinegodspod), or wherever you watch or listen to podcasts.
-
-_Short Wave_ returns with a new episode on Monday.
-
-Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6060490&#38;p=510351&#38;d=2793&#38;size=44703704" length="44703704" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://3d62dcf0-0391-4b60-a601-a8c7bf01a11a</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 December 5 – MESSENGER’s First Day</title>
-      <link>https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER&#8217;s First Day [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/</guid>
-      <category>APOD</category>
-      <pubDate>Sat, 05 Dec 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Sols 5091-5096: The Little Camera That Could</title>
-      <link>https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/</link>
-      <description>
-        <![CDATA[Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]]]>
-      </description>
-      <source:markdown>Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/</guid>
-      <category>Blogs</category>
-      <pubDate>Sat, 05 Dec 2026 00:20:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

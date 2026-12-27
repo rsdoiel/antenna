@@ -1,14 +1,242 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Sat, 26 Dec 2026 01:21:21 GMT
+pubDate: Sun, 27 Dec 2026 01:17:10 GMT
 aggregateOf: "home.md"
-dateModified: Sat, 26 Dec 2026 14:48:40 GMT
-itemCount: 356
+dateModified: Sun, 27 Dec 2026 14:49:33 GMT
+itemCount: 372
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Those Strange Big-Headed Grubs Hiding in Your South Carolina Yard Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-south-carolina-yard-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Exposed patches of soil in South Carolina yards may conceal a surprisingly unusual predator waiting to ambush its next meal. ...
+
+[Read more](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-south-carolina-yard-actually-are/#more-72133 "What Those Strange Big-Headed Grubs Hiding in Your South Carolina Yard Actually Are")
+
+The post [What Those Strange Big-Headed Grubs Hiding in Your South Carolina Yard Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-south-carolina-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Big-Headed Predatory Grubs Hiding Beneath Pennsylvania Soil Actually Are](https://ownyardlife.com/what-those-big-headed-predatory-grubs-hiding-beneath-pennsylvania-soil-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Beneath the surface of Pennsylvania’s soil, some of the strangest insect hunters spend their lives waiting for prey that may ...
+
+[Read more](https://ownyardlife.com/what-those-big-headed-predatory-grubs-hiding-beneath-pennsylvania-soil-actually-are/#more-72127 "What Those Big-Headed Predatory Grubs Hiding Beneath Pennsylvania Soil Actually Are")
+
+The post [What Those Big-Headed Predatory Grubs Hiding Beneath Pennsylvania Soil Actually Are](https://ownyardlife.com/what-those-big-headed-predatory-grubs-hiding-beneath-pennsylvania-soil-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Big-Headed Insect Larvae Waiting Inside Alabama Soil Actually Are](https://ownyardlife.com/what-those-big-headed-insect-larvae-waiting-inside-alabama-soil-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Something unusual can happen just beneath the surface of Alabama’s soil. Small, perfectly round openings appear in exposed patches of ...
+
+[Read more](https://ownyardlife.com/what-those-big-headed-insect-larvae-waiting-inside-alabama-soil-actually-are/#more-72121 "What Those Big-Headed Insect Larvae Waiting Inside Alabama Soil Actually Are")
+
+The post [What Those Big-Headed Insect Larvae Waiting Inside Alabama Soil Actually Are](https://ownyardlife.com/what-those-big-headed-insect-larvae-waiting-inside-alabama-soil-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Burrowing Grubs Found Around Tennessee Homes Actually Are](https://ownyardlife.com/what-those-strange-burrowing-grubs-found-around-tennessee-homes-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Small holes in the soil around a Tennessee home may look like ordinary openings made by worms or other underground ...
+
+[Read more](https://ownyardlife.com/what-those-strange-burrowing-grubs-found-around-tennessee-homes-actually-are/#more-72115 "What Those Strange Burrowing Grubs Found Around Tennessee Homes Actually Are")
+
+The post [What Those Strange Burrowing Grubs Found Around Tennessee Homes Actually Are](https://ownyardlife.com/what-those-strange-burrowing-grubs-found-around-tennessee-homes-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Beetle Grubs With Hooked Backs in Georgia Actually Are](https://ownyardlife.com/what-those-strange-beetle-grubs-with-hooked-backs-in-georgia-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Small, round holes scattered through a Georgia lawn may look like nothing more than marks left by ordinary soil insects. ...
+
+[Read more](https://ownyardlife.com/what-those-strange-beetle-grubs-with-hooked-backs-in-georgia-actually-are/#more-72109 "What Those Strange Beetle Grubs With Hooked Backs in Georgia Actually Are")
+
+The post [What Those Strange Beetle Grubs With Hooked Backs in Georgia Actually Are](https://ownyardlife.com/what-those-strange-beetle-grubs-with-hooked-backs-in-georgia-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Burrowing Beetle Larvae Along Louisiana’s Riverbanks Actually Are](https://ownyardlife.com/what-those-strange-burrowing-beetle-larvae-along-louisianas-riverbanks-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Louisiana’s riverbanks are constantly changing. Water rises over muddy edges, exposes fresh sandbars, leaves behind cracked patches of dried sediment, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-burrowing-beetle-larvae-along-louisianas-riverbanks-actually-are/#more-72103 "What Those Strange Burrowing Beetle Larvae Along Louisiana’s Riverbanks Actually Are")
+
+The post [What Those Strange Burrowing Beetle Larvae Along Louisiana’s Riverbanks Actually Are](https://ownyardlife.com/what-those-strange-burrowing-beetle-larvae-along-louisianas-riverbanks-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Unusual Grubs With Powerful Jaws Hiding in Oklahoma Soil Actually Are](https://ownyardlife.com/what-those-unusual-grubs-with-powerful-jaws-hiding-in-oklahoma-soil-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Small openings in Oklahoma soil can conceal predators that look nothing like the colorful beetles they eventually become. Just beneath ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-grubs-with-powerful-jaws-hiding-in-oklahoma-soil-actually-are/#more-72097 "What Those Unusual Grubs With Powerful Jaws Hiding in Oklahoma Soil Actually Are")
+
+The post [What Those Unusual Grubs With Powerful Jaws Hiding in Oklahoma Soil Actually Are](https://ownyardlife.com/what-those-unusual-grubs-with-powerful-jaws-hiding-in-oklahoma-soil-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Underground Predators in Missouri’s Farm Fields Actually Are](https://ownyardlife.com/what-those-strange-underground-predators-in-missouris-farm-fields-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Beneath the irrigation equipment and rows of crops in southeastern Missouri, an unusual predator spends much of its life out ...
+
+[Read more](https://ownyardlife.com/what-those-strange-underground-predators-in-missouris-farm-fields-actually-are/#more-72091 "What Those Strange Underground Predators in Missouri’s Farm Fields Actually Are")
+
+The post [What Those Strange Underground Predators in Missouri’s Farm Fields Actually Are](https://ownyardlife.com/what-those-strange-underground-predators-in-missouris-farm-fields-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Big-Headed Grubs Digging Into North Carolina Soil Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-digging-into-north-carolina-soil-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Something unusual may be waiting just beneath the surface of a North Carolina yard. A small opening in the soil ...
+
+[Read more](https://ownyardlife.com/what-those-strange-big-headed-grubs-digging-into-north-carolina-soil-actually-are/#more-72085 "What Those Strange Big-Headed Grubs Digging Into North Carolina Soil Actually Are")
+
+The post [What Those Strange Big-Headed Grubs Digging Into North Carolina Soil Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-digging-into-north-carolina-soil-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Big-Headed Grubs Hiding in Your Mississippi Yard Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-mississippi-yard-actually-are/)
+
+via Yard Life blog · 2026-12-27
+
+Strange pale creatures with oversized heads, powerful curved jaws, and two prominent hooks on their backs may be hiding beneath ...
+
+[Read more](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-mississippi-yard-actually-are/#more-72079 "What Those Strange Big-Headed Grubs Hiding in Your Mississippi Yard Actually Are")
+
+The post [What Those Strange Big-Headed Grubs Hiding in Your Mississippi Yard Actually Are](https://ownyardlife.com/what-those-strange-big-headed-grubs-hiding-in-your-mississippi-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com/plants/herbs/grow-phenomenal-lavender/)
+
+via The Gardener's Path · 2026-12-26
+
+A hybrid variety bred for cold, hot, or humid climates, Phenomenal® lavender is a vigorous and easy-care plant. Forming large, handsome mounds, long wands are topped with large panicles of perfumed flowers that bloom for months in the summer garden. Learn how to grow Phenomenal® lavender in this guide. Read more now.
+
+The post [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com/plants/herbs/grow-phenomenal-lavender/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [Culinary Travel](https://sunset.com/travel/culinary-travel)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Amazing restaurants and more culinary travel experiences in the West.
+
+## [Hotels, Inns, and More](https://sunset.com/travel/hotels)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Staying in the right hotels can make or break a vacation. Get our recommendations for great bargains, most unique sleeps, coastal stays, and more Western accommodations.
+
+## [Glacier National Park’s Top Wow Spots](https://sunset.com/travel/rockies/best-glacier-park-views)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Check out the most amazing views in Glacier National Park, from alpine lakes and rocky peaks to meadows and mountain goats.
+
+## [Top Wow Spots of Grand Teton](https://sunset.com/travel/rockies/best-views-grand-teton-national-park)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+High in Wyoming, Grand Teton National Park shows you the West in a new and beautiful light
+
+## [Top Wow Spots of Channel Islands National Park](https://sunset.com/travel/california/channel-islands)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+See the Channel Islands' most famous sights, from stunning views to some of the world's rarest trees to amazing marine life.
+
+## [Top Wow Spots of Yellowstone National Park](https://sunset.com/travel/rockies/yellowstone-national-park-attractions)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+These are 13 things you must see in Yellowstone National Park, which stretches through three states with waterfalls, wildlife, and geysers.
+
+## [National Parks](https://sunset.com/travel/national-parks)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Whether you're a first-time visitor or a national parks veteran, you'll find everything you need here to plan the perfect adventure.
+
+## [How to Clean Hiking Boots](https://sunset.com/travel/outdoor-adventure/cleaning-leather-boots)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Transform your leather hiking boots from zero to hero with this cleaning technique.
+
+## [Camping](https://sunset.com/travel/camping)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Your ultimate guide to camping, with the best ideas for campgrounds, gear, cooking, and more.
+
+## [Outdoor Adventure](https://sunset.com/travel/outdoor-adventure)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Plan an outdoor adventure in the West with our insider tips on national parks, the best campgrounds, amazing hikes, and bike trips.
+
+## [Road Trips](https://sunset.com/travel/road-trips)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Satisfy your wanderlust with a Western classic??a great road trip. Get ideas for the best routes and where to eat along the way.
+
+## [Wine Country](https://sunset.com/travel/wine-country)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+The West is home to the country's best wine regions. Explore them all and taste their best offerings, from the cult cabs of Napa to the Pinots of Willamette Valley.
+
+## [WildLands](https://sunset.com/travel/wildlands)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+The adventures and reporting of J.D. Simkins as he roams the remaining "wild lands" of the West.
+
+## [Insider Guides: Places We Love](https://sunset.com/travel/insider-guides)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Use our Insider Guides to browse the hidden gems we love, as featured in Sunset magazine, plus exclusive recommendations from our editors.
+
+## [Travel the West](https://sunset.com/travel)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+The West is cities and small towns, national parks and wine country, natural wonders and manmade amusements. We have all the tips, guides, ideas, and road-trip routes you need to plan an adventure!
+
+## [Family](https://sunset.com/lifestyle/family)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Inspiration for family living: designing, cooking, traveling, and more with kids in tow.
+
+## [Wellness](https://sunset.com/lifestyle/wellness)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Everyday inspiration for balanced, healthy living.
+
+## [After 20 Years as a Professional Traveler, This Is My New Uniform](https://sunset.com/travel/travel-tips/best-sweats-sets-for-travel-and-planes-2026)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+I've spent my life as a professional traveler, and this go-to travel set is the one I reach for every time.
+
+## [Gifts & Shopping](https://sunset.com/lifestyle/shopping)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+One-of-a-kind gifts to spread holiday cheer, including picks for everyone on your list, from gardeners and travelers to parents and pets.
+
+## [Lifestyle](https://sunset.com/lifestyle)
+
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-27
+
+Lifestyle ideas and inspiration for every life stage, from gift guides and gear recommendations to wedding planning, living with kids and pets, and saving for home remodels.
 
 ## [What Most Missouri Residents Don’t Know About the Brown Aquatic Snakes That Raid Crayfish Burrows](https://ownyardlife.com/what-most-missouri-residents-dont-know-about-the-brown-aquatic-snakes-that-raid-crayfish-burrows/)
 
@@ -1664,12 +1892,6 @@ From inspections to renovation budgets, some parts of fixing up a house get easi
 
 The post [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn’t.](https://www.familyhandyman.com/article/fixer-uppers-easier/) appeared first on [Family Handyman](https://www.familyhandyman.com).
 
-## [Insider Guides: Places We Love](https://sunset.com/travel/insider-guides)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
-
-Use our Insider Guides to browse the hidden gems we love, as featured in Sunset magazine, plus exclusive recommendations from our editors.
-
 ## [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/)
 
 via Family Handyman Blog · 2026-12-15, updated 2026-12-22
@@ -1677,18 +1899,6 @@ via Family Handyman Blog · 2026-12-15, updated 2026-12-22
 Painting a brick house is a controversial home improvement. Here's why I chose to paint mine white and the pros and cons of doing so.
 
 The post [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Gifts & Shopping](https://sunset.com/lifestyle/shopping)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-18
-
-One-of-a-kind gifts to spread holiday cheer, including picks for everyone on your list, from gardeners and travelers to parents and pets.
-
-## [After 20 Years as a Professional Traveler, This Is My New Uniform (It’s a Great Gift!)](https://sunset.com/travel/travel-tips/best-sweats-sets-for-travel-and-planes-2026)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
-
-I've spent my life as a professional traveler, and this go-to travel set is the one I reach for every time.
 
 ## [A ‘Forever’ Home Doesn’t Have to Be Boring—This Color-Drenched, Glamorous Design Is Proof](https://sunset.com/home-garden/home-tours/colorful-los-angees-house-electric-bowery)
 
@@ -1709,12 +1919,6 @@ via Family Handyman Blog · 2026-12-15, updated 2026-12-22
 Frozen pipes, hidden leaks and holiday travel can spell trouble for homeowners. This clever smart water sensor helps you keep tabs on your plumbing, even when you're away.
 
 The post [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Lifestyle](https://sunset.com/lifestyle)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
-
-Lifestyle ideas and inspiration for every life stage, from gift guides and gear recommendations to wedding planning, living with kids and pets, and saving for home remodels.
 
 ## [Miss Watching ‘Yellowstone’? Pottery Barn’s Latest Collaboration Lets You Live the Lifestyle](https://sunset.com/home-garden/design/pottery-barn-6666-ranch-taylor-sheridan-collection)
 
@@ -2975,100 +3179,4 @@ Black specks scattered across fresh snow can look like spilled pepper, ash, or t
 [Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-your-wisconsin-snow-actually-are/#more-70787 "What Those Tiny Black Bugs Jumping on Your Wisconsin Snow Actually Are")
 
 The post [What Those Tiny Black Bugs Jumping on Your Wisconsin Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-your-wisconsin-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [The Yard Posts food gardening calendar for 2027](https://gregalder.com/yardposts/the-yard-posts-food-gardening-calendar-for-2027/)
-
-via Greg Alder's blog, Yard Post · 2026-12-05, updated 2026-12-18
-
-Some years back, I created a calendar. Its function was to remind me of what to do when. I wanted an at-a-glance reminder of what to sow, what to plant, what to prune, what I could be harvesting, how I should be watering, if I should be grafting, and so on — for each month. \[…\]
-
-The post [The Yard Posts food gardening calendar for 2027](https://gregalder.com/yardposts/the-yard-posts-food-gardening-calendar-for-2027/) appeared first on [Greg Alder's Yard Posts: Southern California food gardening](https://gregalder.com/yardposts).
-
-## [What Those Strange Mantis-Like Insects Around Your Texas Garden Actually Are](https://ownyardlife.com/what-those-strange-mantis-like-insects-around-your-texas-garden-actually-are/)
-
-via Yard Life blog · 2026-12-05, updated 2026-12-06
-
-Texas gardens are full of insects that seem familiar until you get close enough to notice something unusual. One small ...
-
-[Read more](https://ownyardlife.com/what-those-strange-mantis-like-insects-around-your-texas-garden-actually-are/#more-70778 "What Those Strange Mantis-Like Insects Around Your Texas Garden Actually Are")
-
-The post [What Those Strange Mantis-Like Insects Around Your Texas Garden Actually Are](https://ownyardlife.com/what-those-strange-mantis-like-insects-around-your-texas-garden-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Predator Pits Appearing in Your Utah Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-utah-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05, updated 2026-12-06
-
-Utah’s dry landscapes contain more than exposed rock, dusty trails, and scattered desert vegetation. Beneath the overhangs of sandstone ledges, ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-utah-yard-actually-are/#more-70770 "What Those Tiny Predator Pits Appearing in Your Utah Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your Utah Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-utah-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Predator Pits Appearing in Your Idaho Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-idaho-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05
-
-Small, funnel-shaped depressions sometimes appear in the loose soil beneath outdoor staircases, along sheltered foundations, or around the bases of ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-idaho-yard-actually-are/#more-70763 "What Those Tiny Predator Pits Appearing in Your Idaho Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your Idaho Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-idaho-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Predator Pits Appearing in Your Nevada Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-nevada-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05
-
-Nevada homeowners sometimes discover something unusual while sweeping a patio, moving a decorative rock, or inspecting the dry ground beneath ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-nevada-yard-actually-are/#more-70756 "What Those Tiny Predator Pits Appearing in Your Nevada Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your Nevada Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-nevada-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Predator Pits Appearing in Your Colorado Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-colorado-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05
-
-A patch of bare ground beneath a ponderosa pine may look completely ordinary until someone notices a collection of tiny ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-colorado-yard-actually-are/#more-70749 "What Those Tiny Predator Pits Appearing in Your Colorado Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your Colorado Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-colorado-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Predator Pits Appearing in Your New Mexico Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-new-mexico-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05
-
-New Mexico yards can look deceptively quiet during the hottest parts of the year. Loose soil collects along the edges ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-new-mexico-yard-actually-are/#more-70742 "What Those Tiny Predator Pits Appearing in Your New Mexico Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your New Mexico Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-new-mexico-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How to Set up the Ultimate Guest Room? Designers and an Airbnb Host Weigh In](https://sunset.com/home-garden/design/guest-room-design-decor-advice)
-
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-09
-
-If you have friends or family coming for the holidays (or anytime), use this design and decor advice to create a comfy guest room that'll blow them away.
-
-## [What Those Tiny Predator Pits Appearing in Your California Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-california-yard-actually-are/)
-
-via Yard Life blog · 2026-12-05
-
-Small, funnel-shaped depressions appearing in a quiet corner of a California yard can look like the work of ants, spiders, ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-california-yard-actually-are/#more-70735 "What Those Tiny Predator Pits Appearing in Your California Yard Actually Are")
-
-The post [What Those Tiny Predator Pits Appearing in Your California Yard Actually Are](https://ownyardlife.com/what-those-tiny-predator-pits-appearing-in-your-california-yard-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [The Surprising Reason Why People Are Ditching Their Guest Rooms](https://sunset.com/home-garden/hobby-room-trend)
-
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-09
-
-People are prioritizing their hobbies and getting rid of their guest rooms in favor of hobby rooms or game rooms.
-
-## [Here’s How to Make Overnight Visitors Feel Welcome Even If You Don’t Have a Guest Room](https://sunset.com/home-garden/design/host-guests-without-a-guest-room)
-
-via Sunset Magazine - Living in the West · 2026-12-05, updated 2026-12-09
-
-Designers share simple ways to create a comfortable sleeping space, carve out privacy, and make room for visitors without a guest room.
 

@@ -1,14 +1,62 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Sat, 26 Dec 2026 08:32:00 GMT
+pubDate: Sun, 27 Dec 2026 14:28:00 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Sat, 26 Dec 2026 14:50:02 GMT
-itemCount: 556
+dateModified: Sun, 27 Dec 2026 14:51:15 GMT
+itemCount: 558
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Former Microsoft tester recalls the bugs that kept Windows printing on hold](https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834)
+
+via The Register (UK I.T. News) · 2026-12-27
+
+Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong
+
+## [Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades](https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276)
+
+via The Register (UK I.T. News) · 2026-12-27
+
+Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry
+
+## [APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/)
+
+via NASA breaking news · 2026-12-27
+
+APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over \[…\]
+
+## [Windows to finally get real NVMe support](https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/)
+
+via OS News · 2026-12-26, updated 2026-12-27
+
+So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface for personal computers – and beyond – Windows actually does not properly support the technology. Right now, Windows converts NVMe requests into SCSI blocks, which introduces considerable overhead and thus hampers performance quite a bit, because not only does this conversion not take advantage of NVMe’s various performance features, the it also requires CPU cycles. This seems to finally be changing. Around a year ago, Windows Server received native NVMe I/O support, cutting CPU usage by up to 47% and boosting random read performance by up to 78%. Within days, users discovered a registry tweak to bring the NVMe driver to consumer Windows. Within months, Microsoft blocked that registry tweak. Now, native NVMe support is working its way back to consumer Windows in an official capacity, with the driver targeting Windows Insider builds in the Canary channel with build number 29500 or greater this year. ↫ Jake Roach at Tom’s Hardware Somehow, I’m not surprised Windows doesn’t yet properly support NVMe storage. Using a conversion bridge seems like such a Microsoft thing to do, while leaving it in place for this long is even more of a Microsoft thing to do.
+
+## [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
+
+via OS News · 2026-12-26, updated 2026-12-27
+
+I’ve been hoping that Microsoft would, at some point, release Windows 3.x and Windows 9x as open source, and in a very roundabout way, that’s exactly what happened over Christmas – at least when it comes to Windows 3.x. Someone leaked the source code to Windows 3.1 to archive.org, or, to be more specific, the version of Windows 3.1 included in OS/2 2.x. The included description is terse: Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1. ↫ IBM OS/2 v2.x Windows 3.1 source code If you need a refresher: OS/2 was originally a project jointly-developed by IBM and Microsoft. This joint development project ran into a number of difficulties, and eventually the two companies parted ways, with IBM continuing development of OS/2 and Microsoft developing what would become Windows NT. As a leftover of this joint development, OS/2 2.x and later came with a full copy of Windows 3.x (and MS-DOS) that could be run inside OS/2 itself using VDMs. You could run multiple copies of Windows 3.x (and MS-DOS) at the same time, either in windows or fullscreen, which led IBM to use the marketing slogan “a better DOS than DOS and a better Windows than Windows” for OS/2. It does indeed feel like magic to run multiple copies of Windows and DOS inside OS/2, especially considering it was the mid-’90s. Even today, in ArcaOS, which still includes copies of Windows 3.x and MS-DOS, this functionality is incredibly cool and seamless, and a ton of fun to use. Anyway, this source code leak pertains the version of Windows 3.1 included in OS/2 2.x, and seems to include the source code for both the operating system and various applications, which is pretty neat. I hope we can get some interesting insights out of this, and perhaps a proper “open source” version of Windows 3.x that isn’t tied to OS/2 specifically. I’d love to play around with an improved Windows 3.x with a ton of affordances for modern hardware.
+
+## [KDE working on tool to expose hidden settings useful for large-scale deployments](https://www.osnews.com/story/147182/kde-working-on-tool-to-expose-hidden-settings-useful-for-large-scale-deployments/)
+
+via OS News · 2026-12-26, updated 2026-12-27
+
+KDE is working on improving support for large-scale deployments within organisations, and one of the ways in which it’s doing that is by better exposing its KConfig framework. KConfig is KDE’s system to read and write grouped key-value pairs stored in INI files, used to store settings and options and countless other related things. In turn, KConfigXT sits on top of KConfig to enable managing KConfig, since dealing with it directly is not a great experience. While many of the settings in KConfig are exposed within applications and other GUIs, there are also a lot of possible settings that are effectively hidden, but which may be useful for large-scale deployments. It’s exactly these that KDE wants to make visible. KConfigXT is based on kcfg schema files. These are XML files that describe in a machine-readable form what configuration keys are available for a given component, what type (int, string, url, etc) they have, and what their built-in default value is. It also may contain additional labels and descriptions about the purpose of the config entry. Using a tool called kconfig\_compiler we can also generate code for using the config from the interface description, greatly reducing the potential for programming errors when dealing with configuration. This system has existed for many years, and a few years ago there was a big push to adopt it in more places, particularly in Plasma. Generating code isn’t the only use case for these schema files though. We can also use them to discover which options are available, and build a graphical visualization of that. A few months ago I started prototyping something like that, and I’m happy to report that it’s turning into a useful product: KConfigEditor. ↫ Nicolas Fella With this new tool, you can browse and edit hidden settings for the current user, and intends to expand its scope in the future. It looks like a very useful tool, and reminds me of things like the Local Group Policy Editor in Windows, even if it’s not as full-featured or all-encompassing.
+
+## [The Shellvetica font operating system](https://www.osnews.com/story/147180/the-shellvetica-font-operating-system/)
+
+via OS News · 2026-12-26, updated 2026-12-27
+
+Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping. Unix users will feel at home with Shellvetica. It is appropriate for basic data processing (cut, grep, etc.) and text editing (using ed, the standard Unix text editor). It respects Unix conventions for file and directory permissions. Shellvetica is distributed entirely via a font file; there is no JavaScript on this page. ↫ Nolen Royalty I’ve seen some cursed things over the decades running OSNews, and this one goes right into the top 5. One the one hand, I can’t believe someone came up with this idea and then implemented it, but on the other hand, I’m not surprised at all. If something can run code, someone will make it run code. Now comes the fun part: trying to use Shelvetica in the oddest of applications that supports TrueType fonts.
+
+## [Guix deployed on Top-500 supercomputer Adastra](https://www.osnews.com/story/147178/guix-deployed-on-top-500-supercomputer-adastra/)
+
+via OS News · 2026-12-26, updated 2026-12-27
+
+As we’re wrapping up the year, we’d like to share great news: for a couple of months now, Guix has been available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France and ranked #10 in Top-500 when it came out in 2022. While we have been working for many years with HPC cluster system administrators who installed Guix, it goes without saying that having Guix on a Top-500 machine is a major milestone. This post goes into some detail as to what this entails, the challenges we had to overcome, and those that are still ahead. ↫ Ludovic Courtès Awesome work by the Guix team and everyone else involved. This is incredibly cool.
 
 ## [If you must vibe code, here are some projects we'd like to see](https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528)
 
@@ -18,7 +66,7 @@ Put the bots to work reviving neglected software and tackling the unglamorous gr
 
 ## [APOD: 2026 December 26 – Starry Night by Jean-François Millet](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
 
-via NASA breaking news · 2026-12-26
+via NASA breaking news · 2026-12-26, updated 2026-12-27
 
 APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by \[…\]
 
@@ -46,7 +94,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/)
 
-via NASA breaking news · 2026-12-25, updated 2026-12-26
+via NASA breaking news · 2026-12-25, updated 2026-12-27
 
 APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region \[…\]
 
@@ -124,7 +172,7 @@ Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?
 
 ## [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
 
-via NASA breaking news · 2026-12-24, updated 2026-12-26
+via NASA breaking news · 2026-12-24, updated 2026-12-27
 
 Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.
 
@@ -136,13 +184,13 @@ Once a side project for peripheral workloads, VME now has 1.8 million cores and 
 
 ## [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/)
 
-via NASA breaking news · 2026-12-24, updated 2026-12-26
+via NASA breaking news · 2026-12-24, updated 2026-12-27
 
 APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + \[…\]
 
 ## [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-26
+via NASA breaking news · 2026-12-23, updated 2026-12-27
 
 Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. \[…\]
 
@@ -184,7 +232,7 @@ Wellington Station's old system was 'unreliable with little resilience,' so how 
 
 ## [8 Questions You’re Probably Asking About the Librem 5 v2](https://puri.sm/posts/8-questions-youre-probably-asking-about-the-librem-5-v2/)
 
-via Purism News · 2026-12-23, updated 2026-12-24
+via Purism News · 2026-12-23, updated 2026-12-27
 
 RISC-V smartphone. A Linux operating system. A removable battery. And a social purpose company that doesn't want to monetize your digital life.
 
@@ -194,7 +242,7 @@ The post [8 Questions You’re Probably Asking About the Librem 5 v2](https://pu
 
 ## [NASA’s MoonFall Lunar Drones Taking Shape at JPL](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-26
+via NASA breaking news · 2026-12-23, updated 2026-12-27
 
 Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s \[…\]
 
@@ -206,13 +254,13 @@ For centuries, astronomers have proposed various explanations for the Christmas 
 
 ## [NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-26
+via NASA breaking news · 2026-12-23, updated 2026-12-27
 
 On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more \[…\]
 
 ## [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-26
+via NASA breaking news · 2026-12-23, updated 2026-12-27
 
 NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up \[…\]
 
@@ -284,7 +332,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/)
 
-via NASA breaking news · 2026-12-23, updated 2026-12-26
+via NASA breaking news · 2026-12-23, updated 2026-12-27
 
 APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova \[…\]
 
@@ -526,7 +574,7 @@ SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A
 
 ## [OSNews needs your support and donations to survive](https://www.osnews.com/story/147005/osnews-nees-your-support-and-donations-to-survive/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 The Christmas and holiday season is here, with the end of the year following right behind. This means it’s time to remind everyone that OSNews is a volunteer effort. We are funded entirely by you, our readers. There are no ads on OSNews, we are not part of a massive corporate publishing conglomerate like virtually every other technology news website, there are no wealthy (corporate) benefactors – it’s just whatever funds you, our readers, send our way. ➡️ Donate through Ko-Fi➡️ Become an OSNews Patreon➡️ Donate through SEPA transfer\*➡️ Buy merch from our store \*Name: Thom Holwerda – IBAN: SE08 8000 0820 1684 4657 8414 – BIC: SWEDSESS If you want to support a truly independent technology news website, free from the corrupting influences of corporate interests, advertising companies, managers pushing “AI”, and all the other nonsense destroying the web we once loved, you can do so by donating to keep OSNews alive. Without your support, OSNews will not survive. These past 1-2 years have been particularly hard on my family’s financial situation, as my wife has been unable to work due to long-term illness. She’s recovering now, which is amazing and a blessing, but for now, me, my wife, and our two kids are still dependent on my OSNews income and the pittance my wife gets in sickness benefits. Every little bit you send helps. If you want to make a single, non-recurring donation, you can donate to the OSNews Ko-Fi. Every amount, large or small, is deeply appreciated. If you want to make recurring donations, you can become an OSNews Patreon. You can also buy some OSNews merch! We’ve got some great shirts and mugs with awesome designs, and every individual purchase nets OSNews about $8. We’ve reached the second incentive of our long-term incentive list, so hopefully we can make it to the next two incentives over the course of 2027: a macOS review in the style of my month with Windows 11 (that you paid me to endure), and as a big finisher, a tattoo of the OSNews logo on my arm. On top of that, there are also other things I really want to cover, most pressingly a review of Jolla’s brand new Sailfish OS smartphone. Thank you for everyone’s support over the years – nay, decades. OSNews will be 30 years old next year, an absolute unicum in internet history. I’ll have been at the helm for 22 of those 30 years, and it’s been, and will continue to be, a privilege. ❤️
 
@@ -538,7 +586,7 @@ Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU op
 
 ## [KDE’s Oxygen Labs: new experiments with styling](https://www.osnews.com/story/147003/kdes-oxygen-labs-new-experiments-with-styling/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 It seems the pendulum is finally swinging back. We’ve had to endure ever flatter, ever less clear and thus less usable user interfaces for two decades now, but the tides are turning. At the forefront of this return to normalcy is KDE, and to further cement that, they’ve created Oxygen Labs, a place where they can perform all kinds of UI experiments. It’s important to say they’re not a collection of “I think it looks cool-s”. There is meaning behind every experiment. The general philosophy driving them is the notion that user interfaces should offer users warm, friendly, and beautiful spaces, and adjust to the their desires. The general design guideline is to take inspiration from nature. It’s a complex design we’ve been surrounded with for millions of years and have come to see as beautiful. I say complex because nature doesn’t tend to do sharp corners, outlines, single colors, and so on. Some of the stuff us humans do to make very functional objects… which don’t always excel equally in other aspects. The experiments here also very consciously a protest against, not the world, but human creation losing color. ↫ Filip Fila There’s a lot going on here, with a strong focus on depth, shadows, clear borders on UI elements, sliders to set your own perfect corner radii (from straight to fully rounded corners), and much more. They’re also experimenting with textures and glow to further make clear delineations between elements and components – all the things we’ve been missing from our user interfaces. If even half of this makes it into Plasma, we’re going to end up with a much clearer UI, with the affordances for usability that we’ve lost over the past two decades. Now, that’s not to say these examples are going to be in the next version of KDE; they’re still experiments, and serve to explore what future versions of KDE could adopt. While some of these examples could clearly use some work, they’re going in the right direction. I want my affordances back.
 
@@ -574,7 +622,7 @@ AI silicon delivers 81% revenue growth, but tighter US export controls and falli
 
 ## [Lethargic OS: a JavaScript operating system with persistent local storage](https://www.osnews.com/story/146999/lethargic-os-a-javascript-operating-system-with-persistent-local-storage/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 There’s countless “online” operating systems out there, but more often than not they’re just glorified websites that aren’t particularly useful for anything other than looking pretty. Lethargic OS is a bit more complex than that, and actually allows for some neat things. I decided to try and build an “operating system” written in JavaScript that runs inside a web browser. It has its own filesystem, apps, and command-line interface. It installs itself in your browser storage so that data is saved between visits, and this also lets it work without an internet connection: just visit the URL, even if you’re offline. After you hit the start button below, the site will “boot up” and launch the installer. This will start to store files in your web browser’s site-specific storage (note: nothing has been stored yet). To begin with, all of the operating system files are installed, and any files you create later will be stored too. However, you retain full control: none of this data will be sent outside your browser, and you can access and edit all of it. Yes, you can even start editing the operating system files from inside the OS itself, if you like! Although… maybe don’t try this unless you know what you’re doing, as you can break the OS and leave your version of the site in an unusable state until you wipe and reinstall. ↫ Lethargic OS website After performing an installation, neat BIOS bootscreen and automated installation procedure and all, you’re dumped at a relatively basic terminal. It clearly still needs a lot of work to become anything even remotely fully-featured, but it’s definitely interesting, and the persistence in local browser storage is really cool.
 
@@ -588,7 +636,7 @@ The post [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](
 
 ## [Os-test: a set of test suites for POSIX operating systems](https://www.osnews.com/story/146997/os-test-a-set-of-test-suites-for-posix-operating-systems/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 os-test is a set of test suites for POSIX operating systems designed to make it easy to compare differences between operating systems and to find operating system bugs. It consists of test suites that focus on different operating system areas. ↫ The os-test website The project currently supports AIX, DragonFly, FreeBSD, Haiku, Hurd, Linux, macOS, Managarm, Minix, NetBSD, OmniOS, OpenBSD, Redox, Solaris, and Sortix, and is seeking to add support for more, including HP-UX, z/OS, and more. Os-test is part of the Sortix operating system project, and receives funding from NLnet’s NGI0 Commons Fund. It does sadden me that my beloved HP-UX is not yet being tested – due to a lack of access, I presume – and I wonder if my own HP c8000 workstation could be of use here. The answer is probably negative, since the c8000 maxes out at running HP-UX 11i v1, while the latest version is the much newer 11i v3 running on Itanium and PA-RISC servers. I do intend to at some point buy an HP Itanium server specifically so I can run 11i v3, so maybe at that point I can grant remote access to a default install and help os-test out. If you yourself have access to any of the listed operating systems and can help them out, please do so.
 
@@ -600,7 +648,7 @@ SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates i
 
 ## [Diskless Gentoo Linux on Raspberry Pis with TFTP and iSCSI](https://www.osnews.com/story/146995/diskless-gentoo-linux-on-raspberry-pis-with-tftp-and-iscsi/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 I have a five node Kubernetes cluster that runs on Raspberry Pi 4Bs that has worked great for years off the old SD cards. But these SD cards have a limited lifespan and they will stop working at some point. While it’s not so provision a new card and get the node back up (it’s about 20 minutes of work), the SD cards are pretty expensive now due to wide spread memory shortages. That makes it all the more important to stop feeding money into the SD card machine while I have an old Synology NAS here that is more than capable of hosting the storage for the cluster – and why not, it’s already hosting the cluster’s persistent storage. But it’s not so straightforward to me because I’ve never done diskless physical nodes before. And so I set out to do research to figure out how to do it, with many, many detours. ↫ Lisa Seelye This is for a very specific type of person, but if you’re that type of person, you’re going to have a great time.
 
@@ -694,25 +742,25 @@ APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submi
 
 ## [Intel’s long-lost Larrabee GPU turns up in storage unit with working drivers](https://www.osnews.com/story/146965/intels-long-lost-larrabee-gpu-turns-up-in-storage-unit-with-working-drivers/)
 
-via OS News · 2026-12-21
+via OS News · 2026-12-21, updated 2026-12-27
 
 We may have Intel Arc graphic cards now, but way back in the late 2000s, Intel also tried to bring a GPU to market to compete with Nvidia and AMD. Intel employed a rather unique approach, basing it on x86 and using far less dedicated graphics hardware, opting to perform many tasks in software instead. The project was cancelled due to delays and disappointing performance, but Larrabee’s technologies would eventually find their way to Xeon Phi. Finding working Larrabee cards is a rarity, and even if you did find one, they were basically useless since the drivers and additional software was never released – until now. A Reddit user bought the contents of a storage unit at auction and ended up with what looked like an old Intel desktop. Inside was a development machine labeled “Intel Visual Adrenaline,” containing an Intel DX58SO motherboard, a working Larrabee prototype and a separate diagnostic card. According to the user, getting it to boot took some work. The card produced no image over HDMI and only worked over DVI. The GPU itself is a C0-stepping engineering sample, reportedly one of the later Larrabee revisions. The real find was two USB drives stored with the system that included graphics drivers and documentation. The owner has since backed them up and published them on the Internet Archive. ↫ Julio Franco at Techspot Performance of the prototype card isn’t great, according to tests, but did improve dramatically with newer driver builds found on the USB drives – which makes sense considering software played such a crucial role in the Larrabee concept. This find is amazing, and ensures future Larrabee cards that may be found can actually be used and explored.
 
 ## [What code looks like when you’re blind](https://www.osnews.com/story/146961/what-code-looks-like-when-youre-blind/)
 
-via OS News · 2026-12-20, updated 2026-12-21
+via OS News · 2026-12-20, updated 2026-12-27
 
 Most of us have at least a vague idea of how a blind or otherwise visually impaired person uses a computer – a screen reader reads aloud the contents of the screen, with the user controlling which part is being read aloud. It’s much more complex and nuanced than that, of course, but that’s the basic gist. But what if you’re a programmer who happens to be blind or visually impaired? Quin Gillespie explains how they code wile being visually impaired, and what really jumped out at me was this: “ spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like”. Gillespie uses a screen reader to read code aloud to them, but with a whole bunch of unique customisations and specific tricks that make sense to them. For instance, the level of indent of a line of code is indicated by the pitch of a tone that plays while the code is being read aloud, and certain characters are not read aloud at all because Gillespie just knows they’re going to be there regardless. I had never stopped to think about this specific topic, and I found it incredibly fascinating to read. Gillespie also uploaded a sound fragment of what code sounds like to them, and as anyone who has ever heard a blind or visually impaired person use a screen reader will know, it’s incredibly fast and basically impossible to understand for people not used to it. All of this highlights once again just how complex and deeply personal accessibility tools really are.
 
 ## [OpenType moves to the Unicode Consortium](https://www.osnews.com/story/146953/opentype-moves-to-the-unicode-consortium/)
 
-via OS News · 2026-12-20, updated 2026-12-21
+via OS News · 2026-12-20, updated 2026-12-27
 
 In the world of fonts and typography, we are proud to announce that OpenType, the font format standard, is moving under the umbrella of the Unicode Consortium. OpenType and the Unicode Standard are complementary technology standards that together are the foundation for support of text today on billions of digital devices of every kind. This milestone agreement will make the designing of typography easier to support a wider range of languages, platforms, and experiences. The incredible story of how we got here involves three of the industry’s leading tech companies, Microsoft, Adobe, and Apple, who each developed competing font technologies that eventually merged into OpenType. ↫ Si Daniels on the Microsoft Design website Yes, this post written by Microsoft’s Si Daniels is glazing the various companies involved a bit too much – as is to be expected – but it’s still a fun look at the history of typography on computers, how the various technologies evolved and why, and why it’s important that OpenType is now part of the Unicode Consortium.
 
 ## [LSX: the first UNIX on a microprocessor](https://www.osnews.com/story/146951/lsx-the-first-unix-on-a-microprocessor/)
 
-via OS News · 2026-12-20, updated 2026-12-21
+via OS News · 2026-12-20, updated 2026-12-27
 
 In 1977, Bell Labs’ researcher Dr Heinz Lycklama worked on a few of initiatives to scale down UNIX V6. One of them was LSX: a single-user version of UNIX for LSI-11 based computers. It is arguably the first UNIX that ran on a microprocessor. The actual machine he used to develop LSX was based on LSI-11 CPU, 40 KB RAM, a floppy disk and a terminal. With LSI-11 being compatible with PDP-11 instruction set, Lycklama did not have to worry about porting the C compiler and translating the assembly portion of the UNIX. The challenge was to cut UNIX down enough to be able to fit within the constrained environment. The goal was to reduce the memory size of the operating system to around 16 KB, so it could leave some 40 KB to user programs. ↫ Nemanja Trifunovic LSX came with a few limitations to fit everything onto LSI-11-based computers, but it did work – although I’m sure some will consider its single-user nature rather disqualifying. I know this horse is well and truly dead and beaten to a pulp by now, but it never ceases to amaze me what programmers used to manage to eek out of such limited hardware, while today, many “programmers” curl up in fetal position and cry whenever they run out of tokens for their pachinko machines.
 
@@ -760,13 +808,13 @@ The National Aeronautics and Space Administration (NASA) Headquarters has releas
 
 ## [Google at least tries to improve the Googlebook experience](https://www.osnews.com/story/146882/google-at-least-tries-to-improve-the-googlebook-experience/)
 
-via OS News · 2026-12-18, updated 2026-12-21
+via OS News · 2026-12-18, updated 2026-12-27
 
 Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they’re flying off the shelves, doubly so since they cost as much as a MacBook. Google is still trying though, and has released some updates to their new(ish) platform. The first big update came in November, and while it didn’t contain any new features, the list of bug fixes was considerable. The December update came recently, and does, in fact, contain new features, like adding gamepad support so you can play touchscreen Android games with a controller, which is one of those things you’d expect to be there from day one, but alas. It also contains improvements for managing windows and virtual desktops. You can now pin folders to the sidebar in the file manager, and they added support for SMB network shares, another one of those features that should’ve been there on release day. You can now remap the custom Google and quick key on the Googlebook keyboards, the lack of which would’ve driven me crazy for sure. The Text application has been redesigned, and gets some really basic features like a minimap, a status bar, syntax highlighting for more languages, and more. Resetting and disaster recovery have also been improved. On top of these two updates, there’s also an update to “Better Together”, the set of features pertaining to the integration between your Googlebook and your Android phone. I don’t know how many people genuinely bought a Googlebook, but if you did, it seems you’re getting at least a few updates before Google inevitably throws in the towel.
 
 ## [Linux Mint 27 released, finally goes Wayland](https://www.osnews.com/story/146880/linux-mint-27-released-finally-goes-wayland/)
 
-via OS News · 2026-12-18, updated 2026-12-21
+via OS News · 2026-12-18, updated 2026-12-27
 
 I don’t normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint’s popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I’m making an exception for Mint 27. The move to Wayland finally adds a ton of features to Cinnamon, like one-to-one gestures, improved HiDPI support, improved fractional scaling, and much more. Aside from the move to Wayland, Mint 27 comes with a ton of new applications, like a new calendar, a dedicated system management application for lower-level settings, including panels for managing kernels and environment variables, a new terminal, a new system monitor, and much more. Cinnamon also got a bunch of new features aside from the move to Wayland, including a bunch of nice cosmetic touch-ups. This is a major release for Linux Mint, and it’s good to see that one of the more oft-recommended distributions for newcomers now uses Wayland.
 
@@ -832,7 +880,7 @@ NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) as
 
 ## [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Freedom](https://puri.sm/posts/librem-5-v2-one-month-in-building-a-smartphone-towards-absolute-freedom/)
 
-via Purism News · 2026-12-18, updated 2026-12-24
+via Purism News · 2026-12-18, updated 2026-12-27
 
 One month after introducing the Librem 5 v2, Purism shares its progress, latest improvements, and vision for the latest version of privacy-first Linux smartphone powered by RISC-V and building a powerful alternative to Big Tech.
 
@@ -1078,7 +1126,7 @@ Nodle deploys Mutual Contact Discovery protocol to bring contacts together in pr
 
 ## [Librem 5 v2 Dev Report](https://puri.sm/posts/librem-5-v2-dev-report/)
 
-via Purism News · 2026-12-17, updated 2026-12-24
+via Purism News · 2026-12-17, updated 2026-12-27
 
 While the Librem 5 v2 campaign is ongoing, we are already being active at advancing research and development in regard to producing this amazing phone. Therefore, we want to keep you up to date with our current progress. Our main achievement from the last two weeks has been to validate the use of the SpacemiT K3 CPU in place of the K1 that we originally planned for the phone.
 
@@ -1322,7 +1370,7 @@ Using laser technology, researchers hypothesize that the message honored Domitia
 
 ## [PureOS Development Report: Dawn Alpha Released!](https://puri.sm/posts/pureos-development-report-dawn-alpha-released/)
 
-via Purism News · 2026-12-16, updated 2026-12-24
+via Purism News · 2026-12-16, updated 2026-12-27
 
 We are excited to release the first PureOS Dawn alpha images for all devices!  Give it a try today by installing the Dawn alpha on PCs, servers, or the Librem 5.
 
@@ -2378,7 +2426,7 @@ IX operator says Washington is splintering the internet in ways we used to imagi
 
 ## [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and Security](https://puri.sm/posts/how-the-librem-5-v2-smartphone-respects-your-ownership-privacy-and-security/)
 
-via Purism News · 2026-12-11, updated 2026-12-24
+via Purism News · 2026-12-11, updated 2026-12-27
 
 Most of Purism’s business model relies on providing a variety of products and services focused on privacy and cybersecurity. As a Social Purpose Corporation, Purism not only provides profits to stakeholders and investors, but we also excel at innovating to meet our customers’ growing demand for ownership. This includes letting the customers control how and when their devices are used; which is why the launch of the [Librem 5 v2 campaign](https://puri.sm/pages/the-best-linux-phone-librem-5-v2/) is significant in 2026.
 
@@ -2984,7 +3032,7 @@ Academic researchers say the prevalence of benchmark gag clauses has surged
 
 ## [It’s not the speed, it’s the direction](https://publicai.substack.com/p/its-not-the-speed-its-the-direction)
 
-via Public AI blog · 2026-12-08, updated 2026-12-26
+via Public AI blog · 2026-12-08, updated 2026-12-27
 
 Rethinking AI “progress” on our own terms
 
@@ -3278,7 +3326,7 @@ Protection blocks calendar printing, may disrupt inline images, and leaves Inter
 
 ## [Reasons You Should Back the Librem 5 v2 Campaign](https://puri.sm/posts/reasons-you-should-back-the-librem-5-v2-campaign/)
 
-via Purism News · 2026-12-07, updated 2026-12-24
+via Purism News · 2026-12-07, updated 2026-12-27
 
 Your phone should help you get through the day. It should not nag you, track you, or make you feel like you need a degree just to change a setting.
 
@@ -3461,52 +3509,4 @@ Genera development resumes while AI-assisted emulators give vintage Symbolics so
 via NASA breaking news · 2026-12-06, updated 2026-12-07
 
 APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this \[…\]
-
-## [Excel world title changes hands with less than a minute on the clock](https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686)
-
-via The Register (UK I.T. News) · 2026-12-05
-
-China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt
-
-## [In-flight entertainment chickens out halfway to Doha](https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332)
-
-via The Register (UK I.T. News) · 2026-12-05
-
-Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet
-
-## [MPs probe the price of Britain's AI infrastructure ambitions](https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647)
-
-via The Register (UK I.T. News) · 2026-12-05
-
-Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities
-
-## [Superintelligence predictions + test-driving personal AI agents \| Machine Gods](https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods)
-
-via NPR Short Wave · 2026-12-05, updated 2026-12-25
-
-_Machine Gods_ is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes.
-
-Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal AI agents, which seem pretty good at managing email but bad at buying concert tickets -- and really bad at betting Kevin's money on Kalshi.
-
-For more _Machine Gods_, follow the show on [Apple](https://podcasts.apple.com/podcast/6812430636), [Spotify](https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu), [YouTube](https://www.youtube.com/@machinegodspod), or wherever you watch or listen to podcasts.
-
-_Short Wave_ returns with a new episode on Monday.
-
-Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at [plus.npr.org](http://plus.npr.org/).
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/)
-
-via NASA breaking news · 2026-12-05, updated 2026-12-07
-
-APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day \[…\]
-
-## [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/)
-
-via NASA breaking news · 2026-12-05, updated 2026-12-07
-
-Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the \[…\]
 

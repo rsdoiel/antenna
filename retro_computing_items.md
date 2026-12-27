@@ -1,14 +1,20 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sat, 26 Dec 2026 01:32:55 GMT
+pubDate: Sat, 26 Dec 2026 20:00:01 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Sat, 26 Dec 2026 14:49:57 GMT
-itemCount: 51
+dateModified: Sun, 27 Dec 2026 14:51:10 GMT
+itemCount: 50
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [b.log 2026/12/26 - Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!](https://heyrick.eu/blog/entry/20261226)
+
+via Richard Murray's blog · 2026-12-26
+
+Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!
 
 ## [RISC OS-Bescherung 2026](http://riscosblog.huber-net.de/2026/12/risc-os-bescherung-2026/)
 
@@ -18,7 +24,7 @@ Jeder, der mit einem halben Auge die RISC OS-Szene verfolgt, wird bemerkt haben:
 
 ## [b.log 2026/12/25 - Christmas Day..., Optimising, Frozen stuff, Anna approves.](https://heyrick.eu/blog/entry/20261225)
 
-via Richard Murray's blog · 2026-12-25
+via Richard Murray's blog · 2026-12-25, updated 2026-12-26
 
 Christmas Day..., Optimising, Frozen stuff, Anna approves.
 
@@ -155,7 +161,7 @@ Merry Christmas to those of you who celebrate it, and a very happy holiday to al
 
 ## [b.log 2026/12/24 - Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.](https://heyrick.eu/blog/entry/20261224)
 
-via Richard Murray's blog · 2026-12-24, updated 2026-12-25
+via Richard Murray's blog · 2026-12-24, updated 2026-12-26
 
 Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.
 
@@ -179,7 +185,7 @@ If you are looking for a last minute Christmas present, R-Comp have released a r
 
 ## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
 
-via Richard Murray's blog · 2026-12-22, updated 2026-12-25
+via Richard Murray's blog · 2026-12-22, updated 2026-12-26
 
 Parrot shower.
 
@@ -191,7 +197,7 @@ A new version of Impression has been released by RISC OS Developments, and it’
 
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21, updated 2026-12-25
+via Richard Murray's blog · 2026-12-21, updated 2026-12-26
 
 TeaCompress a little harder, Presents!
 
@@ -215,7 +221,7 @@ Many thanks to Rob for the scoop on new Prophet release and reminder of the exce
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-25
+via Richard Murray's blog · 2026-12-20, updated 2026-12-26
 
 TeaCompress, Gimp weirdness.
 
@@ -648,7 +654,7 @@ via FreeDOS News · 2026-12-19
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-25
+via Richard Murray's blog · 2026-12-19, updated 2026-12-26
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -672,13 +678,13 @@ Many thanks to Andy for introducing us to AndroLink. (It's not too late to send 
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-25
+via Richard Murray's blog · 2026-12-17, updated 2026-12-26
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-26
+via Linux Magazine · 2026-12-17, updated 2026-12-27
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -690,13 +696,13 @@ Many thanks to Sprow for flagging up the latest Desk library release.(It's not t
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-25
+via Richard Murray's blog · 2026-12-16, updated 2026-12-26
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-26
+via Linux Magazine · 2026-12-16, updated 2026-12-27
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -708,7 +714,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-26
+via Linux Magazine · 2026-12-14, updated 2026-12-27
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -720,13 +726,13 @@ Many thanks to Anton Reiser for taking time out from working on a new version of
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-25
+via Richard Murray's blog · 2026-12-12, updated 2026-12-26
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-25
+via Richard Murray's blog · 2026-12-11, updated 2026-12-26
 
 TeaBASIC v0.11.
 
@@ -756,7 +762,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-26
+via Linux Magazine · 2026-12-09, updated 2026-12-27
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -792,7 +798,7 @@ If you are involved in software development in any way on or for RISC OS, your n
 
 ## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
 
-via Richard Murray's blog · 2026-12-07, updated 2026-12-25
+via Richard Murray's blog · 2026-12-07, updated 2026-12-26
 
 Last night did not go as planned, You couldn't make this up.
 
@@ -810,19 +816,7 @@ Mike has released mTCP NetCD, which lets you mount ISO images over the Internet.
 
 ## [b.log 2026/12/06 - TeaBASIC v0.10, Winter cold.](https://heyrick.eu/blog/entry/20261206)
 
-via Richard Murray's blog · 2026-12-06, updated 2026-12-25
+via Richard Murray's blog · 2026-12-06, updated 2026-12-26
 
 TeaBASIC v0.10, Winter cold.
-
-## [b.log 2026/12/05 - More bugs quashed, Church of England appointments, Big Town.](https://heyrick.eu/blog/entry/20261205)
-
-via Richard Murray's blog · 2026-12-05, updated 2026-12-25
-
-More bugs quashed, Church of England appointments, Big Town.
-
-## [RISC OS open source developments weekly update (5th December 2026)](http://www.iconbar.com/comments/rss/news2442.html)
-
-via Icon Bar, RISC OS News · 2026-12-05
-
-Here are some of the things that I spotted which happened in the RISC OS Open source world this week...
 
