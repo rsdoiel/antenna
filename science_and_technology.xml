@@ -5,10 +5,108 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>27 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>28 Dec 26 06:59 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Hollywood-style cyberattacks became a reality in 2026, thanks to AI</title>
+      <link>https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335</link>
+      <description>
+        <![CDATA['Patching becomes an overnight emergency,' former FBI cyber official tells <span data-lab-italic_desktop="italic" class="italic m-italic">El Reg</span>]]>
+      </description>
+      <source:markdown>&#39;Patching becomes an overnight emergency,&#39; former FBI cyber official tells El Reg</source:markdown>
+      <dc:creator>Jessica Lyons</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318372&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318335</guid>
+      <category>security</category>
+      <pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
+    </item>    <item>
+      <title>A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/</link>
+      <description>
+        <![CDATA[The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years]]>
+      </description>
+      <source:markdown>The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/1y7kRzNp38E1VApBwOxMqP4mKII=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/df/84df22f3-43fa-4cc0-b894-1df45b92b5ef/shakespeare.jpg" length="473414" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With &#34;South Park&#34;</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/</link>
+      <description>
+        <![CDATA[The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative endeavors]]>
+      </description>
+      <source:markdown>The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo&#39;s other creative endeavors</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/oA-fz9doColqwUSChe5EsD5bzG0=/420x240/filters:focal(4320x2880:4321x2881)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/0a/cf0ad589-fa58-407b-8030-5abfb74eed57/south_park_-_early_south_park_merch_1.jpg" length="3654481" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/</guid>
+      <pubDate>Mon, 28 Dec 2026 12:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud</title>
+      <link>https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361</link>
+      <description>
+        <![CDATA[Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early]]>
+      </description>
+      <source:markdown>Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early</source:markdown>
+      <dc:creator>Paul Kunert</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5274151&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315361</guid>
+      <category>databases</category>
+      <pubDate>Mon, 28 Dec 2026 11:42:00 +0000</pubDate>
+    </item>    <item>
+      <title>What evil lurks in the hearts of LLMs? AI forensics is on the case</title>
+      <link>https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953</link>
+      <description>
+        <![CDATA[Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?]]>
+      </description>
+      <source:markdown>Researchers are learning to trace models&#39; inner workings. Can we please call it something better than mechanistic interpretability?</source:markdown>
+      <dc:creator>Rupert Goodwins</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316962&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316953</guid>
+      <category>columnists</category>
+      <pubDate>Mon, 28 Dec 2026 08:24:00 +0000</pubDate>
+    </item>    <item>
+      <title>What happens to your body under anaesthesia?</title>
+      <link>https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery</link>
+      <description>
+        <![CDATA[We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. <a href="https://rwjms.rutgers.edu/people/alopi-patel"target="_blank"   >Alopi Patel</a> as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring. <br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="https://lnk.to/2gUXp3"target="_blank"   ><strong>the science of inner monologues</strong></a><strong>. </strong><br/><br/><em>Interested in more </em><em>medical science?</em><em> Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. [Alopi Patel](https://rwjms.rutgers.edu/people/alopi-patel) as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring.
+
+**If you liked this episode, check out our episode on** [**the science of inner monologues**](https://lnk.to/2gUXp3) **.**
+
+_Interested in more_ _medical science?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6089098&#38;p=510351&#38;d=838&#38;size=13417787" length="13417787" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://b6260942-09d9-4230-b7d2-f3d2a5de12e5</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/</guid>
+      <category>APOD</category>
+      <pubDate>Mon, 28 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Counting Down to 2027: Four</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/</link>
+      <description>
+        <![CDATA[The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.]]>
+      </description>
+      <source:markdown>The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/</guid>
+      <category>Earth Observatory</category>
+      <category>Landsat 9</category>
+      <category>Surface Water</category>
+      <pubDate>Mon, 28 Dec 2026 05:01:00 +0000</pubDate>
+    </item>    <item>
       <title>Former Microsoft tester recalls the bugs that kept Windows printing on hold</title>
       <link>https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834</link>
       <description>
@@ -6701,50 +6799,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5314871</guid>
       <category>channel</category>
       <pubDate>Mon, 07 Dec 2026 00:32:33 +0000</pubDate>
-    </item>    <item>
-      <title>The cabinet of keyboard curiosities</title>
-      <link>https://www.osnews.com/story/146526/the-cabinet-of-keyboard-curiosities/</link>
-      <description>
-        <![CDATA[We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we&#8217;re all still using that more or less unchanged. This hasn&#8217;t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I&#8217;m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there&#8217;s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It&#8217;s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I&#8217;m messing around with my Sun Ultra 45 I quickly get used to having them &#8211; which then means I will miss them again when moving back to a modern computer.]]>
-      </description>
-      <source:markdown>We all know what a keyboard looks like, and most keyboards in the world have more less the same physical key layout, save for some minor differences. IBM set the standard with the Model M, and we’re all still using that more or less unchanged. This hasn’t always been the case, and there was a time when no two computer brands or keyboard manufacturers agreed on much of anything except the basic alphanumeric layout. I’m not going to pretend this, in particular, was the good old times, because inverted T arrows and an otherwise reasonably standardized layout are very convenient when switching between machines. Nevertheless, there’s been some spectacular keyboards through the ages. It would be impossible to mention all of them, but below is a small, curated selection. All the images can be clicked to view a higher-resolution version. ↫ Carl Svensson The cluster of extra keys on Sun keyboards is definitely my favourite piece of keyboard history that I would love to make a comeback. It’s really nice to have such direct, single-key access to things like cut, copy, paste, and more, and whenever I’m messing around with my Sun Ultra 45 I quickly get used to having them – which then means I will miss them again when moving back to a modern computer.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146526</guid>
-      <category>Hardware</category>
-      <pubDate>Sun, 06 Dec 2026 23:56:58 +0000</pubDate>
-    </item>    <item>
-      <title>“I can’t type Hindustani into my terminal emulator, and that makes me very sad”</title>
-      <link>https://www.osnews.com/story/146524/i-cant-type-hindustani-into-my-terminal-emulator-and-that-makes-me-very-sad/</link>
-      <description>
-        <![CDATA[I&#8217;ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script &#8211; and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone&#8217;s native language and native script, it&#8217;s a broken tool.]]>
-      </description>
-      <source:markdown>I’ve written before about how the terminal and terminal applications lag behind their graphical counterparts considerably when it comes to accessibility and usability, and this article fits right into the same bucker. Terminal also suck for people not using English and a Latin script. That means you can’t type Hindustani, Nepali, Persian, or Thai into your terminal. Urdu? Also no. Bengali? Kannada? Tamil? Nope, nope, and nope. In fact, you can’t type any Indic or RTL script into your terminal without potentially breaking your whole session. Forget typing, sometimes you can’t even view complex scripts in the terminal without breaking your whole session. This might not seem like a big deal if you only interact with computers in English, but some of us feel Very Big Feelings when the limitations of technology force us to abandon our languages and, as a result, our identities and cultures. ↫ Ankur Sethi The vast majority of people in the world do not have English as their native language, and a massive number of people do not even use a Latin script – and yet, the terminal still cannot deal with any of it. Hate me all you want, but if the terminal cannot be used in someone’s native language and native script, it’s a broken tool.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146524</guid>
-      <category>In the News</category>
-      <pubDate>Sun, 06 Dec 2026 22:12:31 +0000</pubDate>
-    </item>    <item>
-      <title>Lisp machines refuse to stay consigned to the parentheses of history</title>
-      <link>https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</link>
-      <description>
-        <![CDATA[Genera development resumes while AI-assisted emulators give vintage Symbolics software another life]]>
-      </description>
-      <source:markdown>Genera development resumes while AI-assisted emulators give vintage Symbolics software another life</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314393&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314377</guid>
-      <category>os platforms</category>
-      <pubDate>Sun, 06 Dec 2026 11:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 December 6: Parker: Sounds of the Solar Wind</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/</guid>
-      <category>APOD</category>
-      <pubDate>Sun, 06 Dec 2026 05:05:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

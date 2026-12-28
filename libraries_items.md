@@ -3,8 +3,8 @@ title: "GLAM"
 description: "Libraries, archives and museums."
 pubDate: Wed, 23 Dec 2026 16:26:41 GMT
 aggregateOf: "libraries.md"
-dateModified: Sun, 27 Dec 2026 14:49:43 GMT
-itemCount: 95
+dateModified: Mon, 28 Dec 2026 14:57:57 GMT
+itemCount: 97
 generator: antenna/0.2.3
 ---
 
@@ -69,6 +69,24 @@ The post [National Library of Korea: “Old Newspapers Become Games, AI Recommen
 via Front Matter Blog · 2026-12-21
 
 On December 16 at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ( [rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)
+
+## [Rogue Scholar has become a membership organization](https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/)
+
+via Front Matter Blog · 2026-12-21
+
+On December 16 at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the inaugural General Assembly ( [Fenner, 2026](#ref-fennerDocumentsDecember162026)) of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ( [rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)) written in German (official documents) and English, and elected the initial Rogue Scholar [Board](https://members.rogue-scholar.org/board) with [Martin Fenner](https://rogue-scholar.org/people/0000-0003-1419-2405) (chair), [Bastian Greshake Tzovaras](https://rogue-scholar.org/people/0000-0002-9925-9623) (deputy chair), and [Heinz Pampel](https://rogue-scholar.org/people/0000-0003-3334-2771) (treasurer).
+
+Rogue Scholar now is a pre-association awaiting registration as _eingetragener Verein (e.V.)_ and receiving non-profit tax status in Germany. The pre-association is bound by the bylaws and the board represents it.
+
+Starting today, membership registration is open at the new Rogue Scholar [members website](https://members.rogue-scholar.org/) (also linked from the footer of every Rogue Scholar page). Rogue Scholar membership helps with sustainability and governance of the Rogue Scholar association, and both personal and organizational membership are possible.
+
+Over the coming three months the organizational infrastructure of the new association will be put in place. The science blog archive will continue operating normally, with no immediate changes for blog authors or readers.
+
+As always, please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments about the new Rogue Scholar membership organization. Rogue Scholar wishes everyone a peaceful holiday season and a wonderful start into the year 2027.
+
+### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/%5C#references)
+
+Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
 
 ## [Behind the Scenes of Willem Elsschot’s Achter de Schermen. From CD-ROM to Static Website](https://journal.code4lib.org/articles/18740)
 
@@ -277,7 +295,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-27
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-28
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -323,7 +341,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-27
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-28
 
 A monthly guide to writing on records, evidence and AI
 
@@ -516,7 +534,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-27
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-28
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -562,7 +580,7 @@ The post [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on
 
 ## [Built to last: IOI's 2026 in review](https://investinopen.org/blog/built-to-last-iois-2026-in-review/)
 
-via Invest In Open · 2026-12-14, updated 2026-12-23
+via Invest In Open · 2026-12-14, updated 2026-12-27
 
 Our 2026 Impact Report is out. Here's what we learned, what we built with our partners, and where we go next.
 
@@ -576,7 +594,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-27
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-28
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -707,6 +725,58 @@ via Front Matter Blog · 2026-12-10, updated 2026-12-21
 
 Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
+## [Rogue Scholar remaining challenges for 2027](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
+
+via Front Matter Blog · 2026-12-10, updated 2026-12-21
+
+Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
+
+### DOI registration fees are higher than the combined costs for the rest of Rogue Scholar infrastructure [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure)
+
+DOI registration is an important value proposition for Rogue Scholar, but the annual invoice for Crossref (more than 5000 € in 2026) is higher than the combined costs for renting servers with [Hetzner](https://www.hetzner.com/) (about 1200 €), hosting a Postgres database with [Ubicloud](https://www.ubicloud.com/) (about 1000 €), paying archiving services with the [Internet Archive](https://archive-it.org/) (about 700€), plus other auxillary services (email, DNS, etc.). This is mainly because Crossref DOI registration has fees per blog post whereas all the other fees are flat fees. Rogue Scholar has registered about 2500 blog posts each published in 2025 and 2026, but many more backfiles for a total of now 58K blog posts. This makes the one-time fee per blog post of less than 2 € reasonable, but becomes a challenge when Rogue Scholar continues to grow at this scale.
+
+Starting January 2027 Crossref no longer charges ( [Ofiesh et al., 2026](#ref-ofieshFeeUpdateLowering2026)) for DOI registration of backfiles (content published more than two years ago), so this will address a big part of the problem. What would also help is a flat fee structure for reasonable numbers of DOIs per year, as DataCite has done ( [Buys, 2026](#ref-buysNewMembershipModel2026)) in April.
+
+![](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/Bildschirmfoto-2026-12-10-um-22.48.33.png)
+
+Finally, with changes made this month, Rogue Scholar is making it easier to register DOIs with external credentials (i.e. distributing the DOI registration fees), e.g. an API token that can easily be revoked in case of DataCite accounts, or allowing the Rogue Scholar Crossref account to register DOIs for other member DOI prefixes.
+
+### Automated DOI string generation by blogs [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#automated-doi-string-generation-by-blogs)
+
+Rogue Scholar registered by Rogue Scholar use the DOI string generation mechanism built into the InvenioRDM repository platform, using base32-encoded random numbers ( [Fenner, 2025](#ref-fennerPersistentIdentifiersRandom2025)) with a checksum. For several reasons this is preferable to DOI strings with semantic information such as blog name or publication date, and many blogs participating in Rogue Scholar already use this format. This is relative easy to implement if your blogging platform is a static site generator such as Jekyll or Hugo, but more work if the blog is powered by a CMS, e.g. WordPress. Currently random DOI strings are generated by Rogue Scholar if the blog doesn’t provide one, but then the blog has to fetch the DOI string from the Rogue Scholar website or API to display the DOI on the blog, requiring extra work. Terence Eden has implemented this random DOI string generation ( [Eden, 2026](#ref-edenHowGetDOI2026)) for his WordPress blog, and I hope we can make this available to other WordPress blogs in 2027.
+
+### Author metadata are the biggest challenge for blog post metadata [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#author-metadata-are-the-biggest-challenge-for-blog-post-metadata)
+
+Metadata from RSS feeds work well in many cases, including properties such as publication dates that be challenging for other content types. But author names continue to raise problems, in particular multiple authors in WordPress blog posts. The reason is simple: in contrast to most other blogging platforms multiple authors in WordPress are only supported via plugins, e.g. [Co-Authors Plus](https://wordpress.org/plugins/co-authors-plus/). This means extra work and may require a more expensive hosting plan if the blog is not self-hosted. The alternatives are unsatisfactory: using a generic group author name or putting multiple authors into a single author field.
+
+This can only be fixed by the blog authors, but Rogue Scholar can raise the issue, and help with documentation how to configure Co-Authors Plus (or alternative plugins).
+
+### What blogs should be archived in Rogue Scholar [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#what-blogs-should-be-archived-in-rogue-scholar)
+
+The initial focus in Rogue Scholar was to make the registration of scholarly blogs easy, and allow all blogging platforms and scholarly subject areas, in contrast to for example [Hypotheses](https://en.hypotheses.org/) which focusses on the humanities and social sciences. These broad inclusion criteria can make it hard to decide which submitted blogs should be included. One step to address this challenge was the start of the Rogue Scholar Editorial Board ( [Fenner, 2026a](#ref-fennerRogueScholarLaunching2026a)) in September. It is too early to say whether this Editorial Board with currently five members makes adding new blogs to Rogue Scholar more structured and faster. As part of the Editorial Board work we learn from the experience and for example develop better criteria for the kinds of science blogs we are looking for. As part of this work I attempted in October to define content categories ( [Fenner, 2026b](#ref-fennerWhatContentCategories2026a)) for science blogs.
+
+In the General Assembly next Wednesday I will describe these four challenges in more detail. We will also have a brainstorming session to collect other challenges, and prioritize the work to address them.
+
+Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
+
+### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#references)
+
+Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
+
+Eden, T. (2026, September 16). How to get a DOI for your blog posts. _Front Matter_. [https://doi.org/10.59350/5ck9b-kjv69](https://doi.org/10.59350/5ck9b-kjv69)
+
+Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. _Front Matter_. [https://doi.org/10.53731/z9v2s-bh329](https://doi.org/10.53731/z9v2s-bh329)
+
+Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. _Front Matter_. [https://doi.org/10.53731/6kfyy-nq280](https://doi.org/10.53731/6kfyy-nq280)
+
+Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. _Front Matter_. [https://doi.org/10.53731/wtf9v-y0n52](https://doi.org/10.53731/wtf9v-y0n52)
+
+Fenner, M. (2026b, October 19). What content categories are used in science blogs? _Front Matter_. [https://doi.org/10.53731/zvzh7-e8v51](https://doi.org/10.53731/zvzh7-e8v51)
+
+Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
+
+Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., & Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. _Front Matter_. [https://doi.org/10.64000/nvft4-n6x02](https://doi.org/10.64000/nvft4-n6x02)
+
 ## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
 
 via Ithaka S+R · 2026-12-10, updated 2026-12-17
@@ -731,7 +801,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-27
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-28
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 

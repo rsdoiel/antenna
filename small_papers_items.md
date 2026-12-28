@@ -1,18 +1,28 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Fri, 25 Dec 2026 13:30:00 GMT
+pubDate: Sun, 27 Dec 2026 22:53:09 GMT
 aggregateOf: "small_papers.md"
-dateModified: Sun, 27 Dec 2026 14:51:18 GMT
-itemCount: 66
+dateModified: Mon, 28 Dec 2026 14:59:45 GMT
+itemCount: 67
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Small plane makes emergency landing on the beach near Belmont Pier](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier)
+
+via Long Beach Post · 2026-12-27
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/27145003/plane-landing-beach-lb-305072-yqprwg4n-607204-9f5dSVVA-1024x662.jpeg)
+
+Two people were aboard the plane, the LBFD said. No injuries were reported, and there were no fuel spills.
+
+The post [Small plane makes emergency landing on the beach near Belmont Pier](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb)
 
-via Long Beach Post · 2026-12-25, updated 2026-12-26
+via Long Beach Post · 2026-12-25, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/21113939/02nov26-think-beach-6200-044795-meqq8tm9-835831-KhOJkqyt-1024x757.jpg)
 
@@ -22,7 +32,7 @@ The post [An inclusive education program is welcoming intellectually disabled st
 
 ## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
 
-via Long Beach Post · 2026-12-24, updated 2026-12-26
+via Long Beach Post · 2026-12-24, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/18111954/17nov26-teacher-7049-544973-hwr0sdgy-551460-evcOVqWT-1024x658.jpg)
 
@@ -124,7 +134,7 @@ The post [El Día más Largo de la Noche: líderes de fe se reúnen en conmemora
 
 ## [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-26
+via Long Beach Post · 2026-12-23, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -134,7 +144,7 @@ The post [Man riding scooter killed in crash in Cal Heights area, police say](ht
 
 ## [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-26
+via Long Beach Post · 2026-12-23, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/01/25170110/1-25-26-protest-0-806870-doksoisg-908993-ZJTuao7o-1024x614.jpg)
 
@@ -144,7 +154,7 @@ The post [Long Beach opens complaint portal to report city employees who violate
 
 ## [Two notoriously dangerous intersections will get traffic signals, left-turn arrows](https://lbpost.com/news/traffic-safety/dangerous-intersections-new-traffic-signals-left-turn-pacific-atlantic)
 
-via Long Beach Post · 2026-12-22, updated 2026-12-26
+via Long Beach Post · 2026-12-22, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22142220/pacificmotionblur-145306-iy6bjtic-636365-ZJqdleWx-1024x683.jpg)
 
@@ -154,7 +164,7 @@ The post [Two notoriously dangerous intersections will get traffic signals, left
 
 ## [Southern California’s bad blood with El Niño goes back decades](https://lbpost.com/news/southern-californias-bad-blood-with-el-nino-goes-back-decades)
 
-via Long Beach Post · 2026-12-22, updated 2026-12-26
+via Long Beach Post · 2026-12-22, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22072755/ap98020301971-435876-flacwxzs-577799-YStqYJWZ-1024x649.jpg)
 
@@ -164,7 +174,7 @@ The post [Southern California’s bad blood with El Niño goes back decades](htt
 
 ## [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides)
 
-via Long Beach Post · 2026-12-21, updated 2026-12-26
+via Long Beach Post · 2026-12-21, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140658/21nov26-sandbag-7944-370775-fiyb36sh-270789-PfzIY3jU-1024x686.jpg)
 
@@ -174,7 +184,7 @@ The post [Coastal neighborhoods brace for 8-foot tides predicted through Christm
 
 ## [Financial aid scams may be costing California community colleges more than reported](https://lbpost.com/news/education/financial-aid-scams-may-be-costing-california-community-colleges-more-than-reported)
 
-via Long Beach Post · 2026-12-19, updated 2026-12-26
+via Long Beach Post · 2026-12-19, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/17125323/081825-fresno-city-college-lv-cm-14-059091-v3pblm7b-073161-xsu5m771-1024x682.webp)
 
@@ -184,7 +194,7 @@ The post [Financial aid scams may be costing California community colleges more 
 
 ## [Protesters demand answers after ICE arrest at Long Beach Airport](https://lbpost.com/news/immigration/ice-protest-long-beach-airport-arrest-texas-firefighter)
 
-via Long Beach Post · 2026-12-18, updated 2026-12-26
+via Long Beach Post · 2026-12-18, updated 2026-12-27
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/18152221/airport-ice-protest-2-010462-rqxbst43-343533-qG9oKpCw-1024x683.jpg)
 

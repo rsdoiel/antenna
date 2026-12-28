@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>GLAM</title>
-        <dateCreated>17 Dec 26 06:50 -0800</dateCreated>
+        <dateCreated>28 Dec 26 06:57 -0800</dateCreated>
     </head>
     <body>
         <outline text="Aaron Tay&#39;s Musings about Librarianship" type="rss" xmlUrl="https://aarontay.substack.com/feed" htmlUrl="https://aarontay.substack.com,https://aarontay.substack.com/feed" description="Aaron Tay&#39;s thoughts about academic librarianship " url="https://aarontay.substack.com/feed"></outline>
@@ -17,7 +17,7 @@
         <outline text="Crossref Blog" type="rss" xmlUrl="https://www.crossref.org/blog/index.xml" htmlUrl="https://www.crossref.org/blog/,https://www.crossref.org/blog/" description="Recent content in Blog on Crossref" url="https://www.crossref.org/blog/"></outline>
         <outline text="ETH Zurich Research Archives" type="rss" xmlUrl="https://rc-blog.ethz.ch/en/feed/" htmlUrl="https://rc-blog.ethz.ch,https://rc-blog.ethz.ch/en/feed/" description="Research Collection / Institutional Repository der ETH Zürich" url="https://rc-blog.ethz.ch/en/feed/"></outline>
         <outline text="Electronic Librarian Org." type="rss" xmlUrl="https://electroniclibrarian.org/feed/" htmlUrl="https://electroniclibrarian.org,https://electroniclibrarian.org/feed/" description="Where eResource Professionals Learn, Connect, and Grow." url="https://electroniclibrarian.org/feed/"></outline>
-        <outline text="Front Matter Blog" type="rss" xmlUrl="https://blog.front-matter.de/rss/" htmlUrl="https://blog.front-matter.de/,https://blog.front-matter.de/rss/" description=" The Front Matter Blog covers the intersection of science and technology since 2007." url="https://blog.front-matter.de/rss/"></outline>
+        <outline text="Front Matter Blog" type="rss" xmlUrl="https://blog.front-matter.de/rss/" htmlUrl="https://front-matter.de/posts/,https://front-matter.de/posts/index.xml" description="Recent content in Blog on Front Matter" url="https://front-matter.de/posts/index.xml"></outline>
         <outline text="Future Knowledge Podcast" type="rss" category="Society, Books, Arts, Science, Tech, Conversations, Education, Philosophy, Information Policy, Internet Policy, Library, Computing, Computer History,Society &amp; Culture,Arts,Books" xmlUrl="https://feeds.transistor.fm/futureknowledge" htmlUrl="https://archive.org/details/future-knowledge,https://feeds.transistor.fm/futureknowledge" description="Future Knowledge explores the intersection of technology, culture, and information policy with leading authors, scholars, and experts. From copyright and open access to AI and digital preservation, we discuss the big issues shaping knowledge and creativity in the digital age. This podcast is brought to you by the Internet Archive and Authors Alliance." url="https://feeds.transistor.fm/futureknowledge"></outline>
         <outline text="IT for Archivists" type="rss" xmlUrl="https://www.itforarchivists.com/index.xml" htmlUrl="https://www.itforarchivists.com/,https://www.itforarchivists.com/index.xml" description="Recent content on IT for archivists" url="https://www.itforarchivists.com/index.xml"></outline>
         <outline text="Internet Archive Blog" type="rss" xmlUrl="https://blog.archive.org/feed/" htmlUrl="https://blog.archive.org,https://blog.archive.org/feed/" description="Updates from the Internet Archive" url="https://blog.archive.org/feed/"></outline>

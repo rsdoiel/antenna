@@ -3,8 +3,8 @@ title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
 pubDate: Sun, 27 Dec 2026 03:00:04 GMT
 aggregateOf: "craft.md"
-dateModified: Sun, 27 Dec 2026 14:49:31 GMT
-itemCount: 38
+dateModified: Mon, 28 Dec 2026 14:57:42 GMT
+itemCount: 37
 generator: antenna/0.2.3
 ---
 
@@ -300,10 +300,4 @@ via Popular Woodworking · 2026-12-07, updated 2026-12-10
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
 
 [Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
-
-## [Excerpt: Spoon Rack from ‘Smalls’](https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/)
-
-via Lost Arg Press blog · 2026-12-06, updated 2026-12-26
-
-This might be my favorite of the projects I made for our book “Smalls: 18 Well-designed, Easy Projects for an Afternoon in the Workshop,” in large part because it’s the one project I made that I’m actually using for more than just decoration (though it serves that purpose, too). It holds my collection of hand-carved...
 

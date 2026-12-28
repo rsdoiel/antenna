@@ -3,8 +3,8 @@ title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
 pubDate: Sun, 27 Dec 2026 13:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Sun, 27 Dec 2026 14:51:20 GMT
-itemCount: 265
+dateModified: Mon, 28 Dec 2026 14:59:47 GMT
+itemCount: 261
 generator: antenna/0.2.3
 ---
 
@@ -1096,7 +1096,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-27
+via Vandenberg Base News · 2026-12-15, updated 2026-12-28
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1116,7 +1116,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-27
+via Vandenberg Base News · 2026-12-14, updated 2026-12-28
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1406,7 +1406,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-27
+via Vandenberg Base News · 2026-12-10, updated 2026-12-28
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1668,7 +1668,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-27
+via Vandenberg Base News · 2026-12-08, updated 2026-12-28
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1750,7 +1750,7 @@ The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santa
 
 ## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
 
-via Vandenberg Base News · 2026-12-07, updated 2026-12-27
+via Vandenberg Base News · 2026-12-07, updated 2026-12-28
 
 A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
 
@@ -1761,28 +1761,4 @@ A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission 
 via RAND press releases · 2026-12-07
 
 Nearly half of U.S. adolescents and young adults report binge use of media, and 40 percent meet researchers' criteria for “media misuse.” What might this mean for their health and well-being?
-
-## [African American Firefighter Museum is still a target by vandals since its closing, officials say](https://laist.com/news/african-american-firefighter-museum-is-still-a-target-by-vandals-since-its-closing-officials-say)
-
-via The LAist · 2026-12-06
-
-There have been multiple break-ins and a hate symbol was carved into the front of the South L.A. building, said one of the museum’s co-founders.
-
-## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://laist.com/news/los-angeles-activities/history-and-evolution-of-lakewood-center-mall)
-
-via The LAist · 2026-12-06
-
-Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.
-
-## [How to Take Transit to Any Sports Event in L.A.](https://transitinglosangeles.com/2026/12/05/sports/)
-
-via Transiting Los Angeles · 2026-12-06
-
-L.A. has a lot of sports teams, and transit can be a good way to beat the traffic and expensive parking. Learn how to get to your favorite sports game in our guide!
-
-## [Roscoe's Chicken and Waffles abruptly shuts down all its locations](https://laist.com/news/food/roscoes-chicken-and-waffles-abruptly-shuts-down-all-its-locations)
-
-via The LAist · 2026-12-06
-
-The chicken and waffles joint was founded in Long Beach in 1975.
 

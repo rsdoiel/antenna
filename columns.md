@@ -454,4 +454,6 @@ description: Blogs, columns and snapshots from around the web.
 - [The Curverse Mothership](https://murverse.com/feed/)
 - [World of Story Magic](https://fatherroderick.substack.com/feed/)
 - [Theness, Steven Novella blog](https://theness.com/neurologicablog/feed/)
+- [IRIS VAN ROOIJ](https://irisvanrooijcogsci.com/feed/)
+- [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/feed)
 

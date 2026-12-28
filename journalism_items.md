@@ -1,69 +1,75 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Wed, 23 Dec 2026 05:24:33 GMT
+pubDate: Mon, 28 Dec 2026 08:09:24 GMT
 aggregateOf: "journalism.md"
-dateModified: Sun, 27 Dec 2026 14:49:35 GMT
-itemCount: 251
+dateModified: Mon, 28 Dec 2026 14:57:46 GMT
+itemCount: 240
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [Five Things: UCLA football’s remarkable 2026 season](https://dailybruin.com/2026/12/28/five-things-ucla-footballs-remarkable-2026-season/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-28
+
+No. 15 UCLA football (10-3, 7-2 Big Ten) lost to No. 9 Indiana (11-3, 7-2) 31-21 in the last-ever Big Ten championship game Dec. 5 at Lucas Oil Stadium.
+
 ## [Judge orders restoration of $1.2B in federal grants for UC-affiliated research](https://dailybruin.com/2026/12/22/judge-orders-restoration-of-1-2b-in-federal-grants-for-uc-affiliated-research/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-23, updated 2026-12-28
 
 A federal judge ordered the Trump administration Friday to restore more than $1.2 billion of Department of Energy grants for UC-affiliated research.
 UC researchers sued the federal government in June 2025 after it cancelled 283 renewable energy grants nationwide.
 
 ## [UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home](https://dailybruin.com/2026/12/22/ucla-mens-basketball-freezes-out-uc-riverside-82-50-to-remain-undefeated-at-home/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-28
 
 Three days before Christmas, the Highlanders appeared to be late for holiday shopping, unable to buy consistent shots over the Bruins.
 No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 at Pauley Pavilion, holding the Highlanders to a season-low in points.
 
 ## [Five Things: UCLA women’s basketball’s 3-game losing streak](https://dailybruin.com/2026/12/21/five-things-ucla-womens-basketballs-3-game-losing-streak/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-28
 
 No. 14 UCLA women’s basketball (10-3, 1-0 Big Ten) took home three straight losses for the first time since the 2022-23 season after falling to No.
 
 ## [Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first](https://dailybruin.com/2026/12/21/mayor-nithya-raman-has-big-goals-for-la-shell-have-to-face-its-bureaucracy-first/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-28
 
 Nithya Raman took over Los Angeles’ city hall Dec. 14, boasting an extensive agenda that experts said could face obstacles in its enactment over the next four years.
 
 ## [UCLA men’s basketball looks to uphold undefeated home record against UC Riverside](https://dailybruin.com/2026/12/21/ucla-mens-basketball-looks-to-uphold-undefeated-home-record-against-uc-riverside/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-28
 
 Deep into December, both holiday cheer and the men’s college basketball season are in full swing.
 But now, the Bruins’ neighbors from the Inland Empire have the chance to fill Westwood’s stockings with lumps of coal.
 
 ## [UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS](https://dailybruin.com/2026/12/21/ucla-mens-soccer-players-francis-bonsu-logan-hall-drafted-to-mls/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-28
 
 Over two weeks after the conclusion of UCLA men’s soccer’s season, two players who donned the blue and gold were selected in the MLS SuperDraft 2027 on Monday afternoon.
 
 ## [Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students](https://dailybruin.com/2026/12/21/why-californians-still-cant-play-online-casino-games-and-what-canadas-rules-show-students/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-28
 
 Ask a room full of UCLA students whether online casinos are legal in California, and the answers will probably range from a confident yes to a shrug.
 
 ## [Why Our Brains Love a Near Miss: The Psychology of Almost Winning](https://dailybruin.com/2026/12/21/near-miss-psychology-why-almost-winning-motivates-us/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-28
 
 **Psychologists have spent years studying the impact of a near miss on human behavior, and it goes a long way toward explaining why losing can sometimes leave us more determined to try again.**
 
 ## [Gallery: John Summit lights up Los Angeles to close out ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/20/gallery-john-summit-lights-up-los-angeles-to-close-out-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-28
 
 DJ and producer John Summit performed at the Los Angeles Memorial Coliseum to close out his “CTRL ESCAPE North America Tour” on Dec. 11 and 12.
 
@@ -75,14 +81,14 @@ via The Sundail (CSUN Student Newspaper) · 2026-12-21
 
 ## [UCLA women’s basketball commits 28 turnovers in 63-52 loss to Texas](https://dailybruin.com/2026/12/20/ucla-womens-basketball-commits-28-turnovers-in-63-52-loss-to-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-28
 
 _This post was updated Dec. 20 at 6:25 p.m._
 The last time coach Cori Close’s side lost three games in a row, former Bruin Kiki Rice was a freshman.
 
 ## [Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program](https://dailybruin.com/2026/12/20/bergfelds-beat-incoming-coach-megan-moenoa-can-save-a-stumbling-womens-volleyball-program/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-28
 
 Most people wouldn’t associate TV-like drama with collegiate sports.
 But in Los Angeles, the current women’s volleyball scene is comparable to a soap opera.
@@ -90,28 +96,28 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
 
 ## [UCLA women’s basketball falls to South Carolina in first losing streak since 2023](https://dailybruin.com/2026/12/19/ucla-womens-basketball-falls-to-south-carolina-in-first-losing-streak-since-2023/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-28
 
 _This post was updated Dec. 19 at 9:07 p.m._
 Forward Joyce Edwards walked away from the 2026 NCAA national championship with eight points and a loss.
 
 ## [Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac](https://dailybruin.com/2026/12/19/jaylen-pettys-hot-hand-fuels-ucla-mens-basketballs-114-46-win-over-quinnipiac/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-28
 
 Returning to Pauley Pavilion for the first time in just over two weeks, it was a next-man-up mentality for the Bruins.
 Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday – being ruled out prior to the game for precautionary reasons, No.
 
 ## [‘Dune: Part Three’ delivers another triumph of space opera](https://dailybruin.com/2026/12/19/dune-part-three-delivers-another-triumph-of-space-opera/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-28
 
 Warning: Spoilers ahead.
 A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dune: Part Three” proves that breakup flicks can be equally devastating in outer space.
 
 ## [‘Avengers: Doomsday’ is all spectacle and no substance](https://dailybruin.com/2026/12/18/avengers-doomsday-is-all-spectacle-and-no-substance/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-28
 
 Warning: Spoilers ahead
 The multiverse is an abomination. All hail God Emperor Doom for finally putting an end to it.
@@ -119,20 +125,20 @@ In “Avengers: Doomsday,” directors Anthony Russo and Joe Russo pit Robert Do
 
 ## [Scouting Report: UCLA women’s basketball vs. Texas](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-texas-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-28
 
 _This post was updated Dec. 19 at 9:05 p.m._
 No. 10 UCLA women’s basketball (10-2, 1-0 Big Ten) will face No. 3 Texas (14-0) on Sunday at the Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Scouting Report: UCLA women’s basketball vs. South Carolina](https://dailybruin.com/2026/12/18/scouting-report-ucla-womens-basketball-vs-south-carolina-2/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-28
 
 No. 10 UCLA women’s basketball (10-1, 1-0 Big Ten) is set to face No. 1 South Carolina (13-0) Saturday at Michelob Ultra Arena in the Players Era Women’s Championship.
 
 ## [Star defensive back Scooter Jackson re-signs with UCLA football](https://dailybruin.com/2026/12/18/star-defensive-back-scooter-jackson-re-signs-with-ucla-football/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-28
 
 One of the country’s premier secondary specialists returns to Westwood.
 Senior defensive back Scooter Jackson has re-signed with No. 15 UCLA football, On3 reported Friday afternoon.
@@ -289,7 +295,7 @@ Change is a dialectic process. When real-world factors or transformative inventi
 
 ## [UCLA women’s basketball seeks bounce-back weekend against South Carolina, Texas](https://dailybruin.com/2026/12/17/ucla-womens-basketball-seeks-bounce-back-weekend-against-south-carolina-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-23
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-18, updated 2026-12-28
 
 The last team to beat the Bruins before Wednesday is waiting in Las Vegas.
 So is the team the Bruins beat for a national championship.
@@ -1506,90 +1512,4 @@ _This post was updated Dec. 7 at 11:33 a.m._
 Someone feeds Sienna Betts in the post, and the sophomore guard battles through a double team to lob up a shot.
 The ball hits off the glass and goes through the net.
 The sight would be a common one on an afternoon when Betts recorded a career-high 22 points, vaulting No.
-
-## [UCLA football to play in Sun Bowl after missing out on College Football Playoff](https://dailybruin.com/2026/12/06/ucla-football-to-play-in-sun-bowl-after-missing-out-on-college-football-playoff/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-12
-
-No. 15 UCLA football will face Southern Methodist in the Sun Bowl on Dec. 31 in El Paso, Texas, the NCAA announced Sunday.
-UCLA – which lost out on an automatic bid to the national championship Saturday after falling to No.
-
-## [‘Ray Gunn’ skillfully combines futurism and retro noir but mixes up its message](https://dailybruin.com/2026/12/06/ray-gunn-skillfully-combines-futurism-and-retro-noir-but-mixes-up-its-message/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-While “Ray Gunn” delivers an ambitious message, the film remains stuck in the constraints demanded of its medium.
-Directed by Brad Bird, “Ray Gunn” opened in select theaters Friday before its Netflix release Dec.
-
-## [UCLA men’s basketball bests Gonzaga in 89-81 nail-biter](https://dailybruin.com/2026/12/06/ucla-mens-basketball-bests-gonzaga-in-89-81-nail-biter/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-_This post was updated Dec. 6 at 1:16 a.m._
-Up one with less than 10 seconds in regulation, junior guard Trent Perry pulled up and missed a contested mid-range jumper.
-
-## [Take your pick between thrilling, sporty and fantastical this winter film season](https://dailybruin.com/2026/12/05/take-your-pick-between-thrilling-sporty-and-fantastical-this-winter-film-season/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-_This post was updated Dec. 6 at 1:14 a.m._
-Even as temperatures drop, the silver screen stays sizzling.
-This winter will deliver everything from the revival of beloved canine franchises to reinvention of classic tropes.
-
-## [UCLA football overcome by Indiana, loses out on College Football Playoff auto bid](https://dailybruin.com/2026/12/05/ucla-football-overcome-by-indiana-loses-out-on-college-football-playoff-auto-bid/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-_This post was updated Dec. 5 at 9:58 p.m._
-INDIANAPOLIS — Just under four minutes into the second half, senior defensive lineman Amier Washington pressured Hoosier quarterback Josh Hoover for a sack, forcing a third-and-long – until a facemask penalty negated it.
-
-## [UCLA men’s soccer falls to Cornell, exits NCAA tournament](https://dailybruin.com/2026/12/05/ucla-mens-soccer-falls-to-cornell-exits-ncaa-tournament/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-Six yellow and two red cards later, the Big Red were able to escape Wallis Annenberg on top.
-No. 4 seed UCLA men’s soccer (11-5-5, 4-3-3 Big Ten) fell to No.
-
-## [President Trump greeted by supporters and protesters in Simi Valley](https://sundial.csun.edu/226959/news/president-trump-greeted-by-supporters-and-protesters/)
-
-via The Sundail (CSUN Student Newspaper) · 2026-12-06, updated 2026-12-21
-
-Tensions began to build as President Donald Trump was scheduled to deliver a keynote speech regarding national defense at the 2026 Reagan National Defense Forum in Simi Valley, Calif., on...
-
-## [Bob Chesney has turned UCLA football around. Can he win a Big Ten championship?](https://dailybruin.com/2026/12/05/bob-chesney-has-turned-ucla-football-around-can-he-win-a-big-ten-championship/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-**Key Takeaways**
-
-UCLA football coach Bob Chesney arrived in Westwood with a 132-52 career win-loss record and a 16-year track record of improving scoring margins in multiple division levels.
-
-## [Julio Frenk discusses antisemitism, federal funding freeze at free speech panel](https://dailybruin.com/2026/12/05/julio-frenk-discusses-antisemitism-federal-funding-freeze-at-free-speech-panel/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-11
-
-_This post was updated Dec. 7 at 6:24 p.m._
-Chancellor Julio Frenk said at a Saturday panel that allowing speech people may find “horrific” is necessary on university campuses.
-He also defended his choices to issue a statement criticizing a School of Law symposium about the government’s response to the 9/11 attacks, enforce Time, Place and Manner policies and refrain from directly suing the Trump administration.
-The livestreamed panel – called “What Is the Price of Free Speech on Campus?” – was hosted by Zócalo Public Square, a unit of Arizona State University Media Enterprise that holds events on topics including public policy, social issues and culture.
-
-## [Westwood’s nightlife needs a shot in the arm. It’s time for students to advocate for it](https://dailybruin.com/2026/12/05/westwoods-nightlife-needs-a-shot-in-the-arm-its-time-for-students-to-advocate-for-it/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-09
-
-Despite being next to one of the most renowned universities in the country, Westwood isn’t a typical college neighborhood.
-Students looking to spend a night out are confronted with the same decision again and again: Rocco’s Tavern, Barney’s Beanery or venture outside Westwood.
-
-## [Bruin Fringe Festival showcases student theater](https://dailybruin.com/2026/12/05/bruin-fringe-festival-showcases-student-theater/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-09
-
-The Bruin Fringe Festival, an annual student theater festival, hosted three bills of student shows Thursday through Saturday from Nov. 5 to Nov. 21. The shows gave students the opportunity to act, write, direct and produce their own scripted plays and improve sketches.
-
-## [UCLA men’s water polo set for national championship with victory over Princeton](https://dailybruin.com/2026/12/05/ucla-mens-water-polo-set-for-national-championship-with-victory-over-princeton/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-06, updated 2026-12-09
-
-_This post was updated Dec. 6 at 3:03 p.m._
-The last time UCLA matched up against Princeton with a trip to the national title game on the line was in 2023, when UCLA came out on top and punched their ticket to the final round.
 

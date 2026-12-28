@@ -1,14 +1,114 @@
 ---
 title: "Healthy Eats"
 description: "Healthy eats and good eats, with recipes, cooking and food news."
-pubDate: Sun, 27 Dec 2026 10:00:00 GMT
+pubDate: Mon, 28 Dec 2026 13:26:44 GMT
 aggregateOf: "food.md"
-dateModified: Sun, 27 Dec 2026 14:49:32 GMT
-itemCount: 269
+dateModified: Mon, 28 Dec 2026 14:57:42 GMT
+itemCount: 280
 generator: antenna/0.2.3
 ---
 
 # Healthy Eats
+
+## [2026 in Review: Coffee Roasting Equipment Big on Small Batches](https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-roasting-equipment-big-on-small-batches/)
+
+via Daily Coffee News · 2026-12-28
+
+![Untitled Design](https://dailycoffeenews.com/wp-content/uploads/2026/12/Untitled-Design-620x400.png)
+
+The new technology and equipment that launched for coffee roasting professionals this year show an industry inspired to move forward, but not without prudence. For all the audacity involved in...
+
+## [The 10 Most-Read Fresh Cup Stories of 2026](https://freshcup.com/the-10-most-read-fresh-cup-stories-of-2026/)
+
+via The Fresh Cup · 2026-12-28, updated 2026-12-27
+
+From wholesale pricing data to coffee shops walking away from Instagram, see where Fresh Cup readers spent the most time in 2026.
+
+The post [The 10 Most-Read Fresh Cup Stories of 2026](https://freshcup.com/the-10-most-read-fresh-cup-stories-of-2026/) appeared first on [Fresh Cup](https://freshcup.com).
+
+## [The Best Greens Powders That Genuinely Taste Good (2026)](https://www.bonappetit.com/story/best-greens-powder)
+
+via Bon Appetet · 2026-12-28
+
+It doesn’t matter whether it’s good for you if you’re not going to drink it.
+
+## [The Restaurant Trends Chefs Love (and Hate) for 2027](https://www.bonappetit.com/story/restaurant-trends-2027-chefs-predictions)
+
+via Bon Appetet · 2026-12-28
+
+Enough with the caviar already.
+
+## [Bruschetta Whipped Feta Dip](https://www.closetcooking.com/bruschetta-whipped-feta-dip/)
+
+via Closet Cooking · 2026-12-28, updated 2026-12-27
+
+![](https://www.closetcooking.com/wp-content/uploads/2026/12/Bruschetta-Whipped-Feta-Dip-1200-6467.jpg)
+
+A creamy whipped feta dip topped with sweet and tangy tomato bruschetta served with garlic-rubbed crostini! Feta is one of my favourite cheeses, I almost always have a tub of it in my fridge! When feta is cold, it’s pretty solid but when it warms up a bit it gets softer; soft enough that if...
+
+[Read On →](https://www.closetcooking.com/bruschetta-whipped-feta-dip/)
+
+The post [Bruschetta Whipped Feta Dip](https://www.closetcooking.com/bruschetta-whipped-feta-dip/) appeared first on [Closet Cooking](https://www.closetcooking.com).
+
+## [Pickled Peppers: Which Ones To Use And How To Make Them](https://pepperscale.com/pickled-peppers/)
+
+via Pepper Scale · 2026-12-27
+
+Pickled peppers take about 20 minutes and one simple brine. See which peppers pickle best, how to keep them crisp and how long a jar lasts.
+
+## [Green Peppers Guide: 18 Types From Mild To Hot](https://pepperscale.com/green-peppers/)
+
+via Pepper Scale · 2026-12-27
+
+From green bells and shishitos to serranos and Thai chilies, meet 18 green peppers. See what each one looks like, how hot it is and how to cook with it.
+
+## [Red Peppers Guide: 20 Types From Sweet To Super-Hot](https://pepperscale.com/red-peppers/)
+
+via Pepper Scale · 2026-12-27
+
+From sweet red bells to the Carolina Reaper, meet 20 red peppers. See what each looks like, how hot it is and what a recipe means by “red pepper.”
+
+## [Dried Chilies Guide: 20 Types By Heat, Flavor And Use](https://pepperscale.com/dried-chilies/)
+
+via Pepper Scale · 2026-12-27
+
+Ancho, guajillo, árbol and 17 more dried chilies, with the heat, flavor and best uses of each, plus easy swaps and what to look for when you buy.
+
+## [How To Roast Peppers: Bell, Poblano, Hatch And Jalapeño](https://pepperscale.com/how-to-roast-peppers/)
+
+via Pepper Scale · 2026-12-27
+
+Roast peppers under the broiler, on the grill, over a gas burner, in the oven or in an air fryer. Get times for bells, poblanos, Hatch and jalapeños, plus how to peel and store them.
+
+## [How To Make Hot Sauce: Quick And Fermented Methods](https://pepperscale.com/how-to-make-hot-sauce/)
+
+via Pepper Scale · 2026-12-27
+
+All you need for homemade hot sauce is peppers, vinegar and salt. Learn the 20-minute method, how to ferment your own, how to fix a sauce that’s off and how to store it safely.
+
+## [The Trinidad Scorpion Planting Guide](https://pepperscale.com/trinidad-scorpion-pepper-planting/)
+
+via Pepper Scale · 2026-12-27
+
+How to grow Trinidad Scorpion peppers, from slow-to-sprout seeds to wrinkled red pods, with a season map and planting dates for your zip code.
+
+## [Trinidad Scorpion Peppers: Heat, Flavor, Ingredient Pairings](https://pepperscale.com/trinidad-scorpion-pepper/)
+
+via Pepper Scale · 2026-12-27
+
+The Trinidad Scorpion is the original scorpion pepper: sweet, fruity and about 210 times hotter than a jalapeño. See how it compares to the Butch T and Moruga, and how to cook with it.
+
+## [Paprika Peppers: Heat, Flavor, Ingredient Pairings](https://pepperscale.com/paprika-pepper/)
+
+via Pepper Scale · 2026-12-27
+
+Paprika peppers are the sweet, mild red chilies behind the spice. Here’s how hot they are, the main types, how to cook them fresh and how to make your own paprika.
+
+## [The Paprika Pepper Planting Guide](https://pepperscale.com/paprika-pepper-planting/)
+
+via Pepper Scale · 2026-12-27
+
+How to grow paprika peppers, from picking a variety to filling a jar: when to plant where you live, how many plants you need, and how to dry and grind the harvest.
 
 ## [Bacon Day Recipes](https://www.closetcooking.com/bacon-day-recipes/)
 
@@ -84,7 +184,7 @@ Cherry peppers are small, round and either sweet or hot. Learn how to tell, what
 
 ## [2027’s Best Meal Delivery Services That Are Worth Your Money](https://www.bonappetit.com/story/best-meal-delivery-services)
 
-via Bon Appetet · 2026-12-26, updated 2026-12-27
+via Bon Appetet · 2026-12-26, updated 2026-12-28
 
 Over the past three years, we've tested more than 20 popular meal kit and delivery options for every kind of home cook (and people who don’t want to cook at all).
 
@@ -130,7 +230,7 @@ How to grow Black Pearl peppers: when to plant them where you live, starting see
 
 ## [2026 in Review: New Commercial Espresso and Brewing Equipment](https://dailycoffeenews.com/2026/12/24/2026-in-review-new-commercial-espresso-and-brewing-equipment/)
 
-via Daily Coffee News · 2026-12-24
+via Daily Coffee News · 2026-12-24, updated 2026-12-28
 
 ![2026 new espresso brewing](https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-new-espresso-brewing-620x400.png)
 
@@ -138,7 +238,7 @@ If there’s a handy maxim to sum up the direction of commercial coffee brewing 
 
 ## [Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash](https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/)
 
-via Daily Coffee News · 2026-12-24
+via Daily Coffee News · 2026-12-24, updated 2026-12-28
 
 ![Minas Gerais](https://dailycoffeenews.com/wp-content/uploads/2026/12/Minas-Gerais-620x414.jpg)
 
@@ -146,7 +246,7 @@ Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee 
 
 ## [Best Protein Bars for 2027: Healthy, Fueling & Actually Tasty](https://www.bonappetit.com/story/best-protein-bars)
 
-via Bon Appetet · 2026-12-24, updated 2026-12-27
+via Bon Appetet · 2026-12-24, updated 2026-12-28
 
 While protein bars may never be as delicious as candy bars, these picks will satisfy your hunger and your taste buds.
 
@@ -178,7 +278,7 @@ The post [Starbucks Just Revealed Its No. 1 Most Viral Drink of 2026](https://ww
 
 ## [The Power of the Playlist](https://freshcup.com/the-power-of-the-playlist/)
 
-via The Fresh Cup · 2026-12-23
+via The Fresh Cup · 2026-12-23, updated 2026-12-27
 
 The soundtrack of a space influences its ambiance and can shape customer behavior. Here’s how to approach your cafe playlist thoughtfully.
 
@@ -186,7 +286,7 @@ The post [The Power of the Playlist](https://freshcup.com/the-power-of-the-playl
 
 ## [2026 in Review: Big Coffee Got Even Bigger](https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/)
 
-via Daily Coffee News · 2026-12-23, updated 2026-12-24
+via Daily Coffee News · 2026-12-23, updated 2026-12-28
 
 ![coffee business news](https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-business-news-620x400.png)
 
@@ -194,7 +294,7 @@ Billions of dollars changed hands throughout the global coffee industry in 2026,
 
 ## [2026 in Review: 10 Standout New Coffee Shops on the West Coast](https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/)
 
-via Daily Coffee News · 2026-12-23, updated 2026-12-24
+via Daily Coffee News · 2026-12-23, updated 2026-12-28
 
 ![New U.S. Coffee Shops west coast 2027](https://dailycoffeenews.com/wp-content/uploads/2026/12/New-U.S.-Coffee-Shops-west-coast-2027-620x400.png)
 
@@ -202,7 +302,7 @@ Having reported on nearly 30 outstanding coffee shop openings on the U.S. West C
 
 ## [2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest](https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/)
 
-via Daily Coffee News · 2026-12-23, updated 2026-12-24
+via Daily Coffee News · 2026-12-23, updated 2026-12-28
 
 ![New Coffee Shops Rockies Soutwest](https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png)
 
@@ -210,25 +310,25 @@ Expansion was the name of the game for a number of established independent speci
 
 ## [The Little Swedish Candy I Can’t Stop Keeping Around](https://www.bonappetit.com/story/bonbon-swedish-candy-highly-recommend)
 
-via Bon Appetet · 2026-12-23, updated 2026-12-27
+via Bon Appetet · 2026-12-23, updated 2026-12-28
 
 My childhood sweet-tooth has grown with me into adulthood, but thankfully the candy is better
 
 ## [Seattle Restaurants Think Big by Going Small](https://www.bonappetit.com/story/small-seattle-restaurants-alley-bars)
 
-via Bon Appetet · 2026-12-23, updated 2026-12-27
+via Bon Appetet · 2026-12-23, updated 2026-12-28
 
 Chefs and owners in one of the country’s most expensive markets are doing more with less.
 
 ## [Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)](https://www.bonappetit.com/story/fresh-meal-plan-review)
 
-via Bon Appetet · 2026-12-23, updated 2026-12-27
+via Bon Appetet · 2026-12-23, updated 2026-12-28
 
 I tried the fully-prepared meal delivery service for a week—here are my first impressions.
 
 ## [43 Best Soup Recipes for Every Season](https://www.bonappetit.com/gallery/soup-recipes-ideas)
 
-via Bon Appetet · 2026-12-22, updated 2026-12-27
+via Bon Appetet · 2026-12-22, updated 2026-12-28
 
 From saffron-scented bouillabaisse to a 20-minute frozen-tortellini soup.
 
@@ -280,7 +380,7 @@ Chewy peppermint taffy is a nostalgic Christmas treat. Make a batch for DIY holi
 
 ## [2026 in Review: 10 Standout New Coffee Shops in the Midwest](https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/)
 
-via Daily Coffee News · 2026-12-22, updated 2026-12-24
+via Daily Coffee News · 2026-12-22, updated 2026-12-28
 
 ![2026 Year In Review Midwest Coffee Shops](https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Midwest-Coffee-Shops-620x400.png)
 
@@ -288,7 +388,7 @@ In a year in which speed, convenience and quick-service consistency remained the
 
 ## [2026 in Review: 10 Standout New Coffee Shops in the Southeast](https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/)
 
-via Daily Coffee News · 2026-12-22, updated 2026-12-24
+via Daily Coffee News · 2026-12-22, updated 2026-12-28
 
 ![New coffee shops southeast](https://dailycoffeenews.com/wp-content/uploads/2026/12/New-coffee-shops-southeast-620x400.png)
 
@@ -296,7 +396,7 @@ Subtlety was not necessarily the selling point among some of the most compelling
 
 ## [2026 in Review: 10 Standout New Coffee Shops in the Northeast](https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/)
 
-via Daily Coffee News · 2026-12-22, updated 2026-12-24
+via Daily Coffee News · 2026-12-22, updated 2026-12-28
 
 ![2026 Year In Review Coffee Shops Northeast](https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Coffee-Shops-Northeast-620x400.png)
 
@@ -304,7 +404,7 @@ Two of the more intriguing coffee shop concepts we encountered in New York City 
 
 ## [Is Big Coffee Skipping the Coffee?](https://freshcup.com/is-big-coffee-skipping-the-coffee/)
 
-via The Fresh Cup · 2026-12-22, updated 2026-12-23
+via The Fresh Cup · 2026-12-22, updated 2026-12-27
 
 Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers. Independent cafes are following.
 
@@ -312,13 +412,13 @@ The post [Is Big Coffee Skipping the Coffee?](https://freshcup.com/is-big-coffee
 
 ## [My Go-To Instant Meals From H Mart](https://www.bonappetit.com/story/best-instant-meals-h-mart)
 
-via Bon Appetet · 2026-12-22, updated 2026-12-27
+via Bon Appetet · 2026-12-22, updated 2026-12-28
 
 Tofu soup kits, cheesy tteokbokki, superlative dumplings, and more.
 
 ## [What to Throw Out in Your Kitchen Before the End of the Year](https://www.bonappetit.com/story/what-to-throw-out-in-your-kitchen-before-the-end-of-the-year)
 
-via Bon Appetet · 2026-12-22, updated 2026-12-27
+via Bon Appetet · 2026-12-22, updated 2026-12-28
 
 Unless it’s still in good shape, then donate it!
 
@@ -340,7 +440,7 @@ The post [Crispy Chicken for $2.29? Taco Bell’s New Value Menu Is Coming](http
 
 ## [The Best Groceries Bon Appétit Editors Ate In 2026](https://www.bonappetit.com/story/best-groceries-2026)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-27
+via Bon Appetet · 2026-12-21, updated 2026-12-28
 
 Freeze-dried curry blocks, chocolate-crowned ice cream cups, and more products we couldn't stop buying this year.
 
@@ -354,7 +454,7 @@ The post [Martha Stewart Swears by These 2 Love-It-or-Hate-It Holiday Treats](ht
 
 ## [The Most Anticipated Restaurant Openings This Winter](https://www.bonappetit.com/story/best-new-restaurant-openings-winter-2026)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-27
+via Bon Appetet · 2026-12-21, updated 2026-12-28
 
 A permanent home for a tortas pop-up in Oakland, region-hopping Indian cooking in DC, and more reasons to dine out this season.
 
@@ -368,7 +468,7 @@ The post [The FDA Just Announced Another Lettuce Recall—Here’s What You Need
 
 ## [What a Professional Santa Eats in Baltimore, Maryland](https://www.bonappetit.com/story/what-a-professional-santa-eats-in-baltimore-maryland)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-27
+via Bon Appetet · 2026-12-21, updated 2026-12-28
 
 During the Christmas season he works 12-hour days fueled by McDonald’s breakfast sandwiches and leftovers.
 
@@ -384,13 +484,13 @@ The post [Green Seasoning Recipe (Caribbean Herb Marinade)](https://www.chilipep
 
 ## [The Humble Nutmeg Grater Is My Platonic Ideal of a Gift](https://www.bonappetit.com/story/nutmeg-grater-highly-recommend)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-27
+via Bon Appetet · 2026-12-21, updated 2026-12-28
 
 It’s as much a philosophical totem as it is a kitchen tool.
 
 ## [Coffee News Club: December 21st](https://freshcup.com/coffee-news-club-december-21st/)
 
-via The Fresh Cup · 2026-12-21, updated 2026-12-23
+via The Fresh Cup · 2026-12-21, updated 2026-12-27
 
 The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age.
 
@@ -398,7 +498,7 @@ The post [Coffee News Club: December 21st](https://freshcup.com/coffee-news-club
 
 ## [Korean Coffee Giant Mega MGC Makes US Debut in New York](https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/)
 
-via Daily Coffee News · 2026-12-21, updated 2026-12-24
+via Daily Coffee News · 2026-12-21, updated 2026-12-28
 
 ![Mega MGC Coffee logo](https://dailycoffeenews.com/wp-content/uploads/2026/12/Mega-MGC-Coffee-logo-620x400.png)
 
@@ -406,7 +506,7 @@ South Korean coffee retail giant Mega MGC Coffee has entered the United States, 
 
 ## [Lindsey Weber and Bobby Finger of 'Who? Weekly' on the 9 Food Trends That Broke Our Brains in 2026](https://www.bonappetit.com/story/who-weekly-absurd-2026-food-trends)
 
-via Bon Appetet · 2026-12-21, updated 2026-12-27
+via Bon Appetet · 2026-12-21, updated 2026-12-28
 
 The very online hosts of the Who? Weekly podcast unpack a weird year of discourse.
 
@@ -468,7 +568,7 @@ This cinnamon roll cottage cheese breakfast bake has all the flavor of the class
 
 ## [29 Puff Pastry Recipes, Both Sweet and Savory](https://www.bonappetit.com/gallery/puff-pastry-recipes)
 
-via Bon Appetet · 2026-12-19, updated 2026-12-27
+via Bon Appetet · 2026-12-19, updated 2026-12-28
 
 Store-bought puff pastry rises to the occasion in these easy appetizers, dramatic desserts, and more.
 
@@ -482,7 +582,7 @@ The post [These Are the Best Frozen Tater Tots, According to Midwesterners](http
 
 ## [BA’s Best Chicken and Dumplings](https://www.bonappetit.com/recipe/best-chicken-and-dumplings)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Velvety chicken stew and pillowy dumplings join forces in this bowl of pure comfort.
 
@@ -512,13 +612,13 @@ Global green coffee exports reached a record 123.91 million 60-kilogram bags in 
 
 ## [The Best Meal Delivery Services for Families in 2027, Cranky 5-Year-Old-Approved](https://www.bonappetit.com/story/best-meal-delivery-services-families)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Because those kids aren’t going to feed themselves.
 
 ## [How the Michelin Guide Is Influenced By Tourism Money](https://www.bonappetit.com/story/michelin-guide-tourism-money-contracts-south)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Michelin's new business Is based on sponsorships from tourism agencies, but payments don't guarantee a place in the guide.
 
@@ -548,7 +648,7 @@ via The Sprudge · 2026-12-18
 
 ## [A Copper Bowl is the Perfect Gift for the Most Beloved Baker in Your Life](https://www.bonappetit.com/story/copper-bowl-is-the-perfect-gift-bakers)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Giving one is in fact, a truly pure gifting act.
 
@@ -568,7 +668,7 @@ via The Sprudge · 2026-12-18
 
 ## [New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service](https://freshcup.com/new-product-frankes-new-a800-fresh-brew-supports-larger-beverages-and-high-volume-coffee-service/)
 
-via The Fresh Cup · 2026-12-18, updated 2026-12-23
+via The Fresh Cup · 2026-12-18, updated 2026-12-27
 
 Franke's New A800 Fresh Brew introduces enhanced brewing capabilities, larger
 
@@ -578,25 +678,25 @@ The post [New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages 
 
 ## [A Black Chef on Jacky Liang’s Death and the Politics of Division](https://www.bonappetit.com/story/black-asian-solidarity-jacky-liang-death-chef-kurt-evans)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 After the tragic death of chef Jacky Jie Cai Liang, chef Kurt Evans pushes back against divisive narratives and traces 157 years of Black-Asian solidarity.
 
 ## [All Restaurant Workers Walk In Jacky Liang's Shoes](https://www.bonappetit.com/story/jacky-liang-restaurant-workers-commute)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 The tragic death of the Chinese chef is a reminder of the burden the industry endures to get home from work.
 
 ## ["Transcendent" Cookies and More Recipes We Made This Week](https://www.bonappetit.com/story/recipes-bon-appetit-editors-cooked-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Like chicken meatballs and a sticky date sandwich.
 
 ## [The Most-Saved Recipes on Bon Appétit This Week](https://www.bonappetit.com/gallery/most-saved-recipes-december-2026)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 Like gingerbread swirls and curried lentil soup.
 
@@ -622,7 +722,7 @@ The post [The Best Protein Coffee for Flavor and Function, Tested by a Dietitian
 
 ## [Broccoli Cheddar Soup](https://www.bonappetit.com/recipe/broccoli-cheddar-soup)
 
-via Bon Appetet · 2026-12-18, updated 2026-12-27
+via Bon Appetet · 2026-12-18, updated 2026-12-28
 
 A lighter, brighter take on the classic with a velvety base and cheesy croutons on top.
 
@@ -636,7 +736,7 @@ The post [Little Debbie Just Announced a New Treat Coming to Your Local Grocery 
 
 ## [Curried Red Lentil Soup With Coconut Milk](https://www.bonappetit.com/recipe/curried-lentil-tomato-and-coconut-soup)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-27
+via Bon Appetet · 2026-12-17, updated 2026-12-28
 
 A creamy, curried soup you can make on a weeknight, no sweat.
 
@@ -658,7 +758,7 @@ The post [Caviar from Aldi, Anyone? The Chain’s Bougiest Find Yet Is Under $10
 
 ## [The Kitchen Products BA Readers Bought Most in 2026](https://www.bonappetit.com/story/top-sold-products-2026)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-27
+via Bon Appetet · 2026-12-17, updated 2026-12-28
 
 Nontoxic cookware, hard-to-break wine glasses, and more of the bestselling products of the year.
 
@@ -712,7 +812,7 @@ Global coffee production is forecast to rise by 6.1% to a record 191.6 million 6
 
 ## [How to Make Better Coffee at Home According to the Man Behind One of NYC’s Most Interesting Cafes](https://www.bonappetit.com/story/how-to-make-better-coffee-at-home-rohith-ram)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-27
+via Bon Appetet · 2026-12-17, updated 2026-12-28
 
 Rohith Ram of Cafe Wands tells us about the best gear.
 
@@ -726,13 +826,13 @@ Boutique coffee accessory maker CremaLoop is rolling out a new device called the
 
 ## [Taraji P. Henson’s New Netflix Movie Turns a Shocking Real-Life Reunion Into Magic](https://www.bonappetit.com/story/give-me-some-sugah-taraji-p-henson-netflix-tyler-perry)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-27
+via Bon Appetet · 2026-12-17, updated 2026-12-28
 
 A Chicago woman put her son up for adoption at 17. Decades later, he walked into her South Shore bakery for a cookie—but it was years before either of them learned the truth.
 
 ## [Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year](https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/)
 
-via The Fresh Cup · 2026-12-17, updated 2026-12-23
+via The Fresh Cup · 2026-12-17, updated 2026-12-27
 
 In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably.
 
@@ -752,7 +852,7 @@ The post [Fudgy Peppermint Brownie Cookies](https://www.closetcooking.com/fudgy-
 
 ## [10 Magnesium-Rich Foods That Are Better Than Supplements](https://www.bonappetit.com/story/magnesium-rich-foods)
 
-via Bon Appetet · 2026-12-17, updated 2026-12-27
+via Bon Appetet · 2026-12-17, updated 2026-12-28
 
 Upping your intake of this energy-boosting nutrient is easy with the right recipes.
 
@@ -858,7 +958,7 @@ A specialty canephora coffee from the Brazilian Amazon fetched $700 per kilogram
 
 ## [Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates](https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/)
 
-via The Fresh Cup · 2026-12-16, updated 2026-12-23
+via The Fresh Cup · 2026-12-16, updated 2026-12-27
 
 Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance.
 
@@ -866,7 +966,7 @@ The post [Mothering the Land: How Two Women Producers Are Transforming Coffee Fa
 
 ## [Don’t Let the January Sales Slump Get You Down](https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/)
 
-via The Fresh Cup · 2026-12-16, updated 2026-12-23
+via The Fresh Cup · 2026-12-16, updated 2026-12-27
 
 Every year there is a rush of online conversation among coffee operators asking if anyone else is experiencing a sales slump. Yes, the answer is almost always yes.
 
@@ -992,7 +1092,7 @@ With much rejoicing, Saint Drogo’s Coffee & Bake House has spread to a second 
 
 ## [Peace Coffee and Blue Bottle Face Union Accusations](https://freshcup.com/peace-coffee-and-blue-bottle-face-union-accusations/)
 
-via The Fresh Cup · 2026-12-15, updated 2026-12-23
+via The Fresh Cup · 2026-12-15, updated 2026-12-27
 
 Peace Coffee workers authorize a strike over alleged surveillance during bargaining, and Blue Bottle's union calls a cafe closure union-busting.
 
@@ -1094,7 +1194,7 @@ Climate change threatens to undermine the economic value of coffee for farmers n
 
 ## [Coffee News Club: December 14th](https://freshcup.com/coffee-news-club-december-14th/)
 
-via The Fresh Cup · 2026-12-14, updated 2026-12-23
+via The Fresh Cup · 2026-12-14, updated 2026-12-27
 
 Caffree wants to decaffeinate your coffee—after brewing. Plus, labor disputes at Peace Coffee and Blue Bottle, and a new study finds coffee could lower the risk of recurring blood clots.
 
@@ -1873,34 +1973,4 @@ A light and tasty beef and cabbage soup with Cajun-style flavours! I am a fan of
 [Read On →](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/)
 
 The post [Cajun Beef and Cabbage Soup](https://www.closetcooking.com/cajun-beef-and-cabbage-soup/) appeared first on [Closet Cooking](https://www.closetcooking.com).
-
-## [I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum](https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html)
-
-via The Sprudge · 2026-12-06, updated 2026-12-10
-
-**This article is from the coffee website [Sprudge](http://sprudge.com) at [http://sprudge.com](http://sprudge.com). This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.**
-
-## [This 3-Ingredient Olive Oil Fudge Is the Easiest Party Dessert](https://www.bonappetit.com/story/3-ingredient-olive-oil-fudge-is-the-easiest-party-dessert)
-
-via Bon Appetet · 2026-12-06, updated 2026-12-14
-
-No double boiler needed—just a few pantry staples and a zap in the microwave.
-
-## [3-Ingredient Olive Oil Fudge](https://www.bonappetit.com/recipe/olive-oil-fudge)
-
-via Bon Appetet · 2026-12-06, updated 2026-12-14
-
-It’s fancy, fuss-free, and supremely chocolaty.
-
-## [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/)
-
-via Closet Cooking · 2026-12-06, updated 2026-12-27
-
-![](https://www.closetcooking.com/wp-content/uploads/2018/02/The-Best-Pasta-Recipes.jpg)
-
-A collection of the best pasta recipes! Quick and easy pasta meals from simple noodle dishes topped with sauce, to soups, salads, lasagnas using all sorts of pastas shapes like macaroni, linguine, penne and many more! Pasta has to be one of my favourite go to meals! It’s so easy just to toss a few...
-
-[Read On →](https://www.closetcooking.com/pasta-recipes/)
-
-The post [The Best Pasta Recipes](https://www.closetcooking.com/pasta-recipes/) appeared first on [Closet Cooking](https://www.closetcooking.com).
 

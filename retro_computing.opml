@@ -2,7 +2,7 @@
 <opml version="2.0">
     <head>
         <title>Retro</title>
-        <dateCreated>25 Dec 26 06:52 -0800</dateCreated>
+        <dateCreated>28 Dec 26 06:59 -0800</dateCreated>
     </head>
     <body>
         <outline text="Acorn Arcade" type="rss" category="Acorn Arcade: News" xmlUrl="https://www.acornarcade.com/rss-rss20.php" htmlUrl="http://www.acornarcade.com/" description="Gaming news and views"></outline>
@@ -15,7 +15,7 @@
         <outline text="Hans Otten&#39;s Pascal for small machines" type="rss" xmlUrl="http://pascal.hansotten.com/feed/" htmlUrl="http://pascal.hansotten.com,http://pascal.hansotten.com/feed/" description="Wirth languages, Pascal, UCSD,  Turbo, Delphi, Freepascal, Oberon" url="http://pascal.hansotten.com/feed/"></outline>
         <outline text="Hans Otten&#39;s Retro blog" type="rss" xmlUrl="http://retro.hansotten.nl/feed/" htmlUrl="http://retro.hansotten.nl,http://retro.hansotten.nl/feed/" description="About small SBC systems" url="http://retro.hansotten.nl/feed/"></outline>
         <outline text="Happy Macs site" type="rss" xmlUrl="https://happymacs.wordpress.com/feed/" htmlUrl="https://happymacs.wordpress.com,https://happymacs.wordpress.com/feed/" description="Working with Pre-Intel Macs (and the Apple IIGS) - A Blog" url="https://happymacs.wordpress.com/feed/"></outline>
-        <outline text="Hooked on the Past blog" type="rss" xmlUrl="http://www.hookedonthepast.com/feed/" htmlUrl="http://www.hookedonthepast.com/,http://www.hookedonthepast.com/feed/" description="Exploring the history of architecture" url="http://www.hookedonthepast.com/feed/"></outline>
+        <outline text="Hooked on the Past blog" type="rss" xmlUrl="http://www.hookedonthepast.com/feed/" htmlUrl="https://hookedonthepast.com/,https://hookedonthepast.com/feed/" description="Exploring the history of architecture" url="https://hookedonthepast.com/feed/"></outline>
         <outline text="Hubersn RISC OS blog" type="rss" xmlUrl="http://riscosblog.huber-net.de/feed/" htmlUrl="http://riscosblog.huber-net.de,http://riscosblog.huber-net.de/feed/" description="Ein RISC OS-Blog" url="http://riscosblog.huber-net.de/feed/"></outline>
         <outline text="Icon Bar, RISC OS News" type="rss" category="The Icon Bar: News" xmlUrl="https://www.iconbar.com/rss-rss20.php" htmlUrl="http://www.iconbar.com/" description="Technology news and views"></outline>
         <outline text="James Hobson blog" type="rss" xmlUrl="https://www.hobson.space/posts/index.xml" htmlUrl="/posts/,/posts/index.xml" description="Recent content in Posts on Hobson Space" url="/posts/index.xml"></outline>
