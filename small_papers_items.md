@@ -1,18 +1,38 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Sun, 27 Dec 2026 22:53:09 GMT
+pubDate: Mon, 28 Dec 2026 22:16:39 GMT
 aggregateOf: "small_papers.md"
-dateModified: Mon, 28 Dec 2026 14:59:45 GMT
+dateModified: Tue, 29 Dec 2026 14:57:01 GMT
 itemCount: 67
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Long Beach braces for a soaking New Year’s Eve as atmospheric river nears](https://lbpost.com/news/el-nino/rain-new-years-storm-forecast-el-nino)
+
+via Long Beach Post · 2026-12-28
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/12/30111319/12-26-25-storm-7-347064-jd0xmrgi-499580-dfAe2UgS-1024x641.jpg)
+
+Rain may arrive as soon as Monday night and continue off and on for days.
+
+The post [Long Beach braces for a soaking New Year’s Eve as atmospheric river nears](https://lbpost.com/news/el-nino/rain-new-years-storm-forecast-el-nino) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [California says you can sue an immigration agent who violates your rights. Will it hold up in court?](https://lbpost.com/news/immigration/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights-will-it-hold-up-in-court)
+
+via Long Beach Post · 2026-12-28
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/28072913/070725-macarthur-park-feds-jw-cm-14-582536-7ujvkn4j-687671-e0s6UH2X-1024x683.webp)
+
+California’s No Kings Act empowers people to sue individual immigration agents over alleged civil rights violations. The Trump administration has sued to overturn other state laws aimed at checking federal officers.
+
+The post [California says you can sue an immigration agent who violates your rights. Will it hold up in court?](https://lbpost.com/news/immigration/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights-will-it-hold-up-in-court) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Small plane makes emergency landing on the beach near Belmont Pier](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier)
 
-via Long Beach Post · 2026-12-27
+via Long Beach Post · 2026-12-27, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/27145003/plane-landing-beach-lb-305072-yqprwg4n-607204-9f5dSVVA-1024x662.jpeg)
 
@@ -22,7 +42,7 @@ The post [Small plane makes emergency landing on the beach near Belmont Pier](ht
 
 ## [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb)
 
-via Long Beach Post · 2026-12-25, updated 2026-12-27
+via Long Beach Post · 2026-12-25, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/21113939/02nov26-think-beach-6200-044795-meqq8tm9-835831-KhOJkqyt-1024x757.jpg)
 
@@ -32,7 +52,7 @@ The post [An inclusive education program is welcoming intellectually disabled st
 
 ## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
 
-via Long Beach Post · 2026-12-24, updated 2026-12-27
+via Long Beach Post · 2026-12-24, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/18111954/17nov26-teacher-7049-544973-hwr0sdgy-551460-evcOVqWT-1024x658.jpg)
 
@@ -134,7 +154,7 @@ The post [El Día más Largo de la Noche: líderes de fe se reúnen en conmemora
 
 ## [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-27
+via Long Beach Post · 2026-12-23, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -144,7 +164,7 @@ The post [Man riding scooter killed in crash in Cal Heights area, police say](ht
 
 ## [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-27
+via Long Beach Post · 2026-12-23, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/01/25170110/1-25-26-protest-0-806870-doksoisg-908993-ZJTuao7o-1024x614.jpg)
 
@@ -154,7 +174,7 @@ The post [Long Beach opens complaint portal to report city employees who violate
 
 ## [Two notoriously dangerous intersections will get traffic signals, left-turn arrows](https://lbpost.com/news/traffic-safety/dangerous-intersections-new-traffic-signals-left-turn-pacific-atlantic)
 
-via Long Beach Post · 2026-12-22, updated 2026-12-27
+via Long Beach Post · 2026-12-22, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22142220/pacificmotionblur-145306-iy6bjtic-636365-ZJqdleWx-1024x683.jpg)
 
@@ -164,7 +184,7 @@ The post [Two notoriously dangerous intersections will get traffic signals, left
 
 ## [Southern California’s bad blood with El Niño goes back decades](https://lbpost.com/news/southern-californias-bad-blood-with-el-nino-goes-back-decades)
 
-via Long Beach Post · 2026-12-22, updated 2026-12-27
+via Long Beach Post · 2026-12-22, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/22072755/ap98020301971-435876-flacwxzs-577799-YStqYJWZ-1024x649.jpg)
 
@@ -174,7 +194,7 @@ The post [Southern California’s bad blood with El Niño goes back decades](htt
 
 ## [Coastal neighborhoods brace for 8-foot tides predicted through Christmas](https://lbpost.com/news/el-nino/high-tides-christmas-naples-flooding-king-tides)
 
-via Long Beach Post · 2026-12-21, updated 2026-12-27
+via Long Beach Post · 2026-12-21, updated 2026-12-28
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/21140658/21nov26-sandbag-7944-370775-fiyb36sh-270789-PfzIY3jU-1024x686.jpg)
 
@@ -631,24 +651,4 @@ via Long Beach Post · 2026-12-08, updated 2026-12-11
 The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million loan and a lawsuit seeking millions over the 2022 killing of rapper PnB Rock.
 
 The post [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules)
-
-via Long Beach Post · 2026-12-07, updated 2026-12-11
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/07135609/ap26338632587045-147159-4fked4si-208734-H2dayATz-1024x683.jpg)
-
-The new law has a five-step test to determine whether a child is safe to ride without a booster seat.
-
-The post [Kids up to 15 years could be required to use a booster seat starting Jan. 1](https://lbpost.com/news/booster-seat-california-kids-15-new-rules) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75)
-
-via Long Beach Post · 2026-12-07, updated 2026-12-10
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/06163657/lakewood-mall-1scprbrightspotcdn-350851-ziu1frnp-095827-1isHmmZE-1024x754.webp)
-
-Built in the early 1950s as the town center for a brand-new community, the mall still draws 22 million visitors a year. Under new ownership, the mall continues its evolution.
-
-The post [Lakewood Center is turning 75. How a postwar mall became the heart of a planned suburb](https://lbpost.com/news/local-history/lakewood-center-mall-history-turning-75) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

@@ -1,18 +1,154 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Mon, 28 Dec 2026 01:14:35 GMT
+pubDate: Tue, 29 Dec 2026 01:09:54 GMT
 aggregateOf: "home.md"
-dateModified: Mon, 28 Dec 2026 14:57:44 GMT
-itemCount: 362
+dateModified: Tue, 29 Dec 2026 14:54:59 GMT
+itemCount: 367
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
 
+## [What Those Snake-Necked Birds Swimming Through South Carolina’s Wetlands Actually Are](https://ownyardlife.com/what-those-snake-necked-birds-swimming-through-south-carolinas-wetlands-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+A strange shape gliding across a quiet wetland can make even an experienced birdwatcher look twice. Its body remains almost ...
+
+[Read more](https://ownyardlife.com/what-those-snake-necked-birds-swimming-through-south-carolinas-wetlands-actually-are/#more-72228 "What Those Snake-Necked Birds Swimming Through South Carolina’s Wetlands Actually Are")
+
+The post [What Those Snake-Necked Birds Swimming Through South Carolina’s Wetlands Actually Are](https://ownyardlife.com/what-those-snake-necked-birds-swimming-through-south-carolinas-wetlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Long-Tailed Birds Chasing Lizards Across Nevada’s Desert Actually Are](https://ownyardlife.com/what-those-long-tailed-birds-chasing-lizards-across-nevadas-desert-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+The sight of a long-legged bird sprinting across the desert, its narrow tail stretched behind it like a balancing pole, ...
+
+[Read more](https://ownyardlife.com/what-those-long-tailed-birds-chasing-lizards-across-nevadas-desert-actually-are/#more-72222 "What Those Long-Tailed Birds Chasing Lizards Across Nevada’s Desert Actually Are")
+
+The post [What Those Long-Tailed Birds Chasing Lizards Across Nevada’s Desert Actually Are](https://ownyardlife.com/what-those-long-tailed-birds-chasing-lizards-across-nevadas-desert-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Orange-Throated Birds Dancing Across Texas Prairies Actually Are](https://ownyardlife.com/what-those-strange-orange-throated-birds-dancing-across-texas-prairies-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Strange, low-pitched booming sounds once echoed across millions of acres of Texas coastal prairie. Before sunrise, groups of unusual birds ...
+
+[Read more](https://ownyardlife.com/what-those-strange-orange-throated-birds-dancing-across-texas-prairies-actually-are/#more-72216 "What Those Strange Orange-Throated Birds Dancing Across Texas Prairies Actually Are")
+
+The post [What Those Strange Orange-Throated Birds Dancing Across Texas Prairies Actually Are](https://ownyardlife.com/what-those-strange-orange-throated-birds-dancing-across-texas-prairies-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Burping Birds Gathering Across Wyoming’s Sagebrush Plains Actually Are](https://ownyardlife.com/what-those-strange-burping-birds-gathering-across-wyomings-sagebrush-plains-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Strange popping and bubbling sounds can travel across Wyoming’s sagebrush plains before sunrise. As the first light reaches the open ...
+
+[Read more](https://ownyardlife.com/what-those-strange-burping-birds-gathering-across-wyomings-sagebrush-plains-actually-are/#more-72210 "What Those Strange Burping Birds Gathering Across Wyoming’s Sagebrush Plains Actually Are")
+
+The post [What Those Strange Burping Birds Gathering Across Wyoming’s Sagebrush Plains Actually Are](https://ownyardlife.com/what-those-strange-burping-birds-gathering-across-wyomings-sagebrush-plains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Small Foxes Living on California’s Channel Islands Actually Are](https://ownyardlife.com/what-those-small-foxes-living-on-californias-channel-islands-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Small foxes wandering across the coastal hills of California’s Channel Islands may look like ordinary gray foxes at first. Their ...
+
+[Read more](https://ownyardlife.com/what-those-small-foxes-living-on-californias-channel-islands-actually-are/#more-72204 "What Those Small Foxes Living on California’s Channel Islands Actually Are")
+
+The post [What Those Small Foxes Living on California’s Channel Islands Actually Are](https://ownyardlife.com/what-those-small-foxes-living-on-californias-channel-islands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Black-Furred Wild Canines Spotted in Pennsylvania Actually Are](https://ownyardlife.com/what-those-black-furred-wild-canines-spotted-in-pennsylvania-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+A dark canine moving silently along a Pennsylvania woodland edge can look almost unreal. Its entire body may appear black, ...
+
+[Read more](https://ownyardlife.com/what-those-black-furred-wild-canines-spotted-in-pennsylvania-actually-are/#more-72198 "What Those Black-Furred Wild Canines Spotted in Pennsylvania Actually Are")
+
+The post [What Those Black-Furred Wild Canines Spotted in Pennsylvania Actually Are](https://ownyardlife.com/what-those-black-furred-wild-canines-spotted-in-pennsylvania-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Tiny Foxes Appearing Across Colorado’s Grasslands Actually Are](https://ownyardlife.com/what-those-tiny-foxes-appearing-across-colorados-grasslands-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Small foxes sometimes appear along Colorado’s open grasslands, moving quickly through short vegetation before disappearing into the prairie. Their sandy ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-foxes-appearing-across-colorados-grasslands-actually-are/#more-72192 "What Those Tiny Foxes Appearing Across Colorado’s Grasslands Actually Are")
+
+The post [What Those Tiny Foxes Appearing Across Colorado’s Grasslands Actually Are](https://ownyardlife.com/what-those-tiny-foxes-appearing-across-colorados-grasslands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Oversized-Eared Foxes Roaming Arizona’s Desert Actually Are](https://ownyardlife.com/what-those-oversized-eared-foxes-roaming-arizonas-desert-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Arizona’s desert landscapes are home to an animal that looks almost as if its ears belong to a much larger ...
+
+[Read more](https://ownyardlife.com/what-those-oversized-eared-foxes-roaming-arizonas-desert-actually-are/#more-72185 "What Those Oversized-Eared Foxes Roaming Arizona’s Desert Actually Are")
+
+The post [What Those Oversized-Eared Foxes Roaming Arizona’s Desert Actually Are](https://ownyardlife.com/what-those-oversized-eared-foxes-roaming-arizonas-desert-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Predatory Grubs Hiding Inside Florida’s Hollow Trees Actually Are](https://ownyardlife.com/what-those-strange-predatory-grubs-hiding-inside-floridas-hollow-trees-actually-are/)
+
+via Yard Life blog · 2026-12-29
+
+Dark cavities inside old trees can contain an unexpected predator. Beneath layers of dry wood particles, decomposing leaves, squirrel droppings, ...
+
+[Read more](https://ownyardlife.com/what-those-strange-predatory-grubs-hiding-inside-floridas-hollow-trees-actually-are/#more-72179 "What Those Strange Predatory Grubs Hiding Inside Florida’s Hollow Trees Actually Are")
+
+The post [What Those Strange Predatory Grubs Hiding Inside Florida’s Hollow Trees Actually Are](https://ownyardlife.com/what-those-strange-predatory-grubs-hiding-inside-floridas-hollow-trees-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [California Ripe Olive Recipes for Entertaining](https://californiagrown.org/blog/olive-recipes-for-entertaining/)
+
+via California Grown · 2026-12-28
+
+These olive recipes for entertaining are for those of us who are perfectly happy making an entire meal out of appetizers. And if you’ve ever opened a can of California Ripe Olives for a recipe only to realize you’ve snacked your way through half of it, you’re in good company. With their mild, buttery flavor, \[…\]
+
+The post [California Ripe Olive Recipes for Entertaining](https://californiagrown.org/blog/olive-recipes-for-entertaining/) appeared first on [California Grown](https://californiagrown.org).
+
+## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+
+From wearing white in Brazil to setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
+
+## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+
+When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
+
+## [How to Grow and Care for Orange Star Plant (Ornithogalum)](https://gardenerspath.com/plants/flowers/grow-orange-star/)
+
+via The Gardener's Path · 2026-12-28, updated 2026-12-26
+
+Orange star plant (Ornithogalum dubium) is a flowering bulb that produces dense clusters of orange to yellow blossoms. Native to South Africa, it grows as a perennial in Zones 8 to 11, while gardeners in cool regions can enjoy it as an annual. Learn how to grow and care for orange star in this guide. Read more now.
+
+The post [How to Grow and Care for Orange Star Plant (Ornithogalum)](https://gardenerspath.com/plants/flowers/grow-orange-star/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [A Real Estate Pro on How El Niño Will Affect the Market in Coastal Regions](https://sunset.com/home-garden/how-el-nino-affects-home-values)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+
+A super El Nino is set to bring heavy rains, with coastal flooding expected in beach cities. A real estate expert shares how El Nino will affect home values.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+
+Restaurants This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem At Smoke Door, Japanese wood-fired cuisine is given a Tahoe touch. Read more: This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem… [Read More](https://sunset.com/)
+
+## [10 Garden Trends That Will Shape How We Grow in 2027](https://sunset.com/home-garden/garden-basics/garden-trends-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+
+Sunset's Garden Editor shares the 10 garden trends that will be big in 2027, from dopamine gardens, maximalist outdoor spaces, and edible containers.
+
 ## [What Those Reddish Wild Canines Moving Through North Carolina’s Coastal Forests Actually Are](https://ownyardlife.com/what-those-reddish-wild-canines-moving-through-north-carolinas-coastal-forests-actually-are/)
 
-via Yard Life blog · 2026-12-28
+via Yard Life blog · 2026-12-28, updated 2026-12-29
 
 Reddish wild canines moving through the forests, wetlands, and marsh edges of North Carolina’s coastal plain may look like oversized ...
 
@@ -62,7 +198,7 @@ The post [What Those Unusual Squirrels With Tufted Ears Hiding in New Mexico’s
 
 ## [Toast to the New Year with These Celebratory Cocktails](https://sunset.com/food-wine/wine-pairings/new-years-eve-cocktails)
 
-via Sunset Magazine - Living in the West · 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
 
 Ringing in the New Year calls for a little toast. Try these New Year's Eve cocktail recipes to celebrate a fresh start.
 
@@ -78,37 +214,37 @@ The post [What Those Strange Chain-Marked Cats Appearing in Southern Arizona Act
 
 ## [This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem](https://sunset.com/food-wine/restaurants/smoke-door-restaurant-lake-tahoe)
 
-via Sunset Magazine - Living in the West · 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
 
 At Smoke Door, Japanese wood-fired cuisine is given a Tahoe touch. Chef Tyler Burges is serving up alpine omakase.
 
 ## [The Essential Gear You Need If You Want to Start Birding](https://sunset.com/lifestyle/birding-birdwatching-gear)
 
-via Sunset Magazine - Living in the West · 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
 
 The meditative act of birdwatching reduces stress. This is the birding and birdwatching gear that you need to get started.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
@@ -122,7 +258,7 @@ The post [A Southern California Gardening Book 15 Years in the Making](https://s
 
 ## [I Just Went on My First Disney Cruise—Here’s What You Should Know Before You Go](https://sunset.com/travel/disney-wonder-san-diego-cruise-review)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
 
 A Sunset editor and her family went on a Disney cruise from San Diego to Catalina and Ensenada on the Disney wonder. Here's her review.
 
@@ -236,43 +372,43 @@ The post [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com
 
 ## [Culinary Travel](https://sunset.com/travel/culinary-travel)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 Amazing restaurants and more culinary travel experiences in the West.
 
 ## [Hotels, Inns, and More](https://sunset.com/travel/hotels)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 Staying in the right hotels can make or break a vacation. Get our recommendations for great bargains, most unique sleeps, coastal stays, and more Western accommodations.
 
 ## [Glacier National Park’s Top Wow Spots](https://sunset.com/travel/rockies/best-glacier-park-views)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 Check out the most amazing views in Glacier National Park, from alpine lakes and rocky peaks to meadows and mountain goats.
 
 ## [Top Wow Spots of Grand Teton](https://sunset.com/travel/rockies/best-views-grand-teton-national-park)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 High in Wyoming, Grand Teton National Park shows you the West in a new and beautiful light
 
 ## [Top Wow Spots of Channel Islands National Park](https://sunset.com/travel/california/channel-islands)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 See the Channel Islands' most famous sights, from stunning views to some of the world's rarest trees to amazing marine life.
 
 ## [Top Wow Spots of Yellowstone National Park](https://sunset.com/travel/rockies/yellowstone-national-park-attractions)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 These are 13 things you must see in Yellowstone National Park, which stretches through three states with waterfalls, wildlife, and geysers.
 
 ## [National Parks](https://sunset.com/travel/national-parks)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-28
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
 
 Whether you're a first-time visitor or a national parks veteran, you'll find everything you need here to plan the perfect adventure.
 
@@ -586,12 +722,6 @@ via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
 
 The best après-ski scene isn’t out at Jackson Hole Mountain Resort … or anywhere near the slopes. From 5 until 8 on Fridays through ski season, stop by Diehl Gallery for a glass of wine and a taste of fine
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-24, updated 2026-12-26
-
-Travel, Travel Tips People Are ‘Soft Traveling’—Here Are the Best Places to Relax Out West Slow down and soak up those OOO days. Read more: People Are ‘Soft Traveling’—Here Are the Best… [Read More](https://sunset.com/)
-
 ## [What Those Unusual Whip-Tailed Creatures Found in New Mexico Actually Are](https://ownyardlife.com/what-those-unusual-whip-tailed-creatures-found-in-new-mexico-actually-are/)
 
 via Yard Life blog · 2026-12-24, updated 2026-12-25
@@ -724,12 +854,6 @@ via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 From unexpected plant pairings to foliage-first palettes, these 2027 container gardening trends will help you rethink the humble garden pot.
 
-## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
-
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
-
-When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
-
 ## [Gold Winners of the 2026 Sunset International Spirits Competition](https://sunset.com/food-wine/wine-pairings/sunset-international-spirits-competition-gold-winners-2026)
 
 via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
@@ -783,12 +907,6 @@ From screen-free getaways to social saunas, these 2027 travel trends emerging in
 via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
-
-## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
-
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
-
-From wearing white in Brazil to and setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
 
 ## [These Holiday Candles Are the Quickest Way to Make Your House Feel Festive](https://sunset.com/lifestyle/shopping/these-holiday-candles-are-the-quickest-way-to-make-your-house-feel-festive)
 
@@ -952,7 +1070,7 @@ The post [Essential Flood Preparedness for California Farms and Ranches](https:/
 
 ## [If You See a Zip Tie On Your Luggage, This Is What It Means](https://www.familyhandyman.com/article/zip-tie-luggage/)
 
-via Family Handyman Blog · 2026-12-22
+via Family Handyman Blog · 2026-12-22, updated 2026-12-29
 
 An unexpected zip tie on checked luggage can leave travelers wondering what happened. Here's why some airports use them and what to do next.
 
@@ -960,7 +1078,7 @@ The post [If You See a Zip Tie On Your Luggage, This Is What It Means](https://w
 
 ## [How Zillow’s Zestimate Is Shaping Home Buying, for Better or for Worse](https://www.familyhandyman.com/article/zillow-zestimate-impact-on-home-buying/)
 
-via Family Handyman Blog · 2026-12-22
+via Family Handyman Blog · 2026-12-22, updated 2026-12-29
 
 How accurate are Zestimates, and how powerful is Zillow? We explore the real estate giant's expanding role in the housing market.
 
@@ -968,7 +1086,7 @@ The post [How Zillow’s Zestimate Is Shaping Home Buying, for Better or for Wor
 
 ## [Think Halloween Is the Scariest Holiday? The Most Dangerous Holidays May Surprise You](https://www.familyhandyman.com/article/most-dangerous-holidays/)
 
-via Family Handyman Blog · 2026-12-22
+via Family Handyman Blog · 2026-12-22, updated 2026-12-29
 
 Holiday festivities come along with risks people often overlook.
 
@@ -988,7 +1106,7 @@ The best gift of the year is a nostalgic throwback designed for reconnecting wit
 
 ## [The Hidden Costs of Upgrading to a Heat Pump, and Whether They Pay Off](https://www.familyhandyman.com/article/heat-pump-systems-cost/)
 
-via Family Handyman Blog · 2026-12-22
+via Family Handyman Blog · 2026-12-22, updated 2026-12-29
 
 Heat-pumps are environmental heroes that can also cut heating and cooling bills by thousands annually. But they’re not the perfect fit for every situation. Here’s how to know if a heat pump is the right choice for your home.
 
@@ -1130,7 +1248,7 @@ The post [California’s Agritourism Industry Matters. Here’s why.](https://pl
 
 ## [Those Colored Shapes on Utility Poles Aren’t Random — Here’s What They Mean](https://www.familyhandyman.com/article/colored-shapes-utility-poles/)
 
-via Family Handyman Blog · 2026-12-21, updated 2026-12-22
+via Family Handyman Blog · 2026-12-21, updated 2026-12-29
 
 Colored circles and other shapes on utility poles serve an important purpose. Here's what the markings mean and why electrical workers use them.
 
@@ -1154,7 +1272,7 @@ The post [CDFA Produce Safety Program Offers Flooding Response Resources for Cal
 
 ## [Living in a Small House Made Me a Better DIYer — Here’s Why](https://www.familyhandyman.com/article/small-house-better-diyer/)
 
-via Family Handyman Blog · 2026-12-21, updated 2026-12-22
+via Family Handyman Blog · 2026-12-21, updated 2026-12-29
 
 Living in a 1,000-square-foot house taught me to be a better DIYer. Here's how downsizing changed my approach to home projects and storage.
 
@@ -1516,7 +1634,7 @@ The post [Comparing Satsuma mandarin varieties: Owari vs. Xie Shan](https://greg
 
 ## [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiagrown.org/blog/husicks-by-forester/)
 
-via California Grown · 2026-12-18, updated 2026-12-22
+via California Grown · 2026-12-18, updated 2026-12-28
 
 Husick’s by Forester is an amazing place to experience seasonal produce – but it isn’t your typical restaurant. Housed in a 100-year-old historic building on the Sacramento River, this Clarksburg establishment doesn’t even have a commercial range. Chef Matthew Brown admits, “You know, it’s not your traditional kitchen. There’s no range. There’s no deep fryer. \[…\]
 
@@ -1532,7 +1650,7 @@ The post [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.
 
 ## [California Grows The Best Reindeer Food](https://californiagrown.org/blog/reindeer-food/)
 
-via California Grown · 2026-12-18, updated 2026-12-22
+via California Grown · 2026-12-18, updated 2026-12-28
 
 Reindeer love to visit California because we grow all the best reindeer food! Let’s learn more about where reindeer live, their favorite snacks and where to see reindeer during the holidays in the Golden State.  Where do reindeer live? Reindeer, also known as caribou in North America, are native to the colder regions of the \[…\]
 
@@ -1540,7 +1658,7 @@ The post [California Grows The Best Reindeer Food](https://californiagrown.org/b
 
 ## [5 Bizarre Discoveries Made on Construction Sites](https://www.familyhandyman.com/article/things-people-found-construction/)
 
-via Family Handyman Blog · 2026-12-18, updated 2026-12-22
+via Family Handyman Blog · 2026-12-18, updated 2026-12-29
 
 You never know what you might find when you excavate or do demo work. Here are some weird things found during construction.
 
@@ -1694,7 +1812,7 @@ The post [Women Who Lead: Celebrating Five Women in Agricultural Leadership](htt
 
 ## [Festive Sugar Plum Recipes Made with California Prunes](https://californiagrown.org/blog/festive-sugar-plum-recipes-made-with-california-prunes/)
 
-via California Grown · 2026-12-17, updated 2026-12-22
+via California Grown · 2026-12-17, updated 2026-12-28
 
 From old-fashioned Christmas candy to buttery shortbread cookies and sparkling holiday mocktails, these sugar plum recipes give a delicious California twist to one of the season’s most beloved traditions. We’ve all heard about those visions of sugar plums dancing in children’s heads. We’ve watched the Sugar Plum Fairy pirouette across the stage in The Nutcracker. \[…\]
 
@@ -1800,7 +1918,7 @@ The post [What Those Strange Parasites Emerging From Texas Paper Wasps Actually 
 
 ## [Looking to Upgrade Your Furniture? The Silk & Snow End of Year Sale Is a Great Excuse](https://www.familyhandyman.com/article/silk-snow-end-of-year-sale/)
 
-via Family Handyman Blog · 2026-12-16, updated 2026-12-22
+via Family Handyman Blog · 2026-12-16, updated 2026-12-29
 
 Save up to 35% sitewide during Silk & Snow's End of Year sale.
 
@@ -1808,7 +1926,7 @@ The post [Looking to Upgrade Your Furniture? The Silk & Snow End of Year Sale Is
 
 ## [Why Chinese Cars Could Be Banned in the U.S. for Another 15 Years](https://www.familyhandyman.com/article/ban-cars-from-china/)
 
-via Family Handyman Blog · 2026-12-16, updated 2026-12-22
+via Family Handyman Blog · 2026-12-16, updated 2026-12-29
 
 The U.S. House has passed a bill that would ban Chinese cars for at least 15 years. Here's why lawmakers support it and what it means for drivers.
 
@@ -1816,7 +1934,7 @@ The post [Why Chinese Cars Could Be Banned in the U.S. for Another 15 Years](htt
 
 ## [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.familyhandyman.com/article/mistakes-drivers-semi-trucks/)
 
-via Family Handyman Blog · 2026-12-16, updated 2026-12-22
+via Family Handyman Blog · 2026-12-16, updated 2026-12-29
 
 A big rig isn't a car. Don't treat it like one.
 
@@ -1958,7 +2076,7 @@ The post [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/pr
 
 ## [Deck Your Mantel With Meghan Markle-Inspired Christmas Garland](https://www.familyhandyman.com/article/meghan-markle-garland/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-22
+via Family Handyman Blog · 2026-12-15, updated 2026-12-29
 
 This celebrity Christmas decor is worth recreating this holiday season.
 
@@ -1972,7 +2090,7 @@ Here's what to do in Mexico City, a creative hub in Latin America that local int
 
 ## [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn’t.](https://www.familyhandyman.com/article/fixer-uppers-easier/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-22
+via Family Handyman Blog · 2026-12-15, updated 2026-12-29
 
 From inspections to renovation budgets, some parts of fixing up a house get easier with practice. Others can still catch you off guard.
 
@@ -1980,7 +2098,7 @@ The post [Some Parts of Renovating a Fixer-Upper Get Easier. Here’s What Doesn
 
 ## [Why I Painted My Brick House Instead of Leaving It “Timeless”](https://www.familyhandyman.com/article/painted-brick-house/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-22
+via Family Handyman Blog · 2026-12-15, updated 2026-12-29
 
 Painting a brick house is a controversial home improvement. Here's why I chose to paint mine white and the pros and cons of doing so.
 
@@ -2000,7 +2118,7 @@ Color walks are a fun way to sink into presence, get outside, and connect with y
 
 ## [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/)
 
-via Family Handyman Blog · 2026-12-15, updated 2026-12-22
+via Family Handyman Blog · 2026-12-15, updated 2026-12-29
 
 Frozen pipes, hidden leaks and holiday travel can spell trouble for homeowners. This clever smart water sensor helps you keep tabs on your plumbing, even when you're away.
 
@@ -2114,7 +2232,7 @@ The post [Is Ornamental Kale Edible?](https://gardenerspath.com/plants/vegetable
 
 ## [Denny Bar: CA GROWN Bounty Meets Small Town Charm](https://californiagrown.org/blog/denny-bar-company/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 California Grown produce is on the menu at Siskiyou County’s Denny Bar Company, along with a side of small-town charm.  The story of Denny Bar Company is more than farm-to-table fare. Denny Bar is located in downtown Etna in Siskiyou County. With a smattering of restored historic buildings set against a backdrop of pine-covered mountains, \[…\]
 
@@ -2122,7 +2240,7 @@ The post [Denny Bar: CA GROWN Bounty Meets Small Town Charm](https://californiag
 
 ## [Pastures of Grace: U-Pick With a Purpose](https://californiagrown.org/blog/pastures-of-grace/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 California agriculture feeds the world – but at Pastures of Grace, agriculture feeds the body and the soul.  California is renowned for its agricultural abundance. Our farmers grow over half of the nation’s fresh produce and two-thirds of the fruits and nuts. California also produces 80% of the wine made in the United States. Those \[…\]
 
@@ -2130,7 +2248,7 @@ The post [Pastures of Grace: U-Pick With a Purpose](https://californiagrown.org/
 
 ## [Meet You for Wine At The Bottle Shop Public Market in Paso](https://californiagrown.org/blog/bottle-shop-public-market/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 Picture a long communal table in downtown Paso Robles. In front of you sits a glass of estate Cabernet Franc beside stuffed roasted red peppers, while your friend to your left enjoys Chardonnay from a completely different winery from the opposite side of the state – no driving between tasting rooms or ordering delivery to \[…\]
 
@@ -2138,7 +2256,7 @@ The post [Meet You for Wine At The Bottle Shop Public Market in Paso](https://ca
 
 ## [Inside a Lavender Farm Near Paso Robles: Meet Hambly Farms](https://californiagrown.org/blog/lavender-farm/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 On a lavender farm, the scent reaches you before the view does. It’s sweet and a little herbal, calming and energizing at the same time. Then you round a bend, and there it is, row after row of purple rolling across the hills of San Luis Obispo County. That’s the scene at Hambly Farms, a \[…\]
 
@@ -2146,7 +2264,7 @@ The post [Inside a Lavender Farm Near Paso Robles: Meet Hambly Farms](https://ca
 
 ## [Miller Moth Ranch: Honey and History You Can Experience In Paso](https://californiagrown.org/blog/miller-moth-ranch/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 Spending an afternoon at Miller Moth Ranch, a 5th-generation working ranch in the hills northeast of Paso Robles, is a real treat! If you know the name at all, it’s probably for the beef they raise. Hold that thought, though, because the newest residents on this ranch are a lot smaller and considerably buzzier. What \[…\]
 
@@ -2154,7 +2272,7 @@ The post [Miller Moth Ranch: Honey and History You Can Experience In Paso](https
 
 ## [The Alchemists’ Garden in Paso Robles: A Must-Visit Downtown](https://californiagrown.org/blog/alchemists-garden/)
 
-via California Grown · 2026-12-14, updated 2026-12-22
+via California Grown · 2026-12-14, updated 2026-12-28
 
 Our CA GROWN team spent a week tasting our way around Paso Robles, and one dinner kept popping up in the group chat long after we got home – The Alchemists’ Garden. California’s bountiful produce is everywhere in this bar and restaurant on the corner of Pine and 12th. You walk in, and there are \[…\]
 
@@ -2468,7 +2586,7 @@ These are the best hostess gifts to bring to your next holiday party, including 
 
 ## [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a Personal Rockefeller Center](https://www.familyhandyman.com/article/joanna-gaines-christmas-tree-lighting-hack/)
 
-via Family Handyman Blog · 2026-12-11, updated 2026-12-22
+via Family Handyman Blog · 2026-12-11, updated 2026-12-29
 
 We love Gaines’s lush, elegant approach to tree lighting. But, here’s how to accomplish it the right way, including choosing proper bulbs, planning for electrical safety and keeping the project on budget.
 
@@ -2476,7 +2594,7 @@ The post [Joanna Gaines’s Christmas Tree Lighting Hack Will Turn Yours Into a 
 
 ## [Who Is Responsible for Getting Rid of Roadkill? Here’s How It Works](https://www.familyhandyman.com/article/who-cleans-up-roadkill/)
 
-via Family Handyman Blog · 2026-12-11, updated 2026-12-22
+via Family Handyman Blog · 2026-12-11, updated 2026-12-29
 
 Find out who cleans up roadkill on roads and highways, how transportation departments dispose of dead animals, and how drivers can report them.
 
@@ -2572,7 +2690,7 @@ The post [What Those Strange Four-Spotted Fuzzy Insects in Arkansas Actually Are
 
 ## [Are You Using the Wrong Screw? Why Some Are Fully Threaded and Others Aren’t](https://www.familyhandyman.com/article/fully-partially-threaded-screws/)
 
-via Family Handyman Blog · 2026-12-10, updated 2026-12-22
+via Family Handyman Blog · 2026-12-10, updated 2026-12-29
 
 Fully threaded and partially threaded screws serve different purposes. Here's how each design works and when to use it for woodworking.
 
@@ -2580,7 +2698,7 @@ The post [Are You Using the Wrong Screw? Why Some Are Fully Threaded and Others 
 
 ## [The Real Reasons People Switch From iPhone to Android, and How Common It Actually Is](https://www.familyhandyman.com/article/iphone-to-android-switch-reasons/)
 
-via Family Handyman Blog · 2026-12-10, updated 2026-12-22
+via Family Handyman Blog · 2026-12-10, updated 2026-12-29
 
 Despite viral videos of iPhone users switching to Android, brand loyalty remains strong. So what’s actually driving people to switch?
 
@@ -2730,7 +2848,7 @@ Get the design enthusiast in your life these stylish and useful design gifts, fr
 
 ## [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/)
 
-via Family Handyman Blog · 2026-12-09, updated 2026-12-22
+via Family Handyman Blog · 2026-12-09, updated 2026-12-29
 
 Do ceiling fans with more blades work better? Here's how the number of fan blades affects airflow, noise, energy efficiency, and performance.
 
@@ -2864,7 +2982,7 @@ The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Egg
 
 ## [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-22
+via Family Handyman Blog · 2026-12-08, updated 2026-12-29
 
 Wooden nails could be a more sustainable alternative to steel nails. Here's how they work, their pros and cons, and when homeowners can use them.
 
@@ -2890,7 +3008,7 @@ The homeowners of this Brentwood house wanted a comprehensive remodel, but didn�
 
 ## [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect Gift for DIYers](https://www.familyhandyman.com/article/ace-dog-tumbler/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-22
+via Family Handyman Blog · 2026-12-08, updated 2026-12-29
 
 The Ace Hardware dog tumbler isn't just a cute cup. It's a charming collectible that dispenses dopamine as you sip away the season!
 
@@ -2898,7 +3016,7 @@ The post [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect G
 
 ## [These Lights Cost Next to Nothing, But Still Completely Transform Any Room](https://www.familyhandyman.com/article/cheap-lights-transform-any-room/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-22
+via Family Handyman Blog · 2026-12-08, updated 2026-12-29
 
 Your lighting may be affecting your mood and even your relationships. Here’s how to turn a harsh, glaring room into one that feels cozy an inviting.
 
@@ -2906,7 +3024,7 @@ The post [These Lights Cost Next to Nothing, But Still Completely Transform Any 
 
 ## [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack You’d Never Expect](https://www.familyhandyman.com/article/corkscrew-drywall-hack/)
 
-via Family Handyman Blog · 2026-12-08, updated 2026-12-22
+via Family Handyman Blog · 2026-12-08, updated 2026-12-29
 
 The surprising reason you might be reaching for your wine opener during your next DIY project.
 
@@ -3015,62 +3133,4 @@ Winter in Illinois does not always end with a clean transition into spring. One 
 [Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-illinois-snow-actually-are/#more-70916 "What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are")
 
 The post [What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-illinois-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [You Can Still Help Your Amazon Delivery Driver Earn a Free Holiday Bonus](https://www.familyhandyman.com/article/amazon-drivers-holiday-bonus/)
-
-via Family Handyman Blog · 2026-12-07, updated 2026-12-22
-
-Amazon's Thank My Driver promotion lets customers help delivery drivers earn extra money during the holidays without spending anything.
-
-The post [You Can Still Help Your Amazon Delivery Driver Earn a Free Holiday Bonus](https://www.familyhandyman.com/article/amazon-drivers-holiday-bonus/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [The Kitchen Gadget Ina Garten Swears By Is Sold at Your Local Hardware Store](https://www.familyhandyman.com/article/ina-garten-favorite-pepper-mill/)
-
-via Family Handyman Blog · 2026-12-07, updated 2026-12-22
-
-Ina Garten swears by the PepperMate pepper mill, a kitchen gadget listed at Lowe's. Here's how it works and what makes it different.
-
-The post [The Kitchen Gadget Ina Garten Swears By Is Sold at Your Local Hardware Store](https://www.familyhandyman.com/article/ina-garten-favorite-pepper-mill/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [What Bathroom Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/bathroom-trends-2027/)
-
-via Family Handyman Blog · 2026-12-07, updated 2026-12-22
-
-Planning a bathroom remodel or refresh? Start here to learn about 2027's emerging trends.
-
-The post [What Bathroom Trends Are In for 2027, and What to Leave Behind in 2026](https://www.familyhandyman.com/list/bathroom-trends-2027/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [The Ultimate Kid-Friendly Carlsbad Guide for Your Next Legoland Visit](https://sunset.com/travel/travel-tips/kid-friendly-guide-to-san-diego-legoland)
-
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-11
-
-Tips for a stress-free visit to Legoland plus best places to see and stay when you want to venture outside of the park.
-
-## [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/)
-
-via The Gardener's Path · 2026-12-07, updated 2026-12-18
-
-Some of the most frequently grown houseplants, as well as some less common ones, thrive when allowed to go somewhat potbound between repottings. For these types of houseplants, you may only need to repot every three to four years or more. Learn about 17 houseplants that don’t mind being rootbound in this guide. Read more.
-
-The post [To Repot or Not? 17 Houseplants Happy to be Rootbound](https://gardenerspath.com/plants/houseplants/best-rootbound-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [6 Holiday Card Tips You Should Know Before Mailing Yours Out](https://sunset.com/lifestyle/holiday-card-etiquette-tips)
-
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-10
-
-There are a few holiday card etiquette tips to keep in mind to make the mailing process a lot easier. An expert tells us the dos and don'ts.
-
-## [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/)
-
-via The Gardener's Path · 2026-12-07, updated 2026-12-16
-
-Properly watering houseplants is an essential skill to have for growing healthy specimens indoors – and it's easy to get it wrong. It can be a challenge to figure out, and overwatering is a common mistake even experienced people make. Learn how often to water, how much to add, and what type of water to use in this guide.
-
-The post [Learn When and How to Water Houseplants](https://gardenerspath.com/plants/houseplants/water-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [This Winter, Plan out Your Spring Garden. Here’s What to Tackle.](https://sunset.com/home-garden/garden-basics/winter-garden-prep-for-spring)
-
-via Sunset Magazine - Living in the West · 2026-12-07, updated 2026-12-09
-
-Use the cold season to prep your garden for spring. Here are the winter garden tasks you can complete in December and beyond.
 

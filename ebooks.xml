@@ -5,10 +5,28 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>27 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>29 Dec 26 06:57 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Scenes from a Courtesan’s Life</title>
+      <link>https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring</link>
+      <description>
+        <![CDATA[A poor poet and a courtesan become involved in a tragic love affair in Paris.]]>
+      </description>
+      <source:markdown>A poor poet and a courtesan become involved in a tragic love affair in Paris.</source:markdown>
+      <dc:creator>Honoré de Balzac</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.epub?source=feed" length="1038389" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring_advanced.epub?source=feed" length="1505589" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.kepub.epub?source=feed" length="943891" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.azw3?source=feed" length="1288532" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/text/single-page" length="1266767" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring</guid>
+      <category>France--Social life and customs--19th century--Fiction</category>
+      <category>French fiction--Translations into English</category>
+      <category>Fiction</category>
+      <pubDate>Mon, 28 Dec 2026 21:18:41 +0000</pubDate>
+    </item>    <item>
       <title>Tanar of Pellucidar</title>
       <link>https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar</link>
       <description>

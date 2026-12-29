@@ -5,10 +5,38 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>28 Dec 26 06:57 -0800</lastBuildDate>
+    <lastBuildDate>29 Dec 26 06:55 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Ball drop, tipoff: Men’s basketball prepares for year-end test against SDSU</title>
+      <link>https://dailybruin.com/2026/12/28/ball-drop-tipoff-mens-basketball-prepares-for-year-end-test-against-sdsu/</link>
+      <description>
+        <![CDATA[At your typical New Year&#8217;s Eve party, you&#8217;d be remiss not to find festive sparklers, &#8220;2027&#8221;-shaped glasses, noisemakers and champagne coupes.
+         But sparks may fly during a high-octane matchup between two Southern California powerhouses on the brink of the new year.]]>
+      </description>
+      <source:markdown>At your typical New Year’s Eve party, you’d be remiss not to find festive sparklers, “2027”-shaped glasses, noisemakers and champagne coupes.
+ But sparks may fly during a high-octane matchup between two Southern California powerhouses on the brink of the new year.</source:markdown>
+      <dc:creator>Zach King</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522210</guid>
+      <category>Men&#39;s Basketball</category>
+      <category>Sports</category>
+      <pubDate>Tue, 29 Dec 2026 06:27:54 +0000</pubDate>
+    </item>    <item>
+      <title>New flock, same flight path: UCLA men’s volleyball eyes another title</title>
+      <link>https://dailybruin.com/2026/12/28/new-flock-same-flight-path-ucla-mens-volleyball-eyes-another-title/</link>
+      <description>
+        <![CDATA[COSTA MESA &#8211; A 20-0 start to the 2026 season &#8211; the program&#8217;s first since 1984. 
+        Three national championship appearances in the last four years, winning two of those titles.]]>
+      </description>
+      <source:markdown>COSTA MESA – A 20-0 start to the 2026 season – the program’s first since 1984.
+Three national championship appearances in the last four years, winning two of those titles.</source:markdown>
+      <dc:creator>Jacob Nguyen</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522204</guid>
+      <category>Men&#39;s Volleyball</category>
+      <category>Sports</category>
+      <pubDate>Tue, 29 Dec 2026 05:24:19 +0000</pubDate>
+    </item>    <item>
       <title>Five Things: UCLA football’s remarkable 2026 season</title>
       <link>https://dailybruin.com/2026/12/28/five-things-ucla-footballs-remarkable-2026-season/</link>
       <description>
@@ -20,6 +48,7 @@
       <category>Football</category>
       <category>Sports</category>
       <category>Sports Columns</category>
+      <category>db-story-c1</category>
       <pubDate>Mon, 28 Dec 2026 08:09:24 +0000</pubDate>
     </item>    <item>
       <title>Judge orders restoration of $1.2B in federal grants for UC-affiliated research</title>
@@ -36,7 +65,7 @@ UC researchers sued the federal government in June 2025 after it cancelled 283 r
       <category>National</category>
       <category>News</category>
       <category>UC</category>
-      <category>db-story-c1</category>
+      <category>db-story-a</category>
       <pubDate>Wed, 23 Dec 2026 05:24:33 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home</title>
@@ -52,7 +81,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-b</category>
       <pubDate>Tue, 22 Dec 2026 23:49:10 +0000</pubDate>
     </item>    <item>
       <title>Five Things: UCLA women’s basketball’s 3-game losing streak</title>
@@ -66,7 +95,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
-      <category>db-story-c2</category>
+      <category>db-story-f1</category>
       <pubDate>Tue, 22 Dec 2026 06:35:23 +0000</pubDate>
     </item>    <item>
       <title>Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first</title>
@@ -78,7 +107,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <dc:creator>Evan Kretschmer</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522162</guid>
       <category>The Quad</category>
-      <category>db-story-b</category>
+      <category>db-story-c2</category>
       <pubDate>Tue, 22 Dec 2026 05:10:09 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball looks to uphold undefeated home record against UC Riverside</title>
@@ -221,7 +250,7 @@ Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-h</category>
+      <category>db-story-j</category>
       <pubDate>Sun, 20 Dec 2026 00:20:05 +0000</pubDate>
     </item>    <item>
       <title>‘Dune: Part Three’ delivers another triumph of space opera</title>
@@ -237,7 +266,7 @@ A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dun
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Film &#38; TV</category>
-      <category>db-story-j</category>
+      <category>db-story-l</category>
       <pubDate>Sat, 19 Dec 2026 16:35:39 +0000</pubDate>
     </item>    <item>
       <title>‘Avengers: Doomsday’ is all spectacle and no substance</title>
@@ -2883,232 +2912,6 @@ UCLA women’s volleyball head coach Matt Werle has resigned, according to a UCL
       <category>breaking</category>
       <category>db-story-i</category>
       <pubDate>Tue, 08 Dec 2026 01:14:03 +0000</pubDate>
-    </item>    <item>
-      <title>Crimewatch: November 2026</title>
-      <link>https://dailybruin.com/2026/12/07/crimewatch-november-2026/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 7 at 3:53 p.m.</em>
-        
-        Sources: UCPD. Graphic reporting by Julian Duaybis, Metro editor. Interactive by Bianca Peralta, Data editor.
-        UCPD recorded 661 unique entries in its Nov.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 7 at 3:53 p.m._
-
-Sources: UCPD. Graphic reporting by Julian Duaybis, Metro editor. Interactive by Bianca Peralta, Data editor.
-UCPD recorded 661 unique entries in its Nov.</source:markdown>
-      <dc:creator>Julian Duaybis</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521800</guid>
-      <category>Crime</category>
-      <category>News</category>
-      <pubDate>Mon, 07 Dec 2026 22:41:51 +0000</pubDate>
-    </item>    <item>
-      <title>CSUN students keep Persian Traditions alive through Shab-e Yalda</title>
-      <link>https://sundial.csun.edu/227001/arts-entertainment/csun-students-keep-persian-traditions-alive-through-shab-e-yalda/</link>
-      <description>
-        <![CDATA[With the longest night of the year approaching, many people gather with loved ones to observe this ancient Persian tradition, Shab-e Yalda. However, CSUN students cherish this day not only...]]>
-      </description>
-      <source:markdown>With the longest night of the year approaching, many people gather with loved ones to observe this ancient Persian tradition, Shab-e Yalda. However, CSUN students cherish this day not only...</source:markdown>
-      <dc:creator>Omid Khanian, Senior Reporter</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=227001</guid>
-      <category>Culture</category>
-      <category>Featured</category>
-      <pubDate>Mon, 07 Dec 2026 19:23:58 +0000</pubDate>
-    </item>    <item>
-      <title>We’re going to tackle the proximity paradox</title>
-      <link>https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/</link>
-      <description>
-        <![CDATA[In the spring of 2026, Cityside Journalism Initiative worked with the Civic Information Needs Census project to do a survey of the Bay Area&#8217;s Marin County, a place we&#8217;re studying for a potential expansion of our work. Almost all of the 832 adults surveyed saw local news as a priority: 96% thought it was important...]]>
-      </description>
-      <source:markdown>In the spring of 2026, Cityside Journalism Initiative worked with the Civic Information Needs Census project to do a survey of the Bay Area’s Marin County, a place we’re studying for a potential expansion of our work. Almost all of the 832 adults surveyed saw local news as a priority: 96% thought it was important...</source:markdown>
-      <dc:creator>Lance Knobel</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Lance-new.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255679</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:39 +0000</pubDate>
-    </item>    <item>
-      <title>AI isn’t just a tool. It’s a team sport.</title>
-      <link>https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/</link>
-      <description>
-        <![CDATA[On January 30, the U.S. Department of Justice released millions of files on the disgraced financier Jeffrey Epstein, a stack as high as the Empire State Building. The New York Times built an array of AI tools that allowed our journalists to search through these files, from text and audio transcripts to video frames and...]]>
-      </description>
-      <source:markdown>On January 30, the U.S. Department of Justice released millions of files on the disgraced financier Jeffrey Epstein, a stack as high as the Empire State Building. The New York Times built an array of AI tools that allowed our journalists to search through these files, from text and audio transcripts to video frames and...</source:markdown>
-      <dc:creator>Duy Nguyen</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/duynguyen-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255653</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:33 +0000</pubDate>
-    </item>    <item>
-      <title>The builder-journalist is the new creator-journalist</title>
-      <link>https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/</link>
-      <description>
-        <![CDATA[We&#8217;ve always had builders inside the newsroom. They were the first to embrace personal computers (&#8220;The process works this way. When I sit down to write a letter or start the first draft of an article, I simply type on the keyboard and the words appear on the screen,&#8221; journalist James Fallows wrote in his...]]>
-      </description>
-      <source:markdown>We’ve always had builders inside the newsroom. They were the first to embrace personal computers (“The process works this way. When I sit down to write a letter or start the first draft of an article, I simply type on the keyboard and the words appear on the screen,” journalist James Fallows wrote in his...</source:markdown>
-      <dc:creator>Jaemark Tordecilla</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/jaemarktordecilla2027-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255622</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:32 +0000</pubDate>
-    </item>    <item>
-      <title>Reality bites</title>
-      <link>https://www.niemanlab.org/2026/12/reality-bites/</link>
-      <description>
-        <![CDATA[So we think we have journalism and AI figured out. We&#8217;ve got a summary button, a chatbot on the homepage, some nice guidelines. In the end, AI is still fancy autocomplete, full of hallucinations, writing without taste. Yes. But I dare you: try one of the latest models. Ask it to build you an interactive...]]>
-      </description>
-      <source:markdown>So we think we have journalism and AI figured out. We’ve got a summary button, a chatbot on the homepage, some nice guidelines. In the end, AI is still fancy autocomplete, full of hallucinations, writing without taste. Yes. But I dare you: try one of the latest models. Ask it to build you an interactive...</source:markdown>
-      <dc:creator>Ole Reißmann</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/ole_reissmann.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255700</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:25 +0000</pubDate>
-    </item>    <item>
-      <title>News organizations will finally understand the value of what they produce</title>
-      <link>https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/</link>
-      <description>
-        <![CDATA[News doesn&#8217;t have a finance problem — it has a focus problem. We try to be too many things to too many people, and we ignore the reasons why consumers come to us. Or we produce what we think is a good idea, rather than paying attention to our end users&#8217; needs. (This is not...]]>
-      </description>
-      <source:markdown>News doesn’t have a finance problem — it has a focus problem. We try to be too many things to too many people, and we ignore the reasons why consumers come to us. Or we produce what we think is a good idea, rather than paying attention to our end users’ needs. (This is not...</source:markdown>
-      <dc:creator>Sonali Verma</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/sonaliverma.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255686</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:22 +0000</pubDate>
-    </item>    <item>
-      <title>Humans will wrest editorial power from platforms</title>
-      <link>https://www.niemanlab.org/2026/12/humans-will-wrest-editorial-power-from-platforms/</link>
-      <description>
-        <![CDATA[At the height of Egypt’s revolution in 2011, Wael Ghonim coined the phrase “the power of the people is stronger than the people in power.” The sentiment is ancient. A decade later, I found it plastered on a wall in Nottingham Castle in England. Both are societies with a long history of oppression by ruling...]]>
-      </description>
-      <source:markdown>At the height of Egypt’s revolution in 2011, Wael Ghonim coined the phrase “the power of the people is stronger than the people in power.” The sentiment is ancient. A decade later, I found it plastered on a wall in Nottingham Castle in England. Both are societies with a long history of oppression by ruling...</source:markdown>
-      <dc:creator>Sipho Kings</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/sipho-kings.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255794</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:20 +0000</pubDate>
-    </item>    <item>
-      <title>Journalism exits the safe zone</title>
-      <link>https://www.niemanlab.org/2026/12/journalism-exits-the-safe-zone/</link>
-      <description>
-        <![CDATA[The media industry appears to be strolling along while moving at a record speed of change. Perhaps both things can be true: think moving walkways available at many airports. Some organizations simply stand to the side as the walkway carries them at a pace deemed safe. Others walk briskly with intention and urgency, bypassing those...]]>
-      </description>
-      <source:markdown>The media industry appears to be strolling along while moving at a record speed of change. Perhaps both things can be true: think moving walkways available at many airports. Some organizations simply stand to the side as the walkway carries them at a pace deemed safe. Others walk briskly with intention and urgency, bypassing those...</source:markdown>
-      <dc:creator>Tracy L. Brown</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Brown_Tracy_711-1950-2-1-990x989.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255780</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:16 +0000</pubDate>
-    </item>    <item>
-      <title>News orgs steer AI development away from Big Tech’s capture</title>
-      <link>https://www.niemanlab.org/2026/12/news-orgs-steer-ai-development-away-from-big-techs-capture/</link>
-      <description>
-        <![CDATA[In 2027, news organizations large and small will have a decision to make: seize the moment to steer AI development away from Big Tech’s capture, or risk accelerating the collapse of the open web while our political economy becomes even more dependent on old and new tech giants. The signals of urgency are clear. The...]]>
-      </description>
-      <source:markdown>In 2027, news organizations large and small will have a decision to make: seize the moment to steer AI development away from Big Tech’s capture, or risk accelerating the collapse of the open web while our political economy becomes even more dependent on old and new tech giants. The signals of urgency are clear. The...</source:markdown>
-      <dc:creator>Karina Montoya</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/karinamontoya.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255801</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:13 +0000</pubDate>
-    </item>    <item>
-      <title>Transparency goes mainstream</title>
-      <link>https://www.niemanlab.org/2026/12/transparency-goes-mainstream/</link>
-      <description>
-        <![CDATA[Whenever a documentary starts with a voiceover from the director stating how he&#8217;s always been fascinated by the subject and ultimately went on a journey to find answers, I am immediately bored. I decided to watch this documentary because I care about endangered elephants or the First Lady or whatever it might be about. I&#8217;m...]]>
-      </description>
-      <source:markdown>Whenever a documentary starts with a voiceover from the director stating how he’s always been fascinated by the subject and ultimately went on a journey to find answers, I am immediately bored. I decided to watch this documentary because I care about endangered elephants or the First Lady or whatever it might be about. I’m...</source:markdown>
-      <dc:creator>Rachel Lobdell</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Rachellobdell.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255666</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:10 +0000</pubDate>
-    </item>    <item>
-      <title>Partisan media will compete to narrate American discontent</title>
-      <link>https://www.niemanlab.org/2026/12/partisan-media-will-compete-to-narrate-american-discontent/</link>
-      <description>
-        <![CDATA[&#8220;What happened last night was a meteor strike and an unmitigated disaster,&#8221; Benny Johnson told his podcast listeners on November 4. Johnson, who had been seen as one of the Trumpiest of right-wing podcasters, promised, &#8220;no sugarcoating, no happy talk,&#8221; as he dissected the &#8220;biggest political wipeout since the 1970s.&#8221; Even before the midterms&#8217; blue...]]>
-      </description>
-      <source:markdown>“What happened last night was a meteor strike and an unmitigated disaster,” Benny Johnson told his podcast listeners on November 4. Johnson, who had been seen as one of the Trumpiest of right-wing podcasters, promised, “no sugarcoating, no happy talk,” as he dissected the “biggest political wipeout since the 1970s.” Even before the midterms’ blue...</source:markdown>
-      <dc:creator>Anthony Nadler</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/anthony-Nadler-headshot-11.26-990x991.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255708</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:08 +0000</pubDate>
-    </item>    <item>
-      <title>Cooperation is the new competition</title>
-      <link>https://www.niemanlab.org/2026/12/cooperation-is-the-new-competition/</link>
-      <description>
-        <![CDATA[In November 2026, hundreds of thousands of people took to the streets of Prague to protest the so-called reform of Czech public service media, which opponents fear will stifle media freedom. In Switzerland, journalists and their associations from across the country gathered in the capital, Bern, to voice their opposition to job cuts executed by...]]>
-      </description>
-      <source:markdown>In November 2026, hundreds of thousands of people took to the streets of Prague to protest the so-called reform of Czech public service media, which opponents fear will stifle media freedom. In Switzerland, journalists and their associations from across the country gathered in the capital, Bern, to voice their opposition to job cuts executed by...</source:markdown>
-      <dc:creator>Alexandra Borchardt</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/alexandraborchardt.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255663</guid>
-      <category>Featured Art</category>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:05 +0000</pubDate>
-    </item>    <item>
-      <title>Newsrooms will go offline to AI-proof their audience strategy</title>
-      <link>https://www.niemanlab.org/2026/12/newsrooms-will-go-offline-to-ai-proof-their-audience-strategy/</link>
-      <description>
-        <![CDATA[One of the great anxieties among newsrooms is how to ensure audiences actually make it to news sites, rather than bypassing them through AI summaries, avoiding them due to news fatigue, or not seeing them at all thanks to algorithmic changes. Much ink has been spilled about how best to game the existing system, and...]]>
-      </description>
-      <source:markdown>One of the great anxieties among newsrooms is how to ensure audiences actually make it to news sites, rather than bypassing them through AI summaries, avoiding them due to news fatigue, or not seeing them at all thanks to algorithmic changes. Much ink has been spilled about how best to game the existing system, and...</source:markdown>
-      <dc:creator>Rachel Glickhouse</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/4xvVROb1_400x400-1.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=255591</guid>
-      <category>Regular post</category>
-      <pubDate>Mon, 07 Dec 2026 19:14:01 +0000</pubDate>
-    </item>    <item>
-      <title>Broxton Plaza could welcome outdoor drinking under proposed entertainment zone</title>
-      <link>https://dailybruin.com/2026/12/06/broxton-plaza-could-welcome-outdoor-drinking-under-proposed-entertainment-zone/</link>
-      <description>
-        <![CDATA[The North Westwood Neighborhood Council is advocating to allow people to consume alcohol on the street of Broxton Plaza. 
-        Senate Bill 969, which was introduced by State Sen.]]>
-      </description>
-      <source:markdown>The North Westwood Neighborhood Council is advocating to allow people to consume alcohol on the street of Broxton Plaza.
-Senate Bill 969, which was introduced by State Sen.</source:markdown>
-      <dc:creator>Alana Cable</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521782</guid>
-      <category>News</category>
-      <category>Westwood</category>
-      <category>db-story-k</category>
-      <pubDate>Mon, 07 Dec 2026 02:34:11 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA men’s water polo takes third straight NCAA title in record-breaking win</title>
-      <link>https://dailybruin.com/2026/12/06/ucla-mens-water-polo-takes-third-straight-ncaa-title-in-record-breaking-win/</link>
-      <description>
-        <![CDATA[With 40 seconds remaining in the third quarter, the Bruins suffered a greater loss than any scoreline could have conveyed.
-        Junior attacker Ryder Dodd was pulled out of the pool by his teammates at Canyonview Aquatic Center in La Jolla.]]>
-      </description>
-      <source:markdown>With 40 seconds remaining in the third quarter, the Bruins suffered a greater loss than any scoreline could have conveyed.
-Junior attacker Ryder Dodd was pulled out of the pool by his teammates at Canyonview Aquatic Center in La Jolla.</source:markdown>
-      <dc:creator>Steven Chaparyan</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521763</guid>
-      <category>Men&#39;s Water Polo</category>
-      <category>Sports</category>
-      <category>breaking</category>
-      <category>db-story-i</category>
-      <pubDate>Mon, 07 Dec 2026 01:59:57 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA women’s basketball overcomes Oregon in Big Ten play opener</title>
-      <link>https://dailybruin.com/2026/12/06/ucla-womens-basketball-overcomes-oregon-in-big-ten-play-opener/</link>
-      <description>
-        <![CDATA[<em>This post was updated Dec. 7 at 11:33 a.m.</em>
-        Someone feeds Sienna Betts in the post, and the sophomore guard battles through a double team to lob up a shot.&#160;
-        The ball hits off the glass and goes through the net.&#160;
-        The sight would be a common one on an afternoon when Betts recorded a career-high 22 points, vaulting No.]]>
-      </description>
-      <source:markdown>_This post was updated Dec. 7 at 11:33 a.m._
-Someone feeds Sienna Betts in the post, and the sophomore guard battles through a double team to lob up a shot.
-The ball hits off the glass and goes through the net.
-The sight would be a common one on an afternoon when Betts recorded a career-high 22 points, vaulting No.</source:markdown>
-      <dc:creator>Willa Campion</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521766</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Basketball</category>
-      <category>breaking</category>
-      <category>db-story-f2</category>
-      <pubDate>Mon, 07 Dec 2026 01:57:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

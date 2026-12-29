@@ -1,14 +1,20 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Sun, 27 Dec 2026 04:17:29 GMT
+pubDate: Mon, 28 Dec 2026 21:18:41 GMT
 aggregateOf: "ebooks.md"
-dateModified: Sun, 27 Dec 2026 14:51:22 GMT
-itemCount: 8
+dateModified: Tue, 29 Dec 2026 14:57:05 GMT
+itemCount: 9
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [Scenes from a Courtesan’s Life](https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring)
+
+via Standard Books · 2026-12-28
+
+A poor poet and a courtesan become involved in a tragic love affair in Paris.
 
 ## [Tanar of Pellucidar](https://standardebooks.org/ebooks/edgar-rice-burroughs/tanar-of-pellucidar)
 

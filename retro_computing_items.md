@@ -3,8 +3,8 @@ title: "Retro"
 description: "Computer history and vintage systems."
 pubDate: Sun, 27 Dec 2026 22:00:58 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Mon, 28 Dec 2026 14:59:37 GMT
-itemCount: 49
+dateModified: Tue, 29 Dec 2026 14:56:55 GMT
+itemCount: 46
 generator: antenna/0.2.3
 ---
 
@@ -690,7 +690,7 @@ What does this look like to you?, A wild ride, The dumbest soup pack I have ever
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-28
+via Linux Magazine · 2026-12-17, updated 2026-12-29
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -708,7 +708,7 @@ Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-28
+via Linux Magazine · 2026-12-16, updated 2026-12-29
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -720,7 +720,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-28
+via Linux Magazine · 2026-12-14, updated 2026-12-29
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -768,7 +768,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-28
+via Linux Magazine · 2026-12-09, updated 2026-12-29
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -795,22 +795,4 @@ via C64 OS Blog · 2026-12-09
 via Icon Bar, RISC OS News · 2026-12-08
 
 Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
-
-## [Developers’ fireside chat – 12th December](https://www.riscository.com/2026/developers-fireside-chat-12th-december/)
-
-via RiscOS Story · 2026-12-07, updated 2026-12-24
-
-If you are involved in software development in any way on or for RISC OS, your next opportunity to chat with a group of other like-minded people will be on Saturday, 12th December, when the next ‘fireside chat’ will take place. The meeting will take place over the Zoom video conferencing system, and will kick off at around 7:30pm. These online gatherings take place on a fairly regular basis, and the provide a way for anyone who programs on or for RISC OS – or anyone who is thinking about…
-
-## [b.log 2026/12/07 - Last night did not go as planned, You couldn't make this up.](https://heyrick.eu/blog/entry/20261207)
-
-via Richard Murray's blog · 2026-12-07, updated 2026-12-27
-
-Last night did not go as planned, You couldn't make this up.
-
-## [RISC OS 'Advent' Calendar 2026 - David Pitt has some RISC OS Festive Fun on Linux](http://www.iconbar.com/comments/rss/news2436.html)
-
-via Icon Bar, RISC OS News · 2026-12-07
-
-Many thanks to David Pitt for some festive fun with RISC OS on Linux for a cryptic (and AI free) 64 bit puzzle for you (It's not too late to send us yours).
 

@@ -1,24 +1,112 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Sun, 27 Dec 2026 13:00:00 GMT
+pubDate: Tue, 29 Dec 2026 14:00:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Mon, 28 Dec 2026 14:59:47 GMT
-itemCount: 261
+dateModified: Tue, 29 Dec 2026 14:57:03 GMT
+itemCount: 269
 generator: antenna/0.2.3
 ---
 
 # SoCal North
 
+## [Sunday Taquitos: The Year In L.A. TACO Cartoons](https://lataco.com/sunday-taquitos-ivan-ehlers)
+
+via L. A. Taco · 2026-12-29
+
+Our favorite Pulitzer Prize-nominated cartoonist skewers the headlines, from World Cup hype to the USS Lincoln debacle, and many insane Trump comments in between.
+
+The post [Sunday Taquitos: The Year In L.A. TACO Cartoons](https://lataco.com/sunday-taquitos-ivan-ehlers) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Remembering the actors, writers and artists we lost in 2026](https://laist.com/news/arts-and-entertainment/remembering-the-actors-writers-and-artists-we-lost-in-2026)
+
+via The LAist · 2026-12-29
+
+As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year.
+
+## [California encourages Colorado River states to follow its lead](https://laist.com/news/climate-environment/california-encourages-colorado-river-states-to-follow-its-lead)
+
+via The LAist · 2026-12-29
+
+California says it can cover a huge water deficit for the seven states squabbling over the Colorado River — at least for a couple of years.
+
+## [Heavy rain, snow and more to hit SoCal this week, drenching New Year’s festivities](https://laist.com/news/climate-environment/heavy-rain-snow-socal-new-year)
+
+via The LAist · 2026-12-29
+
+A confluence of extreme weather, including several days of rain, is expected to peak New Year’s Eve.
+
+## [Trump signs a law upping compensation for medically retired veterans with combat-related injuries](https://laist.com/news/politics/trump-signs-a-law-upping-compensation-for-medically-retired-veterans-with-combat-related-injuries)
+
+via The LAist · 2026-12-29
+
+President Trump on Monday signed into law a package that boosts compensation for an estimated 58,000 veterans who are medically retired because of combat-related injuries.
+
+## [Landslide-torn Rancho Palos Verdes braces for another El Niño-fueled storm system](https://laist.com/news/climate-environment/rancho-palos-verdes-braces-for-el-nino-storm-landslide)
+
+via The LAist · 2026-12-28
+
+City crews are keeping their eyes on the landslide area as heavy rains are expected to saturate already compromised ground.
+
+## [The Best Things We Ate In L.A. In 2026](https://lataco.com/favorite-dishes-2026)
+
+via L. A. Taco · 2026-12-28, updated 2026-12-29
+
+TACO staff can’t run on tacos alone, or can they? Here are all the most memorable dishes that fueled our independent journalists, including two special picks from the I.E.
+
+The post [The Best Things We Ate In L.A. In 2026](https://lataco.com/favorite-dishes-2026) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Looking to add a dog or cat to the family before the new year? Pasadena Humane is waiving fees](https://laist.com/news/pasadena-humane-waiving-fees-new-year)
+
+via The LAist · 2026-12-28
+
+The nonprofit organization’s Whisker Wonderland promotion started earlier this month and runs through Dec. 31.
+
+## [Seal Beach is holding a council runoff by mail. Here’s what to know about the ballot](https://laist.com/news/politics/seal-beach-council-runoff-by-mail-heres-what-to-know-about-ballot)
+
+via The LAist · 2026-12-28
+
+A runoff election is underway for the City Council seat for District 1.
+
+## [New law aims to protect Californians from an AI doom loop. Here’s how](https://laist.com/news/politics/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how)
+
+via The LAist · 2026-12-28
+
+State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.
+
+## [What’s bubbling up in LA’s food scene this year?](https://laist.com/news/food/whats-bubbling-up-in-las-food-scene-this-year)
+
+via The LAist · 2026-12-28
+
+From a Y2K comeback to an unfamiliar sea creature, here's what LAist food and culture writer Gab Chabrán predicts is on deck for 2027.
+
+## [Members of The Go-Go’s on LA’s early punk scene and paving the way for all-girl bands](https://laist.com/news/los-angeles-activities/the-go-gos-on-las-early-punk-scene-and-paving-the-way-for-all-girl-bands)
+
+via The LAist · 2026-12-28
+
+Drummer Gina Schock and guitarist Jane Wiedlin are coming to the House of Blues Anaheim this New Year’s Eve.
+
+## [A Look Inside the RAND School of Public Policy](https://www.rand.org/pubs/podcasts/policy-minded/2026/a-look-inside-the-rand-school-of-public-policy.html)
+
+via RAND Policy Minded podcast · 2026-12-28
+
+What's it like to study at the RAND School of Public Policy, the only graduate school embedded in a leading policy research organization? Dean Nancy Staudt explains what makes the RAND School so unique. Then, two students share their experience learning from RAND researchers, gaining valuable hands-on experience, and preparing for their careers in policy analysis.
+
+## [Trump says US launched 'precision strike' against Cuba; Cuba expels US diplomats](https://laist.com/news/trump-says-u-s-launched-precision-strike-against-cuba-cuba-calls-the-attack-unjustified)
+
+via The LAist · 2026-12-28
+
+Trump said the U.S. struck the military facility in Havana to "eliminate its offensive drone and missile program."
+
 ## [Skip traffic: 11 iconic places to visit in Los Angeles by Metro](https://laist.com/news/los-angeles-activities/skip-traffic-11-iconic-places-to-visit-in-los-angeles-by-metro)
 
-via The LAist · 2026-12-27
+via The LAist · 2026-12-27, updated 2026-12-28
 
 Complete with the closest rail lines, ticket prices and money-saving tips — here is your guide to exploring Los Angeles by train.
 
 ## [How to hack the Rose Parade: Alternative transport, late arrival and more ideas](https://laist.com/news/los-angeles-activities/rose-parade-hacks-tips-pasadena)
 
-via The LAist · 2026-12-26
+via The LAist · 2026-12-26, updated 2026-12-28
 
 As someone who’s attended the Rose Parade dozens of times, I have tips to help you make the most of the day.
 
@@ -48,7 +136,7 @@ The warning period is ending for 26 of the speed cameras.
 
 ## [11 new California laws parents and educators should know about in 2027](https://laist.com/news/education/11-new-california-laws-parents-and-educators-should-know-about-in-2027)
 
-via The LAist · 2026-12-25
+via The LAist · 2026-12-25, updated 2026-12-28
 
 New laws will curb social media addiction, address AI and electronic devices.
 
@@ -96,7 +184,7 @@ WASHINGTON D.C. – Late yesterday, President Donald Trump signed a bill led 
 
 ## [ICE Watch: Two Men Died the Weekend Before Christmas After Suffering Critical Medical Emergencies In ICE Detention](https://lataco.com/ice-watch-two-men-died)
 
-via L. A. Taco · 2026-12-24, updated 2026-12-23
+via L. A. Taco · 2026-12-24, updated 2026-12-29
 
 Spanish-language media were the first to report on Wilmer Omar Rivera Yáñez in Louisiana and Ricardo Rojas Morales in Tennessee. Both were arrested by local law enforcement who served as immigration task force partners via the 287(g) program.
 
@@ -300,7 +388,7 @@ The last supermoon of the year will soon shine in December skies. When a full mo
 
 ## [‘We Were Always Flowers’: A Night to Honor Sex Workers We’ve Lost](https://lataco.com/we-were-always-flower-dtla-eden)
 
-via L. A. Taco · 2026-12-23
+via L. A. Taco · 2026-12-23, updated 2026-12-29
 
 “We should not have to die to be cherished,” Ashley MPK says. “We deserve our flowers while we are still here.”
 
@@ -350,7 +438,7 @@ Will Rogers and Topanga state parks burned in the Palisades Fire, destroying sev
 
 ## [How L.A.’s Taco Culture Will Change In 2027 (And What Needs to Die In 2026)](https://lataco.com/taco-predictions-2027)
 
-via L. A. Taco · 2026-12-22, updated 2026-12-23
+via L. A. Taco · 2026-12-22, updated 2026-12-29
 
 Next year will be L.A.’s best year in our TACO LIFE yet. This is why.
 
@@ -394,7 +482,7 @@ Record ocean temperatures off the coast are killing kelp at an unprecedented rat
 
 ## [Horses Is Coming Back To Sunset. Will The Restaurant Be The Same?](https://lataco.com/horses-restaurant-back-to-sunset)
 
-via L. A. Taco · 2026-12-22, updated 2026-12-23
+via L. A. Taco · 2026-12-22, updated 2026-12-29
 
 For those of us who worked at and loved the restaurant, questions remain about whether the magic can ever be fully restored. Also, when we're getting paid.
 
@@ -432,7 +520,7 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27) and Ted Lieu (CA
 
 ## [Representative Angela Gonzales Torres Is Stoked She Has Health Insurance So She Can Start Skateboarding Again](https://lataco.com/angela-gonzales-torres)
 
-via L. A. Taco · 2026-12-21, updated 2026-12-23
+via L. A. Taco · 2026-12-21, updated 2026-12-29
 
 It's actually a job, but bartending was harder," Angela Gonzales-Torres, the daughter of a deportee and the first woman (and L.A. TACO contributor) to represent the District. "Being a barista was harder.
 
@@ -483,7 +571,7 @@ A new California law is set to protect teens from social media features like aut
 
 ## [Friday Night’s Broken Walk-In Nightmare: Five Ways Restaurant Owners Can Prevent Kitchen Breakdowns.](https://lataco.com/restaurant-owners-help-kitchen-breakdown)
 
-via L. A. Taco · 2026-12-21, updated 2026-12-23
+via L. A. Taco · 2026-12-21, updated 2026-12-29
 
 Ask anyone who has run a taqueria line in this city, and they'll tell you the same thing: equipment never breaks on a slow Tuesday. It breaks at 7 p.m. on a Friday, with a full dining room and a line out the door.
 
@@ -503,7 +591,7 @@ Busiest days are today and Jan. 3.
 
 ## [Sunday Taquitos #39: We Don’t Need No Stinking Warrants](https://lataco.com/sunday-taquitos-39-we-dont-need-no-stinking-warrants)
 
-via L. A. Taco · 2026-12-20, updated 2026-12-23
+via L. A. Taco · 2026-12-20, updated 2026-12-29
 
 Sunday Taquitos! Art by Pulitzer Prize Finalist Ivan Ehlers.
 
@@ -549,7 +637,7 @@ The post [Celebrating the Holiday Season in Santa Clarita](https://santaclarita.
 
 ## [ICE Watch: As Alex Pretti’s Killer Is Charged, Questions Swirl Over Olivia Quinn’s Death](https://lataco.com/alex-pretti-olivia-quinn)
 
-via L. A. Taco · 2026-12-19, updated 2026-12-23
+via L. A. Taco · 2026-12-19, updated 2026-12-29
 
 Christopher Michael Woo, an off-duty U.S. Customs and Border Patrol agent, used his service firearm to kill an educator in San Francisco on Saturday.
 
@@ -1096,7 +1184,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-28
+via Vandenberg Base News · 2026-12-15, updated 2026-12-29
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1116,7 +1204,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-28
+via Vandenberg Base News · 2026-12-14, updated 2026-12-29
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1406,7 +1494,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-28
+via Vandenberg Base News · 2026-12-10, updated 2026-12-29
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1622,7 +1710,7 @@ Some California early childhood education centers are conducting drills to prepa
 
 ## [Where Will Tax Revenue Come from If AI Replaces Workers?](https://www.rand.org/pubs/podcasts/policy-minded/2026/where-will-tax-revenue-come-from-if-ai-replaces-workers.html)
 
-via RAND Policy Minded podcast · 2026-12-08, updated 2026-12-09
+via RAND Policy Minded podcast · 2026-12-08, updated 2026-12-28
 
 AI could displace 10 to 15 percent of labor hours over the next 10 to 15 years. Because about two-thirds of federal revenue comes from payroll and income taxes, job displacement from AI could put a major dent in tax revenue. RAND's Jeffrey Wenger discusses how changes to the tax code might help close that gap.
 
@@ -1668,7 +1756,7 @@ The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million 
 
 ## [Vandenberg Airmen and Guardians Compete in Guardian Arena IV](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4671414/vandenberg-airmen-and-guardians-compete-in-guardian-arena-iv/)
 
-via Vandenberg Base News · 2026-12-08, updated 2026-12-28
+via Vandenberg Base News · 2026-12-08, updated 2026-12-29
 
 Members of the Space Launch Delta 30 Team gathered for the opening of Guardian Arena IV, Dec. 5, 2026, marking the beginning of Guardian Week.
 
@@ -1719,46 +1807,4 @@ via City of Santa Clarita · 2026-12-08, updated 2026-12-23
 Experience Holiday Light Displays, Décor and Fun Across the City All aboard! The Santa Clarita Transit annual Holiday Light Tour is ready to transport passengers into a world of holiday wonder! Join us December 18, 19 or 20 for this unique journey across town aboard one of our decorated City buses. This family-friendly tradition showcases \[…\]
 
 The post [Santa Clarita Transit’s Holiday Light Tour is Rolling in the Spirit of the Season](https://santaclarita.gov/blog/2026/12/07/santa-clarita-transits-holiday-light-tour-is-rolling-in-the-spirit-of-the-season/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [There’s a ‘hidden’ immigration court in an LA basement. Lawyers say it’s un-American](https://laist.com/news/politics/hidden-immigration-court-downtown-la-basement)
-
-via The LAist · 2026-12-07
-
-The judge appears only on screen in a tiny courtroom where no observers are allowed.
-
-## [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide)
-
-via L. A. Taco · 2026-12-07, updated 2026-12-13
-
-Our city's independent vino merchants dish on their favorite picks to bring to a party or pair with your holiday meals, including California's "ACAB"-stamped white, a spiced Spanish vermouth, and a bottle of sparkling blueberry wine from Maine.
-
-The post [The 24 Most Giftable Bottles of Wine, According to L.A.’s Experts](https://lataco.com/wine-gift-guide) appeared first on [L.A. TACO](https://lataco.com).
-
-## [Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry](https://laist.com/news/health/trump-officials-issue-a-ban-on-synthetic-kratom-but-spare-plant-favored-by-supplement-industry)
-
-via The LAist · 2026-12-07
-
-Several chemicals derived from the opioid-like plant kratom will be banned under a new policy from President Donald Trump's administration.
-
-## [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santaclarita.gov/blog/2026/12/07/the-cube-brings-a-christmas-carol-to-life-on-ice/)
-
-via City of Santa Clarita · 2026-12-07, updated 2026-12-23
-
-Sixth Annual Holiday Ice Skating Show Returns December 11 and 12             Get ready to experience a beloved holiday classic like never before! The magic of “A Christmas Carol” is coming to The Cube – Ice and Entertainment Center, powered by Valencia by FivePoint, for its Sixth Annual Holiday Skate Show. Watch as talented local \[…\]
-
-The post [The Cube Brings “A Christmas Carol” to Life on Ice!](https://santaclarita.gov/blog/2026/12/07/the-cube-brings-a-christmas-carol-to-life-on-ice/) appeared first on [City of Santa Clarita](https://santaclarita.gov).
-
-## [Vandenberg Supports 81st Launch of 2026](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4670111/vandenberg-supports-81st-launch-of-2026/)
-
-via Vandenberg Base News · 2026-12-07, updated 2026-12-28
-
-A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026.
-
-![A rocket launches](https://media.defense.gov/2026/Dec/07/2004041214/300/300/0/261205-F-XB588-3601.JPG)
-
-## [Study Finds Problematic Media Use Patterns Common Among Young People](https://www.rand.org/news/press/2026/12/study-finds-problematic-media-use-patterns-common-among-young-people.html)
-
-via RAND press releases · 2026-12-07
-
-Nearly half of U.S. adolescents and young adults report binge use of media, and 40 percent meet researchers' criteria for “media misuse.” What might this mean for their health and well-being?
 

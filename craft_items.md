@@ -1,14 +1,22 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Sun, 27 Dec 2026 03:00:04 GMT
+pubDate: Mon, 28 Dec 2026 18:45:54 GMT
 aggregateOf: "craft.md"
-dateModified: Mon, 28 Dec 2026 14:57:42 GMT
-itemCount: 37
+dateModified: Tue, 29 Dec 2026 14:54:56 GMT
+itemCount: 36
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [The Myth of Original Design](https://www.popularwoodworking.com/end-grain/end-grain-the-myth-of-original-design/)
+
+via Popular Woodworking · 2026-12-28
+
+![](https://media.popularwoodworking.com/app/uploads/2020/03/22113714/1112_eg_3_bboggs_122-copy-1024x1024.jpg)Consider yourself a midwife to creativity. I have taught a number of classes on designing chairs and it’s always interesting to watch students’ creative processes. I like to keep my...
+
+[Source](https://www.popularwoodworking.com/end-grain/end-grain-the-myth-of-original-design/)
 
 ## [New ‘Setting Up Shop’ Book Bundle](https://blog.lostartpress.com/2026/12/26/new-setting-up-shop-book-bundle/)
 
@@ -24,7 +32,7 @@ All Lost Art Press operations are closed until Jan. 4. We give all employees the
 
 ## [The Woodworking Side of Data Centers](https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/)
 
-via Popular Woodworking · 2026-12-24, updated 2026-12-23
+via Popular Woodworking · 2026-12-24, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/23141108/ajblog-1281-image-copy-1024x648.jpg)It’s interesting to see — and a bit scary — how AI and data centers can impact those of us who make things out wood Love them or hate them,...
 
@@ -32,7 +40,7 @@ via Popular Woodworking · 2026-12-24, updated 2026-12-23
 
 ## [A Better Way to Sharpen Scrapers](https://www.popularwoodworking.com/techniques/a_better_way_to_sharpen_scrapers/)
 
-via Popular Woodworking · 2026-12-23
+via Popular Woodworking · 2026-12-23, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2021/07/22131039/3-scrapersharpening-819x1024.jpg)We compared 14 methods to find the fastest way to prepare this useful tool.
 
@@ -40,7 +48,7 @@ via Popular Woodworking · 2026-12-23
 
 ## [Shaker-Style Coffee Table](https://www.popularwoodworking.com/projects/coffee-with-the-brethren/)
 
-via Popular Woodworking · 2026-12-23
+via Popular Woodworking · 2026-12-23, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/03/23095534/1108_3_coffeetable_opnr-1024x768.jpg)Build a Shaker-inspired coffee table with through-drawers. Coffee tables didn’t exist as a furniture form until the 1920s  (when they were known as cocktail tables). So while there is no...
 
@@ -54,7 +62,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chi
 
 ## [Glue Now, Screw Later](https://www.popularwoodworking.com/tricks/glue-now-screw-later/)
 
-via Popular Woodworking · 2026-12-22, updated 2026-12-23
+via Popular Woodworking · 2026-12-22, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/02/22112825/aw_16812_-005-copy-1024x768.jpg)Initially lining up the edges of two boards for gluing up a jig is pretty easy. But when you add clamps or screws, one board often shifts out of place....
 
@@ -62,7 +70,7 @@ via Popular Woodworking · 2026-12-22, updated 2026-12-23
 
 ## [What Splitting Firewood Teaches a Woodworker](https://www.popularwoodworking.com/editors-blog/what-splitting-firewood-teaches-a-woodworker/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-23
+via Popular Woodworking · 2026-12-21, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18095648/img_0116-1024x768.jpeg)On a cold December morning, I reached for my lined work pants for the first time this season. I wear my unlined Duluth pants through most of the year, but...
 
@@ -70,7 +78,7 @@ via Popular Woodworking · 2026-12-21, updated 2026-12-23
 
 ## [Temple Tool Replacement Plane Blades](https://www.popularwoodworking.com/toolreviews/temple-tool-replacement-plane-blades/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-23
+via Popular Woodworking · 2026-12-21, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/21100633/newtools-4-copy-1024x768.jpg)Tool: Replacement Plane Blade — Japanese Laminated Blue Paper Steel Shop Now Manufacturer: Temple Tool MSRP: $129 Over the last several years, Temple Tool Co. has been bringing high-quality, Japanese-made tools...
 
@@ -96,7 +104,7 @@ I’m working on the last item that will occupy a noticeable footprint in my kit
 
 ## [The Splinter Report: December 18th](https://www.popularwoodworking.com/editors-blog/the-splinter-report-december-18th/)
 
-via Popular Woodworking · 2026-12-18, updated 2026-12-23
+via Popular Woodworking · 2026-12-18, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18150346/splinter-report-12-18-1024x768.jpg)Welcome to The Splinter Report, where I gather the assorted interesting and amusing things I’ve seen in the woodworking world. This week we’re looking at a carved cherub head and...
 
@@ -104,7 +112,7 @@ via Popular Woodworking · 2026-12-18, updated 2026-12-23
 
 ## [Wood: The Final Frontier](https://www.popularwoodworking.com/editors-blog/wood-the-final-frontier/)
 
-via Popular Woodworking · 2026-12-18, updated 2026-12-23
+via Popular Woodworking · 2026-12-18, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18123808/ajblog-1280-image-copy-1024x841.jpg)Astronauts aboard the International Space Station deployed Lignosat in December 2024, making it the first wooden satellite ever successfully launched Long-time readers will know that my mind is sometimes out...
 
@@ -112,7 +120,7 @@ via Popular Woodworking · 2026-12-18, updated 2026-12-23
 
 ## [A Fabulous Brush-On / Wipe-On Finish](https://www.popularwoodworking.com/finishing/a-fabulous-brush-on-wipe-on-finish/)
 
-via Popular Woodworking · 2026-12-17, updated 2026-12-23
+via Popular Woodworking · 2026-12-17, updated 2026-12-28
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/12/aw_13357_001-1024x768.jpg)A Disposable Brush And A Few Rags Build An Awesome Finish. Finishing is a challenging aspect of woodworking. There are many finishing materials and methods of application; within a single...
 
@@ -284,20 +292,4 @@ via Popular Woodworking · 2026-12-08, updated 2026-12-11
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/08103753/templetool-copy-1024x768.jpg)Tool: Japanese Marking Knife — Higonokami Shop Now Manufacturer: Temple Tool Co MSRP: $72.50 I love a product with a backstory, and this marking knife from Temple Tool Co. certainly has...
 
 [Source](https://www.popularwoodworking.com/toolreviews/higonokami-marking-knife-review/)
-
-## [Blacksmithing at a Glance](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
-
-via Popular Woodworking · 2026-12-07, updated 2026-12-11
-
-![](https://media.popularwoodworking.com/app/uploads/2020/01/3-dw-fire-06-1-1024x681.jpg)A chairmaker explains his fascination with the ancient art of blacksmithing and being able to make his own woodworking tools. Blacksmithing is a hasty sport. Unlike woodworking, where you can...
-
-[Source](https://www.popularwoodworking.com/techniques/blacksmithing-at-a-glance/)
-
-## [ShopNotes Podcast Episode 294 — In Ray We Trust](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
-
-via Popular Woodworking · 2026-12-07, updated 2026-12-10
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/06221746/screenshot-2026-12-06-at-9.16.12pm-1024x515.png)What’s the best finish for a woodworking workbench? What tools should you keep in your vehicle for an unexpected lumberyard trip? And how much band saw do you really need?...
-
-[Source](https://www.popularwoodworking.com/editors-blog/shopnotes-podcast-episode-294-in-ray-we-trust/)
 

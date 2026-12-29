@@ -456,4 +456,4 @@ description: Blogs, columns and snapshots from around the web.
 - [Theness, Steven Novella blog](https://theness.com/neurologicablog/feed/)
 - [IRIS VAN ROOIJ](https://irisvanrooijcogsci.com/feed/)
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/feed)
-
+- [Programming at the right level](https://nemanjatrifunovic.substack.com/feed/)

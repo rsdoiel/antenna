@@ -1,18 +1,34 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Wed, 23 Dec 2026 16:26:41 GMT
+pubDate: Tue, 29 Dec 2026 14:00:00 GMT
 aggregateOf: "libraries.md"
-dateModified: Mon, 28 Dec 2026 14:57:57 GMT
-itemCount: 97
+dateModified: Tue, 29 Dec 2026 14:55:11 GMT
+itemCount: 91
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https://blog.archive.org/2026/12/29/meet-the-lockette/)
+
+via Internet Archive Blog · 2026-12-29, updated 2026-12-28
+
+Every January, the Internet Archive celebrates the new creative works entering the public domain in the United States. And for the past few years, one character has been along for \[…\]
+
+The post [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https://blog.archive.org/2026/12/29/meet-the-lockette/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org/2026/12/28/top-10-2026/)
+
+via Internet Archive Blog · 2026-12-28
+
+From news organizations limiting access to the Wayback Machine to the disappearance of government data, 2026 offered plenty of reminders of why the web needs to be preserved. The following \[…\]
+
+The post [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org/2026/12/28/top-10-2026/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
 ## [Keeping the EPA’s Public Record Online: Introducing EPA Archive Search](https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/)
 
-via Internet Archive Blog · 2026-12-23
+via Internet Archive Blog · 2026-12-23, updated 2026-12-28
 
 The EPA plans to remove online records; the Internet Archive has preserved this valuable scientific and public-interest content and made it available via the Wayback Machine. The new EPA Archive \[…\]
 
@@ -42,7 +58,7 @@ This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Di
 
 ## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-23
+via Internet Archive Blog · 2026-12-21, updated 2026-12-28
 
 As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
 
@@ -50,7 +66,7 @@ The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler 
 
 ## [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-23
+via Internet Archive Blog · 2026-12-21, updated 2026-12-28
 
 The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
 
@@ -295,7 +311,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-28
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-29
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -341,7 +357,7 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-28
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-29
 
 A monthly guide to writing on records, evidence and AI
 
@@ -534,7 +550,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-28
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-29
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -548,7 +564,7 @@ The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-i
 
 ## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
 
-via Internet Archive Blog · 2026-12-14, updated 2026-12-23
+via Internet Archive Blog · 2026-12-14, updated 2026-12-28
 
 When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
 
@@ -594,7 +610,7 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-28
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-29
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
@@ -801,7 +817,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-28
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-29
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -875,7 +891,7 @@ Much of the repository community works together through video calls, mailing lis
 
 ## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
 
-via Internet Archive Blog · 2026-12-09, updated 2026-12-23
+via Internet Archive Blog · 2026-12-09, updated 2026-12-28
 
 Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
 
@@ -1014,66 +1030,4 @@ Group photo at the Crossref Cape Town event.
 We also heard about the value of collaboration: connecting universities, publishers, libraries, infrastructure providers and other organisations to share knowledge, resources and solutions. Participants also valued practical workshops, opportunities to learn from other organisations, regional communities of practice, and greater support around metadata quality and publishing workflows.
 
 Thank you to everyone who joined us in Pretoria and Cape Town, shared their experiences, asked questions and contributed to the discussions. We’re grateful to our speakers and local partners for helping make these events possible.
-
-## [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/)
-
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-17
-
-Last Updated on December 11, 2026, 11:55 am ET The ARL Daily Intelligence is the trusted source of news and analysis for library leaders and advocates. Released Monday through Thursday, the ARL Daily...
-
-The post [ARL Daily Intelligence (December 7–10)](https://www.arl.org/daily-intelligence/arl-daily-intelligence-december-7-10/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/)
-
-via Internet Archive Blog · 2026-12-07, updated 2026-12-23
-
-In 2027, the films Frankenstein and Dracula (1931) will enter the public domain in the United States. The sharp-minded reader might wonder: aren’t these already in the public domain? Well, \[…\]
-
-The post [Are Frankenstein and Dracula in the Public Domain?](https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
-
-## [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/)
-
-via Association of Research Libraries News · 2026-12-07, updated 2026-12-17
-
-Last Updated on December 15, 2026, 12:35 pm ET On December 7, the Library Copyright Alliance (ARL and ALA), together with the American Council of the Blind, the American Foundation...
-
-The post [Library Copyright Alliance and Disability Rights Groups Advocate for Copyright Regulations to Facilitate Accessibility](https://www.arl.org/blog/library-copyright-alliance-and-disability-rights-groups-advocate-for-copyright-regulations-to-facilitate-accessibility/) appeared first on [Association of Research Libraries](https://www.arl.org).
-
-## [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
-
-via SciELO in Perspective · 2026-12-07, updated 2026-12-11
-
-Contradicting good practice guidelines issued by scientific societies and publishers regarding the use of Artificial Intelligence (AI) in scholarly communication, a recent study by researchers at Harvard University demonstrates that AI-conducted peer review is of higher quality than human peer review across all the aspects assessed and all fields of knowledge. The article discusses how these findings may affect the editorial policies of scientific journals, increase the speed and quality of publishing, and advance scientific research. …[Read More →](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/)
-
-The post [AI-conducted peer review surpasses the best human reviews](https://blog.scielo.org/en/2026/12/07/ai-conducted-peer-review-surpasses-the-best-human-reviews/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
-
-## [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/)
-
-via Library Jounral · 2026-12-07, updated 2026-12-16
-
-Here’s the Full Text of Today’s Announcement From NYPL: The New York Public Library for the Performing Arts announced today the acquisition of a major collection of historical archival materials from the estate of jazz legend Miles Davis. Once processed, these materials will become accessible to the public for free for the first time ever. \[…\]
-
-The post [Musicians: The New York Public Library for the Performing Arts Acquires Landmark Archival Collection from the Miles Davis Estate](https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/)
-
-via Library Jounral · 2026-12-07, updated 2026-12-14
-
-Official Announcement Two Reports From WHYY The Wilmington Public Library has been a fixture in downtown’s Rodney Square for more than a century, but now it’s about to occupy a special place in the American landscape. The iconic 48,000-square-foot stone edifice with towering exterior and interior columns will soon be transformed into the presidential library \[…\]
-
-The post [Biden’s Presidential Center to Be Housed at Wilmington Public Library](https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Surfacing Memories of the Early Internet In Our Web Archives](https://blogs.loc.gov/thesignal/2026/12/surfacing-memories-of-the-early-internet-in-our-web-archives/)
-
-via Library of Congress · 2026-12-07, updated 2026-12-22
-
-In this guest post by Digital Collection Specialist Amanda Lehman, learn about examples of National Book Festival attendees' early Internet memories found in the Library's web archives.
-
-## [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/)
-
-via Scholarly Kitchen · 2026-12-07, updated 2026-12-18
-
-It's that time of year again, as we we pause to look back on our favorite books, music, movies, and other cultural expressions we encountered in 2026.
-
-The post [Chefs’ Selections: Best Media Enjoyed in 2026](https://scholarlykitchen.sspnet.org/2026/12/07/chefs-selections-best-media-enjoyed-in-2026/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
 
