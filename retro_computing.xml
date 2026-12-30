@@ -5,10 +5,52 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>29 Dec 26 06:56 -0800</lastBuildDate>
+    <lastBuildDate>30 Dec 26 07:02 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Version 3.00 of TimeZones is now available</title>
+      <link>https://www.riscository.com/2026/timezones-3-00/</link>
+      <description>
+        <![CDATA[Some two years after its last release, when it hit version 2.00, a new version of TimeZones has been released by Kevsoft, aka Kevin Wells. The main reason behind the update is that the application programmer interface (API) provider previously used by the software is no longer active, meaning a new one had to be built into the application. With version 3.00, therefore, the software makes use of the API provided by Time Now. Another change Kevin has made with this version is to increase the number of time zones&#8230;]]>
+      </description>
+      <source:markdown>Some two years after its last release, when it hit version 2.00, a new version of TimeZones has been released by Kevsoft, aka Kevin Wells. The main reason behind the update is that the application programmer interface (API) provider previously used by the software is no longer active, meaning a new one had to be built into the application. With version 3.00, therefore, the software makes use of the API provided by Time Now. Another change Kevin has made with this version is to increase the number of time zones…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11173</guid>
+      <category>Software</category>
+      <category>TimeZones</category>
+      <pubDate>Wed, 30 Dec 2026 14:38:23 +0000</pubDate>
+    </item>    <item>
+      <title>Costa GUI for DOS</title>
+      <link>https://sourceforge.net/p/freedos/news/2026/12/costa-gui-for-dos/</link>
+      <description>
+        <![CDATA[<div class="markdown_content"><p>Costa is a small and lightweight application which runs on top of MS-DOS or compatible operating systems. It replaces the DOS-prompt with a clean, user-friendly interface - a so-called GUI (Graphical User Interface). Costa comes packed with a bunch of useful accessories and can be used with or without a mouse. The developer recently released version 2.0, rewritten in Turbo Pascal with some inline Assembly. "Previously, it was written in BASIC, but I wanted to squeeze out more performance and to reduce the system requirements. The size of Costa on disk has been almost cut in half as a result of the rewrite, and it runs noticeably faster." Find it at the <a href="https://costa.jacobpalm.dk/" rel="nofollow">Costa GUI</a> website.</p></div>]]>
+      </description>
+      <source:markdown>Costa is a small and lightweight application which runs on top of MS-DOS or compatible operating systems. It replaces the DOS-prompt with a clean, user-friendly interface - a so-called GUI (Graphical User Interface). Costa comes packed with a bunch of useful accessories and can be used with or without a mouse. The developer recently released version 2.0, rewritten in Turbo Pascal with some inline Assembly. &#34;Previously, it was written in BASIC, but I wanted to squeeze out more performance and to reduce the system requirements. The size of Costa on disk has been almost cut in half as a result of the rewrite, and it runs noticeably faster.&#34; Find it at the [Costa GUI](https://costa.jacobpalm.dk/) website.</source:markdown>
+      <dc:creator>Jim Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://sourceforge.netedd859d1cf26d6a7cf9603c0323426df590fde7b</guid>
+      <pubDate>Tue, 29 Dec 2026 23:50:33 +0000</pubDate>
+    </item>    <item>
+      <title>b.log 2026/12/29 - Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.</title>
+      <link>https://heyrick.eu/blog/entry/20261229</link>
+      <description>
+        <![CDATA[Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.]]>
+      </description>
+      <source:markdown>Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 20:45:37 +0000</pubDate>
+    </item>    <item>
+      <title>Repositories KIM-1 related</title>
+      <link>http://retro.hansotten.nl/repositories-kim-1-related/</link>
+      <description>
+        <![CDATA[On my github repositories I have added the original commented sources and binaries of chess programs for the KIM-1: Besides the original user interface a front end for a VT100 capable serial TTY terminal has been added, that offers a user friendly input with standard chess notation and a chess board. &#8211; MICROCHESS &#8211; QCHESS [&#8230;]]]>
+      </description>
+      <source:markdown>On my github repositories I have added the original commented sources and binaries of chess programs for the KIM-1: Besides the original user interface a front end for a VT100 capable serial TTY terminal has been added, that offers a user friendly input with standard chess notation and a chess board. – MICROCHESS – QCHESS \[…\]</source:markdown>
+      <dc:creator>hanso</dc:creator>
+      <guid isPermaLink="false">cid://http://retro.hansotten.nl/?p=22972</guid>
+      <category>6502</category>
+      <pubDate>Tue, 29 Dec 2026 14:54:32 +0000</pubDate>
+    </item>    <item>
       <title>b.log 2026/12/27 - Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.</title>
       <link>https://heyrick.eu/blog/entry/20261227</link>
       <description>
@@ -1491,15 +1533,6 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
       <guid isPermaLink="false">cid://https://www.c64os.com/post?p=140</guid>
       <category>Hardware</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>RISC OS &#39;Advent&#39; Calendar 2026 - RISCOSbits brings some &#39;gadgets&#39; to your Pi</title>
-      <link>http://www.iconbar.com/comments/rss/news2439.html</link>
-      <description>
-        <![CDATA[Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).]]>
-      </description>
-      <source:markdown>Many thanks to Andy for some really useful additions to your Raspberry Pi. (It&#39;s not too late to send us yours).</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2439.html</guid>
-      <pubDate>Tue, 08 Dec 2026 07:47:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

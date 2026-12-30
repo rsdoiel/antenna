@@ -1,18 +1,36 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Tue, 29 Dec 2026 14:00:00 GMT
+pubDate: Wed, 30 Dec 2026 09:00:00 GMT
 aggregateOf: "libraries.md"
-dateModified: Tue, 29 Dec 2026 14:55:11 GMT
-itemCount: 91
+dateModified: Wed, 30 Dec 2026 15:00:50 GMT
+itemCount: 88
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [Remixing Culture](https://archive.org/details/future-knowledge-episode-49)
+
+via Future Knowledge Podcast · 2026-12-30
+
+For artists and creators, the public domain offers a chance to reinterpret the culture we share—to make it strange, funny, unexpected, or entirely their own. In this live discussion, cartoonist Alec Robbins, creator of Mr. Boop, and librarian and author Liz Gotauco of F\*d Up Fairytales explore remixing familiar characters and stories with copyright expert Meredith Rose of Public Knowledge.
+
+This conversation was recorded on 11/12/2026. Watch the full video recording at: [https://archive.org/details/remix-culture](https://archive.org/details/remix-culture)
+
+Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)
+
+## [New Journal Article: “The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers”](https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/)
+
+via Library Jounral · 2026-12-29
+
+The article linked below was recently published by Learned Publishing. Title The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers Authors Yue Ma University of Chinese Academy of Sciences, Beijing, China Science Press, Beijing, China Kaiyue Deng Institutes of Science and Development, Chinese Academy of Sciences, Beijing, \[…\]
+
+The post [New Journal Article: “The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers”](https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
 ## [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https://blog.archive.org/2026/12/29/meet-the-lockette/)
 
-via Internet Archive Blog · 2026-12-29, updated 2026-12-28
+via Internet Archive Blog · 2026-12-29
 
 Every January, the Internet Archive celebrates the new creative works entering the public domain in the United States. And for the past few years, one character has been along for \[…\]
 
@@ -20,7 +38,7 @@ The post [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https:
 
 ## [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org/2026/12/28/top-10-2026/)
 
-via Internet Archive Blog · 2026-12-28
+via Internet Archive Blog · 2026-12-28, updated 2026-12-29
 
 From news organizations limiting access to the Wayback Machine to the disappearance of government data, 2026 offered plenty of reminders of why the web needs to be preserved. The following \[…\]
 
@@ -28,7 +46,7 @@ The post [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org
 
 ## [Keeping the EPA’s Public Record Online: Introducing EPA Archive Search](https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/)
 
-via Internet Archive Blog · 2026-12-23, updated 2026-12-28
+via Internet Archive Blog · 2026-12-23, updated 2026-12-29
 
 The EPA plans to remove online records; the Internet Archive has preserved this valuable scientific and public-interest content and made it available via the Wayback Machine. The new EPA Archive \[…\]
 
@@ -36,7 +54,7 @@ The post [Keeping the EPA’s Public Record Online: Introducing EPA Archive Sear
 
 ## [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries (ITAL) is Now Available Online](https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/)
 
-via Library Jounral · 2026-12-22
+via Library Jounral · 2026-12-22, updated 2026-12-29
 
 A new issue (Vol. 45 No. 4 (2026)) of Information Technology and Libraries (ITAL) has been published and available online. ITAL is a, “peer-reviewed, open-access journal of ALA’s Core Division, ITALAs a peer-reviewed, open-access journal of ALA’s Core Division” Table of Contents EDITORIALS Letter from the Editors December 2026 Kenneth J. Varnum, Joanna DiPasquale FROM \[…\]
 
@@ -44,7 +62,7 @@ The post [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries 
 
 ## [USAID, Rebuilt: Another New Resource From The Internet Archive’s Wayback Machine Labs](https://www.infodocket.com/2026/12/22/usaid-rebuilt-another-new-resource-from-the-internet-archives-wayback-machine-labs/)
 
-via Library Jounral · 2026-12-22
+via Library Jounral · 2026-12-22, updated 2026-12-29
 
 Recently, we posted about the release of EPA Archive Search from The Internet Archive’s Wayback Labs. It’s one of the many tools Mark Graham and The Wayback Machine’s team have developed and made available during 2026.  Another recently released resource (it’s actually a collection of many resources) from Wayback Labs is USAID \[U.S. Agency for \[…\]
 
@@ -58,7 +76,7 @@ This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Di
 
 ## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-28
+via Internet Archive Blog · 2026-12-21, updated 2026-12-29
 
 As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
 
@@ -66,7 +84,7 @@ The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler 
 
 ## [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-28
+via Internet Archive Blog · 2026-12-21, updated 2026-12-29
 
 The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
 
@@ -74,7 +92,7 @@ The post [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026
 
 ## [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/)
 
-via Library Jounral · 2026-12-21, updated 2026-12-22
+via Library Jounral · 2026-12-21, updated 2026-12-29
 
 From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from \[…\]
 
@@ -100,7 +118,7 @@ Over the coming three months the organizational infrastructure of the new associ
 
 As always, please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments about the new Rogue Scholar membership organization. Rogue Scholar wishes everyone a peaceful holiday season and a wonderful start into the year 2027.
 
-### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/%5C#references)
+### References
 
 Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
 
@@ -311,7 +329,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-29
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-30
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -357,13 +375,13 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-29
+via The Meta Archivist blog · 2026-12-16, updated 2026-12-30
 
 A monthly guide to writing on records, evidence and AI
 
 ## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
 
-via Library Jounral · 2026-12-16, updated 2026-12-22
+via Library Jounral · 2026-12-16, updated 2026-12-29
 
 Note: The EPA’s archive site will be taken offline on December 31, 2026.  EPA Archive Search from the Internet Archive’s Wayback Labs provides access by page title, name, and web address to over 2.5 million EPA web pages. Additionally. over 2.4 million can also be searched by the text found on the web page or \[…\]
 
@@ -379,7 +397,7 @@ The post [All Hands, No Judgment: Is AI Really a Team Member?](https://scholarly
 
 ## [Legal Risks in Web Preservation](https://archive.org/details/future-knowledge-episode-48)
 
-via Future Knowledge Podcast · 2026-12-16
+via Future Knowledge Podcast · 2026-12-16, updated 2026-12-30
 
 The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content is accessed and reused, libraries, archives, and researchers face growing legal and practical challenges to preserving the web.
 
@@ -550,7 +568,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-29
+via The Meta Archivist blog · 2026-12-14, updated 2026-12-30
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -564,7 +582,7 @@ The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-i
 
 ## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
 
-via Internet Archive Blog · 2026-12-14, updated 2026-12-28
+via Internet Archive Blog · 2026-12-14, updated 2026-12-29
 
 When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
 
@@ -572,7 +590,7 @@ The post [Coming January 1: A Culinary Classic Enters the Public Domain](https:/
 
 ## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-22
+via Library Jounral · 2026-12-14, updated 2026-12-29
 
 The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
 
@@ -588,7 +606,7 @@ The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-cont
 
 ## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-22
+via Library Jounral · 2026-12-14, updated 2026-12-29
 
 From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
 
@@ -610,13 +628,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-29
+via The Meta Archivist blog · 2026-12-12, updated 2026-12-30
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-22
+via Library Jounral · 2026-12-11, updated 2026-12-29
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -634,7 +652,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-22
+via Library Jounral · 2026-12-11, updated 2026-12-29
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -743,7 +761,7 @@ Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.o
 
 ## [Rogue Scholar remaining challenges for 2027](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog · 2026-12-10, updated 2026-12-21
+via Front Matter Blog · 2026-12-10
 
 Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
 
@@ -775,7 +793,7 @@ In the General Assembly next Wednesday I will describe these four challenges in 
 
 Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
 
-### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#references)
+### References
 
 Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
 
@@ -817,7 +835,7 @@ The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](http
 
 ## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-29
+via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-30
 
 A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
 
@@ -891,7 +909,7 @@ Much of the repository community works together through video calls, mailing lis
 
 ## [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/)
 
-via Internet Archive Blog · 2026-12-09, updated 2026-12-28
+via Internet Archive Blog · 2026-12-09, updated 2026-12-29
 
 Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
 
@@ -899,7 +917,7 @@ The post [Celebrate “The Joy of the Public Domain” with the Internet Archive
 
 ## [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/)
 
-via Library Jounral · 2026-12-09, updated 2026-12-22
+via Library Jounral · 2026-12-09, updated 2026-12-29
 
 From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
 
@@ -964,70 +982,4 @@ The Agence Nationale de la Recherche (ANR, French National Research Agency) is t
 ### About Crossref
 
 Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.
-
-## [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/)
-
-via Library Jounral · 2026-12-08, updated 2026-12-21
-
-From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
-
-The post [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/)
-
-via Ithaka S+R · 2026-12-08, updated 2026-12-17
-
-For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.
-
-The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/)
-
-via Library Jounral · 2026-12-08, updated 2026-12-21
-
-New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
-
-The post [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
-
-## [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/)
-
-via Scholarly Kitchen · 2026-12-08, updated 2026-12-18
-
-AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
-
-The post [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [Connecting with South Africa’s scholarly community](https://www.crossref.org/blog/connecting-with-south-africas-scholarly-community/)
-
-via Crossref Blog · 2026-12-08
-
-Last month we met with our community at events in Pretoria and Cape Town. During those two events, we spent time engaging with the South African scholarly publishing community on practical deep-dives into record registration tools, troubleshooting, developments at Crossref, and more. Participants represented universities, publishing organisations, repositories, and other parts of the scholarly ecosystem, including new members who travelled across the country to join us.
-
-The events were an opportunity to connect in person, share experiences, explore Crossref services and initiatives, and discuss how we can work together to strengthen research visibility, discoverability, and participation in open scholarly infrastructure.
-
-The programme explored Crossref services and developments, metadata practices, metadata retrieval, and opportunities to make better use of Crossref’s infrastructure. Participants also got a sneak peek at developments underway at Crossref, including improvements to our interfaces and metadata schemas.
-
-We were pleased to hear from guest speakers Kylie van Zyl and Trudie Erasmus from [African Journals Online (AJOL)](https://www.ajol.info/index.php/ajol), Ina Smith from the [Academy of Science of South Africa (ASSAf)](https://www.assaf.org.za/), Erika Janse van Rensburg from [Sabinet](https://sabinet.co.za/), and Wesley Barry from [TENET](https://www.tenet.ac.za/), who voiced the perspectives from across South Africa’s scholarly publishing and research infrastructure landscape.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/sa-photo-collage.png)
-
-Crossref members in South Africa sharing their experiences during the events in Cape Town and Pretoria.
-
-Their presentations highlighted different ways organisations are contributing to a stronger research ecosystem. From AJOL’s work in supporting African journals and improving their discoverability, to ASSAf’s focus on improving metadata quality, and Sabinet sharing the lessons learned as a sponsoring member, each offered a view point on the infrastructure and services that underpin scholarly communication. TENET also illustrated how persistent identifiers such as DOIs, ROR and ORCID IDs can connect researchers, institutions, and their published outputs.
-
-Beyond the presentations, our local engagements are also opportunities for members to collectively reflect on their journey with Crossref and share what is working well in their organisations, where processes could be simplified, and where there are opportunities for greater collaboration.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/crossref-pretoria.jpg)
-
-Group photo at the Crossref Pretoria event.
-
-Conversations highlighted the importance of good metadata, automation, reliable publishing workflows and practical support. Participants shared experiences with DOI registration, OJS integrations, metadata corrections, reference linking, discoverability, indexing and maintaining content over time.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/crossref-capetown.jpg)
-
-Group photo at the Crossref Cape Town event.
-
-We also heard about the value of collaboration: connecting universities, publishers, libraries, infrastructure providers and other organisations to share knowledge, resources and solutions. Participants also valued practical workshops, opportunities to learn from other organisations, regional communities of practice, and greater support around metadata quality and publishing workflows.
-
-Thank you to everyone who joined us in Pretoria and Cape Town, shared their experiences, asked questions and contributed to the discussions. We’re grateful to our speakers and local partners for helping make these events possible.
 

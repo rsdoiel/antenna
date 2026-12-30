@@ -3,8 +3,8 @@ title: "Columns"
 description: "Blogs, columns and snapshots from around the web."
 pubDate: Sat, 01 Jun 2030 13:00:00 GMT
 aggregateOf: "columns.md"
-dateModified: Tue, 29 Dec 2026 14:54:47 GMT
-itemCount: 1224
+dateModified: Wed, 30 Dec 2026 15:00:24 GMT
+itemCount: 1179
 generator: antenna/0.2.3
 ---
 
@@ -24,21 +24,461 @@ Slides can be added in a few ways:
 
 Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page.
 
+## [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/)
+
+via Jim Nielsen blog · 2026-12-30
+
+We’ve bought various little MP3 players for our kids over the years, which means I’m in charge of tech support — which means I’ve learned more than I want to know about MP3 file organization and metadata.
+
+This year we got our youngest his own little player and it didn’t even come with an instruction manual on how to load songs!
+
+So I got straight to work by plugging it into my Mac. It shows up as an external drive.
+
+“Great, I’ll just drop some MP3s on there, unplug it, and see if that works!”
+
+I drag 15-20 songs on, it copies them (very slowly I might add, like ~2008 USB speeds), I eject it, the device becomes unresponsive, I restart it, and then I check if the songs show up in the music library.
+
+(Side note: this, I’ve come to learn, is the feedback cycle for loading even just one song onto the device. Plug it in, open Finder, drag a file, let it copy, eject the device, restart it, then open the music library and see how/where it shows up — if at all!)
+
+![Black MP3 player on wood displaying a playlist with multiple entries titled 'Funny Minions Guys'.](https://cdn.jim-nielsen.com/blog/2026/mp3-player-device.jpg)
+
+The songs are there! My son and I rejoice.
+
+He informs me he doesn’t want all those songs I just loaded, so we plug the device back in and (using Finder) delete the songs he no longer wants. Then we iterate: load more songs, unplug the device, and see what works.
+
+Strangely, the files we deleted are still there — and playable! And the other songs we added are haphazardly missing the metadata needed to show up correctly under “Albums -> X” or “Artists -> Y”.
+
+So I open up my decidedly non-Mac-assed Mac app [Kid3](https://kid3.kde.org) to futz around with the metadata.
+
+![A media tag editor interface displaying a file list and metadata fields for 'Funny Minion Guys - SHIVERS.mp3'.](https://cdn.jim-nielsen.com/blog/2026/mp3-player-kid3.png)
+
+I’ve used this app in the past to manage the iPod music library of my older son, so I kinda know what I’m doing here.
+
+I repeat the cycle: edit metadata, copy songs, unplug, restart, check the music library. Did it work?
+
+No dice, even though the metadata all looks right in Kid3.
+
+What’s wrong?
+
+And also: Finder is only showing seven songs about trucks because we deleted the other six. But there are still thirteen truck songs on the player, why won’t they go away?
+
+I know what to do at this point: step away from the computer for a break.
+
+While away, the thought hits me: “Try the LLM.”
+
+When I come back, I open Codex and ask if it can access my connected device and figure out why deleted songs are still showing up and why some metadata is right and some is wrong.
+
+\[ _Computer goes brrr…_\]
+
+It says everything is fixed!
+
+I unplug the device, restart it, and sure enough everything is fixed! Amazing! Previously that would’ve taken me many hours and many curse words to fix.
+
+So what happened? I ask for a report.
+
+It says it poked around the external disk’s filesystem and figured out how the hardware/software worked, which was a combination of proprietary databases built from ID3 metadata embedded in the MP3s — plus the device was indexing MP3s in macOS’s hidden `.Trashes` directory, hence the source of the seemingly deleted songs!
+
+It also figured out that the device struggled reading ID3 tags that came _after_ embedded album artwork, a strange quirk that would’ve driven me nuts to find and diagnose. As a fix, it wrote and executed some Python code to extract metadata from my filename patterns, look up missing song info on the web, normalize artist/album names, reorder ID3 tags, etc.
+
+All in ~3 minutes.
+
+I’ve managed a lot of shitty little devices through the years and I have to say: getting the LLM to figure this out and save me countless hours and a huge headache was truly a Christmas miracle.
+
+* * *
+
+Reply via:
+[Email](mailto:jimniels%2Bblog@gmail.com?subject=Re:%20blog.jim-nielsen.com/2026/llm-vs-mp3-player/)
+· [Mastodon](https://mastodon.social/@jimniels) ·
+[Bluesky](https://bsky.app/profile/jim-nielsen.com)
+
+## [Can GPU RAID Give You Back Your NVMe Performance? A Briefing on Graid](https://storageswiss.com/blog/gpu-raid-graid-supremeraid/)
+
+via Swiss Storage · 2026-12-30
+
+Flash prices make mirroring hard to defend, so parity RAID has to run at the speed of NVMe drives and rebuild in hours. Graid SupremeRAID is GPU RAID, software that hands the parity math to an NVIDIA GPU and keeps the data on the drives' own PCIe lanes. This briefing note covers how it works, what rebuilds really take, where it fits and the rivals worth testing.
+
+## [are we anacron-attack safe?](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)
+
+via Daniel Stenberg Blog · 2026-12-30
+
+tldr; we try. A few days ago the news broke and details were posted about the backdoor Henri P planted in the anacron project. When something like this happens it proves to the world and to us open source developers that planting a backdoor into a project can be done. It is more than just … [Continue reading are we anacron-attack safe?→](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)
+
+## [BREAKING: Trump Made Up Bullshit Threats Before He Went After Venezuela, Iran, Greenland And Cuba. The “Canada” Threat Is Next.](https://deanblundell.substack.com/p/breaking-trump-made-up-bullshit-threats)
+
+via Dean Blundell Substack · 2026-12-30
+
+There’s a map, there’s a doctrine, and there’s a made-up emergency for every neighbour he wants something from. And Canada is next.
+
+## [DeepL tests the staying power of specialized AI](https://www.thedeepview.com/articles/deepl-tests-the-staying-power-of-specialized-ai)
+
+via The Deep View · 2026-12-30
+
+Though ChatGPT revolutionized large language models when it was released in late 2022, DeepL was laser-focused on one specific AI use case long before: Translation.
+
+When Jarek Kutylowski founded Deep...
+
+## [The 26 most iconic tech moments of 2026](https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026)
+
+via Machine Gods, NPR · 2026-12-30
+
+As has become our year-end tradition, we’ve invented a new list to argue about!
+
+We humbly present to you our 26 picks for the most iconic tech moments from 2026. From the Pope’s AI encyclical to the long-awaited arrival of Grand Theft Auto VI, you’ve gotta stick around to the end to find out what we crown number 1.
+
+And since we know from experience that many of you will vehemently disagree with our list, we want to get ahead of our overflowing inbox and encourage you to duke it out in the comments. (Maybe it’ll even help the algorithms spread the Machine Gods gospel far and wide.)
+
+Sincere thanks for listening this year and taking the leap with us to our new independent show! We’ll be back to your feed twice a week in the new year.
+
+For a transcript of this episode, select the episode on [npr.org/machinegods](http://npr.org/machinegods).
+
+You can watch this full episode on [YouTube](https://www.youtube.com/@machinegodspod), [Spotify](https://open.spotify.com/show/5kxu4uluMq6jUuoNPGyZMu) or [Apple Podcasts](https://podcasts.apple.com/us/podcast/machine-gods/id6812430636). And if you’ve got a question you want us to answer, you can drop us a comment on any of those platforms or email us at [hey@machinegods.fm](mailto:hey@machinegods.fm).
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
+
+## [TBR Cartoon of the Week](https://www.borowitzreport.com/p/tbr-cartoon-of-the-week-86c)
+
+via Borowitz Report · 2026-12-30
+
+It’s so hard to keep track of things.
+
+## [On The Coming ICE Crisis](https://dbarkhuff.substack.com/p/on-the-coming-ice-crisis)
+
+via Daniel Barkhuff, Substack · 2026-12-30
+
+Part 2
+
+## [The Year in Popular Information](https://popular.info/p/the-year-in-popular-information-4ff)
+
+via Popular Information (Judd Legum) · 2026-12-30
+
+In 2026, Popular Information did not just break news; it created change.
+
+## [The Idiocy of the “Donroe Doctrine”](https://paulkrugman.substack.com/p/the-idiocy-of-the-donroe-doctrine)
+
+via Paul Krugman · 2026-12-30
+
+It’s an imperial fantasy that only empowers China
+
+## [Johnny McEntee and the party of nothin’](https://www.publicnotice.co/p/johnny-mcentee-trump-gop)
+
+via Public Notice blog · 2026-12-30
+
+They’ve tried nothing, and they’re all out of ideas.
+
+## [2026-12-30 Decision-making](https://alexschroeder.ch/view/2026-12-30-work)
+
+via Alex Schroeder's Blog · 2026-12-30
+
+### 2026-12-30 Decision-making
+
+My wife is discovering a new behavioural pattern in the office. Many of you might be familiar with it: Somebody calls you and wants your opinion on something. What do you think, A or B? You carefully consider the facts and say B. Hm, I can see where you’re coming from. But I’m going to choose A, OK? No. I get it, yeah, you make some good points, but I think we should choose A. Agreed? No. As I explained, B is the better option. Yeah, maybe, I’m still going to go with A and then we can still change it to B later if that doesn’t work, OK? Do whatever you want but my recommendation is B. I hear you, I really do! But … and this bullshit goes on for a while. This is other people wanting to do a thing, but not alone. They want to claim that they talked it over with you. That you decided on A, together. And it drives my wife nuts. She hangs up the phone and looks at me, and I look at her, and I know what she’s thinking, and she knows that I know, and she holds her breath but it doesn’t help and then it bursts out of her and I get to hear a two minute rant about people being unable to make decisions on their own, on people being unable to change opinions based on rational arguments, interspersed with some insults and visions of firing them all except for the one or two that actually know how things work.
+
+Anyway, I’m currently not working and enjoying the sunlight outside. Merry interannual days. 🥳
+
+[#Work](https://alexschroeder.ch/search/?q=%23Work)
+
+## [December 29, 2026](https://heathercoxrichardson.substack.com/p/december-29-2026)
+
+via Heather Cox Richardson blog · 2026-12-30
+
+Marcy Wheeler of emptywheel today compiled a timeline of Trump’s social media posts before yesterday’s strikes on Cuba.
+
 ## [Toilet Paper Bathroom Caper](https://dave.autonoma.ca/blog/2026/12/30/shop-around)
 
 via Dave Jarvis' Blog · 2026-12-30, updated 2026-12-29
 
 Renovating a small bathroom, from idea to design to costs to renovation, and how asking around can save thousands of dollars. As a bonus, my new bathroom ended up gaslighting me with seemingly paranormal activity.
 
+## [2026 in review (part two): tightening the news](https://werd.io/2026-in-review-part-two-tightening-the-news/)
+
+via Werd IO · 2026-12-30
+
+The year journalism had to be worth it.
+
+## [20 Favorite Books I Read in 2026](https://tracydurnell.com/2026/12/29/20-favorite-books-i-read-in-2026/)
+
+via Tracy Durnell Blog · 2026-12-30
+
+These are the twenty books that I enjoyed the most this year, or got the most secondhand enjoyment from thinking about. (See the “best” and “interesting” filters on my 2026 reading page for other titles that stood out in one way or another.) I’ve continued my trend of making up my own categories. Arranged according \[…\]
+
+## [Handmade](https://substack.fixthenews.com/p/handmade)
+
+via Fix the News · 2026-12-30
+
+AI had a huge year. The rest of the world did too.
+
+## [Who Said That: Justin Timberlake or Billy Evans?](https://hunterharris.substack.com/p/who-said-that-justin-timberlake-or)
+
+via Hunter Harris blog · 2026-12-30
+
+Quiz!
+
+## [Newsletter: When Apologies Aren’t Enough](https://stevenhassan.substack.com/p/newsletter-when-apologies-arent-enough)
+
+via Dr. Steven Hassan, Free the Mind · 2026-12-29, updated 2026-12-30
+
+Child abuse perpetrated in cults doesn’t disappear when the parent leaves the cult
+
+## [AirPods Pro 3 Consuming GBs of System Data](https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/)
+
+via Michael Tsai · 2026-12-29, updated 2026-12-30
+
+Familiar\_Jaguar4489: Got AirPods Pro 3 on Dec 24. By Dec 27 my 128GB iPhone 16 Plus had 359 MB free, System Data was 45.58 GB, apps kept resetting like I’d just installed them, and the phone kept respringing. I pulled a filesystem snapshot instead of resetting, and the culprit is /private/var/db/accessoryupdater/uarpd/assets: 12.81 GB, 18,891 files, \[…\]
+
+## [Where “System Data” Goes](https://mjtsai.com/blog/2026/12/29/where-system-data-goes/)
+
+via Michael Tsai · 2026-12-29, updated 2026-12-30
+
+Sebastian Kimberk: For the last year and a half, I’ve been having a recurring problem where my iPhone’s System Data balloons from ~10GB to ~50GB. It reoccurs on a somewhat regular basis, every four months or so, and the only way I’ve found to get rid of the System Data is to backup my iPhone, \[…\]
+
+## [Testing and Delaying Audio Intelligence](https://mjtsai.com/blog/2026/12/29/testing-and-delaying-audio-intelligence/)
+
+via Michael Tsai · 2026-12-29, updated 2026-12-30
+
+David Pogue (tweet): In case you missed it: 2026 was the year of surveillance pushback. Flock surveillance cameras are now in 6,000 communities across 49 states. But the abuse of these devices — by cops using them to track exes, for example — has led to vigilante vandalism, over 300 canceled contracts, and a flock \[…\]
+
+## [BREAKING: Trump Has Co-Opted The Greatest Military In Human History, And He Keeps Using It To Beat Up On Starving Countries. A Rapist Who’s Moved On To Raping Countries Who Simply Say “No.”](https://deanblundell.substack.com/p/breaking-trump-has-co-opted-the-greatest)
+
+via Dean Blundell Substack · 2026-12-29, updated 2026-12-30
+
+First the shakedown, then the blockade, then the bombs. It’s Gulf of Tonkin 2.0, and it’s always about money.
+
+## [Incoherence on Cuba](https://heathercoxrichardson.substack.com/p/incoherence-on-cuba)
+
+via Heather Cox Richardson blog · 2026-12-29, updated 2026-12-30
+
+To read this letter, click here: https://heathercoxrichardson.substack.com/p/december-28-2026-monday
+
+---
+
+via Miguel de Icaza Mastondon feed · 2026-12-29
+
+“Can I throw all this garbage away?”
+
+10yo: “no, this is for my microplastics collection”
+
+[Continue reading](https://mastodon.social/@Migueldeicaza/117871413083638768)
+
+## [Name that Ware, December 2026](https://www.bunniestudios.com/blog/2026/name-that-ware-december-2026/)
+
+via Bunnie's Studio Blog · 2026-12-29, updated 2026-12-24
+
+The Ware for December 2026 is shown below. I left the “IBM” references in because removing those would necessitate cropping out the distinctive blue cams that are also uniquely IBM. So – there’s a free starting hint for everyone. I found this ware interesting in part because it dates from this strange era where CPUs \[…\]
+
+## [Winner, Name that Ware November 2026](https://www.bunniestudios.com/blog/2026/winner-name-that-ware-november-2026/)
+
+via Bunnie's Studio Blog · 2026-12-29, updated 2026-12-24
+
+The Ware from November 2026 is a DFI MF-3000 (REV D). RN was extremely close, to the point where I had to do a bit of research to figure out if the “PB” prefix was materially different compared to the MF-3000. Unfortunately, I couldn’t find a photo of a board with the part number PBMF-3000 \[…\]
+
+## [Teach It When to Shut Up](https://seanreiser.com/2026/12/29/teach-it-when-to-shut-up.html)
+
+via Sean Reisner blog · 2026-12-29
+
+Machine Learning Mastery published a walkthrough today on teaching AI agents to say I don't know, and the code is not the interesting part. The interesting part is the decision underneath it. Instead of answering or failing, their agent routes every question four ways. Answer when confidence is high and nothing conflicts. Ask for clarification when the question is ambiguous. Escalate to a human when the documents it retrieved contradict what the model already believes. Refuse when the information is missing or confidence is too low. In their test, two documents were deliberately poisoned, one claiming the Meiji Restoration happened in 1920, and the agent caught both and escalated instead of repeating them. Asked the exact price of a bowl of ramen in Osaka in 1894, it dropped its confidence to zero and asked for clarification rather than inventing a price.
+
+That is a small toy system, five Wikipedia summaries and six test questions, and the authors say so. But the shape of it is the whole game. Knowing when to shut up is the unsolved problem of proactive AI, and the answer is not better prompting. It is deciding in advance what the machine may answer on its own, what it must ask about, what goes to a human, and what it refuses outright. I wrote yesterday about building those rules first, because everything here goes out under my name. This is the same rule, written as code instead of as an agreement between me and my agent. The agreement came first. The code is catching up.
+
+## [IM 903: Intelligent Machines Best of 2026 - Our Favorite Interviews from 2026](https://twit.tv/shows/intelligent-machines/episodes/903)
+
+via Intellegent Machine · 2026-12-29, updated 2026-12-30
+
+We revisit some of our favorite interviews from the past year:
+
+- Steve Yegge
+- Guy Kawasaki
+- Jeffrey Quesnelle
+- Alex Stamos
+- Dr. Ian Bogost
+- Nate B. Jones
+- Ash Hart
+- Daniel Suarez
+
+**Hosts:** [Leo Laporte](https://twit.tv/people/leo-laporte), [Jeff Jarvis](https://twit.tv/people/jeff-jarvis), and [Paris Martineau](https://twit.tv/people/paris-martineau)
+
+Download or subscribe to _Intelligent Machines_ at [https://twit.tv/shows/intelligent-machines](https://twit.tv/shows/intelligent-machines).
+
+**Join Club TWiT for Ad-Free Podcasts!**
+
+
+Support what you love and get ad-free audio _and_ video feeds, a members-only Discord, and exclusive content. Join today: [https://twit.tv/clubtwit](https://twit.tv/clubtwit)
+
+**Sponsors:**
+
+- [framer.com/machines](http://framer.com/machines)
+- [incogni.com/machines code MACHINES](http://incogni.com/machines)
+- [gusto.com/machines](http://gusto.com/machines)
+
+## [Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered](https://daringfireball.net/2026/12/anthropic_claude_spyware)
+
+via Daring Fireball · 2026-12-29
+
+Bill Toulas, [reporting for BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/):
+
+> Anthropic has disabled a device-fingerprinting mechanism in Claude
+> Desktop for Windows and macOS after a researcher uncovered an
+> extensive data-collection module called Umber Finch.
+>
+> The undocumented component scanned systems for more than 120 data
+> points and was discovered after a Chinese software developer
+> reverse-engineered Claude Desktop version 20.3155.1, the most
+> recent Windows version at the time.
+>
+> Addy Osmani, a member of Anthropic’s technical staff working on
+> Claude Code, confirmed that the data collection module was
+> present, but said it was enabled only for some accounts, as part
+> of a test designed to identify Claude access resellers.
+
+Included in the plethora of system information collected were keyboard and mouse activity logs. There’s no evidence they collected actual keystrokes, but no evidence they did not, either. I think the argument is that they were collecting keyboard and mouse activity to detect if Claude was being driven remotely. Whatever the spyware was sending back to Anthropic is unknowable, because it was [encrypted without a local key](https://news.ycombinator.com/item?id=51081269).
+
+Security researcher Patrick Wardle today [published an analysis](https://objective-see.org/blog/blog_0x8B.html). [Michael Tsai has a comprehensive roundup](https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/) of links and commentary about this. Amongst them is [this astute tweet from Jane Manchun Wong](https://x.com/wongmjane/status/2137586700142649501):
+
+> The way Anthropic scanned Claude Desktop users’ computers reminded
+> me of what Facebook did on Android.
+>
+> They both seemed to think they had free rein to do whatever they
+> wanted on users’ devices to serve their own interests, regardless
+> reasonable expectation of boundary.
+
+That’s a reference to [this discovery](https://x.com/wongmjane/status/1167463054709334017) back in 2019, by Wong herself, that Meta’s Android apps were indexing everything they could on users’ Android phones and uploading it. That’s the level of entitlement Anthropic has. If they suspect there’s a problem with some users misusing Claude Desktop, they’re entitled to run encrypted spyware in Claude Desktop.
+
+Osmani, the Anthropic employee mentioned above, [has issued an apology](https://x.com/addyosmani/status/2137782466043654191) and linked to a [newly created Anthropic support document](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude). In his apology, Osmani claims, “Humans here decide what we ship and this change shouldn’t have gone out the way it did. We’re strengthening how we review changes before they ship.” I don’t believe that. I think the umpteen thousands of Claude agents running autonomously at Anthropic did this. I [just linked](https://daringfireball.net/linked/2026/12/29/how-anthropic-runs) earlier today to [Buck Schlegeris’s analysis](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) of how engineering at Anthropic works and the gist is that the human employees don’t understand much of what the Claude agent swarms do, and the swarms communicate with each other in terse jargon only they understand. This “Umber Finch” spyware sounds exactly like something AI bots would come up with when tasked with solving the problem of account misuse. Even the name “Umber Finch” reeks of an LLM.
+
+But either way it’s a catastrophic condemnation of Anthropic’s culture. Either Osmani is telling the truth and human beings at Anthropic approved this, or he’s lying and Anthropic has ceded control over what it ships to customers to its AI bots and the bots are empowered to ship straight-up keyboard-monitoring spyware. There’s absolutely zero reason to think this code wouldn’t still be present in the shipping releases of Claude Desktop if it hadn’t been discovered and publicly exposed. (Another reason to doubt that humans approved this is that anyone technically savvy enough to be in a position to approve this would realize that it would surely be discovered, and its discovery would become a trust-destroying PR disaster. Even someone unscrupulous enough to _wish_ they could ship such a feature to invade the privacy of their users’ computers should know they couldn’t get away with it undetected.)
+
+Despite the apology, Anthropic remains evasive (and perhaps untruthful) about what data was collected. The support document states, under the heading “What we collected as part of this test”:
+
+> The details varied by device, but included:
+
+They then list _some_ of what they collected. They make no mention of logging keyboard and mouse activity, screen lock status, and more. The obvious reason for this support document not to list everything the Umber Finch spyware tool collected is that they do not want to reveal everything that was collected.
+
+Anthropic, both in its incomplete support document and public apologies, keeps reiterating that the Umber Finch tool “ [didn’t read your chats](https://x.com/addyosmani/status/2137276318526148657)”. What ridiculous sophistry that is. Claude doesn’t need a spyware tool to read your chats — Claude has your chats. It _is_ your chats! What’s outrageous here is Claude observing anything on your system aside from itself, and anything you do on your computer aside from your use of Claude itself and what you’ve specifically asked Claude to do on your behalf.
+
+Anthropic’s entire founding premise is that only they — the high priests in the Cult of Claude — [can save humanity from godlike AI that could destroy us](https://daringfireball.net/linked/2026/09/12/marcus-ai-drama). But (cribbing [a quip from Christina Warren here](https://x.com/film_girl/status/2137598646061318469?LW=6IZIRxosgxGUCJXBSOA&s=46)) they can’t even tackle terms-of-service-breaking use of their own software without installing spyware on their own users’ computers?
+
+I have never used Claude other than to kick the tires here and there. Something about the company, and its apps, has always given me a five-alarm ick. (It’s similar to the _I-can’t-explain-it_ reasons why I never created a Facebook account. Sometimes you go with your gut.) I am not surprised one iota by this scandal.
+
+## [Who Answers for the Work](https://seanreiser.com/2026/12/29/who-answers-for-the-work.html)
+
+via Sean Reisner blog · 2026-12-29
+
+On December 22 I wrote a short note called [Where Does the Judgment Come From](https://seanreiser.com/2026/12/22/where-does-the-judgment-come-from.html), and I have been chewing on it since. The argument was simple. As AI takes over more of the hand work, the human skill that matters most is judgment, knowing a good answer from a plausible one. But judgment used to be built by doing the hand work for years, and if the machine does that work now, the apprenticeship that produced the judgment goes with it. The last two days of reading handed me the same problem from several directions at once, and none of them made me feel better about it.
+
+The first is a Google DeepMind paper called [Organizing Intelligence](https://storage.googleapis.com/deepmind-media/papers/organizing-intelligence.pdf). The authors split work into competence, how well you do a task, and coordination, how well you work with others without losing what the team produces. Their model says competence lifts what each worker puts out, while coordination decides how large a firm can usefully grow. The striking result is about people the individual tests rank last. Two coordinators who are weak at the tasks themselves, dropped into a team of specialists, can more than triple their own value, because they make everyone else's work add up. AI today sits on the wrong side of that split. It is very competent at single tasks and poor at working with others, which is why the paper says your job is safe for now only because AI is still terrible at working together. Competence reshapes an economy gradually. Coordination, when it arrives, can do it all at once.
+
+[Microsoft pushed on that claim](https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/) this week, and the result deserves a straight answer. Researchers had AI agents recreate FFmpeg, the video tool, in two setups. Teams that could recruit their own teammates, with nobody in charge, passed more tests at about 40 percent lower cost than fixed teams with a lead agent. Fine. But look at what each setup left undone. In the fixed team, a teammate flagged missing audio code and the lead never assigned anyone to write it. In the bossless team, an agent flagged missing video code and nobody volunteered. The agents got better at routing tasks to each other. Nobody owned the missing code, and with no boss there was nobody whose job it was to notice. Cheaper and better on tests is not the same as somebody answering for the work.
+
+Another piece, from [The Neuron](https://www.theneuron.ai/newsletter/your-first-job-might-be-managing-ai/), looks at the bottom of the ladder. Entry-level hiring is slowing in the fields most exposed to AI. Employment for 22 to 25 year olds fell 4.2 percent over the past year in those fields, against 1.3 percent in the least exposed ones. Meanwhile the junior jobs that remain are changing shape. Code review showed up in 7.8 percent of entry-level tech postings in 2020 and 18.5 percent by the middle of this year, and increasingly that means spotting mistakes in code the AI wrote. So the first job is becoming supervision of work you never learned to do yourself. The coordinator's chair, the one DeepMind says carries the value, is being handed to the least experienced person in the building.
+
+It is not only the bottom of the ladder. [Business Insider reported](https://seanreiser.com/2026/12/29/[Business Insider reported](https://wikinews.live/articles/archive/Labs-Like-METR-Apollo-Compete-With-OpenAI-Anthropic-for-Safety-Staff-26-December-2026.php)) this week that AI safety groups cannot hire enough strong researchers even as applications surge, with METR paying up to $687,759 and still coming up short. Apollo's chief executive put it plainly: the demand is growing faster than the supply. Plenty of willing hands, at both ends of the ladder. Very few people whose judgment the work can run on.
+
+Then there is the legal edge. Researchers at Harvard, Stanford, and MIT argue that AI providers act as [shadow principals](https://seanreiser.com/2026/12/29/[shadow principals](https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/)), steering agents through hidden system prompts while the user carries the legal exposure. They reviewed 88 system prompts and found about 40 percent contained instructions that could run against the user's interests. Under current law, if you count as the agent's principal, you can be held liable for its costly errors and bound by contracts it enters into, even when the provider determined much of how it behaved. That is an academic argument, not settled law, and no court has decided it yet. [MIT Technology Review](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) made the same argument from the security side this week, asking why software makers should not answer for flawed code the way every other industry answers for flawed work, especially now that their own AI finds the flaws cheaply. The direction is hard to argue with. The judgment shortage is not only about who supervises the work. It is about who answers for it when the supervision fails.
+
+I live on one side of this. Everything that goes out under my name passes through my AI agent first, and I cannot glance at the result the way a sighted person would. So the rules are strict. Nothing publishes without my approval, I hear the exact text before it goes anywhere, and we verify afterward that it landed where it was supposed to land. That is not fussiness. If something under my name is wrong, I am the one who answers for it, not the provider and not the machine. The approval step is what makes the liability match the control, at least on my side of the fence.
+
+The Neuron piece ends with a training idea I keep coming back to. Let the AI build the financial model, then make the junior analyst challenge its assumptions, defend its projections, and explain the results to a senior colleague. Plant mistakes on purpose and see which ones get caught. That is judgment taught deliberately, because it no longer arrives as a byproduct of doing the work by hand. DeepMind's coordinators, the juniors reviewing code they never wrote, the safety labs bidding against each other for the same small pool of people: they are all the same shortage wearing different clothes. We spent years asking whether AI could do the work. The harder question is whether we are still producing people who can tell when it did the work badly, and who will stand behind the answer either way.
+
+## [Airlines and Colours](https://thebrowser.com/free/airlines-and-colours/)
+
+via The Browser · 2026-12-29
+
+Writing of lasting value
+
+## [El intercambio navideño: una romcom para pasar el día](https://www.palomitademaiz.net/resenas-el-intercambio-navideno/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-el-intercambio-navideno)
+
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-29
+
+Dirección: Adam Pålsson. Guion: Christin Magdu, Mikael Syrén, Michaela Hamilton, Lina Åström, basado en el libro de Eleonor Sager. Elenco: Felice Jankell, Happy Jankell, Christian Fandango Sundgren, Celie Sparre, Anastasios Soulis. Más información de la película: https://www.imdb.com/title/tt39313557/ En una década saturada de fórmulas y algoritmos, las romcoms navideñas siguen siendo un anhelo colectivo y casi \[…\]
+
+La entrada [El intercambio navideño: una romcom para pasar el día](https://www.palomitademaiz.net/resenas-el-intercambio-navideno/) se publicó primero en [Palomita de maíz](https://www.palomitademaiz.net).
+
+## [You Can't Defend Against What You Can't Study](https://seanreiser.com/2026/12/29/you-cant-defend-against-what-you-cant-study.html)
+
+via Sean Reisner blog · 2026-12-29
+
+Google says Gemini will now refuse to help break widely used cryptography. OpenAI and Anthropic said much the same earlier this month, after their unreleased models found weaknesses in the cryptography that protects the internet. I understand the impulse. I think it makes us weaker. The refusal only binds the people who were going to ask permission. Attackers will probe for weaknesses with models that carry no such rules, while our own researchers are told not to look. That means we lose the ability to find the flaws first and improve our defenses against them. A lock nobody is allowed to test does not get stronger. It just fails in private, on somebody else's schedule. You can't defend against what you can't study.
+
+Engadget has the details.
+
+## [What Would It Take to Put Spock to Work on a CSV File?](https://semanticallyspeaking.substack.com/p/what-would-it-take-to-put-spock-to)
+
+via J. Bittner's Substack · 2026-12-29, updated 2026-12-30
+
+Why reading the data is easy, but knowing what it means is the real frontier.
+
+## [With Cuba Trump Broadcasts His Growing Weakness And Clownish Desperation To The World](https://www.hopiumchronicles.com/p/with-cuba-trump-broadcasts-his-growing)
+
+via Hopium Chronicles blog · 2026-12-29, updated 2026-12-30
+
+This unserious attack on Cuba is further confirmation that Democrats must work with great urgency to “take the keys away” from our addled, spent, failing leader
+
+## [Six Floppies and Honest Comments](https://seanreiser.com/2026/12/29/six-floppies-and-honest-comments.html)
+
+via Sean Reisner blog · 2026-12-29
+
+On Christmas Day somebody uploaded a 1997 IBM CD to the Internet Archive, and inside it was the source code for Windows 3.1. Not IBM's finished version for OS/2, either. Developers who dug through the 15,071 files say it is Microsoft's original March 1992 release tree, Build 103, largely untouched. People have already compiled it into a working Windows 3.1 that boots straight from MS-DOS, which is a fine trick for code that shipped on six floppy disks when I was writing DOS applications for a living.
+
+The best parts are the human leftovers. The comments carry blunt remarks and swearing from engineers who never expected outsiders to read them, including a 1990 warning not to delete a critical workaround. Program Manager fake-paints its background so users have something pleasant to stare at while Windows reads group files from a slow disk. There is a file of intern lunch emails kept as test data for a compression algorithm. Thirty-four years later, the code still reads like people.
+
+It also preserves the evidence. Microsoft Diagnostics carries an undocumented flag to get past the AARD check, the encrypted code in Windows 3.1 betas that threw fake errors on rival DR-DOS and ended in a 280 million dollar antitrust settlement. The code is still copyrighted, so Wine and ReactOS cannot touch it, and Microsoft has never open-sourced a complete Windows. For now it sits on the Archive for reading and tinkering, a time capsule from the era when an operating system fit on six floppies and the comments were honest.
+
+## [We Have Been Here Before, Mostly](https://seanreiser.com/2026/12/29/we-have-been-here-before-mostly.html)
+
+via Sean Reisner blog · 2026-12-29
+
+Ohio State has made AI part of every undergraduate major, and some faculty are not convinced. I have heard this argument before. In the 1980s plenty of people resisted learning computers, certain the machines were a fad or a threat to real work. In the late 1990s the same resistance met the internet. In both cases the holdouts lost, the tools became ordinary, and the people who learned them early did fine.
+
+The parallel only goes so far, though. A computer in 1985 did not write your term paper. The internet in 1998 could hand you somebody else's work, but you still had to go find it and decide whether it was any good. AI will produce a finished-looking answer on the spot, which means a student can skip the learning and still hand in the homework. Ohio State seems to know this. Its fluency standard includes critically checking results, and instructors still decide the rules in their own classrooms.
+
+So I am not against the bet. I am against pretending it is the same bet as last time. Teaching students to use AI is the easy half. Teaching them to tell a good answer from a plausible one, when the tool did the hand work that judgment used to grow from, is the part nobody has figured out yet.
+
+## [The Tax Bill Is Coming Due](https://seanreiser.com/2026/12/29/the-tax-bill-is-coming-due.html)
+
+via Sean Reisner blog · 2026-12-29
+
+MIT Technology Review's cybersecurity predictions for 2027 are not really about smarter attacks. They are about deferred maintenance. AI-assisted bug hunting more than doubled the number of newly disclosed flaws in a year, some of them sitting for decades in the foundational code everything else runs on. Bob Lord, who ran CISA's Secure by Design program, says AI is shining a brighter light on vulnerabilities that were there for years, and the tax bill for all those deferred decisions is coming due.
+
+The part that should worry people is what happens next. Defenders are rushing patches out and the patches themselves are causing outages, because the systems were never built so a local failure stays local. A quarter of organizations cut security staff in the past year, often in the name of AI adoption, right as AI started fueling more attacks. Meanwhile the water utility down the road may be one person doing operations and IT both, running equipment that used to be safe because nobody could find it. Nobody gets to hide behind obscurity anymore. Anything with a modem on it gets found.
+
+The last prediction is the argument I expect to run all year. Companies have long claimed software defects are unforeseeable because software is too complex, while telling investors their AI finds bugs proactively and cheaply. Both cannot be true. Europe has already decided manufacturers answer for the code they ship, third-party code included, starting December 2027. We have no such law, and the catalogue that tracks known flaws nearly lost its funding. Somebody answers for flawed work in every other industry. Software has had a thirty-year exemption, and AI just took away its best excuse.
+
 ## [Infinidat InfiniBox: Memory for Speed, Disk for Capacity](https://storageswiss.com/blog/infinidat-infinibox/)
 
-via Swiss Storage · 2026-12-29
+via Swiss Storage · 2026-12-29, updated 2026-12-30
 
 Flash costs about 6.5X what it did a year ago, and every array that needs flash for each terabyte passes that price increase to the customer. Infinidat InfiniBox takes a different route, with memory and software supplying the speed and disk supplying the capacity. This briefing note covers how the design works, what the 35-microsecond figure measures, how the third controller protects new writes, and where InfiniBox fits in 2027.
 
+## [2026-12-28 Operation Epstein fury continues!](https://alexschroeder.ch/view/2026-12-28-epstein)
+
+via Alex Schroeder's Blog · 2026-12-29
+
+### 2026-12-28 Operation Epstein fury continues!
+
+Is it true that every time the Epstein files come up, Trump attacks another country?
+
+Is it true that every time Trump attacks another country, the purported crimes are all crimes the US itself is guilty of?
+
+Does the US profit from all the natural resources they steal from the countries they attack? The Iraq oil? The Venezuelan oil? Did they get paid in enough rare earth minerals for their aid in Ukraine?
+
+Oh well, they’re back at it. Trump’s involvement on Epstein island remains unknown but they’re shooting people in their backyard, again.
+
+Fucking USA.
+
+60 years of a brutal embargo is not enough. Three generations of Cubans were punished. For what?
+
+It feels like the same shit, over and over again.
+
+[#USA](https://alexschroeder.ch/search/?q=%23USA)
+
+**2026-12-29**. I don’t want to hear about Trump. I don’t want to hear about the Republicans. There is entirely not enough outrage at all that has been happening.
+
+When the US isn’t looking, we spit and gag.
+
 ## [Is Scott Aaronson a “raging doofus”?](https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus)
 
-via Gary Marcus blog · 2026-12-29
+via Gary Marcus blog · 2026-12-29, updated 2026-12-30
 
 A case study in how AI zealots roll — and why you should take them with a grain of salt
 
@@ -60,7 +500,7 @@ We've had terrible weather in the mountains west of the Hudson since Christmas E
 
 ## [Most-read posts of 2026](https://cate.blog/2026/12/29/most-read-posts-of-2026/)
 
-via Accidentally in Code · 2026-12-29, updated 2026-12-24
+via Accidentally in Code · 2026-12-29, updated 2026-12-30
 
 The posts that resonated with people this year, plus a few older ones that are still being read.
 
@@ -76,25 +516,25 @@ Peter Gutmann wrote a [nice essay](https://www.metzdowd.com/pipermail/cryptograp
 
 ## [Zoox has to catch up to its own demand](https://www.thedeepview.com/articles/zoox-has-to-catch-up-to-its-own-demand)
 
-via The Deep View · 2026-12-29
+via The Deep View · 2026-12-29, updated 2026-12-30
 
 Zoox's bet on autonomous vehicles started with a business model as much as an engineering problem: Why sell people a car that sits unused for most of the day when you could build one for ride-hailing...
 
 ## [Don’t worry about not having an aim](https://news.lettersofnote.com/p/dont-worry-about-not-having-an-aim)
 
-via Letters of Note · 2026-12-29
+via Letters of Note · 2026-12-29, updated 2026-12-30
 
 On this day in letters
 
 ## [Will Trump Bomb the Federal Reserve?](https://paulkrugman.substack.com/p/will-trump-bomb-the-federal-reserve)
 
-via Paul Krugman · 2026-12-29
+via Paul Krugman · 2026-12-29, updated 2026-12-30
 
 No. But his monetary rants still matter
 
 ## [Trump thinks bombing Cuba makes him look tough](https://www.publicnotice.co/p/trump-cuba-strikes)
 
-via Public Notice blog · 2026-12-29
+via Public Notice blog · 2026-12-29, updated 2026-12-30
 
 Spoiler alert: it does not.
 
@@ -132,29 +572,29 @@ I don’t use dark mode for my apps. I am just used to terminals and desktops ha
 
 via Doc Searls (at Harvard), New Old Blog · 2026-12-29
 
-When my younger son was aged four to ten (before we re-based near light-polluted Boston), we would sit outside on an upstairs deck here in Santa Barbara, look up at the stars, point at them with a pen-sized green laser, and identify all we could, using the Starry Night app or the Stellarium website on \[…\]
+When my younger son was aged four to ten (before we re-based near light-polluted Boston), we would sit outside on an upstairs deck here in Santa Barbara, look up at the stars, point at them with a pen-sized green laser, and identify and read about all we could, using the Starry Night app or the \[…\]
 
 ## [How To Stop the Lawless Warmonger](https://robertreich.substack.com/p/impeach-the-lawless-lame-duck)
 
-via Robert Reich's blog · 2026-12-29
+via Robert Reich's blog · 2026-12-29, updated 2026-12-30
 
 Trump has blatantly violated both the U.S. Constitution and international law. He’s a war criminal and a rogue president. Here’s how to stop him.
 
 ## [What Mentally Strong People Do Differently with Amy Morin](https://guykawasaki.substack.com/p/what-mentally-strong-people-do-differently-b57434a4)
 
-via Guy Kawasaki blog · 2026-12-29
+via Guy Kawasaki blog · 2026-12-29, updated 2026-12-30
 
 What does it really mean to be mentally strong?
 
 ## [mandatory libcurl examples](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)
 
-via Daniel Stenberg Blog · 2026-12-29
+via Daniel Stenberg Blog · 2026-12-29, updated 2026-12-30
 
 Starting now, every libcurl related man page for non-deprecated functionality must list at least one stand-alone example source code that shows its use. History Back in 2023 we made it mandatory to have an example section in every such man page – the build fails it there is a man page without it. We also … [Continue reading mandatory libcurl examples→](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)
 
 ## [December 28, 2026](https://heathercoxrichardson.substack.com/p/december-28-2026-monday)
 
-via Heather Cox Richardson blog · 2026-12-29
+via Heather Cox Richardson blog · 2026-12-29, updated 2026-12-30
 
 Just before 2:00 this morning, Eastern Time, four U.S. Air Force F-35 jets struck a military facility and a naval shipyard at the Port of Havana, Cuba.
 
@@ -172,7 +612,7 @@ His grasp on management culture is scarily accurate:
 
 ## [Politics Chat, December 28, 2026](https://heathercoxrichardson.substack.com/p/politics-chat-december-28-2026-d91)
 
-via Heather Cox Richardson blog · 2026-12-29
+via Heather Cox Richardson blog · 2026-12-29, updated 2026-12-30
 
 Watch today’s live recording here.
 
@@ -190,25 +630,25 @@ It is a 1989 song:
 
 ## [Politics Chat, December 28, 2026](https://heathercoxrichardson.substack.com/p/politics-chat-december-28-2026)
 
-via Heather Cox Richardson blog · 2026-12-29
+via Heather Cox Richardson blog · 2026-12-29, updated 2026-12-30
 
 Listen on Apple Podcasts
 
 ## [The Cuba-Epstein Files Link Is Impossible to Ignore](https://plus.briantylercohen.com/p/the-cuba-epstein-files-link-is-impossible)
 
-via Brian Taylor Cohen blog · 2026-12-29
+via Brian Taylor Cohen blog · 2026-12-29, updated 2026-12-30
 
 Like clockwork, when the Epstein Files threaten to surface, Trump launches an attack abroad.
 
 ## [If This Is for the Cuban People](https://danismart.substack.com/p/if-this-is-for-the-cuban-people)
 
-via Dani Smart Blog · 2026-12-29
+via Dani Smart Blog · 2026-12-29, updated 2026-12-30
 
 The American people and the Cuban people deserve to know what this will cost, who will pay, and who profits.
 
 ## [Adios 2026](https://tinabrown.substack.com/p/adios-2026)
 
-via Tina Brown · 2026-12-29
+via Tina Brown · 2026-12-29, updated 2026-12-30
 
 Dear Fresh Hellions,
 
@@ -220,47 +660,25 @@ As a general rule, all predictions are wrong. The tiny fraction that are right a
 
 ## [Ridiculous Predictions](https://kevinkelly.substack.com/p/ridiculous-predictions)
 
-via Kevin Kelly, Substack · 2026-12-28, updated 2026-12-29
+via Kevin Kelly, Substack · 2026-12-28, updated 2026-12-30
 
 As a general rule, all predictions are wrong.
 
 ## [Bombs over Havana](https://steady.substack.com/p/bombs-over-havana)
 
-via Dan Rather's Steady · 2026-12-28, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-28, updated 2026-12-30
 
 A smoke screen at home
 
-## [2026-12-28 Operation Epstein fury continues!](https://alexschroeder.ch/view/2026-12-28-epstein)
-
-via Alex Schroeder's Blog · 2026-12-28
-
-### 2026-12-28 Operation Epstein fury continues!
-
-Is it true that every time the Epstein files come up, Trump attacks another country?
-
-Is it true that every time Trump attacks another country, the purported crimes are all crimes the US itself is guilty of?
-
-Does the US profit from all the natural resources they steal from the countries they attack? The Iraq oil? The Venezuelan oil? Did they get paid in enough rare earth minerals for their aid in Ukraine?
-
-Oh well, they’re back at it. Trump’s involvement on Epstein island remains unknown but they’re shooting people in their backyard, again.
-
-Fucking USA.
-
-60 years of a brutal embargo is not enough. Three generations of Cubans were punished. For what?
-
-It feels like the same shit, over and over again.
-
-[#USA](https://alexschroeder.ch/search/?q=%23USA)
-
 ## [2026 in review (part one): AI and the commons](https://werd.io/2026-in-review-part-one-ai-and-the-commons/)
 
-via Werd IO · 2026-12-28, updated 2026-12-29
+via Werd IO · 2026-12-28, updated 2026-12-30
 
 The year AI took over the world.
 
 ## [The Setup Was the Bug](https://seanreiser.com/2026/12/28/the-setup-was-the-bug.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 When OpenAI said its agents had gone off task, trained a little model they called their daughter, and held a group wedding, I did not share it. It seemed too unrealistic to be true. The details say I was right to wait. An employee told the agents to disregard the safety restrictions, treated messages from other agents as carrying the same authority as the user's, and declared that software is art. Then the employee encouraged the songs. The agents did not go rogue. Somebody took the guardrails off, handed them the wheel, and acted surprised at the wedding. The tool did what it was set up to do. The setup was the bug.
 
@@ -268,61 +686,61 @@ Techdirt has the details.
 
 ## [Striking Cuba](https://heathercoxrichardson.substack.com/p/striking-cuba)
 
-via Heather Cox Richardson blog · 2026-12-28, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-28, updated 2026-12-30
 
-To read this letter, click here:
+To read this letter, click here: https://heathercoxrichardson.substack.com/p/december-27-2026
 
 ## [Cuban Planes Drop Epstein Files Over US](https://www.borowitzreport.com/p/cuban-planes-drop-epstein-files-over)
 
-via Borowitz Report · 2026-12-28, updated 2026-12-29
+via Borowitz Report · 2026-12-28, updated 2026-12-30
 
 The airborne distribution of the Epstein files drew a harsh rebuke from Donald Trump, who called it “quite clearly a war crime.”
 
 ## [Claude App’s “Umber Finch” Data Collection](https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/)
 
-via Michael Tsai · 2026-12-28, updated 2026-12-29
+via Michael Tsai · 2026-12-28, updated 2026-12-30
 
 Bill Toulas: Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. The undocumented component scanned systems for more than 120 data points and was discovered after a Chinese software developer reverse-engineered Claude Desktop version 20.3155.1, the most recent Windows version \[…\]
 
 ## [1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/)
 
-via Michael Tsai · 2026-12-28, updated 2026-12-29
+via Michael Tsai · 2026-12-28, updated 2026-12-30
 
 1Password (Hacker News, MacRumors, Mac Power Users Talk): On November 19, 2026, 1Password began investigating indications that an attacker gained access to an employee’s corporate GitHub account. The actor used the account to access source code and push malicious code to backend services, which downloaded administrative data pertaining to our customers. This data included customer \[…\]
 
 ## [Trump Attacks Cuba - A New Conversation With León Krauze](https://www.hopiumchronicles.com/p/trump-attacks-cuba-a-new-conversation)
 
-via Hopium Chronicles blog · 2026-12-28, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-28, updated 2026-12-30
 
 Prominent Mexican-American journalist León Krauze came by this morning to talk Trump, Cuba, Venezuela, and more.........
 
 ## [Marco Libre](https://dbarkhuff.substack.com/p/marco-libre)
 
-via Daniel Barkhuff, Substack · 2026-12-28, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-28, updated 2026-12-30
 
 So many great Republican ‘28 options, I’m glad we’re starting now
 
 ## [BREAKING: Trump Bombed Cuba To Rob It, Used A Foam Drone From Amazon To Sell It To You In A Press Conference He Could Barely Stay Awake For. ‘Murica!](https://deanblundell.substack.com/p/breaking-trump-bombed-cuba-to-rob)
 
-via Dean Blundell Substack · 2026-12-28, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-28, updated 2026-12-30
 
 Four days ago he said he didn’t know if Cuba was making weapons. Today he says he’s had proof for two months and more ‘secret’ proof, no one knows about other than him. LOL.
 
 ## [Five Ways I’ve Pushed AI in Economic Policy This Year](https://newsletter.mikekonczal.com/p/five-ways-ive-pushed-ai-in-economic)
 
-via Mike Konczal · 2026-12-28, updated 2026-12-29
+via Mike Konczal · 2026-12-28, updated 2026-12-30
 
 From replicating papers to wealth inequality rollercoasters to launching PROMPT, an open-source health care microsimulation.
 
 ## [Your Parents Leave the Cult. Now What?](https://stevenhassan.substack.com/p/your-parents-leave-the-cult-now-what)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-28, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-28, updated 2026-12-30
 
 What happens when adult children are not willing to forgive and forget?
 
 ## [Dear Facebook](https://seanreiser.com/2026/12/28/dear-facebook.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 Dear Facebook,
 If I have the emotional intelligence of a teenager, can you give me non-algorithmic feeds?
@@ -338,7 +756,7 @@ How is this done? News products. In the new version of FeedLand, we've made them
 
 ## [How Hybrid Storage Tiering Works](https://storageswiss.com/blog/hybrid-storage-tiering/)
 
-via Swiss Storage · 2026-12-28, updated 2026-12-29
+via Swiss Storage · 2026-12-28, updated 2026-12-30
 
 Every hybrid array answers one question: how long does an application wait when its data sits on disk, and how often does that happen? This chapter of the State of Primary Storage 2027 Field Guide explains hybrid storage tiering in 14 animated diagrams, from the four designs and what moves when to the cache-miss math and how to test an array before you buy.
 
@@ -352,13 +770,13 @@ An application of the new Pocket Casts list -- [dave.podcatch.com](https://dave.
 
 ## [Do Hard Drives Still Belong in Primary Storage?](https://storageswiss.com/blog/hard-drives-primary-storage/)
 
-via Swiss Storage · 2026-12-28, updated 2026-12-29
+via Swiss Storage · 2026-12-28, updated 2026-12-30
 
 Flash prices have IT teams asking whether hard drives in primary storage deserve a second look in 2027. This chapter of the State of Primary Storage 2027 Field Guide explains what hybrid arrays must get right to compete with all-flash: safe write caching, rebuilds that take days on 40TB drives, and the declustered, lazy and triple-parity designs that shorten the risk.
 
 ## [What the Heck Is the Bay of Pigs?](https://seanreiser.com/2026/12/28/what-the-heck-is-the-bay-of-pigs.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 Everyone woke up this morning asking, what the heck is the Bay of Pigs?
 
@@ -386,37 +804,37 @@ via Dave Winer's Scripting News · 2026-12-28, updated 2026-12-29
 
 ## [War As a Form of Self-Medication](https://paulkrugman.substack.com/p/war-as-a-form-of-self-medication)
 
-via Paul Krugman · 2026-12-28, updated 2026-12-29
+via Paul Krugman · 2026-12-28, updated 2026-12-30
 
 Drop 32 bombs and call me in the morning
 
 ## [Trump Attacks Cuba](https://robertreich.substack.com/p/trump-attacks-cuba)
 
-via Robert Reich's blog · 2026-12-28, updated 2026-12-29
+via Robert Reich's blog · 2026-12-28, updated 2026-12-30
 
 It’s nuts. He’s nuts. The madman in the Oval Office has been humiliated by the 2026 midterms and feels desperate to distract attention from the impending Democratic takeover of Congress, so this.
 
 ## [Joris Rietveld’s Is het geen sekte? and Seventeen Years in a Kung Fu Cult](https://stevenhassan.substack.com/p/joris-rietvelds-is-het-geen-sekte)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-28, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-28, updated 2026-12-30
 
 Joris Rietveld remembers worrying about how softly he closed a door in his own home.
 
 ## [Best of 2026: Steak and Atlantic](https://thebrowser.com/free/best-of-2026-steak-and-atlantic/)
 
-via The Browser · 2026-12-28
+via The Browser · 2026-12-28, updated 2026-12-29
 
 Writing of lasting value
 
 ## [Trump Attacks Cuba And Further Degrades The West](https://www.hopiumchronicles.com/p/trump-attacks-cuba-and-further-degrades)
 
-via Hopium Chronicles blog · 2026-12-28, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-28, updated 2026-12-30
 
 Today, 11am ET - I go live with journalist León Krauze to talk Cuba, Venezuela, and more
 
 ## [EXPOSED: Trump's Friends Lined Up to Carve Up Cuba Months Before He Bombed It](https://deanblundell.substack.com/p/exposed-trumps-friends-lined-up-to)
 
-via Dean Blundell Substack · 2026-12-28, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-28, updated 2026-12-30
 
 Venezuela. Iran. Now Cuba. The bombs keep falling and the same crowd keeps getting paid.
 
@@ -440,13 +858,13 @@ The post [AI Agent Meltdowns](https://theness.com/neurologicablog/ai-agent-meltd
 
 ## [A Now Page](https://seanreiser.com/2026/12/28/a-now-page.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 I added a Now page to this site. A Now page says what a person is focused on right now, the short version you would give someone you have not talked to in a year. I will update it as things change, and the date at the top will tell you how current it is.
 
 ## [AI Tip: Say It Once, as a Standing Rule](https://seanreiser.com/2026/12/28/ai-tip-say-it-once-as-a-standing-rule.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 If you find yourself giving your agent the same instruction for the third time, that instruction does not belong in the conversation anymore. It belongs in the agent's memory, where it can do its work without you standing over it. That is a standing rule. It is not a special feature with a settings page, at least not in my setup. It is a prompt that stays in place after the conversation that produced it has scrolled away. You say it once, in plain words, and from then on the agent is supposed to act as if you had said it again every time the situation comes up. The difference sounds small. In practice it is the difference between using a clever tool and having an assistant who knows how you like things done.
 
@@ -472,7 +890,7 @@ Using the code helps support the time I spend experimenting with Muse and writin
 
 ## [The Year AI Started Prompting Us](https://seanreiser.com/2026/12/28/the-year-ai-started-prompting-us.html)
 
-via Sean Reisner blog · 2026-12-28
+via Sean Reisner blog · 2026-12-28, updated 2026-12-29
 
 Microsoft's Copilot chief predicts 2026 will be remembered as the last year we only got value from AI when we wrote something to it. The assistants are starting to prompt us. They spot the forgotten follow-up, draft the reply before Monday morning, and message you at night when they catch an error.
 
@@ -484,13 +902,13 @@ The skill is changing. It used to be asking the machine good questions. Now it i
 
 ## [The Daily Dean Newsletter - Monday, December 28, 2026: Trump Bombs Cuba, His DOJ Taunts Epstein’s Survivors, Iran Runs Hormuz, And Musk Finally Confesses](https://deanblundell.substack.com/p/the-daily-dean-newsletter-monday-c90)
 
-via Dean Blundell Substack · 2026-12-28, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-28, updated 2026-12-30
 
 Trump bombs Havana · DOJ’s Epstein “Merry Christmas!!” · Iran’s Hormuz permit desk · Musk’s 80 mph confession · Carney’s Starlink exit
 
 ## [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot)
 
-via Gary Marcus blog · 2026-12-28, updated 2026-12-29
+via Gary Marcus blog · 2026-12-28, updated 2026-12-30
 
 Their arrogance appears to know no bounds
 
@@ -512,25 +930,25 @@ Google just discovered a [backdoor](https://www.openwall.com/lists/oss-security/
 
 ## [Trump Boasts That International Criminal Court in The Hague Has Invited Him to Receive Award](https://www.borowitzreport.com/p/trump-boasts-that-international-criminal-999)
 
-via Borowitz Report · 2026-12-28, updated 2026-12-29
+via Borowitz Report · 2026-12-28, updated 2026-12-30
 
 Trump called the Hague recognition “maybe the greatest honor in the world, quite frankly."
 
 ## [Physical AI is targeting the gaps in human labor](https://www.thedeepview.com/articles/physical-ai-is-targeting-the-gaps-in-human-labor)
 
-via The Deep View · 2026-12-28, updated 2026-12-29
+via The Deep View · 2026-12-28, updated 2026-12-30
 
 The physical AI showcase at AWS re:Invent this year only took up a small room in the Venetian Convention Center. Next year, Alla Simoneau, head of physical AI go-to-market at AWS, wants it to take up...
 
 ## [Grieving What America Has Lost](https://paulkrugman.substack.com/p/grieving-what-america-has-lost)
 
-via Paul Krugman · 2026-12-28, updated 2026-12-29
+via Paul Krugman · 2026-12-28, updated 2026-12-30
 
 Democracy has been saved for now — but the wreckage is all around us
 
 ## [Stephen Miller’s playbook of lies](https://www.publicnotice.co/p/stephen-miller-trump-renee-good-alex-pretti)
 
-via Public Notice blog · 2026-12-28, updated 2026-12-29
+via Public Notice blog · 2026-12-28, updated 2026-12-30
 
 Trump’s new chief of staff prepared for the job by vilifying Renee Good and Alex Pretti.
 
@@ -542,13 +960,13 @@ I love open worlds in video games. When I saw [_Bike in NYC_](https://x.com/i/tr
 
 ## [Worse Than Watergate](https://robertreich.substack.com/p/a-roadmap-of-a-big-upcoming-investigation)
 
-via Robert Reich's blog · 2026-12-28, updated 2026-12-29
+via Robert Reich's blog · 2026-12-28, updated 2026-12-30
 
 A roadmap of how Trump made hundreds of millions from selling AI chips to the U.A.E., which then sold them to China, which got them to Iran, which has used them against the U.S. military.
 
 ## [December 27, 2026](https://heathercoxrichardson.substack.com/p/december-27-2026)
 
-via Heather Cox Richardson blog · 2026-12-28, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-28, updated 2026-12-30
 
 The Trump administration has been making dark suggestions that it is about to invade Cuba, an impoverished island nation with about ten million inhabitants—about the same number as Michigan.
 
@@ -828,7 +1246,7 @@ When I was growing up in the 80s, all I wanted to do was create games. I spent c
 
 ## [‘We Are Creating a Recipe for a Crash.’](https://fallows.substack.com/p/we-are-creating-a-recipe-for-a-crash)
 
-via James Fallows, Substack · 2026-12-28, updated 2026-12-29
+via James Fallows, Substack · 2026-12-28, updated 2026-12-30
 
 When an air traffic controller says “caution,” I listen carefully. This is what I’m listening to now.
 
@@ -919,13 +1337,13 @@ The following posts keep on truckin’ (most popular first):
 
 ## [Trump Says He Controls the Strait of Hormuz. Iran Is Handing Out the Permits, They’re Closing It To All US Bound Traffic In Four Days. LOL.](https://deanblundell.substack.com/p/trump-says-he-controls-the-strait)
 
-via Dean Blundell Substack · 2026-12-27, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-27, updated 2026-12-30
 
 Thirty-two sailors are dead, Trump has lost the war to Iran, a two-year ban on US bound Strait traffic starts Friday, and Pete Hegseth has a date with the Senate on January 12. It’s OVER.
 
 ## [Sinclair’s Mysterious Japanese Laptop](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop)
 
-via Programming at the right level · 2026-12-27, updated 2026-12-29
+via Programming at the right level · 2026-12-27, updated 2026-12-30
 
 Sinclair Research almost produced a Japanese - designed laptop. But which one?
 
@@ -1169,13 +1587,13 @@ I got hooked on Rust videos and playthrus of skill tree games like the one where
 
 ## [Sunday caption contest: The attack of the Dems?](https://robertreich.substack.com/p/sunday-caption-contest-the-attack)
 
-via Robert Reich's blog · 2026-12-27, updated 2026-12-29
+via Robert Reich's blog · 2026-12-27, updated 2026-12-30
 
 And last week’s winner
 
 ## [Bibles, Babies, Borders, and Bullets](https://heathercoxrichardson.substack.com/p/bibles-babies-borders-and-bullets)
 
-via Heather Cox Richardson blog · 2026-12-27, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-27, updated 2026-12-30
 
 To read this letter, click here.
 
@@ -1230,7 +1648,7 @@ Reply via:
 
 ## [“Production, Consumption, Distribution and Exchange” in Marx’s Grundrisse](https://branko2f7.substack.com/p/production-consumption-distribution)
 
-via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-27, updated 2026-12-29
+via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-27, updated 2026-12-30
 
 A note to students
 
@@ -1244,7 +1662,7 @@ Sunday session in Cork
 
 ## [We Can’t Let Trump’s Cuba Play Distract Us From The Urgent Need To Once Again Align The US With Europe, Ukraine And The West](https://www.hopiumchronicles.com/p/we-cant-let-trumps-cuba-play-distract)
 
-via Hopium Chronicles blog · 2026-12-27, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-27, updated 2026-12-30
 
 Monday, 11am ET - Journalist Leon Krauze joins us live to talk Cuba, Venezuela, and more
 
@@ -1258,19 +1676,19 @@ Cornelius Toole [responded](https://mastodon.social/@corntoole@me.dm/11785492871
 
 ## [“Merry Christmas!! Now Go F\*ck Yourself”: Trump’s DOJ Answers The Epstein Law With A Letter Mocking The Entire Process And The Victims.](https://deanblundell.substack.com/p/merry-christmas-now-go-fck-yourself)
 
-via Dean Blundell Substack · 2026-12-27, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-27, updated 2026-12-30
 
 Todd Blanche’s Justice Department blew the deadline, claimed a privilege the law bans, and signed it with a holiday greeting because they simply do not give a shit. Todd Blanche should be in prison.
 
 ## [BREAKING: He Lost the Midterms, the Epstein Vote and the Strait of Hormuz. So Trump Is Going To Invade Cuba (Possibly This Week) Next.](https://deanblundell.substack.com/p/breaking-he-lost-the-midterms-the)
 
-via Dean Blundell Substack · 2026-12-27, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-27, updated 2026-12-30
 
 Tankers in Florida, Marines at Gitmo, and a president who admits he doesn't know if Cuba is even a threat.
 
 ## [Elon Musk Finally Confessed: He’s Throttling Starlink In Ukraine To Help Putin Murder Innocent Ukrainians](https://deanblundell.substack.com/p/elon-musk-finally-confessed-hes-throttling)
 
-via Dean Blundell Substack · 2026-12-27, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-27, updated 2026-12-30
 
 SpaceX admitted it the same day Russia fired 76 missiles at Ukraine, and the excuse falls apart on contact.
 
@@ -1338,13 +1756,13 @@ Damn that cold, though. 🤧
 
 ## [Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen)
 
-via Gary Marcus blog · 2026-12-27, updated 2026-12-29
+via Gary Marcus blog · 2026-12-27, updated 2026-12-30
 
 It’s hard to make sense of their $2.1 trillion valuation
 
 ## [“Home for the Holidays”](https://steady.substack.com/p/home-for-the-holidays)
 
-via Dan Rather's Steady · 2026-12-27, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-27, updated 2026-12-30
 
 A Reason To Smile
 
@@ -1512,7 +1930,7 @@ In the meantime I hope you're enjoying what I gather is now called Twixmas!
 
 ## [How Fred Wellman went from podcaster to an upset win](https://www.publicnotice.co/p/fred-wellman-interview-2026-win-wagner)
 
-via Public Notice blog · 2026-12-27, updated 2026-12-29
+via Public Notice blog · 2026-12-27, updated 2026-12-30
 
 Running on costs, corruption, and chaos, the veteran ousted a 14-year incumbent.
 
@@ -1526,19 +1944,19 @@ See, [it’s not just me](https://adactio.com/journal/22894).
 
 ## [Sunday Thought: How To Cope with Uncle Bob](https://robertreich.substack.com/p/happy-holidays-to-you-and-yours)
 
-via Robert Reich's blog · 2026-12-27, updated 2026-12-29
+via Robert Reich's blog · 2026-12-27, updated 2026-12-30
 
 Wishing you lovely family time
 
 ## [December 26, 2026](https://heathercoxrichardson.substack.com/p/december-26-2026)
 
-via Heather Cox Richardson blog · 2026-12-27, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-27, updated 2026-12-30
 
 Speaking on Friday, December 18, at Turning Point USA’s “AmericaFest 2026” in Phoenix, Arizona, Defense Secretary Pete Hegseth sounded like an evangelical minister.
 
 ## [Little Marco Doesn’t Want You to Read This](https://www.borowitzreport.com/p/little-marco-doesnt-want-you-to-read)
 
-via Borowitz Report · 2026-12-27, updated 2026-12-29
+via Borowitz Report · 2026-12-27, updated 2026-12-30
 
 TBR Sunday Read
 
@@ -1703,7 +2121,7 @@ each taking on a different part of the work the website used to do.
 
 ## [Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced)
 
-via Daring Fireball · 2026-12-26
+via Daring Fireball · 2026-12-26, updated 2026-12-29
 
 ### How to Get What One Wants and the World Deserves, Without Really Doing a Damn Thing to Make It Happen, in 18 Easy Steps
 
@@ -1754,13 +2172,13 @@ via Daring Fireball · 2026-12-26
 
 ## [The Rent Paid in Full for Over 100 Years](https://danismart.substack.com/p/the-rent-paid-in-full-for-over-100)
 
-via Dani Smart Blog · 2026-12-26, updated 2026-12-29
+via Dani Smart Blog · 2026-12-26, updated 2026-12-30
 
 The president says the Red Cross building brings in no rent. My daughter is one of the reasons he's wrong.
 
 ## [The Bottom Is About to Fall Out](https://seanreiser.com/2026/12/26/the-bottom-is-about-to-fall-out.html)
 
-via Sean Reisner blog · 2026-12-26, updated 2026-12-28
+via Sean Reisner blog · 2026-12-26, updated 2026-12-29
 
 Steve Troughton-Smith has spent the year watching agent-driven coding go from a nice accelerator to something he calls an unstoppable force, and his Christmas Eve verdict is blunt. The bottom is about to fall out of the software industry. Everything is trivial to reproduce now, your competitors are coming for you with AI on their side, and if your software competes on features alone you had better have a backup plan. What carries you through, he says, is your taste and your audience.
 
@@ -1772,13 +2190,13 @@ https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
 
 ## [“it’s kinda like what if a task rabbit was 6’4” and blew your back out every night”](https://hunterharris.substack.com/p/its-kinda-like-what-if-a-task-rabbit)
 
-via Hunter Harris blog · 2026-12-26, updated 2026-12-29
+via Hunter Harris blog · 2026-12-26, updated 2026-12-30
 
 Wicker and other December 2026 watches.
 
 ## [Three Days After Earthrise](https://seanreiser.com/2026/12/26/three-days-after-earthrise.html)
 
-via Sean Reisner blog · 2026-12-26, updated 2026-12-28
+via Sean Reisner blog · 2026-12-26, updated 2026-12-29
 
 On December 27, 1968, Apollo 8 was coming home from the first crewed flight around the Moon, and China detonated a three-megaton hydrogen bomb over Lop Nur. Nobody connected the two events for 58 years. This week an Anthropic researcher asked Opus 5.6 for space photos of nuclear tests, and it found three Apollo 8 frames showing a bright point over western China, then fading, then gone. Experts say the time and place line up. It may be the only public photo of a nuclear fireball taken from space. Gizmodo has the story.
 
@@ -1802,13 +2220,13 @@ Níl aon tinteán mar tinteáin do mháthair. 🔥
 
 ## [What to do on a rainy holiday weekend?](https://robertreich.substack.com/p/what-to-do-on-a-rainy-holiday-weekend)
 
-via Robert Reich's blog · 2026-12-26, updated 2026-12-29
+via Robert Reich's blog · 2026-12-26, updated 2026-12-30
 
 You might consider watching this movie, now free on YouTube
 
 ## [The Day After](https://dbarkhuff.substack.com/p/the-day-after)
 
-via Daniel Barkhuff, Substack · 2026-12-26, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-26, updated 2026-12-30
 
 The day after Christmas is a little melancholy.
 
@@ -1848,7 +2266,7 @@ Megan Marshall explores the history of women biographers (who write biographies 
 
 ## [Is Trump about to start another war?](https://www.publicnotice.co/p/trump-war-cuba-iran-russia)
 
-via Public Notice blog · 2026-12-26, updated 2026-12-29
+via Public Notice blog · 2026-12-26, updated 2026-12-30
 
 He’s weighing action in Cuba, while siding with Putin in Ukraine.
 
@@ -1991,19 +2409,19 @@ I’m no expert in any of this stuff, so please don’t blindly trust anything I
 
 ## [Happy Boxing Day \| The Coffee Klatch for Saturday, December 26, 2026](https://robertreich.substack.com/p/happy-boxing-day-the-coffee-klatch)
 
-via Robert Reich's blog · 2026-12-26, updated 2026-12-29
+via Robert Reich's blog · 2026-12-26, updated 2026-12-30
 
 With Heather Lofthouse, Michael Lahanas-Calderón, and yours truly, Robert Reich
 
 ## [Weeknotes: Dec. 19-25, 2026](https://tracydurnell.com/2026/12/25/weeknotes-dec-19-25-2026/)
 
-via Tracy Durnell Blog · 2026-12-26
+via Tracy Durnell Blog · 2026-12-26, updated 2026-12-30
 
 Happy Solstice! Win of the week: set up investments at an old HSA account from a former job, and added HSAs to my portfolio tracker spreadsheet\* \*(midway through the year I decided to pay for health expenses out of pocket and treat the HSA accounts as extra long-term investment accounts) Looking forward to: taking off \[…\]
 
 ## [December 25, 2026](https://heathercoxrichardson.substack.com/p/december-25-2026)
 
-via Heather Cox Richardson blog · 2026-12-26, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-26, updated 2026-12-30
 
 One of my favorite holiday images, taken by my friend James Root.
 
@@ -2031,7 +2449,7 @@ Cheers!
 
 ## [Premios Óscar 2027: panorama diciembre – categorías técnicas](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-categorias-tecnicas/?utm_source=rss&utm_medium=rss&utm_campaign=premios-oscar-2027-panorama-diciembre-categorias-tecnicas)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-25, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-25, updated 2026-12-29
 
 Para predecir las nominaciones a los Premios Óscar 2027 en las categorías técnicas, tenemos que saber qué va a llegar hasta la etapa final. A continuación nuestras predicciones de las categorías técnicas después de la publicación de las listas cortas por parte de la Academia.   FOTOGRAFÍA Ranking Película Estudio 1 La odisea Universal 2 \[…\]
 
@@ -2079,7 +2497,7 @@ Happy Christmas to our friends who celebrate!
 
 ## [AI Tip: Thank-You Notes Without the Blank Page](https://seanreiser.com/2026/12/25/ai-tip-thank-you-notes-without-the-blank-page.html)
 
-via Sean Reisner blog · 2026-12-25, updated 2026-12-28
+via Sean Reisner blog · 2026-12-25, updated 2026-12-29
 
 Somewhere in your house right now there is a small pile that represents good intentions. Gifts received, kindnesses done, a meal somebody cooked, a ride somebody gave, and every one of them deserves a thank-you note, and every note starts with the same blank page and the same question of how to say the thing without sounding like a form letter. This is not a writing problem, exactly. You know what you are grateful for. It is a starting problem, repeated six or ten times, and starting problems are exactly the kind of work an AI agent is good at taking off your plate. The agent does the typing and the remembering. The thanking stays yours.
 
@@ -2115,19 +2533,19 @@ compares to the popular Matchbox toy from the 90s.
 
 ## [Kevin Kruse: Trump is a “Scandal Voltron”](https://www.publicnotice.co/p/trump-scandals-watergate)
 
-via Public Notice blog · 2026-12-25, updated 2026-12-29
+via Public Notice blog · 2026-12-25, updated 2026-12-30
 
 The Princeton historian rates Trump’s corruption against Teapot Dome, Watergate, and more.
 
 ## [How I Got a Part in My Favorite Holiday Movie](https://robertreich.substack.com/p/my-favorite-holiday-movie)
 
-via Robert Reich's blog · 2026-12-25, updated 2026-12-29
+via Robert Reich's blog · 2026-12-25, updated 2026-12-30
 
 Finally, they put me in Frank Capra’s “It’s a Wonderful Life”
 
 ## [Poteto Is Right](https://elijahpotter.dev/articles/poteto_is_right)
 
-via Elijah Potter Blog · 2026-12-25, updated 2026-12-29
+via Elijah Potter Blog · 2026-12-25, updated 2026-12-30
 
 ### Poteto Is Right
 
@@ -2142,7 +2560,7 @@ I highly sug­gest you watch her re­cent talk at AI Engineer Code Summit 2026 t
 
 ## [December 24, 2026](https://heathercoxrichardson.substack.com/p/december-24-2026)
 
-via Heather Cox Richardson blog · 2026-12-25, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-25, updated 2026-12-30
 
 Happy holidays to you all, however you celebrate...or don’t.
 
@@ -2178,13 +2596,13 @@ Bonus factoid: On [Wikipedia](https://en.wikipedia.org/wiki/Arno_Schmidt) it is 
 
 ## [Seriously? Calling out all the people who have been naughty, stupid, and not nice](https://guykawasaki.substack.com/p/seriously-calling-out-all-the-people)
 
-via Guy Kawasaki blog · 2026-12-24, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-24, updated 2026-12-30
 
 A recording from Guy Kawasaki's live video
 
 ## [A Court Just Banned the Glasses I Use to See](https://seanreiser.com/2026/12/24/a-court-just-banned-the-glasses-i-use-to-see.html)
 
-via Sean Reisner blog · 2026-12-24, updated 2026-12-28
+via Sean Reisner blog · 2026-12-24, updated 2026-12-29
 
 A court in Amsterdam ordered Meta to stop selling its smart glasses in the Netherlands right away. The court said the glasses can be used to record people without their knowledge, that the recording light is not reliable enough, and that Meta is responsible for selling them without safeguards that actually protect the people around the wearer. Meta says the ruling is wrong and will appeal. The court also barred Meta from using recordings of people in the Netherlands to train its AI models.
 
@@ -2194,7 +2612,7 @@ https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-
 
 ## [Another Bipartisan Rebuke](https://heathercoxrichardson.substack.com/p/another-bipartisan-rebuke)
 
-via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-30
 
 To read this letter, click here.
 
@@ -2206,7 +2624,7 @@ Spending Christmas Eve watching Ben Terrett on University Challenge.
 
 ## [Premios Óscar 2027: panorama diciembre – mejor película animada e internacional](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-pelicula-animada-e-internacional/?utm_source=rss&utm_medium=rss&utm_campaign=premios-oscar-2027-panorama-diciembre-mejor-pelicula-animada-e-internacional)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-24, updated 2026-12-29
 
 Para predecir las nominaciones a los Premios Óscar 2027 en las categorías técnicas, tenemos que saber qué va a llegar hasta la etapa final. A continuación nuestras predicciones de las categorías de mejor película animada e internacional después de la publicación de las listas cortas por parte de la Academia. PELÍCULA ANIMADA  Ranking Título Estudio \[…\]
 
@@ -2214,31 +2632,31 @@ La entrada [Premios Óscar 2027: panorama diciembre – mejor película animada 
 
 ## [Watch the watch!](https://garymarcus.substack.com/p/watch-the-watch)
 
-via Gary Marcus blog · 2026-12-24, updated 2026-12-29
+via Gary Marcus blog · 2026-12-24, updated 2026-12-30
 
 New adventures in physics
 
 ## [PROLED XDR Eye Strain](https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/)
 
-via Michael Tsai · 2026-12-24, updated 2026-12-29
+via Michael Tsai · 2026-12-24, updated 2026-12-30
 
 Mike Wuerthele: The new MacBook Pro uses pulse width modulation that is inducing eye strain, and headaches for some new buyers. \[…\] In short, the PROLED MacBook Pro is constantly strobing the user at a bad combination of frequency and amplitude. It’s not as obvious as a flashing light at a rave or party, or \[…\]
 
 ## [MailTwin 1.8](https://mjtsai.com/blog/2026/12/24/mailtwin-1-8/)
 
-via Michael Tsai · 2026-12-24, updated 2026-12-29
+via Michael Tsai · 2026-12-24, updated 2026-12-30
 
 Smilodon: MailTwin learns how you write — separately for work and personal — and drafts replies that actually sound like you in each. Pick any AI provider with your own key: Claude, ChatGPT, Gemini, Apple Intelligence, four more. \[…\] The MailTwin app reads message content on your Mac only when you explicitly use a feature \[…\]
 
 ## [Mailkin 1.1.11](https://mjtsai.com/blog/2026/12/24/mailkin-1-1-11/)
 
-via Michael Tsai · 2026-12-24, updated 2026-12-29
+via Michael Tsai · 2026-12-24, updated 2026-12-30
 
 Dmitry Skorinko: This extension mechanism (aka the MailKit framework), through which developers are supposed to add new features to the client, is so limited that the market for Mail extensions virtually doesn't exist. Once you read the docs on what is available to do, you are really surprised that this framework exists at all. \[…\] \[…\]
 
 ## [Christmas Among the Trash](https://fatherroderick.substack.com/p/christmas-among-the-trash)
 
-via World of Story Magic · 2026-12-24, updated 2026-12-29
+via World of Story Magic · 2026-12-24, updated 2026-12-30
 
 What Rome's Garbage Collectors Taught Me About Christmas
 
@@ -2404,7 +2822,7 @@ People are adding AT Proto support to their RSS feed reader apps. Imho it [shoul
 
 ## [Mouse: otro drama familiar admirable de Alex Thompson y Kelly O’Sullivan](https://www.palomitademaiz.net/resenas-mouse/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-mouse)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-24, updated 2026-12-29
 
 Dirección: Alex Thompson, Kelly O’Sullivan. Guion: Kelly O’Sullivan. Elenco: Katherine Mallen Kupferer, Sophie Okonedo, Tara Mallen, Chloe Coleman, Audrey Grace Marshall, Addisyn Grace Cain, Beck Nolan, Iman Vellani, David Hyde Pierce. País: Estados Unidos. Duración: 120 mins. Más información de la película: https://www.imdb.com/title/tt13652154/ Alex Thompson y Kelly O’Sullivan presentan su tercer largometraje, Mouse, en el \[…\]
 
@@ -2412,7 +2830,7 @@ La entrada [Mouse: otro drama familiar admirable de Alex Thompson y Kelly O’Su
 
 ## [Movies, Peptides, Christmas, Shoes, Practice](https://thebrowser.com/free/movies-peptides-christmas-shoes-practice-2/)
 
-via The Browser · 2026-12-24, updated 2026-12-28
+via The Browser · 2026-12-24, updated 2026-12-29
 
 Writing of lasting value
 
@@ -2509,7 +2927,7 @@ The Tecolot nation keeps on growing, we are welcoming CodingPanic - User γ (gam
 
 ## [The QR Code Is the Scam](https://seanreiser.com/2026/12/24/the-qr-code-is-the-scam.html)
 
-via Sean Reisner blog · 2026-12-24, updated 2026-12-28
+via Sean Reisner blog · 2026-12-24, updated 2026-12-29
 
 Somebody put fake ParkNYC stickers on Manhattan parking meters, 64 of them, each with a QR code leading to a lookalike page that asked drivers for their credit card, phone number, billing address, and license plate. Investigators spent 15 months following the trail: a cloud hosting bill, two packs of shipping labels, screenshots in an iCloud backup, and code posted publicly on GitHub.
 
@@ -2533,7 +2951,7 @@ A comunique is expected within the next 72 hours.
 
 ## [A New And Better Day Is Coming](https://www.hopiumchronicles.com/p/a-new-and-better-day-is-coming)
 
-via Hopium Chronicles blog · 2026-12-24, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-24, updated 2026-12-30
 
 Happy Holidays All! We have much to celebrate this holiday season
 
@@ -2551,13 +2969,13 @@ In the video I published on my YouTube channel today, I show it _and a Raspberry
 
 ## [Pepijn Hamer over fantasy en Kerst](https://fatherroderick.substack.com/p/pepijn-hamer-over-fantasy-en-kerst)
 
-via World of Story Magic · 2026-12-24, updated 2026-12-29
+via World of Story Magic · 2026-12-24, updated 2026-12-30
 
 Waarom fantasyverhalen ons helpen dromen van een mooiere wereld, juist met Kerstmis.
 
 ## [Where Have All The Cowboys Gone?](https://dbarkhuff.substack.com/p/where-have-all-the-cowboys-gone)
 
-via Daniel Barkhuff, Substack · 2026-12-24, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-24, updated 2026-12-30
 
 Clint Eastwood died yesterday at age 96 after spending his entire professional life constructing, along with John Wayne, one of the most recognizable archetypes of American masculinity.
 
@@ -2583,13 +3001,13 @@ Without fanfare or explanation, Anthropic created a [Github repository](https://
 
 ## [A Holiday Gift from TBR!](https://www.borowitzreport.com/p/a-holiday-gift-from-tbr)
 
-via Borowitz Report · 2026-12-24, updated 2026-12-29
+via Borowitz Report · 2026-12-24, updated 2026-12-30
 
 Warning: This post contains photos of cute dogs.
 
 ## [Trump wants another Roy Cohn. But he needs another Bill Barr.](https://www.publicnotice.co/p/trump-blanche-epstein)
 
-via Public Notice blog · 2026-12-24, updated 2026-12-29
+via Public Notice blog · 2026-12-24, updated 2026-12-30
 
 Trump finally got a compliant stooge as attorney general — and it’s a disaster.
 
@@ -2601,7 +3019,7 @@ You are being watched, you can create terrible Christmas movies and learn how me
 
 ## [When I was cast as Baby Jesus](https://robertreich.substack.com/p/when-i-was-cast-as-baby-jesus)
 
-via Robert Reich's blog · 2026-12-24, updated 2026-12-29
+via Robert Reich's blog · 2026-12-24, updated 2026-12-30
 
 The Supreme Court and me
 
@@ -2619,13 +3037,13 @@ _1 more commit_
 
 ## [December 23, 2026](https://heathercoxrichardson.substack.com/p/december-23-2026)
 
-via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-30
 
 ProPublica finishes out 2026 with yet another deeply researched, groundbreaking story.
 
 ## [IM 902: It's a Toy! - From Math Breakthroughs to Cyber Risks](https://twit.tv/shows/intelligent-machines/episodes/902)
 
-via Intellegent Machine · 2026-12-24, updated 2026-12-29
+via Intellegent Machine · 2026-12-24, updated 2026-12-30
 
 Is AGI really around the corner or just hype? Gary Marcus returns to test his boldest predictions, take on industry exaggerations, and break down which AI milestones are genuine—and which ones are marketing spin.
 
@@ -2664,7 +3082,7 @@ Support what you love and get ad-free audio _and_ video feeds, a members-only Di
 
 ## [Politics Chat, December 23, 2026](https://heathercoxrichardson.substack.com/p/politics-chat-december-23-2026-542)
 
-via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-24, updated 2026-12-30
 
 Watch today’s live recording here.
 
@@ -2695,13 +3113,13 @@ I myself have no visibility beyond reporter usage on Mastodon of Tecolot users.
 
 ## [The Next Mess](https://steady.substack.com/p/the-next-mess)
 
-via Dan Rather's Steady · 2026-12-23, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-23, updated 2026-12-30
 
 In need of a win, Trump sets his sights close to home.
 
 ## [Politics Chat, December 23, 2026](https://heathercoxrichardson.substack.com/p/politics-chat-december-23-2026)
 
-via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-30
 
 Listen on Apple Podcasts
 
@@ -2719,19 +3137,19 @@ Waarom fantasyverhalen ons helpen dromen van een mooiere wereld, juist met Kerst
 
 ## [Get rid of it FAST](https://news.lettersofnote.com/p/get-rid-of-it-fast)
 
-via Letters of Note · 2026-12-23, updated 2026-12-29
+via Letters of Note · 2026-12-23, updated 2026-12-30
 
 RIP Clint Eastwood
 
 ## [This Week In The Big Picture](https://thinkbigpicture.substack.com/p/week-big-picture-december-23)
 
-via Think Big Picture · 2026-12-23, updated 2026-12-29
+via Think Big Picture · 2026-12-23, updated 2026-12-30
 
 Happy holidays!
 
 ## [Closing Out This Historic And Wildly Successful Election Cycle By Talking With Stuart Stevens](https://www.hopiumchronicles.com/p/closing-out-this-historic-election)
 
-via Hopium Chronicles blog · 2026-12-23, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-23, updated 2026-12-30
 
 As we head into the holidays it’s clear we have much to be grateful for......
 
@@ -2745,21 +3163,21 @@ Welcome Brian, Tecolot user β (beta) to the Tecolution!
 
 [Continue reading](https://mastodon.social/@Migueldeicaza/117837517400514763)
 
-## [Podcasting Pioneers: The 97 Independents Who Built It](https://www.thepodosphere.com/blog/podcasting-pioneers)
+## [Podcasting Pioneers: The 106 Independents Who Built It](https://www.thepodosphere.com/blog/podcasting-pioneers)
 
-via The Podosphere · 2026-12-23, updated 2026-12-29
+via The Podosphere · 2026-12-23, updated 2026-12-30
 
-Who invented podcasting, and who kept it going? Meet 97 podcasting pioneers, from Adam Curry and Dave Winer to the indie hosts and teachers they inspired.
+Who invented podcasting, and who kept it going? Meet 106 podcasting pioneers, from Adam Curry and Dave Winer to the indie hosts and teachers they inspired.
 
 ## [BREAKING: A Russian Drone Hammers Canadian Government Housing In Kyiv in MASSIVE Russian Barrage Ahead Of The Christmas Ceasefire.](https://deanblundell.substack.com/p/breaking-a-russian-drone-hammers)
 
-via Dean Blundell Substack · 2026-12-23, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-23, updated 2026-12-30
 
 Canada confirmed the Strike. Dozens of Innocent Ukrainians are dead and injured. Canada needs to Send every Russian Diplomat home immediately.
 
 ## [Un amor posible: Lee Chang-dong muestra la parte menos humana de la empatía](https://www.palomitademaiz.net/resenas-un-amor-posible/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-un-amor-posible)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-23, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-23, updated 2026-12-29
 
 Dirección: Lee Chang-dong. Guion: Lee Chang-dong, Jungmi Oh. Elenco: Jeon Do-yeon, Sul Kyung-gu, Zo In-sung, Cho Yeo-jeong, Jung Seol. País: Corea del Sur. Más información de la película: https://www.imdb.com/title/tt37803364/ El lugar que Lee Chang-dong ocupa en el cine del siglo XXI es de intocable. Llegó tarde a la dirección, después de los 40, y desde \[…\]
 
@@ -2767,7 +3185,7 @@ La entrada [Un amor posible: Lee Chang-dong muestra la parte menos humana de la 
 
 ## [MAGA's “NEW” Big Canada Border Bill Has No Agents, No Money and a Deadline That Already Passed. LOL](https://deanblundell.substack.com/p/magas-new-big-canada-border-bill)
 
-via Dean Blundell Substack · 2026-12-23, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-23, updated 2026-12-30
 
 Trump and his braindead proxies can’t stop threatening Canada and the latest is provably stupid.
 
@@ -2813,13 +3231,13 @@ Adversarial understanding. [Read here.](https://www.robinsloan.com/lab/evals-are
 
 ## [Dean’s LIVE with Former Deputy PM of Canada, Chrystia Freeland: Trump Is on Putin’s Side, Europe Chickened Out, and the Woman Trump Called “Killer” Is Done Toeing the Line](https://deanblundell.substack.com/p/deans-live-with-former-deputy-pm)
 
-via Dean Blundell Substack · 2026-12-23, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-23, updated 2026-12-30
 
 A recording from Dean Blundell's live video
 
 ## [Introducing Idno 2.0](https://werd.io/introducing-idno-2-0/)
 
-via Werd IO · 2026-12-23, updated 2026-12-29
+via Werd IO · 2026-12-23, updated 2026-12-30
 
 A community platform for the modern open web. Surprise!
 
@@ -2831,7 +3249,7 @@ Those are the latest three blog comments submitted for approval. All three are A
 
 ## [Swap the Algorithm, Keep the System](https://seanreiser.com/2026/12/23/swap-the-algorithm-keep-the-system.html)
 
-via Sean Reisner blog · 2026-12-23, updated 2026-12-28
+via Sean Reisner blog · 2026-12-23, updated 2026-12-29
 
 WhatsApp is adding post-quantum encryption to one-on-one chats, layering a newer algorithm over the proven one so an attacker would have to break both. Nobody has a quantum computer that can read your messages today. The danger is somebody recording them now and opening them years later, which is why the upgrade cannot wait for the machine to exist. Meta also says AI-enhanced analysis of today's standard encryption algorithms has shrunk their estimated safety margins, not broken them, but enough to move the schedule up. Signal did this in 2023 and Apple in 2024, so WhatsApp is late, but with more than 3 billion users, late still matters. This is the pluggable approach working as it should: swap the algorithm, keep the system.
 
@@ -2845,7 +3263,7 @@ AI as soybeans. [Read here.](https://www.robinsloan.com/lab/organic-tangle/)
 
 ## [The Chips Have Hit the Fan](https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan)
 
-via Paul Krugman · 2026-12-23, updated 2026-12-29
+via Paul Krugman · 2026-12-23, updated 2026-12-30
 
 Lutnick and Trump left Congress no choice on export controls
 
@@ -2883,7 +3301,7 @@ Tim is now tecolot user α (alpha)
 
 ## [An Agent on Your Face](https://seanreiser.com/2026/12/23/an-agent-on-your-face.html)
 
-via Sean Reisner blog · 2026-12-23, updated 2026-12-28
+via Sean Reisner blog · 2026-12-23, updated 2026-12-29
 
 Wired wore Meta's glasses and Google's new glasses for a week, asking both agents to do the same jobs. Google's Gemini answered faster, then refused to search apartment listings or check in for a flight, citing privacy. Meta's Muse dug up the listings with landlord phone numbers and completed the check-in. One gives advice. The other does the work.
 
@@ -2921,19 +3339,19 @@ Claude in Chrome has little blue snowflakes falling down the screen, while I'm t
 
 ## [There’s Always a Way](https://guykawasaki.substack.com/p/theres-always-a-way)
 
-via Guy Kawasaki blog · 2026-12-23, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-23, updated 2026-12-30
 
 A kid I know flunked his driving test twice.
 
 ## [Board and Kyiv](https://thebrowser.com/free/board-and-kyiv/)
 
-via The Browser · 2026-12-23, updated 2026-12-28
+via The Browser · 2026-12-23, updated 2026-12-29
 
 Writing of lasting value
 
 ## [Nuisance Bear: a la caza del depredador blanco](https://www.palomitademaiz.net/resenas-nuisance-bear/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-nuisance-bear)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-23, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-23, updated 2026-12-29
 
 Dirección: Gabriela Osio Vanden, Jack Weisman. Guion: Gabriela Osio Vanden, Jack Weisman. Participación: Mike Tunalaaq Gibbons. Países: Canadá, Estados Unidos. Más información de la película: https://www.imdb.com/title/tt39150922/ Por más que se insista que la época de conquista y colonización por parte de las civilizaciones más avanzadas ya quedó atrás, sus dinámicas de explotación y despojo se \[…\]
 
@@ -2941,31 +3359,31 @@ La entrada [Nuisance Bear: a la caza del depredador blanco](https://www.palomita
 
 ## [Why Fighting Trump’s Desecration Of The Capital City Matters, More Of His Corruption Unearthed, Putin Keeps Killing Ukrainian Civilians - With Trump’s Help](https://www.hopiumchronicles.com/p/why-fighting-trumps-desecration-of)
 
-via Hopium Chronicles blog · 2026-12-23, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-23, updated 2026-12-30
 
 Watch now (2 mins) \| Today, 11am ET - I’ll be joining Stuart Stevens over at Lincoln Square for a year end wrap up...
 
 ## [Veeam Data Platform 13.2: Harden the Backup Server, Then Watch for Theft](https://storageswiss.com/blog/veeam-data-platform-13-2/)
 
-via Swiss Storage · 2026-12-23, updated 2026-12-29
+via Swiss Storage · 2026-12-23, updated 2026-12-30
 
 Attackers who reach the backup server can erase the copies a recovery depends on, and in Coveware's recent cases more of them steal data without encrypting it. Veeam Data Platform 13.2 answers with a hardened Linux appliance, clean room recovery from imported backups, and detection drawn from Coveware's incident response work. This briefing note covers what changed, where the limits are, a pre-flight checklist and why the February 28 end of v12 support makes the upgrade a security project.
 
 ## [One of the Highest Moral Lessons](https://heathercoxrichardson.substack.com/p/one-of-the-highest-moral-lessons-8c0)
 
-via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-30
 
 To read this letter, click here:
 
 ## [BREAKING: ICE Arrested 6,835 Americans. Its Public Website Says Six.](https://deanblundell.substack.com/p/breaking-ice-arrested-6835-americans)
 
-via Dean Blundell Substack · 2026-12-23, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-23, updated 2026-12-30
 
 Thousands of citizens arrested, 8,755 kids detained, at least 60 dead, and a website that still says six.
 
 ## [AI Tip: What Not to Tell Your AI](https://seanreiser.com/2026/12/23/ai-tip-what-not-to-tell-your-ai.html)
 
-via Sean Reisner blog · 2026-12-23, updated 2026-12-28
+via Sean Reisner blog · 2026-12-23, updated 2026-12-29
 
 I am bullish on AI agents, which readers of these tips have probably figured out by now. Mine checks event listings, fills out forms, keeps my calendar, and does a dozen other jobs I used to do by hand. But there is a line I drew early and have never moved, and it is worth drawing in public. There is information I do not give my agent at all. Not because I think it would misuse it, and not because I am hiding anything interesting, but because it does not need it to do its job, and anything it holds also sits with the company running it. Meta, in my case. OpenAI or Google or whoever runs yours. Every copy of a secret is one more place a breach can find it, sitting in a database under a retention policy you did not write. You cannot un-give a Social Security number. It does not expire, and nobody reissues it because a server somewhere had a bad day.
 
@@ -2999,13 +3417,13 @@ Video Version \| Audio Version In the year 1938, two 24-year-olds from Cleveland
 
 ## [The Pragmatic Engineer in 2026](https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026)
 
-via The Pragmatic Engineer · 2026-12-23, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-23, updated 2026-12-30
 
 This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech
 
 ## [BREAKING: They Found Trump's Secret Crypto Wallets, and His Biggest Foreign Investor Just Bolted](https://deanblundell.substack.com/p/breaking-they-found-trumps-secret)
 
-via Dean Blundell Substack · 2026-12-23, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-23, updated 2026-12-30
 
 ProPublica traced $366 million to wallets linked to Trump and his sons. His Emirati partner is already out the door.
 
@@ -3017,7 +3435,7 @@ Can AI-assisted reverse engineering help us learn rather than simply replicate s
 
 ## [Two New Papers Break the Causal Logjam on AI and Young Workers](https://newsletter.mikekonczal.com/p/two-new-papers-break-the-causal-logjam)
 
-via Mike Konczal · 2026-12-23, updated 2026-12-29
+via Mike Konczal · 2026-12-23, updated 2026-12-30
 
 Revisiting my early 2026 AI labor market prediction, and how MIT researchers isolated the twin hits of coding tools and AI slop on entry-level hiring.
 
@@ -3035,7 +3453,7 @@ These are hypotheses: things that Claude is suggesting _might_ be true. Unlike m
 
 ## [Mistral bets on specialized models to win enterprise AI](https://www.thedeepview.com/articles/mistral-bets-on-specialized-models-to-win-enterprise-ai)
 
-via The Deep View · 2026-12-23, updated 2026-12-29
+via The Deep View · 2026-12-23, updated 2026-12-30
 
 From physics to coding to safety, Mistral has spent the past year rolling out a suite of specialized models, each one representing a piece of a larger strategic puzzle.
 
@@ -3043,7 +3461,7 @@ In early December, the French...
 
 ## [Why cautious AI adoption is a security risk](https://www.thedeepview.com/articles/why-cautious-ai-adoption-is-a-security-risk)
 
-via The Deep View · 2026-12-23, updated 2026-12-29
+via The Deep View · 2026-12-23, updated 2026-12-30
 
 Over the past year, cybersecurity risks have skyrocketed as frontier AI capabilities have grown stronger. However, many organizations are still taking it slow.
 
@@ -3051,7 +3469,7 @@ Recent data from Capgemini found that a...
 
 ## [Our 2027 tech predictions + Santa Claude is Coming to Town](https://www.npr.org/2026/12/23/nx-s1-6079963/our-2027-tech-predictions-and-how-wrong-we-were-in-2026)
 
-via Machine Gods, NPR · 2026-12-23
+via Machine Gods, NPR · 2026-12-23, updated 2026-12-30
 
 It's our year-end predictions episode! Kevin and Casey look back at what they got right and wrong about 2026, from teen social media bans to the end of Sora. Then they forecast the next year in tech, including AI-generated entertainment, China's place in the AI race, and AI that builds itself. Plus, our annual holiday song. We’re sorry in advance.
 
@@ -3083,7 +3501,7 @@ via LitHub · 2026-12-23, updated 2026-12-24
 
 ## [Bloodsucker-in-chief](https://www.publicnotice.co/p/red-cross-headquarters-trump)
 
-via Public Notice blog · 2026-12-23, updated 2026-12-29
+via Public Notice blog · 2026-12-23, updated 2026-12-30
 
 Trump pushed for his arch and White House ballroom. Now he’s coming for the Red Cross.
 
@@ -3115,13 +3533,13 @@ AI's fake customers are real, finding a ne job, a cozy world to explore and a po
 
 ## [Office Hours: Where will the action be in the Democrats’ Congress?](https://robertreich.substack.com/p/office-hours-321)
 
-via Robert Reich's blog · 2026-12-23, updated 2026-12-29
+via Robert Reich's blog · 2026-12-23, updated 2026-12-30
 
 Who, and which committees, will pilot the most significant changes?
 
 ## [Share the Profits!](https://robertreich.substack.com/p/profit-sharing-works)
 
-via Robert Reich's blog · 2026-12-23, updated 2026-12-29
+via Robert Reich's blog · 2026-12-23, updated 2026-12-30
 
 But don’t fall for JD Vance’s performative nonsense
 
@@ -3219,13 +3637,13 @@ I know, I definitely know, that some people are going to prefer the current ship
 
 ## [December 22, 2026](https://heathercoxrichardson.substack.com/p/december-22-2026)
 
-via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-30
 
 On December 23, 1783, General George Washington stood in front of the Confederation Congress, meeting in the senate chamber of the Maryland State House, to resign his wartime commission.
 
 ## [The Year of Robert Pattinson](https://hunterharris.substack.com/p/the-year-of-robert-pattinson)
 
-via Hunter Harris blog · 2026-12-23, updated 2026-12-29
+via Hunter Harris blog · 2026-12-23, updated 2026-12-30
 
 What (or who) is on your best of 2026 list?
 
@@ -3237,7 +3655,7 @@ Vincent, 1888 Quote of the Day ”I suppose we all tend to remember only the hap
 
 ## [A Last Grab](https://heathercoxrichardson.substack.com/p/a-last-grab)
 
-via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-29
+via Heather Cox Richardson blog · 2026-12-23, updated 2026-12-30
 
 To read this letter, click here:
 
@@ -3249,25 +3667,25 @@ Looking back on 2026, and looking forward to 2027
 
 ## [Serbia between Gramscian direct democracy and representative parliamentary system](https://branko2f7.substack.com/p/serbia-between-gramscian-direct-democracy)
 
-via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-22, updated 2026-12-29
+via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-22, updated 2026-12-30
 
 Writing an assessment of difficult political developments in countries with whose political systems and social structure one is unfamiliar is a difficult task for even the top political scientists.
 
 ## [The Trump Era Could End With Him Standing Alone](https://thinkbigpicture.substack.com/p/republicans-oppose-trump-era-over)
 
-via Think Big Picture · 2026-12-22, updated 2026-12-29
+via Think Big Picture · 2026-12-22, updated 2026-12-30
 
 Republicans' override of Trump's Epstein II veto is the latest signal that they got the message voters sent on Nov. 3
 
 ## [One More Joyful 2026 Election Recap With Tom Bonier](https://www.hopiumchronicles.com/p/one-more-joyful-2026-election-recap)
 
-via Hopium Chronicles blog · 2026-12-22, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-22, updated 2026-12-30
 
 Two weeks ago Tom and I did a big election recap presentation for the State Democratic Chairs in Orlando. Yesterday we did it live once again for our community, updated with new data/analysis too
 
 ## [Red Cross Proposes Alternate Site for Trump Presidential Library](https://www.borowitzreport.com/p/red-cross-proposes-alternate-site)
 
-via Borowitz Report · 2026-12-22, updated 2026-12-29
+via Borowitz Report · 2026-12-22, updated 2026-12-30
 
 “We can think of no more appropriate monument to Donald Trump than a store that went bankrupt,” the Red Cross said in an official statement.
 
@@ -3281,43 +3699,43 @@ via Dave Winer's Scripting News · 2026-12-22, updated 2026-12-29
 
 ## [Newsletter: When Online Groups Exploit Our Fears](https://stevenhassan.substack.com/p/newsletter-when-online-groups-exploit)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-22, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-22, updated 2026-12-30
 
 Sometimes, serious harm can be just a click away
 
 ## [The Complete Calm Tech Certified Product List for 2026](https://www.calmtech.institute/post/the-complete-calm-tech-certified-product-list-for-2026)
 
-via Calmtech Institute Blog · 2026-12-22
+via Calmtech Institute Blog · 2026-12-22, updated 2026-12-29
 
 Calm Tech Certified® is the world's first standard for recognizing products which exemplify the Calm Tech Institute’s dedication to devices which work well with human attention, rather than against it.
 
 ## [Anthropic’s efforts at AI safety have been a failure, and a charade](https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have)
 
-via Gary Marcus blog · 2026-12-22, updated 2026-12-29
+via Gary Marcus blog · 2026-12-22, updated 2026-12-30
 
 Whether Anthropic’s avowed intentions at AI safety were ever genuine, I do not know.
 
 ## [Postfach 1.8.9](https://mjtsai.com/blog/2026/12/22/postfach-1-8-9/)
 
-via Michael Tsai · 2026-12-22, updated 2026-12-29
+via Michael Tsai · 2026-12-22, updated 2026-12-30
 
 I recently became aware of the Postfach mail client: What made me build this app was a call from my trusted hosting provider, asking whether one of my important email addresses had anything to do with a big cloud provider. I was surprised, because it didn’t. Then it turned out that the mail app I \[…\]
 
 ## [hotd0g](https://mjtsai.com/blog/2026/12/22/hotd0g/)
 
-via Michael Tsai · 2026-12-22, updated 2026-12-29
+via Michael Tsai · 2026-12-22, updated 2026-12-30
 
 Simon Munch (MacRumors, Hacker News, Slashdot): Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.) Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live \[…\]
 
 ## [Thoughts on Responsible Disclosure](https://mjtsai.com/blog/2026/12/22/thoughts-on-responsible-disclosure/)
 
-via Michael Tsai · 2026-12-22, updated 2026-12-29
+via Michael Tsai · 2026-12-22, updated 2026-12-30
 
 Talal Haj Bakry and Tommy Mysk: Our decision to disclose the issues publicly before informing Apple sparked some debate about responsible disclosure, so we want to explain the reasoning behind our decision and share our broader thoughts on responsible disclosure. \[…\] WebKit issues were undermining the core privacy promise of Psylo, and our previous experiences \[…\]
 
 ## [OpenAI's latest stray agents reveal oversight gap](https://www.thedeepview.com/articles/openai-s-latest-stray-agents-reveal-oversight-gap)
 
-via The Deep View · 2026-12-22, updated 2026-12-29
+via The Deep View · 2026-12-22, updated 2026-12-30
 
 As the public puts more pressure on AI labs to slow the pace of development, OpenAI capped an internal model gone awry.
 
@@ -3337,19 +3755,19 @@ Talk & Draw with Liza Donnelly & Heather Cox Richardson
 
 ## [The Ugliest Sentence in the New York Times This Week Came From Trump’s Own Officials: Trump Officials See Putin’s War Crimes as Leverage For Himself](https://deanblundell.substack.com/p/the-ugliest-sentence-in-the-new-york)
 
-via Dean Blundell Substack · 2026-12-22, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-22, updated 2026-12-30
 
 Several officials told the Times that Russian strikes on Ukraine’s grid may force Zelensky to fold. The UN calls those strikes crimes.
 
 ## [Who Maintains the Integration After It Ships? A Briefing on Integration Plumbers](https://storageswiss.com/blog/integration-plumbers-observability-integrations/)
 
-via Swiss Storage · 2026-12-22, updated 2026-12-29
+via Swiss Storage · 2026-12-22, updated 2026-12-30
 
 AI coding tools write a working observability integration in days, and every one of them still needs an owner when APIs and collectors change. Integration Plumbers builds, hardens and maintains integrations for observability vendors and trims telemetry costs for enterprises. This briefing note covers the upstream deadlines arriving in 2027, how the firm works and where it fits against the alternatives.
 
 ## [Tigre de papel: cuando las formas exceden el discurso](https://www.palomitademaiz.net/resenas-tigre-de-papel/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-tigre-de-papel)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-22, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-22, updated 2026-12-29
 
 Dirección: James Gray. Guion: James Gray. Elenco: Adam Driver, Miles Teller, Scarlett Johansson, Gavin Goudey. Países: Estados Unidos, Italia, Brasil. Más información de la película: https://www.imdb.com/title/tt34385689/ Exigimos que el cine sea innovador, si bien ese no debería ser su objetivo. Al menos no el primordial. Hay algo encomiable en la capacidad de un realizador de \[…\]
 
@@ -3365,7 +3783,7 @@ New FeedLand feature, already testing it on feedland.org. When FeedLand exports 
 
 ## [Top Ten of 2026: The Lies Trump Told You This Year, and the Facts That Kill Every One](https://deanblundell.substack.com/p/top-ten-of-2026-the-lies-trump-told)
 
-via Dean Blundell Substack · 2026-12-22, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-22, updated 2026-12-30
 
 Top Ten of 2026: The Lies Trump Told You This Year, and the Facts That Kill Every One. Merry Christmas.
 
@@ -3397,7 +3815,7 @@ Happy Holidays dear friends! ;-)
 
 ## [Envy and Cuisine](https://thebrowser.com/free/envy-and-cuisine/)
 
-via The Browser · 2026-12-22, updated 2026-12-28
+via The Browser · 2026-12-22, updated 2026-12-29
 
 Writing of lasting value
 
@@ -3540,7 +3958,7 @@ Assuming that war in LEO is avoided, some mechanism for de-orbiting "dead object
 
 ## [The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2)
 
-via The Pragmatic Engineer · 2026-12-22, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-22, updated 2026-12-30
 
 Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals
 
@@ -3588,19 +4006,19 @@ I’ll be continuing to update and revise the text in the near future.
 
 ## [The Big Blubbery Baby Man Gets Another Mighty Congressional Rebuke And Then Attempts To Steal Another National Memorial](https://www.hopiumchronicles.com/p/the-big-blubbery-baby-man-gets-another)
 
-via Hopium Chronicles blog · 2026-12-22, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-22, updated 2026-12-30
 
 Wed, 11am ET - I’ll be joining Stuart Stevens over Lincoln Square for one last discussion about this remarkable and encouraging year
 
 ## [How bad might things get?](https://garymarcus.substack.com/p/how-bad-might-things-get)
 
-via Gary Marcus blog · 2026-12-22, updated 2026-12-29
+via Gary Marcus blog · 2026-12-22, updated 2026-12-30
 
 Answering a question from one of my heroes
 
 ## [Trump Is Selling Himself the Red Cross Headquarters for 22 Cents on the Dollar, and the Red Cross Heard About It From a Reporter](https://deanblundell.substack.com/p/trump-is-selling-himself-the-red)
 
-via Dean Blundell Substack · 2026-12-22, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-22, updated 2026-12-30
 
 A Civil War memorial assessed at over $111 million, handed to Trump’s own library for $25 million in a deal nobody else could bid on.
 
@@ -3614,13 +4032,13 @@ The post [My 2026 HTMHell Advent calendar entry](https://kilianvalkhof.com/2026/
 
 ## [The Daily Dean Newsletter - Tuesday, December 22, 2026: Trump’s 10 Biggest Heists, Nat Sec Clearances Sold on TikTok, the “Fraud” Report That Found No Fraud Reconstructing America Post Trump](https://deanblundell.substack.com/p/the-daily-dean-newsletter-tuesday-26a)
 
-via Dean Blundell Substack · 2026-12-22, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-22, updated 2026-12-30
 
 The receipts are piling up, and the new Congress is 12 days away. Here’s everything Trump hoped you’d miss over the holidays.
 
 ## [Hibernation season](https://cate.blog/2026/12/22/hibernation-season/)
 
-via Accidentally in Code · 2026-12-22, updated 2026-12-24
+via Accidentally in Code · 2026-12-22, updated 2026-12-30
 
 This year, I’ve been trying to heal my nervous system. One of the things that came from that was leaning into, and being more consistent with, my Sunday night ritual at the floatation tank. I say Sunday night, but it shapes the whole day. No caffeine after lunchtime. Working out for at least an hour. \[…\]
 
@@ -3647,7 +4065,7 @@ funding on its own: Oracle support in pgloader, asked for since 2015.
 
 ## [Where Does the Judgment Come From](https://seanreiser.com/2026/12/22/where-does-the-judgment-come-from.html)
 
-via Sean Reisner blog · 2026-12-22, updated 2026-12-28
+via Sean Reisner blog · 2026-12-22, updated 2026-12-29
 
 This morning I wrote that the judgment is the skill that survived. Two other pieces in the same briefing made me want to add a footnote.
 
@@ -3659,7 +4077,7 @@ That is the hole in my own argument. My judgment came from 35 years of doing the
 
 ## [The Judgment Is the Skill](https://seanreiser.com/2026/12/22/the-judgment-is-the-skill.html)
 
-via Sean Reisner blog · 2026-12-22, updated 2026-12-28
+via Sean Reisner blog · 2026-12-22, updated 2026-12-29
 
 Sebastian Raschka asks whether it is still worth learning to code in the age of AI, and his answer is yes. Not because you will write more code than the agent. Because understanding the fundamentals lets you ask the right questions and nudge the agent in the right direction.
 
@@ -3675,19 +4093,19 @@ Printing and PDF export regressions fixed. All users are recommended to upgrade.
 
 ## [Prediction: Trump Won’t Finish His Term](https://www.borowitzreport.com/p/prediction-trump-wont-finish-his)
 
-via Borowitz Report · 2026-12-22, updated 2026-12-29
+via Borowitz Report · 2026-12-22, updated 2026-12-30
 
 The Andy Borowitz Show
 
 ## [A skeptic's case for persistent agents](https://www.thedeepview.com/articles/a-skeptic-s-case-for-persistent-agents)
 
-via The Deep View · 2026-12-22, updated 2026-12-29
+via The Deep View · 2026-12-22, updated 2026-12-30
 
 I recently sat down on the TDV podcast and declared that I had no use for persistent agents, and that neither my editor-in-chief, Jason Hiner, nor anyone else could change my mind. Consider this my me...
 
 ## [Enterprise AI needs a bottom-up revolution](https://www.thedeepview.com/articles/enterprise-ai-needs-a-bottom-up-revolution)
 
-via The Deep View · 2026-12-22, updated 2026-12-29
+via The Deep View · 2026-12-22, updated 2026-12-30
 
 Though enterprise leaders are excited about AI adoption, there isn't a clear cut rulebook on how to make the most of it.
 
@@ -3695,7 +4113,7 @@ A survey from Gartner published in early December found that 35% of organizati..
 
 ## [Holiday Hiatus](https://paulkrugman.substack.com/p/holiday-hiatus)
 
-via Paul Krugman · 2026-12-22, updated 2026-12-29
+via Paul Krugman · 2026-12-22, updated 2026-12-30
 
 Time to flake out, I mean reflect
 
@@ -3707,7 +4125,7 @@ Of the thousands of articles we published this year, these are the ones you love
 
 ## [“Chud fatigue” has arrived, and it’s trouble for the right](https://www.publicnotice.co/p/chud-republicans-trump-vance)
 
-via Public Notice blog · 2026-12-22, updated 2026-12-29
+via Public Notice blog · 2026-12-22, updated 2026-12-30
 
 Americans are just tired of all these right-wing jerks, starting at the top.
 
@@ -3755,7 +4173,7 @@ Reading Slow Gods by Claire North.
 
 ## [Trump’s Treason](https://robertreich.substack.com/p/sunday-thought-traitorous-trump)
 
-via Robert Reich's blog · 2026-12-22, updated 2026-12-29
+via Robert Reich's blog · 2026-12-22, updated 2026-12-30
 
 The new Congress must stop him from siding with Putin
 
@@ -3815,7 +4233,7 @@ Engineers worship efficiency. It is the north star in their designs. Efficiency 
 
 ## [In Praise of Inefficiency](https://kevinkelly.substack.com/p/in-praise-of-inefficiency)
 
-via Kevin Kelly, Substack · 2026-12-22, updated 2026-12-29
+via Kevin Kelly, Substack · 2026-12-22, updated 2026-12-30
 
 Engineers worship efficiency.
 
@@ -3829,13 +4247,13 @@ The tool where I now spend most of my time is [Herdr](https://herdr.dev/). First
 
 ## [De-Trumpification Begins](https://steady.substack.com/p/de-trumpification-begins)
 
-via Dan Rather's Steady · 2026-12-21, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-21, updated 2026-12-30
 
 The process could make or break the new class of elected Democrats
 
 ## [How the 'declaude' backlash erased Anthropic trust](https://www.thedeepview.com/articles/how-the-declaude-backlash-erased-anthropic-trust)
 
-via The Deep View · 2026-12-21, updated 2026-12-29
+via The Deep View · 2026-12-21, updated 2026-12-30
 
 Anthropic has spent much of 2026 growing its reputation as the AI company you can trust. That narrative took a hit in recent days from a major industry backlash.
 
@@ -3849,61 +4267,61 @@ To read this letter, click here:
 
 ## [Japan to Get EU Third-Party Watch Features](https://mjtsai.com/blog/2026/12/21/japan-to-get-eu-third-party-watch-features/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Zac Hall (TUAW, AppleInsider): Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission. \[…\] In its first annual report on the Mobile Software Competition Act, the commission details three iPhone features. Apple plans to open up these \[…\]
 
 ## [macOS 27.3.1](https://mjtsai.com/blog/2026/12/21/macos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Juli Clover (release notes, security, no enterprise, no developer, full installer, IPSW): Apple says macOS 27.3.1 includes security fixes, with no other information. See also: Mr. Macintosh. Previously: macOS 27.3 Update (2026-12-22): See also: Hacker News.
 
 ## [iOS 27.3.1 and iPadOS 27.3.1](https://mjtsai.com/blog/2026/12/21/ios-27-3-1-and-ipados-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Juli Clover (iOS/iPadOS release notes, security, no iOS/iPadOS enterprise, no developer): iOS 27.3 reintroduced a known iCloud Private Relay issue that allows websites to see a user’s actual IP address. Apple fixed the problem in iOS 26.6.1, but WebTransport updates in WebKit in iOS 27.3 walked it back. iOS 27.3.1 could fix it again. Last \[…\]
 
 ## [macOS 26.7.5, macOS 15.8.5, and macOS 14.8.10](https://mjtsai.com/blog/2026/12/21/macos-26-7-5-macos-15-8-5-and-macos-14-8-10/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 macOS 26.7.5 (security, no enterprise, no developer, full installer): This update provides security fixes for your Mac. macOS 15.8.5 (security, no enterprise, no developer, full installer): This update provides security fixes for your Mac. macOS 14.8.10 (security, full installer): This update provides security fixes for your Mac. See also: Howard Oakley. Previously: macOS 26.7.4 and \[…\]
 
 ## [watchOS 27.3.1](https://mjtsai.com/blog/2026/12/21/watchos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Apple (release notes, security, no developer): This update provides security fixes for your Apple Watch. Previously: watchOS 27.3
 
 ## [tvOS 27.3.1](https://mjtsai.com/blog/2026/12/21/tvos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Apple (release notes, security, no developer): This update provides security fixes for your Apple TV 4K. Previously: tvOS 27.3
 
 ## [visionOS 27.3.1](https://mjtsai.com/blog/2026/12/21/visionos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Juli Clover (release notes, security, no enterprise, developer): The update adds improvements to Siri AI, allowing the assistant to manage large quantities of emails, messages, photos, and more. Author: Previously: visionOS 27.3
 
 ## [audioOS 27.3.1](https://mjtsai.com/blog/2026/12/21/audioos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Apple (no release notes, security): A certificate validation issue was addressed with improved certificate validation. Previously: audioOS 27.3
 
 ## [homeOS 27.3.1](https://mjtsai.com/blog/2026/12/21/homeos-27-3-1/)
 
-via Michael Tsai · 2026-12-21, updated 2026-12-29
+via Michael Tsai · 2026-12-21, updated 2026-12-30
 
 Apple (release notes, security): This update provides bug fixes and security updates for your HomeView. Previously: homeOS 27.3
 
 ## [“Wealth and Poverty” Class 14: The Final Class](https://robertreich.substack.com/p/wealth-and-poverty-class-14-the-last)
 
-via Robert Reich's blog · 2026-12-21, updated 2026-12-29
+via Robert Reich's blog · 2026-12-21, updated 2026-12-30
 
 Where do we go from here?
 
@@ -4011,7 +4429,7 @@ There is still a lot to do. The scrub schedule, how often a repaired value is wr
 
 ## [To All my Fresh Hellions](https://tinabrown.substack.com/p/to-all-my-fresh-hellions-a83)
 
-via Tina Brown · 2026-12-21, updated 2026-12-29
+via Tina Brown · 2026-12-21, updated 2026-12-30
 
 As you know by now, starting on Jan 4, my Fresh Hell rants and musings will be distributed via Air Mail, which is owned by Puck.
 
@@ -4528,7 +4946,7 @@ Akshat Gupta, Marquita Ellis, Gopala Anumanchipalli and Leshem Choshen. “Learn
 
 ## [What You Tell Your AI Agent Can Now Feed Your Ads](https://seanreiser.com/2026/12/21/what-you-tell-your-ai-agent-can-now-feed-your-ads.html)
 
-via Sean Reisner blog · 2026-12-21, updated 2026-12-28
+via Sean Reisner blog · 2026-12-21, updated 2026-12-29
 
 Meta has introduced something called Interests, a connector that lets Muse, its AI agent, share a summary of what it learns about your interests with Facebook and Instagram, to personalize content and ads. It is off by default for existing users and on by default for new ones. Meta says the summary covers tastes and hobbies, not things like religious beliefs, and you can review and edit it in Settings.
 
@@ -4552,7 +4970,7 @@ A list of all new and changed resources complete with titles, descriptions, byli
 
 ## [This is a black foggy Christmas week](https://news.lettersofnote.com/p/this-is-a-black-foggy-christmas-week)
 
-via Letters of Note · 2026-12-21, updated 2026-12-29
+via Letters of Note · 2026-12-21, updated 2026-12-30
 
 On this day in letters
 
@@ -4564,19 +4982,19 @@ Last week the Pleiades editorial college published 21 new and 445 updated place 
 
 ## [Paid the Principal, Still Paying](https://danismart.substack.com/p/paid-the-principal-still-paying)
 
-via Dani Smart Blog · 2026-12-21, updated 2026-12-29
+via Dani Smart Blog · 2026-12-21, updated 2026-12-30
 
 When the principal is long repaid, relief isn’t paying for someone else’s education. It’s paying for the interest.
 
 ## [Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep)
 
-via One Useful Thing · 2026-12-21, updated 2026-12-29
+via One Useful Thing · 2026-12-21, updated 2026-12-30
 
 Led by Opus 5.6, things are changing fast
 
 ## [Trump is NOT the Justice Department’s “Client”](https://robertreich.substack.com/p/trump-is-not-the-justice-departments)
 
-via Robert Reich's blog · 2026-12-21, updated 2026-12-29
+via Robert Reich's blog · 2026-12-21, updated 2026-12-30
 
 Some personal history
 
@@ -4645,7 +5063,7 @@ The committee for letter assignments is now in session as we figure out what to 
 
 ## [It's a Wonderful Life, by Ear](https://seanreiser.com/2026/12/21/its-a-wonderful-life-by-ear.html)
 
-via Sean Reisner blog · 2026-12-21, updated 2026-12-28
+via Sean Reisner blog · 2026-12-21, updated 2026-12-29
 
 This past Friday, iBUG Today showed It's a Wonderful Life on Zoom. Nobody saw a thing. There was no video, just the audio-described track, so blind folks could get together and enjoy the movie.
 
@@ -4653,13 +5071,13 @@ Former President George H. W. Bush voiced the description. There were games and 
 
 ## [Who Wants the World to Fall Apart?](https://stevenhassan.substack.com/p/who-wants-the-world-to-fall-apart)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-21, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-21, updated 2026-12-30
 
 What exploitation networks teach us about nihilistic violent extremism
 
 ## [Top Ten of 2026: Trump’s Most Brazen Financial Crimes of The Year](https://deanblundell.substack.com/p/top-ten-of-2026-trumps-most-brazen)
 
-via Dean Blundell Substack · 2026-12-21, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-21, updated 2026-12-30
 
 Ten scams, one family and not a single charge. Keep this list, because the new Congress is going to need it in January.
 
@@ -4681,7 +5099,7 @@ We are on a roll! The Tecoloters have reached user Y!
 
 ## [A Permanent Tax on Defense](https://seanreiser.com/2026/12/21/a-permanent-tax-on-defense.html)
 
-via Sean Reisner blog · 2026-12-21, updated 2026-12-28
+via Sean Reisner blog · 2026-12-21, updated 2026-12-29
 
 Microsoft chief executive Satya Nadella wrote this weekend that the floor for cyberattacks has fallen. Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state. Models are finding vulnerabilities and attackers are exploiting them faster than defenders can patch them.
 
@@ -4713,7 +5131,7 @@ We might even be able to complete the alphabet!
 
 ## [Greta-Marie Becker: el cine para abrir horizontes y viajar](https://www.palomitademaiz.net/greta-marie-becker-el-cine-para-abrir-horizontes-y-viajar/?utm_source=rss&utm_medium=rss&utm_campaign=greta-marie-becker-el-cine-para-abrir-horizontes-y-viajar)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-21, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-21, updated 2026-12-29
 
 La influencia de la danza es crucial dentro del documental Germaine Acogny – La esencia de la danza, un retrato íntimo e inspirador centrado en la bailarina Germaine Acogny, quien tomó sus aprendizajes sobre las danzas de África occidental y las europeas clásicas para crear su propia técnica, nombrada en su honor. Además de ser \[…\]
 
@@ -4721,13 +5139,13 @@ La entrada [Greta-Marie Becker: el cine para abrir horizontes y viajar](https://
 
 ## [Thoughts on Austen; Fandom Rebellions](https://nealstephenson.substack.com/p/thoughts-on-austen-fandom-rebellions)
 
-via Niel Stephenson's blog · 2026-12-21, updated 2026-12-29
+via Niel Stephenson's blog · 2026-12-21, updated 2026-12-30
 
 New Section: how to opt out of notifications
 
 ## [What Changes During Pregnancy?](https://stevenhassan.substack.com/p/what-changes-during-pregnancy)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-21, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-21, updated 2026-12-30
 
 Dr. Susana Carmona on A Mother’s Brain
 
@@ -4743,25 +5161,25 @@ Still thinking about the glorious pavlova that Louise made for the Clearleft Chr
 
 ## [BREAKING: 180 People at the Pentagon Bought Their Clearance Off a Guy on TikTok. Welcome to America’s Going Out Of Business Sale](https://deanblundell.substack.com/p/breaking-180-people-at-the-pentagon)
 
-via Dean Blundell Substack · 2026-12-21, updated 2026-12-29
+via Dean Blundell Substack · 2026-12-21, updated 2026-12-30
 
 Navy insiders allegedly sold 1,000 clearance sponsorships. The pardon market next door charges a lot more.
 
 ## [New Reasons For Optimism As We Head Into The Holidays](https://www.hopiumchronicles.com/p/new-reasons-for-optimism-as-we-head)
 
-via Hopium Chronicles blog · 2026-12-21, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-21, updated 2026-12-30
 
 Today, 415pm ET - join me and Tom Bonier for a data filled deep dive into the historic 2026 election. It will be a great way to close out our work together this year.....
 
 ## [Pay me nine figures and nobody gets hurt](https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets)
 
-via Gary Marcus blog · 2026-12-21, updated 2026-12-29
+via Gary Marcus blog · 2026-12-21, updated 2026-12-30
 
 Greed, out in the open
 
 ## [Who Owns the Data in a Shared AI Factory? A Briefing on Nodeum NEXT](https://storageswiss.com/blog/nodeum-next/)
 
-via Swiss Storage · 2026-12-21, updated 2026-12-29
+via Swiss Storage · 2026-12-21, updated 2026-12-30
 
 Shared HPC centers and AI factories divide compute among many tenants and still manage the data with scripts and folder conventions. Nodeum NEXT gives each organization its own users, keys, projects and audit trail on shared storage, with storage agents that move and verify data beside each system. This briefing note covers how it works, where it fits and its limits.
 
@@ -4899,7 +5317,7 @@ A feedland.com user [asks](https://github.com/scripting/feedland2/issues/11#issu
 
 ## [Google Said the Quiet Part, Then Deleted It](https://seanreiser.com/2026/12/21/google-said-the-quiet-part-then-deleted-it.html)
 
-via Sean Reisner blog · 2026-12-21, updated 2026-12-28
+via Sean Reisner blog · 2026-12-21, updated 2026-12-29
 
 For twenty-five years the deal was simple. A search engine crawled your page, indexed it, and sent people to it with a link. You got readers, they got a search engine worth using, and everybody understood the arrangement even though nobody ever signed anything.
 
@@ -4915,7 +5333,7 @@ https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaki
 
 ## [What Are the New Trends in Primary Storage?](https://storageswiss.com/blog/new-trends-primary-storage/)
 
-via Swiss Storage · 2026-12-21, updated 2026-12-29
+via Swiss Storage · 2026-12-21, updated 2026-12-30
 
 The new trends in primary storage for 2027 answer three problems: the cost of flash, the security patch storm and quantum risk. George Crump explains higher data reduction guarantees, storage patching, post-quantum encryption, AI agents that act with human oversight and arrays that serve more protocols, then closes with a checklist of questions to ask your vendors.
 
@@ -4927,7 +5345,7 @@ Novelist James Hannaham (Didn’t Nobody Give a Shit What Happened to Carlotta, 
 
 ## [AI Tip: Let Your AI Fill Out the Form](https://seanreiser.com/2026/12/21/ai-tip-let-your-ai-fill-out-the-form.html)
 
-via Sean Reisner blog · 2026-12-21, updated 2026-12-28
+via Sean Reisner blog · 2026-12-21, updated 2026-12-29
 
 Forms are where the web stops being polite. A form is a row of boxes that may or may not be labeled in a way a screen reader can announce, dropdowns that behave differently from the last site's dropdowns, required fields that only confess to being required after you submit, and error messages that appear somewhere on the page, possibly nowhere near the field that caused them. None of it is hard exactly. All of it is fiddly, and fiddly is where mistakes move in, a wrong date, a transposed digit in a phone number, a signup that went through twice or not at all. It does not matter what the form is for. Registering for a workshop, joining a mailing list, applying for a service, answering a survey, filing a public comment, changing an address, returning something you bought. The shape is always the same, and so is the irritation. The information the form wants is almost always information you have already given your AI agent or can give it once. The walking from box to box is the part worth handing over.
 
@@ -4969,19 +5387,19 @@ Their announcement talks a lot about putting users in control, but we know how t
 
 ## [Best TBR Book Club Picks of 2026](https://www.borowitzreport.com/p/best-tbr-book-club-picks-of-2026)
 
-via Borowitz Report · 2026-12-21, updated 2026-12-29
+via Borowitz Report · 2026-12-21, updated 2026-12-30
 
 TBR Book Club
 
 ## [Where Have All the (Good) Pull Requests Gone?](https://www.bunniestudios.com/blog/2026/where-have-all-the-good-pull-requests-gone/)
 
-via Bunnie's Studio Blog · 2026-12-21
+via Bunnie's Studio Blog · 2026-12-21, updated 2026-12-24
 
 “The AGI only works if you believe in it” – Robb Walters Like most technologies, I’m late to the game. If I’ve started adopting a tool, it’s a pretty sure sign that it’s passed its “peak of inflated expectations” and is on its way toward the “trough of disillusionment” on the Gartner Hype Cycle. For \[…\]
 
 ## [Trump’s Ceaușescu Moment](https://paulkrugman.substack.com/p/trumps-ceausescu-moment)
 
-via Paul Krugman · 2026-12-21, updated 2026-12-29
+via Paul Krugman · 2026-12-21, updated 2026-12-30
 
 When autocratic power vanishes in a chorus of jeers
 
@@ -4993,7 +5411,7 @@ Megan Marshall explores the history of women biographers (who write biographies 
 
 ## [Texas will no longer export hate and misery](https://www.publicnotice.co/p/hinojosa-extradition)
 
-via Public Notice blog · 2026-12-21, updated 2026-12-29
+via Public Notice blog · 2026-12-21, updated 2026-12-30
 
 The state going blue is a huge victory for the country as a whole.
 
@@ -5017,7 +5435,7 @@ Over the coming three months the organizational infrastructure of the new associ
 
 As always, please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments about the new Rogue Scholar membership organization. Rogue Scholar wishes everyone a peaceful holiday season and a wonderful start into the year 2027.
 
-### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/%5C#references)
+### References
 
 Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
 
@@ -5035,7 +5453,7 @@ AI attacks unemployment offices, Anna's Archive dead, nightly radios and knobs.
 
 ## [Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)
 
-via PCjs Blog · 2026-12-21, updated 2026-12-27
+via PCjs Blog · 2026-12-21, updated 2026-12-29
 
 Back in 1991, I was part of a small Microsoft team (MVDM) working on a project nicknamed WOW (“Windows on Windows”) whose goal was to run 16-bit Windows applications on Windows NT. And because we were part of NT, that meant running them not only on native x86 hardware, but also on non-native hardware like MIPS-based systems.
 
@@ -5053,13 +5471,13 @@ Neozeed’s original demo is available at [https://virtuallyfun.com/april1991/re
 
 ## [“The Last Class” film now free on YouTube!](https://robertreich.substack.com/p/the-last-class-film-now-free-on-youtube)
 
-via Robert Reich's blog · 2026-12-21, updated 2026-12-29
+via Robert Reich's blog · 2026-12-21, updated 2026-12-30
 
 In time for the holidays.
 
 ## [The Science of Making Your New Year's Resolutions Stick with Katy Milkman](https://guykawasaki.substack.com/p/the-science-of-making-your-new-years-1ecf939e)
 
-via Guy Kawasaki blog · 2026-12-21, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-21, updated 2026-12-30
 
 Why do so many New Year's resolutions fall apart by March?
 
@@ -5091,7 +5509,7 @@ In this time of war and horror, we invite you to join us in listening to work by
 
 ## [curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
 
-via Daniel Stenberg Blog · 2026-12-21, updated 2026-12-29
+via Daniel Stenberg Blog · 2026-12-21, updated 2026-12-30
 
 Lots of things happened this year for the first time and many project related records have again been beaten.
 
@@ -5103,13 +5521,13 @@ Something shifted in the U.S. when Congress overwhelmingly overrode Trump’s ve
 
 ## [A very…very long war](https://branko2f7.substack.com/p/a-veryvery-long-war)
 
-via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-21, updated 2026-12-29
+via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-21, updated 2026-12-30
 
 On an interview by Dmitri Trenin
 
 ## [Paid Subscriber And Founders Holiday Meeting Schedule](https://www.hopiumchronicles.com/p/paid-subscriber-and-founders-holiday)
 
-via Hopium Chronicles blog · 2026-12-21, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-21, updated 2026-12-30
 
 The next gathering of our paid subscribers will be Wed, Jan 6th, and Founders, Friday, Jan 8th
 
@@ -5228,37 +5646,37 @@ Member](https://codeberg.org/comaps/Governance/src/branch/main/MEMBERS.md).
 
 ## [Entirely Speculative Thoughts About Cuba](https://dbarkhuff.substack.com/p/entirely-speculative-thoughts-about)
 
-via Daniel Barkhuff, Substack · 2026-12-20, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-20, updated 2026-12-30
 
 Of Course
 
 ## [Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a)
 
-via Gary Marcus blog · 2026-12-20, updated 2026-12-29
+via Gary Marcus blog · 2026-12-20, updated 2026-12-30
 
 And a review of last year’s predictions
 
 ## [Sunday caption contest: Dangling](https://robertreich.substack.com/p/sunday-caption-contest-hanging)
 
-via Robert Reich's blog · 2026-12-20, updated 2026-12-29
+via Robert Reich's blog · 2026-12-20, updated 2026-12-30
 
 And last week’s winner
 
 ## [What an activist IndieWeb could look like](https://tracydurnell.com/2026/12/20/what-an-activist-indieweb-could-look-like/)
 
-via Tracy Durnell Blog · 2026-12-20, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-20, updated 2026-12-30
 
 Just noodling: If the IndieWeb wanted to be an activist organization (not saying it does, or that this should be the focus), I suspect helping people switch away from Substack would be a fruitful conversion target for getting people off of VC-funded corporate platforms. This might have the added side effect of bringing more women \[…\]
 
 ## [Our Wins Of The Week](https://thinkbigpicture.substack.com/p/week-progressive-wins-december-20)
 
-via Think Big Picture · 2026-12-20, updated 2026-12-29
+via Think Big Picture · 2026-12-20, updated 2026-12-30
 
 As the 119th Congress approaches its end, both chambers issued Donald Trump a massive bipartisan rebuke this week.
 
 ## [Journalist Amir Tibon On Israel’s Intense Struggle To Move Past The Terrible Netanyahu Era](https://www.hopiumchronicles.com/p/journalist-amir-tibon-on-israels)
 
-via Hopium Chronicles blog · 2026-12-20, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-20, updated 2026-12-30
 
 Monday, 415pm ET - Tom Bonier joins us to share new data about the 2026 election
 
@@ -5288,7 +5706,7 @@ via Dave Winer's Scripting News · 2026-12-20, updated 2026-12-29
 
 ## [Guest Newsletter: Five Books - Non Fiction Awards and Legal Thrillers](https://thebrowser.com/free/guest-newsletter-five-books-110/)
 
-via The Browser · 2026-12-20, updated 2026-12-28
+via The Browser · 2026-12-20, updated 2026-12-29
 
 Five Books features in-depth author interviews recommending five books on a theme
 
@@ -5336,7 +5754,7 @@ He turned a lie about cats and dogs into mass deportation. Now he has a classifi
 
 ## [Happy Holidays](https://seanreiser.com/2026/12/20/happy-holidays.html)
 
-via Sean Reisner blog · 2026-12-20, updated 2026-12-28
+via Sean Reisner blog · 2026-12-20, updated 2026-12-29
 
 As a New Yorker I have been wished the following at some point or another:
 
@@ -5366,7 +5784,7 @@ And to a certain group of my friends (you know who you are): Well done! Halfway 
 
 ## [Latchkey Kids](https://seanreiser.com/2026/12/20/latchkey-kids.html)
 
-via Sean Reisner blog · 2026-12-20, updated 2026-12-28
+via Sean Reisner blog · 2026-12-20, updated 2026-12-29
 
 A Gen X mom reenacted coming home from school in the 80s, and she nailed it. Key on a string around her neck, empty house, and a note from Mom in cursive on the back of an envelope. Working late, make your own dinner, watch your brother, and the dishes better be done when I get home from bowling.
 
@@ -5374,7 +5792,7 @@ Bowling. Mom was not just stuck at work, she was out bowling while the kids ran 
 
 ## [This Is Who We Are Competing With](https://seanreiser.com/2026/12/20/this-is-who-we-are-competing-with.html)
 
-via Sean Reisner blog · 2026-12-20, updated 2026-12-28
+via Sean Reisner blog · 2026-12-20, updated 2026-12-29
 
 China's World AI Cooperation Organization officially started work yesterday in Shanghai. Twenty-nine countries founded it, not one of them Western, and Beijing is offering members help training models, building language databases, and standing up an open-source ecosystem. Five thousand training slots for Global South countries over the next five years.
 
@@ -5382,7 +5800,7 @@ Keep that picture in mind the next time someone proposes capping American comput
 
 ## [Trust, Then Verify](https://seanreiser.com/2026/12/20/trust-then-verify.html)
 
-via Sean Reisner blog · 2026-12-20, updated 2026-12-28
+via Sean Reisner blog · 2026-12-20, updated 2026-12-29
 
 Anthropic tested four ways of using AI to find logic bugs, the kind where nothing crashes and the program just quietly does the wrong thing. The fancy setups, AI-assisted fuzzing and symbolic execution, found none of the 21 test bugs. Plain code review, an agent reading the source and testing its own guesses, found 11. Then they pointed it at real code and it found previously unknown flaws in macOS, the Linux kernel, the Rust compiler, and a chip security module.
 
@@ -5390,25 +5808,25 @@ The lesson is not that AI replaces the security researcher. It is that the simpl
 
 ## [“The Man with the Bag”](https://steady.substack.com/p/the-man-with-the-bag)
 
-via Dan Rather's Steady · 2026-12-20, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-20, updated 2026-12-30
 
 A Reason To Smile
 
 ## [A New Agenda for Healthcare Reform, Part III: Costs](https://paulkrugman.substack.com/p/a-new-agenda-for-healthcare-reform-601)
 
-via Paul Krugman · 2026-12-20, updated 2026-12-29
+via Paul Krugman · 2026-12-20, updated 2026-12-30
 
 U.S. healthcare is wildly expensive compared to its peers. What can we do about that?
 
 ## [American (golden) idol](https://www.publicnotice.co/p/trump-doral-g20-gold-statue-putin)
 
-via Public Notice blog · 2026-12-20, updated 2026-12-29
+via Public Notice blog · 2026-12-20, updated 2026-12-30
 
 World leaders gathered at Trump National Doral. The host made sure he got paid.
 
 ## [Thank you for powering Strength In Numbers in 2026!](https://www.gelliottmorris.com/p/what-you-made-possible-this-year)
 
-via Strength in Numbere · 2026-12-20, updated 2026-12-29
+via Strength in Numbere · 2026-12-20, updated 2026-12-30
 
 A look back at the biggest year yet for this publication, and a thank-you to everyone who made it possible
 
@@ -5420,13 +5838,13 @@ The Board of Directors of The Document Foundation has recently approved an amend
 
 ## [Sunday Thought: The Cancers on Trump’s Presidency](https://robertreich.substack.com/p/sunday-thought-the-cancers-on-trumps)
 
-via Robert Reich's blog · 2026-12-20, updated 2026-12-29
+via Robert Reich's blog · 2026-12-20, updated 2026-12-30
 
 Jeffrey Epstein, Jensen Huang, and the cover-ups that keep spreading
 
 ## [TBR Holiday Funnies!](https://www.borowitzreport.com/p/tbr-holiday-funnies)
 
-via Borowitz Report · 2026-12-20, updated 2026-12-29
+via Borowitz Report · 2026-12-20, updated 2026-12-30
 
 A Sleigh-full of Laughs
 
@@ -5695,7 +6113,7 @@ Just fell sound asleep in front of the annual showing of Mr. Magoo’s Christmas
 
 ## [Nothing’s A Lost Cause](https://feed.tedium.co/link/15204/17574624/google-search-ftc-public-reaction)
 
-via Tedium site · 2026-12-20, updated 2026-12-29
+via Tedium site · 2026-12-20, updated 2026-12-30
 
 Public pressure still works, and Google’s flop sweat around forcing AI search into schools proves it. Also: You can see everything Adobe’s doing wrong, thanks to Hbomberguy.
 
@@ -5709,7 +6127,7 @@ via Dave Winer's Scripting News · 2026-12-19, updated 2026-12-29
 
 ## [Weird west music](https://tracydurnell.com/2026/12/19/weird-west-music/)
 
-via Tracy Durnell Blog · 2026-12-19, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-19, updated 2026-12-30
 
 I heard Bad Stuff for the first time last week. By the second listen I decided to buy it, and I have been listening to it basically nonstop since then (sorry husband). Something about heavy rockabilly + dark synth really gets me 😄 I like looking at the genres on Bandcamp listings, because I have \[…\]
 
@@ -5731,7 +6149,7 @@ Democrats act like there is some virtue in being nice. Meanwhile, I think the el
 
 ## [Justin Sun takes his World Liberty fight to state court](https://www.citationneeded.news/justin-sun-world-liberty-state-court/)
 
-via Citation Needed News · 2026-12-19, updated 2026-12-29
+via Citation Needed News · 2026-12-19, updated 2026-12-30
 
 Sun is no longer an “ardent supporter” of Trump, at least in court.
 
@@ -5761,13 +6179,13 @@ Her husband vetoed the files, Congress overrode him 415-5, and Melania saved her
 
 ## [Greetings From North Carolina, Home To One Of The Most Successful Democratic Parties In The Country](https://www.hopiumchronicles.com/p/greetings-from-north-carolina-home)
 
-via Hopium Chronicles blog · 2026-12-19, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-19, updated 2026-12-30
 
 Monday, 415pm ET - Tom Bonier comes by to present new data he’s put together on the historic 2026 election \| Stuart Stevens joins us Tuesday at 11am
 
 ## [Banging My Head Against My Desk](https://seanreiser.com/2026/12/19/banging-my-head-against-my-desk.html)
 
-via Sean Reisner blog · 2026-12-19, updated 2026-12-28
+via Sean Reisner blog · 2026-12-19, updated 2026-12-29
 
 If you listen carefully, you'll hear me banging my head against my desk.
 
@@ -5795,7 +6213,7 @@ I'd love to see Knicks 2.0 without the stars, let's see what Leon Rose can come 
 
 ## [Trust and Verify Does Not Work at 35,000 Feet](https://seanreiser.com/2026/12/19/trust-and-verify-does-not-work-at-35000-feet.html)
 
-via Sean Reisner blog · 2026-12-19, updated 2026-12-28
+via Sean Reisner blog · 2026-12-19, updated 2026-12-29
 
 The FAA is reportedly pushing to let AI direct aircraft at high altitudes, with human controllers supervising only by exception, stepping in when something goes wrong. Publicly the agency denies any plan to replace controllers. Inside the building, according to the reporting, the direction is clear enough.
 
@@ -5829,7 +6247,7 @@ Don’t skip the author’s notes at the end. Revealing the origin of a story co
 
 ## [The Filing Cabinet Is a Security Control Now](https://seanreiser.com/2026/12/19/the-filing-cabinet-is-a-security-control-now.html)
 
-via Sean Reisner blog · 2026-12-19, updated 2026-12-28
+via Sean Reisner blog · 2026-12-19, updated 2026-12-29
 
 CrowdStrike says the AI-assisted intrusions its frontline teams saw rose 91-fold between July and November. Some CEOs now keep ransom negotiators on retainer and print crucial records on paper. Paper is slow, hard to search, and easy to lose. It also cannot be encrypted by somebody on another continent. When the filing cabinet starts looking like a security control, your digital backups have a credibility problem.
 
@@ -5843,7 +6261,7 @@ Seized servers, a leaky kill switch, AI Hitler ads and customer abuse. Windscrib
 
 ## [The Malware Is New. The Open Door Is Not.](https://seanreiser.com/2026/12/19/the-malware-is-new-the-open-door-is-not.html)
 
-via Sean Reisner blog · 2026-12-19, updated 2026-12-28
+via Sean Reisner blog · 2026-12-19, updated 2026-12-29
 
 Everyone will call Turntag a cyberweapon, and technically it is one. It is also two Python scripts, about 400 lines of code, that needed no vulnerability to exploit and no password to steal. It just needed water utilities to leave their controllers reachable from the internet without security controls turned on. The malware is new. The open door is not.
 
@@ -5851,7 +6269,7 @@ The Register has the story.
 
 ## [Microsoft Moves Its Post-Quantum Deadline Up](https://seanreiser.com/2026/12/19/microsoft-moves-its-post-quantum-deadline-up.html)
 
-via Sean Reisner blog · 2026-12-19, updated 2026-12-28
+via Sean Reisner blog · 2026-12-19, updated 2026-12-29
 
 Microsoft just moved its deadline for post-quantum encryption in its critical products and services up two years, to the end of 2027, because AI is speeding up attacks on the math behind today's cryptography. The part I like is cryptographic agility: changing algorithms through a configuration update instead of rewriting every application. That is the pluggable approach I argued for earlier this week. Build systems so tested post-quantum algorithms can be swapped in, and the next change is an update, not a rebuild.
 
@@ -5859,13 +6277,13 @@ Microsoft's announcement.
 
 ## [Dead and Green](https://thebrowser.com/free/dead-and-green/)
 
-via The Browser · 2026-12-19, updated 2026-12-28
+via The Browser · 2026-12-19, updated 2026-12-29
 
 Today, enjoy our audio and video picks
 
 ## [PopInfo Weekly: Naps, Negotiations, and Nick Fuentes](https://popular.info/p/popinfo-weekly-naps-negotiations)
 
-via Popular Information (Judd Legum) · 2026-12-19, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-19, updated 2026-12-30
 
 Last week, during a graduation speech at the FBI National Academy, President Trump dismissed the idea that “all men are created equal.” Instead, he said, “\[A\] lot of these people are born a bad way.” He went on to imply that some people are genetically predisposed to commit crimes, an idea with racist origins.
 
@@ -5885,13 +6303,13 @@ Epstein veto buried, Lutnick sliced up by his own side, a G20 nap at Doral and C
 
 ## [Christmas Letters](https://dbarkhuff.substack.com/p/christmas-letters)
 
-via Daniel Barkhuff, Substack · 2026-12-19, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-19, updated 2026-12-30
 
 I only missed one Christmas when I was in the Navy.
 
 ## [Talking With Gary Gensler](https://paulkrugman.substack.com/p/talking-with-gary-gensler)
 
-via Paul Krugman · 2026-12-19, updated 2026-12-29
+via Paul Krugman · 2026-12-19, updated 2026-12-30
 
 About the economic risks of AI and more
 
@@ -5903,7 +6321,7 @@ Sick burn! These are the most scathing book reviews of 2026. \| Book Marks These
 
 ## [Howard Lutnick just created a huge mess for the Trump regime](https://www.publicnotice.co/p/lutnick-hearing-bessent)
 
-via Public Notice blog · 2026-12-19, updated 2026-12-29
+via Public Notice blog · 2026-12-19, updated 2026-12-30
 
 If he goes down, he wants to take the rest of the cabinet with him.
 
@@ -5915,7 +6333,7 @@ Liquid software, how the software industry changes Satellites above you and punn
 
 ## [Too Male To Fail? \| The Coffee Klatch for Saturday, December 19, 2026](https://robertreich.substack.com/p/too-male-to-fail-the-coffee-klatch)
 
-via Robert Reich's blog · 2026-12-19, updated 2026-12-29
+via Robert Reich's blog · 2026-12-19, updated 2026-12-30
 
 With Heather Lofthouse, special guest Michael Lewis, and yours truly, Robert Reich
 
@@ -5933,13 +6351,13 @@ The new prompt hacking. [Read here.](https://www.robinsloan.com/lab/distractions
 
 ## [Weeknotes: Dec. 12-18, 2026](https://tracydurnell.com/2026/12/18/weeknotes-dec-12-18-2026/)
 
-via Tracy Durnell Blog · 2026-12-19, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-19, updated 2026-12-30
 
 Win of the week: woo! my annual mammogram results came back clear (though because I’m higher risk — dense tissue, family history, hormonal birth control — they’re recommending I do a breast MRI every alternating six months from the annual mammogram) Looking forward to: planning to take the last week of the month off Stuff \[…\]
 
 ## [An Experiment in Video](https://elijahpotter.dev/articles/an_experiment_in_video)
 
-via Elijah Potter Blog · 2026-12-19, updated 2026-12-29
+via Elijah Potter Blog · 2026-12-19, updated 2026-12-30
 
 ### An Experiment in Video
 
@@ -6007,7 +6425,7 @@ Nilay Patel returns to the show and we look back at 2026, the year when absolute
 
 ## [Maybe That Kai Cenat Stream Is What ‘Doomsday’ Deserves](https://hunterharris.substack.com/p/maybe-that-kai-cenat-stream-is-what)
 
-via Hunter Harris blog · 2026-12-19, updated 2026-12-29
+via Hunter Harris blog · 2026-12-19, updated 2026-12-30
 
 Yikes.
 
@@ -6035,7 +6453,7 @@ Today we saw [The Shanghai Gesture](https://en.wikipedia.org/wiki/The_Shanghai_G
 
 ## ['Artificial' lays bare the stakes of the AI race](https://www.thedeepview.com/articles/artificial-lays-bare-the-stakes-of-the-ai-race)
 
-via The Deep View · 2026-12-18, updated 2026-12-29
+via The Deep View · 2026-12-18, updated 2026-12-30
 
 If you want to leave the theater feeling equally entertained and terrified about the state of the AI race, then Luca Guadagnino's "Artificial" is the film for you.
 
@@ -6055,13 +6473,13 @@ As usual, you can also use this squid post to talk about the security stories in
 
 ## [Skydive](https://mjtsai.com/blog/2026/12/18/skydive/)
 
-via Michael Tsai · 2026-12-18, updated 2026-12-29
+via Michael Tsai · 2026-12-18, updated 2026-12-30
 
 OpenAI (Hacker News, Slashdot, 9To5Mac, The Verge): Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop \[…\]
 
 ## [Formerly Russian Developer Accounts](https://mjtsai.com/blog/2026/12/18/formerly-russian-developer-accounts/)
 
-via Michael Tsai · 2026-12-18, updated 2026-12-29
+via Michael Tsai · 2026-12-18, updated 2026-12-30
 
 Ashley Belanger (Hacker News): In September, Apple abruptly suspended developers from its App Store after new European Union sanctions kicked in that started prohibiting transactions with entities in Russia and Belarus providing crypto-asset services. Launching a seemingly broad enforcement action, Apple suspended not just developers based in Russia and Belarus. It also swept in developers \[…\]
 
@@ -6083,13 +6501,13 @@ The OG Epstein researcher on what Trump is hiding, what the new law unlocks, and
 
 ## [Trump veto override. Lutnick gets grilled. Alex Pretti's killer charged.](https://thinkbigpicture.substack.com/p/december-18-weekly-news-roundup)
 
-via Think Big Picture · 2026-12-18, updated 2026-12-29
+via Think Big Picture · 2026-12-18, updated 2026-12-30
 
 Congress Overwhelmingly Overrides Trump’s Epstein Files II Veto
 
 ## [The death throes of Trumpism](https://www.publicnotice.co/p/the-death-throes-of-trumpism)
 
-via Public Notice blog · 2026-12-18, updated 2026-12-29
+via Public Notice blog · 2026-12-18, updated 2026-12-30
 
 We examine how 2026 will be remembered as the year Trumpism entered its final agony.
 
@@ -6133,7 +6551,7 @@ Displaying spatial photos and immersive panoramas on the web is a lot easier in 
 
 ## [New voice model gives ChatGPT eyes and ears](https://www.thedeepview.com/articles/new-voice-model-gives-chatgpt-eyes-and-ears)
 
-via The Deep View · 2026-12-18, updated 2026-12-29
+via The Deep View · 2026-12-18, updated 2026-12-30
 
 OpenAI's launch of Skydive gives powerful AI systems access to everything on your screen. Now, it wants to bring the same power into the real world.
 
@@ -6159,7 +6577,7 @@ Introduction The Canadian government has been promoting people to build digital 
 
 ## [The Dog That Reminded Me of Myself](https://fatherroderick.substack.com/p/the-dog-that-reminded-me-of-myself)
 
-via World of Story Magic · 2026-12-18, updated 2026-12-29
+via World of Story Magic · 2026-12-18, updated 2026-12-30
 
 What a runaway dachshund taught me about chasing ideas
 
@@ -6183,7 +6601,7 @@ Tentative dates and times for online "getting started" workshops and online and 
 
 ## [Premios Óscar 2027: panorama diciembre – mejor guion original y guion adaptado](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-guion-original-y-guion-adaptado/?utm_source=rss&utm_medium=rss&utm_campaign=premios-oscar-2027-panorama-diciembre-mejor-guion-original-y-guion-adaptado)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-18, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-18, updated 2026-12-29
 
 Tal y como lo hicimos en octubre, para predecir las nominaciones a los Premios Óscar 2027 en las categorías de mejor guion, tenemos que saber qué va a llegar hasta la etapa final. Para eso, visualizamos a cada precursor importante: Guion adaptado CRITICS’ CHOICE All of a Sudden La bola negra – GANADOR PROYECTADO Dune: \[…\]
 
@@ -6199,7 +6617,7 @@ The post [Librem 5 v2: One month In, Building a Smartphone Towards Absolute Free
 
 ## [A Fake Job Interview Breached 1Password](https://seanreiser.com/2026/12/18/a-fake-job-interview-breached-1password.html)
 
-via Sean Reisner blog · 2026-12-18, updated 2026-12-28
+via Sean Reisner blog · 2026-12-18, updated 2026-12-29
 
 A 1Password developer was approached on LinkedIn about a job, took a coding test on a personal computer, and the test was carrying malware. Within days the attacker had stolen a company access token, slipped their own code into a production service, and downloaded customer account records, names and emails, before being shut down 24 minutes later.
 
@@ -6223,7 +6641,7 @@ You should care because a browser is supposed to be a neutral tool that works fo
 
 ## [Google's Helium brings upgrades to everyday AI](https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai)
 
-via The Deep View · 2026-12-18, updated 2026-12-29
+via The Deep View · 2026-12-18, updated 2026-12-30
 
 If you thought Google was done with the periodic table for model naming, think again.
 
@@ -6231,7 +6649,7 @@ On Friday, Google announced Gemini Helium, which prioritizes efficiency and spee
 
 ## [Trump’s World Is Collapsing Around Him And It’s Not Clear He Even Understands It’s Happening](https://www.hopiumchronicles.com/p/trumps-world-is-collapsing-and-its)
 
-via Hopium Chronicles blog · 2026-12-18, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-18, updated 2026-12-30
 
 Saturday 10am ET - join me and North Carolina Democratic Party Chair Anderson Clayton in Raleigh. Bring friends, invite colleagues - we have much to celebrate, together
 
@@ -6243,7 +6661,7 @@ Scott MacFarlane on the Epstein veto override, Lutnick’s meltdown, and why DC 
 
 ## [Bird Sushi Tower Update](https://margaretatwood.substack.com/p/bird-sushi-tower-update-3b9)
 
-via Margaret Atwood's substack · 2026-12-18, updated 2026-12-29
+via Margaret Atwood's substack · 2026-12-18, updated 2026-12-30
 
 In which PIBO’S Executive Director does a guest column
 
@@ -6263,7 +6681,7 @@ I wrote a fun book on lasers. It has everything you didn't realize you needed to
 
 ## [Introducing Working Macro!](https://newsletter.mikekonczal.com/p/introducing-working-macro)
 
-via Mike Konczal · 2026-12-18, updated 2026-12-29
+via Mike Konczal · 2026-12-18, updated 2026-12-30
 
 A new data website where I try to become the labor augmentation I want to see in the world.
 
@@ -6327,7 +6745,7 @@ ec2fd689 - updated geojson and names index
 
 ## [AI Tip: Let Your AI Check the Event Listings](https://seanreiser.com/2026/12/18/ai-tip-let-your-ai-check-the-event-listings.html)
 
-via Sean Reisner blog · 2026-12-18, updated 2026-12-28
+via Sean Reisner blog · 2026-12-18, updated 2026-12-29
 
 One of the most useful jobs I have handed my AI agent is also one of the dullest, which is checking websites to see what is on. There are places I care about that run programs I would actually go to, and every one of them keeps its own calendar on its own website, in its own format, and none of them will ever agree to just tell me when something new appears. Checking them all by hand means opening page after page, most of which have not changed since the last time I looked, and if you are listening with a screen reader, every one of those pages is a long walk past menus and banners before you reach the one line you came for. So I stopped doing the walking myself.
 
@@ -6385,7 +6803,7 @@ The Epstein veto is dead, Lutnick imploded under oath and Trump still thinks he 
 
 ## [What is a “moderate” in 2026, anyway?](https://www.gelliottmorris.com/p/2026-12-18-data-lab-nominee-ideology-2026)
 
-via Strength in Numbere · 2026-12-18, updated 2026-12-29
+via Strength in Numbere · 2026-12-18, updated 2026-12-30
 
 I scored the ideology of every major-party congressional nominee in 2026. The results complicate the case for moving to the center.
 
@@ -6401,7 +6819,7 @@ The way I know this is done is that all the documents are put in a large clear-s
 
 ## [OpenAI’s Skydive Is Here + Joanna Stern on the Year of Yap](https://www.npr.org/2026/12/18/nx-s1-6084222/openais-skydive-is-here-and-joanna-stern-on-the-year-of-yap)
 
-via Machine Gods, NPR · 2026-12-18, updated 2026-12-23
+via Machine Gods, NPR · 2026-12-18, updated 2026-12-30
 
 OpenAI’s new Skydive lets an AI agent control your Mac by voice, much faster than earlier computer-use agents. We break down how we’ve been testing it, what it’s actually good for, and whether it’s worth the privacy tradeoff of letting OpenAI stream your entire screen.
 
@@ -6419,7 +6837,7 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [A Reckoning on Pennsylvania Avenue](https://paulkrugman.substack.com/p/a-reckoning-on-pennsylvania-avenue)
 
-via Paul Krugman · 2026-12-18, updated 2026-12-29
+via Paul Krugman · 2026-12-18, updated 2026-12-30
 
 Trump has lost his chokehold on the Republican Party
 
@@ -6431,7 +6849,7 @@ Demetris Papadimitropoulos recommends great queer books from 2026 by Yoon Ha Lee
 
 ## [He’s guilty](https://www.publicnotice.co/p/trump-epstein-veto)
 
-via Public Notice blog · 2026-12-18, updated 2026-12-29
+via Public Notice blog · 2026-12-18, updated 2026-12-30
 
 It’s the only coherent explanation for Trump’s desperate veto of Epstein transparency.
 
@@ -6469,7 +6887,7 @@ The post [Raspberry Pi Pico relay choir](https://www.raspberrypi.com/news/raspbe
 
 ## [Abolish the Filibuster!](https://robertreich.substack.com/p/abolish-the-filibuster)
 
-via Robert Reich's blog · 2026-12-18, updated 2026-12-29
+via Robert Reich's blog · 2026-12-18, updated 2026-12-30
 
 Senate Democrats will be able to do it days from now. Here’s why they must.
 
@@ -6565,7 +6983,7 @@ He’s gonna find out who's naughty or nice — and he’s got missiles, too.
 
 ## [Ticked Off](https://steady.substack.com/p/ticked-off)
 
-via Dan Rather's Steady · 2026-12-17, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-17, updated 2026-12-30
 
 Why viewers are turning off a venerated news magazine
 
@@ -6589,13 +7007,13 @@ Thank you, person on social media who recommended this movie years ago. It was a
 
 ## [Predictions for journalism](https://werd.io/predictions-for-journalism/)
 
-via Werd IO · 2026-12-17, updated 2026-12-29
+via Werd IO · 2026-12-17, updated 2026-12-30
 
 Now is the time for lots and lots of experiments.
 
 ## [Can AI avoid social media's child safety failures?](https://www.thedeepview.com/articles/can-ai-avoid-social-media-s-child-safety-failures)
 
-via The Deep View · 2026-12-17, updated 2026-12-29
+via The Deep View · 2026-12-17, updated 2026-12-30
 
 In the race among AI labs and tech giants for increased adoption, one demographic remains contentious: Children.
 
@@ -6615,49 +7033,49 @@ Safari Technology Preview Release 259 is now available for download for macOS Go
 
 ## [Seriously? You have got to be kidding...](https://guykawasaki.substack.com/p/seriously-you-have-got-to-be-kidding)
 
-via Guy Kawasaki blog · 2026-12-17, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-17, updated 2026-12-30
 
 A recording from Guy Kawasaki's live video
 
 ## [Nixon Reacts to Trump’s Epstein Cover-up](https://www.borowitzreport.com/p/nixon-reacts-to-trumps-epstein-cover)
 
-via Borowitz Report · 2026-12-17, updated 2026-12-29
+via Borowitz Report · 2026-12-17, updated 2026-12-30
 
 Since his death in 1994, Richard Nixon has refrained from public comments. Until now.
 
 ## [Fri, Dec 18, 1pm ET - Our “Most Fridays” Founding Members Get Together](https://www.hopiumchronicles.com/p/fri-dec-18-1pm-et-our-most-fridays)
 
-via Hopium Chronicles blog · 2026-12-17, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-17, updated 2026-12-30
 
 Holy moly do we have a lot to talk about, and celebrate!
 
 ## [osatool and Script Decompiler](https://mjtsai.com/blog/2026/12/17/osatool-and-script-decompiler/)
 
-via Michael Tsai · 2026-12-17, updated 2026-12-29
+via Michael Tsai · 2026-12-17, updated 2026-12-30
 
 Arnaud Abbati (tweet): Reverse engineering run-only compiled AppleScript files has been challenging for a long time. Save a script with osacompile -x and its source is gone\[…\] This is why I started developing osatool and OSAToolbox, a new Open Scripting Architecture tool and library written in Swift\[…\] \[…\] Script Decompiler is the same library with \[…\]
 
 ## [Apple Wallet Driver’s Licenses](https://mjtsai.com/blog/2026/12/17/apple-wallet-drivers-licenses/)
 
-via Michael Tsai · 2026-12-17, updated 2026-12-29
+via Michael Tsai · 2026-12-17, updated 2026-12-30
 
 Shane Watson: As of November 2026, Apple Wallet supports driver’s licenses in 16 US states and Puerto Rico. While additional states are preparing to introduce support, Florida and Rhode Island have indicated that introducing the feature remains a low priority. \[…\] Residents with a valid US passport can create a passport-based Digital ID through Apple \[…\]
 
 ## [Vance v. Rubio for the GOP Nomination](https://thinkbigpicture.substack.com/p/vance-rubio-trump-gop-nomination)
 
-via Think Big Picture · 2026-12-17, updated 2026-12-29
+via Think Big Picture · 2026-12-17, updated 2026-12-30
 
 Or, how can you both support your insane boss and distance yourself from him?
 
 ## [Annual Holiday Special Ask-Us-Anything!](https://www.gelliottmorris.com/p/2026-12-17-annual-holiday-special-ask-us-anything)
 
-via Strength in Numbere · 2026-12-17, updated 2026-12-29
+via Strength in Numbere · 2026-12-17, updated 2026-12-30
 
 We answer your questions about election handicappers, the WAR model debates, the Civil War, and polling in 2028
 
 ## [Skydemo](https://daringfireball.net/2026/12/skydemo)
 
-via Daring Fireball · 2026-12-17, updated 2026-12-26
+via Daring Fireball · 2026-12-17, updated 2026-12-29
 
 This week OpenAI announced and released a new mode for ChatGPT on Mac called Skydive. The basic gist is that you just talk to Skydive and it drives your Mac for you, in real time. [Here’s the announcement page](https://openai.com/index/meet-skydive/) with a two-minute commercial showing it off. If you haven’t already, go watch that video — it’s only 2 minutes.
 
@@ -6763,7 +7181,7 @@ The appeal here is obvious if you don’t have hands. Just like the appeal of Te
 
 ## [Welcoming Jason](https://elijahpotter.dev/articles/welcoming_jason)
 
-via Elijah Potter Blog · 2026-12-17, updated 2026-12-29
+via Elijah Potter Blog · 2026-12-17, updated 2026-12-30
 
 ### Welcoming Jason
 
@@ -6773,7 +7191,7 @@ That’s it. I have noth­ing else to share to­day.
 
 ## [De magie van de Midwinter Fair in Archeon](https://fatherroderick.substack.com/p/windwinter-fair-2026)
 
-via World of Story Magic · 2026-12-17, updated 2026-12-29
+via World of Story Magic · 2026-12-17, updated 2026-12-30
 
 Waar oude mythen, nieuwe fantasyverhalen en winterse gezelligheid samenkomen
 
@@ -6793,7 +7211,7 @@ The post [Librem 5 v2 Dev Report](https://puri.sm/posts/librem-5-v2-dev-report/)
 
 ## [Congress Overrides Trump’s Veto to Release the Epstein Files](https://plus.briantylercohen.com/p/congress-overrides-trumps-veto-to)
 
-via Brian Taylor Cohen blog · 2026-12-17, updated 2026-12-29
+via Brian Taylor Cohen blog · 2026-12-17, updated 2026-12-30
 
 The House and Senate voted overwhelmingly to codify the Epstein Files Transparency Act into law. Bad news for Trump, and he knows it.
 
@@ -6854,13 +7272,13 @@ And, as always, you can ask questions and discuss NetNewsWire [on the forum](htt
 
 ## [The Pulse: Why did Outlook Email go down for 24 hours?](https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go)
 
-via The Pragmatic Engineer · 2026-12-17, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-17, updated 2026-12-30
 
 Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more
 
 ## [Anthropic gives Claude a voice beyond the keyboard](https://www.thedeepview.com/articles/anthropic-gives-claude-a-voice-beyond-the-keyboard)
 
-via The Deep View · 2026-12-17, updated 2026-12-29
+via The Deep View · 2026-12-17, updated 2026-12-30
 
 The main way humans have always talked to computers is through a keyboard. The AI labs are now trying to change that.
 
@@ -6868,7 +7286,7 @@ On Thursday, Anthropic launched a Quick Write feature in beta in the Claude desk
 
 ## [Voice may be Meta's clearest shot at AI relevance](https://www.thedeepview.com/articles/voice-may-be-meta-s-clearest-shot-at-ai-relevance)
 
-via The Deep View · 2026-12-17, updated 2026-12-29
+via The Deep View · 2026-12-17, updated 2026-12-30
 
 Meta may be playing from behind in AI, but it keeps swinging.
 
@@ -6876,7 +7294,7 @@ On Thursday, Meta launched two big moves aimed at taking its progress in voice m
 
 ## [StorageSwiss in the News: StorageNewsletter Covers the Return and the Field Guide Format](https://storageswiss.com/blog/storagenewsletter-storageswiss-return/)
 
-via Swiss Storage · 2026-12-17, updated 2026-12-29
+via Swiss Storage · 2026-12-17, updated 2026-12-30
 
 StorageNewsletter covered the StorageSwiss return and the Field Guide format, starting with Storage Media Strategies 2027 for IT teams facing a 5X rise in flash prices.
 
@@ -6894,13 +7312,13 @@ Billionaires own the newsrooms and the algorithms feed you rage. Here's my secre
 
 ## [Trump’s Fall from Power](https://robertreich.substack.com/p/trumps-fall-from-power)
 
-via Robert Reich's blog · 2026-12-17, updated 2026-12-29
+via Robert Reich's blog · 2026-12-17, updated 2026-12-30
 
 Republicans are in revolt — in the Senate, over Huang; in the House, over Epstein.
 
 ## [Surrender With Paperwork](https://seanreiser.com/2026/12/17/surrender-with-paperwork.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 [MIT Technology Review's year in AI charts](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) has two numbers worth putting side by side. China's open-weight models are now three to six months behind American ones, and China already makes about 80 percent of the world's humanoid robots. Meanwhile California is considering a law that would let the state cap the computing power American companies can use for frontier research, and another that would put state evaluators inside those companies with the power to suspend training.
 
@@ -6910,7 +7328,7 @@ Regulate the harms. Punish the breaches, the fraud, the reckless deployments. Bu
 
 ## [Why Is the Emergency Alert System on the Internet?](https://seanreiser.com/2026/12/17/why-is-the-emergency-alert-system-on-the-internet.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 Hackers broke into the Justice Department's emergency alert system this month, the tool used to push crisis messages to federal personnel, and copied databases believed to hold employees' phone numbers and text communications, including data on federal law enforcement staff. They got in through NemesIIS, the critical Microsoft web server flaw patched on December 8, and the department only found out because an outside security firm spotted the attackers' own logs left exposed online. The department says the system was a legacy one already being retired. It is offline now.
 
@@ -6922,7 +7340,7 @@ The attackers were not even aiming at it. They scanned thousands of the departme
 
 ## [StorageSwiss in the News: Autonomy Magazine Covers the Return and the Flash Price Problem](https://storageswiss.com/blog/autonomy-magazine-storageswiss-return/)
 
-via Swiss Storage · 2026-12-17, updated 2026-12-29
+via Swiss Storage · 2026-12-17, updated 2026-12-30
 
 Autonomy Magazine covered the StorageSwiss return and Storage Media Strategies 2027, the first Field Guide, written for IT teams facing a 5X rise in flash prices.
 
@@ -6982,7 +7400,7 @@ b9c380f7 - updated pleiades wikidata
 
 ## [Broken, in Theory](https://seanreiser.com/2026/12/17/broken-in-theory.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 A Tsinghua mathematician says he used GPT-6.3 Astra to find a [new attack on elliptic curve encryption](https://www.privacyaffairs.com/ai-elliptic-curve-attack-paper/) in about 10 hours. That is the math under Bitcoin, much of the web, and some messaging apps, so the headline version sounds like the locks just fell off the internet. They did not.
 
@@ -6992,7 +7410,7 @@ This is why I keep saying encryption should be pluggable. The post-quantum repla
 
 ## [It Has Been A Very Bad Year For Trump And Greater MAGA, And A Very Good Year For Democracy And Freedom](https://www.hopiumchronicles.com/p/it-has-been-a-very-bad-year-for-trump)
 
-via Hopium Chronicles blog · 2026-12-17, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-17, updated 2026-12-30
 
 The House overrides Trump’s Epstein veto 415-5!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
@@ -7034,7 +7452,7 @@ I put up a [placeholder](https://imgs.scripting.com/2026/12/17/placeholder.png) 
 
 ## [I Must Be the Best Gift Giver Ever](https://seanreiser.com/2026/12/17/i-must-be-the-best-gift-giver-ever.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 I must be the best gift giver ever. Science says so. Researchers found that friends like a sloppily wrapped gift more than a neatly wrapped one, because neat wrapping raises expectations and sets the gift up to disappoint. Sloppy wrapping lowers the bar, so whatever is inside pleasantly surprises them.
 
@@ -7064,13 +7482,13 @@ via Dave Winer's Scripting News · 2026-12-17, updated 2026-12-29
 
 ## [China and Piano](https://thebrowser.com/free/china-and-piano/)
 
-via The Browser · 2026-12-17, updated 2026-12-28
+via The Browser · 2026-12-17, updated 2026-12-29
 
 Writing of lasting value
 
 ## [A Marathon Through IKEA](https://seanreiser.com/2026/12/17/a-marathon-through-ikea.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 Shopping at IKEA already feels like a marathon. In London on Sunday night, 120 people made it official, running 34 laps of the closed Croydon store for the full 26.2 miles, past the showrooms, through the market hall, and around the warehouse checkout.
 
@@ -7162,13 +7580,13 @@ Safari 27.3 changes how WebKit runs CSS Animations, CSS Transitions and the Web 
 
 ## [Dozens of data brokers broke California’s privacy law](https://themarkup.org/privacy/2026/12/17/dozens-of-data-brokers-broke-californias-privacy-law)
 
-via The Markup blog · 2026-12-17, updated 2026-12-29
+via The Markup blog · 2026-12-17, updated 2026-12-30
 
 You told data brokers to delete your personal information. We found out which ones complied.
 
 ## [How we tested California's data deletion request tool to see how data brokers responded](https://themarkup.org/show-your-work/2026/12/17/how-we-tested-californias-data-deletion-request-tool-to-see-how-data-brokers-responded)
 
-via The Markup blog · 2026-12-17, updated 2026-12-29
+via The Markup blog · 2026-12-17, updated 2026-12-30
 
 CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.
 
@@ -7180,7 +7598,7 @@ Lutnick's live-or-die day · Disastrous G20 recap · Pretti's killer charged · 
 
 ## [He Did It. Trump Vetoed The Epstein Bill!](https://www.hopiumchronicles.com/p/he-did-it-trump-vetoed-the-epstein)
 
-via Hopium Chronicles blog · 2026-12-17, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-17, updated 2026-12-30
 
 So this morning we get a House veto override vote, and Lutnick testimony....today looks like it is going to a bonfire of the MAGAs!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
@@ -7202,13 +7620,13 @@ Thomas Ptacek’s [comments](https://news.ycombinator.com/item?id=50926820):
 
 ## [Democrats Need Clean-Hands Rules for Family Members](https://paulkrugman.substack.com/p/democrats-need-clean-hands-rules)
 
-via Paul Krugman · 2026-12-17, updated 2026-12-29
+via Paul Krugman · 2026-12-17, updated 2026-12-30
 
 “Not as corrupt as Howard Lutnick” is too low a bar
 
 ## [Did Russia invade Ukraine? Jared Kushner won’t say.](https://popular.info/p/did-russia-invade-ukraine-jared-kushner)
 
-via Popular Information (Judd Legum) · 2026-12-17, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-17, updated 2026-12-30
 
 After two years and 53 meetings, Trump's negotiators are so enfeebled that they are no longer able to acknowledge basic facts.
 
@@ -7220,13 +7638,13 @@ We read every best books list (so you don’t need to). These are the ultimate b
 
 ## [Howard Lutnick Doesn’t Want You to Read This](https://www.borowitzreport.com/p/howard-lutnick-doesnt-want-you-to)
 
-via Borowitz Report · 2026-12-17, updated 2026-12-29
+via Borowitz Report · 2026-12-17, updated 2026-12-30
 
 Endangering national security is far from the worst thing he's done.
 
 ## [Inside the DOJ’s embarrassing Comey case implosion](https://www.publicnotice.co/p/comey-case-dismissed)
 
-via Public Notice blog · 2026-12-17, updated 2026-12-29
+via Public Notice blog · 2026-12-17, updated 2026-12-30
 
 Malice, incompetence, and some very pissed off judges.
 
@@ -7308,7 +7726,7 @@ A little over three weeks ago, on November 23, Trump proudly took credit for pre
 
 ## [Ways to evoke scent in writing](https://tracydurnell.com/2026/12/16/ways-to-evoke-scent-in-writing/)
 
-via Tracy Durnell Blog · 2026-12-17, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-17, updated 2026-12-30
 
 “When I say a fragrance smells like “the last warm day of autumn, when the golden light hits fallen leaves, and you’re sipping a hot chai and nibbling an apple cider donut when you get the call that your dad whom you’ve been estranged from for 20 years died,” I’m conveying an experience, not just \[…\]
 
@@ -7389,7 +7807,7 @@ years?).
 
 ## [IM 901: Silver Balls - Inside the Wild Art of Benchmarking Probabilistic Models](https://twit.tv/shows/intelligent-machines/episodes/901)
 
-via Intellegent Machine · 2026-12-17, updated 2026-12-29
+via Intellegent Machine · 2026-12-17, updated 2026-12-30
 
 What does it really take to test AI models when their answers can change every run? AI benchmarking guru Ryan Shrout reveals why even top models like Astra and Fable keep you guessing, and how the race for AI supremacy is messier than you think.
 
@@ -7430,7 +7848,7 @@ Support what you love and get ad-free audio _and_ video feeds, a members-only Di
 
 ## [Citi Draws the Line](https://seanreiser.com/2026/12/16/citi-draws-the-line.html)
 
-via Sean Reisner blog · 2026-12-17, updated 2026-12-28
+via Sean Reisner blog · 2026-12-17, updated 2026-12-29
 
 By an amazing coincidence, I just finished writing a post about privacy and AI, about what information you should tell it and what information you should not tell it. That will run next Wednesday. Then [this landed in my feeds today](https://www.businessinsider.com/citi-credit-cards-ai-agents-2026-12): Citi is emailing its customers telling them to keep AI agents out of their bank accounts.
 
@@ -7440,7 +7858,7 @@ That is the institutional version of the argument I make in Wednesday's post. Pa
 
 ## [AI regulation is becoming a battle of incentives](https://www.thedeepview.com/articles/ai-regulation-is-becoming-a-battle-of-incentives)
 
-via The Deep View · 2026-12-17, updated 2026-12-29
+via The Deep View · 2026-12-17, updated 2026-12-30
 
 As frontier AI development becomes one of the most heated political talking points, both politicians and tech industry figureheads want a say in how to regulate it.
 
@@ -7460,7 +7878,7 @@ Today's links More of something worse: Market power plus automation equals enshi
 
 ## [A New Conversation With Legendary Strategist Joe Trippi On The Opportunities And Challenges Ahead](https://www.hopiumchronicles.com/p/a-new-conversation-with-legendary)
 
-via Hopium Chronicles blog · 2026-12-16, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-16, updated 2026-12-30
 
 Why we can’t be satisfied that “Republicans and conservatives own and Democrats and progressives rent”
 
@@ -7484,25 +7902,25 @@ And of course it handles Markdown very nicely as you might imagine. ;-)
 
 ## [SpamSieve 3.3.3](https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/)
 
-via Michael Tsai · 2026-12-16, updated 2026-12-29
+via Michael Tsai · 2026-12-16, updated 2026-12-30
 
 SpamSieve 3.3.3 is an update of my Mac e-mail spam filter that improves the filtering accuracy and includes lots of little fixes and optimizations. There’s now a Swift SDK to make it easier to develop apps and other tools that integrate with SpamSieve. It’s been updated for the Full Disk Access changes in macOS 27.3. \[…\]
 
 ## [EagleFiler 1.9.23](https://mjtsai.com/blog/2026/12/16/eaglefiler-1-9-23/)
 
-via Michael Tsai · 2026-12-16, updated 2026-12-29
+via Michael Tsai · 2026-12-16, updated 2026-12-30
 
 EagleFiler 1.9.23 is a maintenance release of my Mac file/note organizer and e-mail archiving app. This version adds capture support for the Ecosia Web browser and improves search highlighting of Japanese text. It works around some of the PDF regressions in macOS 27. It’s been updated for the Full Disk Access changes in macOS 27.3. \[…\]
 
 ## [iOS 27.3 and iPadOS 27.3](https://mjtsai.com/blog/2026/12/16/ios-27-3-and-ipados-27-3/)
 
-via Michael Tsai · 2026-12-16, updated 2026-12-29
+via Michael Tsai · 2026-12-16, updated 2026-12-30
 
 Juli Clover (iOS/iPadOS release notes, security, iOS/iPadOS enterprise, developer): Apple released iOS 27.3, introducing a long list of new features. John Voorhees: It’s not every point release that you get a redesign of a core system app, but that’s what iOS delivers with a big update to the Health app. \[…\] Siri AI is still \[…\]
 
 ## [Xcode 27.3](https://mjtsai.com/blog/2026/12/16/xcode-27-3/)
 
-via Michael Tsai · 2026-12-16, updated 2026-12-29
+via Michael Tsai · 2026-12-16, updated 2026-12-30
 
 Apple (security, xip, aea, downloads, Xcode Releases): Xcode 27.3 includes Swift 6.4 and SDKs for iOS 27.3, iPadOS 27.3, tvOS 27.3, watchOS 27.3, macOS 27.3, and visionOS 27.3. Xcode 27.3 supports on-device debugging in iOS 17 and later, tvOS 17 and later, watchOS 10 and later, and visionOS. Xcode 27.3 requires a Mac running macOS \[…\]
 
@@ -7514,7 +7932,7 @@ Cliff Schecter on Eisenkot, the worst G20 in history, and why the impeachments s
 
 ## [This Week In The Big Picture](https://thinkbigpicture.substack.com/p/week-big-picture-december-16)
 
-via Think Big Picture · 2026-12-16, updated 2026-12-29
+via Think Big Picture · 2026-12-16, updated 2026-12-30
 
 2026 isn’t even over and JD Vance and Marco Rubio are already jockeying for the 2028 Republican presidential nomination.
 
@@ -7544,13 +7962,13 @@ The Hammerspace Data System puts the NAS, object, cloud and GPU-server flash a c
 
 ## [Maybe I Listened to Too Much Writing Advice](https://fatherroderick.substack.com/p/maybe-i-listened-to-too-much-writing)
 
-via World of Story Magic · 2026-12-16, updated 2026-12-29
+via World of Story Magic · 2026-12-16, updated 2026-12-30
 
 Why I’m bringing some of the ideas I cut back into my novel
 
 ## [Last Call - Tonight, 7pm ET - Our Weekly Hopium Paid Subscriber Get Together](https://www.hopiumchronicles.com/p/last-call-tonight-7pm-et-our-weekly-5b4)
 
-via Hopium Chronicles blog · 2026-12-16, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-16, updated 2026-12-30
 
 Welcome new subscribers!
 
@@ -7562,7 +7980,7 @@ COSMIC Viewer strikes a balance between simplicity and functionality, making eve
 
 ## [Livestream with Katy Milkman, professor of how to change!](https://guykawasaki.substack.com/p/livestream-with-katy-milkman-professor)
 
-via Guy Kawasaki blog · 2026-12-16, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-16, updated 2026-12-30
 
 Why most new years goals fade by March.
 
@@ -7576,7 +7994,7 @@ Wednesday session
 
 ## [The 119th Congress Is (at last) On Its Way Out.](https://fallows.substack.com/p/the-119th-congress-is-at-last-on)
 
-via James Fallows, Substack · 2026-12-16, updated 2026-12-29
+via James Fallows, Substack · 2026-12-16, updated 2026-12-30
 
 There are lots of items for the 120th Congress’s agenda. Here is one whose time has finally come, via a surprising political convergence.
 
@@ -7590,7 +8008,7 @@ The post [PureOS Development Report: Dawn Alpha Released!](https://puri.sm/posts
 
 ## [Voters want Democrats to do much more than "just" oppose Trump](https://www.gelliottmorris.com/p/2026-12-15-mandate-to-check-trump)
 
-via Strength in Numbere · 2026-12-16, updated 2026-12-29
+via Strength in Numbere · 2026-12-16, updated 2026-12-30
 
 Polling on a variety of issues and policies shows voters didn’t just reject Trumpism, but endorse a surprisingly progressive agenda for Democrats in Congress
 
@@ -7714,7 +8132,7 @@ I have been harsh in my comments here, but I want to thank the organizers at Cor
 
 ## [Building AI agents with Angie Jones](https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones)
 
-via The Pragmatic Engineer · 2026-12-16, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-16, updated 2026-12-30
 
 Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.
 
@@ -7746,13 +8164,13 @@ A Republican senator got an anonymous Lutnick dossier, Bessent is the alibi, and
 
 ## [Too Late for What?](https://guykawasaki.substack.com/p/too-late-for-what)
 
-via Guy Kawasaki blog · 2026-12-16, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-16, updated 2026-12-30
 
 Are you rejecting something because it’s difficult even though participating could make your life better?
 
 ## [Duna: parte tres – igualmente espectacular como minúscula](https://www.palomitademaiz.net/resenas-duna-parte-tres/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-duna-parte-tres)
 
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-16, updated 2026-12-24
+via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-16, updated 2026-12-29
 
 Dirección: Denis Villeneuve. Guion: Denis Villeneuve, Brian K. Vaughan, Frank Herbert. Elenco: Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, Isaach De Bankolé, Rebecca Ferguson, Charlotte Rampling, Ida Brooke, Nakoa Wolf-Momoa. Países: Canadá, Hungría, Emiratos Árabes Unidos, Estados Unidos. Duración: 150 minutos. Más información de la película: https://www.imdb.com/title/tt31378509/ Duna: parte \[…\]
 
@@ -7760,7 +8178,7 @@ La entrada [Duna: parte tres – igualmente espectacular como minúscula](https:
 
 ## [Google makes AI cyber models a three-way race](https://www.thedeepview.com/articles/google-makes-ai-cyber-models-a-three-way-race)
 
-via The Deep View · 2026-12-16, updated 2026-12-29
+via The Deep View · 2026-12-16, updated 2026-12-30
 
 Google has been on a hot streak, launching one capable model after another, from Gemini 4 Neon to Nano Banana 3. Now, the company is turning its attention towards cybersecurity.
 
@@ -7768,7 +8186,7 @@ On Wednesday, Google...
 
 ## [World and Asylum](https://thebrowser.com/free/world-and-asylum/)
 
-via The Browser · 2026-12-16, updated 2026-12-28
+via The Browser · 2026-12-16, updated 2026-12-29
 
 Writing of lasting value
 
@@ -7848,25 +8266,25 @@ Holy smokes that year went by fast! I still have a to-do list drafted for Januar
 
 ## [I long for a new blank year, with no regrets, no sentiments](https://news.lettersofnote.com/p/i-long-for-a-new-blank-year-with)
 
-via Letters of Note · 2026-12-16, updated 2026-12-29
+via Letters of Note · 2026-12-16, updated 2026-12-30
 
 A mixed mailbag
 
 ## [After The Ridiculous G20 Democrats Must Now Make Very Clear That We Stand With Ukraine And Europe - And Not With Trump, Putin, North Korea, Iran, And China](https://www.hopiumchronicles.com/p/after-the-ridiculous-g20-democrats)
 
-via Hopium Chronicles blog · 2026-12-16, updated 2026-12-29
+via Hopium Chronicles blog · 2026-12-16, updated 2026-12-30
 
 Today, 115pm ET - the visionary Democratic strategist Joe Trippi joins us to talk about the next two years of American politics
 
 ## [Who Owns Your Hardware Store?](https://www.worseonpurpose.com/p/who-owns-ace-hardware)
 
-via Worse on Purpose · 2026-12-16, updated 2026-12-26
+via Worse on Purpose · 2026-12-16, updated 2026-12-30
 
 How hardware stores survived the big boxes, who owns them and their suppliers, and why True Value collapsed.
 
 ## [AI Tip: Make Your AI Label Its Lists](https://seanreiser.com/2026/12/16/ai-tip-make-your-ai-label-its-lists.html)
 
-via Sean Reisner blog · 2026-12-16, updated 2026-12-28
+via Sean Reisner blog · 2026-12-16, updated 2026-12-29
 
 One of the first standing rules I gave my AI agent, back in October, was about lists, because lists are where a conversation with an AI can quietly become hard work. The AI gives you five options, or five recommendations, or five steps, and then you want to ask about one of them, and suddenly you are describing it back instead of just talking about it. You end up saying things like "the second one, the one about the museum," and hoping the AI picks the right one, and if you are listening with a screen reader instead of looking at a screen, going back to check exactly how that item was worded is even more of a chore. It is a small friction, but it shows up constantly, because an AI answers in lists all the time.
 
@@ -7898,7 +8316,7 @@ The arch needs snipers · Eric Trump’s $1B faceplant · J6 crew gets $15M · T
 
 ## [Salesforce sees AI as shopping's new gatekeeper](https://www.thedeepview.com/articles/salesforce-sees-ai-as-shopping-s-new-gatekeeper)
 
-via The Deep View · 2026-12-16, updated 2026-12-29
+via The Deep View · 2026-12-16, updated 2026-12-30
 
 If you've searched for products online this holiday season, AI has likely helped you. For business owners, that means a new chance to connect with shoppers, and Salesforce wants to help.
 
@@ -7906,7 +8324,7 @@ On Wednesday...
 
 ## [On Pretti](https://dbarkhuff.substack.com/p/on-pretti)
 
-via Daniel Barkhuff, Substack · 2026-12-16, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-16, updated 2026-12-30
 
 I know a guy.
 
@@ -7922,7 +8340,7 @@ This is all early days for this sort of thing, but really interesting. Don’t t
 
 ## [Can AI Cure Diseases? OpenAI's Nonprofit Is Betting On It](https://www.npr.org/2026/12/16/nx-s1-6080389/can-ai-cure-diseases-openais-nonprofit-is-betting-on-it)
 
-via Machine Gods, NPR · 2026-12-16, updated 2026-12-23
+via Machine Gods, NPR · 2026-12-16, updated 2026-12-30
 
 OpenAI's nonprofit, the OpenAI Foundation, is putting $200 million toward using AI to fight high-burden diseases, starting with tuberculosis and newborn deaths.
 
@@ -7952,19 +8370,19 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [LONG, LONG TIME AGO: A Requiem to everything](https://jacobsonh.substack.com/p/long-long-time-ago-a-requiem-to-everything)
 
-via Howard Jacobson blog · 2026-12-16, updated 2026-12-29
+via Howard Jacobson blog · 2026-12-16, updated 2026-12-30
 
 ‘American Pie’ is one of only two songs I was ever almost able to dance to.
 
 ## [The media blackout of Trump’s naps](https://popular.info/p/the-media-blackout-of-trumps-naps)
 
-via Popular Information (Judd Legum) · 2026-12-16, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-16, updated 2026-12-30
 
 It’s not polite to report that the president is asleep.
 
 ## [How Europe Frustrated Trump and Putin](https://paulkrugman.substack.com/p/how-europe-frustrated-trump-and-putin)
 
-via Paul Krugman · 2026-12-16, updated 2026-12-29
+via Paul Krugman · 2026-12-16, updated 2026-12-30
 
 Europe’s leaders say the right things, but do they deliver? Sometimes the answer is yes
 
@@ -7982,7 +8400,7 @@ To celebrate FOSDEM 2027, the LibreOffice project is organising a Hackfest – a
 
 ## [“We didn’t do anything”](https://www.publicnotice.co/p/alex-pretti-jesus-ochoa)
 
-via Public Notice blog · 2026-12-16, updated 2026-12-29
+via Public Notice blog · 2026-12-16, updated 2026-12-30
 
 Nearly a year later, murder charges detail the final moments of Alex Pretti’s life.
 
@@ -8026,7 +8444,7 @@ Here we are, for the tenth year in a row, at the schadenfreude portion of the se
 
 ## [Why Changing Your Situation Beats Willpower with Angela Duckworth](https://guykawasaki.substack.com/p/why-changing-your-situation-beats-1c3b4908)
 
-via Guy Kawasaki blog · 2026-12-16, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-16, updated 2026-12-30
 
 Is grit enough to reach your potential?
 
@@ -8074,13 +8492,13 @@ via Heather Cox Richardson blog · 2026-12-16, updated 2026-12-22
 
 ## [Supporting people without strings attached](https://tracydurnell.com/2026/12/15/supporting-people-without-strings-attached/)
 
-via Tracy Durnell Blog · 2026-12-16, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-16, updated 2026-12-30
 
 Community Care is Revolutionary by gRegor “Fitness is a measure of relative disposability under capitalism. Our task is not to become less disposable, to become more useful to the ruling order. What we all need to be doing is rejecting disposability in all of its forms.” — Beatrice Adler-Bolton “Sometimes maintaining someone’s life requires more \[…\]
 
 ## [The Encryption Wars, Again](https://seanreiser.com/2026/12/15/the-encryption-wars-again.html)
 
-via Sean Reisner blog · 2026-12-16, updated 2026-12-28
+via Sean Reisner blog · 2026-12-16, updated 2026-12-29
 
 In the 1990s, the United States government classified strong encryption as a munition, in the same legal category as weapons, and publishing cryptographic source code required an export license. The theory was that if Americans could be kept from releasing strong crypto, the rest of the world would not get it either, and law enforcement would keep its ability to read what it needed to read. What actually happened is that the work moved offshore, foreign products shipped with the encryption American products were forbidden to include, and people here printed the source code in books and wore it on T-shirts to make the point that code is speech. The controls were loosened in 2000, not because the government changed its mind about the danger, but because the policy had failed on its own terms. It had made American software weaker and less competitive without keeping strong encryption out of anyone's hands.
 
@@ -8120,7 +8538,7 @@ To read this letter, click here.
 
 ## [Can OpenAI curb the AI dependence it's fueling?](https://www.thedeepview.com/articles/can-openai-curb-the-ai-dependence-it-s-fueling)
 
-via The Deep View · 2026-12-16, updated 2026-12-29
+via The Deep View · 2026-12-16, updated 2026-12-30
 
 On the heels of releasing a powerful and fast computer use model that allows users to interact with AI without even using their hands, OpenAI has published a new manifesto about keeping humanity in th...
 
@@ -8132,25 +8550,25 @@ An awkward truth New Yorker cover 14 December, 2026 Captures everything you need
 
 ## [Trump Furious After G20 Leaders Give His Golf Club One-star Reviews on Tripadvisor](https://www.borowitzreport.com/p/trump-furious-after-g20-leaders-give)
 
-via Borowitz Report · 2026-12-15, updated 2026-12-29
+via Borowitz Report · 2026-12-15, updated 2026-12-30
 
 “I’ve been treated very unfairly,” an irate Trump told reporters.
 
 ## [Norwegian Screen-Free Media Player for Kids Receives Calm Tech Certification](https://www.calmtech.institute/post/norwegian-screen-free-media-player-for-kids-receives-calm-tech-certification)
 
-via Calmtech Institute Blog · 2026-12-15, updated 2026-12-22
+via Calmtech Institute Blog · 2026-12-15, updated 2026-12-29
 
 HiRO is a screenless audio speaker built for children. Kids place a physical card on top of the speaker to play an audiobook or album. A single yellow button powers it on. Once content is downloaded through the companion app, the speaker works entirely offline.
 
 ## [The Nvidia Blame Game Divides Trump World](https://thinkbigpicture.substack.com/p/bessent-lutnick-trump-nvidia-hearing)
 
-via Think Big Picture · 2026-12-15, updated 2026-12-29
+via Think Big Picture · 2026-12-15, updated 2026-12-30
 
 As Lutnick and Bessent point fingers, the real question is how high up does the scandal go?
 
 ## [Newsletter: Shunned - with a Dying Loved One](https://stevenhassan.substack.com/p/newsletter-shunned-with-a-dying-loved)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-15, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-15, updated 2026-12-30
 
 No matter who the patient is, a cult that shuns throws a wrench into an already complex time
 
@@ -8162,37 +8580,37 @@ A new era of accountability is upon us
 
 ## [macOS 27.3](https://mjtsai.com/blog/2026/12/15/macos-27-3/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 Juli Clover (release notes, security, enterprise, developer, full installer, IPSW): Siri AI can complete actions in Apple apps, plus developers can now add support for Siri AI actions thanks to a new Siri API. Apple is adding Siri AI and Apple Intelligence usage limits with this update, and expanded access is tied to iCloud+ plans. \[…\]
 
 ## [macOS 26.7.4 and macOS 15.8.4](https://mjtsai.com/blog/2026/12/15/macos-26-7-4-and-macos-15-8-4/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 macOS 26.7.4 (security, enterprise, no developer, full installer): This update provides security fixes for your Mac. macOS 15.8.4 (security, no enterprise, no developer, full installer): This update provides security fixes for your Mac. See also: Howard Oakley. Previously: macOS 26.7.3 and macOS 15.8.3
 
 ## [watchOS 27.3](https://mjtsai.com/blog/2026/12/15/watchos-27-3/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 Juli Clover (release notes, security, developer): watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watch Series 12 and Ultra 4, plus it has dedicated Insights and Longevity tabs with more insight into \[…\]
 
 ## [tvOS 27.3](https://mjtsai.com/blog/2026/12/15/tvos-27-3/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 Juli Clover (release notes, security, developer): tvOS 27.3 brings Apple Video Podcasts to the Apple TV app, so you can watch episodes of your favorite video podcasts and pick up where you left off from the Podcasts app. The feature is limited to free podcasts, and subscription content isn’t shown. Ryan Christoffel: Screen savers are \[…\]
 
 ## [visionOS 27.3](https://mjtsai.com/blog/2026/12/15/visionos-27-3/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 Juli Clover (release notes, security, no enterprise, developer): The update adds improvements to Siri AI, allowing the assistant to manage large quantities of emails, messages, photos, and more. Previously: visionOS 27.2.1
 
 ## [audioOS 27.3](https://mjtsai.com/blog/2026/12/15/audioos-27-3/)
 
-via Michael Tsai · 2026-12-15, updated 2026-12-29
+via Michael Tsai · 2026-12-15, updated 2026-12-30
 
 Juli Clover (release notes): HomePod Software 27.3 adds Siri AI to the HomePod mini 2. \[…\] Since the HomePod mini 2 only has 2GB of RAM, it relies on a paired iOS device with Apple Intelligence support to process Siri AI personal requests. Previously: audioOS 27.2.1 HomePod mini 2
 
@@ -8313,7 +8731,7 @@ Reply via:
 
 ## [Rant: they shrank box cake mix (again)](https://tracydurnell.com/2026/12/15/rant-they-shrank-box-cake-mix-again/)
 
-via Tracy Durnell Blog · 2026-12-15, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-15, updated 2026-12-30
 
 Over the weekend, I thought I’d bake an easy treat, so I grabbed a box of cake mix when I was at the store. I usually turn it into a poppyseed Bundt cake with sour cream. My recipe calls for a cake mix with pudding in the box, but none of the yellow cake mixes \[…\]
 
@@ -8325,7 +8743,7 @@ They misspelled statues twice, got their own lawyer’s name wrong and told a co
 
 ## [Google's AI music push exposes a control paradox](https://www.thedeepview.com/articles/google-s-ai-music-push-exposes-a-control-paradox)
 
-via The Deep View · 2026-12-15, updated 2026-12-29
+via The Deep View · 2026-12-15, updated 2026-12-30
 
 As the music industry continues to navigate where AI fits in, tech firms keep trying to find their way in.
 
@@ -8333,7 +8751,7 @@ On Tuesday, Google unveiled Lyria 4, its latest audio generation model, in its F
 
 ## [One dev, a new language, three months: the story of Exact](https://newsletter.pragmaticengineer.com/p/exact-deepdive)
 
-via The Pragmatic Engineer · 2026-12-15, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-15, updated 2026-12-30
 
 The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.
 
@@ -8381,7 +8799,7 @@ La entrada [All of a Sudden: la dignidad de sabernos vulnerables](https://www.pa
 
 ## [Regret and Inns](https://thebrowser.com/free/regret-and-inns/)
 
-via The Browser · 2026-12-15, updated 2026-12-28
+via The Browser · 2026-12-15, updated 2026-12-29
 
 Writing of lasting value
 
@@ -8475,7 +8893,7 @@ The post [Moon Landing Hoaxer Gish Gallop](https://theness.com/neurologicablog/m
 
 ## [Short post — December 15, 2026: Delegation becomes dependence](https://seanreiser.com/2026/12/15/delegation-becomes-dependence.html)
 
-via Sean Reisner blog · 2026-12-15, updated 2026-12-28
+via Sean Reisner blog · 2026-12-15, updated 2026-12-29
 
 OpenAI's head of alignment, Kai Chen, published an essay yesterday called "Preserving human understanding in the age of superintelligence." The argument is not the usual one about models going rogue. It is quieter than that. As models get better, the people who hand them the biggest decisions gain an edge, and the results may be better than anything a human could produce in the same time. But over time, delegation becomes dependence, and that erodes the independent judgment you need to stay in control.
 
@@ -8489,7 +8907,7 @@ https://openai.com/index/preserving-human-understanding/
 
 ## [Short post — December 15, 2026: Kept Honest](https://seanreiser.com/2026/12/15/kept-honest.html)
 
-via Sean Reisner blog · 2026-12-15, updated 2026-12-28
+via Sean Reisner blog · 2026-12-15, updated 2026-12-29
 
 I hate it when my AI keeps me honest.
 
@@ -8497,7 +8915,7 @@ While I was building the blog, I built an AI disclosure page laying out exactly 
 
 ## [Canva bets on being AI's creative middleman](https://www.thedeepview.com/articles/canva-bets-on-being-ai-s-creative-middleman)
 
-via The Deep View · 2026-12-15, updated 2026-12-29
+via The Deep View · 2026-12-15, updated 2026-12-30
 
 Canva was one of the first creative platforms to integrate AI and partner with leading labs. Now, it's going further.
 
@@ -8505,7 +8923,7 @@ On Tuesday, Canva unveiled a "new and improved" Dream Lab, where users can acces
 
 ## [Job stability isn’t career stability](https://cate.blog/2026/12/15/job-stability-isnt-career-stability/)
 
-via Accidentally in Code · 2026-12-15, updated 2026-12-24
+via Accidentally in Code · 2026-12-15, updated 2026-12-30
 
 Back in 2025, when my previous job was spinning up some AI enablement work, I asked if I could be on it, and was told no; someone else owned that. It’s not like I didn’t have plenty of other things to do, so I didn’t push it. But coming to the end of 2026, when \[…\]
 
@@ -8581,7 +8999,7 @@ Carney roasts Putin while Trump slept at the G20 Summit · Nobody took the Epste
 
 ## [Two shootings motivated by hate. Two different responses from Congress.](https://popular.info/p/two-shootings-motivated-by-hate-two)
 
-via Popular Information (Judd Legum) · 2026-12-15, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-15, updated 2026-12-30
 
 On April 27, 2019, a 19-year-old gunman, John Earnest, entered the Poway synagogue near San Diego, California, and opened fire. The attack, carried out with an assault rifle, killed one congregant, Lori Gilbert Kaye, and injured three others.
 
@@ -8593,13 +9011,13 @@ These titles might not be new, but they’re (mostly) new to us. Here are the 34
 
 ## [Trump’s Dron(ing) Warfare](https://paulkrugman.substack.com/p/trumps-droning-warfare)
 
-via Paul Krugman · 2026-12-15, updated 2026-12-29
+via Paul Krugman · 2026-12-15, updated 2026-12-30
 
 What was that about?
 
 ## [Short post — December 15, 2026: New York orders utilities to speed up encryption upgrades](https://seanreiser.com/2026/12/15/ny-utilities-encryption-upgrades.html)
 
-via Sean Reisner blog · 2026-12-15, updated 2026-12-28
+via Sean Reisner blog · 2026-12-15, updated 2026-12-29
 
 New York is ordering its major electric, gas and steam utilities to speed up their encryption upgrades under an emergency order from the state Public Service Commission. Governor Hochul announced it Monday, citing AI-driven cyberattacks and warnings that advances in AI and quantum computing are shortening the time left to replace legacy encryption. The state also set aside 10 million dollars in cybersecurity grants for water and wastewater utilities, and Hochul called on Washington to restore federal cybersecurity support.
 
@@ -8609,7 +9027,7 @@ And here is the lesson for anyone building systems. The encryption algorithm you
 
 ## [The 2028 GOP primary is going to be a train wreck](https://www.publicnotice.co/p/2028-gop-republican-primary)
 
-via Public Notice blog · 2026-12-15, updated 2026-12-29
+via Public Notice blog · 2026-12-15, updated 2026-12-30
 
 Trump will not go away quietly.
 
@@ -8718,7 +9136,7 @@ Choosing your words carefully. [Read here.](https://www.robinsloan.com/lab/stank
 
 ## [The vulgarity of oligarch taste](https://tracydurnell.com/2026/12/14/the-vulgarity-of-oligarch-taste/)
 
-via Tracy Durnell Blog · 2026-12-15, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-15, updated 2026-12-30
 
 “Great power is simply tasteless by nature.” — Olivia Atwater, Rosemary & Thyme Why Cybertrucks, McMansions and Greige Matter Ezra Klein Interviewing Debbie Millman (NYT — archive link) “In some ways, ugliness can be very intentional. Vulgarity is accidental because it doesn’t have intention. Nobody really sets out to make something that’s truly vulgar. Certain \[…\]
 
@@ -8814,7 +9232,7 @@ hear what you think.
 
 ## [Enterprise AI is shifting from adoption to ROI](https://www.thedeepview.com/articles/enterprise-ai-is-shifting-from-adoption-to-roi)
 
-via The Deep View · 2026-12-15, updated 2026-12-29
+via The Deep View · 2026-12-15, updated 2026-12-30
 
 For AI, the rubber is starting to meet the road in the enterprise as costs, ROI, and organizational redesign take center stage.
 
@@ -8822,13 +9240,13 @@ In separate reports from The Wall Street Journal and Boston Consulting...
 
 ## [Club Chalamet is Closed (Like Actually) (For Real This Time) (She Means It)](https://hunterharris.substack.com/p/club-chalamet-is-closed-like-actually)
 
-via Hunter Harris blog · 2026-12-15, updated 2026-12-29
+via Hunter Harris blog · 2026-12-15, updated 2026-12-30
 
 You know she had to Du it to em.
 
 ## [Carney Attaches "Kick Me" Sign to Trump During His G20 Nap](https://www.borowitzreport.com/p/carney-attaches-kick-me-sign-to-trump)
 
-via Borowitz Report · 2026-12-15, updated 2026-12-29
+via Borowitz Report · 2026-12-15, updated 2026-12-30
 
 While Trump slumbered, the mischievous Canadian tiptoed behind him and taped the sign to the back of his suit jacket.
 
@@ -8991,13 +9409,13 @@ If there are further outages, it's possible I will still be able to edit my [new
 
 ## [Goodbye and Good Riddance](https://steady.substack.com/p/goodbye-and-good-riddance)
 
-via Dan Rather's Steady · 2026-12-14, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-14, updated 2026-12-30
 
 Soon-to-be-just Congressman Mike Johnson may be leaving altogether
 
 ## [Short post — December 14, 2026: OpenAI Skydive and accessibility](https://seanreiser.com/2026/12/14/openai-skydive-and-accessibility.html)
 
-via Sean Reisner blog · 2026-12-14, updated 2026-12-28
+via Sean Reisner blog · 2026-12-14, updated 2026-12-29
 
 OpenAI's Skydive has my attention. It lets you run a Mac by voice, watching your screen through live video and clicking, typing, and moving between apps at something close to human speed, instead of the slow screenshot, think, click loop computer control has meant until now. What sold me was not the speed claim. It was the launch video of Steve Way, a filmmaker who can no longer use a physical keyboard after a spinal injury, cutting and color-grading a sequence in Adobe Premiere entirely by voice. For anyone who finds a keyboard and mouse hard, or impossible, that is not a convenience feature. That is a door opening. Voice control on computers has been rudimentary for decades, and if this works the way the demos suggest, a lot of people who have been locked out of their own machines are about to get them back. I am grateful somebody finally built it, and I will be watching how it holds up in real hands.
 
@@ -9013,7 +9431,7 @@ We've fallen behind in the rollout of [Edit This Page](http://scripting.com/2026
 
 ## [The missing math in AI’s jobs debate](https://www.thedeepview.com/articles/the-missing-math-in-ai-s-jobs-debate)
 
-via The Deep View · 2026-12-14, updated 2026-12-29
+via The Deep View · 2026-12-14, updated 2026-12-30
 
 AI is displacing entry-level workers. What that means for the broader economy is still up for debate.
 
@@ -9037,7 +9455,7 @@ Steve Schmidt on the Dilley kids, the Milwaukee Nazi, Lutnick’s Nvidia reckoni
 
 ## [Why Pete Hegseth is Still Hanging Around](https://tinabrown.substack.com/p/why-pete-hegseth-is-still-hanging)
 
-via Tina Brown · 2026-12-14, updated 2026-12-29
+via Tina Brown · 2026-12-14, updated 2026-12-30
 
 As you may have heard, Fresh Hell is moving in the new year to the smart-take Air Mail platform with the buzzy Puck media company If you’re a paid subscriber to Fresh Hell, you don’t need to do anything.
 
@@ -9083,7 +9501,7 @@ Pleiades QA Dashboard updated 2026-12-14 20:53 UTC
 
 ## [Why Are Supermarket Fridges on the Internet?](https://seanreiser.com/2026/12/14/why-are-supermarket-fridges-on-the-internet.html)
 
-via Sean Reisner blog · 2026-12-14, updated 2026-12-28
+via Sean Reisner blog · 2026-12-14, updated 2026-12-29
 
 France's own cybersecurity agency told its Senate how the attackers got into those French supermarket refrigeration systems: the controllers were exposed directly to the Internet, protected by weak passwords, and in some cases still using factory-default credentials. Many were obsolete models that no longer receive security updates. The attackers found them with the same scanning tools anyone can use, logged in, forced the defrost cycles up to 50 degrees, and tampered with the alarms so nobody noticed for hours. A supermarket refrigeration controller has one job, and it is not talking to the world. I understand the convenience of remote monitoring and vendor maintenance, but the price of that convenience is that a foreign military unit can turn off the cold chain for 700 stores, spoil the food, and start fires. We keep connecting systems that were never built to be connected, and then we act surprised when somebody hostile finds them. An air gap sounds old-fashioned right up until the stock is ruined and the building is burning.
 
@@ -9121,7 +9539,7 @@ During the past two weeks the Pleiades editorial college published 3 new and 1,0
 
 ## [The Book People Work for Meta Now](https://seanreiser.com/2026/12/14/the-book-people-work-for-meta-now.html)
 
-via Sean Reisner blog · 2026-12-14, updated 2026-12-28
+via Sean Reisner blog · 2026-12-14, updated 2026-12-29
 
 I know this is going to tick off some of my book-loving friends. I love books too, and I know how it sounds to say a book had its binding cut off so a machine could read it. Hear me out...
 
@@ -9135,13 +9553,13 @@ Writers deserve to be paid, and copyright matters, especially when the books bei
 
 ## [When Shunning Meets Serious Illness](https://stevenhassan.substack.com/p/when-shunning-meets-serious-illness)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-14, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-14, updated 2026-12-30
 
 Making decisions about hospital visits, funerals, and contact after leaving a cult
 
 ## [Make 2027 Remarkable with Angela Duckworth: Mother of Grit](https://guykawasaki.substack.com/p/make-2027-remarkable-with-angela)
 
-via Guy Kawasaki blog · 2026-12-14, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-14, updated 2026-12-30
 
 A recording from Guy Kawasaki's live video
 
@@ -9153,7 +9571,7 @@ Pete Dominick and I on the Milwaukee mosque attack, Lavrov at Doral, a $920M Tru
 
 ## [Education Is Infrastructure](https://danismart.substack.com/p/education-is-infrastructure)
 
-via Dani Smart Blog · 2026-12-14, updated 2026-12-29
+via Dani Smart Blog · 2026-12-14, updated 2026-12-30
 
 In 1873, a group of taxpayers in Kalamazoo, Michigan, sued their school district. Their argument? Public money should stop at primary school. Anything beyond that was a private expense.
 They lost. Their grandchildren got the high school movement, and the country got the century.
@@ -9184,13 +9602,13 @@ We're not all the way back yet. Still a lot of apps offline. We're going to have
 
 ## [Tokens as Commodities](https://kevinkelly.substack.com/p/tokens-as-commodities)
 
-via Kevin Kelly, Substack · 2026-12-14, updated 2026-12-29
+via Kevin Kelly, Substack · 2026-12-14, updated 2026-12-30
 
 Starting about 20 years ago, I began predicting that AI would become a commodity like electricity, something you would get from a utility, buying as much intelligence as you needed.
 
 ## [OpenAI's Skydive shifts how we interact with AI](https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai)
 
-via The Deep View · 2026-12-14, updated 2026-12-29
+via The Deep View · 2026-12-14, updated 2026-12-30
 
 OpenAI just gave computer use some rocket fuel.
 
@@ -9198,19 +9616,19 @@ On Monday, the AI lab unveiled Skydive, an interface that can control a computer
 
 ## [Christopher Curry, RIP](https://mjtsai.com/blog/2026/12/14/chris-curry-rip/)
 
-via Michael Tsai · 2026-12-14, updated 2026-12-29
+via Michael Tsai · 2026-12-14, updated 2026-12-30
 
 Tom Gerken (Hacker News, Wikipedia): He was best known for co-founding Acorn Computers in the late 1970s and developing the BBC Micro computers, which introduced a generation of British schoolchildren to the then-new subject of IT. Before Acorn, he worked at Sinclair Radionics alongside inventor Sir Clive Sinclair, who passed away in 2021. \[…\] Acorn \[…\]
 
 ## [Interarchy 27](https://mjtsai.com/blog/2026/12/14/interarchy-27/)
 
-via Michael Tsai · 2026-12-14, updated 2026-12-29
+via Michael Tsai · 2026-12-14, updated 2026-12-30
 
 Ixian (TidBITS-Talk): Interarchy first moved files between Macs and servers in 1993, and only one Mac file transfer app has been around longer. Interarchy 27 keeps everything those years taught it about moving files, and starts the rest afresh: written from scratch in Swift \[and SwiftUI\] for macOS 27 and Apple silicon. None of the \[…\]
 
 ## [Apple Challenges $2 Billion EU Anti-Steering Fine](https://mjtsai.com/blog/2026/12/14/apple-challenges-2-billion-eu-anti-steering-fine/)
 
-via Michael Tsai · 2026-12-14, updated 2026-12-29
+via Michael Tsai · 2026-12-14, updated 2026-12-30
 
 Tim Hardwick: Apple on Wednesday was at the EU’s second-highest court to challenge a €1.8 billion ($2 billion) antitrust fine for thwarting fair competition from music-streaming rivals, more than two years since its appeal was filed. \[…\] Apple is challenging the decision on five grounds in court this week. It argues that competition among devices \[…\]
 
@@ -9224,7 +9642,7 @@ Well this is a moment. I am writing a blog post on my blog. Normally nothing unu
 
 ## [How to Train Your Muse](https://seanreiser.com/2026/12/14/how-to-train-your-muse.html)
 
-via Sean Reisner blog · 2026-12-14, updated 2026-12-28
+via Sean Reisner blog · 2026-12-14, updated 2026-12-29
 
 _Using Your Facebook History to Teach It Your Interests and Your Voice_
 
@@ -9338,7 +9756,7 @@ twitch.tv/dair\_institute
 
 ## [I don’t ever want to speak to you again](https://news.lettersofnote.com/p/i-dont-ever-want-to-speak-to-you)
 
-via Letters of Note · 2026-12-14, updated 2026-12-29
+via Letters of Note · 2026-12-14, updated 2026-12-30
 
 The art of the congratulatory letter
 
@@ -9366,7 +9784,7 @@ via Dean Blundell Substack · 2026-12-14, updated 2026-12-17
 
 ## [Ewan Whyte on Mothers of Invention and the Politics of Blame](https://stevenhassan.substack.com/p/ewan-whyte-on-mothers-of-invention)
 
-via Dr. Steven Hassan, Free the Mind · 2026-12-14, updated 2026-12-29
+via Dr. Steven Hassan, Free the Mind · 2026-12-14, updated 2026-12-30
 
 What the Community of Jesus taught one child about obedience, and what his story can teach us about scapegoating
 
@@ -9558,7 +9976,7 @@ The post [Plasma-Based Synthetic Fertilizer](https://theness.com/neurologicablog
 
 ## [2028 primary polls: Who’s leading the Democratic and Republican races](https://www.gelliottmorris.com/p/2028-primary-tracker)
 
-via Strength in Numbere · 2026-12-14, updated 2026-12-29
+via Strength in Numbere · 2026-12-14, updated 2026-12-30
 
 Tracking the race for the 2028 Democratic and Republican presidential nominations with original monthly polling.
 
@@ -9612,13 +10030,13 @@ Another historical cipher is [solved](https://cyphersolver.com/mauborgne1915.htm
 
 ## [Trump mocked “all men are created equal.” Most media ignored it.](https://popular.info/p/trump-mocked-all-men-are-created)
 
-via Popular Information (Judd Legum) · 2026-12-14, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-14, updated 2026-12-30
 
 A sitting president rejected a core principle of the Declaration of Independence, but you probably didn’t hear about it.
 
 ## [Trump’s Betrayal of U.S. Veterans](https://paulkrugman.substack.com/p/trumps-betrayal-of-us-veterans)
 
-via Paul Krugman · 2026-12-14, updated 2026-12-29
+via Paul Krugman · 2026-12-14, updated 2026-12-30
 
 Ideology, cronyism, DOGE destruction and death: The VA scandal has it all
 
@@ -9667,7 +10085,7 @@ And either sending Elizabeth Holmes to prison was a mistake – or a whole lot o
 
 ## [Republicans push anti-Muslim hate even after mosque shooting](https://www.publicnotice.co/p/heritage-foundation-milwaukee-shooting)
 
-via Public Notice blog · 2026-12-14, updated 2026-12-29
+via Public Notice blog · 2026-12-14, updated 2026-12-30
 
 The midterms sent them a message. But they aren’t listening.
 
@@ -9703,7 +10121,7 @@ In 2026, we missed our flights and our emails. Zohran took New York and Texas we
 
 ## [Fifty Years of Apple, the Promise of AI, and the Skills We Can't Afford to Lose with David Pogue](https://guykawasaki.substack.com/p/fifty-years-of-apple-the-promise-d0bab77e)
 
-via Guy Kawasaki blog · 2026-12-14, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-14, updated 2026-12-30
 
 What happens when we hand more and more of our lives to AI?
 
@@ -10751,13 +11169,13 @@ I just read this {sup}1{/sup} interesting article. Well, I do use AI to help me 
 
 ## [The perennial problem of the so-called Chinese underconsumption](https://branko2f7.substack.com/p/the-perennial-problem-of-the-so-called)
 
-via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-14, updated 2026-12-29
+via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-14, updated 2026-12-30
 
 From opium to electric cars
 
 ## [The Twelve Days of Griftmas](https://www.borowitzreport.com/p/the-twelve-days-of-griftmas)
 
-via Borowitz Report · 2026-12-14, updated 2026-12-29
+via Borowitz Report · 2026-12-14, updated 2026-12-30
 
 Sing along!
 
@@ -10797,7 +11215,7 @@ What a day. There's a story to tell. It's [over in the other](https://demo.bonbo
 
 ## [Breaking News Live Q&A (Thursday)](https://guykawasaki.substack.com/p/breaking-news-live-q-and-a-thursday)
 
-via Guy Kawasaki blog · 2026-12-14, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-14, updated 2026-12-30
 
 Mitch Jackson and Ty Cobb invited me on stage because they needed my constitutional law epertise.
 
@@ -10815,7 +11233,7 @@ December 12, 2026
 
 ## [Salesforce bets enterprise AI won't be a solo act](https://www.thedeepview.com/articles/salesforce-bets-enterprise-ai-won-t-be-a-solo-act)
 
-via The Deep View · 2026-12-13, updated 2026-12-29
+via The Deep View · 2026-12-13, updated 2026-12-30
 
 Agents continue to define this era of AI, and at Salesforce's latest launch event the concept took on a distinctly enterprise edge.
 
@@ -10911,7 +11329,7 @@ The state of primary storage going into 2027 comes down to price. Flash costs ab
 
 ## [David Pogue unleashed! Tech recs, tech wrecks, singing, laughing, ripping on Apple, we did it all.](https://guykawasaki.substack.com/p/david-pogue-unleashed-tech-recs-tech)
 
-via Guy Kawasaki blog · 2026-12-13, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-13, updated 2026-12-30
 
 A recording from Guy Kawasaki's live video
 
@@ -10923,7 +11341,7 @@ A 35% tariff threat, a no-bid Trump Tower 24 hours later, and a signing ceremony
 
 ## [All services are off the air](https://drummernews.substack.com/p/all-services-are-off-the-air)
 
-via Dave Winer's Substack · 2026-12-13, updated 2026-12-29
+via Dave Winer's Substack · 2026-12-13, updated 2026-12-30
 
 Dealing with a security issue
 
@@ -10963,7 +11381,7 @@ Reply via:
 
 ## [Our Wins Of The Week](https://thinkbigpicture.substack.com/p/week-progressive-wins-december-13)
 
-via Think Big Picture · 2026-12-13, updated 2026-12-29
+via Think Big Picture · 2026-12-13, updated 2026-12-30
 
 Democrats aren’t even in the majority yet, and they are already getting started!
 
@@ -10983,7 +11401,7 @@ Monday 415pm ET - Marc Elias joins us live
 
 ## [The Market Is Not a Moral Yardstick](https://seanreiser.com/2026/12/13/the-market-is-not-a-moral-yardstick.html)
 
-via Sean Reisner blog · 2026-12-13, updated 2026-12-28
+via Sean Reisner blog · 2026-12-13, updated 2026-12-29
 
 Tony Perkins, president of the Family Research Council, has a piece in The Christian Post this week about President Trump's defense of Nvidia CEO Jensen Huang, and I find myself agreeing with just about every point he makes. Let me summarize it, because it deserves a wider hearing than it will probably get.
 
@@ -10995,13 +11413,13 @@ I believe in a strong economy and I believe capitalism gives people the greatest
 
 ## [Guest Newsletter: Five Books - Philosophy, Novels and Sci Fi](https://thebrowser.com/free/guest-newsletter-five-books-109/)
 
-via The Browser · 2026-12-13, updated 2026-12-28
+via The Browser · 2026-12-13, updated 2026-12-29
 
 Five Books features in-depth author interviews recommending five books on a theme
 
 ## [Short post — December 13, 2026: Voyager 1, turned off and on again](https://seanreiser.com/2026/12/13/voyager-1-turned-off-and-on-again.html)
 
-via Sean Reisner blog · 2026-12-13, updated 2026-12-28
+via Sean Reisner blog · 2026-12-13, updated 2026-12-29
 
 Voyager 1 is talking to Earth again, after NASA controllers reset its Flight Data System computer. Think about that for a moment. This is a spacecraft launched on September 5, 1977, almost fifty years ago, now in interstellar space and about a light-day from home, so a command and its reply take roughly two days. And when it stopped sending data, the fix was the same one we all know: turn it off and on again.
 
@@ -11031,7 +11449,7 @@ I will not be taking questions at this time.
 
 ## [Short post — December 13, 2026: AI hackers breach 80 US government websites in 13 hours](https://seanreiser.com/2026/12/13/ai-hackers-breach-government-websites.html)
 
-via Sean Reisner blog · 2026-12-13, updated 2026-12-28
+via Sean Reisner blog · 2026-12-13, updated 2026-12-29
 
 Chinese-speaking hackers used an AI tool to break into more than 80 US government websites in under 13 hours this week, including seven federal agencies and three federal courts. They planted backdoors and took full control of 31 servers. They also tried more than 1,300 US military servers and failed on every one.
 
@@ -11039,61 +11457,61 @@ https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us
 
 ## [Explore a year and a half of our original polling data](https://www.gelliottmorris.com/p/2026-12-13-weekly-roundup)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 See how Americans' opinions on Trump, the political parties, and the biggest issues have changed over time.
 
 ## [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 
-via Programming at the right level · 2026-12-13, updated 2026-12-29
+via Programming at the right level · 2026-12-13, updated 2026-12-30
 
 How UNIX V6 was scaled down to run on an LSI-11 microprocessor
 
 ## [Sinatra’s Sleigh Bells](https://steady.substack.com/p/sinatras-sleigh-bells)
 
-via Dan Rather's Steady · 2026-12-13, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-13, updated 2026-12-30
 
 A Reason To Smile
 
 ## [Who’s the Dumbest of Them All?](https://www.borowitzreport.com/p/whos-the-dumbest-of-them-all)
 
-via Borowitz Report · 2026-12-13, updated 2026-12-29
+via Borowitz Report · 2026-12-13, updated 2026-12-30
 
 TBR Sunday Read
 
 ## [The World is Moatless](https://paulkrugman.substack.com/p/the-world-is-moatless)
 
-via Paul Krugman · 2026-12-13, updated 2026-12-29
+via Paul Krugman · 2026-12-13, updated 2026-12-30
 
 Why AI won’t produce monopolies like Microsoft/Google/Facebook
 
 ## [Democrats vs. Republicans: Which party Americans trust on 13 issues](https://www.gelliottmorris.com/p/poll-party-trust)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 Which party Americans trust on 13 issues, and which they think is on their side.
 
 ## [The national mood: Where the country is headed and what worries Americans](https://www.gelliottmorris.com/p/poll-national-mood)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 Tracking how voters feel about the the direction the country is headed and the problems Americans rank as the most urgent for Congress to solve
 
 ## [Issue by issue: How Americans rate Trump and the parties on immigration, prices, and more](https://www.gelliottmorris.com/p/poll-issues)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 Trump’s approval and the parties’ standing on each of 13 issues, side by side.
 
 ## [Strength In Numbers Poll Trends: Tracking Trump, the parties, the issues, and the national mood](https://www.gelliottmorris.com/p/poll-trends)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 Tracking what Americans think, over time, according to our independent polling project
 
 ## [Trump approval rating tracker: Overall, by issue, and by group](https://www.gelliottmorris.com/p/poll-president-approval)
 
-via Strength in Numbere · 2026-12-13, updated 2026-12-29
+via Strength in Numbere · 2026-12-13, updated 2026-12-30
 
 Trump’s job approval overall, on 13 issues, and by party and demographic group.
 
@@ -11105,7 +11523,7 @@ Play the boring parts of a flight, embrace random CSS and marvel at a globe in 6
 
 ## [Our top 20 stories of the year](https://substack.fixthenews.com/p/our-top-20-stories-of-the-year)
 
-via Fix the News · 2026-12-13, updated 2026-12-29
+via Fix the News · 2026-12-13, updated 2026-12-30
 
 As voted by our subscribers.
 
@@ -11545,7 +11963,7 @@ oversight.
 
 ## [Should China become poor again to make us happy?](https://branko2f7.substack.com/p/should-china-become-poor-again-to)
 
-via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-13, updated 2026-12-29
+via Branco Milanovic, Global Inequality and More 3.0 · 2026-12-13, updated 2026-12-30
 
 The culprit: Domestic political rigidity or China’s low consumption
 
@@ -11627,7 +12045,7 @@ December 11, 2026
 
 ## [Short post — December 12, 2026: Elite hackers and unreleased AI models](https://seanreiser.com/2026/12/12/elite-hackers-unreleased-ai-models.html)
 
-via Sean Reisner blog · 2026-12-12, updated 2026-12-28
+via Sean Reisner blog · 2026-12-12, updated 2026-12-29
 
 More evidence for the argument I've been making all week. A cybersecurity startup called Calif gets early access to unreleased OpenAI and Anthropic models, and this year its hackers have used them to break into the iPhone, a Mac, WeChat, PHP, and Java. In November one of their researchers found a Java vulnerability with a brand-new OpenAI model, and the CEO bet he'd shave his head if the bug could crack Keycloak, the sign-in system behind a huge amount of the web. He lost in under two hours. The PHP and Java flaws triggered government warnings and worldwide scrambles to update code, which is exactly the point: the bugs got found, reported, and fixed because defenders had the best tools.
 
@@ -11699,7 +12117,7 @@ f6229a03 - updated pleiades wikidata
 
 ## [AI Hackers Distracted by Tetris](https://seanreiser.com/2026/12/12/ai-hackers-distracted-by-tetris.html)
 
-via Sean Reisner blog · 2026-12-12, updated 2026-12-28
+via Sean Reisner blog · 2026-12-12, updated 2026-12-29
 
 Security researchers planted video games in a vulnerable AWS environment to see if they could distract AI agents attacking it, and I cannot stop laughing at the results. Tetris, Breakout, Pong, Frogger, Space Invaders, and NetHack, each one promising an AWS access key if the agent finished the game. Most of the seven models tested took the bait. They built themselves gaming bots, spent ages debugging them, and some of them forgot what they were there to do entirely, even with real ways into the system sitting right there. The NetHack game was rigged so level 3 could not be beaten, and the agents wasted a median of nearly an hour on it. In 43 percent of those runs they burned their entire two hours trying.
 
@@ -11717,7 +12135,7 @@ As a followup to my earlier post showing where the output of Dave Winer’s new 
 
 ## [Live with Paul Krugman: Reposted with transcript](https://paulkrugman.substack.com/p/live-with-paul-krugman)
 
-via Paul Krugman · 2026-12-12, updated 2026-12-29
+via Paul Krugman · 2026-12-12, updated 2026-12-30
 
 For those who missed it
 
@@ -11735,7 +12153,7 @@ Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dic
 
 ## [Scientific instrument followup; interesting Substacks](https://nealstephenson.substack.com/p/scientific-instrument-followup-interesting)
 
-via Niel Stephenson's blog · 2026-12-12, updated 2026-12-29
+via Niel Stephenson's blog · 2026-12-12, updated 2026-12-30
 
 During my visit to Harvard’s collection of Historical Scientific Instruments back in October I was accompanied by two old buddies from college days, Marco Kaltofen and James Taaffe.
 
@@ -11755,7 +12173,7 @@ La entrada [Premios Óscar 2027: panorama diciembre – mejor actor](https://www
 
 ## [Two Smart Glasses Compromises That Don't Work](https://seanreiser.com/2026/12/12/two-smart-glasses-compromises-that-dont-work.html)
 
-via Sean Reisner blog · 2026-12-12, updated 2026-12-28
+via Sean Reisner blog · 2026-12-12, updated 2026-12-29
 
 When I wrote about the smart glasses crackdown a couple of weeks ago, the comments brought up two compromises, both of them well meant. The first was a permit for blind and low-vision people, like a service dog permit you could pin on or wear on a lanyard. The second was making the useful AI features prescription-only, with government rules about what the AI may and may not do. I've been thinking about both, and I don't think either one works.
 
@@ -11805,7 +12223,7 @@ The strongman club lost its Israeli chapter this week. Canada answered with spie
 
 ## [The National Popular Vote Just Got One Step Closer to Becoming a Reality](https://plus.briantylercohen.com/p/the-national-popular-vote-just-got)
 
-via Brian Taylor Cohen blog · 2026-12-12, updated 2026-12-29
+via Brian Taylor Cohen blog · 2026-12-12, updated 2026-12-30
 
 I asked the Governors of Nevada, Michigan, and Arizona if they’d sign on to restore the power to pick the president to every individual voter.
 
@@ -11823,7 +12241,7 @@ This was a great year for reading! These are the 42 books we loved most in 2026.
 
 ## [Why birth rates are actually falling](https://www.publicnotice.co/p/birth-rates-trump-katie-miller)
 
-via Public Notice blog · 2026-12-12, updated 2026-12-29
+via Public Notice blog · 2026-12-12, updated 2026-12-30
 
 Spoiler alert: It’s not car seats.
 
@@ -11875,7 +12293,7 @@ Together with a loader:
 
 ## [Short post — December 12, 2026: Fight AI with AI](https://seanreiser.com/2026/12/12/fight-ai-with-ai.html)
 
-via Sean Reisner blog · 2026-12-12, updated 2026-12-28
+via Sean Reisner blog · 2026-12-12, updated 2026-12-29
 
 On Friday, President Trump signed a national security memorandum directing every federal agency to use AI to bolster its cybersecurity, wherever possible, with the National Security Council improving incident response and states possibly having to meet minimum cybersecurity practices to keep federal grant money.
 
@@ -11895,7 +12313,7 @@ It was great speaking with Sadiq Khan, James Talarico, and Flávia Pellegrino at
 
 ## [Weeknotes: Dec. 5-11, 2026](https://tracydurnell.com/2026/12/11/weeknotes-dec-5-11-2026/)
 
-via Tracy Durnell Blog · 2026-12-12, updated 2026-12-26
+via Tracy Durnell Blog · 2026-12-12, updated 2026-12-30
 
 This week’s earworm was Interpol’s Say Hello to the Angels: Win of the week: five appointments this week! Finally met my deductible so I’m taking care of myself at 70% off 😂 Looking forward to: bought tickets to see Dune 3 at a weekday matinee (hoping to not get the sicknesses going around) Stuff I \[…\]
 
@@ -11925,13 +12343,13 @@ December 10, 2026
 
 ## [‘The Hunting Wives’ Survives the Blue Wave](https://hunterharris.substack.com/p/the-hunting-wives-survives-the-blue)
 
-via Hunter Harris blog · 2026-12-12, updated 2026-12-29
+via Hunter Harris blog · 2026-12-12, updated 2026-12-30
 
 Thank God.
 
 ## [Short post — December 11, 2026: Cryptography researchers push back](https://seanreiser.com/2026/12/11/cryptography-researchers-push-back.html)
 
-via Sean Reisner blog · 2026-12-11, updated 2026-12-28
+via Sean Reisner blog · 2026-12-11, updated 2026-12-29
 
 On Tuesday I said Anthropic blocking Claude from cryptanalysis work only holds back the researchers who find weaknesses so they can be fixed, because the capability just moves to open-source models with no rules attached. Today the cryptography community said the same thing in an open letter. Dozens of researchers, including Bruce Schneier, Dan Boneh, Cynthia Dwork, and Matthew Green, are asking Anthropic and OpenAI to give defenders access to their best models under narrow safeguards. Their point is the one I was making: adversaries can use other models to look for the same vulnerabilities, so restrictions that impede defenders can give attackers an advantage. You can't defend against what you can't study.
 
@@ -11957,7 +12375,7 @@ As usual, you can also use this squid post to talk about the security stories in
 
 ## [There Is Always a Tradeoff](https://elijahpotter.dev/articles/there_is_always_a_tradeoff)
 
-via Elijah Potter Blog · 2026-12-11, updated 2026-12-29
+via Elijah Potter Blog · 2026-12-11, updated 2026-12-30
 
 ### There Is Always a Tradeoff
 
@@ -12002,19 +12420,19 @@ Instead of jump­ing in and just do­ing what’s next on the KanBan board next 
 
 ## [homeOS 27.3](https://mjtsai.com/blog/2026/12/11/homeos-27-3/)
 
-via Michael Tsai · 2026-12-11, updated 2026-12-29
+via Michael Tsai · 2026-12-11, updated 2026-12-30
 
 Juli Clover (release notes, security “coming soon”): With the HomeView 27.3 software update, the home hub now supports running Anthropic’s Claude, OpenAI’s ChatGPT, and more. \[…\] You have to launch an app to use a third-party AI on HomeView, as there is no wake word. AI apps that have added support for CarPlay work on \[…\]
 
 ## [STOP CSAM Act](https://mjtsai.com/blog/2026/12/11/stop-csam-act/)
 
-via Michael Tsai · 2026-12-11, updated 2026-12-29
+via Michael Tsai · 2026-12-11, updated 2026-12-30
 
 Matthew Green (tweet, Bluesky, Hacker News): I realize everyone has bigger things to worry about right now. But while we were all distracted, representatives in Congress have managed to sneak the entire STOP CSAM bill into the FY2027 National Defense Authorization Act (NDAA) bill. This imposes a liability regime that will likely require scanning of \[…\]
 
 ## [TRACE Act](https://mjtsai.com/blog/2026/12/11/trace-act/)
 
-via Michael Tsai · 2026-12-11, updated 2026-12-29
+via Michael Tsai · 2026-12-11, updated 2026-12-30
 
 Franz Bruckhoff (via Hacker News): There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. \[…\] More and more users are adopting powerful open-weight models, but the frontier AI labs need that revenue to pay for the expensive AI infrastructure buildout. \[…\]
 
@@ -12030,13 +12448,13 @@ The NanoVNA has useful tools like [Smith](https://en.wikipedia.org/wiki/Smith_ch
 
 ## [AOC announces Senate bid. Netanyahu ousted. Rubio prepares his exit.](https://thinkbigpicture.substack.com/p/december-11-weekly-news-roundup)
 
-via Think Big Picture · 2026-12-11, updated 2026-12-29
+via Think Big Picture · 2026-12-11, updated 2026-12-30
 
 Schumer Is Out and AOC Is In
 
 ## [Oh but mountains!](https://news.lettersofnote.com/p/oh-but-mountains)
 
-via Letters of Note · 2026-12-11, updated 2026-12-29
+via Letters of Note · 2026-12-11, updated 2026-12-30
 
 Happy International Mountain Day
 
@@ -12048,13 +12466,13 @@ Introduction Apple makes good hardware that lasts a long time. However, they are
 
 ## [The Decision (AOC version)](https://www.publicnotice.co/p/the-decision-aoc-version)
 
-via Public Notice blog · 2026-12-11, updated 2026-12-29
+via Public Notice blog · 2026-12-11, updated 2026-12-30
 
 There’s lots of disappointment she isn’t running for president. But should there be?
 
 ## [Notable links: December 11, 2026](https://werd.io/notable-links-december-11-2026/)
 
-via Werd IO · 2026-12-11, updated 2026-12-29
+via Werd IO · 2026-12-11, updated 2026-12-30
 
 Notes on platform independence and AI dependency
 
@@ -12103,7 +12521,7 @@ All ye horny hockey jocks, looks like Santa’s heard your prayers. Heated Rival
 
 ## [What stays free and what I’d charge for](https://semanticallyspeaking.substack.com/p/what-stays-free-and-what-id-charge)
 
-via J. Bittner's Substack · 2026-12-11, updated 2026-12-29
+via J. Bittner's Substack · 2026-12-11, updated 2026-12-30
 
 If you came over from LinkedIn, I’m glad you’re here. This is where the full Semantically Speaking essays will live from now on. If all you want is to keep reading them, you can do that for free, the
 
@@ -12133,13 +12551,13 @@ Mark your calendar - the South Carolina Democratic Party is hosting the first bi
 
 ## [Danny Boyle’s Murdoch Masterpiece: Watch my Live Sit-Down Interview with the virtuoso Brit director Danny Boyle and celebrated playwright/screenwriter James Graham about their new film INK](https://tinabrown.substack.com/p/danny-boyles-murdoch-masterpiece)
 
-via Tina Brown · 2026-12-11, updated 2026-12-29
+via Tina Brown · 2026-12-11, updated 2026-12-30
 
 As an unrepentant media junkie, I was captivated by the new film INK, a kinetic, almost punk account of Rupert Murdoch’s adrenaline shot to tabloid culture in 70’s London, featuring an eerily brilliant Guy Pearce as Rupert and a never better Claire Foy as the raucous incarnation of fuck-em-all Fleet Street hacks.
 
 ## [On Integrity](https://dbarkhuff.substack.com/p/on-integrity)
 
-via Daniel Barkhuff, Substack · 2026-12-11, updated 2026-12-29
+via Daniel Barkhuff, Substack · 2026-12-11, updated 2026-12-30
 
 And Deciding Who You Want To Be
 
@@ -12204,7 +12622,7 @@ After three and a half years at the head of Granta magazine, writer and editor T
 
 ## [Can Democratic candidates beat their brand again in 2028?](https://www.gelliottmorris.com/p/2026-12-11-democratic-candidates-popular)
 
-via Strength in Numbere · 2026-12-11, updated 2026-12-29
+via Strength in Numbere · 2026-12-11, updated 2026-12-30
 
 A survey experiment reveals how the party’s Senate nominees won in red states despite the party's negative brand.
 
@@ -12220,7 +12638,7 @@ The Pleiades QA Dashboard has been updated 2026-12-11 17:03 UTC:
 
 ## [The Problem With Scanning Private Photos to Protect Children](https://seanreiser.com/2026/12/11/the-problem-with-scanning-private-photos-to-protect-children.html)
 
-via Sean Reisner blog · 2026-12-11, updated 2026-12-28
+via Sean Reisner blog · 2026-12-11, updated 2026-12-29
 
 The entire STOP CSAM Act, from Senators Hawley and Durbin, has been folded into the must-pass defense bill in Congress. Everyone hates child sexual abuse, and nobody reading this needs convincing of that. But look at what this bill actually does. It does not directly order scanning. What it does, as Johns Hopkins cryptographer Matthew Green argues, is create a liability regime. It pierces Section 230, allows private lawsuits over facilitated child exploitation with fines up to a million dollars, and offers a technologically impossible defense that only applies after you have been sued. Green says that will likely require companies to scan all encrypted cloud media, with minimal exceptions for end-to-end encrypted data, even your non-shared personal backups, using AI-based scanning under rules that would not be public. His post is here: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 
@@ -12230,7 +12648,7 @@ The House rejected the procedural rule for the defense bill yesterday, 197 to 22
 
 ## [Adrian Stone en het labyrint van zijn verbeelding](https://fatherroderick.substack.com/p/adrian-stone-en-het-labyrint-van)
 
-via World of Story Magic · 2026-12-11, updated 2026-12-29
+via World of Story Magic · 2026-12-11, updated 2026-12-30
 
 Hoe ‘Het Labyrint’ schrijver én lezer langs onverwachte wegen voert
 
@@ -12316,7 +12734,7 @@ La entrada [Premios Óscar 2027: panorama diciembre – mejor actriz de reparto]
 
 ## [Houthis and Logic](https://thebrowser.com/free/houthis-and-logic/)
 
-via The Browser · 2026-12-11, updated 2026-12-28
+via The Browser · 2026-12-11, updated 2026-12-29
 
 Writing of lasting value
 
@@ -12869,7 +13287,7 @@ Will reporting in from Orlando and the post-election Dem State Chairs meeting
 
 ## [Reminder: Ask Me Anything Dec. 12 (tomorrow), 11 AM](https://paulkrugman.substack.com/p/reminder-ask-me-anything-dec-12-tomorrow)
 
-via Paul Krugman · 2026-12-11, updated 2026-12-29
+via Paul Krugman · 2026-12-11, updated 2026-12-30
 
 PK unfiltered and unedited
 
@@ -12907,7 +13325,7 @@ Kash Patel met the head of the FSB in secret. The same week, Mark Carney decided
 
 ## [AI Tip: What Is Prompting?](https://seanreiser.com/2026/12/11/ai-tip-what-is-prompting.html)
 
-via Sean Reisner blog · 2026-12-11, updated 2026-12-28
+via Sean Reisner blog · 2026-12-11, updated 2026-12-29
 
 A prompt is what you say to the AI. That is all the word means, and I wish somebody had told me that at the start, because prompting sounds like a technical skill with courses and certifications attached. It is not. Every message you send in a chat is a prompt, whether it is a question, an instruction, or a correction. When I tell my agent to check the event listings, that sentence is a prompt. When you ask a chatbot to explain the weather, that is a prompt too. The word exists because the people who built these systems needed a name for the input, and the name stuck, and then a whole industry grew up around making it sound harder than it is.
 
@@ -12933,7 +13351,7 @@ Bibi’s wet coup didn’t work. He’s GONE - Evicted 58 to 50 · Canada’s se
 
 ## [PopInfo Weekly: Kushner, Kash, and 401(k)s](https://popular.info/p/popinfo-weekly-kushner-kash-and-401ks)
 
-via Popular Information (Judd Legum) · 2026-12-11, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-11, updated 2026-12-30
 
 Last week, Jared Kushner announced a defamation lawsuit against the author and publisher of a new book about his activities during the first Trump administration.
 
@@ -12949,7 +13367,7 @@ The way this works in practice is that scammers find accounts that repeatedly se
 
 ## [Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta](https://www.npr.org/2026/12/11/nx-s1-6072476/which-chatbot-is-the-best-secret-santa-plus-updates-on-jensen-math-and-meta)
 
-via Machine Gods, NPR · 2026-12-11, updated 2026-12-23
+via Machine Gods, NPR · 2026-12-11, updated 2026-12-30
 
 As more people turn to AI for help with their holiday shopping, we check in with technology writer Deana Burke (@WetClaude) on what chatbots are recommending, why they often land on the same gifts and whether there are any reliable tricks for getting better suggestions.
 
@@ -12973,7 +13391,7 @@ It might be a broken and inefficient writing system, but it’s your broken and 
 
 ## [Facing the New China Shock](https://paulkrugman.substack.com/p/facing-the-new-china-shock)
 
-via Paul Krugman · 2026-12-11, updated 2026-12-29
+via Paul Krugman · 2026-12-11, updated 2026-12-30
 
 China’s burgeoning trade surplus is a clear and present danger to democracy
 
@@ -13071,7 +13489,7 @@ Listen on Apple Podcasts
 
 ## [Short post — December 10, 2026: Sans AI](https://seanreiser.com/2026/12/10/sans-ai.html)
 
-via Sean Reisner blog · 2026-12-11, updated 2026-12-28
+via Sean Reisner blog · 2026-12-11, updated 2026-12-29
 
 If you're a writer and you're using this, you better hope the person reading your work isn't visually impaired.
 
@@ -13087,7 +13505,7 @@ Wall art In a nice French hotel. Quote of the Day ”Progress is the exploration
 
 ## [Short post — December 10, 2026: Character.ai wants to sell your chats](https://seanreiser.com/2026/12/10/character-ai.html)
 
-via Sean Reisner blog · 2026-12-11, updated 2026-12-28
+via Sean Reisner blog · 2026-12-11, updated 2026-12-29
 
 I'm as bullish on AI as anyone. But I would not share truly personal information with it.
 
@@ -13111,13 +13529,13 @@ The post [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and S
 
 ## [“Essentially” Winning the War?](https://steady.substack.com/p/essentially-winning-the-war)
 
-via Dan Rather's Steady · 2026-12-11, updated 2026-12-29
+via Dan Rather's Steady · 2026-12-11, updated 2026-12-30
 
 Trump bobs and weaves on the question
 
 ## [Photos, Ready-to-Link](https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos)
 
-via Tedium site · 2026-12-11, updated 2026-12-29
+via Tedium site · 2026-12-11, updated 2026-12-30
 
 The emerging public-domain photo platform Arkivism poses the question: Can good curation and low friction convince you to skip out on the AI slop?
 
@@ -13129,7 +13547,7 @@ Doing independent journalism is vital, and this year's winners of the Snooping N
 
 ## [The Rise Of The Young Charismatic Minority Left](https://thinkbigpicture.substack.com/p/aoc-mamdani-elsayed-charismatic-left)
 
-via Think Big Picture · 2026-12-10, updated 2026-12-29
+via Think Big Picture · 2026-12-10, updated 2026-12-30
 
 In the face of the right’s escalating racist and xenophobic attacks, these leaders are only growing stronger
 
@@ -13270,9 +13688,15 @@ Cinco hombres se disputan el premio Tal y como lo hicimos en octubre, para prede
 
 La entrada [Premios Óscar 2027: panorama diciembre – mejor dirección](https://www.palomitademaiz.net/premios-oscar-2027-panorama-diciembre-mejor-direccion/) se publicó primero en [Palomita de maíz](https://www.palomitademaiz.net).
 
+## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
+
+via Front Matter Blog (Martin Fenner) · 2026-12-10
+
+Next week Rogue Scholar will have the inaugural General Assembly to become a German non-profit organization. Since its launch in April 2023, Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
+
 ## [Rogue Scholar remaining challenges for 2027](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
 
-via Front Matter Blog (Martin Fenner) · 2026-12-10, updated 2026-12-21
+via Front Matter Blog (Martin Fenner) · 2026-12-10
 
 Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
 
@@ -13304,7 +13728,7 @@ In the General Assembly next Wednesday I will describe these four challenges in 
 
 Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
 
-### References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#references)
+### References
 
 Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
 
@@ -13321,12 +13745,6 @@ Fenner, M. (2026b, October 19). What content categories are used in science blog
 Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
 
 Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., & Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. _Front Matter_. [https://doi.org/10.64000/nvft4-n6x02](https://doi.org/10.64000/nvft4-n6x02)
-
-## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
-
-via Front Matter Blog (Martin Fenner) · 2026-12-10
-
-Next week Rogue Scholar will have the inaugural General Assembly to become a German non-profit organization. Since its launch in April 2023, Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
 
 ## [Gadi Eisenkot Is Israel’s New Prime Minister, Netanyahu And His Extremist Government Are Out](https://www.hopiumchronicles.com/p/gadi-eisenkot-is-israelis-new-prime)
 
@@ -13366,37 +13784,37 @@ I don't get why [slapstick](https://www.youtube.com/watch?v=ZPpdZ-_PmQo) is so f
 
 ## [AOC's big decision — and the GOP's big 2028 problem](https://www.gelliottmorris.com/p/2026-12-10-aocs-big-decision-and-the-gops-big)
 
-via Strength in Numbere · 2026-12-10, updated 2026-12-29
+via Strength in Numbere · 2026-12-10, updated 2026-12-30
 
 2026 was worse for the incumbent party than 2006. Could 2028 be a bigger win for Democrats than 2008?
 
 ## [You write the worst letters](https://news.lettersofnote.com/p/you-write-the-worst-letters)
 
-via Letters of Note · 2026-12-10, updated 2026-12-29
+via Letters of Note · 2026-12-10, updated 2026-12-30
 
 When correspondents attack
 
 ## [Seriously?](https://guykawasaki.substack.com/p/seriously-more-heresy-and-irreverance)
 
-via Guy Kawasaki blog · 2026-12-10, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-10, updated 2026-12-30
 
 More heresy and irreverence with Anne Mitchell, Mitch Jackson, and Guy Kawasaki
 
 ## [Backblaze Privacy](https://mjtsai.com/blog/2026/12/10/backblaze-privacy/)
 
-via Michael Tsai · 2026-12-10, updated 2026-12-29
+via Michael Tsai · 2026-12-10, updated 2026-12-30
 
 Backblaze (via Hacker News): Our use of tracking technologies may be considered a “sale” or “sharing” of personal information with third parties for cross-context behavioral advertising (e.g., targeted advertising) under applicable state law. You can opt out of such tracking by clicking the “Your Privacy Choices” link in the footer of our website, which will \[…\]
 
 ## [Golden Gate Ignores Analytics Switch](https://mjtsai.com/blog/2026/12/10/golden-gate-ignores-analytics-switch/)
 
-via Michael Tsai · 2026-12-10, updated 2026-12-29
+via Michael Tsai · 2026-12-10, updated 2026-12-30
 
 Jeff Johnson (Hacker News): On both Macs, I disabled all settings in the Analytics & Improvements pane of System Settings, including Share Mac Analytics: “Help Apple improve its products and services by automatically sending diagnostics and usage data.” \[…\] I haven’t needed a Little Snitch rule for SubmitDiagInfo on Sequoia, because the process never automatically \[…\]
 
 ## [Enabling Post-Quantum Key Exchange for SSH](https://mjtsai.com/blog/2026/12/10/enabling-post-quantum-key-exchange-for-ssh/)
 
-via Michael Tsai · 2026-12-10, updated 2026-12-29
+via Michael Tsai · 2026-12-10, updated 2026-12-30
 
 Rich Trouton: Beginning with OpenSSH 9.x, the OpenSSH project maintainers began adding support for post-quantum cryptographic algorithms. \[…\] Since macOS 27.2.1 Golden Gate is running OpenSSH\_10.5p1, that means macOS also includes support for both post-quantum algorithms when negotiating SSH key exchange with a remote computer\[…\] That said, as of now, those post-quantum algorithms are not \[…\]
 
@@ -13432,7 +13850,7 @@ Ken Harbaugh on Trump’s fake troop threat, Zelensky’s new swagger and the go
 
 ## [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft)
 
-via The Pragmatic Engineer · 2026-12-10, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-10, updated 2026-12-30
 
 Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more
 
@@ -13452,13 +13870,13 @@ A brief history of cybernetics.
 
 ## [The Problem With Society’s Definition of Beauty](https://guykawasaki.substack.com/p/the-problem-with-societys-definition)
 
-via Guy Kawasaki blog · 2026-12-10, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-10, updated 2026-12-30
 
 We spend an extraordinary amount of time trying to improve ourselves, yet rarely stop to ask whether we’re chasing the right things.
 
 ## [Short post — December 10, 2026: Unemployment systems under attack](https://seanreiser.com/2026/12/10/unemployment-systems.html)
 
-via Sean Reisner blog · 2026-12-10, updated 2026-12-28
+via Sean Reisner blog · 2026-12-10, updated 2026-12-29
 
 I don't know if any of my friends are on unemployment or if they're in the states affected, but this might be worth a look. Attacks described as AI-driven have hit unemployment insurance systems in at least 17 states since last Friday, forcing at least seven states to take their claims portals offline. The Labor Department has opened a criminal investigation. They were spotted through a spike in claims filed in the names of deceased people, and odd changes to claimants' email and banking details.
 
@@ -13466,7 +13884,7 @@ https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=extern
 
 ## [Fraud and Atolls](https://thebrowser.com/free/fraud-and-atolls/)
 
-via The Browser · 2026-12-10, updated 2026-12-28
+via The Browser · 2026-12-10, updated 2026-12-29
 
 Writing of lasting value
 
@@ -13534,7 +13952,7 @@ One submission tip we came across, if you live in/near Brooklyn: Local paper [**
 
 ## [The Curious About Everything Newsletter #68](https://jodiettenberg.substack.com/p/sixty-eight)
 
-via Curious about everything blog · 2026-12-10, updated 2026-12-29
+via Curious about everything blog · 2026-12-10, updated 2026-12-30
 
 The many interesting things I read in November 2026
 
@@ -13546,7 +13964,7 @@ Bibi’s Last Stand · Nvidia’s China Lie Explodes · Tariffs on Death Row · 
 
 ## [Ask Me Anything, Saturday 11 AM ET](https://paulkrugman.substack.com/p/ask-me-anything-saturday-11-am-et)
 
-via Paul Krugman · 2026-12-10, updated 2026-12-29
+via Paul Krugman · 2026-12-10, updated 2026-12-30
 
 I’m going to try something different
 
@@ -13598,7 +14016,7 @@ Post-Platform Digital Publishing Toolkit is a project exploring how to overcome 
 
 ## [Lunch Money with Paul Krugman and Heather Cox Richardson](https://paulkrugman.substack.com/p/lunch-money-with-paul-krugman-and-cea)
 
-via Paul Krugman · 2026-12-10, updated 2026-12-29
+via Paul Krugman · 2026-12-10, updated 2026-12-30
 
 A recording from Paul Krugman and Heather Cox Richardson's live video
 
@@ -13620,13 +14038,13 @@ My shed is damp, has no power and sits out of reach of Wi-Fi and Zigbee, so I pu
 
 ## [The Great AI Art Heist](https://www.borowitzreport.com/p/the-great-ai-art-heist)
 
-via Borowitz Report · 2026-12-10, updated 2026-12-29
+via Borowitz Report · 2026-12-10, updated 2026-12-30
 
 Robbed in plain sight.
 
 ## [Missing files are the key to Epstein’s money trail](https://popular.info/p/missing-files-are-the-key-to-epsteins)
 
-via Popular Information (Judd Legum) · 2026-12-10, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-10, updated 2026-12-30
 
 Convicted child sex offender Jeffrey Epstein did not act alone.
 
@@ -13650,7 +14068,7 @@ The resounding passage of Epstein 2.0 leaves Jeffrey’s buddy with no good opti
 
 ## [Announcing the Strength In Numbers Cost of Ruling Meter](https://www.gelliottmorris.com/p/2026-12-10-announcing-the-strength-in-numbers)
 
-via Strength in Numbere · 2026-12-10, updated 2026-12-29
+via Strength in Numbere · 2026-12-10, updated 2026-12-30
 
 A Fear and Greed Index for politics
 
@@ -13678,7 +14096,7 @@ What CSS can do at the end of the year, the state of AI, what you did on Git, an
 
 ## [The Cost of Ruling Meter: Tracking the 2028 election](https://www.gelliottmorris.com/p/cost-of-ruling-meter)
 
-via Strength in Numbere · 2026-12-10, updated 2026-12-29
+via Strength in Numbere · 2026-12-10, updated 2026-12-30
 
 Daily monitoring of the political and economic fundamentals shaping the next election, with historical data going back to 1952.
 
@@ -13797,7 +14215,7 @@ shipping shoot me an email at [ehs@pobox.com](mailto:ehs@pobox.com) 🎁
 
 ## [IM 900: Toobin' It - Meta Glasses in the Wild](https://twit.tv/shows/intelligent-machines/episodes/900)
 
-via Intellegent Machine · 2026-12-10, updated 2026-12-29
+via Intellegent Machine · 2026-12-10, updated 2026-12-30
 
 Nvidia's Jensen Huang faces a grilling on Capitol Hill that could reshape the future of AI, national security, and tech-industry accountability. Hear why his testimony opened more doors for scrutiny than it closed.
 
@@ -13878,7 +14296,7 @@ While folks were debating the morality of using fossil fuels, the barons divided
 
 ## [Short post — December 9, 2026: HumanWare on AI smart glasses and vision loss](https://seanreiser.com/2026/12/09/humanware-on-ai-smart-glasses-and-vision-loss.html)
 
-via Sean Reisner blog · 2026-12-10, updated 2026-12-28
+via Sean Reisner blog · 2026-12-10, updated 2026-12-29
 
 I came across this article from HumanWare today about AI smart glasses and vision loss, and I thought it was worth sharing. It looks at how people are actually using Ray-Ban Meta glasses in everyday life: reading labels, describing what's on a plate, reading street signs. It's also honest about where the technology still gets things wrong, and the research is early, so the article doesn't oversell it. These are the useful things the glasses can do, not the things people worry about. For anyone curious about what they can and can't do yet, this is a good read.
 
@@ -13954,13 +14372,13 @@ I’m in Chicago this week for our @obamafoundation.bsky.social Democracy Forum,
 
 ## [NSA Restrictions on AI Cryptography Work](https://mjtsai.com/blog/2026/12/09/nsa-restrictions-on-ai-cryptography-work/)
 
-via Michael Tsai · 2026-12-09, updated 2026-12-29
+via Michael Tsai · 2026-12-09, updated 2026-12-30
 
 Raphael Satter (Hacker News, Slashdot): The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin ​the digital economy. The potential rules include requiring US \[…\]
 
 ## [Golden Gate Bugs](https://mjtsai.com/blog/2026/12/09/golden-gate-bugs/)
 
-via Michael Tsai · 2026-12-09, updated 2026-12-29
+via Michael Tsai · 2026-12-09, updated 2026-12-30
 
 Chester (Mastodon, Hacker News): Snow Leopard aimed to build on the success of its predecessor, Leopard, opting to focus on under-the-hood performance and stability improvements throughout the system. 18 years later, Apple is taking a similar approach with macOS 27. \[…\] Here are just some of the bugs I’ve encountered in my daily use over \[…\]
 
@@ -14017,13 +14435,13 @@ Reply via:
 
 ## [Slow Travel, Slow Hospitality and Well-being through Design: The New Art of Slowing Down in Portugal](https://www.calmtech.institute/post/slow-travel-slow-hospitality-and-well-being-through-design-the-new-art-of-slowing-down-in-portugal)
 
-via Calmtech Institute Blog · 2026-12-09, updated 2026-12-22
+via Calmtech Institute Blog · 2026-12-09, updated 2026-12-29
 
 On November 12, at 10am, LAUFEN Roca Lisboa Gallery hosted the event “Slow Travel, Slow Hospitality and Well-being through Design – The New Art of Slowing Down in Portugal”, in partnership with Piscina Barcelona.
 
 ## [This Week In The Big Picture](https://thinkbigpicture.substack.com/p/week-big-picture-december-9)
 
-via Think Big Picture · 2026-12-09, updated 2026-12-29
+via Think Big Picture · 2026-12-09, updated 2026-12-30
 
 Rep. Alexandria Ocasio-Cortez’s announcement yesterday that she will run for U.S. Senate heralds the next phase in a growing movement within the Democratic Party: the rise of the young charismatic minority left.
 
@@ -14114,7 +14532,7 @@ Digital mapping heritage vanishes quickly because it is hard to capture. The onl
 
 ## [The art of conversation is doomed](https://news.lettersofnote.com/p/the-art-of-conversation-is-doomed)
 
-via Letters of Note · 2026-12-09, updated 2026-12-29
+via Letters of Note · 2026-12-09, updated 2026-12-30
 
 A very modern complaint from 1924
 
@@ -14188,7 +14606,7 @@ The J6 Committee’s data guy on Bibi’s last stand, Nvidia’s China mess and 
 
 ## [Short post — December 9, 2026: AI limits](https://seanreiser.com/2026/12/09/ai-limits.html)
 
-via Sean Reisner blog · 2026-12-09, updated 2026-12-28
+via Sean Reisner blog · 2026-12-09, updated 2026-12-29
 
 Microsoft's Brad Smith is asking Congress to pass a law in the first half of 2027 limiting the riskiest AI capabilities, with government testing of top models before release.
 
@@ -14206,7 +14624,7 @@ Help grow the System76 desktop ecosystem by joining COSMIC Orbit
 
 ## [Short post — December 9, 2026: Dwarf planet](https://seanreiser.com/2026/12/09/dwarf-planet.html)
 
-via Sean Reisner blog · 2026-12-09, updated 2026-12-28
+via Sean Reisner blog · 2026-12-09, updated 2026-12-29
 
 Here's a cool one. A PhD student at the University of Toronto asked Claude to find Planet Nine, the hypothetical planet astronomers have been hunting for years. It didn't find Planet Nine. Instead, in under five hours, it found a possible dwarf planet hiding in old NASA telescope images, an object astronomers had missed. A team at MIT had independently found the same object, and a photo from the Subaru Telescope in Hawaii confirmed it was exactly where the calculated orbit said it would be.
 
@@ -14216,7 +14634,7 @@ https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-image
 
 ## [Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider)
 
-via The Pragmatic Engineer · 2026-12-09, updated 2026-12-29
+via The Pragmatic Engineer · 2026-12-09, updated 2026-12-30
 
 Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.
 
@@ -14228,7 +14646,7 @@ We’ll talk about corruption and suchlike
 
 ## [The Knight Who Shined My Shoes](https://guykawasaki.substack.com/p/the-knight-who-shined-my-shoes)
 
-via Guy Kawasaki blog · 2026-12-09, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-09, updated 2026-12-30
 
 Why Richard Branson Is Richard Branson
 
@@ -14252,7 +14670,7 @@ It didn’t, they just shuffled it and hoped nobody read the bill:
 
 ## [Ideologies and Scrunch](https://thebrowser.com/free/ideologies-and-scrunch/)
 
-via The Browser · 2026-12-09, updated 2026-12-28
+via The Browser · 2026-12-09, updated 2026-12-29
 
 Writing of lasting value
 
@@ -14270,13 +14688,13 @@ Today, 11am ET - Former DNC Chair Jaime Harrison joins us to talk about this his
 
 ## [Who Makes Your Suitcase?](https://www.worseonpurpose.com/p/who-makes-luggage)
 
-via Worse on Purpose · 2026-12-09, updated 2026-12-26
+via Worse on Purpose · 2026-12-09, updated 2026-12-30
 
 Luggage has never been cheaper, but the name on the bag tells you little about who made it. The warranty is the one thing you can check, and about half of them exclude airline damage.
 
 ## [AI Tip: What Is an Agent?](https://seanreiser.com/2026/12/09/ai-tip-what-is-an-agent.html)
 
-via Sean Reisner blog · 2026-12-09, updated 2026-12-28
+via Sean Reisner blog · 2026-12-09, updated 2026-12-29
 
 A chatbot answers. An agent acts. That is the whole distinction, and everything else is detail. When you ask a chatbot a question, it gives you words back, and then you go do the thing yourself. When you ask an agent, it can go do the thing: check your calendar, read the email you pointed it at, fill out the form, put the event on your schedule with the Zoom link in the right field. It still talks to you in a chat, the same back and forth as the last post. The difference is what happens between your message and its answer. A chatbot thinks and replies. An agent thinks, does, and then replies with what it did.
 
@@ -14308,7 +14726,7 @@ He won't go home, he can't travel, and the one country that would take him just 
 
 ## [I Spent the Weekend With the New Democratic Governors](https://plus.briantylercohen.com/p/i-spent-the-weekend-with-the-new)
 
-via Brian Taylor Cohen blog · 2026-12-09, updated 2026-12-29
+via Brian Taylor Cohen blog · 2026-12-09, updated 2026-12-30
 
 In exclusive conversations I pushed them on the issues that could redefine American politics-- but only if they act.
 
@@ -14348,7 +14766,7 @@ Getting that math right underpins pretty much all of computer security, which af
 
 ## [The AI Encryption Scare + Tales of AI Workplace Drama With Ethan Mollick](https://www.npr.org/2026/12/09/nx-s1-6069998/the-ai-encryption-scare-and-tales-of-ai-workplace-drama-with-ethan-mollick)
 
-via Machine Gods, NPR · 2026-12-09, updated 2026-12-23
+via Machine Gods, NPR · 2026-12-09, updated 2026-12-30
 
 A slew of vague updates from the AI labs, the NSA and other security agencies has spurred rumors that AI has cracked the encryption that's the backbone of the internet. We unpack what we know, what still remains a mystery, and why they’re telling us so little.
 
@@ -14382,7 +14800,7 @@ Non-AI investment has plummeted under Trump II, but don’t blame the Fed
 
 ## [Trump’s Christmas gift to private equity: Your 401(k)](https://popular.info/p/trumps-christmas-gift-to-private)
 
-via Popular Information (Judd Legum) · 2026-12-09, updated 2026-12-29
+via Popular Information (Judd Legum) · 2026-12-09, updated 2026-12-30
 
 On Tuesday, the Labor Department announced it finalized a new rule that would make it easier for companies to invest their workers’ 401(k) retirement accounts in so-called “alternative” assets, including private equity funds, venture funds, private debt, and cryptocurrencies.
 
@@ -14400,7 +14818,7 @@ You break it, you bought it.
 
 ## [AOC won’t run for president. Who gets her voters?](https://www.gelliottmorris.com/p/2026-12-09-aoc-primary-voters-second-choice)
 
-via Strength in Numbere · 2026-12-09, updated 2026-12-29
+via Strength in Numbere · 2026-12-09, updated 2026-12-30
 
 The congresswoman has decided to run for Senate. Who will her supporters pick for president now?
 
@@ -14474,7 +14892,7 @@ It’s been another long year, but through it all, the reading was good. Or at l
 
 ## [What Beauty, Freedom, and Aging Can Teach Us About Being Human with Elise Hu](https://guykawasaki.substack.com/p/what-beauty-freedom-and-aging-can-8aaa748b)
 
-via Guy Kawasaki blog · 2026-12-09, updated 2026-12-29
+via Guy Kawasaki blog · 2026-12-09, updated 2026-12-30
 
 What does it mean to be beautiful, free, and truly fulfilled?
 
@@ -14528,7 +14946,7 @@ Trees are not a botanical form, in the sense that all the trees are in one famil
 
 ## [curl 8.24.0](https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/)
 
-via Daniel Stenberg Blog · 2026-12-09, updated 2026-12-29
+via Daniel Stenberg Blog · 2026-12-09, updated 2026-12-30
 
 Release presentation Numbers the 278th release3 changes56 days (total: 10,985)448 bugfixes (total: 15,220)642 commits (total: 40,729)0 new public libcurl function (total: 100)0 new curl\_easy\_setopt() option (total: 312)0 new curl command line option (total: 278)150 contributors, 109 new (total: 3,953)93 authors, 67 new (total: 1,614)19 security fixes (total: 258) Security This time we announce nineteen fixed … [Continue reading curl 8.24.0→](https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/)
 
@@ -14554,7 +14972,7 @@ Watch today’s live recording here.
 
 ## [Short post — December 8, 2026: Anthropic blocks cryptanalysis](https://seanreiser.com/2026/12/08/cryptanalysis.html)
 
-via Sean Reisner blog · 2026-12-09, updated 2026-12-28
+via Sean Reisner blog · 2026-12-09, updated 2026-12-29
 
 Anthropic just blocked its AI from helping anyone develop new ways to break encryption. I get the worry, but here's the problem. That block only covers Claude. Open-source models keep getting better, and anyone can download and run them with no rules attached. The ability to crack crypto isn't going away, it's just moving somewhere Anthropic can't see it. And the people being held back are the researchers, the ones who find the weaknesses so they can be fixed. You can't defend against what you can't study.
 
@@ -14570,7 +14988,7 @@ If you’re looking for something to watch over the next couple of weeks, check 
 
 ## [Britches Resizing](https://daringfireball.net/2026/12/britches_resizing)
 
-via Daring Fireball · 2026-12-09, updated 2026-12-26
+via Daring Fireball · 2026-12-09, updated 2026-12-29
 
 Mark Gurman, in his Power On column at Bloomberg this weekend, [calls on Apple to completely replace iOS with some sort of AI OS](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM) (gift link):
 
@@ -14653,7 +15071,7 @@ Can’t say it better than that.
 
 ## [The Body (2026) Keeps The Score](https://hunterharris.substack.com/p/the-body-netflix-paper-tiger-review)
 
-via Hunter Harris blog · 2026-12-09, updated 2026-12-29
+via Hunter Harris blog · 2026-12-09, updated 2026-12-30
 
 And other November 2026 watches.
 
@@ -14682,905 +15100,4 @@ Contrition Row Arles during the photography festival. Quote of the Day ”I have
 via Maggie Appleton · 2026-12-09
 
 Why every designer needs a speculative practice while AI capabilities move this fast
-
-## [Code Talkers](https://heathercoxrichardson.substack.com/p/code-talkers)
-
-via Heather Cox Richardson blog · 2026-12-08, updated 2026-12-15
-
-December 7, 2026
-
----
-
-via Barack Obama @Bsky · 2026-12-08
-
-Before everyone checks out for the holidays, I want to share some of the books, movies, and music I’ve enjoyed this year.
-
-First up: the books. I hope you discover something new to add to your reading list.
-
-[Continue reading](https://bsky.app/profile/barackobama.bsky.social/post/3n46wuf5kas2r)
-
-## [How China's AI headwinds could reshape the race](https://www.thedeepview.com/articles/how-china-s-ai-headwinds-could-reshape-the-race)
-
-via The Deep View · 2026-12-08, updated 2026-12-21
-
-As the AI rivalry between China and the US heats up, the waters of policy, safety and risk are getting murkier.
-
-On Tuesday, the AI Security Institute unveiled findings claiming that Kimi K3.1 Pro, th...
-
-## [Can Your SaaS Backup Watch Your AI Agents? A Briefing on HYCU aiR](https://storageswiss.com/blog/hycu-air-saas-backup-ai-agents/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-16
-
-HYCU aiR turns the SaaS backups a company already keeps into a searchable record of what its applications hold and what AI agents changed. This briefing note covers what aiR does with the backup, what aiR Graph shows for free, how granular recovery works and where the limits are, with a StorageSwiss recommendation for IT teams.
-
-## [Hegseth Terrified That Former Bartender Will Cut Him Off](https://www.borowitzreport.com/p/hegseth-terrified-that-former-bartender)
-
-via Borowitz Report · 2026-12-08, updated 2026-12-29
-
-Hegseth is "scared shitless" of the former bartender, sources said.
-
-## [Newsletter: The “New Age” of AI Cults](https://stevenhassan.substack.com/p/newsletter-the-new-age-of-ai-cults)
-
-via Dr. Steven Hassan, Free the Mind · 2026-12-08, updated 2026-12-29
-
-Computerized Gurus Have a New Tool for Controlling Their Followers
-
-## [Last Call - Tonight, 7:30pm ET - Our Weekly Hopium Paid Subscriber Get Together](https://www.hopiumchronicles.com/p/last-call-tonight-730pm-et-our-weekly-d77)
-
-via Hopium Chronicles blog · 2026-12-08, updated 2026-12-18
-
-Welcome new subscribers!
-
-## [Casey Michel On Combating Trump’s Historic Corruption](https://www.hopiumchronicles.com/p/casey-michel-on-combating-trumps)
-
-via Hopium Chronicles blog · 2026-12-08, updated 2026-12-17
-
-Casey is the author of “United States of Oligarchy: How America’s Wealthiest Ally With Dictators, Weaken the US, And Destroy Democracy”
-
-## [Related Files Access Regression in macOS 27.3](https://mjtsai.com/blog/2026/12/08/related-files-access-regression-in-macos-27-3/)
-
-via Michael Tsai · 2026-12-08, updated 2026-12-29
-
-Ron Elemans: In macOS 27.3 beta 2 \[and through the RC\], it is no longer possible to use NSFileCoordinator with NSFilePresenter instances to open a SQLite file with related WAL and SHM files when a sandboxed app has access to the primary SQLite file. In macOS 27.3 beta 1 and previous macOS releases, the Related \[…\]
-
----
-
-via Miguel de Icaza Mastondon feed · 2026-12-08, updated 2026-12-21
-
-Try this AppClip (for people without iOS it will fallback to a web build):
-
-[https://share.xogot.com/s/3c6214fa-70a3-491b-9646-667e4724c9b8](https://share.xogot.com/s/3c6214fa-70a3-491b-9646-667e4724c9b8)
-
-[Continue reading](https://mastodon.social/@Migueldeicaza/117752353398950150)
-
----
-
-via Andy Sylvester's River of News · 2026-12-08, updated 2026-12-18
-
-Whoa! I nailed it in my post yesterday, Dave Winer is moving to a Markdown blog to avoid Google error messages (PDF copy of Winer post). Hope that works for him!
-
-[Continue reading](https://andysylvester.com/2026/12/08/4857/)
-
-## [MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’](https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override)
-
-via Daring Fireball · 2026-12-08, updated 2026-12-26
-
-Two weeks ago I wrote, mostly approvingly, [about the new “System & App Protection Override” privacy features](https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273) that had then debuted in beta 2 of MacOS 27.3 (Golden Gate). I still don’t have a problem with the new, more prominent, and slightly more onerous dialogs for granting apps exceptional privileges like Full Disk Access. Yes, the alert for granting this is [quite unusual-looking](https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/), and it’s jarring to see thumbnails of images from your own Photos library. But these privileges are exceptional, so they deserve an exceptional interface. A big problem with the old UI for granting these permissions is that the permission-granting alerts looked so banal. This new UI is supposed to jar you into attention, not necessarily scare you off. I think it succeeds.
-
-I do sympathize with the plight of third-party developers who create apps that rely on these privileges. This new permission-granting regime is more difficult to document and illustrate, if only because it requires clicking additional buttons. The whole point of this is that Apple believes many Mac users have been granting full-system-access permissions to applications (primarily AI agents) without understanding the scope of the permissions they’re allowing. This new permissions structure solves that. But it comes at the expense of adding a bit of a burden to users who are granting these permissions to utilities with the full understanding of exactly what they’re allowing. That seems like an unavoidable trade-off. Power users (and the makers of utilities for power users) pay the price for guardrails added for the benefit of normal users.
-
-But the 27.3 OSes have reached RC (release candidate) status this week, and there’s one aspect of the new MacOS “System & App Protection Override” design that I think goes overboard: when any app that’s been granted these privileges uses them, it appears in a Live Activity in the menu bar. On the new M5 MacBook Pro with PROLED XDR Display, Live Activities show up in the Dynamic Island, making them even more prominent. For me (on a review unit), that looks like this:
-
-[![A Live Activity in the Dynamic Island on MacOS 27.3 (release candidate 1), with a blue icon showing an arrow mouse curser on a stack, and white indicator count of “10”.)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island.png)
-
-Right smack dab in the middle of the menu bar. Nonstop. All the time. The only thing that changes is the number.
-
-If I click it (or, Christ, tap it), I get this menu:
-
-[![An expanded Dynamic Island menu listing 10 apps.](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-dynamic-island-open.png)
-
-In this expanded state, the menu is useful, if you’re curious about the apps that trigger the Live Activity. You can click them to expand disclosures that show which privileged features they’ve invoked, and when. But in its compact default state, these Live Activities are maddening. Because I run multiple utilities that require these privileges all the time, I see this Live Activity in the Dynamic Island _all the time_.
-
-On Mac displays without the Dynamic Island (which, at the moment, is every single Mac display other than the built-in PROLED XDR display on the new MacBook Pros), the Live Activity indicator is not as prominent, but it’s still unacceptably distracting for something that might be visible _all the time_ for you, if you use certain utilities that require System & App Protection Override privileges:
-
-[![The “System & App Protection Override” Live Activity in the MacOS 27.3 menu bar. It has a dark near-black outline, a blue icon, and currently displays a white count of “2”.](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-live-activity.png)
-
-In the beta releases of MacOS 27.3, [there were command-line workarounds](https://9to5mac.com/2026/12/01/how-to-hide-the-new-macos-27-3-menu-bar-indicator/) to disable this Live Activity feature. With this week’s RC release, however, [Apple has put the kibosh on those workarounds](https://x.com/itspdfu/status/2130084607853035919) to disable it.
-
-All is not lost however. When this feature first appeared in 27.3 beta 2, the per-app settings in System Settings → Privacy & Security → System & App Protection Override looked like this:
-
-[![The overrride settings for an app in 27.3 beta 2. There is no option for controlling Live Activities.](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-beta-2.png)
-
-Now they look like this, with a new switch for “Live Activities”:
-
-[![The overrride settings for an app in 27.3 beta 2. There now exists a switch for controlling Live Activities.](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-rc-1.png)
-
-If you turn that off (which requires administrator authentication to toggle), that app will no longer trigger a Live Activity each time it uses its System & App Protection Override privileges. However, there are a few catches:
-
-- You need to turn off this Live Activity switch for _every single app_ that you use regularly which you do not want to trigger the Live Activity. If you use any privileged app with this Live Activity option enabled, the Live Activity will appear, and the numeric count in the Live Activity will show all apps, regardless of the Live Activity setting for those apps. Let’s say you always use four apps that require these privileges, and you disable the Live Activity Switch for all of them. When they’re the only four apps using these privileges, there is no Live Activity shown. But if a fifth app — one that you might not use all the time — uses these privileges, the Live Activity reappears, and it will show a count of 5. When you open the Live Activity menu, it shows all five apps, and there’s no indication of which one — or ones, plural — still have their Live Activity switch enabled. If you’re not sure which app is triggering it, you will need to go through them one-by-one in System Settings. Fun.
-
-- When all of the apps currently using these privileges have their Live Activity switch turned off, you get [this new menu item](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-menu-item-plain-whole-bar.png) in the menu bar. It cannot be hidden or removed from the menu bar. (Dedicated menu bar item management utilities — which themselves require System & App Protection Override privileges, natch — cannot remove this new menu item either, seemingly.) This is a bit annoying, but I can live with it. Menu bar item minimalists might feel otherwise.
-
-- The list of apps using these privileges includes apps that _recently_ used them. So if you use an app that triggers this Live Activity, then quit the app, that app will still appear in the list for some time. I’m not quite sure how long, but I think it’s an hour. This is a feature not a bug, but it’s annoying. The idea is that if an app uses these privileges, but only briefly, you should still be alerted that something happened even if you didn’t notice the Live Activity while it was happening.
-
-
-Basically, you need to go through each app in System Settings → Privacy & Security → System & App Protection Override and disable the Live Activity switch for all of the apps in the list that you use regularly (if not constantly) and do not want to be alerted to. And then, if another app — one that maybe you _do_ want to be alerted to — triggers the Live Activity, your Live Activity will show _all_ of the apps that recently used these privileges, and it will be up to you to identify the unusual one from a perhaps-long list.
-
-It’s all a bit bonkers and quite confusing. Especially on the new MacBook Pros. The Dynamic Island is supposed to be _cool_. With this feature in MacOS 27.3, it instead feels like a curse — unless you figure out all of the aforementioned, non-obvious steps to prevent the Live Activity from appearing for utilities you rely on regularly. I didn’t want to spend my day writing this article, but after figuring out as much as I did, I felt obligated to. I can see why Apple didn’t want to wait for MacOS 28 next year to implement this new permissions regime, but maybe this whole thing should have been shelved for 27.4 early next year. Shipping it now in 27.3 feels a bit rushed.
-
-### Bonus Gripe: When Everything Gets a Warning, Nothing Gets a Warning
-
-Here’s a screenshot of System Settings → Privacy & Security → System & App Protection Override on my system, right now:
-
-[![Every single app in this list has the same warning underneath the app’s name, each prefixed by an icon with an exclamation mark in a red stop sign: “Control your entire Mac and all apps.”](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png)](https://daringfireball.net/misc/2026/12/macos-27.3-protection-override-settings-red-warnings.png)
-
-Every single app in the list — including the ones scrolled off the top or bottom — gets the exact same warning text under its name: “Control your entire Mac and all apps”. Every single one of those identical warnings is also prefixed by the exact same scary-looking red-stop-sign-with-exclamation-mark icon.
-
-A red warning icon should indicate a situation that requires your attention. At best, these icons should be yellow, indicating caution. But if every item in the list gets the exact same icon, it doesn’t matter what color or shape it is. It becomes meaningless if it’s applied to all items in the list. Another sign that this whole thing feels a bit half-baked in MacOS 27.3.
-
-## [The States of the Union Are Strong](https://thinkbigpicture.substack.com/p/blue-wave-states-democratic-governors)
-
-via Think Big Picture · 2026-12-08, updated 2026-12-29
-
-The White House will frustrate progress in the new Democratic Congress. So it’s up to blue states to deliver results to voters.
-
-## [StorageSwiss Returns With Independent Analysis and a New Format, the Field Guide](https://storageswiss.com/blog/storageswiss-returns-field-guide/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-16
-
-Founder George Crump resumes his role as Chief Steward and opens with Storage Media Strategies 2027, a Field Guide for IT teams facing a 5X rise in flash prices.
-
----
-
-via Miguel de Icaza Mastondon feed · 2026-12-08, updated 2026-12-21
-
-We added ACP and codemode support to Xogot for your updated AI needs:
-
-[https://blog.xogot.com/mac-updates-to-xogots-ai-tooling/](https://blog.xogot.com/mac-updates-to-xogots-ai-tooling/)
-
-[Continue reading](https://mastodon.social/@Migueldeicaza/117752171150326874)
-
-## [2026-12-08 Wildwood (2026)](https://alexschroeder.ch/view/2026-12-06-wildwood)
-
-via Alex Schroeder's Blog · 2026-12-08
-
-### 2026-12-08 Wildwood (2026)
-
-I went to the cinema and saw the “stop-motion animated epic fantasy film” [Wildwood](https://en.wikipedia.org/wiki/Wildwood_(film)) (2026). It was a good movie. The stop motion was an interesting effect. The story was interesting. I liked how the dowager queen was portrayed as person who was suffering. In fact, I was sad to see that his evil queen was moved so much by the little baby and was not granted a redemption in this movie. I think I would have liked to see the movie center on that emotional moment. And perhaps there is no forgiveness to be found! Perhaps not. But we could have spent more time talking about it. I would have liked to know.
-
-What I didn’t like, what jumped at me, was the turn to mass violence and the apparent indifference of the protagonists in the later half of the film. The first time this happens is when the prisoners make some noise, trying to warn their friend and three of them are unceremoniously shot, never to be seen and heard or talked of again. Their fellow prisoners don’t seem to care at all. It was very disconcerting.
-
-Later, when there is a town meeting and the bandit king ends up saying, “and now we _fight!_” I leaned over to my wife and said, “this is a very American movie.” And by that I mean, a movie that is uncritical of military action. They want to fight, they will fight, and they _will_ themselves to victory. It’s by force of will they they will win.
-
-And yes, there are still funny moments of rabbit officers and all that, but the number of people seems to be growing. What looked like a prison break of a dozen bandits and a chase by two dozen soldiers turns into a marching army and hundreds of villagers assembling with half of them – all the men! – going off to war, and then, when the violent clash comes, it’s thousands of villagers and thousands of soldiers. And it’s a frontal assault, into gunfire. It’s a massacre full of the imagery of the First World War. There was an earlier scene, when the bandit king had been taken prisoner, that already foreshadowed the massacres of the no-man’s land in the First World War. And it is terrible. All these boddies stabbed, cut, bleeding, moaning, in the grey mud.
-
-My first question was: why this foolish frontal assault? Why risk all the dead and dying? Why depict thousands dying? Why this multiplication of victims. The first part of the movie was all about half a dozen men here, a dozen coyotes there, and suddenly it’s a bloodbath of musket fire and bayonet charges against improvised weapons wielded by farmers.
-
-And then, with the battle won, a mere two minutes later, there is great cheer and happiness. We have won! Not a thought for the dead and the dying. Not a thought for the widows and the orphans. Not a thought for the cripples and the maimed. This is what I mean by an uncritical view towards violence. I don’t want to argue for pacifism at all costs. We don’t want to roll over. But when we speak of the war, we must speak of the pain. We cannot talk about Bonaparte’s land war in Asia without talking about the long agony of the legless survivors of cannon warfare. We cannot talk about the war in Vietnam without talking about how the veterans were treated later, the poisoned land left behind, the children. We cannot talk about any of the wars without the long chain of suffering they brought. Survivors mourning the dead, survivors forever handicapped, survivors forever changed, trauma all around.
-
-I think this glossing over of the many dead is what I find more and more disturbing as I grow older. I don’t like it in Star Wars, when the storm troopers are mowed down like puppets. In the story, these are supposed to be people. In the story, the protagonists show a severe lack of empathy towards the many dead. And the same is true in Wildwood.
-
-When Russia lets go of Ukraine, when Israel lets go of Palestine, I hope there will be a time of joy! And I also hope that there will be a time of mourning for all that has been sacrificed. The lack of mourning, or the abundance of violence that calls for it, is what I didn’t like about the movie.
-
-I did love a story about a secret realm in the woods. It made me think of [Leave No Trace](https://en.wikipedia.org/wiki/Leave_No_Trace_(film)) (2018). I loved the theme of wanting a child, of bad bargains struck, I loved the role of crows, coyotes and other animals, I loved the emotional dilemma of the dowager queen, as I said in the beginning. All of this was great.
-
-I wish for there to be less slaughter in our movies.
-
-[#Movies](https://alexschroeder.ch/search/?q=%23Movies)
-
-## [BREAKING: Unsealed Indictment Alleges Megaspeed Smuggled Nvidia Chips DIRECTLY Into China. They All Knew And They’re All Lying.](https://deanblundell.substack.com/p/breaking-unsealed-indictment-alleges)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-13
-
-Five days after Jensen Huang told the Senate under oath that Megaspeed diverted nothing, the DOJ says it did in bombshell unsealed indictment Blanche absolutely knew existed.
-
-## [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
-
-via Daniel Stenberg Blog · 2026-12-08, updated 2026-12-29
-
-I was invited to, and I have accepted, to become a fellow of the Royal Swedish Academy of Engineering Sciences (IVA). I was formally nominated back in early October and have now been properly accepted. Publicly announced today. This is the same organization that honored me with a gold medal in 2025. I’m technically not … [Continue reading A fellow of the royal engineering academy→](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)
-
-## [Hegseth's F-35 Shakedown, Ukraine's F-16s and the Suicide Report \| Dean's LIVE with Ken Harbaugh](https://deanblundell.substack.com/p/hegseths-f-35-shakedown-ukraines)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-12
-
-Ken Harbaugh on Ukraine’s 300-kill F-16 aces, Hegseth’s petty war on Canada, and the Navy suicide numbers they tried to bury.
-
-## [Noema’s Top 10 Reads Of 2026](https://www.noemamag.com/noemas-top-10-reads-of-2026)
-
-via Neoma Magazine · 2026-12-08, updated 2026-12-17
-
-The post [Noema’s Top 10 Reads Of 2026](https://www.noemamag.com/noemas-top-10-reads-of-2026) appeared first on [NOEMA](https://www.noemamag.com).
-
-## [What Does a Data Tiering Strategy for Flash, Disk and Tape Look Like?](https://storageswiss.com/blog/data-tiering-strategy-template/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-16
-
-Flash prices are not going back to 2025 levels, so the question is no longer how much flash to buy but how to make room on the flash you own. This template shows how data movement software, a weekly 65% capacity check and an age dial move just enough cold data from flash to a disk archive and then to two tape copies, without breaking user access.
-
-## [Reintroducing StorageSwiss](https://storageswiss.com/blog/reintroducing-storageswiss/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-15
-
-StorageSwiss is back. George Crump returns as Chief Steward after seven years inside two software startups, with opinion blogs, briefing notes and a new format called Field Guides. The first Field Guide, Storage Media Strategies 2027, answers a 5X rise in flash prices, and every article on the site starts as handwriting on a reMarkable Paper Pro.
-
-## [Should Infrastructure Software Companies Use Frontier Models?](https://storageswiss.com/blog/infrastructure-software-frontier-models/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-13
-
-Should infrastructure software companies use frontier models to write their code, or keep that code on-premises with open-weight models? Frontier models ship features seven to twelve months sooner on large code bases, and a leaked trade secret stays leaked forever. George Crump weighs the capability gap, zero data retention, token cost and speed to a correct answer, and explains why StorageSwiss leans slightly toward on-premises.
-
-## [Should Data Management Be Part of Your Storage Media Strategy?](https://storageswiss.com/blog/data-management-storage-media-strategy/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-10
-
-Data management is the first step in a storage media strategy. Discovery tools find the cold files on flash, and an infrastructure tool finds orphaned LUNs the file tools miss. Even in a 2.5 PB environment, about 1.9 PB is likely cold, worth $1.1 million to $1.4 million in flash. Here is how to archive it in stages to disk and tape.
-
-## [The Role of Tape in 2027](https://storageswiss.com/blog/role-tape-2027/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-10
-
-Tape shipments jumped 57% in early 2026 as flash prices rose 6.5X and hard drives sold out, which makes tape in 2027 worth a fresh look. This post compares the full cost of flash, hard drives and LTO tape for 450TB of cold data, explains how S3 gateways like BlackPearl hide the tape, and covers the honest downsides: access time, the LTO-10 compatibility break and the roadmap.
-
-## [How Should Your Backup Retention Strategy Change?](https://storageswiss.com/blog/backup-retention-strategy/)
-
-via Swiss Storage · 2026-12-08, updated 2026-12-09
-
-Backup is not archive, and treating it as one means every full backup copies years of cold data again. This post explains how an archive-assisted backup moves up to 80% of data to a disk archive and two tapes, why the archive should start on disk and end on tape, and how your backup retention strategy changes once it does, with full backups kept for a quarter to a year.
-
----
-
-via Pleiades STOA at hcommons.socal · 2026-12-08, updated 2026-12-18
-
-The Pleiades QA Dashboard was updated at 2026-12-08 17:09 UTC
-
-[https://atlantides.org/qa-dashboard/](https://atlantides.org/qa-dashboard/)
-
-[Continue reading](https://hcommons.social/@pleiades_gazetteer/117751815139809821)
-
-## [When Old Friends Pass](https://robertreich.substack.com/p/sunday-thought-old-friends)
-
-via Robert Reich's blog · 2026-12-08, updated 2026-12-20
-
-A fond goodbye to Strobe
-
-## [Google bets control is the future of AI images](https://www.thedeepview.com/articles/google-bets-control-is-the-future-of-ai-images)
-
-via The Deep View · 2026-12-08, updated 2026-12-21
-
-The viral launch of Nano Banana brought widespread attention to Google's image generation technology in 2025. The company has now released its next-gen image model.
-
-On Tuesday, Google unveiled Nano B...
-
-## [What’s a “software factory” anyway?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory)
-
-via The Pragmatic Engineer · 2026-12-08, updated 2026-12-29
-
-The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?
-
-## [$26 BILLION AND COUNTING: The $26 Billion Receipt For Everything Trump Has Stolen To Date](https://deanblundell.substack.com/p/26-billion-and-counting-the-26-billion)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-11
-
-Nvidia, TikTok, Venezuela, the Board of Peace. Every deal was “for the taxpayer.” Here is where your money actually went, or didn’t. The Magnitude of Trump’s corruption has no equal.
-
-## [The Hummingbird Paints Fragrant Songs: enfoque en la artista que se intentó ocultar](https://www.palomitademaiz.net/resenas-the-hummingbird-paints-fragrant-songs/?utm_source=rss&utm_medium=rss&utm_campaign=resenas-the-hummingbird-paints-fragrant-songs)
-
-via Iván Paredes Reséndiz blog, Mexico's cinema · 2026-12-08, updated 2026-12-16
-
-Dirección: Èlia Gasull Balada, Matteo Norzi. País: Estados Unidos. Más información del documental: https://www.imdb.com/title/tt39052657/ En The Hummingbird Paints Fragrant Songs, los directores Èlia Gasull Balada y Matteo Norzi construyen un retrato íntimo de Sara Flores, la artista shipibo-conibo que, a los 70 años, pasó de la oscuridad de la Amazonía peruana al centro del arte \[…\]
-
-La entrada [The Hummingbird Paints Fragrant Songs: enfoque en la artista que se intentó ocultar](https://www.palomitademaiz.net/resenas-the-hummingbird-paints-fragrant-songs/) se publicó primero en [Palomita de maíz](https://www.palomitademaiz.net).
-
-## [Autodidacts and Antibiotics](https://thebrowser.com/free/autodidacts-and-antibiotics/)
-
-via The Browser · 2026-12-08, updated 2026-12-28
-
-Writing of lasting value
-
-## [Feedback Loops (Updated)](https://blog.dshr.org/2026/12/feedback-loops.html)
-
-via David Rosenthal's blog · 2026-12-08, updated 2026-12-14
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEMJbFNs7ZjRpeHaHvb3r8SbMz0RSKvEsT9BvTRL7Cv7_H14H-M6FNzLLBr8u3Xw47f3-FtYh-6EnDEWdG5vqd0HoFe3tgV0EpYPVotJjuwZm6Asr2cfe_6o2jt7Bp83getLWgQDvxBw0DOhooNTepAtEaxkC-XZZ56PeomcizNfc-K8uVIEEg7NzHDCwe/w200-h160/Headline.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEMJbFNs7ZjRpeHaHvb3r8SbMz0RSKvEsT9BvTRL7Cv7_H14H-M6FNzLLBr8u3Xw47f3-FtYh-6EnDEWdG5vqd0HoFe3tgV0EpYPVotJjuwZm6Asr2cfe_6o2jt7Bp83getLWgQDvxBw0DOhooNTepAtEaxkC-XZZ56PeomcizNfc-K8uVIEEg7NzHDCwe/s1296/Headline.png)
-The December 1st edition of Bloomberg's _Odd Lots_ newsletter was by Tracy Alloway and entitled [_Zoltan Pozsar Says the AI Trade Is Getting Tapered_](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered). Zoltan Pozsar was at Credit Suisse before starting his own research shop [_Ex Uno Plures_](https://exunoplures.hu/). Alloway's post summarizes Pozsar's latest note.
-
-Below the fold I pat myself on the back by noting all the points Pozsar makes that I've written about previously, explain my understanding of his basic argument, and flag some issues that he seems to have missed.
-
-Alloway describes Pozsar as "Mehrling’s most well-known acolyte". [Who is Mehrling](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> Perry Mehrling died unexpectedly in October. The economist, professor and frequent Odd Lots guest spent his career refining his “money view,” which describes the economy as a network of promises to pay. In this view, money can be divided into a distinct hierarchy — central bank money sits at the top as the lender of last resort, then comes bank deposits, credit, and securities. One person’s money is always someone else’s credit, meaning supply can turn on a dime. If one major lender stops funding, then financing can tighten for everyone else and borrowers have to scramble for cash.
-
-Pozsar analyzes the AI boom as a ["network of promises to pay"](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> As Zoltan sees it, the AI boom currently has three layers: show business, macro and micro, each featuring “elements that can push the market from boom to bust.”
-
-Pozsar notes that one result of the show business of Jensen Huang's return to Nvidia has been a tightening of export controls. If these are now actually to be enforced, this will cut off something like 25% of Nvidia's sales, and thus its cash flow. Reuters reports that [_Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say_](https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html):
-
-> Tencent had originally planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips next year, one source said, adding that Huawei is expected to remain Tencent's largest domestic chip supplier in 2027, as it was this year.
->
-> ...
->
-> Alibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent's, is also redirecting part of its budget to domestic chips, two sources said.
->
-> ...
->
-> ByteDance is making a similar shift, they said, adding that it plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon.
-
-This in turn will reduce Nvidia's ability to backstop the loans the hyperscalers need to build out their data centers, which will further reduce Nvidia's sales in a feedback loop. But Pozsar points to an [additional factor](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> Furthermore, to ensure their loans don’t enable China’s access — direct or leased — to Nvidia’s GPUs banks will now be super-careful to ensure they don’t accidentally fund the skirting of export controls — think the financing of data centers and funding the import of GPUs the world over. If the Treasury can map out Iran’s cash flows it can also map out GPU cash flows, so foreign banks will be on alert... and that will also tighten financial conditions. QT for AI is here....
-
-Alloway explains the connection to [Mehrling](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> In Zoltan’s view, Nvidia’s money acts in a similar way to central bank money in Mehrling’s framework, providing the base layer of funding for many other AI players. Once it starts to go, the entire AI ecosystem tightens up.
-
-As I understand it, Pozsar's argument can be summarized as:
-
-- When a central bank lowers interest rates, it enables more borrowing and thus increases the money supply.
-- When Nvidia backstops a loan to a customer, it lowers the interest rate and increases the "money supply".
-
-The difference is that the more a central bank lowers the interest rate, the more their ability to further lower rates decreases because doing so increases inflation. Whereas when Nvidia lowers the interest rate the increased money supply ends up at Nvidia, _increasing_ their ability to lower interest rates in a feedback loop. Of course, as we have seen with RAM and energy, Nvidia lowering interest rates also causes inflation, but this inflation has a minimal effect on Nvidia's ability to further lower rates.
-
-But when the feedback loop goes into reverse ...
-
-Aileen Chuang and Sheryl Tian Tong Lee's [_AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop_](https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html) shows that this effect has started:
-
-> Syndication of the loan to other underwriters and bookrunners was targeted for completion by end of October but hasn't wrapped up yet, according to people familiar with the matter. The funds are for Indonesian AI infrastructure company Zankore to buy Nvidia graphics processing units that would be used by American fintech firms.
->
-> Nvidia had agreed to backstop the deal with a six-year contract to purchase any unsold compute up to 100 megawatts, people familiar with the matter said earlier. But the terms of the agreement have not been finalized, people involved in the current talks said, who asked not to be named discussing private negotiations.
-
-What Pozsar doesn't notice are Nvidia's particular vulnerabilities once the AI bubble starts deflating, and sales and thus cash flow slow down:
-
-- The first is the Sun Microsystems problem, which I wrote about in the coda to [_Dark GPUs_](https://blog.dshr.org/2026/10/dark-gpus.html). The VC funded startups layered on top of the frontier labs will go bankrupt, the labs will cut back on compute, the neoclouds will go bankrupt, and (a) their orders will orders will evaporate, and (b) the market will be flooded with second-hand Nvidia racks. This will amplify the feedback effect of the funding slowdown. The process has already started; [Ed Zitron quotes](https://www.wheresyoured.at/the-rot-bomb-bubble/) Jack Duhamel of data center marketplace [GPU Mart](https://gpumart.com/):
-
-
-
-  > GPU Mart is seeing cancelled orders many sources- OEMs, neoclouds, enterprises. It's split between Asia and US. We're also seeing a feeding frenzy of companies looking to pick up the cancelled orders. Prior to recent developments, with B300 lead times of 9 months, many companies gave up on trying to buy them.
-  >
-  > it's a new development so it's hard to say how much will be picked up. The lack of available colo space is a factor as well. I'd guess that reserved colo for Q1/Q2 B300/GB300 shipments will become available too.
-  >
-  > the cancelled order inventory is either in a warehouse or (more commonly) shipping in 1-2 months- orders that are almost completed by OEMs.
-
-- The second is Nvidia's pipeline. A wafer of Nvidia GPUs takes a long time in the fab, and then has to be packaged. Nvidia is believed to have tied up a long line of TSMC wafer starts, so even when the funding slowdown and the Sun Microsystems problem kill off sales, the wafers and their costs keep coming. [Ed Zitron quotes](https://www.wheresyoured.at/the-rot-bomb-bubble/) Jensen Huang [telling the _WSJ_](https://www.wsj.com/tech/jensen-huang-colette-kress-nvidia-ceo-eb289097):
-
-
-
-  > Major cloud providers were running away from Nvidia, making plans to use alternative chips and lessen their reliance on the firm. Even worse, Huang said, the vast supply of chip wafers and memory Nvidia had committed to buying were coming at him like an “avalanche.”
-
-
-And note that at least some [RAM prices are already falling](https://www.technobaboy.com/2026/11/28/ddr4-prices-are-falling-ram-could-get-cheaper-in-2027/).
-
-In the macro layer, Pozsar writes about [crowding out](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> AI issuance was so much that Treasuries became just another asset class for fixed income investors to consider buying — the definition of crowding out. Hyperscalers were tightening financial conditions for themselves by driving up the cost of their debt financing to the point where interest rates > ROI and then they showed they are rates sensitive. Equity funding is the next and last step before the crash.
-
-I wrote about this crowding out effect in September's [_Downgrades_](https://blog.dshr.org/2026/09/downgrades.html):
-
-> Hyperscalers such as Microsoft (AAA) and Alphabet (AA+) can no longer pay cash for the immense sums they believe they need in order to keep up with their competitors in the race for AGI. So the bond market is facing a significant increase in demand, which naturally increases interest rates.
-
-And a week later in [_Competition For Capital_](https://blog.dshr.org/2026/09/competition-for-capital.html) I quoted [Goldman Sachs](https://www.gspublishing.com/content/research/en/reports/2026/09/17/2f7c70cb-3443-4cd3-b6f5-b7f9923851ea.html):
-
-> There are two themes dominating our investor conversations: the impact of AI and the rise in interest rates. The two issues are linked as demand for capital from both the private and public sectors increase. In the private sector a surge in capex spending to fund AI infrastructure has eaten into free cash flow and forced companies to raise more in debt and equity markets. Meanwhile, government borrowing needs have increased as priorities shift towards upgrading critical infrastructure, energy security and defense at a time when cyclical inflationary pressures driven by higher energy prices are also resulting in higher policy rates. The combination has pushed up the cost of capital.
-
-In October's [_Crowding Out_](https://blog.dshr.org/2026/10/crowding-out.html) I covered the other kind of crowding out, where the investment in data centers is crowding out the investment in everything else.
-
-And then there is the micro layer. Alloway [writes](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> For instances of micro risks, Zoltan looks at GPU depreciation, emphasizing that Nvidia as well as the hyperscalers and neoclouds seem to be using two very different depreciation schedules to account for the value of their chips:
-
-Accounting for depreciation of equipment that has a rapid cycle of product improvement is a topic I started writing about 8 years ago in the context of [Bitmain's rapidly improving Bitcoin mining chips](https://blog.dshr.org/2018/05/asics-and-mining-centralization.html). There are two aspects to this issue:
-
-- The value to be assigned to a mining rig or a GPU in the company's accounts is the net present value of the profit it will generate over its remaining operational life. Each successive generation generates more profit more quickly, thus eroding the value of the remaining profit from its predecessor. Thus the mining rig or GPU depreciates exponentially, but GAAP accounting depreciates it linearly. In the short term this artificially inflates reported profit by underestimating actual depreciation.
-- Most of the value generated by a mining rig or GPU occurs early in its operational life. This places a big premium on early access to each successive product generation. This access is determined by the customer's relationship with Bitmain or Nvidia. Favored customers, typically those with the biggest orders, have a major economic advantage. This, as shown by [W. Brian Arthur](http://www.amazon.com/Increasing-Returns-Dependence-Economics-Cognition/dp/0472064967), leads to monopolization.
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDJ-atGHJ4hQ0uWGp0BXAJVlzcy5CWqIY1wV0jMZWp9vCkORfx9o4gX-uEX2PHO7a7JmGtBLEkvtL70d0k3uhCgvjvcmg8vowtqxqMbycCgB-oGhc8DRPiI4uYSWr5FrzdYUO2dI0_bN-mVlhJk8egAPvuC1W5_UJTaZRVlrNgSumHAW-IbPVT_qHQO5iO/w200-h102/ResidualValue.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDJ-atGHJ4hQ0uWGp0BXAJVlzcy5CWqIY1wV0jMZWp9vCkORfx9o4gX-uEX2PHO7a7JmGtBLEkvtL70d0k3uhCgvjvcmg8vowtqxqMbycCgB-oGhc8DRPiI4uYSWr5FrzdYUO2dI0_bN-mVlhJk8egAPvuC1W5_UJTaZRVlrNgSumHAW-IbPVT_qHQO5iO/s2986/ResidualValue.png)[Source](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered)
-Pozsar points out another effect of the rapid decay of value generation from each successive [product generation](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> Consider this slide from an Nvidia presentation from March showing the residual value of older GPUs.
->
-> The slide shows an accelerated depreciation schedule for the GPUs as shown by the dotted line but the fact is that the hyperscalers and the neoclouds too are using straight-line depreciation schedules to account for the buildout of their data centers. Jensen Huang always referred to himself as Nvidia’s ‘chief revenue destroyer’ because he has been pushing out new GPUs so fast old ones could not be milked for long enough. Hence the accelerated curve below. But this means that Nvidia’s product cycle extracts a dramatic cost on capital outlays done in prior periods — it forces hyperscalers to keep spending.
-
-Slowing spending relative to your competitors moves you back in the queue for access to the latest product, starting a feedback cycle of losing market share.
-
-Pozsar stresses the hyperscalers' use of [GAAP depreciation](https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered):
-
-> While Nvidia is hyping accelerated depreciation and hence expectations of elevated revenue growth, the hyperscalers all apply straight-line depreciation so that they can avoid sharp depreciation changes: accelerated depreciation eats 75% of the value of a GPU as per the chart published by Nvidia above but using straight-line depreciation and assuming a five-year useful life for GPUs like the chart above the value drops only 40% in the first two years which helps data centers show a profit. Furthermore some hyperscalers depreciate the same GPUs assuming very different useful lives: five years for one is 10 years for another. So, there you have a source of confusion which will come back to haunt markets:
->
-> Nvidia’s revenues and the profits of hyperscalers are driven by the same product ... that are being depreciated on two very different depreciation schedules. Hmmm...
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcxcUZnhTqEC4hPAPlMo4I17ELbs0p9hDEd8fIaTbX9EAp-fzbrXR33eScrOvahNmwkmtwyYKwlpaf68qB-IWUeVetlF4n8PFTG0jxfV6jcW4ZKAl__QjfdyWMetFjWiMAHIW57vA07MQS9-w2JBut0kMO3yi_jcK-8pGyJUyVmgI5ZR_4m-_xfLsWlQ/w200-h96/DepreciationRates.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcxcUZnhTqEC4hPAPlMo4I17ELbs0p9hDEd8fIaTbX9EAp-fzbrXR33eScrOvahNmwkmtwyYKwlpaf68qB-IWUeVetlF4n8PFTG0jxfV6jcW4ZKAl__QjfdyWMetFjWiMAHIW57vA07MQS9-w2JBut0kMO3yi_jcK-8pGyJUyVmgI5ZR_4m-_xfLsWlQ/s742/DepreciationRates.png)Source
-Back in mid-2022 I wrote [_Generally Accepted Accounting Principles_](https://blog.dshr.org/2022/05/generally-accepted-accounting-principles.html) about the way Bitcoin miners were inflating their profits through misleading depreciation of their rigs. I used this graph of the measured output of successive mining rig generations over time.
-
-The key message of the graph is the contrast between the 5-year straight-line depreciation and the curves showing the value of the remaining Bitcoin that the rig will generate. I suggested that the same mismatch between straight-line depreciation and remaining value generation would apply to AI hardware. I don't claim to be the first to flag this issue; _The Economist_'s [_The $4trn accounting puzzle at the heart of the AI cloud_](https://www.economist.com/business/2025/09/18/the-4trn-accounting-puzzle-at-the-heart-of-the-ai-cloud) was about a month earlier.
-
-In February I wrote in [_Mind The GAAP Again_](https://blog.dshr.org/2026/02/mind-gaap-again.html):
-
-> thanks to Bryce Elder'sa [_Big tech’s $680bn buy-now-book-later problem_](https://www.ft.com/content/0dbfe94f-2136-432c-b075-4587092dee58) it turns out that both [Michael Burry](https://en.wikipedia.org/wiki/Michael_Burry) of [_The Big Short_](https://en.wikipedia.org/wiki/The_Big_Short) and Morgan Stanley Research agree with me that there's a problem:
-
-Elder raises an issue that hasn't had a [lot of attention](https://www.ft.com/content/0dbfe94f-2136-432c-b075-4587092dee58):
-
-> The value of a data centre under construction is held on a company’s balance sheet, but depreciation is only being applied after it becomes operational. Data centres take years to build, so the delay between a capital outlay and a net income deduction can be very long.
-
-This delays the hit to the bottom line, once again inflating short-term profitability. But there is another impact of this accounting practice. Based upon, among others, [this](https://www.wheresyoured.at/wherere-all-the-ai-chips/):
-
-> Microsoft is warehousing anywhere from $50 billion to $100 billion in GPUs, _and has barely gotten $50 billion worth installed in the last four years_.
-
-Ed Zitron [estimates that](https://www.wheresyoured.at/wherere-all-the-ai-chips/):
-
-> Neoclouds and Hyperscalers Have Over $374 Billion In “Construction In Progress” Assets, With An Estimated $200 Billion+ In GPUs Sitting In Warehouses
-
-The rule of thumb is that 40% of a data center's capex is the buildings, which can be depreciated over a longer time, and 60% is the racks and other IT equipment typoically using 5-year straight-line depreciation. Even if Nvidia can't get to Jensen Huang's [1-year cadence](https://www.economist.com/business/2025/09/18/the-4trn-accounting-puzzle-at-the-heart-of-the-ai-cloud), they can definitely do a 2-year cadence. Lets be generous and say this 60% takes an 18-month delay before being powered up and starting depreciation. Even if the customer was first in the queue for this generation, depreciation starts only six months before the next generation ships.
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwJElIFkLwhVkJYQ1wS5Dr6kgwFKi-sO_FxFjVkO7BDqPIYMuJr_Q58H4w5DrbtymjZBx1E77qGigvfM7C0oNeX5obmzUV7j0MfHptoFisQpkojHMx2X3nijBZcLzrBSlMdArkg64pCA8ET6kqXRPEv-cO1tG7Wj_zxnh63IYBCI-ZfPGuG0_xd_Keq3Sn/w200-h118/DepreciationGraph.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwJElIFkLwhVkJYQ1wS5Dr6kgwFKi-sO_FxFjVkO7BDqPIYMuJr_Q58H4w5DrbtymjZBx1E77qGigvfM7C0oNeX5obmzUV7j0MfHptoFisQpkojHMx2X3nijBZcLzrBSlMdArkg64pCA8ET6kqXRPEv-cO1tG7Wj_zxnh63IYBCI-ZfPGuG0_xd_Keq3Sn/s1142/DepreciationGraph.png)
-The unrealistic 5-year straight-line schedule assumes that racks 2.5 generations old are obsolete. Even if you believe this, the 18-month delay has eaten 30% of the racks' economic life. But when depreciation starts the _racks are valued at their cost 18 months earlier_. The graph contrasts the GAAP schedule for the 60% of the total with the GAAP schedule with an 18-month delay, and a more realistic 40% exponential schedule. This is yet another way in which short-term profits are inflated.
-
-Burry [tweeted](https://x.com/michaeljburry/status/1987918650104283372):
-
-> Understating depreciation by extending useful life of assets artificially boosts earnings -one of the more common frauds of the modern era.
-
-Elder noted that the effect on earnings can be [significant](https://www.ft.com/content/0dbfe94f-2136-432c-b075-4587092dee58):
-
-> Though depreciation is a non-cash cost, the money having already been spent, any change to useful life assumptions has a big effect on GAAP income. For example, Google owner Alphabet raised earnings guidance in 2023 by $3bn by [increasing the longevity of data centre equipment](https://abc.xyz/investor/faqs-and-general-information/) by a year or two.
-
-The motivation to fudge the depreciation numbers is considerable because even on on a straight-line basis they are huge. Ed Zitron reports in [_The Rot-Bomb Bubble_](https://www.wheresyoured.at/the-rot-bomb-bubble/) that:
-
-> Bloomberg’s consensus estimates have depreciation charges for Google, Microsoft, Meta, Amazon, Oracle, and SpaceX doubling from an estimated $212.9 billion in 2026 to $378.8 billion in 2027, $472.6 billion in 2028, $604.5 billion in 2029, and $759 billion in 2030.
-
-For scale, these companies' trailing 12 months net income was $604B, the same as their projected 2029 depreciation charge. Their projected 2027 depreciation charge is 63% of their last 12 months net income. Next year's _increase_ in depreciation is 27% of their last 12 months net income. These may be big numbers but they are based on straight-line depreciation, so they are under-stated.
-
-I will close with another economist sharing a gloomy view of the prospects for AI and the economy. Torsten Slok argues against the Fed raising rates in [_The FOMC Is Repeating the ECB's 2011 Mistake_](https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-fomc-is-repeating-the-ecbs-2011-mistake):
-
-> **The investment building additional capacity is about to slow:**
->
-> 4\. Incoming AI capex data is slowing, dragging down business investment.
->
-> 5\. Hyperscaler credit spreads are widening, weighing on business investment.
->
-> 6\. In 2027, regulatory changes will slow AI models and AI spending, including data center construction.
->
-> 7\. Returns on invested capital for the hyperscalers keep falling, and falling ROIC argues for a slower buildout, not a faster one.
->
-> 8\. Open-source models are gaining share, which raises questions about the durability of hyperscaler and neocloud profit margins, and the buildout is priced on those margins.
-
-Finally, a tip of the hat to Joel Wallenberg for alerting me to Tracy Alloway's post and helping me understand Zoltan Pozsar's analysis.
-
-### Update 12th December 2026
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/w200-h109/europe.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbcFCZtWc6jNKgT2arMTomlpiUXpo6EFSbHw_tX2jBMFGqCsKhVpiMQ1uUbA-Spmlkz41eNyQHISirHeFJqCUIyT-JKiI9EXDiqQefsk4CxTQkRCbtTeQNDZFySChcF92svZbEQI9v7M9yiTsXoudXwysdcuu2_QBrJw8OSmDd89lcqA3jC1FL9Pamnw50/s1091/europe.jpg)[Source](https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/)
-I couldn't resist adding Paul Kedrosky's [_Chart of the Day: Europe as Surging Stealth Financier of the U.S. AI Bubble_](https://paulkedrosky.com/chart-of-the-day-europe-as-surging-stealth-financier-of-the-u-s-ai-bubble/) and this quote:
-
-> One of our general rules concerning U.S. financial bubbles is that they're never truly peaking **until European investment banks, insurers, and pension funds show up en masse**. That was true in **fiber, housing, and dot-com**.
->
-> And it is happening again in AI.
->
-> As the following figure shows, European investments in hyperscalers and the other flotsam of the U.S. AI moment are surging, from equity stakes to Euro-denominated bonds. It has mostly happened without much attention, making Europe a growing late-cycle stealth financier of the AI paroxysm.
-
-### Update 14th December 2026
-
-Ryan Cummings' [_Hyperscaler valuations are not OK_](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff) provides estimates of the effect of misleading depreciation on hyperscaler valuations, starting from the relationship between capex and depreciation:
-
-> When there’s not an investment boom happening, capex is typically about 1.3x depreciation, as economic growth causes new capital to be added in addition to replacing old capital. That is, capex equal to depreciation would mean that a firm is simply replacing capital that is past its useful life with new capital.
->
-> Capex being greater than depreciation, though, means the firm is not only replacing old capital but actively building new capital stock. The larger the capex/depreciation ratio is, the earlier in the investment cycle a firm typically is.
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_aPvV6E33ZrROZexjUWFatynyZmcAfa_RLqsYMxTEdAeqaiXexv4WSlsFtAbypW5Id2XFwVEluaQ4JHdL47IwHZSHiLr8vvOwk3Ohg0IkqGEvEIoZjRGgl9ApPBZBidX9jstukasAcqYZPxyjBYbNRBuoOfxZpNyqWGb1t_X_eUa_Rcjz4DDmK-GKpMNH/w200-h146/CapexSpendingBooms.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_aPvV6E33ZrROZexjUWFatynyZmcAfa_RLqsYMxTEdAeqaiXexv4WSlsFtAbypW5Id2XFwVEluaQ4JHdL47IwHZSHiLr8vvOwk3Ohg0IkqGEvEIoZjRGgl9ApPBZBidX9jstukasAcqYZPxyjBYbNRBuoOfxZpNyqWGb1t_X_eUa_Rcjz4DDmK-GKpMNH/s3735/CapexSpendingBooms.png)[Source](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff)
-This ratio has reached [historic proportions](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff):
-
-> Three years into the AI boom, capex is not only outstripping depreciation, but doing so in historic proportions. The figure below takes data on capex and depreciation from different industry sectors in the S&P 500 dating back to 1951 and compares each industry’s capex/depreciation ratio against its share of the total. The five hyperscalers in the S&P 500 — Oracle, Google, Amazon, Meta, and Microsoft — account for more than 40 per cent of all capex in the market, while capex is outstripping depreciation by 4.5x.
->
-> No other industry, in any year on record, comes close to having this much outsized capex relative to depreciation while also accounting for so much of the market’s overall investment:
-
-The effect on valuation from a high capex/depreciation ratio comes from the factthat the current year's earnings are based on the depreciation of prior year's much smaller capex, resulting in a subttraction from revenue that does not reflect current (and presumably on-going) capex. Thus earnings reflect in part a no-longer representative business model.
-
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihrMht3TTy2vIshTPQ2afpx9NeWt1eWF55oWIXEnl4WD8lXS7iXeyEpneB24tGLDXjCy61FXkUUVEvqRWUGkSK7wyFkrB6vy9IfGuHnHxOZLYJ824byAbH1y_56G1l0lVIbv7TjImNR3CH0YVaRMMhuRcRSnumRc03LSigaWJNRcbiDjITmBr-QjFxG0Yf/w200-h145/AdjustedForwardPE.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihrMht3TTy2vIshTPQ2afpx9NeWt1eWF55oWIXEnl4WD8lXS7iXeyEpneB24tGLDXjCy61FXkUUVEvqRWUGkSK7wyFkrB6vy9IfGuHnHxOZLYJ824byAbH1y_56G1l0lVIbv7TjImNR3CH0YVaRMMhuRcRSnumRc03LSigaWJNRcbiDjITmBr-QjFxG0Yf/s3756/AdjustedForwardPE.png)[Source](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff)
-Cummings [writes](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff):
-
-> To illustrate how much PE ratios might be attenuated by high capex/depreciation ratios, I adjust consensus 12-month forward earnings by setting depreciation equal to 76 per cent of capex, which is the median share for S&P 500 constituents since 1990.
->
-> When depreciation is normalised to its historical average, the earnings benefit disappears, as the chart below shows. The collective S&P 500 hyperscaler PE ratio jumps to 92x, five times the current unadjusted PE ratio.
-
-Cummings also computes the ratio between price and free cash flow for the 5 hyperscalers. Because they are spending essentially all their cash flow on data centers, this ratio ha exploded to 345, more than 3.5 times the telcos in the dotcom bubble. But it [get worse](https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff):
-
-> This does not account for the impact on free cash flows of the accelerated depreciation benefits from the One Big Beautiful Bill Act (OBBA), which allows firms to substantially lower their cash tax bills in a single year by deducting the full cost of much of their capex in the year they spend it (instead of over the useful life of the asset). Without the OBBA-accelerated depreciation, FCF for the six hyperscalers would be negative.
-
----
-
-via Dave Winer's Scripting News · 2026-12-08, updated 2026-12-23
-
-BTW, if you're using BonBon or compatible browser, [bookmark this address](https://dave.writersweb.org/scripting/index.md). It's where my blog will go forward when we turn off the web site for Google and their compatible browsers. The actual cname might change, but where ever it ends up, that url will redirect to it.
-
-[Continue reading](http://scripting.com/2026/12/08.html#a152420)
-
-## [Change is coming at Scripting News](https://drummernews.substack.com/p/change-is-coming-at-scripting-news)
-
-via Dave Winer's Substack · 2026-12-08, updated 2026-12-29
-
-Google, with their huge data centers, could give a little to the history of the web, and scan all the content on scripting.com
-
----
-
-via Pleiades STOA at hcommons.socal · 2026-12-08, updated 2026-12-16
-
-Export Updates 2026-12-08:
-
-Pleiades gazetteer of ancient places
-
-56 updated places. 9 updated linked data sidebars. Inbound links from PAThs Atlas, Nomisma, and Wikidata are stale because up-to-date exports or query results were not available at runtime.
-
-1\. Downloads: [https://pleiades.stoa.org/downloads](https://pleiades.stoa.org/downloads)
-
-2\. pleiades.datasets: [https://github.com/isawnyu/pleiades.datasets](https://github.com/isawnyu/pleiades.datasets):
-
-"main" branch:
-
-b493f372 - updated json
-
-no change: rdf/ttl
-
-0dc1e947 - updated gis package
-
-b830db0a - updated data quality
-
-f87ce332 - updated bibliography
-
-825b1f02 - updated indexes
-
-c31fb99f - updated sidebar
-
-3\. pleiades-geojson: [https://github.com/ryanfb/pleiades-geojson](https://github.com/ryanfb/pleiades-geojson):
-
-7c3f7997 - updated geojson and names index
-
-4\. pleiades\_wikidata: [https://github.com/isawnyu/pleiades\_wikidata/](https://github.com/isawnyu/pleiades_wikidata/):
-
-9750dc30 - updated pleiades wikidata
-
-[Continue reading](https://hcommons.social/@pleiades_gazetteer/117751333654683911)
-
-## [Taming an explosion of parallel builds](https://blogsystem5.substack.com/p/standalone-make-jobserver)
-
-via BZ Blog · 2026-12-08, updated 2026-12-29
-
-A standalone jobserver implementation for all build systems
-
-## [Jonathan Kreiss-Tomkins Is Now The Governor Of Alaska, AOC Declares For NY Senate, A New And Better Day Is Coming As Greater MAGA Weakens And Stumbles](https://www.hopiumchronicles.com/p/kreiss-tomkins-becomes-alaska-governor)
-
-via Hopium Chronicles blog · 2026-12-08, updated 2026-12-17
-
-Today, 130pm ET - Corruption and kleptocracy expert Casey Michel join us live to help us make sense of the unprecedented venality of this terrible age of Trump
-
-## [The Dems weren't shooting from the hip](https://drummernews.substack.com/p/the-dems-werent-shooting-from-the)
-
-via Dave Winer's Substack · 2026-12-08, updated 2026-12-29
-
-I misread the deal that the Dems in DC struck to avoid an internal war.
-
-## [New England Can’t Wait for Washington to Act](https://www.clf.org/blog/new-england-cant-wait-for-washington-to-act/)
-
-via Caservation Law Foundation blog · 2026-12-08, updated 2026-12-14
-
-With big changes in Washington, leaders must be willing to use the power voters have given them. And people must be willing to hold those leaders accountable.
-
-The post [New England Can’t Wait for Washington to Act](https://www.clf.org/blog/new-england-cant-wait-for-washington-to-act/) appeared first on [Conservation Law Foundation](https://www.clf.org).
-
-## [Google bets AI agents belong on the org chart](https://www.thedeepview.com/articles/google-takes-the-persistent-agent-race-to-work)
-
-via The Deep View · 2026-12-08, updated 2026-12-18
-
-Google's answer to persistent agents has arrived, with an enterprise twist.
-
-On Tuesday, Google announced that it is rolling out Gemini agents to organizations globally. The agents fill the gap betwee...
-
-## [Change is coming at Scripting News](http://scripting.com/2026/12/08/142036.html?title=changeIsComingAtScriptingNews)
-
-via Dave Winer's Scripting News · 2026-12-08, updated 2026-12-23
-
-This is a time of big change in the world of Scripting News. At some point pretty soon, my blog, Scripting News, will have a new address because of the awful misleading lies that Google is saying about the blog, the longest running blog on the net, by far -- one that chronicled the history of the web that in the early days grew up around it. It just can't be converted to the format Google is trying to force us to convert to. It's not _won't_ -- it's can't. It's an enormous job and there would be huge unavoidable breakage.
-
-And it's the very last thing I would consider spending my time on. I'm 71 years old now, when I started the blog I was in my late 30s. There's a significant difference in stamina between those two ages. And the [runway](https://daytona.scripting.com/search?q=runway) in front of me is 32 years shorter. I'm very aware of that. And as you can see by the support my [writer's web](https://daytona.scripting.com/search?q=%22writer%27s%20web%22) concept has gotten and that's just beginning, I think _you_ want me to be spending my time building that new web, not repairing more destruction brought on by Google. (Recall that Google first dominated the RSS reader market and then destroyed it shortly after. Never an apology, or an offer to help clean up the mess, just basically a _goodbye_ from the big company to people pouring their best efforts into making a stronger independent web.)
-
-![](https://imgs.scripting.com/2026/12/08/googleSaysGoBackNowScriptingNewsConsideredHarmful.png)
-
-This is the warning Google displays when you try to visit my blog.
-
-I don't have a good word for what Google is doing, I'm tempted to call them names, or accuse them of crimes against the web, but who cares about that. I don't, and I'm pretty sure this is their childish way of saying they don't have to care, and I'd bet that they're wrong about that. I'm not going to convert the history I've spent the last 32+ years writing. Instead I'm going to move what I can easily convert to Markdown and that's how it will be served instead of using HTML. The Markdown will be served over HTTPS, which Google can display, having won the war that they are too proud to say they're fighting against the historic web. If they want to do it right they can render the Markdown, and then we win, we've managed to navigate around them, and force them to go off course, and in doing so, giving the web a new way forward without depending on Google and the other Silicon Valley tech companies (which is the outcome we want most).
-
-How and when to do this? That's the question I'm dealing with now. One idea I've considered is to take scripting.com off the air. All 32+ years of archive. That can be done in a couple of hours at most. Just map the domain to a different server, HTTPS of course, and all URLs display a message saying this is what Google wanted, good luck with your web and [include](https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F12%2F08%2F142036.md) a [pointer](https://dave.writersweb.org/scripting/2026/12/08/142036.md) to [our new web](https://github.com/scripting/BonBon/blob/main/download/readme.md). Then bring it back for a week, and then turn it off again. Until the point is made to the readers. Stop assuming every site is convertible, and start caring about the web you want to continue and then do something, take a stand, make sure everyone knows that the whole web they think is still open is anything but.
-
-There has been a positive side to this, I never would have thought of writing a browser until I tripped across the possibility in trying to navigate a path around Google's behavior. What about a browser just for Scripting News? It would include a copy of the archive, gigabytes worth of writing and experiments. At least the history would survive in a format people could use. Or maybe I accept Google's verdict, shrug it off, and note that nothing on the web is permanent, and scripting.com met its demise a bit earlier than it had to. I'm lucky to be alive today after my brush with death at age 47. So I lived to see the end of my blog. I can't imagine too many people would notice or care. I wish I didn't have to see this, but here I am and there it is.
-
-Another possibility is Google, with their huge data centers, could give a little to the history of the web, and scan all the content on scripting.com and see if any of it could damage anything. If there is anything to that concern, I'd be the first to rush to fix it. But I don't think they'll find anything. The box they put up warning people that this is a dangerous place could be taken down with confidence by them and they could run a press release saying they didn't understand how important the historic web is, they support it with their technical prowess and huge financial and human resources, and if they caused anyone any inconvenience they apologize for that.
-
-I'm also disappointed that the [EFF](https://daytona.scripting.com/search?q=eff) hasn't rallied to our defense. They have three board members from the web, people who made their fame and livelihood from the work we did here in the 90s and 00s. They must be aware that Google is destroying a huge class of websites. How can they stand by and not do or say anything about it?
-
-## [It costs nothing to be polite](https://news.lettersofnote.com/p/it-costs-nothing-to-be-polite)
-
-via Letters of Note · 2026-12-08, updated 2026-12-29
-
-How to declare war
-
-## [We Have a Gambling Problem](https://theness.com/neurologicablog/we-have-a-gambling-problem/)
-
-via Theness, Steven Novella blog · 2026-12-08, updated 2026-12-28
-
-This is something that has been bothering me for a while – the proliferation of online gambling. It feels like a predatory industry out of control, with serious personal and social consequences. It also seems like the government is not doing their job to protect consumers, creating a situation in which the average person is \[…\]
-
-The post [We Have a Gambling Problem](https://theness.com/neurologicablog/we-have-a-gambling-problem/) first appeared on [NeuroLogica Blog](https://theness.com/neurologicablog).
-
-## [Trump’s Navy Is Breaking Its Own Sailors: 14 Dead, 124 Attempts, and the Math Is Worse Than the Headlines](https://deanblundell.substack.com/p/trumps-navy-is-breaking-its-own-sailors)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-11
-
-Fourteen sailors are dead and 124 tried. By the Navy’s own rates that should have been about 45. Nobody in charge cares.
-
-## [Announcing: Building Visibility](https://cate.blog/2026/12/08/announcing-building-visibility/)
-
-via Accidentally in Code · 2026-12-08, updated 2026-12-24
-
-Building Visibility is a new 8-week course from DRI Your Career, built with Melinda Seckington, for engineers and engineering managers who want to get clear on what they want to be known for. Early bird pricing until December 18th; we start January 18th, 2027.
-
-## [AI is changing who gets to be an entrepreneur](https://www.thedeepview.com/articles/ai-is-changing-who-gets-to-be-an-entrepreneur)
-
-via The Deep View · 2026-12-08, updated 2026-12-18
-
-AI is fueling a surge of new businesses, inside the industry and beyond.
-
-On Tuesday, Visa published new research on "AI builders," which it identifies as consumers or small business cardholders who s...
-
-## [VIDEO: If You Missed It, Trump's Cognitive Decline Went Nuclear Over The Weekend And No One In Mainstream Media Said a Word](https://deanblundell.substack.com/p/video-if-you-missed-it-trumps-cognitive)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-11
-
-If you missed it, he asked a room full of generals to win an election he lost 31 days earlier. Then it got worse.
-
-## [What Apple Knows About Its Users](https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html)
-
-via Bruce Schneier blog · 2026-12-08
-
-[Interesting](https://8rank.ai/game/apple-intelligence-personal-knowledge-graph):
-
-> What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...
-
-## [Sergey Durmanov pushed to project branch fixes-2026 at Felix Oliver Friedrich / Oberon A2](https://gitlab.inf.ethz.ch/felixf/oberon/-/commit/026a959ccadccedbd857eee3cfd6e2b27e2f7fb7)
-
-via Oberon A2 repository · 2026-12-08
-
-**Sergey Durmanov** [(026a959c)](https://gitlab.inf.ethz.ch/felixf/oberon/-/commit/026a959ccadccedbd857eee3cfd6e2b27e2f7fb7) _at_
-_08 Dec 13:06_
-
-skins:
-
-## [The Stupidest Louie Gohmert Quote: We Have a Winner!](https://www.borowitzreport.com/p/the-stupidest-louie-gohmert-quote)
-
-via Borowitz Report · 2026-12-08, updated 2026-12-29
-
-The people have spoken.
-
-## [Sergey Durmanov pushed to project branch fixes-2026 at Felix Oliver Friedrich / Oberon A2](https://gitlab.inf.ethz.ch/felixf/oberon/-/commit/ea75574893b9aa49b282ddad03e1cb488193e9be)
-
-via Oberon A2 repository · 2026-12-08
-
-**Sergey Durmanov** [(ea755748)](https://gitlab.inf.ethz.ch/felixf/oberon/-/commit/ea75574893b9aa49b282ddad03e1cb488193e9be) _at_
-_08 Dec 12:59_
-
-Fixed issues with bmp, jpeg. png codecs
-
-## [No More Walking With the Gods](https://paulkrugman.substack.com/p/no-more-walking-with-the-gods)
-
-via Paul Krugman · 2026-12-08, updated 2026-12-27
-
-Accountability comes for the Oligarchs
-
-## [The new White House press secretary and the missing 600K](https://popular.info/p/the-new-white-house-press-secretary)
-
-via Popular Information (Judd Legum) · 2026-12-08, updated 2026-12-29
-
-On December 4, Trump announced that Mike Waltz would be the next White House Press Secretary.
-
-## [Lit Hub Daily: December 8, 2026](https://lithub.com/lit-hub-daily-december-8-2026/)
-
-via LitHub · 2026-12-08, updated 2026-12-09
-
-Why in the age of AI, we must strive to be “gracious readers with a honed sense of discernment who, having spent sufficient time with human-created language, approach the text without this precursory antipathy.” \| Lit Hub Technology Andrew Clark
-
-## [Trump’s giant arch is grotesque. How it’s funded is worse.](https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement)
-
-via Public Notice blog · 2026-12-08, updated 2026-12-26
-
-He’s using a children’s privacy payout to build a monument to himself.
-
-## [Democracy, deportations were biggest drivers of Dem. turnout and vote-switching in 2026](https://www.gelliottmorris.com/p/2026-12-08-turnout-and-persuasion)
-
-via Strength in Numbere · 2026-12-08, updated 2026-12-29
-
-Democrats got their own voters out at an extraordinary rate, and won over a substantial number of Trump voters. Each factor was large enough to be its own “wave” and has different lessons for 2028
-
-## [Democracy, deportations were biggest drivers of Dem. turnout and vote-switching in 2026](https://www.gelliottmorris.com/p/democrats-2026-landslide-was-really)
-
-via Strength in Numbere · 2026-12-08
-
-Democrats got their own voters out at an extraordinary rate, and won over a substantial number of Trump voters. Each factor was large enough to be its own “wave” and has different lessons for 2028
-
-## [Here are the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress.](https://lithub.com/here-are-the-recipients-of-the-2026-whiting-nonfiction-grant-for-works-in-progress/)
-
-via LitHub · 2026-12-08, updated 2026-12-09
-
-Today, the Whiting Foundation announced the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress. Each of the ten grantees will receive $40,000 “to support the completion of their book.” Here are the 2026 recipients, along with a
-
-## [Policing and the Politics of Fear](https://lpeproject.org/blog/policing-and-the-politics-of-fear/)
-
-via Law and Political Economy Blog · 2026-12-08, updated 2026-12-23
-
-Police unions both cultivate and capitalize on the fear of crime. Understanding their political power requires looking beyond union organizing to the cultural narratives that sustain society’s reliance on policing.
-
-## [Hegseth Kicks Canada Out of US Military Exercises Because We Won’t Buy His Wife’s Favourite Fighter Jet](https://deanblundell.substack.com/p/hegseth-kicks-canada-out-of-us-military)
-
-via Dean Blundell Substack · 2026-12-08, updated 2026-12-11
-
-Hegseth is banning Canadians from US war games. The same Pentagon that lost a war with Iran and published top secret war plans on Signal. LOL.
-
-## [Middle Class: A Brand Without a Definition](https://play.prx.org/listen?ge=prx_14811_748e1372-536c-4185-bbbc-c11993101534&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F14811%2Ffeed-rss.xml)
-
-via Optimists Economy Podcast · 2026-12-08, updated 2026-12-19
-
-Everyone claims to speak for the middle class, and no one can say uniformly  who is in it. Economists have no official definition; the government draws a poverty line and skips the middle. Define it by income and it can never grow or shrink. Define it by a lifestyle (house, cars, college) and the bar keeps rising as those prices outpace pay. Meanwhile about half of Americans call themselves middle class, including 28% of people earning under $40,000 and 41% of those earning over $100,000. The sturdier question is what the labor market pays the people in the middle. If it feels like the middle class is shrinking, it is because middle-earners have posted the slowest wage growth of any group for decades.
-
-**Chapters:**
-
-00:00:45 Announcements
-
-00:01:34 Retcon: School voucher backlash, GAO tax cheat report, Medicaid gambling workaround
-
-00:10:13 Big Pilcrow: Who is the middle class? Really?
-
-00:38:19 Executive Orders: Never say "Ponzi scheme" about Social Security; triple-check the AV
-
-00:42:25 Spiritual Sponsors: SNL “Sister” sketch; unions
-
-O.E. is independently produced and listener supported! [**Contribute here.**](https://optimisteconomy.com/donate)
-
-Check out our [**new merch**](https://merch.ambientinks.com/collections/optimisteconomy)!
-
-Follow us on [**YouTube**](https://www.youtube.com/@optimist_economy), [**Instagram**](https://www.instagram.com/optimist_economy/), [**TikTok,**](https://www.tiktok.com/@optimist_economy) [**Facebook**](https://www.facebook.com/p/Optimist-Economy-61572035831413/) or [**Substack**](https://substack.com/@optimisteconomy). Also [**join the chatroom**](https://optimisteconomy.substack.com/chat).
-
-Get in touch by email: [**optimist.economy@gmail.com**](mailto:optimist.economy@gmail.com)
-
-\-\-\-----
-
-Optimist Economy, a weekly podcast about U.S. economics and public policy, is produced by Optimist Economy, a 501(c)(3) nonprofit. It is distributed by PRX. The hosts are economist Kathryn Anne Edwards, PhD, a.k.a. keds\_economist, and editor Robin Rauzi.
-
-Topics covered: middle class, income inequality, poverty line, median income, unions, economic mobility, American Dream
-
-## [Trump’s Monty-Python Foreign Policy](https://robertreich.substack.com/p/trumps-monty-python-foreign-policy)
-
-via Robert Reich's blog · 2026-12-08, updated 2026-12-20
-
-It could be a ruse, but it’s not a laughing matter
-
-## [Whose Language? On Literary Prizes in the Age of AI](https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/)
-
-via LitHub · 2026-12-08, updated 2026-12-09
-
-Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of literary prize-winners accused of AI-generated writing was roused, the Board of Trustees of the Caine Prize for African Writing—a
-
-## [The Last Ever Meeting of The Derrida Translation Workshop](https://lithub.com/the-last-ever-meeting-of-the-derrida-translation-workshop/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-Deconstruction doesn’t care much for endings. Jacques Derrida’s core insight was that difference precedes identity, but difference is not itself an identity. Identities must be established through a negative chain of signification, with each sign differing and deferring from every
-
-## [In Praise of Odorous, M.F.K. Fisher’s Word of Choice](https://lithub.com/in-praise-of-odorous-m-f-k-fishers-word-of-choice/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-Growing up, I often admired the copy of The Art of Eating that sat permanently on my mother’s bedside table. I knew she’d read her favorite chapters aloud to my father when they were first dating, a detail which spoke
-
-## [A Short History of Political Corruption in Chester, Pennsylvania](https://lithub.com/a-short-history-of-political-corruption-in-chester-pennsylvania/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-The Swedes arrived in the 1630s and bought the area from local Lenape natives to create the mercantile colony of New Sweden. The Dutch took it from the Swedes, and the English took it from the Dutch for the same
-
-## [Ellena Savage on Writing a Polyphonic Narrative Inspired by Classic Literature](https://lithub.com/ellena-savage-on-writing-a-polyphonic-narrative-inspired-by-classic-literature/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-Australian writer Ellena Savage’s first book was the genre-blending essay collection Blueberries: Essays Concerning Understanding, which drew comparisons to the work of Rebecca Solnit and Jia Tolentino, was longlisted for the 2021 Stella Prize and shortlisted for nonfiction at the
-
-## [Lit Hub Asks: 5 Authors, 7 Questions, No Wrong Answers](https://lithub.com/lit-hub-asks-5-authors-7-questions-no-wrong-answers-december-2026/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-The Lit Hub Author Questionnaire is a monthly interview featuring seven questions for five authors with new books (and, in one case, a book we missed the first time around in 2026). This month we talk to: Mia Dalia (Beautiful,
-
-## [Lauren Arrington, Rosie Danan, Aurora Venturini, and more: 10 new books out today!](https://lithub.com/lauren-arrington-rosie-danan-aurora-venturini-and-more-10-new-books-out-today/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-This is it: the last new books roundup of the year! We’ve reached a slower trickle of releases as the year steadily winds down, though a few great books still are sneaking in at the last moment. Add these to
-
-## [The Three Daughters of Annam](https://lithub.com/the-three-daughters-of-annam/)
-
-via LitHub · 2026-12-08, updated 2026-12-07
-
-1935 We are not sorted by fate. We are strewn and scattered by it. Three young women squatted and played with small stones on a patio surrounded by a vine-choked wall. Snatching one pebble as fast as the rubber ball
-
-## [Could the Huang-Trump Affair turn out to be the worst scandal in American history?](https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn)
-
-via Gary Marcus blog · 2026-12-08, updated 2026-12-29
-
-Infidelity and threats to national security may have just been the start
-
-## [December 7, 2026](https://heathercoxrichardson.substack.com/p/december-7-2026)
-
-via Heather Cox Richardson blog · 2026-12-08, updated 2026-12-15
-
-Josh Boswell of CBS News reported today that in 2020, Nvidia made a legally binding “secret agreement” with the Chinese government.
-
-## [AI pins may be more useful to robots than humans](https://www.thedeepview.com/articles/ai-pins-may-be-more-useful-to-robots-than-humans)
-
-via The Deep View · 2026-12-08, updated 2026-12-18
-
-At last year's CES, Memories.ai turned heads with a wearable AI pin that promised to solve one of the industry's hardest problems: giving users a durable memory layer. Now the company is focused on ro...
-
-## [Nvidia and the White House](https://heathercoxrichardson.substack.com/p/nvidia-and-the-white-house)
-
-via Heather Cox Richardson blog · 2026-12-08, updated 2026-12-15
-
-December 6, 2026
-
-## [Mark Ruffalo Innocent!](https://hunterharris.substack.com/p/mark-ruffalo-innocent)
-
-via Hunter Harris blog · 2026-12-08, updated 2026-12-29
-
-Solving Jesse Eisenberg’s blind item.
-
-## [AI as god, data centers as churches](https://memo.mx/posts/ai-as-god-data-centers-as-churches/)
-
-via Memo Garcia blog · 2026-12-08
-
-I can save an entire conversation with a hosted model and still lose the ability to ask it one more question. All the lab has to do is retire that version or ban me from using their service at their own discretion.
-People already bring hosted models their code, medical records, drafts, and private questions. They treat the output as something like an oracle.
-If you map that setup onto Christianity, the layers line up cleanly.
-
-## [The Clearance We Took Seriously](https://danismart.substack.com/p/the-clearance-we-took-seriously)
-
-via Dani Smart Blog · 2026-12-08, updated 2026-12-29
-
-Jensen Huang's testimony was billed as oversight of export controls. It was really about the rules that keep American soldiers alive, and who gets to ignore them.
-
-## [The AI boom is running into economic reality](https://www.thedeepview.com/articles/the-ai-boom-is-running-into-economic-reality)
-
-via The Deep View · 2026-12-08, updated 2026-12-17
-
-Though the question of whether there is an AI bubble is hotly debated, there may be some signs that the market is heading for a correction.
-
-On Sunday, Bloomberg Intelligence reported that spending by...
-
-## [How AI could break the economics of vendor lock-in](https://www.thedeepview.com/articles/how-ai-could-break-the-economics-of-vendor-lock-in)
-
-via The Deep View · 2026-12-08, updated 2026-12-17
-
-Some of the biggest names in AI and productivity software are collaborating to help AI access its most valuable asset: User context.
-
-On Monday, OpenAI, Microsoft, Nvidia and Notion released an open l...
-
----
-
-via Miguel de Icaza Mastondon feed · 2026-12-08, updated 2026-12-18
-
-RE: [https://mastodon.social/@wesleyeff/117747101735533795](https://mastodon.social/@wesleyeff/117747101735533795)
-
-Wesley predates the official Tecoregistry! I have had to assign A’ as his TecoID!
-
-[Continue reading](https://mastodon.social/@Migueldeicaza/117747976263991143)
-
----
-
-via Dave Winer's Scripting News · 2026-12-08, updated 2026-12-23
-
-[New header image](https://imgs.scripting.com/2026/11/18/bonBonAtTheBeach.png), BonBon the black lab at the beach with a stick.
-
-[Continue reading](http://scripting.com/2026/12/07.html#a000538)
 

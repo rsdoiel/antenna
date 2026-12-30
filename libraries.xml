@@ -5,10 +5,57 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>29 Dec 26 06:55 -0800</lastBuildDate>
+    <lastBuildDate>30 Dec 26 07:00 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Remixing Culture</title>
+      <link>https://archive.org/details/future-knowledge-episode-49</link>
+      <description>
+        <![CDATA[<p>For artists and creators, the public domain offers a chance to reinterpret the culture we share—to make it strange, funny, unexpected, or entirely their own. In this live discussion, cartoonist Alec Robbins, creator of Mr. Boop, and librarian and author Liz Gotauco of F*d Up Fairytales explore remixing familiar characters and stories with copyright expert Meredith Rose of Public Knowledge.</p><p>This conversation was recorded on 11/12/2026. Watch the full video recording at: <a href="https://archive.org/details/remix-culture">https://archive.org/details/remix-culture</a></p><p>Check out all of the Future Knowledge episodes at <a href="https://archive.org/details/future-knowledge">https://archive.org/details/future-knowledge</a>  </p>]]>
+      </description>
+      <source:markdown>For artists and creators, the public domain offers a chance to reinterpret the culture we share—to make it strange, funny, unexpected, or entirely their own. In this live discussion, cartoonist Alec Robbins, creator of Mr. Boop, and librarian and author Liz Gotauco of F\*d Up Fairytales explore remixing familiar characters and stories with copyright expert Meredith Rose of Public Knowledge.
+
+This conversation was recorded on 11/12/2026. Watch the full video recording at: [https://archive.org/details/remix-culture](https://archive.org/details/remix-culture)
+
+Check out all of the Future Knowledge episodes at [https://archive.org/details/future-knowledge](https://archive.org/details/future-knowledge)</source:markdown>
+      <dc:creator>Internet Archive &#38; Authors Alliance</dc:creator>
+      <enclosure url="https://media.transistor.fm/6d8b990b/bd372f7b.mp3" length="38785884" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://f99f6573-f051-4dc7-8593-9ac7b99340a0</guid>
+      <category>Society</category>
+      <category>Books</category>
+      <category>Arts</category>
+      <category>Science</category>
+      <category>Tech</category>
+      <category>Conversations</category>
+      <category>Education</category>
+      <category>Philosophy</category>
+      <category>Information Policy</category>
+      <category>Internet Policy</category>
+      <category>Library</category>
+      <category>Computing</category>
+      <category>Computer History</category>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>New Journal Article: “The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers”</title>
+      <link>https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/</link>
+      <description>
+        <![CDATA[<p>The article linked below was recently published by Learned Publishing. Title The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers Authors Yue Ma University of Chinese Academy of Sciences, Beijing, China Science Press, Beijing, China Kaiyue Deng Institutes of Science and Development, Chinese Academy of Sciences, Beijing, [&#8230;]</p>
+        <p>The post <a href="https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/">New Journal Article: &#8220;The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers&#8221;</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
+      </description>
+      <source:markdown>The article linked below was recently published by Learned Publishing. Title The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers Authors Yue Ma University of Chinese Academy of Sciences, Beijing, China Science Press, Beijing, China Kaiyue Deng Institutes of Science and Development, Chinese Academy of Sciences, Beijing, \[…\]
+
+The post [New Journal Article: “The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers”](https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
+      <dc:creator>Gary Price</dc:creator>
+      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169442</guid>
+      <category>Companies (Publishers/Vendors)</category>
+      <category>Data Files</category>
+      <category>Elsevier</category>
+      <category>News</category>
+      <category>Publishing</category>
+      <category>Springer Nature</category>
+      <pubDate>Tue, 29 Dec 2026 15:43:24 +0000</pubDate>
+    </item>    <item>
       <title>Meet The Lockette: Public Domain Day’s Unofficial Ambassador</title>
       <link>https://blog.archive.org/2026/12/29/meet-the-lockette/</link>
       <description>
@@ -173,9 +220,8 @@ The post [National Library of Korea: “Old Newspapers Become Games, AI Recommen
         <p>Starting today, membership registration is open at the new Rogue Scholar <a href="https://members.rogue-scholar.org/" target="_blank" rel="noopener">members website</a> (also linked from the footer of every Rogue Scholar page). Rogue Scholar membership helps with sustainability and governance of the Rogue Scholar association, and both personal and organizational membership are possible.</p>
         <p>Over the coming three months the organizational infrastructure of the new association will be put in place. The science blog archive will continue operating normally, with no immediate changes for blog authors or readers.</p>
         <p>As always, please reach out via <a href="https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA" target="_blank" rel="noopener">Slack</a>, <a href="mailto:info@rogue-scholar.org">email</a>, <a href="https://wisskomm.social/@rogue_scholar" target="_blank" rel="noopener">Mastodon</a>, or <a href="https://bsky.app/profile/rogue-scholar.bsky.social" target="_blank" rel="noopener">Bluesky</a> if you have any questions or comments about the new Rogue Scholar membership organization. Rogue Scholar wishes everyone a peaceful holiday season and a wonderful start into the year 2027.</p>
-        <h2 data-hextra-search-id="references">References<span class="hx:absolute hx:-mt-20" id="references"></span>
-        <a href="#references" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
-        <div id="ref-fennerDocumentsDecember162026" class="csl-entry" role="listitem">Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. <i>Front Matter</i>. <a href="https://doi.org/10.53731/eeget-tb780">https://doi.org/10.53731/eeget-tb780</a></div>
+        <h1 data-hextra-search-id="bibliography" class="unnumbered">References</h1><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+        <div id="ref-fennerDocumentsDecember162026" class="csl-entry" role="listitem">Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. <em>Front Matter</em>. <a href="https://doi.org/10.53731/eeget-tb780">https://doi.org/10.53731/eeget-tb780</a></div>
         </div>]]>
       </description>
       <source:markdown>On December 16 at the Einstein Center Digital Future ( [ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the inaugural General Assembly ( [Fenner, 2026](#ref-fennerDocumentsDecember162026)) of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ( [rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)) written in German (official documents) and English, and elected the initial Rogue Scholar [Board](https://members.rogue-scholar.org/board) with [Martin Fenner](https://rogue-scholar.org/people/0000-0003-1419-2405) (chair), [Bastian Greshake Tzovaras](https://rogue-scholar.org/people/0000-0002-9925-9623) (deputy chair), and [Heinz Pampel](https://rogue-scholar.org/people/0000-0003-3334-2771) (treasurer).
@@ -188,7 +234,7 @@ Over the coming three months the organizational infrastructure of the new associ
 
 As always, please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments about the new Rogue Scholar membership organization. Rogue Scholar wishes everyone a peaceful holiday season and a wonderful start into the year 2027.
 
-## References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/%5C#references)
+# References
 
 Fenner, M. (2026, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)</source:markdown>
       <guid isPermaLink="false">cid://https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/</guid>
@@ -1441,16 +1487,15 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
         <a href="#what-blogs-should-be-archived-in-rogue-scholar" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>The initial focus in Rogue Scholar was to make the registration of scholarly blogs easy, and allow all blogging platforms and scholarly subject areas, in contrast to for example <a href="https://en.hypotheses.org/" target="_blank" rel="noopener">Hypotheses</a> which focusses on the humanities and social sciences. These broad inclusion criteria can make it hard to decide which submitted blogs should be included. One step to address this challenge was the start of the Rogue Scholar Editorial Board <span class="citation" data-cites="fennerRogueScholarLaunching2026a">(<a href="#ref-fennerRogueScholarLaunching2026a" role="doc-biblioref">Fenner, 2026a</a>)</span> in September. It is too early to say whether this Editorial Board with currently five members makes adding new blogs to Rogue Scholar more structured and faster. As part of the Editorial Board work we learn from the experience and for example develop better criteria for the kinds of science blogs we are looking for. As part of this work I attempted in October to define content categories <span class="citation" data-cites="fennerWhatContentCategories2026a">(<a href="#ref-fennerWhatContentCategories2026a" role="doc-biblioref">Fenner, 2026b</a>)</span> for science blogs.</p>
         <p>In the General Assembly next Wednesday I will describe these four challenges in more detail. We will also have a brainstorming session to collect other challenges, and prioritize the work to address them.</p>
         <p>Please reach out via <a href="https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA" target="_blank" rel="noopener">Slack</a>, <a href="mailto:info@rogue-scholar.org">email</a>, <a href="https://wisskomm.social/@rogue_scholar" target="_blank" rel="noopener">Mastodon</a>, or <a href="https://bsky.app/profile/rogue-scholar.bsky.social" target="_blank" rel="noopener">Bluesky</a> if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT <a href="https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ" target="_blank" rel="noopener">here</a>.</p>
-        <h2 data-hextra-search-id="references">References<span class="hx:absolute hx:-mt-20" id="references"></span>
-        <a href="#references" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
-        <div id="ref-buysNewMembershipModel2026" class="csl-entry" role="listitem">Buys, M. (2026). <i>A New Membership Model for a More Equitable DataCite</i> [Text/html]. <a href="https://doi.org/10.5438/GC07-AH64">https://doi.org/10.5438/GC07-AH64</a></div>
-        <div id="ref-edenHowGetDOI2026" class="csl-entry" role="listitem">Eden, T. (2026, September 16). How to get a DOI for your blog posts. <i>Front Matter</i>. <a href="https://doi.org/10.59350/5ck9b-kjv69">https://doi.org/10.59350/5ck9b-kjv69</a></div>
-        <div id="ref-fennerRogueScholarNow2023a" class="csl-entry" role="listitem">Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. <i>Front Matter</i>. <a href="https://doi.org/10.53731/z9v2s-bh329">https://doi.org/10.53731/z9v2s-bh329</a></div>
-        <div id="ref-fennerPersistentIdentifiersRandom2025" class="csl-entry" role="listitem">Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. <i>Front Matter</i>. <a href="https://doi.org/10.53731/6kfyy-nq280">https://doi.org/10.53731/6kfyy-nq280</a></div>
-        <div id="ref-fennerRogueScholarLaunching2026a" class="csl-entry" role="listitem">Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. <i>Front Matter</i>. <a href="https://doi.org/10.53731/wtf9v-y0n52">https://doi.org/10.53731/wtf9v-y0n52</a></div>
-        <div id="ref-fennerWhatContentCategories2026a" class="csl-entry" role="listitem">Fenner, M. (2026b, October 19). What content categories are used in science blogs? <i>Front Matter</i>. <a href="https://doi.org/10.53731/zvzh7-e8v51">https://doi.org/10.53731/zvzh7-e8v51</a></div>
-        <div id="ref-fennerDocumentsDecember162026" class="csl-entry" role="listitem">Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. <i>Front Matter</i>. <a href="https://doi.org/10.53731/eeget-tb780">https://doi.org/10.53731/eeget-tb780</a></div>
-        <div id="ref-ofieshFeeUpdateLowering2026" class="csl-entry" role="listitem">Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., &#38; Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. <i>Front Matter</i>. <a href="https://doi.org/10.64000/nvft4-n6x02">https://doi.org/10.64000/nvft4-n6x02</a></div>
+        <h1 data-hextra-search-id="bibliography" class="unnumbered">References</h1><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+        <div id="ref-buysNewMembershipModel2026" class="csl-entry" role="listitem">Buys, M. (2026). <em>A New Membership Model for a More Equitable DataCite</em> [Text/html]. <a href="https://doi.org/10.5438/GC07-AH64">https://doi.org/10.5438/GC07-AH64</a></div>
+        <div id="ref-edenHowGetDOI2026" class="csl-entry" role="listitem">Eden, T. (2026, September 16). How to get a DOI for your blog posts. <em>Front Matter</em>. <a href="https://doi.org/10.59350/5ck9b-kjv69">https://doi.org/10.59350/5ck9b-kjv69</a></div>
+        <div id="ref-fennerRogueScholarNow2023a" class="csl-entry" role="listitem">Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. <em>Front Matter</em>. <a href="https://doi.org/10.53731/z9v2s-bh329">https://doi.org/10.53731/z9v2s-bh329</a></div>
+        <div id="ref-fennerPersistentIdentifiersRandom2025" class="csl-entry" role="listitem">Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. <em>Front Matter</em>. <a href="https://doi.org/10.53731/6kfyy-nq280">https://doi.org/10.53731/6kfyy-nq280</a></div>
+        <div id="ref-fennerRogueScholarLaunching2026a" class="csl-entry" role="listitem">Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. <em>Front Matter</em>. <a href="https://doi.org/10.53731/wtf9v-y0n52">https://doi.org/10.53731/wtf9v-y0n52</a></div>
+        <div id="ref-fennerWhatContentCategories2026a" class="csl-entry" role="listitem">Fenner, M. (2026b, October 19). What content categories are used in science blogs? <em>Front Matter</em>. <a href="https://doi.org/10.53731/zvzh7-e8v51">https://doi.org/10.53731/zvzh7-e8v51</a></div>
+        <div id="ref-fennerDocumentsDecember162026" class="csl-entry" role="listitem">Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. <em>Front Matter</em>. <a href="https://doi.org/10.53731/eeget-tb780">https://doi.org/10.53731/eeget-tb780</a></div>
+        <div id="ref-ofieshFeeUpdateLowering2026" class="csl-entry" role="listitem">Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., &amp; Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. <em>Front Matter</em>. <a href="https://doi.org/10.64000/nvft4-n6x02">https://doi.org/10.64000/nvft4-n6x02</a></div>
         </div>]]>
       </description>
       <source:markdown>Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
@@ -1483,7 +1528,7 @@ In the General Assembly next Wednesday I will describe these four challenges in 
 
 Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
 
-## References [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#references)
+# References
 
 Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
 
@@ -1846,144 +1891,6 @@ Crossref is a not-for-profit membership organisation that runs open infrastructu
       <dc:creator>Rocío Gaudioso Pedraza</dc:creator>
       <guid isPermaLink="false">cid://https://www.crossref.org/blog/anr-joins-crossref-to-steward-its-funding-metadata-in-the-open/</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Cleveland Public Library Launches Publishing Imprint For Local Writers</title>
-      <link>https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/</link>
-      <description>
-        <![CDATA[<p>From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/">Cleveland Public Library Launches Publishing Imprint For Local Writers</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>From Cleveland.com: Cleveland Public Library is starting a publishing imprint called Open Shelf Press to support early career writers of fiction and nonfiction in Cuyahoga County. The press, which will accept submissions for completed prose manuscripts on Jan. 15, will accept novels, short story collections, essay collections, memoirs and hybrid prose works from local writers. \[…\]
-
-The post [Cleveland Public Library Launches Publishing Imprint For Local Writers](https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169359</guid>
-      <category>Associations and Organizations</category>
-      <category>Libraries</category>
-      <category>News</category>
-      <category>Patrons and Users</category>
-      <category>Public Libraries</category>
-      <category>Publishing</category>
-      <pubDate>Tue, 08 Dec 2026 18:41:28 +0000</pubDate>
-    </item>    <item>
-      <title>Advancing Credit Mobility</title>
-      <link>https://sr.ithaka.org/blog/advancing-credit-mobility/</link>
-      <description>
-        <![CDATA[<p>For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.</p>
-        <p>The post <a href="https://sr.ithaka.org/blog/advancing-credit-mobility/">Advancing Credit Mobility</a> appeared first on <a href="https://sr.ithaka.org">Ithaka S+R</a>.</p>]]>
-      </description>
-      <source:markdown>For most students, college is not a straight-line journey through one institution. At Ithaka S+R, we are working on several complementary approaches to addressing credit mobility challenges, and I’m pleased to share some recent developments and opportunities to work with us in the future.
-
-The post [Advancing Credit Mobility](https://sr.ithaka.org/blog/advancing-credit-mobility/) appeared first on [Ithaka S+R](https://sr.ithaka.org).</source:markdown>
-      <guid isPermaLink="false">cid://https://sr.ithaka.org/?p=327234</guid>
-      <category>Credit mobility</category>
-      <category>Credit transfer</category>
-      <category>Holistic credit mobility</category>
-      <category>Transfer Explorer</category>
-      <pubDate>Tue, 08 Dec 2026 15:05:16 +0000</pubDate>
-    </item>    <item>
-      <title>New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)</title>
-      <link>https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/</link>
-      <description>
-        <![CDATA[<p>New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/">New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America&#8217;s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>New report out today from PEN America. The release/summary (with links to the full text report) are found below. From PEN America: Political control over American colleges and universities became more entrenched in 2026, through a systematic dismantling of the structures that support academic freedom and the freedom to learn, according to a new PEN \[…\]
-
-The post [New Higher Education Report From PEN America Finds Deeper Censorship on College Campuses (America’s Censored Campuses 2026: Dismantling the Safeguards for Academic Freedom)](https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169344</guid>
-      <category>Funding</category>
-      <category>News</category>
-      <pubDate>Tue, 08 Dec 2026 14:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/</link>
-      <description>
-        <![CDATA[<p>AI now mediates over a third of research discovery, and "usage" is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.</p>
-        <p>The post <a href="https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/">How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)</a> appeared first on <a href="https://scholarlykitchen.sspnet.org">The Scholarly Kitchen</a>.</p>]]>
-      </description>
-      <source:markdown>AI now mediates over a third of research discovery, and &#34;usage&#34; is breaking into smaller bites. Here are early insights from the Taming the Crocodile project on what this means for publishers and what you can act on now. You can also take our anonymous publisher survey, which closes 15 December, to benchmark your own progress.
-
-The post [How Do You Compare When it Comes to AI Discoverability? Take the Survey, Get the Results (Taming the Crocodile Update)](https://scholarlykitchen.sspnet.org/2026/12/08/ai-discoverability-research-publisher-survey/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).</source:markdown>
-      <dc:creator>Charlie Rapple</dc:creator>
-      <guid isPermaLink="false">cid://https://scholarlykitchen.sspnet.org/?p=63481</guid>
-      <category>Artificial Intelligence</category>
-      <category>Discovery</category>
-      <category>Metrics and Analytics</category>
-      <category>Research</category>
-      <category>AI</category>
-      <category>AIO</category>
-      <category>discoverability</category>
-      <category>discovery</category>
-      <category>geo</category>
-      <category>Google Zero</category>
-      <category>survey</category>
-      <category>taming the crocodile</category>
-      <category>usage</category>
-      <category>zero click</category>
-      <pubDate>Tue, 08 Dec 2026 10:30:30 +0000</pubDate>
-    </item>    <item>
-      <title>Connecting with South Africa’s scholarly community</title>
-      <link>https://www.crossref.org/blog/connecting-with-south-africas-scholarly-community/</link>
-      <description>
-        <![CDATA[<p>Last month we met with our community at events in Pretoria and Cape Town. During those two events, we spent time engaging with the South African scholarly publishing community on practical deep-dives into record registration tools, troubleshooting, developments at Crossref, and more. Participants represented universities, publishing organisations, repositories, and other parts of the scholarly ecosystem, including new members who travelled across the country to join us.</p>
-        <p>The events were an opportunity to connect in person, share experiences, explore Crossref services and initiatives, and discuss how we can work together to strengthen research visibility, discoverability, and participation in open scholarly infrastructure.</p>
-        <p>The programme explored Crossref services and developments, metadata practices, metadata retrieval, and opportunities to make better use of Crossref&rsquo;s infrastructure. Participants also got a sneak peek at developments underway at Crossref, including improvements to our interfaces and metadata schemas.</p>
-        <p>We were pleased to hear from guest speakers Kylie van Zyl and Trudie Erasmus from <a href="https://www.ajol.info/index.php/ajol" target="_blank">African Journals Online (AJOL)</a>, Ina Smith from the <a href="https://www.assaf.org.za/" target="_blank">Academy of Science of South Africa (ASSAf)</a>, Erika Janse van Rensburg from <a href="https://sabinet.co.za/" target="_blank">Sabinet</a>, and Wesley Barry from <a href="https://www.tenet.ac.za/" target="_blank">TENET</a>, who voiced the perspectives from across South Africa’s scholarly publishing and research infrastructure landscape.</p>
-        <figure class="img-responsive"><img src="https://www.crossref.org/images/blog/2026/sa-photo-collage.png"
-        alt="Crossref South Africa" width="600px"><figcaption>
-        <p>Crossref members in South Africa sharing their experiences during the events in Cape Town and Pretoria.</p>
-        </figcaption>
-        </figure>
-        <p>Their presentations highlighted different ways organisations are contributing to a stronger research ecosystem. From AJOL’s work in supporting African journals and improving their discoverability, to ASSAf’s focus on improving metadata quality, and Sabinet sharing the lessons learned as a sponsoring member, each offered a view point on the infrastructure and services that underpin scholarly communication. TENET also illustrated how persistent identifiers such as DOIs, ROR and ORCID IDs can connect researchers, institutions, and their published outputs.</p>
-        <p>Beyond the presentations, our local engagements are also opportunities for members to collectively reflect on their journey with Crossref and share what is working well in their organisations, where processes could be simplified, and where there are opportunities for greater collaboration.</p>
-        <figure class="img-responsive"><img src="https://www.crossref.org/images/blog/2026/crossref-pretoria.jpg"
-        alt="Crossref South Africa" width="600px"><figcaption>
-        <p>Group photo at the Crossref Pretoria event.</p>
-        </figcaption>
-        </figure>
-        <p>Conversations highlighted the importance of good metadata, automation, reliable publishing workflows and practical support. Participants shared experiences with DOI registration, OJS integrations, metadata corrections, reference linking, discoverability, indexing and maintaining content over time.</p>
-        <figure class="img-responsive"><img src="https://www.crossref.org/images/blog/2026/crossref-capetown.jpg"
-        alt="Crossref South Africa" width="600px"><figcaption>
-        <p>Group photo at the Crossref Cape Town event.</p>
-        </figcaption>
-        </figure>
-        <p>We also heard about the value of collaboration: connecting universities, publishers, libraries, infrastructure providers and other organisations to share knowledge, resources and solutions. Participants also valued practical workshops, opportunities to learn from other organisations, regional communities of practice, and greater support around metadata quality and publishing workflows.</p>
-        <p>Thank you to everyone who joined us in Pretoria and Cape Town, shared their experiences, asked questions and contributed to the discussions. We’re grateful to our speakers and local partners for helping make these events possible.</p>]]>
-      </description>
-      <source:markdown>Last month we met with our community at events in Pretoria and Cape Town. During those two events, we spent time engaging with the South African scholarly publishing community on practical deep-dives into record registration tools, troubleshooting, developments at Crossref, and more. Participants represented universities, publishing organisations, repositories, and other parts of the scholarly ecosystem, including new members who travelled across the country to join us.
-
-The events were an opportunity to connect in person, share experiences, explore Crossref services and initiatives, and discuss how we can work together to strengthen research visibility, discoverability, and participation in open scholarly infrastructure.
-
-The programme explored Crossref services and developments, metadata practices, metadata retrieval, and opportunities to make better use of Crossref’s infrastructure. Participants also got a sneak peek at developments underway at Crossref, including improvements to our interfaces and metadata schemas.
-
-We were pleased to hear from guest speakers Kylie van Zyl and Trudie Erasmus from [African Journals Online (AJOL)](https://www.ajol.info/index.php/ajol), Ina Smith from the [Academy of Science of South Africa (ASSAf)](https://www.assaf.org.za/), Erika Janse van Rensburg from [Sabinet](https://sabinet.co.za/), and Wesley Barry from [TENET](https://www.tenet.ac.za/), who voiced the perspectives from across South Africa’s scholarly publishing and research infrastructure landscape.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/sa-photo-collage.png)
-
-Crossref members in South Africa sharing their experiences during the events in Cape Town and Pretoria.
-
-Their presentations highlighted different ways organisations are contributing to a stronger research ecosystem. From AJOL’s work in supporting African journals and improving their discoverability, to ASSAf’s focus on improving metadata quality, and Sabinet sharing the lessons learned as a sponsoring member, each offered a view point on the infrastructure and services that underpin scholarly communication. TENET also illustrated how persistent identifiers such as DOIs, ROR and ORCID IDs can connect researchers, institutions, and their published outputs.
-
-Beyond the presentations, our local engagements are also opportunities for members to collectively reflect on their journey with Crossref and share what is working well in their organisations, where processes could be simplified, and where there are opportunities for greater collaboration.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/crossref-pretoria.jpg)
-
-Group photo at the Crossref Pretoria event.
-
-Conversations highlighted the importance of good metadata, automation, reliable publishing workflows and practical support. Participants shared experiences with DOI registration, OJS integrations, metadata corrections, reference linking, discoverability, indexing and maintaining content over time.
-
-![Crossref South Africa](https://www.crossref.org/images/blog/2026/crossref-capetown.jpg)
-
-Group photo at the Crossref Cape Town event.
-
-We also heard about the value of collaboration: connecting universities, publishers, libraries, infrastructure providers and other organisations to share knowledge, resources and solutions. Participants also valued practical workshops, opportunities to learn from other organisations, regional communities of practice, and greater support around metadata quality and publishing workflows.
-
-Thank you to everyone who joined us in Pretoria and Cape Town, shared their experiences, asked questions and contributed to the discussions. We’re grateful to our speakers and local partners for helping make these events possible.</source:markdown>
-      <dc:creator>Johanssen Obanda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.crossref.org/blog/connecting-with-south-africas-scholarly-community/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

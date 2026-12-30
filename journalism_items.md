@@ -1,89 +1,102 @@
 ---
 title: "Student Paper"
 description: "Student journalism and the fourth estate."
-pubDate: Tue, 29 Dec 2026 06:27:54 GMT
+pubDate: Wed, 30 Dec 2026 07:10:13 GMT
 aggregateOf: "journalism.md"
-dateModified: Tue, 29 Dec 2026 14:55:01 GMT
-itemCount: 225
+dateModified: Wed, 30 Dec 2026 15:00:38 GMT
+itemCount: 208
 generator: antenna/0.2.3
 ---
 
 # Student Paper
 
+## [UCLA men’s basketball scrapes past SDSU with one-point victory](https://dailybruin.com/2026/12/29/ucla-mens-basketball-scrapes-past-sdsu-with-one-point-victory/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-30
+
+If coach Mick Cronin’s resolution list included heading into conference play unbeaten on his home court, his Bruins ensured he could check that one off his list early.
+
+## [UCLA women’s basketball eyes rebound against Northwestern after 3 straight losses](https://dailybruin.com/2026/12/29/ucla-womens-basketball-eyes-rebound-against-northwestern-after-3-straight-losses/)
+
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-30
+
+Twenty-eight turnovers, three losses and a holiday break to think about both.
+After its 41-game win streak was snapped and followed by two more losses, No.
+
 ## [Ball drop, tipoff: Men’s basketball prepares for year-end test against SDSU](https://dailybruin.com/2026/12/28/ball-drop-tipoff-mens-basketball-prepares-for-year-end-test-against-sdsu/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-29, updated 2026-12-30
 
 At your typical New Year’s Eve party, you’d be remiss not to find festive sparklers, “2027”-shaped glasses, noisemakers and champagne coupes.
  But sparks may fly during a high-octane matchup between two Southern California powerhouses on the brink of the new year.
 
 ## [New flock, same flight path: UCLA men’s volleyball eyes another title](https://dailybruin.com/2026/12/28/new-flock-same-flight-path-ucla-mens-volleyball-eyes-another-title/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-29, updated 2026-12-30
 
 COSTA MESA – A 20-0 start to the 2026 season – the program’s first since 1984.
 Three national championship appearances in the last four years, winning two of those titles.
 
 ## [Five Things: UCLA football’s remarkable 2026 season](https://dailybruin.com/2026/12/28/five-things-ucla-footballs-remarkable-2026-season/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-28, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-28, updated 2026-12-30
 
 No. 15 UCLA football (10-3, 7-2 Big Ten) lost to No. 9 Indiana (11-3, 7-2) 31-21 in the last-ever Big Ten championship game Dec. 5 at Lucas Oil Stadium.
 
 ## [Judge orders restoration of $1.2B in federal grants for UC-affiliated research](https://dailybruin.com/2026/12/22/judge-orders-restoration-of-1-2b-in-federal-grants-for-uc-affiliated-research/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-23, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-23, updated 2026-12-30
 
 A federal judge ordered the Trump administration Friday to restore more than $1.2 billion of Department of Energy grants for UC-affiliated research.
 UC researchers sued the federal government in June 2025 after it cancelled 283 renewable energy grants nationwide.
 
 ## [UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home](https://dailybruin.com/2026/12/22/ucla-mens-basketball-freezes-out-uc-riverside-82-50-to-remain-undefeated-at-home/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-30
 
 Three days before Christmas, the Highlanders appeared to be late for holiday shopping, unable to buy consistent shots over the Bruins.
 No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 at Pauley Pavilion, holding the Highlanders to a season-low in points.
 
 ## [Five Things: UCLA women’s basketball’s 3-game losing streak](https://dailybruin.com/2026/12/21/five-things-ucla-womens-basketballs-3-game-losing-streak/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-30
 
 No. 14 UCLA women’s basketball (10-3, 1-0 Big Ten) took home three straight losses for the first time since the 2022-23 season after falling to No.
 
 ## [Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first](https://dailybruin.com/2026/12/21/mayor-nithya-raman-has-big-goals-for-la-shell-have-to-face-its-bureaucracy-first/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-30
 
 Nithya Raman took over Los Angeles’ city hall Dec. 14, boasting an extensive agenda that experts said could face obstacles in its enactment over the next four years.
 
 ## [UCLA men’s basketball looks to uphold undefeated home record against UC Riverside](https://dailybruin.com/2026/12/21/ucla-mens-basketball-looks-to-uphold-undefeated-home-record-against-uc-riverside/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-22, updated 2026-12-30
 
 Deep into December, both holiday cheer and the men’s college basketball season are in full swing.
 But now, the Bruins’ neighbors from the Inland Empire have the chance to fill Westwood’s stockings with lumps of coal.
 
 ## [UCLA men’s soccer players Francis Bonsu, Logan Hall drafted to MLS](https://dailybruin.com/2026/12/21/ucla-mens-soccer-players-francis-bonsu-logan-hall-drafted-to-mls/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-30
 
 Over two weeks after the conclusion of UCLA men’s soccer’s season, two players who donned the blue and gold were selected in the MLS SuperDraft 2027 on Monday afternoon.
 
 ## [Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students](https://dailybruin.com/2026/12/21/why-californians-still-cant-play-online-casino-games-and-what-canadas-rules-show-students/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-30
 
 Ask a room full of UCLA students whether online casinos are legal in California, and the answers will probably range from a confident yes to a shrug.
 
 ## [Why Our Brains Love a Near Miss: The Psychology of Almost Winning](https://dailybruin.com/2026/12/21/near-miss-psychology-why-almost-winning-motivates-us/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-30
 
 **Psychologists have spent years studying the impact of a near miss on human behavior, and it goes a long way toward explaining why losing can sometimes leave us more determined to try again.**
 
 ## [Gallery: John Summit lights up Los Angeles to close out ‘CTRL ESCAPE North America Tour’](https://dailybruin.com/2026/12/20/gallery-john-summit-lights-up-los-angeles-to-close-out-ctrl-escape-north-america-tour/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-30
 
 DJ and producer John Summit performed at the Los Angeles Memorial Coliseum to close out his “CTRL ESCAPE North America Tour” on Dec. 11 and 12.
 
@@ -95,14 +108,14 @@ via The Sundail (CSUN Student Newspaper) · 2026-12-21
 
 ## [UCLA women’s basketball commits 28 turnovers in 63-52 loss to Texas](https://dailybruin.com/2026/12/20/ucla-womens-basketball-commits-28-turnovers-in-63-52-loss-to-texas/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-21, updated 2026-12-30
 
 _This post was updated Dec. 20 at 6:25 p.m._
 The last time coach Cori Close’s side lost three games in a row, former Bruin Kiki Rice was a freshman.
 
 ## [Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program](https://dailybruin.com/2026/12/20/bergfelds-beat-incoming-coach-megan-moenoa-can-save-a-stumbling-womens-volleyball-program/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-30
 
 Most people wouldn’t associate TV-like drama with collegiate sports.
 But in Los Angeles, the current women’s volleyball scene is comparable to a soap opera.
@@ -110,28 +123,28 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
 
 ## [UCLA women’s basketball falls to South Carolina in first losing streak since 2023](https://dailybruin.com/2026/12/19/ucla-womens-basketball-falls-to-south-carolina-in-first-losing-streak-since-2023/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-30
 
 _This post was updated Dec. 19 at 9:07 p.m._
 Forward Joyce Edwards walked away from the 2026 NCAA national championship with eight points and a loss.
 
 ## [Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac](https://dailybruin.com/2026/12/19/jaylen-pettys-hot-hand-fuels-ucla-mens-basketballs-114-46-win-over-quinnipiac/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-20, updated 2026-12-30
 
 Returning to Pauley Pavilion for the first time in just over two weeks, it was a next-man-up mentality for the Bruins.
 Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday – being ruled out prior to the game for precautionary reasons, No.
 
 ## [‘Dune: Part Three’ delivers another triumph of space opera](https://dailybruin.com/2026/12/19/dune-part-three-delivers-another-triumph-of-space-opera/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-30
 
 Warning: Spoilers ahead.
 A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dune: Part Three” proves that breakup flicks can be equally devastating in outer space.
 
 ## [‘Avengers: Doomsday’ is all spectacle and no substance](https://dailybruin.com/2026/12/18/avengers-doomsday-is-all-spectacle-and-no-substance/)
 
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-29
+via The Daily Bruin (UCLA Student Newspaper) · 2026-12-19, updated 2026-12-30
 
 Warning: Spoilers ahead
 The multiverse is an abomination. All hail God Emperor Doom for finally putting an end to it.
@@ -1299,121 +1312,4 @@ via The Daily Bruin (UCLA Student Newspaper) · 2026-12-09, updated 2026-12-14
 
 A judge denied a request Tuesday made by a UCLA administrator accused of mismanaging money and bullying colleagues to block the UC Board of Regents from releasing a redacted investigation she said would damage her reputation.
 Mary Osako, UCLA’s vice chancellor for strategic communications, sued the regents on Aug.
-
-## [Students organize walkout for Nolan Wells](https://dailybruin.com/2026/12/08/students-organize-walkout-for-nolan-wells/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08, updated 2026-12-14
-
-On Tuesday Nov. 17, more than 80 people attended a walkout outside Kerckhoff Hall to call for an investigation into the death of Nolan Wells. Filmed and edited by Max Davis-Housefield Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher
-
-## [The year we learn to stop worrying and love audience capture](https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-If there’s one thing journalists value above all else, it’s independence. Try to force a reporter or editor to kowtow to politicians, the courts, advertisers, corporate overlords, or anyone else, and you’re likely to find out that’s one hill they’re willing to die on. But what about the audience? Do news judgments have to be...
-
-## [Public media and nonprofit news outlets will increase their partnerships](https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-At INN Days 2025 in Minneapolis, and just months before the $1.1 billion rescission of federal funding for public media, we asked, from the main stage, how many public media outlets were in the audience. A smattering of hands went up. Not surprising. After all, public media only makes up about 7% of the Institute...
-
-## [Shattered is a choice](https://www.niemanlab.org/2026/12/shattered-is-a-choice/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-Last year, I mapped out a dim landscape for journalism in broad strokes and, sadly, much of that still stands. (There’s a “Yes, but…” coming. Bear with me.) The outlook for local news remains bleak, despite limited bright spots. As for what I said about AI? Investors still want it in everything, and labor still...
-
-## [Media companies will realize podcasting’s purpose is still to get people to listen](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-Last week, a colleague of mine suggested an edit on a proposal: “We should change ‘Target Listener’ to ‘Target Audience.’” He didn’t need to explain why. It’s a reflection of the existential metamorphosis that podcasting has gone through over the past two years as it has embraced video. I’ve heard a lot of breathless advocacy...
-
-## [The future of news is funnier](https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-In 2027, newsrooms will start recognizing humor as an essential tool for reporting, explaining, and distributing their journalism. Journalism is a serious business. Rightfully so. But in a crowded digital landscape, where AI is reshaping how people find information, newsrooms are struggling to connect with audiences, and social media algorithms are deprioritizing news content, perhaps...
-
-## [We can’t keep trying to reach audiences where they are](https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-Received wisdom in the journalism industry is that we are failing because we don’t listen enough to our audiences. That we need to do more to “reach audiences where they are.” This is fundamentally wrong. This logic has led to news outlets contorting themselves into knots to satisfy the capricious whims of algorithms that we...
-
-## [Young reporters will find their sources outside the journalism bubble](https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-Last year in Nieman Lab, Justin Rushing predicted that young journalists would force the industry to change, drawing on his work with emerging reporters at HBCUs. He also named what young reporters were losing. Apprenticeship-style reporting roles were once a major on-ramp for early-career talent, and now they are increasingly being absorbed by AI. He...
-
-## [Newsrooms bridge the gap between “good enough” and an answer users can trust](https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-In 2027, some local newsrooms will stop acting as if they’re the first stop for everyone and start claiming their role as the second stop: the place people go to check what they heard. When I researched how Miami-Dade parents made education decisions in summer 2025, they talked about toggling between spreadsheets, WhatsApp groups, open...
-
-## [Newsrooms will plan tools the way they plan content](https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-In 2027, I see many newsrooms routinely adding a third pillar to their coverage: services and tools that complement commodity and original reporting content buckets. In the same way that I see a “Connect me” user need becoming one of the crucial ones to help media find its special place in the AI-mediated world, I...
-
-## [Journalism will confront its crisis of imagination](https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/)
-
-via Nieman Journalism Lab · 2026-12-08, updated 2026-12-09
-
-We’ve spent much of the last few years discussing the threat AI poses to journalism, but what if journalism is its own biggest threat? Much of the conversation about declining audience engagement in journalism has centered on algorithm changes, shrinking attention spans, and AI-generated search overviews. But I don’t think we talk enough about how...
-
-## [The year that local news becomes an investable asset](https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/)
-
-via Nieman Journalism Lab · 2026-12-08
-
-The dominant story about local news has been one of crisis, and for good reason: Since 2005, we’ve lost a third of newspapers and most American newspaper journalists. As a result, local news isn’t generally considered a good financial investment. What institution or investor would risk putting money into such a distressed sector? That’s left...
-
-## [Without investment, the Spanish-language gap will widen](https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/)
-
-via Nieman Journalism Lab · 2026-12-08
-
-In the three years that I’ve been helping build capacity for community-first media, the same problem resurfaces again and again with Latino media leaders: We don’t have the resources we need to provide Spanish-first journalism. The demand is there. According to Pew, a majority of recent Latino immigrants prefer their news in Spanish (68%), but...
-
-## [Creators will write their own rules](https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/)
-
-via Nieman Journalism Lab · 2026-12-08
-
-For years, tech companies have been the arbiters of content, deciding what to promote and amplify. That’s impacted all journalism, but more than anything it’s controlled the lives of the very people who give life to the platforms: content creators. But now, as audiences are finding the majority of their news on social media, content...
-
-## [The year of public media’s revival](https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/)
-
-via Nieman Journalism Lab · 2026-12-08
-
-This will be the year of public media’s revival. The closure of the Corporation for Public Broadcasting after 60 years has been devastating, and there’s real work to secure emergency funds for stations serving as lifelines for their communities. But after decades of being on the defensive — relentless appropriations fights, funding cuts, and the...
-
-## [Subscriptions in a world of agents](https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/)
-
-via Nieman Journalism Lab · 2026-12-08
-
-In 2027, AI will materially affect news subscription acquisition, and the bigger shift won’t be chat replacing search; it will be agents acting on readers’ behalf. For decades, many online readers found publishers through search. They typed a question into a search engine, clicked a link and, if we did our jobs, some percentage converted...
-
-## [Interested in interest rates: UCLA students win Federal Reserve economics contest](https://dailybruin.com/2026/12/08/interested-in-interest-rates-ucla-students-win-federal-reserve-economics-contest/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08, updated 2026-12-13
-
-For the first time in UCLA history, 10 students won first place at an annual economic policy competition hosted by the Federal Reserve on Nov. 20.
-
-## [USC women’s volleyball hires Matt Werle as new head coach](https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/)
-
-via The Daily Trojan (USC Student Newspaper) · 2026-12-08, updated 2026-12-13
-
-Matt Werle spent last season at UCLA before heading across town to join the Trojans.
-
-The post [USC women’s volleyball hires Matt Werle as new head coach](https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/) appeared first on [Daily Trojan](https://dailytrojan.com).
-
-## [UCLA women’s volleyball head coach leaves after single season](https://dailybruin.com/2026/12/07/ucla-womens-volleyball-head-coach-leaves-after-single-season/)
-
-via The Daily Bruin (UCLA Student Newspaper) · 2026-12-08, updated 2026-12-13
-
-One and done.
-UCLA women’s volleyball head coach Matt Werle has resigned, according to a UCLA Athletics press release late Monday afternoon. Werle is said to be pursuing other opportunities after a single season with the Bruins.
 

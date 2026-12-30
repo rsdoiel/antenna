@@ -5,10 +5,38 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>29 Dec 26 06:55 -0800</lastBuildDate>
+    <lastBuildDate>30 Dec 26 07:00 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>UCLA men’s basketball scrapes past SDSU with one-point victory</title>
+      <link>https://dailybruin.com/2026/12/29/ucla-mens-basketball-scrapes-past-sdsu-with-one-point-victory/</link>
+      <description>
+        <![CDATA[If coach Mick Cronin’s resolution list included heading into conference play unbeaten on his home court, his Bruins ensured he could check that one off his list early.]]>
+      </description>
+      <source:markdown>If coach Mick Cronin’s resolution list included heading into conference play unbeaten on his home court, his Bruins ensured he could check that one off his list early.</source:markdown>
+      <dc:creator>Zach King</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522226</guid>
+      <category>Men&#39;s Basketball</category>
+      <category>Sports</category>
+      <category>breaking</category>
+      <category>db-story-a</category>
+      <pubDate>Wed, 30 Dec 2026 07:10:13 +0000</pubDate>
+    </item>    <item>
+      <title>UCLA women’s basketball eyes rebound against Northwestern after 3 straight losses</title>
+      <link>https://dailybruin.com/2026/12/29/ucla-womens-basketball-eyes-rebound-against-northwestern-after-3-straight-losses/</link>
+      <description>
+        <![CDATA[Twenty-eight turnovers, three losses and a holiday break to think about both.
+        After its 41-game win streak was snapped and followed by two more losses, No.]]>
+      </description>
+      <source:markdown>Twenty-eight turnovers, three losses and a holiday break to think about both.
+After its 41-game win streak was snapped and followed by two more losses, No.</source:markdown>
+      <dc:creator>Una O&#39;Farrell</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522216</guid>
+      <category>Sports</category>
+      <category>Women&#39;s Basketball</category>
+      <pubDate>Wed, 30 Dec 2026 02:29:28 +0000</pubDate>
+    </item>    <item>
       <title>Ball drop, tipoff: Men’s basketball prepares for year-end test against SDSU</title>
       <link>https://dailybruin.com/2026/12/28/ball-drop-tipoff-mens-basketball-prepares-for-year-end-test-against-sdsu/</link>
       <description>
@@ -21,6 +49,7 @@
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522210</guid>
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
+      <category>db-story-c1</category>
       <pubDate>Tue, 29 Dec 2026 06:27:54 +0000</pubDate>
     </item>    <item>
       <title>New flock, same flight path: UCLA men’s volleyball eyes another title</title>
@@ -35,6 +64,7 @@ Three national championship appearances in the last four years, winning two of t
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522204</guid>
       <category>Men&#39;s Volleyball</category>
       <category>Sports</category>
+      <category>db-story-a</category>
       <pubDate>Tue, 29 Dec 2026 05:24:19 +0000</pubDate>
     </item>    <item>
       <title>Five Things: UCLA football’s remarkable 2026 season</title>
@@ -48,7 +78,7 @@ Three national championship appearances in the last four years, winning two of t
       <category>Football</category>
       <category>Sports</category>
       <category>Sports Columns</category>
-      <category>db-story-c1</category>
+      <category>db-story-c2</category>
       <pubDate>Mon, 28 Dec 2026 08:09:24 +0000</pubDate>
     </item>    <item>
       <title>Judge orders restoration of $1.2B in federal grants for UC-affiliated research</title>
@@ -65,7 +95,7 @@ UC researchers sued the federal government in June 2025 after it cancelled 283 r
       <category>National</category>
       <category>News</category>
       <category>UC</category>
-      <category>db-story-a</category>
+      <category>db-story-b</category>
       <pubDate>Wed, 23 Dec 2026 05:24:33 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home</title>
@@ -81,7 +111,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-b</category>
+      <category>db-story-g</category>
       <pubDate>Tue, 22 Dec 2026 23:49:10 +0000</pubDate>
     </item>    <item>
       <title>Five Things: UCLA women’s basketball’s 3-game losing streak</title>
@@ -95,7 +125,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
-      <category>db-story-f1</category>
+      <category>db-story-f2</category>
       <pubDate>Tue, 22 Dec 2026 06:35:23 +0000</pubDate>
     </item>    <item>
       <title>Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first</title>
@@ -107,7 +137,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <dc:creator>Evan Kretschmer</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522162</guid>
       <category>The Quad</category>
-      <category>db-story-c2</category>
+      <category>db-story-f1</category>
       <pubDate>Tue, 22 Dec 2026 05:10:09 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball looks to uphold undefeated home record against UC Riverside</title>
@@ -135,7 +165,7 @@ But now, the Bruins’ neighbors from the Inland Empire have the chance to fill 
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-d1</category>
       <pubDate>Mon, 21 Dec 2026 23:05:57 +0000</pubDate>
     </item>    <item>
       <title>Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students</title>
@@ -200,7 +230,7 @@ The last time coach Cori Close’s side lost three games in a row, former Bruin 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-f1</category>
+      <category>db-story-h</category>
       <pubDate>Mon, 21 Dec 2026 01:05:42 +0000</pubDate>
     </item>    <item>
       <title>Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program</title>
@@ -218,7 +248,7 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Volleyball</category>
-      <category>db-story-f2</category>
+      <category>db-story-d2</category>
       <pubDate>Sun, 20 Dec 2026 18:55:54 +0000</pubDate>
     </item>    <item>
       <title>UCLA women’s basketball falls to South Carolina in first losing streak since 2023</title>
@@ -234,7 +264,6 @@ Forward Joyce Edwards walked away from the 2026 NCAA national championship with 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-i</category>
       <pubDate>Sun, 20 Dec 2026 04:19:26 +0000</pubDate>
     </item>    <item>
       <title>Jaylen Petty’s hot hand fuels UCLA men’s basketball’s 114-46 win over Quinnipiac</title>
@@ -250,7 +279,7 @@ Despite junior guard Trent Perry – fresh off a career-high 31 points on Sunday
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-j</category>
+      <category>db-story-i</category>
       <pubDate>Sun, 20 Dec 2026 00:20:05 +0000</pubDate>
     </item>    <item>
       <title>‘Dune: Part Three’ delivers another triumph of space opera</title>
@@ -266,7 +295,7 @@ A thundering conclusion to Denis Villeneuve’s masterful sci-fi trilogy, “Dun
       <category>Arts</category>
       <category>Arts Columns</category>
       <category>Film &#38; TV</category>
-      <category>db-story-l</category>
+      <category>db-story-j</category>
       <pubDate>Sat, 19 Dec 2026 16:35:39 +0000</pubDate>
     </item>    <item>
       <title>‘Avengers: Doomsday’ is all spectacle and no substance</title>
@@ -2668,250 +2697,6 @@ Mary Osako, UCLA’s vice chancellor for strategic communications, sued the rege
       <category>breaking</category>
       <category>db-story-j</category>
       <pubDate>Wed, 09 Dec 2026 03:27:38 +0000</pubDate>
-    </item>    <item>
-      <title>Students organize walkout for Nolan Wells</title>
-      <link>https://dailybruin.com/2026/12/08/students-organize-walkout-for-nolan-wells/</link>
-      <description>
-        <![CDATA[On Tuesday Nov. 17, more than 80 people attended a walkout outside Kerckhoff Hall to call for an investigation into the death of Nolan Wells. Filmed and edited by Max Davis-Housefield Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher]]>
-      </description>
-      <source:markdown>On Tuesday Nov. 17, more than 80 people attended a walkout outside Kerckhoff Hall to call for an investigation into the death of Nolan Wells. Filmed and edited by Max Davis-Housefield Executive Producers: Max Davis-Housefield, Nina Ali and Nora Gallagher</source:markdown>
-      <dc:creator>Max Davis-Housefield</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521823</guid>
-      <category>Video</category>
-      <category>db-story-m1</category>
-      <pubDate>Tue, 08 Dec 2026 22:27:03 +0000</pubDate>
-    </item>    <item>
-      <title>The year we learn to stop worrying and love audience capture</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/</link>
-      <description>
-        <![CDATA[If there’s one thing journalists value above all else, it’s independence. Try to force a reporter or editor to kowtow to politicians, the courts, advertisers, corporate overlords, or anyone else, and you’re likely to find out that’s one hill they’re willing to die on. But what about the audience? Do news judgments have to be...]]>
-      </description>
-      <source:markdown>If there’s one thing journalists value above all else, it’s independence. Try to force a reporter or editor to kowtow to politicians, the courts, advertisers, corporate overlords, or anyone else, and you’re likely to find out that’s one hill they’re willing to die on. But what about the audience? Do news judgments have to be...</source:markdown>
-      <dc:creator>Matthew Pressman</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/matthew-pressman-2026.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256252</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:43:27 +0000</pubDate>
-    </item>    <item>
-      <title>Public media and nonprofit news outlets will increase their partnerships</title>
-      <link>https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/</link>
-      <description>
-        <![CDATA[At INN Days 2025 in Minneapolis, and just months before the $1.1 billion rescission of federal funding for public media, we asked, from the main stage, how many public media outlets were in the audience. A smattering of hands went up. Not surprising. After all, public media only makes up about 7% of the Institute...]]>
-      </description>
-      <source:markdown>At INN Days 2025 in Minneapolis, and just months before the $1.1 billion rescission of federal funding for public media, we asked, from the main stage, how many public media outlets were in the audience. A smattering of hands went up. Not surprising. After all, public media only makes up about 7% of the Institute...</source:markdown>
-      <dc:creator>Karen Rundlet</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/karen-rundlet-2026.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256156</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:42:11 +0000</pubDate>
-    </item>    <item>
-      <title>Shattered is a choice</title>
-      <link>https://www.niemanlab.org/2026/12/shattered-is-a-choice/</link>
-      <description>
-        <![CDATA[Last year, I mapped out a dim landscape for journalism in broad strokes and, sadly, much of that still stands. (There&#8217;s a &#8220;Yes, but&#8230;&#8221; coming. Bear with me.) The outlook for local news remains bleak, despite limited bright spots. As for what I said about AI? Investors still want it in everything, and labor still...]]>
-      </description>
-      <source:markdown>Last year, I mapped out a dim landscape for journalism in broad strokes and, sadly, much of that still stands. (There’s a “Yes, but…” coming. Bear with me.) The outlook for local news remains bleak, despite limited bright spots. As for what I said about AI? Investors still want it in everything, and labor still...</source:markdown>
-      <dc:creator>David Sleight</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/davidsleight2027-990x990.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256158</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:20 +0000</pubDate>
-    </item>    <item>
-      <title>Media companies will realize podcasting’s purpose is still to get people to listen</title>
-      <link>https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/</link>
-      <description>
-        <![CDATA[Last week, a colleague of mine suggested an edit on a proposal: “We should change ‘Target Listener’ to ‘Target Audience.’” He didn’t need to explain why. It’s a reflection of the existential metamorphosis that podcasting has gone through over the past two years as it has embraced video. I’ve heard a lot of breathless advocacy...]]>
-      </description>
-      <source:markdown>Last week, a colleague of mine suggested an edit on a proposal: “We should change ‘Target Listener’ to ‘Target Audience.’” He didn’t need to explain why. It’s a reflection of the existential metamorphosis that podcasting has gone through over the past two years as it has embraced video. I’ve heard a lot of breathless advocacy...</source:markdown>
-      <dc:creator>Eric Nuzum</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Eric-Nuzum-photo-2024-credit-Lisa-Whiteman.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256247</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:17 +0000</pubDate>
-    </item>    <item>
-      <title>The future of news is funnier</title>
-      <link>https://www.niemanlab.org/2026/12/the-future-of-news-is-funnier/</link>
-      <description>
-        <![CDATA[In 2027, newsrooms will start recognizing humor as an essential tool for reporting, explaining, and distributing their journalism. Journalism is a serious business. Rightfully so. But in a crowded digital landscape, where AI is reshaping how people find information, newsrooms are struggling to connect with audiences, and social media algorithms are deprioritizing news content, perhaps...]]>
-      </description>
-      <source:markdown>In 2027, newsrooms will start recognizing humor as an essential tool for reporting, explaining, and distributing their journalism. Journalism is a serious business. Rightfully so. But in a crowded digital landscape, where AI is reshaping how people find information, newsrooms are struggling to connect with audiences, and social media algorithms are deprioritizing news content, perhaps...</source:markdown>
-      <dc:creator>TyLisa C. Johnson</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/TyLisa-C.-Johnson-1.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256202</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:15 +0000</pubDate>
-    </item>    <item>
-      <title>We can’t keep trying to reach audiences where they are</title>
-      <link>https://www.niemanlab.org/2026/12/we-cant-keep-trying-to-reach-audiences-where-they-are/</link>
-      <description>
-        <![CDATA[Received wisdom in the journalism industry is that we are failing because we don&#8217;t listen enough to our audiences. That we need to do more to &#8220;reach audiences where they are.&#8221; This is fundamentally wrong. This logic has led to news outlets contorting themselves into knots to satisfy the capricious whims of algorithms that we...]]>
-      </description>
-      <source:markdown>Received wisdom in the journalism industry is that we are failing because we don’t listen enough to our audiences. That we need to do more to “reach audiences where they are.” This is fundamentally wrong. This logic has led to news outlets contorting themselves into knots to satisfy the capricious whims of algorithms that we...</source:markdown>
-      <dc:creator>Simon Allison</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/simon-allison.png" length="0" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256226</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:07 +0000</pubDate>
-    </item>    <item>
-      <title>Young reporters will find their sources outside the journalism bubble</title>
-      <link>https://www.niemanlab.org/2026/12/young-reporters-will-find-their-sources-outside-the-journalism-bubble/</link>
-      <description>
-        <![CDATA[Last year in Nieman Lab, Justin Rushing predicted that young journalists would force the industry to change, drawing on his work with emerging reporters at HBCUs. He also named what young reporters were losing. Apprenticeship-style reporting roles were once a major on-ramp for early-career talent, and now they are increasingly being absorbed by AI. He...]]>
-      </description>
-      <source:markdown>Last year in Nieman Lab, Justin Rushing predicted that young journalists would force the industry to change, drawing on his work with emerging reporters at HBCUs. He also named what young reporters were losing. Apprenticeship-style reporting roles were once a major on-ramp for early-career talent, and now they are increasingly being absorbed by AI. He...</source:markdown>
-      <dc:creator>Mallory Johns</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Mallory-Johns-Headshot_Nieman-Lab-990x990.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256209</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:03 +0000</pubDate>
-    </item>    <item>
-      <title>Newsrooms bridge the gap between “good enough” and an answer users can trust</title>
-      <link>https://www.niemanlab.org/2026/12/newsrooms-bridge-the-gap-between-good-enough-and-an-answer-users-can-trust/</link>
-      <description>
-        <![CDATA[In 2027, some local newsrooms will stop acting as if they&#8217;re the first stop for everyone and start claiming their role as the second stop: the place people go to check what they heard. When I researched how Miami-Dade parents made education decisions in summer 2025, they talked about toggling between spreadsheets, WhatsApp groups, open...]]>
-      </description>
-      <source:markdown>In 2027, some local newsrooms will stop acting as if they’re the first stop for everyone and start claiming their role as the second stop: the place people go to check what they heard. When I researched how Miami-Dade parents made education decisions in summer 2025, they talked about toggling between spreadsheets, WhatsApp groups, open...</source:markdown>
-      <dc:creator>Ariel Zirulnick</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Ariel-Zirulnick-1-e1608135664264.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256213</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:41:01 +0000</pubDate>
-    </item>    <item>
-      <title>Newsrooms will plan tools the way they plan content</title>
-      <link>https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content/</link>
-      <description>
-        <![CDATA[In 2027, I see many newsrooms routinely adding a third pillar to their coverage: services and tools that complement commodity and original reporting content buckets. In the same way that I see a &#8220;Connect me&#8221; user need becoming one of the crucial ones to help media find its special place in the AI-mediated world, I...]]>
-      </description>
-      <source:markdown>In 2027, I see many newsrooms routinely adding a third pillar to their coverage: services and tools that complement commodity and original reporting content buckets. In the same way that I see a “Connect me” user need becoming one of the crucial ones to help media find its special place in the AI-mediated world, I...</source:markdown>
-      <dc:creator>Dmitry Shishkin</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/image-1-1-990x990.png" length="0" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256116</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:52 +0000</pubDate>
-    </item>    <item>
-      <title>Journalism will confront its crisis of imagination</title>
-      <link>https://www.niemanlab.org/2026/12/journalism-will-confront-its-crisis-of-imagination/</link>
-      <description>
-        <![CDATA[We&#8217;ve spent much of the last few years discussing the threat AI poses to journalism, but what if journalism is its own biggest threat? Much of the conversation about declining audience engagement in journalism has centered on algorithm changes, shrinking attention spans, and AI-generated search overviews. But I don&#8217;t think we talk enough about how...]]>
-      </description>
-      <source:markdown>We’ve spent much of the last few years discussing the threat AI poses to journalism, but what if journalism is its own biggest threat? Much of the conversation about declining audience engagement in journalism has centered on algorithm changes, shrinking attention spans, and AI-generated search overviews. But I don’t think we talk enough about how...</source:markdown>
-      <dc:creator>Lilly Workneh</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Lilly-Workneh-Headshot-3.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256245</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:49 +0000</pubDate>
-    </item>    <item>
-      <title>The year that local news becomes an investable asset</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-that-local-news-becomes-an-investable-asset/</link>
-      <description>
-        <![CDATA[The dominant story about local news has been one of crisis, and for good reason: Since 2005, we&#8217;ve lost a third of newspapers and most American newspaper journalists. As a result, local news isn&#8217;t generally considered a good financial investment. What institution or investor would risk putting money into such a distressed sector? That&#8217;s left...]]>
-      </description>
-      <source:markdown>The dominant story about local news has been one of crisis, and for good reason: Since 2005, we’ve lost a third of newspapers and most American newspaper journalists. As a result, local news isn’t generally considered a good financial investment. What institution or investor would risk putting money into such a distressed sector? That’s left...</source:markdown>
-      <dc:creator>Amalie Nash</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Amalie-Nash.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256205</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:41 +0000</pubDate>
-    </item>    <item>
-      <title>Without investment, the Spanish-language gap will widen</title>
-      <link>https://www.niemanlab.org/2026/12/without-investment-the-spanish-language-gap-will-widen/</link>
-      <description>
-        <![CDATA[In the three years that I&#8217;ve been helping build capacity for community-first media, the same problem resurfaces again and again with Latino media leaders: We don&#8217;t have the resources we need to provide Spanish-first journalism. The demand is there. According to Pew, a majority of recent Latino immigrants prefer their news in Spanish (68%), but...]]>
-      </description>
-      <source:markdown>In the three years that I’ve been helping build capacity for community-first media, the same problem resurfaces again and again with Latino media leaders: We don’t have the resources we need to provide Spanish-first journalism. The demand is there. According to Pew, a majority of recent Latino immigrants prefer their news in Spanish (68%), but...</source:markdown>
-      <dc:creator>Amanda Zamora</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/amanda-zamora-headshot-square-400.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256216</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:39 +0000</pubDate>
-    </item>    <item>
-      <title>Creators will write their own rules</title>
-      <link>https://www.niemanlab.org/2026/12/creators-will-write-their-own-rules/</link>
-      <description>
-        <![CDATA[For years, tech companies have been the arbiters of content, deciding what to promote and amplify. That&#8217;s impacted all journalism, but more than anything it&#8217;s controlled the lives of the very people who give life to the platforms: content creators. But now, as audiences are finding the majority of their news on social media, content...]]>
-      </description>
-      <source:markdown>For years, tech companies have been the arbiters of content, deciding what to promote and amplify. That’s impacted all journalism, but more than anything it’s controlled the lives of the very people who give life to the platforms: content creators. But now, as audiences are finding the majority of their news on social media, content...</source:markdown>
-      <dc:creator>Julia Angwin</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/julia-angwin-2025.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256132</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:36 +0000</pubDate>
-    </item>    <item>
-      <title>The year of public media’s revival</title>
-      <link>https://www.niemanlab.org/2026/12/the-year-of-public-medias-revival/</link>
-      <description>
-        <![CDATA[This will be the year of public media&#8217;s revival. The closure of the Corporation for Public Broadcasting after 60 years has been devastating, and there&#8217;s real work to secure emergency funds for stations serving as lifelines for their communities. But after decades of being on the defensive — relentless appropriations fights, funding cuts, and the...]]>
-      </description>
-      <source:markdown>This will be the year of public media’s revival. The closure of the Corporation for Public Broadcasting after 60 years has been devastating, and there’s real work to secure emergency funds for stations serving as lifelines for their communities. But after decades of being on the defensive — relentless appropriations fights, funding cuts, and the...</source:markdown>
-      <dc:creator>Mike Rispoli</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/MikeRispoli.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256236</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:33 +0000</pubDate>
-    </item>    <item>
-      <title>Subscriptions in a world of agents</title>
-      <link>https://www.niemanlab.org/2026/12/subscriptions-in-a-world-of-agents/</link>
-      <description>
-        <![CDATA[In 2027, AI will materially affect news subscription acquisition, and the bigger shift won&#8217;t be chat replacing search; it will be agents acting on readers&#8217; behalf. For decades, many online readers found publishers through search. They typed a question into a search engine, clicked a link and, if we did our jobs, some percentage converted...]]>
-      </description>
-      <source:markdown>In 2027, AI will materially affect news subscription acquisition, and the bigger shift won’t be chat replacing search; it will be agents acting on readers’ behalf. For decades, many online readers found publishers through search. They typed a question into a search engine, clicked a link and, if we did our jobs, some percentage converted...</source:markdown>
-      <dc:creator>M. Scott Havens</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/S_Havens_087a-990x989.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256230</guid>
-      <category>Regular post</category>
-      <pubDate>Tue, 08 Dec 2026 20:40:29 +0000</pubDate>
-    </item>    <item>
-      <title>Interested in interest rates: UCLA students win Federal Reserve economics contest</title>
-      <link>https://dailybruin.com/2026/12/08/interested-in-interest-rates-ucla-students-win-federal-reserve-economics-contest/</link>
-      <description>
-        <![CDATA[For the first time in UCLA history, 10 students won first place at an annual economic policy competition hosted by the Federal Reserve on Nov. 20.]]>
-      </description>
-      <source:markdown>For the first time in UCLA history, 10 students won first place at an annual economic policy competition hosted by the Federal Reserve on Nov. 20.</source:markdown>
-      <dc:creator>Lucy Randall</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521818</guid>
-      <category>A Closer Look</category>
-      <category>National</category>
-      <category>News</category>
-      <category>db-story-j</category>
-      <pubDate>Tue, 08 Dec 2026 11:01:55 +0000</pubDate>
-    </item>    <item>
-      <title>USC women’s volleyball hires Matt Werle as new head coach</title>
-      <link>https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/</link>
-      <description>
-        <![CDATA[<p>Matt Werle spent last season at UCLA before heading across town to join the Trojans.</p>
-        <p>The post <a href="https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/">USC women’s volleyball hires Matt Werle as new head coach</a> appeared first on <a href="https://dailytrojan.com">Daily Trojan</a>.</p>]]>
-      </description>
-      <source:markdown>Matt Werle spent last season at UCLA before heading across town to join the Trojans.
-
-The post [USC women’s volleyball hires Matt Werle as new head coach](https://dailytrojan.com/2026/12/07/usc-womens-volleyball-hires-matt-werle-as-new-head-coach/) appeared first on [Daily Trojan](https://dailytrojan.com).</source:markdown>
-      <dc:creator>Dillon Zamperin</dc:creator>
-      <guid isPermaLink="false">cid://https://dailytrojan.com/?p=265657</guid>
-      <category>Sports</category>
-      <category>Sports Main Feature</category>
-      <category>Volleyball</category>
-      <category>ana-hunter</category>
-      <category>dillon-zamperin</category>
-      <category>fall-2026</category>
-      <category>mens-volleyball</category>
-      <category>sports</category>
-      <category>volleyball</category>
-      <pubDate>Tue, 08 Dec 2026 03:05:25 +0000</pubDate>
-    </item>    <item>
-      <title>UCLA women’s volleyball head coach leaves after single season</title>
-      <link>https://dailybruin.com/2026/12/07/ucla-womens-volleyball-head-coach-leaves-after-single-season/</link>
-      <description>
-        <![CDATA[One and done.
-        UCLA women’s volleyball head coach Matt Werle has resigned, according to a UCLA Athletics press release late Monday afternoon. Werle is said to be pursuing other opportunities after a single season with the Bruins.]]>
-      </description>
-      <source:markdown>One and done.
-UCLA women’s volleyball head coach Matt Werle has resigned, according to a UCLA Athletics press release late Monday afternoon. Werle is said to be pursuing other opportunities after a single season with the Bruins.</source:markdown>
-      <dc:creator>Kate Bergfeld</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521812</guid>
-      <category>Sports</category>
-      <category>Women&#39;s Basketball</category>
-      <category>breaking</category>
-      <category>db-story-i</category>
-      <pubDate>Tue, 08 Dec 2026 01:14:03 +0000</pubDate>
     </item>
   </channel>
 </rss>

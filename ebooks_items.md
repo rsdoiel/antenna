@@ -1,18 +1,24 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Mon, 28 Dec 2026 21:18:41 GMT
+pubDate: Wed, 30 Dec 2026 04:02:36 GMT
 aggregateOf: "ebooks.md"
-dateModified: Tue, 29 Dec 2026 14:57:05 GMT
-itemCount: 9
+dateModified: Wed, 30 Dec 2026 15:02:40 GMT
+itemCount: 10
 generator: antenna/0.2.3
 ---
 
 # eBooks
 
+## [Eudemian Ethics](https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon)
+
+via Standard Books · 2026-12-30
+
+The philosopher Aristotle considers how we might live our best lives.
+
 ## [Scenes from a Courtesan’s Life](https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring)
 
-via Standard Books · 2026-12-28
+via Standard Books · 2026-12-28, updated 2026-12-30
 
 A poor poet and a courtesan become involved in a tragic love affair in Paris.
 

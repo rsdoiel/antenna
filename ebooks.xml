@@ -5,10 +5,28 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>29 Dec 26 06:57 -0800</lastBuildDate>
+    <lastBuildDate>30 Dec 26 07:02 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Eudemian Ethics</title>
+      <link>https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon</link>
+      <description>
+        <![CDATA[The philosopher Aristotle considers how we might live our best lives.]]>
+      </description>
+      <source:markdown>The philosopher Aristotle considers how we might live our best lives.</source:markdown>
+      <dc:creator>Aristotle</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon/downloads/aristotle_eudemian-ethics_j-solomon.epub?source=feed" length="432945" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon/downloads/aristotle_eudemian-ethics_j-solomon_advanced.epub?source=feed" length="567604" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon/downloads/aristotle_eudemian-ethics_j-solomon.kepub.epub?source=feed" length="349667" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon/downloads/aristotle_eudemian-ethics_j-solomon.azw3?source=feed" length="469555" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon/text/single-page" length="405939" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon</guid>
+      <category>Aristotle</category>
+      <category>Ethics--Early works to 1800</category>
+      <category>Philosophy</category>
+      <pubDate>Wed, 30 Dec 2026 04:02:36 +0000</pubDate>
+    </item>    <item>
       <title>Scenes from a Courtesan’s Life</title>
       <link>https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring</link>
       <description>
@@ -16,10 +34,10 @@
       </description>
       <source:markdown>A poor poet and a courtesan become involved in a tragic love affair in Paris.</source:markdown>
       <dc:creator>Honoré de Balzac</dc:creator>
-      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.epub?source=feed" length="1038389" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring_advanced.epub?source=feed" length="1505589" type="application/epub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.kepub.epub?source=feed" length="943891" type="application/kepub+zip" />
-      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.azw3?source=feed" length="1288532" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.epub?source=feed" length="1038418" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring_advanced.epub?source=feed" length="1505617" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.kepub.epub?source=feed" length="943922" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/downloads/honore-de-balzac_scenes-from-a-courtesans-life_james-waring.azw3?source=feed" length="1288546" type="application/x-mobipocket-ebook" />
       <enclosure url="https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring/text/single-page" length="1266767" type="application/xhtml+xml" />
       <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/honore-de-balzac/scenes-from-a-courtesans-life/james-waring</guid>
       <category>France--Social life and customs--19th century--Fiction</category>

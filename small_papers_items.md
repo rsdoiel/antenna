@@ -1,18 +1,48 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Mon, 28 Dec 2026 22:16:39 GMT
+pubDate: Wed, 30 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Tue, 29 Dec 2026 14:57:01 GMT
+dateModified: Wed, 30 Dec 2026 15:02:36 GMT
 itemCount: 67
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [A cherished Long Beach restaurant needed a redesign, so it turned to Long Beach students](https://lbpost.com/news/place/design/modicas-deli-redesign-students-creative-class-collective)
+
+via Long Beach Post · 2026-12-30, updated 2026-12-29
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/13113113/12oct26-csulb-64-813183-ajnvapbg-689396-pvSDKmUv-1024x713.jpg)
+
+Modica’s deli in Downtown has a history built on the family’s immigrant story. To honor that past — and look toward the future — it got help from CSULB design students.
+
+The post [A cherished Long Beach restaurant needed a redesign, so it turned to Long Beach students](https://lbpost.com/news/place/design/modicas-deli-redesign-students-creative-class-collective) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [How some Long Beach neighbors have stepped up to fight for traffic safety](https://lbpost.com/news/traffic-safety/speed-cameras/traffic-safety-neighbors-own-hands-south-street)
+
+via Long Beach Post · 2026-12-29
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/10/14112819/speed-cam-1-211151-0gsp920a-362305-1mijHs5w-1024x683.jpg)
+
+Long Beach streets have been deadly. Residents are pushing for more to be done.
+
+The post [How some Long Beach neighbors have stepped up to fight for traffic safety](https://lbpost.com/news/traffic-safety/speed-cameras/traffic-safety-neighbors-own-hands-south-street) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
+## [A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?](https://lbpost.com/news/state/ice-shock-glove-new-law-legal-challenge-california)
+
+via Long Beach Post · 2026-12-29
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/08/28145524/082726-shock-gloves-dl-ap-cm-01-467243-niinlkso-056329-bGkeuR0i-1024x682.webp)
+
+Federal immigration agents and local police are banned from using gloves that deliver painful electric jolts in California beginning Jan. 1. The new law is expected to face judicial challenges.
+
+The post [A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?](https://lbpost.com/news/state/ice-shock-glove-new-law-legal-challenge-california) appeared first on [Long Beach Post News](https://lbpost.com/news).
+
 ## [Long Beach braces for a soaking New Year’s Eve as atmospheric river nears](https://lbpost.com/news/el-nino/rain-new-years-storm-forecast-el-nino)
 
-via Long Beach Post · 2026-12-28
+via Long Beach Post · 2026-12-28, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/12/30111319/12-26-25-storm-7-347064-jd0xmrgi-499580-dfAe2UgS-1024x641.jpg)
 
@@ -22,7 +52,7 @@ The post [Long Beach braces for a soaking New Year’s Eve as atmospheric river 
 
 ## [California says you can sue an immigration agent who violates your rights. Will it hold up in court?](https://lbpost.com/news/immigration/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights-will-it-hold-up-in-court)
 
-via Long Beach Post · 2026-12-28
+via Long Beach Post · 2026-12-28, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/28072913/070725-macarthur-park-feds-jw-cm-14-582536-7ujvkn4j-687671-e0s6UH2X-1024x683.webp)
 
@@ -32,7 +62,7 @@ The post [California says you can sue an immigration agent who violates your rig
 
 ## [Small plane makes emergency landing on the beach near Belmont Pier](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier)
 
-via Long Beach Post · 2026-12-27, updated 2026-12-28
+via Long Beach Post · 2026-12-27, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/27145003/plane-landing-beach-lb-305072-yqprwg4n-607204-9f5dSVVA-1024x662.jpeg)
 
@@ -42,7 +72,7 @@ The post [Small plane makes emergency landing on the beach near Belmont Pier](ht
 
 ## [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb)
 
-via Long Beach Post · 2026-12-25, updated 2026-12-28
+via Long Beach Post · 2026-12-25, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/21113939/02nov26-think-beach-6200-044795-meqq8tm9-835831-KhOJkqyt-1024x757.jpg)
 
@@ -52,7 +82,7 @@ The post [An inclusive education program is welcoming intellectually disabled st
 
 ## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
 
-via Long Beach Post · 2026-12-24, updated 2026-12-28
+via Long Beach Post · 2026-12-24, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/18111954/17nov26-teacher-7049-544973-hwr0sdgy-551460-evcOVqWT-1024x658.jpg)
 
@@ -154,7 +184,7 @@ The post [El Día más Largo de la Noche: líderes de fe se reúnen en conmemora
 
 ## [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-28
+via Long Beach Post · 2026-12-23, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -164,7 +194,7 @@ The post [Man riding scooter killed in crash in Cal Heights area, police say](ht
 
 ## [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-28
+via Long Beach Post · 2026-12-23, updated 2026-12-29
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/01/25170110/1-25-26-protest-0-806870-doksoisg-908993-ZJTuao7o-1024x614.jpg)
 
@@ -623,32 +653,4 @@ via Long Beach Post · 2026-12-09, updated 2026-12-11
 The city faces at least five different lawsuits over water damage sustained by homes in Bixby Hill after a water main near Ranchos Los Alamitos failed last year.
 
 The post [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine)
-
-via Long Beach Post · 2026-12-08, updated 2026-12-11
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/11124850/friday-sept-112026-speed-2-654351-ymk0apfv-764660-Bivyeiz8-1024x683.jpg)
-
-Long Beach’s speed cameras just started sending citations. Here’s what to do if you got one in error or can’t afford to pay.
-
-The post [What happens if you don’t pay a speed camera ticket — and who qualifies for a discounted fine](https://lbpost.com/news/traffic-safety/speed-cameras/what-happens-if-you-dont-pay-a-speed-camera-ticket-discounted-fine) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-08
-
-ARIES (March 21-April 19) Your pioneering spirit is in full swing this week, Aries. Embrace new challenges and don’t hesitate to get out front and take the lead. You just \[…\]
-
-The post [HOROSCOPE](https://sanfernandosun.com/2026/12/08/horoscope-293/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why)
-
-via Long Beach Post · 2026-12-08, updated 2026-12-11
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/08130730/roscoes-2-scprbrightspotcdn-220134-mrkdlljh-471235-h83nGLjY-1024x768.webp)
-
-The once-beloved restaurant chain is facing bankruptcy, an unpaid $16.5 million loan and a lawsuit seeking millions over the 2022 killing of rapper PnB Rock.
-
-The post [Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper](https://lbpost.com/news/roscoes-lawsuits-bankruptcy-shutdown-closed-why) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

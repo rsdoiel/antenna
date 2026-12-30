@@ -1,14 +1,138 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Tue, 29 Dec 2026 01:09:54 GMT
+pubDate: Wed, 30 Dec 2026 01:00:44 GMT
 aggregateOf: "home.md"
-dateModified: Tue, 29 Dec 2026 14:54:59 GMT
-itemCount: 367
+dateModified: Wed, 30 Dec 2026 15:00:36 GMT
+itemCount: 357
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Those Tiny Mouse-Like Animals Moving Through Minnesota’s Leaf Litter Actually Are](https://ownyardlife.com/what-those-tiny-mouse-like-animals-moving-through-minnesotas-leaf-litter-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Hidden beneath Minnesota’s forest leaf litter, faint movements can reveal a mammal that most people would never expect to encounter. ...
+
+[Read more](https://ownyardlife.com/what-those-tiny-mouse-like-animals-moving-through-minnesotas-leaf-litter-actually-are/#more-72290 "What Those Tiny Mouse-Like Animals Moving Through Minnesota’s Leaf Litter Actually Are")
+
+The post [What Those Tiny Mouse-Like Animals Moving Through Minnesota’s Leaf Litter Actually Are](https://ownyardlife.com/what-those-tiny-mouse-like-animals-moving-through-minnesotas-leaf-litter-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Long-Bodied Forest Hunters Moving Beneath Michigan’s Snow Actually Are](https://ownyardlife.com/what-those-long-bodied-forest-hunters-moving-beneath-michigans-snow-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Beneath Michigan’s winter forests, an entire world of wildlife activity continues long after the ground disappears under snow. Tiny rodents ...
+
+[Read more](https://ownyardlife.com/what-those-long-bodied-forest-hunters-moving-beneath-michigans-snow-actually-are/#more-72284 "What Those Long-Bodied Forest Hunters Moving Beneath Michigan’s Snow Actually Are")
+
+The post [What Those Long-Bodied Forest Hunters Moving Beneath Michigan’s Snow Actually Are](https://ownyardlife.com/what-those-long-bodied-forest-hunters-moving-beneath-michigans-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Unusual Flying Squirrels Hiding in Oregon’s Coastal Forests Actually Are](https://ownyardlife.com/what-those-unusual-flying-squirrels-hiding-in-oregons-coastal-forests-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Deep inside Oregon’s coastal forests, some of the most unusual mammals rarely appear in daylight. They move through the upper ...
+
+[Read more](https://ownyardlife.com/what-those-unusual-flying-squirrels-hiding-in-oregons-coastal-forests-actually-are/#more-72278 "What Those Unusual Flying Squirrels Hiding in Oregon’s Coastal Forests Actually Are")
+
+The post [What Those Unusual Flying Squirrels Hiding in Oregon’s Coastal Forests Actually Are](https://ownyardlife.com/what-those-unusual-flying-squirrels-hiding-in-oregons-coastal-forests-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Enormous Bald-Headed Birds Circling California’s Mountains Actually Are](https://ownyardlife.com/what-those-enormous-bald-headed-birds-circling-californias-mountains-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+High above California’s rugged mountain ridges, enormous dark silhouettes sometimes drift across the sky without appearing to flap their wings. ...
+
+[Read more](https://ownyardlife.com/what-those-enormous-bald-headed-birds-circling-californias-mountains-actually-are/#more-72270 "What Those Enormous Bald-Headed Birds Circling California’s Mountains Actually Are")
+
+The post [What Those Enormous Bald-Headed Birds Circling California’s Mountains Actually Are](https://ownyardlife.com/what-those-enormous-bald-headed-birds-circling-californias-mountains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Dark-Coated Coyotes Moving Through Alabama’s Forests Actually Are](https://ownyardlife.com/what-those-dark-coated-coyotes-moving-through-alabamas-forests-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Dark silhouettes moving between Alabama’s pine trees can sometimes look very different from the familiar gray-brown coyotes seen along roadsides ...
+
+[Read more](https://ownyardlife.com/what-those-dark-coated-coyotes-moving-through-alabamas-forests-actually-are/#more-72264 "What Those Dark-Coated Coyotes Moving Through Alabama’s Forests Actually Are")
+
+The post [What Those Dark-Coated Coyotes Moving Through Alabama’s Forests Actually Are](https://ownyardlife.com/what-those-dark-coated-coyotes-moving-through-alabamas-forests-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Black-Furred Coyotes Appearing Across Florida’s Woodlands Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-appearing-across-floridas-woodlands-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Florida’s woodlands occasionally produce a striking sight on trail cameras — a coyote with a coat so dark that its ...
+
+[Read more](https://ownyardlife.com/what-those-black-furred-coyotes-appearing-across-floridas-woodlands-actually-are/#more-72258 "What Those Black-Furred Coyotes Appearing Across Florida’s Woodlands Actually Are")
+
+The post [What Those Black-Furred Coyotes Appearing Across Florida’s Woodlands Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-appearing-across-floridas-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Nearly Black Coyotes Roaming South Carolina’s Woodlands Actually Are](https://ownyardlife.com/what-those-nearly-black-coyotes-roaming-south-carolinas-woodlands-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+South Carolina’s forests are home to coyotes with coats that can look almost completely black, a striking variation that the ...
+
+[Read more](https://ownyardlife.com/what-those-nearly-black-coyotes-roaming-south-carolinas-woodlands-actually-are/#more-72252 "What Those Nearly Black Coyotes Roaming South Carolina’s Woodlands Actually Are")
+
+The post [What Those Nearly Black Coyotes Roaming South Carolina’s Woodlands Actually Are](https://ownyardlife.com/what-those-nearly-black-coyotes-roaming-south-carolinas-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Dark-Furred Coyotes Moving Through North Carolina’s Woodlands Actually Are](https://ownyardlife.com/what-those-dark-furred-coyotes-moving-through-north-carolinas-woodlands-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+North Carolina’s woodlands occasionally reveal a predator that looks almost like a shadow moving between the trees. Instead of the ...
+
+[Read more](https://ownyardlife.com/what-those-dark-furred-coyotes-moving-through-north-carolinas-woodlands-actually-are/#more-72246 "What Those Dark-Furred Coyotes Moving Through North Carolina’s Woodlands Actually Are")
+
+The post [What Those Dark-Furred Coyotes Moving Through North Carolina’s Woodlands Actually Are](https://ownyardlife.com/what-those-dark-furred-coyotes-moving-through-north-carolinas-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Jet-Black Coyotes Appearing Around Georgia’s Neighborhoods Actually Are](https://ownyardlife.com/what-those-jet-black-coyotes-appearing-around-georgias-neighborhoods-actually-are/)
+
+via Yard Life blog · 2026-12-30
+
+Jet-black fur is not what most Georgia residents expect to see when a coyote crosses a backyard or appears on ...
+
+[Read more](https://ownyardlife.com/what-those-jet-black-coyotes-appearing-around-georgias-neighborhoods-actually-are/#more-72240 "What Those Jet-Black Coyotes Appearing Around Georgia’s Neighborhoods Actually Are")
+
+The post [What Those Jet-Black Coyotes Appearing Around Georgia’s Neighborhoods Actually Are](https://ownyardlife.com/what-those-jet-black-coyotes-appearing-around-georgias-neighborhoods-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Black-Furred Coyotes Captured on Maine Trail Cameras Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-captured-on-maine-trail-cameras-actually-are/)
+
+via Yard Life blog · 2026-12-29, updated 2026-12-30
+
+A dark animal moving silently through a Maine forest can look dramatically different from the familiar gray-brown coyotes that wildlife ...
+
+[Read more](https://ownyardlife.com/what-those-black-furred-coyotes-captured-on-maine-trail-cameras-actually-are/#more-72234 "What Those Black-Furred Coyotes Captured on Maine Trail Cameras Actually Are")
+
+The post [What Those Black-Furred Coyotes Captured on Maine Trail Cameras Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-captured-on-maine-trail-cameras-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [Holiday Travel Stress? A Color Walk Is the Free, No-Tech Way to Reset](https://sunset.com/travel/how-to-do-color-walk)
+
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+
+Color walks are a fun way to sink into presence, get outside, and connect with your surroundings. Here's how to do one this winter.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+
+Decorating & Design These Will Be the Biggest Design Trends of 2027 Say hello to more personality and color. Read more: These Will Be the Biggest Design Trends of 2027… [Read More](https://sunset.com/)
+
+## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
+
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+
+These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
+
+## [These 2027 Calendars Will Help You Start the New Year off Right](https://sunset.com/lifestyle/shopping/2027-calendars)
+
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+
+Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
 
 ## [What Those Snake-Necked Birds Swimming Through South Carolina’s Wetlands Actually Are](https://ownyardlife.com/what-those-snake-necked-birds-swimming-through-south-carolinas-wetlands-actually-are/)
 
@@ -110,19 +234,19 @@ The post [California Ripe Olive Recipes for Entertaining](https://californiagrow
 
 ## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 From wearing white in Brazil to setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
 
 ## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
 
 ## [How to Grow and Care for Orange Star Plant (Ornithogalum)](https://gardenerspath.com/plants/flowers/grow-orange-star/)
 
-via The Gardener's Path · 2026-12-28, updated 2026-12-26
+via The Gardener's Path · 2026-12-28, updated 2026-12-29
 
 Orange star plant (Ornithogalum dubium) is a flowering bulb that produces dense clusters of orange to yellow blossoms. Native to South Africa, it grows as a perennial in Zones 8 to 11, while gardeners in cool regions can enjoy it as an annual. Learn how to grow and care for orange star in this guide. Read more now.
 
@@ -130,19 +254,13 @@ The post [How to Grow and Care for Orange Star Plant (Ornithogalum)](https://gar
 
 ## [A Real Estate Pro on How El Niño Will Affect the Market in Coastal Regions](https://sunset.com/home-garden/how-el-nino-affects-home-values)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 A super El Nino is set to bring heavy rains, with coastal flooding expected in beach cities. A real estate expert shares how El Nino will affect home values.
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
-
-Restaurants This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem At Smoke Door, Japanese wood-fired cuisine is given a Tahoe touch. Read more: This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem… [Read More](https://sunset.com/)
-
 ## [10 Garden Trends That Will Shape How We Grow in 2027](https://sunset.com/home-garden/garden-basics/garden-trends-2027)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 Sunset's Garden Editor shares the 10 garden trends that will be big in 2027, from dopamine gardens, maximalist outdoor spaces, and edible containers.
 
@@ -186,6 +304,12 @@ Maryland’s Eastern Shore is home to a squirrel that can easily be mistaken for
 
 The post [What Those Oversized Silver Squirrels Appearing in Maryland’s Woodlands Actually Are](https://ownyardlife.com/what-those-oversized-silver-squirrels-appearing-in-marylands-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
+## [Here’s How Your Garden Can Reset Your Nervous System](https://sunset.com/home-garden/landscaping/wellness-landscape-design)
+
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+
+The garden is treated as a place to entertain, gather, and add beauty to a property. For Paul Sangha Creative, it can be a place for wellness.
+
 ## [What Those Unusual Squirrels With Tufted Ears Hiding in New Mexico’s Pines Actually Are](https://ownyardlife.com/what-those-unusual-squirrels-with-tufted-ears-hiding-in-new-mexicos-pines-actually-are/)
 
 via Yard Life blog · 2026-12-28
@@ -198,7 +322,7 @@ The post [What Those Unusual Squirrels With Tufted Ears Hiding in New Mexico’s
 
 ## [Toast to the New Year with These Celebratory Cocktails](https://sunset.com/food-wine/wine-pairings/new-years-eve-cocktails)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 Ringing in the New Year calls for a little toast. Try these New Year's Eve cocktail recipes to celebrate a fresh start.
 
@@ -214,37 +338,37 @@ The post [What Those Strange Chain-Marked Cats Appearing in Southern Arizona Act
 
 ## [This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem](https://sunset.com/food-wine/restaurants/smoke-door-restaurant-lake-tahoe)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 At Smoke Door, Japanese wood-fired cuisine is given a Tahoe touch. Chef Tyler Burges is serving up alpine omakase.
 
 ## [The Essential Gear You Need If You Want to Start Birding](https://sunset.com/lifestyle/birding-birdwatching-gear)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
 
 The meditative act of birdwatching reduces stress. This is the birding and birdwatching gear that you need to get started.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
@@ -258,7 +382,7 @@ The post [A Southern California Gardening Book 15 Years in the Making](https://s
 
 ## [I Just Went on My First Disney Cruise—Here’s What You Should Know Before You Go](https://sunset.com/travel/disney-wonder-san-diego-cruise-review)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
 
 A Sunset editor and her family went on a Disney cruise from San Diego to Catalina and Ensenada on the Disney wonder. Here's her review.
 
@@ -364,7 +488,7 @@ The post [What Those Strange Big-Headed Grubs Hiding in Your Mississippi Yard Ac
 
 ## [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com/plants/herbs/grow-phenomenal-lavender/)
 
-via The Gardener's Path · 2026-12-26
+via The Gardener's Path · 2026-12-26, updated 2026-12-29
 
 A hybrid variety bred for cold, hot, or humid climates, Phenomenal® lavender is a vigorous and easy-care plant. Forming large, handsome mounds, long wands are topped with large panicles of perfumed flowers that bloom for months in the summer garden. Learn how to grow Phenomenal® lavender in this guide. Read more now.
 
@@ -372,19 +496,19 @@ The post [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com
 
 ## [Culinary Travel](https://sunset.com/travel/culinary-travel)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-30
 
 Amazing restaurants and more culinary travel experiences in the West.
 
 ## [Hotels, Inns, and More](https://sunset.com/travel/hotels)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-30
 
 Staying in the right hotels can make or break a vacation. Get our recommendations for great bargains, most unique sleeps, coastal stays, and more Western accommodations.
 
 ## [Glacier National Park’s Top Wow Spots](https://sunset.com/travel/rockies/best-glacier-park-views)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-29
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-30
 
 Check out the most amazing views in Glacier National Park, from alpine lakes and rocky peaks to meadows and mountain goats.
 
@@ -690,7 +814,7 @@ The post [Happy Holidays from Secretary Ross](https://plantingseedsblog.cdfa.ca.
 
 ## [How to Grow and Care for Aeonium Succulents](https://gardenerspath.com/plants/succulents/grow-aeonium/)
 
-via The Gardener's Path · 2026-12-24, updated 2026-12-26
+via The Gardener's Path · 2026-12-24, updated 2026-12-29
 
 Aeoniums are beautiful succulents that you can grow as houseplants or in the garden if you live in the right USDA Hardiness Zones. These plants have a bonsai-like appeal and are available in a wide range of colors, including an almost-black burgundy hue. Learn how to grow and care for aeoniums in this guide. Read more.
 
@@ -902,12 +1026,6 @@ via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
 
 From screen-free getaways to social saunas, these 2027 travel trends emerging in the West will shape the year to come.
 
-## [These 2027 Calendars Will Help You Start the New Year off Right](https://sunset.com/lifestyle/shopping/2027-calendars)
-
-via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
-
-Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
-
 ## [These Holiday Candles Are the Quickest Way to Make Your House Feel Festive](https://sunset.com/lifestyle/shopping/these-holiday-candles-are-the-quickest-way-to-make-your-house-feel-festive)
 
 via Sunset Magazine - Living in the West · 2026-12-23, updated 2026-12-26
@@ -1054,7 +1172,7 @@ The post [CDFA Establishes Guiding Principles to Advance Agricultural Biodiversi
 
 ## [What Are the Different Types of Holiday Cacti?](https://gardenerspath.com/plants/succulents/holiday-cactus-types/)
 
-via The Gardener's Path · 2026-12-22, updated 2026-12-26
+via The Gardener's Path · 2026-12-22, updated 2026-12-29
 
 It's confusing trying to figure out the difference between a Christmas, Easter, or Thanksgiving cactus. Sometimes even reputable retailers mislabel these plants because they look so similar. Learn about the different types of holiday cacti most commonly find in stores and how to tell them apart in this guide. Read more.
 
@@ -1192,7 +1310,7 @@ The post [What Those Flattened, Dark-Striped Creatures Crawling Across South Car
 
 ## [11 Vegetables, Herbs, and More to Grow for Christmas Dinner](https://gardenerspath.com/plants/vegetables/christmas-dinner/)
 
-via The Gardener's Path · 2026-12-22, updated 2026-12-26
+via The Gardener's Path · 2026-12-22, updated 2026-12-29
 
 When it’s time to gather with your loved ones for Christmas dinner, you can’t beat the food you grew yourself in your own backyard. With some simple planning, your holiday table can bear the fruits of your garden when snow is on the ground. Learn about 11 delicious foods for your Christmas dinner in this guide.
 
@@ -1404,7 +1522,7 @@ Cooking an extravagant meal with multiple courses is a huge undertaking. Chefs s
 
 ## [What Are Cactus Glochid Spines?](https://gardenerspath.com/plants/succulents/cactus-glochid-spines/)
 
-via The Gardener's Path · 2026-12-20, updated 2026-12-26
+via The Gardener's Path · 2026-12-20, updated 2026-12-29
 
 All cacti are succulents, but not all succulents are cacti. Cacti have sharp, prominent spines that inhibit moisture loss and provide shade and protection for the fleshy stems. Many species also have clusters of smaller spines called glochids. Learn about these small yet troublesome ones so you're not caught unawares.
 
@@ -1518,7 +1636,7 @@ With a full agenda of gathering around the tree to unwrap gifts, you'll want to
 
 ## [How to Save an Overwatered Christmas Cactus](https://gardenerspath.com/plants/succulents/overwatered-christmas-cactus/)
 
-via The Gardener's Path · 2026-12-19, updated 2026-12-26
+via The Gardener's Path · 2026-12-19, updated 2026-12-29
 
 Christmas cactus is a low-maintenance flowering houseplant that thrives in bright, indirect sunlight with low to moderate moisture. Knowing when it is time to water and how much is needed is often challenging. Read on to discover ways to avoid overwatering and get instructions on how to rescue a soggy Christmas cactus.
 
@@ -1642,7 +1760,7 @@ The post [Enjoy CA GROWN Goodness at Husick’s by Forester](https://californiag
 
 ## [How to Grow and Care for Variegated Tiger Aloe](https://gardenerspath.com/plants/succulents/grow-tiger-aloe/)
 
-via The Gardener's Path · 2026-12-18, updated 2026-12-26
+via The Gardener's Path · 2026-12-18, updated 2026-12-29
 
 Tiger aloe is a compact succulent that offers enormous appeal. Learn how to bring it home as a houseplant where it’ll thrive on neglect while still offering beautiful color and an interesting pattern. Or, make it part of a xeriscape where it can spread and fill in a bed or planter. We’ve got the details that you need.
 
@@ -1870,12 +1988,6 @@ Deep among the leaves and branches of a humid forest, an ordinary carpenter ant 
 
 The post [What Those Strange Mushrooms Growing From Louisiana Ants Actually Are](https://ownyardlife.com/what-those-strange-mushrooms-growing-from-louisiana-ants-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
-## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
-
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-22
-
-These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
-
 ## [What Those Strange Parasites Inside Pennsylvania Grass-Carrying Wasps Really Are](https://ownyardlife.com/what-those-strange-parasites-inside-pennsylvania-grass-carrying-wasps-really-are/)
 
 via Yard Life blog · 2026-12-17
@@ -1942,7 +2054,7 @@ The post [The Biggest Mistakes Drivers Make Around Semi-Trucks](https://www.fami
 
 ## [Is Kale an Annual or a Perennial?](https://gardenerspath.com/plants/vegetables/kale-annual-perennial/)
 
-via The Gardener's Path · 2026-12-16, updated 2026-12-26
+via The Gardener's Path · 2026-12-16, updated 2026-12-29
 
 A vegetable garden favorite, kale is a reliable producer of healthy leafy greens. But is this cruciferous vegetable an annual or a perennial? We’ll have to go back to the birds and the bees to fully understand kale’s life cycle. To find out when to expect flowering and seed heads from your kale plants, keep on reading.
 
@@ -2068,7 +2180,7 @@ This summer road trips are trending. An expert from Hertz shares how to save mon
 
 ## [Learn How to Propagate Hellebores](https://gardenerspath.com/how-to/propagation/hellebore/)
 
-via The Gardener's Path · 2026-12-15, updated 2026-12-26
+via The Gardener's Path · 2026-12-15, updated 2026-12-29
 
 The hellebore is an early-blooming perennial that is best known for having nodding flowers that grow through the snow. It is propagated by three methods. Discover what all three methods mean to the home gardener, and which two can be done at home with our guide to understanding hellebore propagation. Read more now.
 
@@ -2109,12 +2221,6 @@ The post [Why I Painted My Brick House Instead of Leaving It “Timeless”](htt
 via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
 
 Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
-
-## [Holiday Travel Stress? A Color Walk Is the Free, No-Tech Way to Reset](https://sunset.com/travel/how-to-do-color-walk)
-
-via Sunset Magazine - Living in the West · 2026-12-15, updated 2026-12-17
-
-Color walks are a fun way to sink into presence, get outside, and connect with your surroundings. Here's how to do one this winter.
 
 ## [This Smart Water Monitor Can Help Alert You to a Burst Pipe This Winter](https://www.familyhandyman.com/article/hydrific-droplet-water-sensor/)
 
@@ -2949,188 +3055,4 @@ In Virginia, hummingbirds often return to the same backyards, gardens, and porch
 [Read more](https://ownyardlife.com/what-hummingbirds-remember-about-the-people-who-feed-them-in-virginia/#more-70999 "What Hummingbirds Remember About the People Who Feed Them in Virginia")
 
 The post [What Hummingbirds Remember About the People Who Feed Them in Virginia](https://ownyardlife.com/what-hummingbirds-remember-about-the-people-who-feed-them-in-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Why Cardinals Keep Attacking Windows Across Pennsylvania Neighborhoods](https://ownyardlife.com/why-cardinals-keep-attacking-windows-across-pennsylvania-neighborhoods/)
-
-via Yard Life blog · 2026-12-08, updated 2026-12-09
-
-Across Pennsylvania, the arrival of spring brings familiar sights to residential neighborhoods. Northern Cardinals sing from flowering trees, visit backyard ...
-
-[Read more](https://ownyardlife.com/why-cardinals-keep-attacking-windows-across-pennsylvania-neighborhoods/#more-70992 "Why Cardinals Keep Attacking Windows Across Pennsylvania Neighborhoods")
-
-The post [Why Cardinals Keep Attacking Windows Across Pennsylvania Neighborhoods](https://ownyardlife.com/why-cardinals-keep-attacking-windows-across-pennsylvania-neighborhoods/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Few Texas Homeowners Know About Mourning Doves and Their Unusual Nesting Spots](https://ownyardlife.com/what-few-texas-homeowners-know-about-mourning-doves-and-their-unusual-nesting-spots/)
-
-via Yard Life blog · 2026-12-08, updated 2026-12-09
-
-Texas homeowners are accustomed to seeing Mourning Doves (Zenaida macroura) walking across driveways, gathering beneath bird feeders, or resting quietly ...
-
-[Read more](https://ownyardlife.com/what-few-texas-homeowners-know-about-mourning-doves-and-their-unusual-nesting-spots/#more-70985 "What Few Texas Homeowners Know About Mourning Doves and Their Unusual Nesting Spots")
-
-The post [What Few Texas Homeowners Know About Mourning Doves and Their Unusual Nesting Spots](https://ownyardlife.com/what-few-texas-homeowners-know-about-mourning-doves-and-their-unusual-nesting-spots/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/)
-
-via Yard Life blog · 2026-12-08, updated 2026-12-09
-
-Across Ohio’s woodlands, gardens, and suburban neighborhoods, small songbirds spend the breeding season carrying insects to hungry chicks hidden inside ...
-
-[Read more](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/#more-70978 "What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests")
-
-The post [What Most Ohio Residents Don’t Know About Birds That Leave Their Eggs in Other Birds’ Nests](https://ownyardlife.com/what-most-ohio-residents-dont-know-about-birds-that-leave-their-eggs-in-other-birds-nests/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/)
-
-via Family Handyman Blog · 2026-12-08, updated 2026-12-29
-
-Wooden nails could be a more sustainable alternative to steel nails. Here's how they work, their pros and cons, and when homeowners can use them.
-
-The post [Are Wooden Nails Worth a Try for Your Next DIY Project?](https://www.familyhandyman.com/article/wooden-nails/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [What Is Fifth Season Gardening? How to Prepare Your Garden for the Season Ahead](https://sunset.com/home-garden/garden-basics/fifth-season-gardening)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
-
-Fifth season gardening isn't tied to a particular month or date on the calendar. It's that transitional window when you should do forgotten tasks.
-
-## [Alex Trebek’s Historic 577-Acre California Ranch Is Going to Auction](https://sunset.com/home-garden/real-estate/alex-trebek-california-ranch-auction)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
-
-Late Jeopardy! host Alex Trebek’s California Ranch went on the market earlier in 2026, and at the end of 2026, it’s going to auction
-
-## [This 1920s Spanish-Style Brentwood House Was Completely Overhauled Without Changing Its Square Footage](https://sunset.com/home-garden/home-tours/spanish-style-brentwood-house-makeover)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
-
-The homeowners of this Brentwood house wanted a comprehensive remodel, but didn’t want to add any square footage.
-
-## [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect Gift for DIYers](https://www.familyhandyman.com/article/ace-dog-tumbler/)
-
-via Family Handyman Blog · 2026-12-08, updated 2026-12-29
-
-The Ace Hardware dog tumbler isn't just a cute cup. It's a charming collectible that dispenses dopamine as you sip away the season!
-
-The post [Move Over, Bear Cup! This Adorable Ace Hardware Tumbler Is a Perfect Gift for DIYers](https://www.familyhandyman.com/article/ace-dog-tumbler/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [These Lights Cost Next to Nothing, But Still Completely Transform Any Room](https://www.familyhandyman.com/article/cheap-lights-transform-any-room/)
-
-via Family Handyman Blog · 2026-12-08, updated 2026-12-29
-
-Your lighting may be affecting your mood and even your relationships. Here’s how to turn a harsh, glaring room into one that feels cozy an inviting.
-
-The post [These Lights Cost Next to Nothing, But Still Completely Transform Any Room](https://www.familyhandyman.com/article/cheap-lights-transform-any-room/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack You’d Never Expect](https://www.familyhandyman.com/article/corkscrew-drywall-hack/)
-
-via Family Handyman Blog · 2026-12-08, updated 2026-12-29
-
-The surprising reason you might be reaching for your wine opener during your next DIY project.
-
-The post [Your Corkscrew Isn’t Just for Wine — Here’s a DIY Drywall Hack You’d Never Expect](https://www.familyhandyman.com/article/corkscrew-drywall-hack/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [California Peony Company: A Flower Farm with Breathtaking Views](https://californiagrown.org/blog/california-peony-company/)
-
-via California Grown · 2026-12-08, updated 2026-12-18
-
-In early June, one Siskiyou County flower farm – California Peony Company – boasts one of the most breathtaking views imaginable. Considering that they’re based in California – a state renowned for its diverse beauty – that’s quite a feat. Imagine over 30,000 peony plants, covered in showy blooms in shades ranging from soft white \[…\]
-
-The post [California Peony Company: A Flower Farm with Breathtaking Views](https://californiagrown.org/blog/california-peony-company/) appeared first on [California Grown](https://californiagrown.org).
-
-## [Why Is Everyone Drinking Their Dessert Now?](https://sunset.com/food-wine/wine-pairings/sweet-cocktails-trend)
-
-via Sunset Magazine - Living in the West · 2026-12-08, updated 2026-12-13
-
-Sweet cocktails are the latest drink trend. Bartenders share why they're crafting dessert-inspired drinks right now.
-
-## [What Those Giant Green Leaf-Like Insects Hiding in Florida Trees Actually Are](https://ownyardlife.com/what-those-giant-green-leaf-like-insects-hiding-in-florida-trees-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-A large green shape resting among Florida’s leaves can sometimes look so much like part of the plant that it ...
-
-[Read more](https://ownyardlife.com/what-those-giant-green-leaf-like-insects-hiding-in-florida-trees-actually-are/#more-70971 "What Those Giant Green Leaf-Like Insects Hiding in Florida Trees Actually Are")
-
-The post [What Those Giant Green Leaf-Like Insects Hiding in Florida Trees Actually Are](https://ownyardlife.com/what-those-giant-green-leaf-like-insects-hiding-in-florida-trees-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those White Fuzzy Ant-Like Insects Wandering Across Arizona Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-arizona-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Something that looks like a loose piece of white cotton can occasionally be seen moving across the dry ground in ...
-
-[Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-arizona-actually-are/#more-70964 "What Those White Fuzzy Ant-Like Insects Wandering Across Arizona Actually Are")
-
-The post [What Those White Fuzzy Ant-Like Insects Wandering Across Arizona Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-arizona-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Balloon-Like Beetles Crawling Across California Deserts Actually Are](https://ownyardlife.com/what-those-strange-balloon-like-beetles-crawling-across-california-deserts-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Something unusual can appear on the sandy ground of California’s deserts, especially when the surrounding vegetation begins to show signs ...
-
-[Read more](https://ownyardlife.com/what-those-strange-balloon-like-beetles-crawling-across-california-deserts-actually-are/#more-70957 "What Those Strange Balloon-Like Beetles Crawling Across California Deserts Actually Are")
-
-The post [What Those Strange Balloon-Like Beetles Crawling Across California Deserts Actually Are](https://ownyardlife.com/what-those-strange-balloon-like-beetles-crawling-across-california-deserts-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Long-Legged Flies Appearing in Michigan During Winter Actually Are](https://ownyardlife.com/what-those-long-legged-flies-appearing-in-michigan-during-winter-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-On a mild winter afternoon in Michigan, something unusual may appear around a porch light, a basement window, or the ...
-
-[Read more](https://ownyardlife.com/what-those-long-legged-flies-appearing-in-michigan-during-winter-actually-are/#more-70950 "What Those Long-Legged Flies Appearing in Michigan During Winter Actually Are")
-
-The post [What Those Long-Legged Flies Appearing in Michigan During Winter Actually Are](https://ownyardlife.com/what-those-long-legged-flies-appearing-in-michigan-during-winter-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Strange Winter Insects Appearing in Wisconsin Forests Actually Are](https://ownyardlife.com/what-those-strange-winter-insects-appearing-in-wisconsin-forests-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Winter in Wisconsin usually brings a familiar kind of silence to the woods. Leaves have fallen, many birds have moved ...
-
-[Read more](https://ownyardlife.com/what-those-strange-winter-insects-appearing-in-wisconsin-forests-actually-are/#more-70943 "What Those Strange Winter Insects Appearing in Wisconsin Forests Actually Are")
-
-The post [What Those Strange Winter Insects Appearing in Wisconsin Forests Actually Are](https://ownyardlife.com/what-those-strange-winter-insects-appearing-in-wisconsin-forests-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Scorpion-Like Bugs Crawling Around Pennsylvania in Winter Actually Are](https://ownyardlife.com/what-those-tiny-scorpion-like-bugs-crawling-around-pennsylvania-in-winter-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Winter walks in Pennsylvania can reveal things that would be easy to miss during the warmer months. Beneath bare hardwood ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-scorpion-like-bugs-crawling-around-pennsylvania-in-winter-actually-are/#more-70936 "What Those Tiny Scorpion-Like Bugs Crawling Around Pennsylvania in Winter Actually Are")
-
-The post [What Those Tiny Scorpion-Like Bugs Crawling Around Pennsylvania in Winter Actually Are](https://ownyardlife.com/what-those-tiny-scorpion-like-bugs-crawling-around-pennsylvania-in-winter-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Unusual Wingless Bugs Emerging in New York During Winter Actually Are](https://ownyardlife.com/what-those-unusual-wingless-bugs-emerging-in-new-york-during-winter-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Finding an unfamiliar insect crawling across snow in New York can be surprising enough. Finding one with an elongated snout, ...
-
-[Read more](https://ownyardlife.com/what-those-unusual-wingless-bugs-emerging-in-new-york-during-winter-actually-are/#more-70930 "What Those Unusual Wingless Bugs Emerging in New York During Winter Actually Are")
-
-The post [What Those Unusual Wingless Bugs Emerging in New York During Winter Actually Are](https://ownyardlife.com/what-those-unusual-wingless-bugs-emerging-in-new-york-during-winter-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Black Bugs Jumping on Virginia Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-virginia-snow-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-A winter walk in Virginia can look very different depending on where it takes place. In the Blue Ridge Mountains, ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-virginia-snow-actually-are/#more-70923 "What Those Tiny Black Bugs Jumping on Virginia Snow Actually Are")
-
-The post [What Those Tiny Black Bugs Jumping on Virginia Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-virginia-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-illinois-snow-actually-are/)
-
-via Yard Life blog · 2026-12-08
-
-Winter in Illinois does not always end with a clean transition into spring. One week, neighborhoods may be covered in ...
-
-[Read more](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-illinois-snow-actually-are/#more-70916 "What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are")
-
-The post [What Those Tiny Black Bugs Jumping on Illinois Snow Actually Are](https://ownyardlife.com/what-those-tiny-black-bugs-jumping-on-illinois-snow-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

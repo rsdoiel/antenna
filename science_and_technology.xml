@@ -5,16 +5,220 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>29 Dec 26 06:56 -0800</lastBuildDate>
+    <lastBuildDate>30 Dec 26 07:02 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Less power, less complexity, less latency: Lambda sings praise for CPO switching</title>
+      <link>https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365</link>
+      <description>
+        <![CDATA[OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech]]>
+      </description>
+      <source:markdown>OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia&#39;s co-packaged optical switching tech</source:markdown>
+      <dc:creator>Tobias Mann</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1683874&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318365</guid>
+      <category>networks</category>
+      <pubDate>Wed, 30 Dec 2026 13:11:00 +0000</pubDate>
+    </item>    <item>
+      <title>Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia</title>
+      <link>https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/</link>
+      <description>
+        <![CDATA[Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise]]>
+      </description>
+      <source:markdown>Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/-aHsE_XJc-2IwsgHB3q5yKmk8V4=/420x240/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg" length="368004" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>MariaDB welcomes AI-assisted contributions, but wants humans accountable</title>
+      <link>https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036</link>
+      <description>
+        <![CDATA[Open source database community takes cues from PostgreSQL as it courts developers]]>
+      </description>
+      <source:markdown>Open source database community takes cues from PostgreSQL as it courts developers</source:markdown>
+      <dc:creator>Lindsay Clark</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317053&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317036</guid>
+      <category>databases</category>
+      <pubDate>Wed, 30 Dec 2026 11:59:00 +0000</pubDate>
+    </item>    <item>
+      <title>Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee</title>
+      <link>https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588</link>
+      <description>
+        <![CDATA[The vision has changed in the last 27 years]]>
+      </description>
+      <source:markdown>The vision has changed in the last 27 years</source:markdown>
+      <dc:creator>Joab Jackson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318592&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318588</guid>
+      <category>networks</category>
+      <pubDate>Wed, 30 Dec 2026 10:41:00 +0000</pubDate>
+    </item>    <item>
+      <title>Many are queued, few are chosen in the scrap for public supercomputer time</title>
+      <link>https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374</link>
+      <description>
+        <![CDATA[Take a number and put your name on the list – yes, it'll be a long wait]]>
+      </description>
+      <source:markdown>Take a number and put your name on the list – yes, it&#39;ll be a long wait</source:markdown>
+      <dc:creator>Abhishek Jadhav</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313444&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5312374</guid>
+      <category>hpc</category>
+      <pubDate>Wed, 30 Dec 2026 09:26:00 +0000</pubDate>
+    </item>    <item>
+      <title>What if time was just an illusion?</title>
+      <link>https://www.npr.org/2026/12/30/nx-s1-6094507/time-clocks-atomic-collisions-expansion-universe</link>
+      <description>
+        <![CDATA[Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart.<br/><br/>Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition.<br/><br/>"And some scientists think time might not even be 'real' — or at least not fundamental," says NPR science correspondent Geoff Brumfiel.<br/><br/>In this encore episode, we revisit a conversation between Brumfiel and Short Wave host Regina G. Barber to bend our brains with his learnings about the true nature of time. <br/><br/>Want to know more about fundamental physics? Email <em>shortwave@npr.org.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+      </description>
+      <source:markdown>Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart.
+
+Time ticks by differently at sea level than it does on a mountaintop. The universe&#39;s expansion slows the passing of time. There are periods of the universe&#39;s existence where time gets twisted beyond recognition.
+
+&#34;And some scientists think time might not even be &#39;real&#39; — or at least not fundamental,&#34; says NPR science correspondent Geoff Brumfiel.
+
+In this encore episode, we revisit a conversation between Brumfiel and Short Wave host Regina G. Barber to bend our brains with his learnings about the true nature of time.
+
+Want to know more about fundamental physics? Email _shortwave@npr.org._
+
+_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
+
+See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
+
+[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/3259b83d-297b-4a10-a7e3-32642f3dfa8e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=3259b83d-297b-4a10-a7e3-32642f3dfa8e&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6094507&#38;p=510351&#38;d=823&#38;size=13178320" length="13178320" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://22a4a0c7-5f81-4018-9e53-12b35bbb27e3</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 30 – Geminids Above the Road to a New Year</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/</guid>
+      <category>APOD</category>
+      <pubDate>Wed, 30 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Counting Down to 2027: Two</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/</link>
+      <description>
+        <![CDATA[A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.]]>
+      </description>
+      <source:markdown>A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/</guid>
+      <category>Earth Observatory</category>
+      <category>Surface Water</category>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Google cries thief as attacker steals code from two AI models</title>
+      <link>https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581</link>
+      <description>
+        <![CDATA[The FBI is reportedly on the case]]>
+      </description>
+      <source:markdown>The FBI is reportedly on the case</source:markdown>
+      <dc:creator>Matt Rosoff</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318585&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318581</guid>
+      <category>cyber-crime</category>
+      <pubDate>Tue, 29 Dec 2026 23:24:30 +0000</pubDate>
+    </item>    <item>
+      <title>Orange FM: an FM radio cartridge for the Game Boy</title>
+      <link>https://www.osnews.com/story/147308/orange-fm-an-fm-radio-cartridge-for-the-game-boy/</link>
+      <description>
+        <![CDATA[I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound directly into the Game Boy’s speaker using a rarely used feature of the Game Boy’s cartridge bus. I call this cartridge “Orange FM”, and I spent nearly two years developing it. There’s much more information on the Orange FM website. ↫ Evan Barger The Orange FM is quite well-integrated with the Game Boy&#8217;s hardware, using a feature that, as far as anyone seems to know, was never used by any official cartridge; you can send mono audio to the cartridge connector, which is then mixed with the Game Boy&#8217;s hardware and output by the device itself. I has a wide-enough band to be useful in most countries. You can buy a ready-made Orange FM, or build your own.]]>
+      </description>
+      <source:markdown>I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound directly into the Game Boy’s speaker using a rarely used feature of the Game Boy’s cartridge bus. I call this cartridge “Orange FM”, and I spent nearly two years developing it. There’s much more information on the Orange FM website. ↫ Evan Barger The Orange FM is quite well-integrated with the Game Boy’s hardware, using a feature that, as far as anyone seems to know, was never used by any official cartridge; you can send mono audio to the cartridge connector, which is then mixed with the Game Boy’s hardware and output by the device itself. I has a wide-enough band to be useful in most countries. You can buy a ready-made Orange FM, or build your own.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147308</guid>
+      <category>Hardware</category>
+      <pubDate>Tue, 29 Dec 2026 22:43:17 +0000</pubDate>
+    </item>    <item>
+      <title>NMH BASIC</title>
+      <link>https://www.osnews.com/story/147306/nmh-basic/</link>
+      <description>
+        <![CDATA[I wrote the first version of NMH BASIC in 1994, recycling some parts that I had written in the years 1991..1993. The first version that I wrote in 1994 was a prototype in BASYL-II which I then translated, function by function, to 8086 assembly language. The resulting executable had a size of about 4700 bytes and because the token representation that the interpreter uses internally is quite efficient, you could do interesting things with NMH BASIC in as little as 12Kbytes of memory. I had named the interpreter 12K-BASIC initially, but soon learned that others had had that idea before me. ↫ Nils M Holm Neat.]]>
+      </description>
+      <source:markdown>I wrote the first version of NMH BASIC in 1994, recycling some parts that I had written in the years 1991..1993. The first version that I wrote in 1994 was a prototype in BASYL-II which I then translated, function by function, to 8086 assembly language. The resulting executable had a size of about 4700 bytes and because the token representation that the interpreter uses internally is quite efficient, you could do interesting things with NMH BASIC in as little as 12Kbytes of memory. I had named the interpreter 12K-BASIC initially, but soon learned that others had had that idea before me. ↫ Nils M Holm Neat.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147306</guid>
+      <category>Retro computing</category>
+      <pubDate>Tue, 29 Dec 2026 22:34:10 +0000</pubDate>
+    </item>    <item>
+      <title>NASA Awards Program Analysis, Support Services Contract</title>
+      <link>https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/</link>
+      <description>
+        <![CDATA[NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]]]>
+      </description>
+      <source:markdown>NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, \[…\]</source:markdown>
+      <dc:creator>Lauren E. Low</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1076808</guid>
+      <category>Goddard Space Flight Center</category>
+      <category>Langley Research Center</category>
+      <pubDate>Tue, 29 Dec 2026 21:05:59 +0000</pubDate>
+    </item>    <item>
+      <title>&#39;It&#39;s Amazing&#39;: Meet China&#39;s Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult</title>
+      <link>https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/</link>
+      <description>
+        <![CDATA[The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism]]>
+      </description>
+      <source:markdown>The unusual animal, which lives in China&#39;s Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren&#39;t sure what caused the striking discoloration, although they suspect it&#39;s albinism</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/M7_LsUnnq2P99DfRi3KkRt_bmb4=/420x240/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg" length="158374" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:00:54 +0000</pubDate>
+    </item>    <item>
+      <title>AI-free Haiku OS seeing lots of AI-related activity</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553</link>
+      <description>
+        <![CDATA[Plus it has a whole new family of LLM-assisted forks]]>
+      </description>
+      <source:markdown>Plus it has a whole new family of LLM-assisted forks</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318576&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318553</guid>
+      <category>os platforms</category>
+      <pubDate>Tue, 29 Dec 2026 19:58:57 +0000</pubDate>
+    </item>    <item>
+      <title>Anthropic&#39;s A.I. Found 270 Potential Biological &#39;Discoveries.&#39; Now, the Company Will Pay Scientists Up to $100 Million to Test Them</title>
+      <link>https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/</link>
+      <description>
+        <![CDATA[The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry]]>
+      </description>
+      <source:markdown>The newly released Claude Conjectures catalog contains ideas about everything from sharks&#39; sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/F09QwoSSZliCQQ5vfdCi8e50o_c=/420x240/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg" length="1513802" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:38:44 +0000</pubDate>
+    </item>    <item>
+      <title>Dramatic, Colorful Scene in Orion A</title>
+      <link>https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/</link>
+      <description>
+        <![CDATA[Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA&#8217;s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out [&#8230;]]]>
+      </description>
+      <source:markdown>Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1076220</guid>
+      <category>Chandra X-Ray Observatory</category>
+      <pubDate>Tue, 29 Dec 2026 15:23:02 +0000</pubDate>
+    </item>    <item>
+      <title>HPE boss says there&#39;s no AI bubble, just a possible shortage of bottomless money</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461</link>
+      <description>
+        <![CDATA[CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it]]>
+      </description>
+      <source:markdown>CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it</source:markdown>
+      <dc:creator>Paul Kunert</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5317470&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5317461</guid>
+      <category>ai and ml</category>
+      <pubDate>Tue, 29 Dec 2026 14:47:00 +0000</pubDate>
+    </item>    <item>
       <title>More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame</title>
       <link>https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/</link>
       <description>
-        <![CDATA[Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog]]>
+        <![CDATA[Recent storms and high tides have dislodged oil from the S.S. "Jacob Luckenbach," a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog]]>
       </description>
-      <source:markdown>Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog</source:markdown>
+      <source:markdown>Recent storms and high tides have dislodged oil from the S.S. &#34;Jacob Luckenbach,&#34; a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog</source:markdown>
       <enclosure url="https://th-thumbnailer.cdn-si-edu.com/RM1uMJvDVHeHY9ex2eZa3VYv7HE=/420x240/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg" length="3037878" type="image/jpeg" />
       <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/</guid>
       <pubDate>Tue, 29 Dec 2026 14:34:45 +0000</pubDate>
@@ -5707,514 +5911,6 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5315457</guid>
       <category>ai and ml</category>
       <pubDate>Wed, 09 Dec 2026 01:55:55 +0000</pubDate>
-    </item>    <item>
-      <title>Disgruntled Claude user gins up benchmark to nab nerfing AIs</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398</link>
-      <description>
-        <![CDATA[Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies]]>
-      </description>
-      <source:markdown>Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies</source:markdown>
-      <dc:creator>Joab Jackson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315438&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315398</guid>
-      <category>ai and ml</category>
-      <pubDate>Tue, 08 Dec 2026 23:50:58 +0000</pubDate>
-    </item>    <item>
-      <title>Anthropic forbids Claude from being used to conjure hostile math</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434</link>
-      <description>
-        <![CDATA[The math police / They live inside of my head / The math police / They come to me in my bed]]>
-      </description>
-      <source:markdown>The math police / They live inside of my head / The math police / They come to me in my bed</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315442&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315434</guid>
-      <category>ai and ml</category>
-      <pubDate>Tue, 08 Dec 2026 23:42:50 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft grants relief to Outlook users: no forced migration to the web version</title>
-      <link>https://www.osnews.com/story/146554/microsoft-grants-relief-to-outlook-users-no-forced-migration-to-the-web-version/</link>
-      <description>
-        <![CDATA[Quite a few people use Microsoft&#8217;s Outlook email client, either willingly or &#8211; more likely &#8211; because they have to. One thing looming over many Outlook users&#8217; heads is the 2028 deadline when the classic version of Outlook would be retired, forcing everyone onto the new web-based Outlook client. Well, good news: depending on the generosity of your administrator, you can keep using the classic Outlook even after 2028, as Microsoft has removed the deadline. In its documentation covering the migration, the company has changed the wording to make it clear it won&#8217;t force anyone to the new Outlook. You control when and how your organization adopts the opt-out experience. Microsoft won&#8217;t automatically migrate users or change your organization&#8217;s configuration as part of this phase. Users can still switch back to classic Outlook during this stage if needed. ↫ Microsoft&#8217;s documentation It remains to be seen how much this will really mean in reality, though, as the company only commits to supporting classic outlook until 2029. What happens after that remains anyone&#8217;s guess, but I have a feeling this is merely a stay of execution.]]>
-      </description>
-      <source:markdown>Quite a few people use Microsoft’s Outlook email client, either willingly or – more likely – because they have to. One thing looming over many Outlook users’ heads is the 2028 deadline when the classic version of Outlook would be retired, forcing everyone onto the new web-based Outlook client. Well, good news: depending on the generosity of your administrator, you can keep using the classic Outlook even after 2028, as Microsoft has removed the deadline. In its documentation covering the migration, the company has changed the wording to make it clear it won’t force anyone to the new Outlook. You control when and how your organization adopts the opt-out experience. Microsoft won’t automatically migrate users or change your organization’s configuration as part of this phase. Users can still switch back to classic Outlook during this stage if needed. ↫ Microsoft’s documentation It remains to be seen how much this will really mean in reality, though, as the company only commits to supporting classic outlook until 2029. What happens after that remains anyone’s guess, but I have a feeling this is merely a stay of execution.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146554</guid>
-      <category>Microsoft</category>
-      <pubDate>Tue, 08 Dec 2026 23:42:44 +0000</pubDate>
-    </item>    <item>
-      <title>WPA3 support lands in OpenBSD -current</title>
-      <link>https://www.osnews.com/story/146552/wpa3-support-lands-in-openbsd-current/</link>
-      <description>
-        <![CDATA[OpenBSD has been working on adding WPA3 support for a while now, with the first code being offered for testing earlier this year. The patches have been properly tested now, and added to -current. WPA3 support in OpenBSD only supports the secure variant of the standard, and not the outdated insecure one. You can download the latest OpenBSD 8.0 snapshot from any mirror to test it out.]]>
-      </description>
-      <source:markdown>OpenBSD has been working on adding WPA3 support for a while now, with the first code being offered for testing earlier this year. The patches have been properly tested now, and added to -current. WPA3 support in OpenBSD only supports the secure variant of the standard, and not the outdated insecure one. You can download the latest OpenBSD 8.0 snapshot from any mirror to test it out.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146552</guid>
-      <category>OpenBSD</category>
-      <pubDate>Tue, 08 Dec 2026 22:59:01 +0000</pubDate>
-    </item>    <item>
-      <title>NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat</title>
-      <link>https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/</link>
-      <description>
-        <![CDATA[Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day [&#8230;]]]>
-      </description>
-      <source:markdown>Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day \[…\]</source:markdown>
-      <dc:creator>Gerelle Q. Dodson</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1071358</guid>
-      <category>Leadership</category>
-      <category>Artemis</category>
-      <category>Missions</category>
-      <category>Moon Base</category>
-      <pubDate>Tue, 08 Dec 2026 22:09:10 +0000</pubDate>
-    </item>    <item>
-      <title>December 2026 Satellite Puzzler</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</link>
-      <description>
-        <![CDATA[Your challenge is to tell us the location of the satellite image and why it is interesting.]]>
-      </description>
-      <source:markdown>Your challenge is to tell us the location of the satellite image and why it is interesting.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</guid>
-      <category>Earth</category>
-      <category>Earth Observatory</category>
-      <pubDate>Tue, 08 Dec 2026 22:08:54 +0000</pubDate>
-    </item>    <item>
-      <title>Inside the Intel 8087 chip: logarithm algorithms</title>
-      <link>https://www.osnews.com/story/146550/inside-the-intel-8087-chip-logarithm-algorithms/</link>
-      <description>
-        <![CDATA[A few moths ago, Ken Shirriff detailed the Intel 8087&#8217;s floating-point addition and subtraction capabilities, and in today&#8217;s follow-up he moves on to its logarithm algorithms. The 8087 provides two logarithm instructions, the slowest and most complicated of all its instructions. The difficulty is that the logarithm is a transcendental function, so it can&#8217;t be computed with elementary functions, but must be approximated. The challenge for the 8087&#8217;s designers was to develop a highly accurate algorithm that was as fast as possible given the hardware at the time. They developed a complicated hybrid algorithm based on an efficient technique called CORDIC, combined with a rational polynomial approximation that dramatically improves the accuracy. ↫ Ken Shirriff Those die shots never get old.]]>
-      </description>
-      <source:markdown>A few moths ago, Ken Shirriff detailed the Intel 8087’s floating-point addition and subtraction capabilities, and in today’s follow-up he moves on to its logarithm algorithms. The 8087 provides two logarithm instructions, the slowest and most complicated of all its instructions. The difficulty is that the logarithm is a transcendental function, so it can’t be computed with elementary functions, but must be approximated. The challenge for the 8087’s designers was to develop a highly accurate algorithm that was as fast as possible given the hardware at the time. They developed a complicated hybrid algorithm based on an efficient technique called CORDIC, combined with a rational polynomial approximation that dramatically improves the accuracy. ↫ Ken Shirriff Those die shots never get old.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146550</guid>
-      <category>Intel</category>
-      <pubDate>Tue, 08 Dec 2026 22:07:57 +0000</pubDate>
-    </item>    <item>
-      <title>Solaris 11.4 SRU97 released</title>
-      <link>https://www.osnews.com/story/146548/solaris-11-4-sru97-released/</link>
-      <description>
-        <![CDATA[The Solaris branch for paying customers has been updated to SRU 97, and as you can imagine, this latest update focuses quite clearly on security and compliance. OpenSSL and OpenSSH have been updated to versions 3.5 and 10.6 respectively, which both come with a number of post-quantum cryptography updates, a topic that this release focuses on as Oracle is upgrading Solaris across its stack to support post-quantum cryptography. Solaris SRU 97 also adds even more granularity to libucrypto, so that administrators can enable or disable specific cryptographic algorithms for specific actions. This update also brings configurable SMB TCP keepalive intervals, improvements to Stateless Address Autoconfiguration for IPv6, updated timezone information, and more. Of course, a whole slew of open source package have also ben updated to their latest or at the least more recent versions.]]>
-      </description>
-      <source:markdown>The Solaris branch for paying customers has been updated to SRU 97, and as you can imagine, this latest update focuses quite clearly on security and compliance. OpenSSL and OpenSSH have been updated to versions 3.5 and 10.6 respectively, which both come with a number of post-quantum cryptography updates, a topic that this release focuses on as Oracle is upgrading Solaris across its stack to support post-quantum cryptography. Solaris SRU 97 also adds even more granularity to libucrypto, so that administrators can enable or disable specific cryptographic algorithms for specific actions. This update also brings configurable SMB TCP keepalive intervals, improvements to Stateless Address Autoconfiguration for IPv6, updated timezone information, and more. Of course, a whole slew of open source package have also ben updated to their latest or at the least more recent versions.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146548</guid>
-      <category>Solaris</category>
-      <pubDate>Tue, 08 Dec 2026 22:01:30 +0000</pubDate>
-    </item>    <item>
-      <title>Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days</title>
-      <link>https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419</link>
-      <description>
-        <![CDATA[Record-setting year for Redmond's security flaws]]>
-      </description>
-      <source:markdown>Record-setting year for Redmond&#39;s security flaws</source:markdown>
-      <dc:creator>Jessica Lyons</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315423&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315419</guid>
-      <category>patches</category>
-      <pubDate>Tue, 08 Dec 2026 21:46:25 +0000</pubDate>
-    </item>    <item>
-      <title>Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima</title>
-      <link>https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/</link>
-      <description>
-        <![CDATA[Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker]]>
-      </description>
-      <source:markdown>Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/JoW-Avp5IPidPdXP9XHa-wh9vYA=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/8b/1a/8b1a2b2b-0b47-447b-9ded-87ede57ead1b/gettyimages-2245889199.jpg" length="138150" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/</guid>
-      <pubDate>Tue, 08 Dec 2026 21:20:30 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Selects First Vendors for Space Weather Constellation</title>
-      <link>https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/</link>
-      <description>
-        <![CDATA[The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]]]>
-      </description>
-      <source:markdown>The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful \[…\]</source:markdown>
-      <dc:creator>Jennifer M. Dooren</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1071361</guid>
-      <category>Missions</category>
-      <category>Geospace Dynamics Constellation (GDC)</category>
-      <category>Goddard Space Flight Center</category>
-      <category>Heliophysics Division</category>
-      <category>Living With a Star Program</category>
-      <category>Science Mission Directorate</category>
-      <pubDate>Tue, 08 Dec 2026 21:00:31 +0000</pubDate>
-    </item>    <item>
-      <title>LibreOffice downloads and donations surge as Europe grows wary of US tech</title>
-      <link>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</link>
-      <description>
-        <![CDATA[Maybe threats, tariffs, and capricious policies aren't great for business]]>
-      </description>
-      <source:markdown>Maybe threats, tariffs, and capricious policies aren&#39;t great for business</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=233237&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315394</guid>
-      <category>software</category>
-      <pubDate>Tue, 08 Dec 2026 20:42:00 +0000</pubDate>
-    </item>    <item>
-      <title>DoJ adds Megaspeed associate to Supermicro chip smuggling case</title>
-      <link>https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388</link>
-      <description>
-        <![CDATA[Shuwei 'Sam' Shao allegedly helped Megaspeed procure Nvidia GPU-equipped servers and arrange their shipment to China]]>
-      </description>
-      <source:markdown>Shuwei &#39;Sam&#39; Shao allegedly helped Megaspeed procure Nvidia GPU-equipped servers and arrange their shipment to China</source:markdown>
-      <dc:creator>Brandon Vigliarolo</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315404&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315388</guid>
-      <category>legal</category>
-      <pubDate>Tue, 08 Dec 2026 20:11:00 +0000</pubDate>
-    </item>    <item>
-      <title>After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style</title>
-      <link>https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/</link>
-      <description>
-        <![CDATA[The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral's spirit fresh]]>
-      </description>
-      <source:markdown>The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral&#39;s spirit fresh</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Ry6C1swbRCVlpFDs_hIwZR4lpRE=/420x240/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/57/3c/573c2453-01d3-48b4-a547-26e43c889b75/gettyimages-2308127722.jpg" length="214023" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:08:01 +0000</pubDate>
-    </item>    <item>
-      <title>Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic</title>
-      <link>https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371</link>
-      <description>
-        <![CDATA[Here's hoping you're in a kernel update-level holiday lull right about now]]>
-      </description>
-      <source:markdown>Here&#39;s hoping you&#39;re in a kernel update-level holiday lull right about now</source:markdown>
-      <dc:creator>Brandon Vigliarolo</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=255452&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315371</guid>
-      <category>security</category>
-      <pubDate>Tue, 08 Dec 2026 18:46:00 +0000</pubDate>
-    </item>    <item>
-      <title>A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures</title>
-      <link>https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/</link>
-      <description>
-        <![CDATA[Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current "super" El Niño. They've documented only eight individuals of this species in the state]]>
-      </description>
-      <source:markdown>Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current &#34;super&#34; El Niño. They&#39;ve documented only eight individuals of this species in the state</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/SpTuyW5GES42cFrBKUxg2Pn26LM=/420x240/filters:focal(719x431:720x432)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a4/e8/a4e8f8e7-8ac4-479c-9d2d-e23328b5432b/hydrophis_platurus_32924548.jpg" length="192344" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/</guid>
-      <pubDate>Tue, 08 Dec 2026 18:43:18 +0000</pubDate>
-    </item>    <item>
-      <title>SQLite 3.55.0 ends the database&#39;s entirely human-written run</title>
-      <link>https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367</link>
-      <description>
-        <![CDATA[Creator turns to coding assistants as AI-generated bug reports swamp small team]]>
-      </description>
-      <source:markdown>Creator turns to coding assistants as AI-generated bug reports swamp small team</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=230541&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315367</guid>
-      <category>databases</category>
-      <pubDate>Tue, 08 Dec 2026 18:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’</title>
-      <link>https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/</link>
-      <description>
-        <![CDATA[Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]]]>
-      </description>
-      <source:markdown>Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/</guid>
-      <category>Mars 2020</category>
-      <category>Perseverance (Rover)</category>
-      <category>Photojournal</category>
-      <pubDate>Tue, 08 Dec 2026 18:04:11 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s IMAP Reveals New Structures at Solar System’s Edge</title>
-      <link>https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/</link>
-      <description>
-        <![CDATA[Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]]]>
-      </description>
-      <source:markdown>Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/</guid>
-      <category>Heliophysics</category>
-      <category>Heliophysics Division</category>
-      <category>Heliosphere</category>
-      <category>IMAP (Interstellar Mapping and Acceleration Probe)</category>
-      <category>The Sun</category>
-      <pubDate>Tue, 08 Dec 2026 18:00:51 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region</title>
-      <link>https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/</link>
-      <description>
-        <![CDATA[Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]]]>
-      </description>
-      <source:markdown>Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/</guid>
-      <category>Mars 2020</category>
-      <category>Perseverance (Rover)</category>
-      <category>Photojournal</category>
-      <pubDate>Tue, 08 Dec 2026 17:50:34 +0000</pubDate>
-    </item>    <item>
-      <title>Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia</title>
-      <link>https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/</link>
-      <description>
-        <![CDATA[Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]]]>
-      </description>
-      <source:markdown>Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/</guid>
-      <category>Mars 2020</category>
-      <category>Perseverance (Rover)</category>
-      <category>Photojournal</category>
-      <pubDate>Tue, 08 Dec 2026 17:49:50 +0000</pubDate>
-    </item>    <item>
-      <title>LLMs are driving Lisp OS experimentation</title>
-      <link>https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291</link>
-      <description>
-        <![CDATA[Claude and kin lend a hand to computing's more unconventional projects]]>
-      </description>
-      <source:markdown>Claude and kin lend a hand to computing&#39;s more unconventional projects</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315305&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315291</guid>
-      <category>software</category>
-      <pubDate>Tue, 08 Dec 2026 17:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion</title>
-      <link>https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353</link>
-      <description>
-        <![CDATA[Security biz insists customer data is safe, but questions remain over blanket license revocation]]>
-      </description>
-      <source:markdown>Security biz insists customer data is safe, but questions remain over blanket license revocation</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5294333&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315353</guid>
-      <category>security</category>
-      <pubDate>Tue, 08 Dec 2026 16:46:00 +0000</pubDate>
-    </item>    <item>
-      <title>Scientists Flew a Drone Through Whale Blows to Collect the Creatures&#39; Snot. It&#39;s a Promising New Way to Sample the Animals&#39; DNA</title>
-      <link>https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/</link>
-      <description>
-        <![CDATA[The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Most of the time, scientists need to pull a tiny chunk of skin and blubber to study the marine mammals' DNA]]>
-      </description>
-      <source:markdown>The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Most of the time, scientists need to pull a tiny chunk of skin and blubber to study the marine mammals&#39; DNA</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/Ho7JTOofJ4ONf2qx-QFmQtatJYg=/420x240/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg" length="3790258" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/</guid>
-      <pubDate>Tue, 08 Dec 2026 16:20:08 +0000</pubDate>
-    </item>    <item>
-      <title>Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</title>
-      <link>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</link>
-      <description>
-        <![CDATA[Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]]]>
-      </description>
-      <source:markdown>Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following \[…\]</source:markdown>
-      <dc:creator>NVIDIA Writers</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.nvidia.com/?p=100538</guid>
-      <category>AI</category>
-      <category>Agentic AI</category>
-      <category>DGX Spark</category>
-      <category>Dynamo</category>
-      <category>Nemotron</category>
-      <category>NVIDIA RTX</category>
-      <category>OpenShell</category>
-      <category>RTX Spark</category>
-      <pubDate>Tue, 08 Dec 2026 16:12:03 +0000</pubDate>
-    </item>    <item>
-      <title>AI companies are trying to avoid scrutiny by banning benchmark tests</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175</link>
-      <description>
-        <![CDATA[Academic researchers say the prevalence of benchmark gag clauses has surged]]>
-      </description>
-      <source:markdown>Academic researchers say the prevalence of benchmark gag clauses has surged</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=236564&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315175</guid>
-      <category>ai and ml</category>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>It’s not the speed, it’s the direction</title>
-      <link>https://publicai.substack.com/p/its-not-the-speed-its-the-direction</link>
-      <description>
-        <![CDATA[Rethinking AI &#8220;progress&#8221; on our own terms]]>
-      </description>
-      <source:markdown>Rethinking AI “progress” on our own terms</source:markdown>
-      <dc:creator>B Cavello</dc:creator>
-      <enclosure url="https://substack-post-media.s3.amazonaws.com/public/images/3e544b8a-7426-4436-a232-0905beb41817_1200x630.png" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://publicai.substack.com/p/its-not-the-speed-its-the-direction</guid>
-      <pubDate>Tue, 08 Dec 2026 15:37:29 +0000</pubDate>
-    </item>    <item>
-      <title>Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?</title>
-      <link>https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/</link>
-      <description>
-        <![CDATA[Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years]]>
-      </description>
-      <source:markdown>Researchers think it&#39;s highly unlikely that the wallabies swam to Indonesia&#39;s Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/5Lelu65uGxmN35pK5o-TbxCooFk=/420x240/filters:focal(590x332:591x333)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/c7/5dc72c95-5c4f-4390-bacb-254db1793317/wallaby_-_newsroom.jpg" length="123586" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/</guid>
-      <pubDate>Tue, 08 Dec 2026 15:06:36 +0000</pubDate>
-    </item>    <item>
-      <title>Oak Ridge motor gives rare earth magnets the brush-off</title>
-      <link>https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276</link>
-      <description>
-        <![CDATA[Wireless power system promises a smaller design with fewer parts to wear out]]>
-      </description>
-      <source:markdown>Wireless power system promises a smaller design with fewer parts to wear out</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5294457&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315276</guid>
-      <category>science</category>
-      <pubDate>Tue, 08 Dec 2026 14:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>Brussels slaps AWS and Azure with cloud gatekeeper status</title>
-      <link>https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268</link>
-      <description>
-        <![CDATA[Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in]]>
-      </description>
-      <source:markdown>Hyperscalers given six months to comply with Digital Markets Act as EU takes aim at vendor lock-in</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315283&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315268</guid>
-      <category>paas and iaas</category>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Raspberry Pi can now enter suspended animation</title>
-      <link>https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242</link>
-      <description>
-        <![CDATA[Can we set a wake-up call for when RAM prices go down?]]>
-      </description>
-      <source:markdown>Can we set a wake-up call for when RAM prices go down?</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=237745&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315242</guid>
-      <category>personal tech</category>
-      <pubDate>Tue, 08 Dec 2026 13:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Alpine Linux lets AI-assisted code climb aboard</title>
-      <link>https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100</link>
-      <description>
-        <![CDATA[New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban]]>
-      </description>
-      <source:markdown>New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5306598&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315100</guid>
-      <category>os platforms</category>
-      <pubDate>Tue, 08 Dec 2026 12:29:00 +0000</pubDate>
-    </item>    <item>
-      <title>Alpine Linux gives the all clear for AI-assisted code</title>
-      <link>https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100</link>
-      <description>
-        <![CDATA[New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban]]>
-      </description>
-      <source:markdown>New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban</source:markdown>
-      <dc:creator>Liam Proven</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5306598&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315100</guid>
-      <category>os platforms</category>
-      <pubDate>Tue, 08 Dec 2026 12:29:00 +0000</pubDate>
-    </item>    <item>
-      <title>ECC you later: SAP users prepare to sail past 2027 support deadline</title>
-      <link>https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236</link>
-      <description>
-        <![CDATA[Paying a bit more for support beats botching a mammoth migration, says user group chief]]>
-      </description>
-      <source:markdown>Paying a bit more for support beats botching a mammoth migration, says user group chief</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5310922&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315236</guid>
-      <category>databases</category>
-      <pubDate>Tue, 08 Dec 2026 11:52:50 +0000</pubDate>
-    </item>    <item>
-      <title>UK gives social media giants until May 26 to boot out under-16s</title>
-      <link>https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248</link>
-      <description>
-        <![CDATA[Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too]]>
-      </description>
-      <source:markdown>Discord and Pinterest among platforms facing restrictions, with many adults set to undergo age checks too</source:markdown>
-      <dc:creator>Carly Page</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=247910&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315248</guid>
-      <category>public sector</category>
-      <pubDate>Tue, 08 Dec 2026 11:03:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK hopes energy storage projects will knock billions off bills</title>
-      <link>https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036</link>
-      <description>
-        <![CDATA[A mix of schemes will be filled with renewable power, then discharged as needed]]>
-      </description>
-      <source:markdown>A mix of schemes will be filled with renewable power, then discharged as needed</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=252577&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315036</guid>
-      <category>on-prem</category>
-      <pubDate>Tue, 08 Dec 2026 10:15:00 +0000</pubDate>
-    </item>    <item>
-      <title>Doctor and open source advocate dumped from NHS project over critical social media posts</title>
-      <link>https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278</link>
-      <description>
-        <![CDATA[Freelancer needed Subject Access Request to learn why his work ended, and quango still isn't saying who made the call]]>
-      </description>
-      <source:markdown>Freelancer needed Subject Access Request to learn why his work ended, and quango still isn&#39;t saying who made the call</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314911&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314278</guid>
-      <category>public sector</category>
-      <pubDate>Tue, 08 Dec 2026 09:04:00 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/</guid>
-      <category>APOD</category>
-      <pubDate>Tue, 08 Dec 2026 08:16:43 +0000</pubDate>
-    </item>    <item>
-      <title>Trouble hearing in a crowd? You might have ‘hidden’ hearing loss</title>
-      <link>https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise</link>
-      <description>
-        <![CDATA[Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer <a href="https://www.npr.org/people/985775371/berly-mccoy"target="_blank"   >Berly McCoy</a> reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime. <br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="http://lnk.to/7ntqvh"target="_blank"   ><strong>inner monologues</strong></a><strong>. </strong><br/><br/><em>Interested in more health science? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer [Berly McCoy](https://www.npr.org/people/985775371/berly-mccoy) reports on researchers’ efforts to uncover the cause of this type of hearing loss, potential solutions and what you can do to protect your hearing in the meantime.
-
-**If you liked this episode, check out our episode on** [**inner monologues**](http://lnk.to/7ntqvh) **.**
-
-_Interested in more health science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-5958014&#38;p=510351&#38;d=789&#38;size=12636205" length="12636205" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://31553202-0c16-419f-8065-abc5c0e676e2</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’</title>
-      <link>https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202</link>
-      <description>
-        <![CDATA[Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down]]>
-      </description>
-      <source:markdown>Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=250177&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315202</guid>
-      <category>security</category>
-      <pubDate>Tue, 08 Dec 2026 07:53:55 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Nancy Grace Roman Space Telescope already works really, really, well</title>
-      <link>https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189</link>
-      <description>
-        <![CDATA[First set of snaps come during calibration of L2 observatory]]>
-      </description>
-      <source:markdown>First set of snaps come during calibration of L2 observatory</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315195&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315189</guid>
-      <category>science</category>
-      <pubDate>Tue, 08 Dec 2026 06:14:56 +0000</pubDate>
-    </item>    <item>
-      <title>Korea’s national AI datacenter cracked through an insecure Nvidia driver</title>
-      <link>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</link>
-      <description>
-        <![CDATA[Hypervisor breached, and guest VMs started to do odd things at NHN Cloud]]>
-      </description>
-      <source:markdown>Hypervisor breached, and guest VMs started to do odd things at NHN Cloud</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315184&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315179</guid>
-      <category>security</category>
-      <pubDate>Tue, 08 Dec 2026 01:44:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

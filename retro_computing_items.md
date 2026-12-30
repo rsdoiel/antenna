@@ -1,24 +1,48 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Sun, 27 Dec 2026 22:00:58 GMT
+pubDate: Wed, 30 Dec 2026 14:38:23 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Tue, 29 Dec 2026 14:56:55 GMT
-itemCount: 46
+dateModified: Wed, 30 Dec 2026 15:02:28 GMT
+itemCount: 49
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [Version 3.00 of TimeZones is now available](https://www.riscository.com/2026/timezones-3-00/)
+
+via RiscOS Story · 2026-12-30
+
+Some two years after its last release, when it hit version 2.00, a new version of TimeZones has been released by Kevsoft, aka Kevin Wells. The main reason behind the update is that the application programmer interface (API) provider previously used by the software is no longer active, meaning a new one had to be built into the application. With version 3.00, therefore, the software makes use of the API provided by Time Now. Another change Kevin has made with this version is to increase the number of time zones…
+
+## [Costa GUI for DOS](https://sourceforge.net/p/freedos/news/2026/12/costa-gui-for-dos/)
+
+via FreeDOS News · 2026-12-29
+
+Costa is a small and lightweight application which runs on top of MS-DOS or compatible operating systems. It replaces the DOS-prompt with a clean, user-friendly interface - a so-called GUI (Graphical User Interface). Costa comes packed with a bunch of useful accessories and can be used with or without a mouse. The developer recently released version 2.0, rewritten in Turbo Pascal with some inline Assembly. "Previously, it was written in BASIC, but I wanted to squeeze out more performance and to reduce the system requirements. The size of Costa on disk has been almost cut in half as a result of the rewrite, and it runs noticeably faster." Find it at the [Costa GUI](https://costa.jacobpalm.dk/) website.
+
+## [b.log 2026/12/29 - Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.](https://heyrick.eu/blog/entry/20261229)
+
+via Richard Murray's blog · 2026-12-29
+
+Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.
+
+## [Repositories KIM-1 related](http://retro.hansotten.nl/repositories-kim-1-related/)
+
+via Hans Otten's Retro blog · 2026-12-29
+
+On my github repositories I have added the original commented sources and binaries of chess programs for the KIM-1: Besides the original user interface a front end for a VT100 capable serial TTY terminal has been added, that offers a user friendly input with standard chess notation and a chess board. – MICROCHESS – QCHESS \[…\]
+
 ## [b.log 2026/12/27 - Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.](https://heyrick.eu/blog/entry/20261227)
 
-via Richard Murray's blog · 2026-12-27
+via Richard Murray's blog · 2026-12-27, updated 2026-12-29
 
 Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.
 
 ## [b.log 2026/12/26 - Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!](https://heyrick.eu/blog/entry/20261226)
 
-via Richard Murray's blog · 2026-12-26, updated 2026-12-27
+via Richard Murray's blog · 2026-12-26, updated 2026-12-29
 
 Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!
 
@@ -30,7 +54,7 @@ Jeder, der mit einem halben Auge die RISC OS-Szene verfolgt, wird bemerkt haben:
 
 ## [b.log 2026/12/25 - Christmas Day..., Optimising, Frozen stuff, Anna approves.](https://heyrick.eu/blog/entry/20261225)
 
-via Richard Murray's blog · 2026-12-25, updated 2026-12-27
+via Richard Murray's blog · 2026-12-25, updated 2026-12-29
 
 Christmas Day..., Optimising, Frozen stuff, Anna approves.
 
@@ -167,13 +191,13 @@ Merry Christmas to those of you who celebrate it, and a very happy holiday to al
 
 ## [b.log 2026/12/24 - Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.](https://heyrick.eu/blog/entry/20261224)
 
-via Richard Murray's blog · 2026-12-24, updated 2026-12-27
+via Richard Murray's blog · 2026-12-24, updated 2026-12-29
 
 Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.
 
 ## [R-Comp release two new Pi 5-based systems](https://www.riscository.com/2026/r-comp-two-new-pi-5-systems/)
 
-via RiscOS Story · 2026-12-24
+via RiscOS Story · 2026-12-24, updated 2026-12-30
 
 Describing them as their ‘next generation’ systems, two new computers are now available from R-Comp – both based around the 64-bit Raspberry Pi 5. These machines will be able to run the 64-bit version of RISC OS when it is formally available, but for the moment they run ‘RISC OS Direct for Pi 5’ – the 32-bit version of RISC OS that runs as a user mode program under Linux. Both of the computers are available now – simply pop along to RISC OS Computers for more details, and to…
 
@@ -191,31 +215,31 @@ If you are looking for a last minute Christmas present, R-Comp have released a r
 
 ## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
 
-via Richard Murray's blog · 2026-12-22, updated 2026-12-27
+via Richard Murray's blog · 2026-12-22, updated 2026-12-29
 
 Parrot shower.
 
 ## [Impression finally becomes 32-bit](https://www.riscository.com/2026/impression-becomes-32-bit/)
 
-via RiscOS Story · 2026-12-22, updated 2026-12-24
+via RiscOS Story · 2026-12-22, updated 2026-12-30
 
 A new version of Impression has been released by RISC OS Developments, and it’s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers – because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different ‘editions’ of Impression, none of which ever achieved 32-bit compatibility under their time – because 32-bit RISC OS itself didn’t appear until after CC had…
 
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21, updated 2026-12-27
+via Richard Murray's blog · 2026-12-21, updated 2026-12-29
 
 TeaCompress a little harder, Presents!
 
 ## [Prophet puts customers and suppliers in their place in version 4.16](https://www.riscository.com/2026/prophet-4-16/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-24
+via RiscOS Story · 2026-12-21, updated 2026-12-30
 
 A new version of professional accounting software Prophet is now available from Elesar. Version 4.16 is available as a free update to anyone who has version 3.93 or later from the company – you should have received an updated installer by email – and these are amongst the changes: The customer and supplier databases have gained a new ‘show on map’ button, which can be used to look up their location using Sine Nomine’s Nominatim application. If you sort the ledger, there has been a simple user interface improvement whereby…
 
 ## [Price reduction for older AMCOG titles](https://www.riscository.com/2026/amcog-price-reductions/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-24
+via RiscOS Story · 2026-12-21, updated 2026-12-30
 
 If there are any older titles from AMCOG Games that you haven’t yet added to your games collection, it’s worth taking a look at them now because, as of November 2026, some have been reduced in price. The announcement from Tony Bartram mentioned these titles specifically: CyborgReduced from £9.99 to £4.99, in this game you play a cyborg treasure hunter who has arrived at Castle Cyberdroid in search of ancient treasures. XeroidReduced from £6.99 to £4.99, this game sees you travelling along a perilous hyperspace highway, where any deviation or…
 
@@ -227,7 +251,7 @@ Many thanks to Rob for the scoop on new Prophet release and reminder of the exce
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-27
+via Richard Murray's blog · 2026-12-20, updated 2026-12-29
 
 TeaCompress, Gimp weirdness.
 
@@ -630,37 +654,37 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
 
 ## [FTP for DOS](https://sourceforge.net/p/freedos/news/2026/12/ftp-for-dos/)
 
-via FreeDOS News · 2026-12-19
+via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 FTP2P is a dual-pane fullscreen FTP client for MS-DOS systems. It is developed as a separate utility on top of an mTCP-based source tree, based in part on the original mTCP FTP client by Michael B. Brutman. FTP2P intentionally follows classic DOS filesystem constraints, long filename (LFN) support is not planned. Get the latest version from [FTP2P at GitHub](https://github.com/radozd/ftp2p)
 
 ## [DOS SSH](https://sourceforge.net/p/freedos/news/2026/12/dos-ssh/)
 
-via FreeDOS News · 2026-12-19
+via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 DOSSSH is an SSH terminal for MS-DOS. It runs in 16-bit real mode on a 386 or newer PC, using mTCP and a packet driver. DOSSSH has a narrow purpose. It is an interactive SSH terminal, not a file transfer client, a DOS Unix shell or a general-purpose network suite. No DOS extender is needed. If you use networking on FreeDOS, check out this project. Binaries and source code at the [DOSSSH GitHub](https://github.com/radozd/dosssh)
 
 ## [Free Pascal v3.2.4](https://sourceforge.net/p/freedos/news/2026/12/free-pascal-v324/)
 
-via FreeDOS News · 2026-12-19
+via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 If you're a Pascal programmer, you may be interested in the latest Free Pascal version! Free Pascal 3.2.4 is a minor release of the 3.2.x fixes branch, and contains mostly bug fixes, plus some updates. The main highlights of this version include: \* large number of issue and bug fixes \* fixes to avoid year 2038 problem \* updated translations of compiler messages. Find the DOS binary in the ["Intel x86/i386"](https://www.freepascal.org/docs/download/binary/i386/go32v2/) folder on the [FreePascal website](https://www.freepascal.org/docs/download/)
 
 ## [uMD mouse driver](https://sourceforge.net/p/freedos/news/2026/12/umd-mouse-driver/)
 
-via FreeDOS News · 2026-12-19
+via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 "uMD" is a "micro" Mouse Driver: a small PS/2 mouse driver for DOS systems. Works with PS/2 and serial mice: `UMD` uses the PS/2 mouse port with BIOS support (INT 15h, AH=C2h), and `UMDCOM` uses a serial mouse on COM1 to COM4 that speaks the Microsoft, Logitech, or Mouse Systems protocol. Get the latest version from [uMD on GitHub](https://github.com/vorvek/uMD)
 
 ## [uCDD virtual CD driver](https://sourceforge.net/p/freedos/news/2026/12/ucdd-virtual-cd-driver/)
 
-via FreeDOS News · 2026-12-19
+via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 "uCDD" is a "micro" CD Drive: a virtual CD drive driver for MS-DOS and FreeDOS, with Red Book CD-Audio emulation. It mounts disc images from a local hard disk and plays their CD-Audio through the sound card, mixed with the game's own sound. The developer notes that they "did get help from ChatGPT on various parts of the driver," for those who prefer to avoid AI-generated code. You can find it at [uCDD on GitHub](https://github.com/vorvek/uCDD)
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-27
+via Richard Murray's blog · 2026-12-19, updated 2026-12-29
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -684,13 +708,13 @@ Many thanks to Andy for introducing us to AndroLink. (It's not too late to send 
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-27
+via Richard Murray's blog · 2026-12-17, updated 2026-12-29
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-29
+via Linux Magazine · 2026-12-17, updated 2026-12-30
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
@@ -702,13 +726,13 @@ Many thanks to Sprow for flagging up the latest Desk library release.(It's not t
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-27
+via Richard Murray's blog · 2026-12-16, updated 2026-12-29
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-29
+via Linux Magazine · 2026-12-16, updated 2026-12-30
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
@@ -720,7 +744,7 @@ One of my personal highlights from 2026 has been MPro 10 (with support for Offic
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-29
+via Linux Magazine · 2026-12-14, updated 2026-12-30
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
@@ -732,13 +756,13 @@ Many thanks to Anton Reiser for taking time out from working on a new version of
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-27
+via Richard Murray's blog · 2026-12-12, updated 2026-12-29
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-27
+via Richard Murray's blog · 2026-12-11, updated 2026-12-29
 
 TeaBASIC v0.11.
 
@@ -756,7 +780,7 @@ The next developer fireside chat is saturday night (12th December). It is for an
 
 ## [DosView 1.9](https://sourceforge.net/p/freedos/news/2026/12/dosview-19/)
 
-via FreeDOS News · 2026-12-10, updated 2026-12-19
+via FreeDOS News · 2026-12-10, updated 2026-12-29
 
 DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can read and write lots of common image formats, including BMP, PCX, JPG, JPG 2000, JPG XL, PNG, WEBP, TIFF, GIF, and others. Version 1.9 added support to load JPG XL files. You can find it at the [DosView 1.9](https://github.com/SuperIlu/DosView/releases/tag/v1.9) release page on the DosView GitHub. Thanks, SuperIlu!
 
@@ -768,7 +792,7 @@ Many thanks to Richard Windley (the really small software company) for giving us
 
 ## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
 
-via Linux Magazine · 2026-12-09, updated 2026-12-29
+via Linux Magazine · 2026-12-09, updated 2026-12-30
 
 Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
 
@@ -789,10 +813,4 @@ Many thanks to Raik for something three dimensional. (It's not too late to send 
 via C64 OS Blog · 2026-12-09
 
 ![](https://s3.amazonaws.com/com.c64os.resources/weblog/nescontrollermodpart3/icon-nesmod.jpg) You guys must think I'm obsessed with Nintendo-style game controllers. Well, I kind of am. Maybe it's the fact that I grew up with a C64 and a NES, and the NES controllers were so much better than the C64 joysticks; that could be it. Or it could be that my feeble 45-year-old hands can't use a joystick for more than about 5 minutes before they cramp up like I've got early onset arthritis. This is indeed my third weblog post about NES to C64 Controller mods and conversions. The other two, if you're interested are: NES to C64 Controller Mod NES to C64 Controller, Part 2 They're both fun posts that go into different details. The first is for conversion of an original NES controller with the addition of a switch for the A button function. The second is about conversion of some cheap knock-off NES controllers. These also got a switch, though, in a different place, and also some special wiring to make the START and SELECT buttons programmably readable. Pretty cool. The NES game controller dri. . .
-
-## [RISC OS 'Advent' Calendar 2026 - RISCOSbits brings some 'gadgets' to your Pi](http://www.iconbar.com/comments/rss/news2439.html)
-
-via Icon Bar, RISC OS News · 2026-12-08
-
-Many thanks to Andy for some really useful additions to your Raspberry Pi. (It's not too late to send us yours).
 
