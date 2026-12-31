@@ -5,10 +5,288 @@
     <title><![CDATA[STEM]]></title>
     <description><![CDATA[Science and technology news and blogs.]]></description>
     <link>https://rsdoiel.github.io/antenna/science_and_technology.xml</link>
-    <lastBuildDate>30 Dec 26 07:02 -0800</lastBuildDate>
+    <lastBuildDate>31 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Ladybird browser flies onto Windows</title>
+      <link>https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719</link>
+      <description>
+        <![CDATA[Indie browser hits alpha status and is an alternative to the status quo]]>
+      </description>
+      <source:markdown>Indie browser hits alpha status and is an alternative to the status quo</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318735&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318719</guid>
+      <category>software</category>
+      <pubDate>Thu, 31 Dec 2026 14:09:47 +0000</pubDate>
+    </item>    <item>
+      <title>Pushing 50, Voyager 1 returns to science operations</title>
+      <link>https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713</link>
+      <description>
+        <![CDATA[Veteran probes get ready for a half century since launch]]>
+      </description>
+      <source:markdown>Veteran probes get ready for a half century since launch</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=249462&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318713</guid>
+      <category>science</category>
+      <pubDate>Thu, 31 Dec 2026 14:02:31 +0000</pubDate>
+    </item>    <item>
+      <title>Acorn A3000 finds new life in a modern desktop companion</title>
+      <link>https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707</link>
+      <description>
+        <![CDATA["There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor."]]>
+      </description>
+      <source:markdown>&#34;There&#39;s something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.&#34;</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=195361&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318707</guid>
+      <category>offbeat</category>
+      <pubDate>Thu, 31 Dec 2026 13:44:59 +0000</pubDate>
+    </item>    <item>
+      <title>Ruby 4.1.0 addresses the RAMpocalypse</title>
+      <link>https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658</link>
+      <description>
+        <![CDATA[The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support]]>
+      </description>
+      <source:markdown>The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support</source:markdown>
+      <dc:creator>Joab Jackson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318662&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318658</guid>
+      <category>devops</category>
+      <pubDate>Thu, 31 Dec 2026 12:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>Microsoft Windows woefully behind the times at keeping time</title>
+      <link>https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847</link>
+      <description>
+        <![CDATA[Microsoft serves single-source timekeeping to over a billion devices like it was 1992]]>
+      </description>
+      <source:markdown>Microsoft serves single-source timekeeping to over a billion devices like it was 1992</source:markdown>
+      <dc:creator>Joab Jackson</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5313873&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5313847</guid>
+      <category>offbeat</category>
+      <pubDate>Thu, 31 Dec 2026 11:33:00 +0000</pubDate>
+    </item>    <item>
+      <title>Airbus wings it to French cloud, but leaves plenty of baggage at AWS</title>
+      <link>https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442</link>
+      <description>
+        <![CDATA[Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028]]>
+      </description>
+      <source:markdown>Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028</source:markdown>
+      <dc:creator>Paul Kunert</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5316470&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5316442</guid>
+      <category>paas and iaas</category>
+      <pubDate>Thu, 31 Dec 2026 09:15:00 +0000</pubDate>
+    </item>    <item>
+      <title>Phishers created fake video conference to fool CEO into giving up his password</title>
+      <link>https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643</link>
+      <description>
+        <![CDATA[Be wary when someone asks you to download an update over Telegram]]>
+      </description>
+      <source:markdown>Be wary when someone asks you to download an update over Telegram</source:markdown>
+      <dc:creator>Avram Piltch</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318648&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318643</guid>
+      <category>security</category>
+      <pubDate>Thu, 31 Dec 2026 08:30:00 +0000</pubDate>
+    </item>    <item>
+      <title>APOD: 2026 December 31 – A Year of Launches</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/</link>
+      <description>
+        <![CDATA[APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]]]>
+      </description>
+      <source:markdown>APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year \[…\]</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/</guid>
+      <category>APOD</category>
+      <pubDate>Thu, 31 Dec 2026 05:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>Counting Down to 2027: One</title>
+      <link>https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/</link>
+      <description>
+        <![CDATA[A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”]]>
+      </description>
+      <source:markdown>A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”</source:markdown>
+      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/</guid>
+      <category>Clouds</category>
+      <category>Earth Observatory</category>
+      <category>Landsat 8 / LDCM (Landsat Data Continuity Mission)</category>
+      <category>Topography</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Developer stumbles upon invaluable treasure trove of detailed chip documents</title>
+      <link>https://www.osnews.com/story/147368/developer-stumbles-upon-invaluable-treasure-trove-of-detailed-chip-documents/</link>
+      <description>
+        <![CDATA[Developer gloriouscow, creator of, among other things, the cycle-accurate MartyPC IBM PC/XT/Jr/Tandy emulator, has stumbled upon an absolutely invaluable treasure trove of documentation about a massive number of chips. The documents in question contain incredibly detailed evaluations, studies, and explanations of all kinds of processors and other chips, down to gate-level reverse-engineering analyses, photos taken using electron microscopes, and more. They were all done by the Rome Air Development Center &#8211; so the US Air Force &#8211; and make it possible to create gate-level simulations of many of these chips. The list of documents is incredibly long, and since not all of them have been scanned yet, gloriouscow is going to travel down to the Smithsonian Institute&#8217;s archives in Washington, DC, to scan more of them. They are in the process of uploading the documents to the Internet Archive to save them for posterity. This is possible one of the largest discoveries of its kind, and will provide developers of emulators, simulators, and so on with incredible insights.]]>
+      </description>
+      <source:markdown>Developer gloriouscow, creator of, among other things, the cycle-accurate MartyPC IBM PC/XT/Jr/Tandy emulator, has stumbled upon an absolutely invaluable treasure trove of documentation about a massive number of chips. The documents in question contain incredibly detailed evaluations, studies, and explanations of all kinds of processors and other chips, down to gate-level reverse-engineering analyses, photos taken using electron microscopes, and more. They were all done by the Rome Air Development Center – so the US Air Force – and make it possible to create gate-level simulations of many of these chips. The list of documents is incredibly long, and since not all of them have been scanned yet, gloriouscow is going to travel down to the Smithsonian Institute’s archives in Washington, DC, to scan more of them. They are in the process of uploading the documents to the Internet Archive to save them for posterity. This is possible one of the largest discoveries of its kind, and will provide developers of emulators, simulators, and so on with incredible insights.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147368</guid>
+      <category>Hardware</category>
+      <pubDate>Wed, 30 Dec 2026 22:41:35 +0000</pubDate>
+    </item>    <item>
+      <title>The Hurd moves to typed IPC, adds initial support for UEFI boot</title>
+      <link>https://www.osnews.com/story/147365/the-hurd-moves-to-typed-ipc-adds-initial-support-for-uefi-boot/</link>
+      <description>
+        <![CDATA[The Hurd project has published its latest quarterly report &#8211; almost three months late &#8211; and it opens with a few words on the project&#8217;s &#8220;AI&#8221; policy, namely in that it doesn&#8217;t have one. While they state they won&#8217;t merge &#8220;substantial &#8216;AI&#8217; contributed code&#8221;, they did see developer fix a few bug with &#8220;AI&#8221;. I obviously hope the Hurd remains &#8220;AI&#8221;-free, like, say, Haiku and NetBSD, but we&#8217;ll see where things go from here. Aside from that, Hurd now exclusively uses typed IPC, GNU Mach now runs on rel RISC-V hardware, the partfs translator has been finalised, and work is progressing on adding support for booting from UEFI. Be sure to read the complete report for the remainder of the improvements and changes in the third quarter.]]>
+      </description>
+      <source:markdown>The Hurd project has published its latest quarterly report – almost three months late – and it opens with a few words on the project’s “AI” policy, namely in that it doesn’t have one. While they state they won’t merge “substantial ‘AI’ contributed code”, they did see developer fix a few bug with “AI”. I obviously hope the Hurd remains “AI”-free, like, say, Haiku and NetBSD, but we’ll see where things go from here. Aside from that, Hurd now exclusively uses typed IPC, GNU Mach now runs on rel RISC-V hardware, the partfs translator has been finalised, and work is progressing on adding support for booting from UEFI. Be sure to read the complete report for the remainder of the improvements and changes in the third quarter.</source:markdown>
+      <dc:creator>Thom Holwerda</dc:creator>
+      <guid isPermaLink="false">cid://https://www.osnews.com/?p=147365</guid>
+      <category>OS News</category>
+      <pubDate>Wed, 30 Dec 2026 22:22:40 +0000</pubDate>
+    </item>    <item>
+      <title>In 1968, NASA&#39;s Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew</title>
+      <link>https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/</link>
+      <description>
+        <![CDATA[The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government]]>
+      </description>
+      <source:markdown>The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/l-MojVapkXEQtGQ0d2t9GGIrkX8=/420x240/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/ca/74cab6db-1db9-45c1-a69e-2083cf47f6ee/apollo_8_explosion_closeup.jpg" length="98119" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/</guid>
+      <pubDate>Wed, 30 Dec 2026 20:58:49 +0000</pubDate>
+    </item>    <item>
+      <title>2026 NASA Engineering &#38; Safety Center Honor Awards</title>
+      <link>https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/</link>
+      <description>
+        <![CDATA[NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, [&#8230;]]]>
+      </description>
+      <source:markdown>NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, \[…\]</source:markdown>
+      <dc:creator>Alexandra Walker</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1077081</guid>
+      <category>NASA Engineering and Safety Center</category>
+      <pubDate>Wed, 30 Dec 2026 20:20:27 +0000</pubDate>
+    </item>    <item>
+      <title>Bringing old OSes back to life on modern hardware</title>
+      <link>https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633</link>
+      <description>
+        <![CDATA[Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?]]>
+      </description>
+      <source:markdown>Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?</source:markdown>
+      <dc:creator>Liam Proven</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318640&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318633</guid>
+      <category>on-prem</category>
+      <pubDate>Wed, 30 Dec 2026 20:01:59 +0000</pubDate>
+    </item>    <item>
+      <title>For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill</title>
+      <link>https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/</link>
+      <description>
+        <![CDATA[After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden]]>
+      </description>
+      <source:markdown>After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/i74uqZ1send54UEZ-zp81n5W2wo=/420x240/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/68/13/68135905-e738-4d3d-aeb7-a26e8393a9f2/3gd5bgm.jpg" length="1394267" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:45:10 +0000</pubDate>
+    </item>    <item>
+      <title>NASA’s Artemis III Short Stack Tanking Test Countdown Explained</title>
+      <link>https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/</link>
+      <description>
+        <![CDATA[Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]]]>
+      </description>
+      <source:markdown>Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting \[…\]</source:markdown>
+      <dc:creator>Antonia Jaramillo</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1077054</guid>
+      <category>Artemis</category>
+      <category>Andre Douglas</category>
+      <category>Artemis 3</category>
+      <category>Frank Rubio</category>
+      <category>Kennedy Space Center</category>
+      <category>Randolph J. Bresnik</category>
+      <category>Space Launch System (SLS)</category>
+      <pubDate>Wed, 30 Dec 2026 19:21:39 +0000</pubDate>
+    </item>    <item>
+      <title>TB 26-11: Woven Fabric for Use in a High Oxygen Environment</title>
+      <link>https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/</link>
+      <description>
+        <![CDATA[For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8230;]]]>
+      </description>
+      <source:markdown>For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® \[…\]</source:markdown>
+      <dc:creator>Alexandra Walker</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1077036</guid>
+      <category>NASA Engineering and Safety Center</category>
+      <pubDate>Wed, 30 Dec 2026 19:07:59 +0000</pubDate>
+    </item>    <item>
+      <title>You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus</title>
+      <link>https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/</link>
+      <description>
+        <![CDATA[When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as "foxfire." Researchers figured out a way to recreate the ghostly green glow]]>
+      </description>
+      <source:markdown>When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what&#39;s known as &#34;foxfire.&#34; Researchers figured out a way to recreate the ghostly green glow</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/N5X8uGMKxlpoq4wJG5U-hTfXQrA=/420x240/filters:focal(1024x692:1025x693)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/27/16/2716d0b3-3bcc-4de8-aaab-806b8f4805fb/glowing-wood.jpg" length="391383" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:58:30 +0000</pubDate>
+    </item>    <item>
+      <title>Snowy Chicago</title>
+      <link>https://www.nasa.gov/image-article/snowy-chicago/</link>
+      <description>
+        <![CDATA[A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. [&#8230;]]]>
+      </description>
+      <source:markdown>A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. \[…\]</source:markdown>
+      <dc:creator>HQ Web Team</dc:creator>
+      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1076224</guid>
+      <category>Earth</category>
+      <category>International Space Station (ISS)</category>
+      <pubDate>Wed, 30 Dec 2026 16:33:12 +0000</pubDate>
+    </item>    <item>
+      <title>Two Nazi-Looted 14th-Century Masterpieces Were Almost Sold for $214 Each. Now, They Could Fetch Up to $600,000 Apiece</title>
+      <link>https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/</link>
+      <description>
+        <![CDATA[After a Christie's specialist recognized the misdated panels online, researchers traced them to Sienese master Andrea Vanni and a Jewish family's collection seized during World War II]]>
+      </description>
+      <source:markdown>After a Christie&#39;s specialist recognized the misdated panels online, researchers traced them to Sienese master Andrea Vanni and a Jewish family&#39;s collection seized during World War II</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/FgWDRP2DnJwBXCTcGBLHVG0y0-4=/420x240/filters:focal(2564x1709:2565x1710)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/20/532047c1-5613-481c-9adf-9c7db0a8d281/christies_vanni_panels_with_old_masters_specialist_oliver_rordorf_old_masters_feb_27.jpg" length="5206142" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:12:29 +0000</pubDate>
+    </item>    <item>
+      <title>SpaceX unveils plans to sling satellites at the Moon</title>
+      <link>https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627</link>
+      <description>
+        <![CDATA[Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon]]>
+      </description>
+      <source:markdown>Not content with filling Earth orbit with Starlinks, Musk&#39;s rocketeers want to have a go at the Moon</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=234630&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318627</guid>
+      <category>science</category>
+      <pubDate>Wed, 30 Dec 2026 15:26:56 +0000</pubDate>
+    </item>    <item>
+      <title>A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flocking to It but Still Can&#39;t Identify Its Species</title>
+      <link>https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/</link>
+      <description>
+        <![CDATA[The leading theory is that the far-from-home visitor is a hybrid of a western kingbird and either a tropical or Couch's kingbird]]>
+      </description>
+      <source:markdown>The leading theory is that the far-from-home visitor is a hybrid of a western kingbird and either a tropical or Couch&#39;s kingbird</source:markdown>
+      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/HUgRF9UHYX2lP9hbIghi2VAnNQE=/420x240/filters:focal(1200x1200:1201x1201)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/9a/159a9963-1e5b-4547-9b65-fdc3f40ec293/preferred-bird-by-zs.webp" length="878560" type="image/webp" />
+      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+    </item>    <item>
+      <title>Airport departure board has lost the GPS plot</title>
+      <link>https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595</link>
+      <description>
+        <![CDATA[Chrome wants Windows services while passengers just want to get away]]>
+      </description>
+      <source:markdown>Chrome wants Windows services while passengers just want to get away</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=5318598&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318595</guid>
+      <category>offbeat</category>
+      <pubDate>Wed, 30 Dec 2026 14:40:59 +0000</pubDate>
+    </item>    <item>
+      <title>International Space Station chills out during the holidays</title>
+      <link>https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603</link>
+      <description>
+        <![CDATA[Three spacewalks = one restored cooling loop]]>
+      </description>
+      <source:markdown>Three spacewalks = one restored cooling loop</source:markdown>
+      <dc:creator>Richard Speed</dc:creator>
+      <enclosure url="https://image.theregister.com/?imageId=1589584&#38;width=800" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://www.theregister.com/a/5318603</guid>
+      <category>science</category>
+      <pubDate>Wed, 30 Dec 2026 14:36:40 +0000</pubDate>
+    </item>    <item>
       <title>Less power, less complexity, less latency: Lambda sings praise for CPO switching</title>
       <link>https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365</link>
       <description>
@@ -418,16 +696,16 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
       <category>columnists</category>
       <pubDate>Mon, 28 Dec 2026 08:24:00 +0000</pubDate>
     </item>    <item>
-      <title>What happens to your body under anaesthesia?</title>
+      <title>What happens to your body under anesthesia?</title>
       <link>https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery</link>
       <description>
-        <![CDATA[We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. <a href="https://rwjms.rutgers.edu/people/alopi-patel"target="_blank"   >Alopi Patel</a> as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring. <br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="https://lnk.to/2gUXp3"target="_blank"   ><strong>the science of inner monologues</strong></a><strong>. </strong><br/><br/><em>Interested in more </em><em>medical science?</em><em> Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
+        <![CDATA[We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. <a href="https://rwjms.rutgers.edu/people/alopi-patel"target="_blank"   >Alopi Patel</a> as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all this is occurring. <br/><br/><strong>If you liked this episode, check out our episode on </strong><a href="https://lnk.to/2gUXp3"target="_blank"   ><strong>the science of inner monologues</strong></a><strong>. </strong><br/><br/><em>Interested in more medical science? Email us your question at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><em>.</em><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
       </description>
-      <source:markdown>We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. [Alopi Patel](https://rwjms.rutgers.edu/people/alopi-patel) as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring.
+      <source:markdown>We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. [Alopi Patel](https://rwjms.rutgers.edu/people/alopi-patel) as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all this is occurring.
 
 **If you liked this episode, check out our episode on** [**the science of inner monologues**](https://lnk.to/2gUXp3) **.**
 
-_Interested in more_ _medical science?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+_Interested in more medical science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
 
 _Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
 
@@ -5354,563 +5632,6 @@ The post [How the Librem 5 v2 Smartphone Respects Your Ownership, Privacy, and S
       <guid isPermaLink="false">cid://https://www.theregister.com/a/5315739</guid>
       <category>security</category>
       <pubDate>Thu, 10 Dec 2026 00:08:44 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life</title>
-      <link>https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/</link>
-      <description>
-        <![CDATA[In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]]]>
-      </description>
-      <source:markdown>In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/</guid>
-      <category>Science Activation</category>
-      <pubDate>Wed, 09 Dec 2026 23:16:19 +0000</pubDate>
-    </item>    <item>
-      <title>From space, cloud computing looks like cloud polluting</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712</link>
-      <description>
-        <![CDATA[MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly]]>
-      </description>
-      <source:markdown>MIT researchers use NASA kit to spot emissions from SpaceX&#39;s datacenter power plant - and it&#39;s ugly</source:markdown>
-      <dc:creator>Thomas Claburn</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315719&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315712</guid>
-      <category>ai and ml</category>
-      <pubDate>Wed, 09 Dec 2026 22:45:13 +0000</pubDate>
-    </item>    <item>
-      <title>Installing NetBSD 11.1 on a HP Jornada 680 in 2026</title>
-      <link>https://www.osnews.com/story/146568/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/</link>
-      <description>
-        <![CDATA[There used to be a whole cottage industry of Windows CE-based palmtops, really tiny laptop-like devices with a keyboard and a display. The HP Jornada line is probably one of the better known product series from this old market segment, but old as they may be, they can still run modern operating systems. Case in point: the latest NetBSD release can be installed and run on an HP Jornada 680. I regret to say I found a working HP Jornada 680 (without charger) on eBay for a very reasonable price. So as soon as I took delivery of it I just had to try a NetBSD installation on it. I found this was not straightforward, or at least not AS straightforward as I thought it would be. But, unlike my first attempts at running hpcarm on the HP iPaq 36X0’s I have, eventually I succeeded. ↫ requiem at The BSD Cafe Journal This installation procedure is not for the faint-hearted, as it requires some serious work and quite a few steps. The Jornada 680 was released in 1998 and packs 133 MHz Hitachi SH3 processor with a mere 16MB of RAM, so it&#8217;s not exactly a powerhouse. As the article notes, you can theoretically even get networking and Wi-Fi support working, but chipset support is limited and it&#8217;ll be a hit-or-miss afair. Still, not bad for a 1998 palmtop to be able to run the latest NetBSD release.]]>
-      </description>
-      <source:markdown>There used to be a whole cottage industry of Windows CE-based palmtops, really tiny laptop-like devices with a keyboard and a display. The HP Jornada line is probably one of the better known product series from this old market segment, but old as they may be, they can still run modern operating systems. Case in point: the latest NetBSD release can be installed and run on an HP Jornada 680. I regret to say I found a working HP Jornada 680 (without charger) on eBay for a very reasonable price. So as soon as I took delivery of it I just had to try a NetBSD installation on it. I found this was not straightforward, or at least not AS straightforward as I thought it would be. But, unlike my first attempts at running hpcarm on the HP iPaq 36X0’s I have, eventually I succeeded. ↫ requiem at The BSD Cafe Journal This installation procedure is not for the faint-hearted, as it requires some serious work and quite a few steps. The Jornada 680 was released in 1998 and packs 133 MHz Hitachi SH3 processor with a mere 16MB of RAM, so it’s not exactly a powerhouse. As the article notes, you can theoretically even get networking and Wi-Fi support working, but chipset support is limited and it’ll be a hit-or-miss afair. Still, not bad for a 1998 palmtop to be able to run the latest NetBSD release.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146568</guid>
-      <category>NetBSD</category>
-      <pubDate>Wed, 09 Dec 2026 22:06:40 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Awards Moon Base Transportation Engineering Support Contract</title>
-      <link>https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/</link>
-      <description>
-        <![CDATA[NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [&#8230;]]]>
-      </description>
-      <source:markdown>NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award \[…\]</source:markdown>
-      <dc:creator>Jessica Taveau</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1071952</guid>
-      <category>Moon Base</category>
-      <category>Kennedy Space Center</category>
-      <pubDate>Wed, 09 Dec 2026 21:58:09 +0000</pubDate>
-    </item>    <item>
-      <title>Redox gets Wayland support</title>
-      <link>https://www.osnews.com/story/146566/redox-gets-wayland-support/</link>
-      <description>
-        <![CDATA[Another monthly report from Redox, and once again they backdated their blog post, to 30 November. Anyway, this past month was a busy one for the Rust-based general purpose operating system, bringing Wayland support to Orbital, Redox&#8217; desktop environment, allowing for Wayland applications to run alongside Orbital applications on the same display server. For now, this is limited to GTK 3, but will obviously expand to cover more toolkits in he future. There&#8217;s also improved handling of out-of-memory situations, various kernel deadlock fixes, POSIX poll performance improvements, and much more. Tor is now also available on Redox, thanks to a port of Arti, and package management was improved in several ways, including the ability for ongoing transactions to recover from interruptions. Of course, there&#8217;s also the usual long list of kernel, driver, and relibc fixes and changes.]]>
-      </description>
-      <source:markdown>Another monthly report from Redox, and once again they backdated their blog post, to 30 November. Anyway, this past month was a busy one for the Rust-based general purpose operating system, bringing Wayland support to Orbital, Redox’ desktop environment, allowing for Wayland applications to run alongside Orbital applications on the same display server. For now, this is limited to GTK 3, but will obviously expand to cover more toolkits in he future. There’s also improved handling of out-of-memory situations, various kernel deadlock fixes, POSIX poll performance improvements, and much more. Tor is now also available on Redox, thanks to a port of Arti, and package management was improved in several ways, including the ability for ongoing transactions to recover from interruptions. Of course, there’s also the usual long list of kernel, driver, and relibc fixes and changes.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146566</guid>
-      <category>Redox OS</category>
-      <pubDate>Wed, 09 Dec 2026 21:54:11 +0000</pubDate>
-    </item>    <item>
-      <title>Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure</title>
-      <link>https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704</link>
-      <description>
-        <![CDATA[Thanks, AI]]>
-      </description>
-      <source:markdown>Thanks, AI</source:markdown>
-      <dc:creator>Jessica Lyons</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5299596&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315704</guid>
-      <category>security</category>
-      <pubDate>Wed, 09 Dec 2026 20:52:52 +0000</pubDate>
-    </item>    <item>
-      <title>What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery</title>
-      <link>https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/</link>
-      <description>
-        <![CDATA[At the Whitney Museum of American Art's "artport: A History of Internet Art" exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City]]>
-      </description>
-      <source:markdown>At the Whitney Museum of American Art&#39;s &#34;artport: A History of Internet Art&#34; exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/-cgc73OFyi0gckDznWh_LZprUBw=/420x240/filters:focal(1072x786:1073x787)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/7f/f27f7361-1752-48d5-9a4a-c5356697e845/wmaa188186_26_artport_collage_0713.png" length="3749050" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:50:12 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Upgrades Weather Models for Weeks, Months Ahead</title>
-      <link>https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/</link>
-      <description>
-        <![CDATA[NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.]]>
-      </description>
-      <source:markdown>NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/</guid>
-      <category>Earth</category>
-      <category>Extreme Weather Events</category>
-      <category>Ground Water</category>
-      <category>Weather and Atmospheric Dynamics</category>
-      <pubDate>Wed, 09 Dec 2026 20:41:16 +0000</pubDate>
-    </item>    <item>
-      <title>HTC’s bootloader unlocking service to shut down</title>
-      <link>https://www.osnews.com/story/146564/htcs-bootloader-unlocking-service-to-shut-down/</link>
-      <description>
-        <![CDATA[Remember when HTC made smartphones? They also had a website dedicated to kernel source code, developer information, and most notably, a bootloader unlocking service. Sadly, after 15 years, HTC will be shutting this website, and this the unlocking service, down at the end of the year. A note on the website reads: Service Termination Notice: HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact Customer Support. ↫ Notice on HTCDev.com With bootloader unlocking being under continuous, unrelenting assault for years now, this sadly another loss for consumers the world over. The fact we needed a website to unlock a bootloader is absolutely bonkers in the first place &#8211; it should be a toggle in the settings application, at most &#8211; but now that this is going the way of the dodo too, users re going to be left in the lurch unless someone sets up a third-party service. What hell has this timeline wrought.]]>
-      </description>
-      <source:markdown>Remember when HTC made smartphones? They also had a website dedicated to kernel source code, developer information, and most notably, a bootloader unlocking service. Sadly, after 15 years, HTC will be shutting this website, and this the unlocking service, down at the end of the year. A note on the website reads: Service Termination Notice: HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact Customer Support. ↫ Notice on HTCDev.com With bootloader unlocking being under continuous, unrelenting assault for years now, this sadly another loss for consumers the world over. The fact we needed a website to unlock a bootloader is absolutely bonkers in the first place – it should be a toggle in the settings application, at most – but now that this is going the way of the dodo too, users re going to be left in the lurch unless someone sets up a third-party service. What hell has this timeline wrought.</source:markdown>
-      <dc:creator>Thom Holwerda</dc:creator>
-      <guid isPermaLink="false">cid://https://www.osnews.com/?p=146564</guid>
-      <category>Mobile</category>
-      <pubDate>Wed, 09 Dec 2026 20:24:58 +0000</pubDate>
-    </item>    <item>
-      <title>Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It&#39;s Now Poised to Leave His Family&#39;s Possession for the First Time Ever</title>
-      <link>https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/</link>
-      <description>
-        <![CDATA[The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction]]>
-      </description>
-      <source:markdown>The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/GZCz3sjAwjpTq8wX1SK8RJ6tlIk=/420x240/filters:focal(400x305:401x306)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bd/ccbda604-7417-427c-851d-19b1d5924f5f/n3.jfif" length="109541" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:19:13 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Invites Media to Artemis III Short Stack Tanking Test</title>
-      <link>https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/</link>
-      <description>
-        <![CDATA[Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core [&#8230;]]]>
-      </description>
-      <source:markdown>Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core \[…\]</source:markdown>
-      <dc:creator>Lauren E. Low</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1071817</guid>
-      <category>Artemis 3</category>
-      <category>Artemis</category>
-      <category>Missions</category>
-      <category>Space Launch System (SLS)</category>
-      <pubDate>Wed, 09 Dec 2026 19:47:42 +0000</pubDate>
-    </item>    <item>
-      <title>NASA’s Chandra Confirms Record-Breaking Black Hole Pair</title>
-      <link>https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/</link>
-      <description>
-        <![CDATA[Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]]]>
-      </description>
-      <source:markdown>Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/</guid>
-      <category>Astrophysics</category>
-      <category>Black Holes</category>
-      <category>Chandra X-Ray Observatory</category>
-      <category>Galaxies, Stars, &#38; Black Holes</category>
-      <category>Marshall Astrophysics</category>
-      <category>Marshall Space Flight Center</category>
-      <category>Supermassive Black Holes</category>
-      <category>The Universe</category>
-      <pubDate>Wed, 09 Dec 2026 19:46:11 +0000</pubDate>
-    </item>    <item>
-      <title>Texas A&#38;M University Opens Space Institute Near NASA Johnson</title>
-      <link>https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/</link>
-      <description>
-        <![CDATA[The future of space exploration is taking shape in Houston.&#160;&#160; The Texas A&#38;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.&#160; The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed [&#8230;]]]>
-      </description>
-      <source:markdown>The future of space exploration is taking shape in Houston.   The Texas A&#38;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed \[…\]</source:markdown>
-      <dc:creator>Sumer Loggins</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?p=1071504</guid>
-      <category>Johnson Space Center</category>
-      <category>General</category>
-      <category>Moon Base</category>
-      <pubDate>Wed, 09 Dec 2026 19:26:45 +0000</pubDate>
-    </item>    <item>
-      <title>The Geminid Meteor Shower Peaks This Weekend. Here&#39;s How to Watch the Dazzling Display of Shooting Stars</title>
-      <link>https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/</link>
-      <description>
-        <![CDATA[The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour]]>
-      </description>
-      <source:markdown>The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/XvlnJwKzj3FCgW5G1zxv5dkTVH0=/420x240/filters:focal(888x558:889x559)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/66/c166ac7e-0169-4dd1-b127-96bcc3b4c060/parkcitymeteor.webp" length="2307878" type="image/webp" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:18 +0000</pubDate>
-    </item>    <item>
-      <title>A Colorful View from the International Space Station</title>
-      <link>https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/</link>
-      <description>
-        <![CDATA[The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed [&#8230;]]]>
-      </description>
-      <source:markdown>The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed \[…\]</source:markdown>
-      <dc:creator>HQ Web Team</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=image-article&#38;p=1071667</guid>
-      <pubDate>Wed, 09 Dec 2026 18:50:48 +0000</pubDate>
-    </item>    <item>
-      <title>NASA bids farewell to Mars Odyssey after a quarter-century in orbit</title>
-      <link>https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629</link>
-      <description>
-        <![CDATA[Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft]]>
-      </description>
-      <source:markdown>Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315882&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315629</guid>
-      <category>science</category>
-      <pubDate>Wed, 09 Dec 2026 18:32:00 +0000</pubDate>
-    </item>    <item>
-      <title>Open-weight models are now dominating OpenRouter</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</link>
-      <description>
-        <![CDATA[Their share of token traffic on OpenRouter jumped from 31% to 78%, but closed-weight models still dominate spending]]>
-      </description>
-      <source:markdown>Their share of token traffic on OpenRouter jumped from 31% to 78%, but closed-weight models still dominate spending</source:markdown>
-      <dc:creator>Brandon Vigliarolo</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315687&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315656</guid>
-      <category>ai and ml</category>
-      <pubDate>Wed, 09 Dec 2026 18:23:48 +0000</pubDate>
-    </item>    <item>
-      <title>NASA Missions Benefit US Economy with Jobs, New Technologies</title>
-      <link>https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/</link>
-      <description>
-        <![CDATA[NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency&#8217;s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, [&#8230;]]]>
-      </description>
-      <source:markdown>NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, \[…\]</source:markdown>
-      <dc:creator>Jessica Taveau</dc:creator>
-      <guid isPermaLink="false">cid://https://www.nasa.gov/?post_type=press-release&#38;p=1071699</guid>
-      <category>Budget &#38; Annual Reports</category>
-      <category>Ames Research Center</category>
-      <category>Armstrong Flight Research Center</category>
-      <category>General</category>
-      <category>Glenn Research Center</category>
-      <category>Goddard Institute for Space Studies</category>
-      <category>Goddard Space Flight Center</category>
-      <category>Jet Propulsion Laboratory</category>
-      <category>Johnson Space Center</category>
-      <category>Katherine Johnson IV and V Facility</category>
-      <category>Kennedy Space Center</category>
-      <category>Langley Research Center</category>
-      <category>Marshall Space Flight Center</category>
-      <category>Michoud Assembly Facility</category>
-      <category>NASA Headquarters</category>
-      <category>Office of the Chief Financial Officer (OCFO)</category>
-      <category>Stennis Space Center</category>
-      <category>Wallops Flight Facility</category>
-      <category>White Sands Test Facility</category>
-      <pubDate>Wed, 09 Dec 2026 18:14:54 +0000</pubDate>
-    </item>    <item>
-      <title>Hargreaves Lansdown breach exposes investor details and holdings balances</title>
-      <link>https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649</link>
-      <description>
-        <![CDATA[Investment platform says funds are safe, but won't say how many clients were affected]]>
-      </description>
-      <source:markdown>Investment platform says funds are safe, but won&#39;t say how many clients were affected</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315653&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315649</guid>
-      <category>security</category>
-      <pubDate>Wed, 09 Dec 2026 17:59:00 +0000</pubDate>
-    </item>    <item>
-      <title>Meet the 2027 Thunderbird Community Council</title>
-      <link>https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/</link>
-      <description>
-        <![CDATA[<p>The Thunderbird Community Council is made up of kind people that care a lot about the Thunderbird project. Its members include a campsite owner in France, a translator who has been with Thunderbird since version 0.1, and an open source developer who maintains many projects on donations. Each of them chose to spend their spare [&#8230;]</p>
-        <p>The post <a href="https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/">Meet the 2027 Thunderbird Community Council</a> appeared first on <a href="https://blog.thunderbird.net">The Thunderbird Blog</a>.</p>]]>
-      </description>
-      <source:markdown>The Thunderbird Community Council is made up of kind people that care a lot about the Thunderbird project. Its members include a campsite owner in France, a translator who has been with Thunderbird since version 0.1, and an open source developer who maintains many projects on donations. Each of them chose to spend their spare \[…\]
-
-The post [Meet the 2027 Thunderbird Community Council](https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).</source:markdown>
-      <dc:creator>Heather Ellsworth</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.thunderbird.net/?p=4835</guid>
-      <category>Community</category>
-      <category>Thunderbird</category>
-      <category>Meet The Team</category>
-      <category>Thunderbird Council</category>
-      <pubDate>Wed, 09 Dec 2026 17:42:41 +0000</pubDate>
-    </item>    <item>
-      <title>Most workers say babysitting AI agents is more hassle than just doing the job</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621</link>
-      <description>
-        <![CDATA[EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix]]>
-      </description>
-      <source:markdown>EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5306604&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315621</guid>
-      <category>ai and ml</category>
-      <pubDate>Wed, 09 Dec 2026 17:18:49 +0000</pubDate>
-    </item>    <item>
-      <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</title>
-      <link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
-      <description>
-        <![CDATA[A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.             <p>The post <a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/" target="_blank">AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem</a> first appeared on <a href="https://www.quantamagazine.org" target="_blank">Quanta Magazine</a></p>]]>
-      </description>
-      <source:markdown>A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.
-
-The post [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)</source:markdown>
-      <dc:creator>Charlie Wood</dc:creator>
-      <guid isPermaLink="false">cid://https://www.quantamagazine.org/?p=169884</guid>
-      <category>Mathematics</category>
-      <category>Physics</category>
-      <pubDate>Wed, 09 Dec 2026 17:05:25 +0000</pubDate>
-    </item>    <item>
-      <title>AI appetite pushes colocation revenue past $20B a quarter</title>
-      <link>https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615</link>
-      <description>
-        <![CDATA[Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground]]>
-      </description>
-      <source:markdown>Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5225242&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315615</guid>
-      <category>off-prem</category>
-      <pubDate>Wed, 09 Dec 2026 16:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>Help grow the System76 desktop ecosystem by joining COSMIC Orbit</title>
-      <link>https://system76.com/blog/post/join-cosmic-orbit</link>
-      <description>
-        <![CDATA[Help grow the System76 desktop ecosystem by joining COSMIC Orbit]]>
-      </description>
-      <source:markdown>Help grow the System76 desktop ecosystem by joining COSMIC Orbit</source:markdown>
-      <enclosure url="https://images.prismic.io/blog-system76/Xsb2y0fUjgzvYQoj_cosmic-orbit-socials.jpg" length="0" type="image/jpg" />
-      <guid isPermaLink="false">cid://https://system76.com/blog/post/join-cosmic-orbit</guid>
-      <pubDate>Wed, 09 Dec 2026 16:39:36 +0000</pubDate>
-    </item>    <item>
-      <title>Kodak brings microfilm back into the picture</title>
-      <link>https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609</link>
-      <description>
-        <![CDATA[New range goes on sale in 2027, promising centuries of preservation without software updates]]>
-      </description>
-      <source:markdown>New range goes on sale in 2027, promising centuries of preservation without software updates</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=262007&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315609</guid>
-      <category>off-prem</category>
-      <pubDate>Wed, 09 Dec 2026 16:10:32 +0000</pubDate>
-    </item>    <item>
-      <title>These Paper Wasps Recognize One Another&#39;s Faces in a Way That&#39;s Surprisingly Similar to How Humans Do It, Study Suggests</title>
-      <link>https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/</link>
-      <description>
-        <![CDATA[Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates]]>
-      </description>
-      <source:markdown>Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/vmysetCu5Qdg-KYos05N-N7qLgY=/420x240/filters:focal(570x326:571x327)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/f3/b2f32c18-77a6-4795-9d7c-aff73a2e9297/1123_wasp1.jpg" length="123082" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Scale Across the New Era of AI Networking</title>
-      <link>https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742</link>
-      <description>
-        <![CDATA[<span data-lab-font_weight_desktop="font-weight-bold" class="font-weight-bold m-font-weight-bold">SPONSORED POST:</span> Data center interconnect has been around for years, so The Register’s Tim Phillips asked Cisco’s Rakesh Chopra what makes Scale-Across any different.]]>
-      </description>
-      <source:markdown>SPONSORED POST: Data center interconnect has been around for years, so The Register’s Tim Phillips asked Cisco’s Rakesh Chopra what makes Scale-Across any different.</source:markdown>
-      <dc:creator>David Gordon</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314745&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5314742</guid>
-      <category>networks</category>
-      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>SMS blaster operator busted after phishing texts hit the cops who pulled him over</title>
-      <link>https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603</link>
-      <description>
-        <![CDATA[28-month sentence suspended for man who planned to drive his rogue base station around London and beyond]]>
-      </description>
-      <source:markdown>28-month sentence suspended for man who planned to drive his rogue base station around London and beyond</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5309719&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315603</guid>
-      <category>cyber-crime</category>
-      <pubDate>Wed, 09 Dec 2026 15:49:04 +0000</pubDate>
-    </item>    <item>
-      <title>US satellites sneak a peek inside China&#39;s secretive spaceplane</title>
-      <link>https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575</link>
-      <description>
-        <![CDATA[Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify]]>
-      </description>
-      <source:markdown>Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5316204&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315575</guid>
-      <category>offbeat</category>
-      <pubDate>Wed, 09 Dec 2026 14:45:00 +0000</pubDate>
-    </item>    <item>
-      <title>Cloudflare hikes R2 storage prices 23%, keeps egress free</title>
-      <link>https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545</link>
-      <description>
-        <![CDATA[Hardware costs take the blame as new subscribers pay more from January, existing customers from March]]>
-      </description>
-      <source:markdown>Hardware costs take the blame as new subscribers pay more from January, existing customers from March</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=253889&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315545</guid>
-      <category>saas</category>
-      <pubDate>Wed, 09 Dec 2026 14:03:00 +0000</pubDate>
-    </item>    <item>
-      <title>Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency&#39;s Lunar Rover and Trying to Sell It on Facebook</title>
-      <link>https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/</link>
-      <description>
-        <![CDATA[The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns]]>
-      </description>
-      <source:markdown>The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA&#39;s Artemis program. The rover project has faced several delays and budgetary concerns</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/wxv3qvpLH2_zOSgQAVtbi_4SaME=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/40/01/40016f6d-2de2-4a4a-a434-4caaf286804d/smithsonian_feature_images_35.png" length="1764872" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Microsoft issues a hotpatch for a hotpatch on the same day</title>
-      <link>https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494</link>
-      <description>
-        <![CDATA[October certificate update left some Windows Server 2025 systems without December's RCE fix]]>
-      </description>
-      <source:markdown>October certificate update left some Windows Server 2025 systems without December&#39;s RCE fix</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=233068&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315494</guid>
-      <category>on-prem</category>
-      <pubDate>Wed, 09 Dec 2026 13:23:00 +0000</pubDate>
-    </item>    <item>
-      <title>This elevator is headed for a kernel panic</title>
-      <link>https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064</link>
-      <description>
-        <![CDATA[Who needs adverts when there's a boot problem to diagnose?]]>
-      </description>
-      <source:markdown>Who needs adverts when there&#39;s a boot problem to diagnose?</source:markdown>
-      <dc:creator>Richard Speed</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315068&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315064</guid>
-      <category>offbeat</category>
-      <pubDate>Wed, 09 Dec 2026 12:33:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK plans new powers to keep suspected hackers on a tight leash</title>
-      <link>https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534</link>
-      <description>
-        <![CDATA[Computer Misuse Act overhaul also promises a statutory defense for legitimate security research]]>
-      </description>
-      <source:markdown>Computer Misuse Act overhaul also promises a statutory defense for legitimate security research</source:markdown>
-      <dc:creator>Connor Jones</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5265729&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315534</guid>
-      <category>security</category>
-      <pubDate>Wed, 09 Dec 2026 12:01:23 +0000</pubDate>
-    </item>    <item>
-      <title>&#39;Extraordinary Objects,&#39; Including a Rare Bronze of Rodin&#39;s &#39;The Thinker&#39; Emerged From a Swiss Apartment. They Could Bring in Millions at Auction</title>
-      <link>https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/</link>
-      <description>
-        <![CDATA["The Thinker," which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, "The Gates of Hell"]]>
-      </description>
-      <source:markdown>&#34;The Thinker,&#34; which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, &#34;The Gates of Hell&#34;</source:markdown>
-      <enclosure url="https://th-thumbnailer.cdn-si-edu.com/760nAzFChaPRTYpGi1NHbpKRfh4=/420x240/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/04/56/0456bf1e-42d2-4881-970d-1619a5560d7b/gettyimages-2306977727.jpg" length="71434" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>UK public sector spending with Capita down 62% since 2016</title>
-      <link>https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336</link>
-      <description>
-        <![CDATA[Outsourcer still lands £1.7B in contract awards since civil service pension troubles began]]>
-      </description>
-      <source:markdown>Outsourcer still lands £1.7B in contract awards since civil service pension troubles began</source:markdown>
-      <dc:creator>Lindsay Clark</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5235914&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315336</guid>
-      <category>public sector</category>
-      <pubDate>Wed, 09 Dec 2026 10:28:00 +0000</pubDate>
-    </item>    <item>
-      <title>Talon gets its claws into Royal Navy&#39;s carrier drone trials</title>
-      <link>https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224</link>
-      <description>
-        <![CDATA[Jet-powered aircraft will launch from a flight deck in late 2027, but head ashore to land]]>
-      </description>
-      <source:markdown>Jet-powered aircraft will launch from a flight deck in late 2027, but head ashore to land</source:markdown>
-      <dc:creator>Dan Robinson</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315231&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315224</guid>
-      <category>offbeat</category>
-      <pubDate>Wed, 09 Dec 2026 09:30:00 +0000</pubDate>
-    </item>    <item>
-      <title>No more application data silos: Everpure outlines the secret to data management success</title>
-      <link>https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482</link>
-      <description>
-        <![CDATA[Data stuck in application silos holds up everything. And it really holds up AI success.]]>
-      </description>
-      <source:markdown>Data stuck in application silos holds up everything. And it really holds up AI success.</source:markdown>
-      <dc:creator>Chris Mellor</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5314732&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315482</guid>
-      <category>ai-ml</category>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>The big problem with using AI in science</title>
-      <link>https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt</link>
-      <description>
-        <![CDATA[In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: <a href="http://lnk.to/sZnITC"target="_blank"   >protein folding</a>, the <a href="http://lnk.to/ZcosPI"target="_blank"   >Navier-Stokes problem</a>, and most recently, <a href="https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"target="_blank"   >the Riemann hypothesis</a>. But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work. <br/><br/>In this episode, we talk to AI reporter <a href="https://www.technologyreview.com/author/grace-huckins/"target="_blank"   >Grace Huckins</a>, winner of the Nine Dots Prize, about the AI prediction problem. What does a future of AI science predictions look like… and what are its implications for human scientists?<br/><br/><strong>Grace Huckins’ book, </strong><a href="https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/"target="_blank"   >The Prediction Revolution: AI and the Future of Science</a><strong>, is out now. For more information about the Nine Dots Prize and past winners, </strong><a href="https://ninedotsprize.org"target="_blank"   ><strong>check out their website</strong></a><strong>.</strong><br/><br/><em>Interested in more technology and science news? Email us at </em><a href="mailto:shortwave@npr.org"target="_blank"   ><em>shortwave@npr.org</em></a><br/><br/><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at </em><a href="http://plus.npr.org"target="_blank"   ><em>plus.npr.org</em></a><em>. </em><br><br/><br/>See <a href="https://pcm.adswizz.com">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br/><br/><a href="https://www.npr.org/about-npr/179878450/privacy-policy">NPR Privacy Policy</a>]]>
-      </description>
-      <source:markdown>In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
-
-In this episode, we talk to AI reporter [Grace Huckins](https://www.technologyreview.com/author/grace-huckins/), winner of the Nine Dots Prize, about the AI prediction problem. What does a future of AI science predictions look like… and what are its implications for human scientists?
-
-**Grace Huckins’ book,** [The Prediction Revolution: AI and the Future of Science](https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/) **, is out now. For more information about the Nine Dots Prize and past winners,** [**check out their website**](https://ninedotsprize.org) **.**
-
-_Interested in more technology and science news? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org)
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)</source:markdown>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1175fd24-4562-4cf9-a587-bd7f412b973b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&#38;awEpisodeId=1175fd24-4562-4cf9-a587-bd7f412b973b&#38;feed=F0qJcgXZ&#38;t=podcast&#38;e=nx-s1-6054167&#38;p=510351&#38;d=924&#38;size=14789948" length="14789948" type="audio/mpeg" />
-      <guid isPermaLink="false">cid://44d3dc90-aed4-4f72-98f4-261a9f4b1d64</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>OpenWrt shrinks security support window, citing its small and part-time team</title>
-      <link>https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472</link>
-      <description>
-        <![CDATA[This is not great news, given the open-source router OS is widely used by commercial vendors]]>
-      </description>
-      <source:markdown>This is not great news, given the open-source router OS is widely used by commercial vendors</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315477&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315472</guid>
-      <category>security</category>
-      <pubDate>Wed, 09 Dec 2026 06:17:35 +0000</pubDate>
-    </item>    <item>
-      <title>APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/</link>
-      <description>
-        <![CDATA[APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view [&#8230;]]]>
-      </description>
-      <source:markdown>APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/</guid>
-      <category>APOD</category>
-      <pubDate>Wed, 09 Dec 2026 05:05:00 +0000</pubDate>
-    </item>    <item>
-      <title>Hunting for Hidden Fires in the Amazon</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</link>
-      <description>
-        <![CDATA[NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.]]>
-      </description>
-      <source:markdown>NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</guid>
-      <category>Earth Observatory</category>
-      <category>Wildfires</category>
-      <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
-    </item>    <item>
-      <title>Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus</title>
-      <link>https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465</link>
-      <description>
-        <![CDATA[Chaebol clearly thinks the datacenter boom has years to run]]>
-      </description>
-      <source:markdown>Chaebol clearly thinks the datacenter boom has years to run</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=239227&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315465</guid>
-      <category>off-prem</category>
-      <pubDate>Wed, 09 Dec 2026 04:40:12 +0000</pubDate>
-    </item>    <item>
-      <title>Perseverance Update: When Hearing Hoofbeats, Think… Zebras</title>
-      <link>https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/</link>
-      <description>
-        <![CDATA[Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]]]>
-      </description>
-      <source:markdown>Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, \[…\]</source:markdown>
-      <guid isPermaLink="false">cid://https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/</guid>
-      <category>Blogs</category>
-      <pubDate>Wed, 09 Dec 2026 02:03:37 +0000</pubDate>
-    </item>    <item>
-      <title>AI may have become dangerously radioactive, Microsoft president warns</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457</link>
-      <description>
-        <![CDATA[Calls for government to take over research and cloudy rivals to vet users]]>
-      </description>
-      <source:markdown>Calls for government to take over research and cloudy rivals to vet users</source:markdown>
-      <dc:creator>Simon Sharwood</dc:creator>
-      <enclosure url="https://image.theregister.com/?imageId=5315462&#38;width=800" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.theregister.com/a/5315457</guid>
-      <category>ai and ml</category>
-      <pubDate>Wed, 09 Dec 2026 01:55:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

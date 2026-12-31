@@ -1,14 +1,22 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Tue, 29 Dec 2026 19:02:33 GMT
+pubDate: Wed, 30 Dec 2026 17:04:23 GMT
 aggregateOf: "craft.md"
-dateModified: Wed, 30 Dec 2026 15:00:33 GMT
-itemCount: 36
+dateModified: Thu, 31 Dec 2026 14:51:05 GMT
+itemCount: 34
 generator: antenna/0.2.3
 ---
 
 # Craft
+
+## [Dry-Erase Message Center](https://www.popularwoodworking.com/projects/i-can-do-that-message-center/)
+
+via Popular Woodworking · 2026-12-30, updated 2026-12-28
+
+![](https://media.popularwoodworking.com/app/uploads/2020/04/22114832/1202_icdt_3_messagecenteropnr-1024x768.jpg)A low-tech solution for a family on the go. The kitchen is the crossroads for today’s busy family. And while we have high-tech gadgets to text messages, take notes and...
+
+[Source](https://www.popularwoodworking.com/projects/i-can-do-that-message-center/)
 
 ## [The Last of the Bog Oak – and 2026](https://blog.lostartpress.com/2026/12/29/the-last-of-the-bog-oak-and-2026/)
 
@@ -268,26 +276,4 @@ via Popular Woodworking · 2026-12-10, updated 2026-12-15
 ![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
 
 [Source](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
-
-## [The Best Band Saw Fence](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
-
-via Popular Woodworking · 2026-12-09, updated 2026-12-15
-
-![](https://media.popularwoodworking.com/app/uploads/2020/01/09103916/0804jj-3-band-saw-jig-2-819x1024.jpg)Compact, simple to use, infinitely adjustable – and free. Every time we bring a new band saw into our shop for testing, I make the same observation, which is actually...
-
-[Source](https://www.popularwoodworking.com/techniques/jig-journal-best-band-saw-fence/)
-
-## [Close-Quarters Clamping](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
-
-via Popular Woodworking · 2026-12-09, updated 2026-12-14
-
-![](https://media.popularwoodworking.com/app/uploads/2020/09/aw_16012_009-1024x768.jpg)An F-style clamp works well for getting into tight spaces, but how do you turn the handle? The answer: Just drill a couple of holes through it and insert a...
-
-[Source](https://www.popularwoodworking.com/tricks/close-quarters-clamping/)
-
-## [Open Wire: Saturday, Dec. 12](https://blog.lostartpress.com/2026/12/09/open-wire-saturday-dec-12/)
-
-via Lost Arg Press blog · 2026-12-09, updated 2026-12-27
-
-A reminder/heads-up that this Saturday, from 8:30 a.m.-ish to 5 p.m. Eastern, we’ll have the December 2026 Open Wire post open for all your woodworking queries. Possibly by then we’ll have 2027 Open Wire dates to announce, along with answers to your questions. And in between answers, Chris will likely be working on a chair,...
 

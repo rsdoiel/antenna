@@ -1,14 +1,26 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Wed, 30 Dec 2026 14:38:23 GMT
+pubDate: Thu, 31 Dec 2026 07:34:00 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Wed, 30 Dec 2026 15:02:28 GMT
-itemCount: 49
+dateModified: Thu, 31 Dec 2026 14:52:38 GMT
+itemCount: 47
 generator: antenna/0.2.3
 ---
 
 # Retro
+
+## [December 2026 News Summary](http://www.iconbar.com/comments/rss/news2432.html)
+
+via Icon Bar, RISC OS News · 2026-12-31, updated 2026-12-10
+
+Some things we noticed this month. What did you see?
+
+## [b.log 2026/12/30 - The Arduinos that weren't, Mars WHAT?, Supermarket Spend, Parcels, Testing TeaBASIC.](https://heyrick.eu/blog/entry/20261230)
+
+via Richard Murray's blog · 2026-12-30
+
+The Arduinos that weren't, Mars WHAT?, Supermarket Spend, Parcels, Testing TeaBASIC.
 
 ## [Version 3.00 of TimeZones is now available](https://www.riscository.com/2026/timezones-3-00/)
 
@@ -24,7 +36,7 @@ Costa is a small and lightweight application which runs on top of MS-DOS or comp
 
 ## [b.log 2026/12/29 - Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.](https://heyrick.eu/blog/entry/20261229)
 
-via Richard Murray's blog · 2026-12-29
+via Richard Murray's blog · 2026-12-29, updated 2026-12-30
 
 Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.
 
@@ -36,13 +48,13 @@ On my github repositories I have added the original commented sources and binari
 
 ## [b.log 2026/12/27 - Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.](https://heyrick.eu/blog/entry/20261227)
 
-via Richard Murray's blog · 2026-12-27, updated 2026-12-29
+via Richard Murray's blog · 2026-12-27, updated 2026-12-30
 
 Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.
 
 ## [b.log 2026/12/26 - Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!](https://heyrick.eu/blog/entry/20261226)
 
-via Richard Murray's blog · 2026-12-26, updated 2026-12-29
+via Richard Murray's blog · 2026-12-26, updated 2026-12-30
 
 Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!
 
@@ -54,7 +66,7 @@ Jeder, der mit einem halben Auge die RISC OS-Szene verfolgt, wird bemerkt haben:
 
 ## [b.log 2026/12/25 - Christmas Day..., Optimising, Frozen stuff, Anna approves.](https://heyrick.eu/blog/entry/20261225)
 
-via Richard Murray's blog · 2026-12-25, updated 2026-12-29
+via Richard Murray's blog · 2026-12-25, updated 2026-12-30
 
 Christmas Day..., Optimising, Frozen stuff, Anna approves.
 
@@ -191,7 +203,7 @@ Merry Christmas to those of you who celebrate it, and a very happy holiday to al
 
 ## [b.log 2026/12/24 - Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.](https://heyrick.eu/blog/entry/20261224)
 
-via Richard Murray's blog · 2026-12-24, updated 2026-12-29
+via Richard Murray's blog · 2026-12-24, updated 2026-12-30
 
 Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.
 
@@ -203,19 +215,19 @@ Describing them as their ‘next generation’ systems, two new computers are no
 
 ## [Archive Edition 28:05 reviewed](http://www.iconbar.com/comments/rss/news2451.html)
 
-via Icon Bar, RISC OS News · 2026-12-24, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-24, updated 2026-12-10
 
 The PDF of Archive Magazine 28:05 has been mailed out and paper copies are in the post so you can hopefully read it cover to cover over the holiday
 
 ## [R-Comp releases new RISC OS machines](http://www.iconbar.com/comments/rss/news2450.html)
 
-via Icon Bar, RISC OS News · 2026-12-23, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-23, updated 2026-12-10
 
 If you are looking for a last minute Christmas present, R-Comp have released a really nice range of RISC OS systems based around the Pi5.
 
 ## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
 
-via Richard Murray's blog · 2026-12-22, updated 2026-12-29
+via Richard Murray's blog · 2026-12-22, updated 2026-12-30
 
 Parrot shower.
 
@@ -227,7 +239,7 @@ A new version of Impression has been released by RISC OS Developments, and it’
 
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21, updated 2026-12-29
+via Richard Murray's blog · 2026-12-21, updated 2026-12-30
 
 TeaCompress a little harder, Presents!
 
@@ -245,13 +257,13 @@ If there are any older titles from AMCOG Games that you haven’t yet added to y
 
 ## [RISC OS 'Advent' Calendar 2026 - Elesar gives Prophet users an early Christmas present](http://www.iconbar.com/comments/rss/news2449.html)
 
-via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-10
 
 Many thanks to Rob for the scoop on new Prophet release and reminder of the excellent RiscOSM integration. (It's not too late to send us yours).
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-29
+via Richard Murray's blog · 2026-12-20, updated 2026-12-30
 
 TeaCompress, Gimp weirdness.
 
@@ -684,7 +696,7 @@ via FreeDOS News · 2026-12-19, updated 2026-12-29
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-29
+via Richard Murray's blog · 2026-12-19, updated 2026-12-30
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -702,67 +714,67 @@ This article tells part of the story of the Infinity Engine games. Baldur’s Ga
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits introduces AndroLink](http://www.iconbar.com/comments/rss/news2448.html)
 
-via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-10
 
 Many thanks to Andy for introducing us to AndroLink. (It's not too late to send us yours).
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-29
+via Richard Murray's blog · 2026-12-17, updated 2026-12-30
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-30
+via Linux Magazine · 2026-12-17, updated 2026-12-31
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
 ## [RISC OS 'Advent' Calendar 2026 - Sprow gets up to speed with Desk library](http://www.iconbar.com/comments/rss/news2447.html)
 
-via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-10
 
 Many thanks to Sprow for flagging up the latest Desk library release.(It's not too late to send us yours).
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-29
+via Richard Murray's blog · 2026-12-16, updated 2026-12-30
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-30
+via Linux Magazine · 2026-12-16, updated 2026-12-31
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
 ## [RISC OS 'Advent' Calendar 2026 - R-Comp updated MPro](http://www.iconbar.com/comments/rss/news2445.html)
 
-via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-10
 
 One of my personal highlights from 2026 has been MPro 10 (with support for Office365 which allows me to do email on RISC OS again). Here's some more of its features. (It's not too late to send us yours).
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-30
+via Linux Magazine · 2026-12-14, updated 2026-12-31
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
-via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-10
 
 Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-29
+via Richard Murray's blog · 2026-12-12, updated 2026-12-30
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-29
+via Richard Murray's blog · 2026-12-11, updated 2026-12-30
 
 TeaBASIC v0.11.
 
@@ -774,7 +786,7 @@ Opus 8: The Two Gentlemen of Verona
 
 ## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
 
-via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-10
 
 The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
 
@@ -786,31 +798,7 @@ DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can r
 
 ## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
 
-via Icon Bar, RISC OS News · 2026-12-10, updated 2026-12-09
+via Icon Bar, RISC OS News · 2026-12-10
 
 Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
-
-## [Linus Torvalds Informs Kernel Devs to Stop Coding Over Christmas](http://www.linux-magazine.com/Online/News/Linus-Torvalds-Informs-Kernel-Devs-to-Stop-Coding-Over-Christmas)
-
-via Linux Magazine · 2026-12-09, updated 2026-12-30
-
-Santa Torvalds has given the gift of rest to the Linux kernel developers by telling them to send in their pull requests and close up shop.
-
-## [RISC OS 'Advent' Calendar 2026 - Martin Eastwood runs RISC OS 10 on his Titanium](http://www.iconbar.com/comments/rss/news2443.html)
-
-via Icon Bar, RISC OS News · 2026-12-09
-
-Many thanks to Martin Eastwood for his contribution running RISC OS 10 on his trusty Titanium (It's not too late to send us yours).
-
-## [RISC OS 'Advent' Calendar 2026 - Raik has some 3D fun](http://www.iconbar.com/comments/rss/news2441.html)
-
-via Icon Bar, RISC OS News · 2026-12-09
-
-Many thanks to Raik for something three dimensional. (It's not too late to send us yours).
-
-## [NES to C64 Controller, Part 3](https://www.c64os.com/post/nescontrollermodpart3)
-
-via C64 OS Blog · 2026-12-09
-
-![](https://s3.amazonaws.com/com.c64os.resources/weblog/nescontrollermodpart3/icon-nesmod.jpg) You guys must think I'm obsessed with Nintendo-style game controllers. Well, I kind of am. Maybe it's the fact that I grew up with a C64 and a NES, and the NES controllers were so much better than the C64 joysticks; that could be it. Or it could be that my feeble 45-year-old hands can't use a joystick for more than about 5 minutes before they cramp up like I've got early onset arthritis. This is indeed my third weblog post about NES to C64 Controller mods and conversions. The other two, if you're interested are: NES to C64 Controller Mod NES to C64 Controller, Part 2 They're both fun posts that go into different details. The first is for conversion of an original NES controller with the addition of a switch for the A button function. The second is about conversion of some cheap knock-off NES controllers. These also got a switch, though, in a different place, and also some special wiring to make the START and SELECT buttons programmably readable. Pretty cool. The NES game controller dri. . .
 

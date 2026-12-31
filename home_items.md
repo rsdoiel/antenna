@@ -1,14 +1,152 @@
 ---
 title: "Urban Farm"
 description: "Home, garden and urban farm blogs and news."
-pubDate: Wed, 30 Dec 2026 01:00:44 GMT
+pubDate: Thu, 31 Dec 2026 01:12:26 GMT
 aggregateOf: "home.md"
-dateModified: Wed, 30 Dec 2026 15:00:36 GMT
-itemCount: 357
+dateModified: Thu, 31 Dec 2026 14:51:08 GMT
+itemCount: 351
 generator: antenna/0.2.3
 ---
 
 # Urban Farm
+
+## [What Those Barking Animals Living in Kansas’s Underground Grassland Cities Actually Are](https://ownyardlife.com/what-those-barking-animals-living-in-kansass-underground-grassland-cities-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Across the open grasslands of western and central Kansas, small brown animals sometimes rise above the prairie and produce a ...
+
+[Read more](https://ownyardlife.com/what-those-barking-animals-living-in-kansass-underground-grassland-cities-actually-are/#more-72354 "What Those Barking Animals Living in Kansas’s Underground Grassland Cities Actually Are")
+
+The post [What Those Barking Animals Living in Kansas’s Underground Grassland Cities Actually Are](https://ownyardlife.com/what-those-barking-animals-living-in-kansass-underground-grassland-cities-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Big-Eared Bats Hunting Scorpions on California’s Desert Floor Actually Are](https://ownyardlife.com/what-those-big-eared-bats-hunting-scorpions-on-californias-desert-floor-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Something unusual happens above California’s desert floor after sunset. While many bats chase moths and mosquitoes through the air, another ...
+
+[Read more](https://ownyardlife.com/what-those-big-eared-bats-hunting-scorpions-on-californias-desert-floor-actually-are/#more-72348 "What Those Big-Eared Bats Hunting Scorpions on California’s Desert Floor Actually Are")
+
+The post [What Those Big-Eared Bats Hunting Scorpions on California’s Desert Floor Actually Are](https://ownyardlife.com/what-those-big-eared-bats-hunting-scorpions-on-californias-desert-floor-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Collared Animals Feeding on Texas Cacti Actually Are](https://ownyardlife.com/what-those-strange-collared-animals-feeding-on-texas-cacti-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Along the thorny brushlands of South Texas, unfamiliar shapes sometimes move between prickly pear patches and dense mesquite thickets. They ...
+
+[Read more](https://ownyardlife.com/what-those-strange-collared-animals-feeding-on-texas-cacti-actually-are/#more-72341 "What Those Strange Collared Animals Feeding on Texas Cacti Actually Are")
+
+The post [What Those Strange Collared Animals Feeding on Texas Cacti Actually Are](https://ownyardlife.com/what-those-strange-collared-animals-feeding-on-texas-cacti-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Pig-Like Animals With Musky Scents Roaming New Mexico’s Desert Actually Are](https://ownyardlife.com/what-those-pig-like-animals-with-musky-scents-roaming-new-mexicos-desert-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+A strong musky odor can sometimes reach you before the animals responsible for it become visible. Then, among prickly pear ...
+
+[Read more](https://ownyardlife.com/what-those-pig-like-animals-with-musky-scents-roaming-new-mexicos-desert-actually-are/#more-72335 "What Those Pig-Like Animals With Musky Scents Roaming New Mexico’s Desert Actually Are")
+
+The post [What Those Pig-Like Animals With Musky Scents Roaming New Mexico’s Desert Actually Are](https://ownyardlife.com/what-those-pig-like-animals-with-musky-scents-roaming-new-mexicos-desert-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Unusually Small Rabbits Digging Through Idaho’s Desert Shrubs Actually Are](https://ownyardlife.com/what-those-unusually-small-rabbits-digging-through-idahos-desert-shrubs-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Beneath the tangled branches of Idaho’s sagebrush country, a network of narrow tunnels can reveal the presence of a rabbit ...
+
+[Read more](https://ownyardlife.com/what-those-unusually-small-rabbits-digging-through-idahos-desert-shrubs-actually-are/#more-72329 "What Those Unusually Small Rabbits Digging Through Idaho’s Desert Shrubs Actually Are")
+
+The post [What Those Unusually Small Rabbits Digging Through Idaho’s Desert Shrubs Actually Are](https://ownyardlife.com/what-those-unusually-small-rabbits-digging-through-idahos-desert-shrubs-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Woolly Giants With Curved Horns Roaming Alaska’s Arctic Plains Actually Are](https://ownyardlife.com/what-those-woolly-giants-with-curved-horns-roaming-alaskas-arctic-plains-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Across Alaska’s Arctic plains, enormous shaggy animals sometimes stand almost motionless against a landscape of snow, frozen tundra, and distant ...
+
+[Read more](https://ownyardlife.com/what-those-woolly-giants-with-curved-horns-roaming-alaskas-arctic-plains-actually-are/#more-72323 "What Those Woolly Giants With Curved Horns Roaming Alaska’s Arctic Plains Actually Are")
+
+The post [What Those Woolly Giants With Curved Horns Roaming Alaska’s Arctic Plains Actually Are](https://ownyardlife.com/what-those-woolly-giants-with-curved-horns-roaming-alaskas-arctic-plains-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Pale Bats Hunting Scorpions Across Arizona’s Desert Actually Are](https://ownyardlife.com/what-those-pale-bats-hunting-scorpions-across-arizonas-desert-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+The desert floor can be a dangerous place after sunset. Scorpions emerge from hiding, crickets move between rocks, and countless ...
+
+[Read more](https://ownyardlife.com/what-those-pale-bats-hunting-scorpions-across-arizonas-desert-actually-are/#more-72317 "What Those Pale Bats Hunting Scorpions Across Arizona’s Desert Actually Are")
+
+The post [What Those Pale Bats Hunting Scorpions Across Arizona’s Desert Actually Are](https://ownyardlife.com/what-those-pale-bats-hunting-scorpions-across-arizonas-desert-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Strange Tailless Rodents Digging Beneath Washington’s Forests Actually Are](https://ownyardlife.com/what-those-strange-tailless-rodents-digging-beneath-washingtons-forests-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+Beneath the thick ferns and damp soil of Washington’s forests, an extensive network of underground passages may belong to an ...
+
+[Read more](https://ownyardlife.com/what-those-strange-tailless-rodents-digging-beneath-washingtons-forests-actually-are/#more-72310 "What Those Strange Tailless Rodents Digging Beneath Washington’s Forests Actually Are")
+
+The post [What Those Strange Tailless Rodents Digging Beneath Washington’s Forests Actually Are](https://ownyardlife.com/what-those-strange-tailless-rodents-digging-beneath-washingtons-forests-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Nearly Black Coyotes Moving Through Virginia’s Woodlots Actually Are](https://ownyardlife.com/what-those-nearly-black-coyotes-moving-through-virginias-woodlots-actually-are/)
+
+via Yard Life blog · 2026-12-31
+
+A dark canine slipping between Virginia’s tree lines can look almost like a moving shadow. Its coat may appear charcoal-black ...
+
+[Read more](https://ownyardlife.com/what-those-nearly-black-coyotes-moving-through-virginias-woodlots-actually-are/#more-72304 "What Those Nearly Black Coyotes Moving Through Virginia’s Woodlots Actually Are")
+
+The post [What Those Nearly Black Coyotes Moving Through Virginia’s Woodlots Actually Are](https://ownyardlife.com/what-those-nearly-black-coyotes-moving-through-virginias-woodlots-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [What Those Black-Furred Coyotes Roaming Arkansas’s Woodlands Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-roaming-arkansass-woodlands-actually-are/)
+
+via Yard Life blog · 2026-12-30, updated 2026-12-31
+
+Dark silhouettes moving along the edges of Arkansas’s forests can look surprisingly different from the familiar reddish-gray coyotes most residents ...
+
+[Read more](https://ownyardlife.com/what-those-black-furred-coyotes-roaming-arkansass-woodlands-actually-are/#more-72298 "What Those Black-Furred Coyotes Roaming Arkansas’s Woodlands Actually Are")
+
+The post [What Those Black-Furred Coyotes Roaming Arkansas’s Woodlands Actually Are](https://ownyardlife.com/what-those-black-furred-coyotes-roaming-arkansass-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
+
+## [How to Grow and Care for Pig’s Ear Succulent](https://gardenerspath.com/plants/succulents/grow-pigs-ear/)
+
+via The Gardener's Path · 2026-12-30, updated 2026-12-29
+
+Pig’s ear (Cotyledon orbiculata) is an evergreen succulent shrub with gray or green leaves and drooping clusters of bell-shaped orange or red flowers. The common name comes from the oval, red-edged leaves of some types, though others have elongated or antler-shaped foliage. Learn how to grow pig’s ear in this guide.
+
+The post [How to Grow and Care for Pig’s Ear Succulent](https://gardenerspath.com/plants/succulents/grow-pigs-ear/) appeared first on [Gardener's Path](https://gardenerspath.com).
+
+## [These Will Be the Biggest Design Trends of 2027](https://sunset.com/home-garden/design/design-trends-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-30, updated 2026-12-31
+
+West Coast designers shared their 2027 predictions, and they're betting on personable spaces, lots of color, and statement pieces.
+
+## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
+
+via Sunset Magazine - Living in the West · 2026-12-30, updated 2026-12-31
+
+This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
+
+## [Here’s How Your Garden Can Reset Your Nervous System](https://sunset.com/home-garden/landscaping/wellness-landscape-design)
+
+via Sunset Magazine - Living in the West · 2026-12-30, updated 2026-12-31
+
+The garden is treated as a place to entertain, gather, and add beauty to a property. For Paul Sangha Creative, it can be a place for wellness.
+
+## [10 Garden Trends That Will Shape How We Grow in 2027](https://sunset.com/home-garden/garden-basics/garden-trends-2027)
+
+via Sunset Magazine - Living in the West · 2026-12-30, updated 2026-12-31
+
+Sunset's Garden Editor shares the 10 garden trends that will be big in 2027, from dopamine gardens, maximalist outdoor spaces, and edible containers.
+
+## [Homepage 2025](https://sunset.com/)
+
+via Sunset Magazine - Living in the West · 2026-12-30, updated 2026-12-31
+
+Home Tours, Decorating & Design Tucked in the Sierra Nevada Mountains, This Home Was Designed as a Multigenerational Retreat A design that leans into craftsmanship. Read more: Tucked in the Sierra Nevada… [Read More](https://sunset.com/)
 
 ## [What Those Tiny Mouse-Like Animals Moving Through Minnesota’s Leaf Litter Actually Are](https://ownyardlife.com/what-those-tiny-mouse-like-animals-moving-through-minnesotas-leaf-litter-actually-are/)
 
@@ -112,25 +250,19 @@ The post [What Those Black-Furred Coyotes Captured on Maine Trail Cameras Actual
 
 ## [Holiday Travel Stress? A Color Walk Is the Free, No-Tech Way to Reset](https://sunset.com/travel/how-to-do-color-walk)
 
-via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-31
 
 Color walks are a fun way to sink into presence, get outside, and connect with your surroundings. Here's how to do one this winter.
 
-## [Homepage 2025](https://sunset.com/)
-
-via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
-
-Decorating & Design These Will Be the Biggest Design Trends of 2027 Say hello to more personality and color. Read more: These Will Be the Biggest Design Trends of 2027… [Read More](https://sunset.com/)
-
 ## [Your December Survival Guide Starts in the Herb Garden](https://sunset.com/home-garden/flowers-plants/herbalism-winter-herb-garden)
 
-via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-31
 
 These five herbs, along with a few simple rituals, can help you slow down, restore, and reconnect with nature during the busiest time of year.
 
 ## [These 2027 Calendars Will Help You Start the New Year off Right](https://sunset.com/lifestyle/shopping/2027-calendars)
 
-via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-29, updated 2026-12-31
 
 Even though many use phones and email to keep track of everything, it's nice to go analog. These 2027 calendars and planners will help you stay organized.
 
@@ -234,13 +366,13 @@ The post [California Ripe Olive Recipes for Entertaining](https://californiagrow
 
 ## [11 Ways to Start Fresh, According to New Year’s Traditions Around the World](https://sunset.com/lifestyle/culture/new-years-traditions-around-the-world)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 From wearing white in Brazil to setting out round fruit in the Philippines, here's how people celebrate the New Year around the world.
 
 ## [‘Detour Core’ Is Taking Over Travel in 2027—Here’s How to Do It Right](https://sunset.com/travel/road-trips/detour-core-travel-trend)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 When you embrace the detour core trend, the most memorable part of your next vacation might be the place you never intended to visit.
 
@@ -254,15 +386,9 @@ The post [How to Grow and Care for Orange Star Plant (Ornithogalum)](https://gar
 
 ## [A Real Estate Pro on How El Niño Will Affect the Market in Coastal Regions](https://sunset.com/home-garden/how-el-nino-affects-home-values)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 A super El Nino is set to bring heavy rains, with coastal flooding expected in beach cities. A real estate expert shares how El Nino will affect home values.
-
-## [10 Garden Trends That Will Shape How We Grow in 2027](https://sunset.com/home-garden/garden-basics/garden-trends-2027)
-
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
-
-Sunset's Garden Editor shares the 10 garden trends that will be big in 2027, from dopamine gardens, maximalist outdoor spaces, and edible containers.
 
 ## [What Those Reddish Wild Canines Moving Through North Carolina’s Coastal Forests Actually Are](https://ownyardlife.com/what-those-reddish-wild-canines-moving-through-north-carolinas-coastal-forests-actually-are/)
 
@@ -304,12 +430,6 @@ Maryland’s Eastern Shore is home to a squirrel that can easily be mistaken for
 
 The post [What Those Oversized Silver Squirrels Appearing in Maryland’s Woodlands Actually Are](https://ownyardlife.com/what-those-oversized-silver-squirrels-appearing-in-marylands-woodlands-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
 
-## [Here’s How Your Garden Can Reset Your Nervous System](https://sunset.com/home-garden/landscaping/wellness-landscape-design)
-
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
-
-The garden is treated as a place to entertain, gather, and add beauty to a property. For Paul Sangha Creative, it can be a place for wellness.
-
 ## [What Those Unusual Squirrels With Tufted Ears Hiding in New Mexico’s Pines Actually Are](https://ownyardlife.com/what-those-unusual-squirrels-with-tufted-ears-hiding-in-new-mexicos-pines-actually-are/)
 
 via Yard Life blog · 2026-12-28
@@ -322,7 +442,7 @@ The post [What Those Unusual Squirrels With Tufted Ears Hiding in New Mexico’s
 
 ## [Toast to the New Year with These Celebratory Cocktails](https://sunset.com/food-wine/wine-pairings/new-years-eve-cocktails)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 Ringing in the New Year calls for a little toast. Try these New Year's Eve cocktail recipes to celebrate a fresh start.
 
@@ -338,37 +458,37 @@ The post [What Those Strange Chain-Marked Cats Appearing in Southern Arizona Act
 
 ## [This 30-Seat Lake Tahoe Restaurant Is a Total Hidden Gem](https://sunset.com/food-wine/restaurants/smoke-door-restaurant-lake-tahoe)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 At Smoke Door, Japanese wood-fired cuisine is given a Tahoe touch. Chef Tyler Burges is serving up alpine omakase.
 
 ## [The Essential Gear You Need If You Want to Start Birding](https://sunset.com/lifestyle/birding-birdwatching-gear)
 
-via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-28, updated 2026-12-31
 
 The meditative act of birdwatching reduces stress. This is the birding and birdwatching gear that you need to get started.
 
 ## [How Two Designers Softened the Look of This New-Build Modern Mountain Home](https://sunset.com/home-garden/home-tours/new-build-truckee-mountain-house-design)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-31
 
 The homeowners’ goal for their recently purchased new-build mountain home in Truckee, California, was to make it feel softer.
 
 ## [16 Standout Side Dishes to Complete Your Christmas Dinner](https://sunset.com/food-wine/holidays-occasions/christmas-dinner-side-dishes)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-31
 
 These side dishes perfectly complement your Christmas roast, ham, or vegetarian dinner. Or, you can make a whole bunch and make them the "mains."
 
 ## [Simple Swaps to Make Your Holiday Favorites Vegan- and Vegetarian-Friendly](https://sunset.com/food-wine/simple-swaps-to-make-your-holiday-favorites-vegan-and-vegetarian-friendly)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-31
 
 Simple ideas to make meals everyone can enjoy, without sacrificing flavor and texture.
 
 ## [Something Grim Is Happening to the West’s Magnificent Seabirds. Here’s How You Can Help.](https://sunset.com/travel/wild-lands/2026-starvation-event-california-pacific-coast-seabirds)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-31
 
 California and the Pacific Coast's seabirds are starving due to El Niño. Avian rescuers and conservationists are calling it the "2026 Starvation Event."
 
@@ -382,7 +502,7 @@ The post [A Southern California Gardening Book 15 Years in the Making](https://s
 
 ## [I Just Went on My First Disney Cruise—Here’s What You Should Know Before You Go](https://sunset.com/travel/disney-wonder-san-diego-cruise-review)
 
-via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-27, updated 2026-12-31
 
 A Sunset editor and her family went on a Disney cruise from San Diego to Catalina and Ensenada on the Disney wonder. Here's her review.
 
@@ -496,7 +616,7 @@ The post [How to Plant and Grow Phenomenal® Lavender](https://gardenerspath.com
 
 ## [Culinary Travel](https://sunset.com/travel/culinary-travel)
 
-via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-30
+via Sunset Magazine - Living in the West · 2026-12-26, updated 2026-12-31
 
 Amazing restaurants and more culinary travel experiences in the West.
 
@@ -1942,12 +2062,6 @@ via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-22
 
 Take a virtual tour of a grand old French Eclectic estate in a classic L.A. neighborhood, with plenty of energy, color, and vibrant glamour.
 
-## [A Tiny 1970s Ski Condo Went from Dark and Unfinished to a Scandinavian Minimalist Haven](https://sunset.com/home-garden/home-tours/1970s-ski-condo-makeover)
-
-via Sunset Magazine - Living in the West · 2026-12-17, updated 2026-12-22
-
-This 399-square-foot 1970s ski condo was a dark and unfinished space, so it was renovated to be light and minimalist.
-
 ## [What Those Tiny Wasps Found Inside Arizona Caterpillar Cocoons Actually Are](https://ownyardlife.com/what-those-tiny-wasps-found-inside-arizona-caterpillar-cocoons-actually-are/)
 
 via Yard Life blog · 2026-12-17
@@ -2913,146 +3027,4 @@ Across Texas, homeowners sometimes notice unusual white or gray insects moving q
 [Read more](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-texas-actually-are/#more-71047 "What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actually Are")
 
 The post [What Those White Fuzzy Ant-Like Insects Wandering Across Texas Actually Are](https://ownyardlife.com/what-those-white-fuzzy-ant-like-insects-wandering-across-texas-actually-are/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/)
-
-via The Gardener's Path · 2026-12-09, updated 2026-12-20
-
-Root rot is all too common in houseplants and can kill your plant quickly. It can cause yellowing and wilting foliage while underneath the roots are rotting away. Taking swift action to address this condition is vital if you want to save your plants. Learn how to identify and treat root rot in houseplants in this guide.
-
-The post [How to Prevent and Treat Root Rot in Houseplants](https://gardenerspath.com/how-to/disease-and-pests/root-rot-houseplants/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [5 Holiday Decorating Hacks Designers Swear by](https://sunset.com/home-garden/design/holiday-decorating-hacks)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-Two designers share the holiday decorating hacks they swear by year after year. Use their tips for an effortless, festive space..
-
-## [These Wellness Gift Ideas Will Supercharge Their Daily Routines](https://sunset.com/lifestyle/shopping/wellness-gifts)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-We've come a long way when it comes to wellness products. There are so many high-tech devices that can help you live a healthier life.
-
-## [The Best Gifts for Gardeners, According to Sunset’s Garden Editor](https://sunset.com/home/gifts-for-gardeners)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-No matter your budget, these gifts will make your favorite green thumb's holiday merry and bright. Tools, gear, and other gifts for gardeners.
-
-## [The Best Travel Gifts for the Person Who Is Serious About Their Frequent Flyer Status](https://sunset.com/lifestyle/shopping/best-travel-gifts)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-Got an adventurer on your gift list? Our editors picked the best travel gifts. These finds can elevate their next trip.
-
-## [The Gifts Even the Most Discerning Design Enthusiast Will Appreciate](https://sunset.com/lifestyle/shopping/design-gifts)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-Get the design enthusiast in your life these stylish and useful design gifts, from kitchen goods to accessories.
-
-## [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/)
-
-via Family Handyman Blog · 2026-12-09, updated 2026-12-29
-
-Do ceiling fans with more blades work better? Here's how the number of fan blades affects airflow, noise, energy efficiency, and performance.
-
-The post [Does the Number of Blades on a Fan Actually Make a Difference?](https://www.familyhandyman.com/article/blades-on-fan/) appeared first on [Family Handyman](https://www.familyhandyman.com).
-
-## [25 Hostess Gifts That Will Guarantee You an Invite Back](https://sunset.com/food-wine/entertaining/hostess-gift-ideas)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-15
-
-Don't show up empty-handed to your next holiday party. These hostess gift ideas will be much appreciated and get you invited back.
-
-## [How to Plan the Ultimate Cowboy Christmas in Jackson Hole](https://sunset.com/travel/outdoor-adventure/how-to-plan-christmas-in-jackson-hole)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
-
-Sunset editors took a holiday trip to Jackson Hole and explored its Western spirit. Use the itinerary for a Christmas trip to Jackson Hole.
-
-## [What to Know Before Planning Your Holiday Trip to Disneyland](https://sunset.com/travel/holidays-at-disneyland-2026)
-
-via Sunset Magazine - Living in the West · 2026-12-09, updated 2026-12-14
-
-There’s something so magical about taking a trip to Disneyland during the holiday season. Here's what to expect on your trip.
-
-## [How This Tiny South Carolina Beetle Can Change From Bright Gold to a Dull Color](https://ownyardlife.com/how-this-tiny-south-carolina-beetle-can-change-from-bright-gold-to-a-dull-color/)
-
-via Yard Life blog · 2026-12-09, updated 2026-12-10
-
-Among the leaves of sweet potato vines and wild morning glories in South Carolina, a tiny beetle can sometimes look ...
-
-[Read more](https://ownyardlife.com/how-this-tiny-south-carolina-beetle-can-change-from-bright-gold-to-a-dull-color/#more-71040 "How This Tiny South Carolina Beetle Can Change From Bright Gold to a Dull Color")
-
-The post [How This Tiny South Carolina Beetle Can Change From Bright Gold to a Dull Color](https://ownyardlife.com/how-this-tiny-south-carolina-beetle-can-change-from-bright-gold-to-a-dull-color/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Makes This Tiny Florida Beetle Build a Protective Shelter From Its Own Waste](https://ownyardlife.com/what-makes-this-tiny-florida-beetle-build-a-protective-shelter-from-its-own-waste/)
-
-via Yard Life blog · 2026-12-09
-
-Thin strands hanging from the underside of a palmetto leaf in Florida may look like dried plant fibers, bits of ...
-
-[Read more](https://ownyardlife.com/what-makes-this-tiny-florida-beetle-build-a-protective-shelter-from-its-own-waste/#more-71033 "What Makes This Tiny Florida Beetle Build a Protective Shelter From Its Own Waste")
-
-The post [What Makes This Tiny Florida Beetle Build a Protective Shelter From Its Own Waste](https://ownyardlife.com/what-makes-this-tiny-florida-beetle-build-a-protective-shelter-from-its-own-waste/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Why These Large Black Beetles Can Cause Blisters Without Biting in Oregon](https://ownyardlife.com/why-these-large-black-beetles-can-cause-blisters-without-biting-in-oregon/)
-
-via Yard Life blog · 2026-12-09
-
-Large, dark beetles occasionally appear in Oregon yards, crawling slowly across lawns, gathering near garden beds, or emerging from beneath ...
-
-[Read more](https://ownyardlife.com/why-these-large-black-beetles-can-cause-blisters-without-biting-in-oregon/#more-71026 "Why These Large Black Beetles Can Cause Blisters Without Biting in Oregon")
-
-The post [Why These Large Black Beetles Can Cause Blisters Without Biting in Oregon](https://ownyardlife.com/why-these-large-black-beetles-can-cause-blisters-without-biting-in-oregon/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Makes This Tiny Beetle in Arizona Capable of Firing a Scorching Chemical Blast](https://ownyardlife.com/what-makes-this-tiny-beetle-in-arizona-capable-of-firing-a-scorching-chemical-blast/)
-
-via Yard Life blog · 2026-12-09
-
-Beneath a loose rock along a dry creek bed in southern Arizona, a beetle barely an inch long can carry ...
-
-[Read more](https://ownyardlife.com/what-makes-this-tiny-beetle-in-arizona-capable-of-firing-a-scorching-chemical-blast/#more-71019 "What Makes This Tiny Beetle in Arizona Capable of Firing a Scorching Chemical Blast")
-
-The post [What Makes This Tiny Beetle in Arizona Capable of Firing a Scorching Chemical Blast](https://ownyardlife.com/what-makes-this-tiny-beetle-in-arizona-capable-of-firing-a-scorching-chemical-blast/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [What Bluebirds Look for Before Choosing a Backyard Nest Box in Tennessee](https://ownyardlife.com/what-bluebirds-look-for-before-choosing-a-backyard-nest-box-in-tennessee/)
-
-via Yard Life blog · 2026-12-09
-
-Across Tennessee, Eastern Bluebirds bring a flash of bright blue to open yards, pastures, orchards, and the edges of residential ...
-
-[Read more](https://ownyardlife.com/what-bluebirds-look-for-before-choosing-a-backyard-nest-box-in-tennessee/#more-71012 "What Bluebirds Look for Before Choosing a Backyard Nest Box in Tennessee")
-
-The post [What Bluebirds Look for Before Choosing a Backyard Nest Box in Tennessee](https://ownyardlife.com/what-bluebirds-look-for-before-choosing-a-backyard-nest-box-in-tennessee/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods](https://ownyardlife.com/why-thousands-of-starlings-suddenly-gather-over-indiana-neighborhoods/)
-
-via Yard Life blog · 2026-12-09
-
-Residents across Indiana sometimes notice an extraordinary change in the evening sky. What begins as a few dark birds crossing ...
-
-[Read more](https://ownyardlife.com/why-thousands-of-starlings-suddenly-gather-over-indiana-neighborhoods/#more-71005 "Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods")
-
-The post [Why Thousands of Starlings Suddenly Gather Over Indiana Neighborhoods](https://ownyardlife.com/why-thousands-of-starlings-suddenly-gather-over-indiana-neighborhoods/) appeared first on [Own Yard Life](https://ownyardlife.com).
-
-## [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/)
-
-via The Gardener's Path · 2026-12-09, updated 2026-12-19
-
-Arranging fresh flowers for the table is easy when you follow these instructions for our festive holiday sparkle centerpiece. Choose flowers from your local market, make a container from an everyday item, and use your garden’s off-season treasures to craft glittering accents. Learn how to create your own in this tutorial.
-
-The post [How to Make a Fresh and Festive Holiday Sparkle Centerpiece](https://gardenerspath.com/how-to/design/festive-sparkle-centerpiece/) appeared first on [Gardener's Path](https://gardenerspath.com).
-
-## [What Hummingbirds Remember About the People Who Feed Them in Virginia](https://ownyardlife.com/what-hummingbirds-remember-about-the-people-who-feed-them-in-virginia/)
-
-via Yard Life blog · 2026-12-09
-
-In Virginia, hummingbirds often return to the same backyards, gardens, and porches throughout the warmer months, sometimes appearing so regularly ...
-
-[Read more](https://ownyardlife.com/what-hummingbirds-remember-about-the-people-who-feed-them-in-virginia/#more-70999 "What Hummingbirds Remember About the People Who Feed Them in Virginia")
-
-The post [What Hummingbirds Remember About the People Who Feed Them in Virginia](https://ownyardlife.com/what-hummingbirds-remember-about-the-people-who-feed-them-in-virginia/) appeared first on [Own Yard Life](https://ownyardlife.com).
 

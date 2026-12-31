@@ -5,10 +5,55 @@
     <title><![CDATA[Student Paper]]></title>
     <description><![CDATA[Student journalism and the fourth estate.]]></description>
     <link>https://rsdoiel.github.io/antenna/journalism.xml</link>
-    <lastBuildDate>30 Dec 26 07:00 -0800</lastBuildDate>
+    <lastBuildDate>31 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>UCLA women’s basketball snaps losing streak with 25-point win over Northwestern</title>
+      <link>https://dailybruin.com/2026/12/30/ucla-womens-basketball-snaps-losing-streak-with-25-point-win-over-northwestern/</link>
+      <description>
+        <![CDATA[<em>This post was updated Dec. 30 at 9:43 p.m.</em>
+        After three consecutive losses, the Bruins looked eager to turn things around before the new year.
+        And despite a shorthanded lineup, coach Cori Close’s squad pulled away with a dominant victory.]]>
+      </description>
+      <source:markdown>_This post was updated Dec. 30 at 9:43 p.m._
+After three consecutive losses, the Bruins looked eager to turn things around before the new year.
+And despite a shorthanded lineup, coach Cori Close’s squad pulled away with a dominant victory.</source:markdown>
+      <dc:creator>Sinclair Richman</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522249</guid>
+      <category>Sports</category>
+      <category>Women&#39;s Basketball</category>
+      <category>breaking</category>
+      <category>db-story-c1</category>
+      <pubDate>Thu, 31 Dec 2026 04:14:17 +0000</pubDate>
+    </item>    <item>
+      <title>UCLA football chases redemption in Sun Bowl matchup against SMU</title>
+      <link>https://dailybruin.com/2026/12/30/ucla-football-chases-redemption-in-sun-bowl-matchup-against-smu/</link>
+      <description>
+        <![CDATA[After dropping three consecutive games, each with its own sense of devastation &#8211; whether it be in triple overtime, against their crosstown rival or in the conference championship &#8211; the Bruins may be itching to end their calendar year with a bounce back.]]>
+      </description>
+      <source:markdown>After dropping three consecutive games, each with its own sense of devastation – whether it be in triple overtime, against their crosstown rival or in the conference championship – the Bruins may be itching to end their calendar year with a bounce back.</source:markdown>
+      <dc:creator>Jacob Nguyen</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522238</guid>
+      <category>Football</category>
+      <category>Sports</category>
+      <category>db-story-a</category>
+      <pubDate>Thu, 31 Dec 2026 03:03:47 +0000</pubDate>
+    </item>    <item>
+      <title>Gameday Predictions: UCLA football vs. SMU</title>
+      <link>https://dailybruin.com/2026/12/30/gameday-predictions-ucla-football-vs-smu/</link>
+      <description>
+        <![CDATA[No. 15 UCLA football (10-3, 7-2 Big Ten) concludes its 2026 season against SMU (7-5, 5-4 ACC) on New Year&#8217;s Eve in the Old El Paso Sun Bowl.]]>
+      </description>
+      <source:markdown>No. 15 UCLA football (10-3, 7-2 Big Ten) concludes its 2026 season against SMU (7-5, 5-4 ACC) on New Year’s Eve in the Old El Paso Sun Bowl.</source:markdown>
+      <dc:creator>Jacob Nguyen</dc:creator>
+      <guid isPermaLink="false">cid://https://dailybruin.com/?p=522231</guid>
+      <category>Football</category>
+      <category>Sports</category>
+      <category>Sports Columns</category>
+      <category>db-story-g</category>
+      <pubDate>Thu, 31 Dec 2026 03:00:25 +0000</pubDate>
+    </item>    <item>
       <title>UCLA men’s basketball scrapes past SDSU with one-point victory</title>
       <link>https://dailybruin.com/2026/12/29/ucla-mens-basketball-scrapes-past-sdsu-with-one-point-victory/</link>
       <description>
@@ -20,7 +65,7 @@
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-a</category>
+      <category>db-story-b</category>
       <pubDate>Wed, 30 Dec 2026 07:10:13 +0000</pubDate>
     </item>    <item>
       <title>UCLA women’s basketball eyes rebound against Northwestern after 3 straight losses</title>
@@ -49,7 +94,6 @@ After its 41-game win streak was snapped and followed by two more losses, No.</s
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522210</guid>
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
-      <category>db-story-c1</category>
       <pubDate>Tue, 29 Dec 2026 06:27:54 +0000</pubDate>
     </item>    <item>
       <title>New flock, same flight path: UCLA men’s volleyball eyes another title</title>
@@ -64,7 +108,7 @@ Three national championship appearances in the last four years, winning two of t
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522204</guid>
       <category>Men&#39;s Volleyball</category>
       <category>Sports</category>
-      <category>db-story-a</category>
+      <category>db-story-c2</category>
       <pubDate>Tue, 29 Dec 2026 05:24:19 +0000</pubDate>
     </item>    <item>
       <title>Five Things: UCLA football’s remarkable 2026 season</title>
@@ -78,7 +122,7 @@ Three national championship appearances in the last four years, winning two of t
       <category>Football</category>
       <category>Sports</category>
       <category>Sports Columns</category>
-      <category>db-story-c2</category>
+      <category>db-story-f2</category>
       <pubDate>Mon, 28 Dec 2026 08:09:24 +0000</pubDate>
     </item>    <item>
       <title>Judge orders restoration of $1.2B in federal grants for UC-affiliated research</title>
@@ -95,7 +139,7 @@ UC researchers sued the federal government in June 2025 after it cancelled 283 r
       <category>National</category>
       <category>News</category>
       <category>UC</category>
-      <category>db-story-b</category>
+      <category>db-story-f1</category>
       <pubDate>Wed, 23 Dec 2026 05:24:33 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball freezes out UC Riverside 82-50 to remain undefeated at home</title>
@@ -111,7 +155,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Men&#39;s Basketball</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-g</category>
+      <category>db-story-h</category>
       <pubDate>Tue, 22 Dec 2026 23:49:10 +0000</pubDate>
     </item>    <item>
       <title>Five Things: UCLA women’s basketball’s 3-game losing streak</title>
@@ -125,7 +169,6 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Basketball</category>
-      <category>db-story-f2</category>
       <pubDate>Tue, 22 Dec 2026 06:35:23 +0000</pubDate>
     </item>    <item>
       <title>Mayor Nithya Raman has big goals for LA. She’ll have to face its bureaucracy first</title>
@@ -137,7 +180,7 @@ No. 10 UCLA (12-1, 2-0 Big Ten) defeated UC Riverside (4-8, 0-2 Big West) 82-50 
       <dc:creator>Evan Kretschmer</dc:creator>
       <guid isPermaLink="false">cid://https://dailybruin.com/?p=522162</guid>
       <category>The Quad</category>
-      <category>db-story-f1</category>
+      <category>db-story-d1</category>
       <pubDate>Tue, 22 Dec 2026 05:10:09 +0000</pubDate>
     </item>    <item>
       <title>UCLA men’s basketball looks to uphold undefeated home record against UC Riverside</title>
@@ -165,7 +208,7 @@ But now, the Bruins’ neighbors from the Inland Empire have the chance to fill 
       <category>Men&#39;s Soccer</category>
       <category>Sports</category>
       <category>breaking</category>
-      <category>db-story-d1</category>
+      <category>db-story-d2</category>
       <pubDate>Mon, 21 Dec 2026 23:05:57 +0000</pubDate>
     </item>    <item>
       <title>Why Californians Still Can’t Play Online Casino Games, and What Canada’s Rules Show Students</title>
@@ -230,7 +273,7 @@ The last time coach Cori Close’s side lost three games in a row, former Bruin 
       <category>Sports</category>
       <category>Women&#39;s Basketball</category>
       <category>breaking</category>
-      <category>db-story-h</category>
+      <category>db-story-i</category>
       <pubDate>Mon, 21 Dec 2026 01:05:42 +0000</pubDate>
     </item>    <item>
       <title>Bergfeld’s Beat: Incoming coach Megan Moenoa can save a stumbling women’s volleyball program</title>
@@ -248,7 +291,7 @@ Historic crosstown rivals UCLA and USC are seeing dramatic shifts occurring on b
       <category>Sports</category>
       <category>Sports Columns</category>
       <category>Women&#39;s Volleyball</category>
-      <category>db-story-d2</category>
+      <category>db-story-j</category>
       <pubDate>Sun, 20 Dec 2026 18:55:54 +0000</pubDate>
     </item>    <item>
       <title>UCLA women’s basketball falls to South Carolina in first losing streak since 2023</title>
@@ -2389,314 +2432,6 @@ Over the past several years, the sports entertainment sector has undergone a sig
       <category>Featured</category>
       <category>Opinions</category>
       <pubDate>Thu, 10 Dec 2026 03:56:04 +0000</pubDate>
-    </item>    <item>
-      <title>Publishers will start seeing bots as customers</title>
-      <link>https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/</link>
-      <description>
-        <![CDATA[For the past four years, media companies have seen the rise of AI as a threat to their business model. That&#8217;s because that model was largely dependent on humans getting information themselves, usually by visiting websites (and occasionally paying for that privilege). AI, of course, now handles that part for them. When someone types a...]]>
-      </description>
-      <source:markdown>For the past four years, media companies have seen the rise of AI as a threat to their business model. That’s because that model was largely dependent on humans getting information themselves, usually by visiting websites (and occasionally paying for that privilege). AI, of course, now handles that part for them. When someone types a...</source:markdown>
-      <dc:creator>Pete Pachal</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Screenshot-2026-12-08-at-1.53.21-PM.png" length="0" type="image/png" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256343</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:43 +0000</pubDate>
-    </item>    <item>
-      <title>Local news funding goes…local</title>
-      <link>https://www.niemanlab.org/2026/12/local-news-funding-goes-local/</link>
-      <description>
-        <![CDATA[Your newsroom’s next funder could be your neighbor. Over the past few years, the biggest surprise in my work has been how many local leaders want to stand behind the local news that makes communities tick. So far, leaders in 50 regions and states have raised their hands to fund local news and form Press...]]>
-      </description>
-      <source:markdown>Your newsroom’s next funder could be your neighbor. Over the past few years, the biggest surprise in my work has been how many local leaders want to stand behind the local news that makes communities tick. So far, leaders in 50 regions and states have raised their hands to fund local news and form Press...</source:markdown>
-      <dc:creator>Dale R. Anglin</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Dale-R.-Anglin-Director-Press-Forward-Image-by-Kamron-Khan-Horizontal-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256303</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:38 +0000</pubDate>
-    </item>    <item>
-      <title>We’ll adapt to an audience that is unlearning how to read</title>
-      <link>https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/</link>
-      <description>
-        <![CDATA[We&#8217;ve heard a lot over the last couple of years about generative AI ruining people&#8217;s ability to write. But for 2027, I expect the focus will be on another literacy: news media will be forced to continue adapting to an audience that reads very differently from what we are used to. You&#8217;ve heard this sentiment...]]>
-      </description>
-      <source:markdown>We’ve heard a lot over the last couple of years about generative AI ruining people’s ability to write. But for 2027, I expect the focus will be on another literacy: news media will be forced to continue adapting to an audience that reads very differently from what we are used to. You’ve heard this sentiment...</source:markdown>
-      <dc:creator>Daniel Trielli</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Daniel_Trielli_02-400s.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256185</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:35 +0000</pubDate>
-    </item>    <item>
-      <title>The future of data visualization is hand-drawn</title>
-      <link>https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/</link>
-      <description>
-        <![CDATA[I predict that in 2027, the infographic — a visual form that has been the disproportionate object of AI slopification in recent years — will find renewed prominence as a distinctly human mode of representation. This re-humanization of data visualization will come as part of a broader appreciation for some qualities that get pushed to...]]>
-      </description>
-      <source:markdown>I predict that in 2027, the infographic — a visual form that has been the disproportionate object of AI slopification in recent years — will find renewed prominence as a distinctly human mode of representation. This re-humanization of data visualization will come as part of a broader appreciation for some qualities that get pushed to...</source:markdown>
-      <dc:creator>Annie Rudd</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/annie-rudd-2025.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256298</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:31 +0000</pubDate>
-    </item>    <item>
-      <title>Make another bet on visual journalism</title>
-      <link>https://www.niemanlab.org/2026/12/make-another-bet-on-visual-journalism/</link>
-      <description>
-        <![CDATA[A few years ago, it seemed we were heading into a golden era of visual journalism, where journalists&#8217; stodgy, self-important prose would finally give way to just beautiful photography, graphics, and short videos. That transformation has taken longer than some expected, but the audience is increasingly there even if we&#8217;re not. For the first time,...]]>
-      </description>
-      <source:markdown>A few years ago, it seemed we were heading into a golden era of visual journalism, where journalists’ stodgy, self-important prose would finally give way to just beautiful photography, graphics, and short videos. That transformation has taken longer than some expected, but the audience is increasingly there even if we’re not. For the first time,...</source:markdown>
-      <dc:creator>Yinka Adegoke</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Yinka-Adegoke.jpeg.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256096</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:27 +0000</pubDate>
-    </item>    <item>
-      <title>Behold, a new cottage industry of journalism entrepreneurs</title>
-      <link>https://www.niemanlab.org/2026/12/behold-a-new-cottage-industry-of-journalism-entrepreneurs/</link>
-      <description>
-        <![CDATA[I came to journalism because journalists were some of the smartest, funniest people I had ever met, and I wanted to be around them every day. And despite all the layoffs and buyouts, massive amounts of intellectual capital remain in newsrooms. Journalists spend years developing expertise in how institutions function, building relationships, and understanding how...]]>
-      </description>
-      <source:markdown>I came to journalism because journalists were some of the smartest, funniest people I had ever met, and I wanted to be around them every day. And despite all the layoffs and buyouts, massive amounts of intellectual capital remain in newsrooms. Journalists spend years developing expertise in how institutions function, building relationships, and understanding how...</source:markdown>
-      <dc:creator>Ashley Woods Branch</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/AshleyWoodsBranch2027.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256341</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:24 +0000</pubDate>
-    </item>    <item>
-      <title>Newsrooms will choose open AI models that do less</title>
-      <link>https://www.niemanlab.org/2026/12/newsrooms-will-choose-open-ai-models-that-do-less/</link>
-      <description>
-        <![CDATA[By the end of 2027, even the smallest of newsrooms will test and use open-source large language models, and some will even run them locally. It won&#8217;t be because they are on the cutting edge. Rather, it just makes economic sense. Why use the same giant model to copyedit an article that you use to...]]>
-      </description>
-      <source:markdown>By the end of 2027, even the smallest of newsrooms will test and use open-source large language models, and some will even run them locally. It won’t be because they are on the cutting edge. Rather, it just makes economic sense. Why use the same giant model to copyedit an article that you use to...</source:markdown>
-      <dc:creator>Aimee Rinehart</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/aimeerinehart.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256333</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:21 +0000</pubDate>
-    </item>    <item>
-      <title>The Covid-cautious lesbian bar story shows where local news is headed</title>
-      <link>https://www.niemanlab.org/2026/12/the-covid-cautious-lesbian-bar-story-shows-where-local-news-is-headed/</link>
-      <description>
-        <![CDATA[One of the biggest local news stories of the year — and one of my personal favorite pieces of writing — was Annalisa Quinn&#8217;s tour de force Boston Globe piece about a Covid-cautious lesbian bar in Western Massachusetts loosening its mask mandate. (I presume anyone plugged in enough to be reading Nieman Lab predictions has...]]>
-      </description>
-      <source:markdown>One of the biggest local news stories of the year — and one of my personal favorite pieces of writing — was Annalisa Quinn’s tour de force Boston Globe piece about a Covid-cautious lesbian bar in Western Massachusetts loosening its mask mandate. (I presume anyone plugged in enough to be reading Nieman Lab predictions has...</source:markdown>
-      <dc:creator>Julia Wick</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/2staff-bio-julia-wick-03-990x1001.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256267</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:17 +0000</pubDate>
-    </item>    <item>
-      <title>Publishers build a creator army to defend their subs business</title>
-      <link>https://www.niemanlab.org/2026/12/publishers-build-a-creator-army-to-defend-their-subs-business/</link>
-      <description>
-        <![CDATA[I often look to the non-journalism world to figure out how the creator economy will develop for journalism. The stat that I think of often: Unilever, the company behind your favorite bath products, has over a half-million creators producing content for them. That&#8217;s the leading consumer packaged goods company in the world telling the world...]]>
-      </description>
-      <source:markdown>I often look to the non-journalism world to figure out how the creator economy will develop for journalism. The stat that I think of often: Unilever, the company behind your favorite bath products, has over a half-million creators producing content for them. That’s the leading consumer packaged goods company in the world telling the world...</source:markdown>
-      <dc:creator>Ryan Kellett</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/ryan_kellett_sq_2024.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256322</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:14 +0000</pubDate>
-    </item>    <item>
-      <title>My inbox will be lousy with AI products I don’t want</title>
-      <link>https://www.niemanlab.org/2026/12/my-inbox-will-be-lousy-with-ai-products-i-dont-want/</link>
-      <description>
-        <![CDATA[Like you, I once had an idea for a game-changing AI journalism product. I called it Stylebook, a way to return the copy desk to newsrooms everywhere. It was an idea so good, I never built it. No one has, to my knowledge. And it&#8217;s probably because you can fashion something that does the job...]]>
-      </description>
-      <source:markdown>Like you, I once had an idea for a game-changing AI journalism product. I called it Stylebook, a way to return the copy desk to newsrooms everywhere. It was an idea so good, I never built it. No one has, to my knowledge. And it’s probably because you can fashion something that does the job...</source:markdown>
-      <dc:creator>Christiaan Mader</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/ChristiaanMader2027-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256184</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:08 +0000</pubDate>
-    </item>    <item>
-      <title>Audience development starts to get interesting</title>
-      <link>https://www.niemanlab.org/2026/12/audience-development-starts-to-get-interesting/</link>
-      <description>
-        <![CDATA[There was a time when reporting included sitting in on your local knitting circle, or attending every school softball game. Reporters were known by name and people looked up your work and talked about it. More recently, you might submit links to platforms like StumbleUpon or Tumblr or RSS feeds, and the stories would go...]]>
-      </description>
-      <source:markdown>There was a time when reporting included sitting in on your local knitting circle, or attending every school softball game. Reporters were known by name and people looked up your work and talked about it. More recently, you might submit links to platforms like StumbleUpon or Tumblr or RSS feeds, and the stories would go...</source:markdown>
-      <dc:creator>Annemarie Dooling</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Dooling_Paris.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256336</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:07 +0000</pubDate>
-    </item>    <item>
-      <title>When the border is everywhere, border journalism needs particular care</title>
-      <link>https://www.niemanlab.org/2026/12/when-the-border-is-everywhere-border-journalism-needs-particular-care/</link>
-      <description>
-        <![CDATA[The aphorism “the border is everywhere” has never been more accurate than in this last year, when immigration enforcement ensnared a record-breaking number of people in its mass detention and deportation operations — including citizens and immigrants with legal status. These often violent crackdowns have targeted cities in Georgia, Kansas, Nevada, North Carolina, Tennessee, and...]]>
-      </description>
-      <source:markdown>The aphorism “the border is everywhere” has never been more accurate than in this last year, when immigration enforcement ensnared a record-breaking number of people in its mass detention and deportation operations — including citizens and immigrants with legal status. These often violent crackdowns have targeted cities in Georgia, Kansas, Nevada, North Carolina, Tennessee, and...</source:markdown>
-      <dc:creator>Kavitha Rajagopalan</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/kavitha-rajagopalan-2026.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256134</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:15:04 +0000</pubDate>
-    </item>    <item>
-      <title>Let journalism play. We’re allowed to enjoy this.</title>
-      <link>https://www.niemanlab.org/2026/12/let-journalism-play-were-allowed-to-enjoy-this/</link>
-      <description>
-        <![CDATA[When the pandemic hit, my kids were in kindergarten and bored out of their minds at home. The two adults were always on the computer, in one meeting after another, and our dog was too old to play much while we were all cooped up. As immigrants, we&#8217;d always had to prove how hard we...]]>
-      </description>
-      <source:markdown>When the pandemic hit, my kids were in kindergarten and bored out of their minds at home. The two adults were always on the computer, in one meeting after another, and our dog was too old to play much while we were all cooped up. As immigrants, we’d always had to prove how hard we...</source:markdown>
-      <dc:creator>Maritza L. Félix</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/maritzafelix.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256271</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:59 +0000</pubDate>
-    </item>    <item>
-      <title>Another year of pretending newsrooms never promised to diversify</title>
-      <link>https://www.niemanlab.org/2026/12/another-year-of-pretending-newsrooms-never-promised-to-diversify/</link>
-      <description>
-        <![CDATA[In 2020, Minneapolis was the center of righteous upheaval. The city had just dealt with the murder of George Floyd, gaslighting by the local police union, and national media parroting the police&#8217;s misleading talking points about his death. One Associated Press headline read: &#8220;MINNEAPOLIS COP WHO KNELT ON GEORGE FLOYD&#8217;S NECK ARRESTED.&#8221; After newsrooms failed...]]>
-      </description>
-      <source:markdown>In 2020, Minneapolis was the center of righteous upheaval. The city had just dealt with the murder of George Floyd, gaslighting by the local police union, and national media parroting the police’s misleading talking points about his death. One Associated Press headline read: “MINNEAPOLIS COP WHO KNELT ON GEORGE FLOYD’S NECK ARRESTED.” After newsrooms failed...</source:markdown>
-      <dc:creator>Gabe Schneider</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Gabe-Schneider-1.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256360</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:57 +0000</pubDate>
-    </item>    <item>
-      <title>A year of scrappy innovations and experiments</title>
-      <link>https://www.niemanlab.org/2026/12/a-year-of-scrappy-innovations-and-experiments/</link>
-      <description>
-        <![CDATA[An experiment is unevenly unfolding across the nation as every public media station settles into operating without federal funding. For many stations, including Hawaiʻi Public Radio, the period immediately following the rescission of July 2025 was the easy part, with a huge outpouring of support following the ill-conceived defunding vote and the subsequent downfall of...]]>
-      </description>
-      <source:markdown>An experiment is unevenly unfolding across the nation as every public media station settles into operating without federal funding. For many stations, including Hawaiʻi Public Radio, the period immediately following the rescission of July 2025 was the easy part, with a huge outpouring of support following the ill-conceived defunding vote and the subsequent downfall of...</source:markdown>
-      <dc:creator>Meredith Artley</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/meredith-artley-1-scaled-1.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256056</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
-    </item>    <item>
-      <title>To survive AI, newsrooms build community offline</title>
-      <link>https://www.niemanlab.org/2026/12/to-survive-ai-newsrooms-build-community-offline/</link>
-      <description>
-        <![CDATA[It&#8217;s a given that artificial intelligence will play a bigger role in the future of news and journalism, for better and worse. Digital news organizations are already seeing the loss of search traffic to AI summaries, and we&#8217;re exploring potential, ethical uses of AI in our business (while also refreshing AI policies to try to...]]>
-      </description>
-      <source:markdown>It’s a given that artificial intelligence will play a bigger role in the future of news and journalism, for better and worse. Digital news organizations are already seeing the loss of search traffic to AI summaries, and we’re exploring potential, ethical uses of AI in our business (while also refreshing AI policies to try to...</source:markdown>
-      <dc:creator>Larry Ryckman</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Ryckman-headshot-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256364</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:51 +0000</pubDate>
-    </item>    <item>
-      <title>Civic media becomes a field of its own</title>
-      <link>https://www.niemanlab.org/2026/12/civic-media-becomes-a-field-of-its-own/</link>
-      <description>
-        <![CDATA[My parents have no idea what I do. So I did what any responsible, type-A, eldest daughter of immigrants would do. I made a deck, and here’s how I explained it. For the last two decades, we’ve mostly talked about local news as an industry in decline. The business model collapsed, newspapers are shuttering, hedge...]]>
-      </description>
-      <source:markdown>My parents have no idea what I do. So I did what any responsible, type-A, eldest daughter of immigrants would do. I made a deck, and here’s how I explained it. For the last two decades, we’ve mostly talked about local news as an industry in decline. The business model collapsed, newspapers are shuttering, hedge...</source:markdown>
-      <dc:creator>Anika Anand</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/anika-anand.jpeg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256282</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:48 +0000</pubDate>
-    </item>    <item>
-      <title>California continues to be a bright spot for local news</title>
-      <link>https://www.niemanlab.org/2026/12/california-continues-to-be-a-bright-spot-for-local-news/</link>
-      <description>
-        <![CDATA[It&#8217;s disheartening to learn nearly daily about the steady contraction of the journalism industry and our seemingly impending replacement by AI. But one beacon for local news shines bright: California. With investments such as the Propel Local News Initiative and the Community NEWS Act, the state provides crucial financial support to ensure quality journalism continues...]]>
-      </description>
-      <source:markdown>It’s disheartening to learn nearly daily about the steady contraction of the journalism industry and our seemingly impending replacement by AI. But one beacon for local news shines bright: California. With investments such as the Propel Local News Initiative and the Community NEWS Act, the state provides crucial financial support to ensure quality journalism continues...</source:markdown>
-      <dc:creator>Doris Truong</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Doris-2023-square-990x990.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256264</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:46 +0000</pubDate>
-    </item>    <item>
-      <title>Social media is in the media business, so why isn’t the media in the social media business?</title>
-      <link>https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/</link>
-      <description>
-        <![CDATA[They say it&#8217;s always darkest before the dawn, so when is dawn coming for the media industry? Earlier this fall in New York, I attended the International Women&#8217;s Media Foundation&#8217;s Courage in Journalism Awards luncheon, where the only honoree who could be in attendance was Georgia Fort, a Wisconsin-based independent journalist who is currently fighting...]]>
-      </description>
-      <source:markdown>They say it’s always darkest before the dawn, so when is dawn coming for the media industry? Earlier this fall in New York, I attended the International Women’s Media Foundation’s Courage in Journalism Awards luncheon, where the only honoree who could be in attendance was Georgia Fort, a Wisconsin-based independent journalist who is currently fighting...</source:markdown>
-      <dc:creator>Danielle C. Belton</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/danielle-belton-1.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256273</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:40 +0000</pubDate>
-    </item>    <item>
-      <title>News orgs find new ways to get more doers</title>
-      <link>https://www.niemanlab.org/2026/12/news-orgs-find-new-ways-to-get-more-doers/</link>
-      <description>
-        <![CDATA[What do we need to get sh*t done? The blessing and the curse of being a creative and innovative leader is that you are a creative and innovative leader. And that causes a lot of work — and can be lonely. Our news outlets and journalists have fantastic ideas, but those great ideas wither on...]]>
-      </description>
-      <source:markdown>What do we need to get sh\*t done? The blessing and the curse of being a creative and innovative leader is that you are a creative and innovative leader. And that causes a lot of work — and can be lonely. Our news outlets and journalists have fantastic ideas, but those great ideas wither on...</source:markdown>
-      <dc:creator>Kate Myers</dc:creator>
-      <enclosure url="https://www.niemanlab.org/images/Kate_Myers-daniel-peck-990x790.jpg" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://www.niemanlab.org/?p=256286</guid>
-      <category>Regular post</category>
-      <pubDate>Wed, 09 Dec 2026 19:14:37 +0000</pubDate>
-    </item>    <item>
-      <title>The colorful personas of the CSUN Matafurs Club</title>
-      <link>https://sundial.csun.edu/227043/arts-entertainment/the-colorful-personas-of-the-csun-matafurs-club/</link>
-      <description>
-        <![CDATA[Donning their paws, tails, headdresses of dyed hair and plastic on top of their balaclavas, the Matafurs gathered for an afternoon of judgment-free expression of their love for animals and...]]>
-      </description>
-      <source:markdown>Donning their paws, tails, headdresses of dyed hair and plastic on top of their balaclavas, the Matafurs gathered for an afternoon of judgment-free expression of their love for animals and...</source:markdown>
-      <dc:creator>Gabriel Gomez, Contributor</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=227043</guid>
-      <category>Culture</category>
-      <category>Featured</category>
-      <pubDate>Wed, 09 Dec 2026 18:42:45 +0000</pubDate>
-    </item>    <item>
-      <title>CSUN men’s basketball edges out Cal Poly in Big West Opener</title>
-      <link>https://sundial.csun.edu/227036/sports/csun-mens-basketball-edges-out-cal-poly-in-big-west-opener/</link>
-      <description>
-        <![CDATA[The Matadors(2-4) faced off against the Cal Poly Mustangs (3-3) for their first Big West Conference game of the season. Both teams were looking to continue their win streak of...]]>
-      </description>
-      <source:markdown>The Matadors(2-4) faced off against the Cal Poly Mustangs (3-3) for their first Big West Conference game of the season. Both teams were looking to continue their win streak of...</source:markdown>
-      <dc:creator>Daniel C. Robles, Senior Reporter</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=227036</guid>
-      <category>Sports</category>
-      <pubDate>Wed, 09 Dec 2026 18:32:24 +0000</pubDate>
-    </item>    <item>
-      <title>OPINION: Where’s all the student buzz?</title>
-      <link>https://sundial.csun.edu/227031/opinions/wheres-all-the-student-buzz/</link>
-      <description>
-        <![CDATA[In an over-digitized society, some may feel inclined to break the cycle of algorithms and apps by exploring forms of human curation. Radio continues to thrive as one of the...]]>
-      </description>
-      <source:markdown>In an over-digitized society, some may feel inclined to break the cycle of algorithms and apps by exploring forms of human curation. Radio continues to thrive as one of the...</source:markdown>
-      <dc:creator>Joy Mellk, Opinion Editor</dc:creator>
-      <guid isPermaLink="false">cid://https://sundial.csun.edu/?p=227031</guid>
-      <category>Featured</category>
-      <category>Opinions</category>
-      <pubDate>Wed, 09 Dec 2026 18:21:32 +0000</pubDate>
-    </item>    <item>
-      <title>El Niño rainfall could increase pollution at LA beaches, experts warn</title>
-      <link>https://dailybruin.com/2026/12/08/el-nio-rainfall-could-increase-pollution-at-la-beaches-experts-warn/</link>
-      <description>
-        <![CDATA[UCLA students visiting nearby beaches may face increased exposure to bacteria and other pollutants as Southern California enters a super El Ni&#241;o season, experts said. 
-        El Ni&#241;o, a naturally occurring weather pattern, causes nine to 12 months of wetter conditions in Southern California because of higher sea surface temperatures.]]>
-      </description>
-      <source:markdown>UCLA students visiting nearby beaches may face increased exposure to bacteria and other pollutants as Southern California enters a super El Niño season, experts said.
-El Niño, a naturally occurring weather pattern, causes nine to 12 months of wetter conditions in Southern California because of higher sea surface temperatures.</source:markdown>
-      <dc:creator>Charlie Hamilton</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521831</guid>
-      <category>A Closer Look</category>
-      <category>Los Angeles</category>
-      <category>News</category>
-      <category>Science &#38; Health</category>
-      <category>db-story-i</category>
-      <pubDate>Wed, 09 Dec 2026 03:28:12 +0000</pubDate>
-    </item>    <item>
-      <title>UC Regents can release investigative report on UCLA vice chancellor, judge rules</title>
-      <link>https://dailybruin.com/2026/12/08/uc-regents-can-release-investigative-report-on-ucla-vice-chancellor-judge-rules/</link>
-      <description>
-        <![CDATA[A judge denied a request Tuesday made by a UCLA administrator accused of mismanaging money and bullying colleagues to block the UC Board of Regents from releasing a redacted investigation she said would damage her reputation.&#160;
-        Mary Osako, UCLA’s vice chancellor for strategic communications, sued the regents on Aug.]]>
-      </description>
-      <source:markdown>A judge denied a request Tuesday made by a UCLA administrator accused of mismanaging money and bullying colleagues to block the UC Board of Regents from releasing a redacted investigation she said would damage her reputation.
-Mary Osako, UCLA’s vice chancellor for strategic communications, sued the regents on Aug.</source:markdown>
-      <dc:creator>Nicholas Mouchawar</dc:creator>
-      <guid isPermaLink="false">cid://https://dailybruin.com/?p=521828</guid>
-      <category>Campus</category>
-      <category>News</category>
-      <category>breaking</category>
-      <category>db-story-j</category>
-      <pubDate>Wed, 09 Dec 2026 03:27:38 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,18 +1,80 @@
 ---
 title: "SoCal North"
 description: "News and posts related to the greater North Los Angeles and adjacent counties.\n"
-pubDate: Wed, 30 Dec 2026 13:00:00 GMT
+pubDate: Thu, 31 Dec 2026 13:01:00 GMT
 aggregateOf: "socal_north.md"
-dateModified: Wed, 30 Dec 2026 15:02:38 GMT
-itemCount: 265
+dateModified: Thu, 31 Dec 2026 14:52:46 GMT
+itemCount: 267
 generator: antenna/0.2.3
 ---
 
 # SoCal North
 
-## [A huge El Niño-fueled storm system is moving in SoCal. Here's the latest](https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain)
+## [Newsom departs without fixing an inequitable system for repairing schools](https://laist.com/news/education/newsom-departs-without-fixing-an-inequitable-system-for-repairing-schools)
+
+via The LAist · 2026-12-31
+
+Gov. Gavin Newsom appeared to have a blind spot in one area of school funding equity.
+
+## [How a moment outside the Adelanto detention center inspired a song about family separation](https://laist.com/news/arts-and-entertainment/adelanto-immigrant-detention-song-cumbia-family-separation-los-jornaleros-del-norte-ndlon)
+
+via The LAist · 2026-12-31
+
+The ostensibly upbeat cumbia is part of Los Jornaleros del Norte's 30th anniversary album.
+
+## [Rose Parade will not take place on New Year’s Day due to massive storm](https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement)
+
+via The LAist · 2026-12-31
+
+Organizers said in a statement that they determined hosting the parade on Friday "is not a safe or viable option." They're hoping to reschedule for Saturday.
+
+## [Fabled Route 66 inspired songs and road trips. Now it’s won designation as a national historic trail](https://laist.com/news/route-66-designation-national-historic-trail)
 
 via The LAist · 2026-12-30
+
+Federal legislation aimed at recognizing and preserving Route 66 — one of America’s most enduring roadways — has finally crossed the finish line.
+
+## [Snap settles with dozens of states as social media faces growing pushback](https://laist.com/news/politics/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback)
+
+via The LAist · 2026-12-30
+
+Snap has agreed to pay about $350 million to settle claims by dozens of states that it uses addictive features that can harm children.
+
+## [Video: Riding LA’s Oldest Bus Route](https://transitinglosangeles.com/2026/12/30/video-riding-las-oldest-bus-route/)
+
+via Transiting Los Angeles · 2026-12-30
+
+In 1928, a bus line was launched that has lasted to become the longest continuously running transit route in all of Southern California. Find out about how this bus route came to be and join us on a tour!
+
+## [Catch up quick on these new California laws taking effect in 2027](https://laist.com/news/politics/catch-up-quick-on-these-new-california-laws-taking-effect-in-2027)
+
+via The LAist · 2026-12-30
+
+New California laws for Jan. 1, 2027 target dietary supplements, food additives, social media for teenagers, the plastic that comes with your Amazon packages and more.
+
+## [Twenty-Six Must-Read L.A. Books Published In 2026](https://lataco.com/best-la-books-2026)
+
+via L. A. Taco · 2026-12-30
+
+Just when you thought we could not get more outrageous, 2026 came to the fore with a steady diet of memoirs, poetry, crime fiction noir, books on hip hop, punk rock, Chicano Soul, California history and geography, and urbanism that provided some relief from the evil that was trolling our streets.
+
+The post [Twenty-Six Must-Read L.A. Books Published In 2026](https://lataco.com/best-la-books-2026) appeared first on [L.A. TACO](https://lataco.com).
+
+## [Culver CityBus 1: L.A.’s Oldest Transit Line](https://transitinglosangeles.com/2026/12/30/culver-citybus/)
+
+via Transiting Los Angeles · 2026-12-30
+
+Join us as we ride L.A.'s oldest transit line, taking the bus from Culver City to Venice Beach.
+
+## [2026 was a roller-coaster year for fuel prices. What's next for 2027?](https://laist.com/news/2026-was-a-roller-coaster-year-for-fuel-prices-whats-next-for-2027)
+
+via The LAist · 2026-12-30
+
+2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.
+
+## [A huge El Niño-fueled storm system is moving in SoCal. Here's the latest](https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain)
+
+via The LAist · 2026-12-30, updated 2026-12-31
 
 Back-to-back rainstorms, wind and dangerous surf all expected to hit simultaneously.
 
@@ -48,7 +110,7 @@ Road closures begin as early as 5 p.m. on New Year’s Eve as the city of Pasade
 
 ## [Bay of Pigs 2: Trump’s Cuba Strike Already Looks Like a Sequel Nobody Asked For](https://lataco.com/opinion-cuba-trump-missile-strike)
 
-via L. A. Taco · 2026-12-29
+via L. A. Taco · 2026-12-29, updated 2026-12-30
 
 Time will tell whether Trump's “Bay of Pigs 2” will overshadow the first Bay of Pigs of 1961. But let's not count this out just yet.
 
@@ -74,7 +136,7 @@ In October, Long Beach deployed speed cameras at 18 locations throughout the cit
 
 ## [Hundreds of Angeleños Rally In Support of Cuba On Day of U.S. Bombings](https://lataco.com/cuba-bombings-protest-dtla)
 
-via L. A. Taco · 2026-12-29
+via L. A. Taco · 2026-12-29, updated 2026-12-30
 
 Here are the scenes and quotes from the protestors who assembled an emergency demonstration in Downtown Los Angeles to air grievances with the administration’s attack on Cuba.
 
@@ -102,9 +164,9 @@ The law applies to abandoned RVs only, says its author. But activists worry it w
 
 ## [Sunday Taquitos: The Year In L.A. TACO Cartoons](https://lataco.com/sunday-taquitos-ivan-ehlers)
 
-via L. A. Taco · 2026-12-29
+via L. A. Taco · 2026-12-29, updated 2026-12-30
 
-Our favorite Pulitzer Prize-nominated cartoonist skewers the headlines, from World Cup hype to the USS Lincoln debacle, and many insane Trump comments in between.
+Our favorite Pulitzer Prize finalist cartoonist skewers the headlines, from World Cup hype to the USS Lincoln debacle, and many insane Trump comments in between.
 
 The post [Sunday Taquitos: The Year In L.A. TACO Cartoons](https://lataco.com/sunday-taquitos-ivan-ehlers) appeared first on [L.A. TACO](https://lataco.com).
 
@@ -134,13 +196,13 @@ President Trump on Monday signed into law a package that boosts compensation for
 
 ## [Landslide-torn Rancho Palos Verdes braces for another El Niño-fueled storm system](https://laist.com/news/climate-environment/rancho-palos-verdes-braces-for-el-nino-storm-landslide)
 
-via The LAist · 2026-12-28
+via The LAist · 2026-12-28, updated 2026-12-30
 
 City crews are keeping their eyes on the landslide area as heavy rains are expected to saturate already compromised ground.
 
 ## [The Best Things We Ate In L.A. In 2026](https://lataco.com/favorite-dishes-2026)
 
-via L. A. Taco · 2026-12-28, updated 2026-12-29
+via L. A. Taco · 2026-12-28, updated 2026-12-30
 
 TACO staff can’t run on tacos alone, or can they? Here are all the most memorable dishes that fueled our independent journalists, including two special picks from the I.E.
 
@@ -274,7 +336,7 @@ WASHINGTON D.C. – Late yesterday, President Donald Trump signed a bill led 
 
 ## [ICE Watch: Two Men Died the Weekend Before Christmas After Suffering Critical Medical Emergencies In ICE Detention](https://lataco.com/ice-watch-two-men-died)
 
-via L. A. Taco · 2026-12-24, updated 2026-12-29
+via L. A. Taco · 2026-12-24, updated 2026-12-30
 
 Spanish-language media were the first to report on Wilmer Omar Rivera Yáñez in Louisiana and Ricardo Rojas Morales in Tennessee. Both were arrested by local law enforcement who served as immigration task force partners via the 287(g) program.
 
@@ -478,7 +540,7 @@ The last supermoon of the year will soon shine in December skies. When a full mo
 
 ## [‘We Were Always Flowers’: A Night to Honor Sex Workers We’ve Lost](https://lataco.com/we-were-always-flower-dtla-eden)
 
-via L. A. Taco · 2026-12-23, updated 2026-12-29
+via L. A. Taco · 2026-12-23, updated 2026-12-30
 
 “We should not have to die to be cherished,” Ashley MPK says. “We deserve our flowers while we are still here.”
 
@@ -528,7 +590,7 @@ Will Rogers and Topanga state parks burned in the Palisades Fire, destroying sev
 
 ## [How L.A.’s Taco Culture Will Change In 2027 (And What Needs to Die In 2026)](https://lataco.com/taco-predictions-2027)
 
-via L. A. Taco · 2026-12-22, updated 2026-12-29
+via L. A. Taco · 2026-12-22, updated 2026-12-30
 
 Next year will be L.A.’s best year in our TACO LIFE yet. This is why.
 
@@ -572,7 +634,7 @@ Record ocean temperatures off the coast are killing kelp at an unprecedented rat
 
 ## [Horses Is Coming Back To Sunset. Will The Restaurant Be The Same?](https://lataco.com/horses-restaurant-back-to-sunset)
 
-via L. A. Taco · 2026-12-22, updated 2026-12-29
+via L. A. Taco · 2026-12-22, updated 2026-12-30
 
 For those of us who worked at and loved the restaurant, questions remain about whether the magic can ever be fully restored. Also, when we're getting paid.
 
@@ -592,7 +654,7 @@ LAist 89.3 airs the classic on Dec. 24 and 25. Cranston, star of Breaking Bad, t
 
 ## [Ride Metro to the Samuel Oschin Air & Space Center in Exposition Park](https://thesource.metro.net/ride-metro-to-the-samuel-oschin-air-space-center-in-exposition-park/)
 
-via The Source MTA blog · 2026-12-21, updated 2026-12-22
+via The Source MTA blog · 2026-12-21, updated 2026-12-31
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/IMG_4642-scaled.jpg?fit=1200%2C900&ssl=1)Metro can take you to Long Beach, Santa Monica, Pomona and Chatsworth — not to mention service throughout our solar system! The Samuel Oschin Air and Space Center at the California Science Center in Exposition Park is an easy train ride away. How to get there: Ride the E Line to Expo Park/USC Station, then \[…\]
 
@@ -610,7 +672,7 @@ WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27) and Ted Lieu (CA
 
 ## [Representative Angela Gonzales Torres Is Stoked She Has Health Insurance So She Can Start Skateboarding Again](https://lataco.com/angela-gonzales-torres)
 
-via L. A. Taco · 2026-12-21, updated 2026-12-29
+via L. A. Taco · 2026-12-21, updated 2026-12-30
 
 It's actually a job, but bartending was harder," Angela Gonzales-Torres, the daughter of a deportee and the first woman (and L.A. TACO contributor) to represent the District. "Being a barista was harder.
 
@@ -622,11 +684,11 @@ via The LAist · 2026-12-21
 
 Gov. Gavin Newsom’s 2024 mental health initiative changed the rules for how counties spend money for those services. Now, some NAMI chapters are losing millions.
 
-## [Go Metro to the Tournament of Roses and the Rose Bowl to kick off 2027!](https://thesource.metro.net/go-metro-to-the-tournament-of-roses-and-the-rose-bowl-to-kick-off-2027/)
+## [Go Metro to the Tournament of Roses and the Rose Bowl to kick off 2027 – and please see our weather update](https://thesource.metro.net/go-metro-to-the-tournament-of-roses-and-the-rose-bowl-to-kick-off-2027/)
 
-via The Source MTA blog · 2026-12-21, updated 2026-12-22
+via The Source MTA blog · 2026-12-21, updated 2026-12-31
 
-![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/53848552659_85ea776f54_b.jpg?fit=1024%2C712&ssl=1)It’s time to start gearing up for the 137th Tournament of Roses parade and the 112th Rose Bowl game, which this year features Wake Forest versus Texas. There are also two other big Tournament of Roses events easy to reach via Metro: Bandfest and Floatfest. Parking and traffic are tough around Pasadena for these events. \[…\]
+![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/53848552659_85ea776f54_b.jpg?fit=1024%2C712&ssl=1)UPDATE, 4 P.M. DEC. 30: Rose Parade officials have postponed the parade due to weather. Officials say they will make a decision on Thursday, Dec. 31, whether to hold the parade on Saturday, Jan. 2. If the parade is held, you can still go Metro! We’ll have more info on Thursday. It’s time to start \[…\]
 
 ## [Southern California’s bad blood with El Niño goes back decades](https://laist.com/news/climate-environment/southern-california-historic-el-nino-1997-1998)
 
@@ -797,7 +859,7 @@ The seat was left vacant last month after former Councilmember Jessie Lopez was 
 
 ## [Ride Metro for free on Christmas Eve and New Year’s Eve](https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/)
 
-via The Source MTA blog · 2026-12-18, updated 2026-12-22
+via The Source MTA blog · 2026-12-18, updated 2026-12-31
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/GettyImages-1143079785.jpg?fit=1200%2C800&ssl=1)As has become our holiday tradition, Metro is offering free rides on all buses and trains on Christmas Eve and New Year’s Eve. We’re also running trains all night on New Year’s Eve on the A, B, D and E Lines. Here’s when buses and trains are free Christmas Eve: 4 a.m. Thursday, Dec. 24, \[…\]
 
@@ -871,7 +933,7 @@ Scientists don’t know what causes the cancer, called Ewing sarcoma.
 
 ## [Go Metro to Leimert Park Community Brunch and Holiday Market and the best December events in Los Angeles: December 18-20](https://thesource.metro.net/go-metro-to-leimert-park-community-brunch-and-holiday-market-and-the-best-december-events-in-los-angeles-december-18-20/)
 
-via The Source MTA blog · 2026-12-18, updated 2026-12-22
+via The Source MTA blog · 2026-12-18, updated 2026-12-31
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/Union-Station-Tree-Lighting_-scaled.jpg?fit=1200%2C800&ssl=1)The holidays are in full swing across LA. Olvera Street keeps Las Posadas going nightly, Disney on Ice takes over Crypto.com Arena and Leimert Park hosts a holiday market and community brunch Sunday. Metro Bike Share closes out its ride season, and the Rams and Clippers are both at home. Metro can get you there. \[…\]
 
@@ -1230,7 +1292,7 @@ From "The Nutcracker" to Stars Hollow, here are the top things to do in L.A. thi
 
 ## [Metro tests long-range electric bus as part of work toward zero-emission fleet](https://thesource.metro.net/metro-tests-long-range-electric-bus-as-part-of-work-toward-zero-emission-fleet/)
 
-via The Source MTA blog · 2026-12-15, updated 2026-12-22
+via The Source MTA blog · 2026-12-15, updated 2026-12-31
 
 One of the biggest challenges in eventually transitioning Metro’s bus fleet to zero-emission vehicles is finding electric buses that can go the distance — literally. Los Angeles County is vast, and then some. Many of our buses travel hundreds of miles a day across very long routes compared to other large transit agencies. Metro needs \[…\]
 
@@ -1274,7 +1336,7 @@ A lawsuit filed by 11 entities alleges years of construction delays, blocked acc
 
 ## [Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677832/vandenberg-military-families-receive-holiday-support-during-20th-annual-bikes-4/)
 
-via Vandenberg Base News · 2026-12-15, updated 2026-12-30
+via Vandenberg Base News · 2026-12-15, updated 2026-12-31
 
 More than 50 Vandenberg military families gathered to receive bicycles and safety gear as base leadership joined community partners for the 20th annual Bikes 4 Kids holiday distribution in Lompoc, Saturday, Dec. 12, 2026.
 
@@ -1294,7 +1356,7 @@ A teacher of the year inspires by creating a close-knit classroom community, bui
 
 ## [Commanders in the Field: CATM](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4677775/commanders-in-the-field-catm/)
 
-via Vandenberg Base News · 2026-12-14, updated 2026-12-30
+via Vandenberg Base News · 2026-12-14, updated 2026-12-31
 
 Join U.S. Space Force Col. James T. Horne, Space Launch Delta 30 commander, and Chief Master Sgt. Shannan Sanchez, SLD 30 command senior enlisted leader, as they learn about and interact with 30th Security Forces Squadron combat arms training and maintenance facility Airmen and their mission at Vandenberg Space Force Base, California, Dec. 14, 2026.
 
@@ -1358,7 +1420,7 @@ Los Angeles Mayor Nithya Raman released the following remarks, as prepared, afte
 
 ## [Skip the airport traffic: Ride Metro this holiday season](https://thesource.metro.net/skip-the-airport-traffic-ride-metro-this-holiday-season/)
 
-via The Source MTA blog · 2026-12-13, updated 2026-12-22
+via The Source MTA blog · 2026-12-13, updated 2026-12-31
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-6.56.22-PM.png?fit=1200%2C674&ssl=1)The holiday travel season is here and Metro is one of the easiest ways to skip the traffic and parking hassles. You can easily and affordably ride to Los Angeles International Airport (LAX), Hollywood Burbank Airport and even Long Beach Airport. Here’s how. How to get to LAX The LAX/Metro Transit Center makes getting to \[…\]
 
@@ -1530,7 +1592,7 @@ The super-strong El Niño is already wreaking havoc worldwide.
 
 ## [5 Things to know about the artworks at Wilshire/La Brea Station](https://thesource.metro.net/5-things-to-know-about-the-artworks-at-wilshire-la-brea-station/)
 
-via The Source MTA blog · 2026-12-10, updated 2026-12-22
+via The Source MTA blog · 2026-12-10, updated 2026-12-31
 
 ![](https://i0.wp.com/thesource.metro.net/wp-content/uploads/2026/12/The-Source-Avatar-35.png?fit=1080%2C1080&ssl=1)Your next arts adventure starts with a trip under Wilshire Boulevard! The Metro Art Culture Pass invites you to discover arts and culture destinations along Museum Row (including the new D Line stations), with reloadable TAP cards that unlock special perks at partnering museums. Make it a whole day of adventure to Museum Row by \[…\]
 
@@ -1584,7 +1646,7 @@ Matcha blew up in recent years and is now everywhere. Is its cousin, hojicha, on
 
 ## [Vandenberg Leadership Joins Community for 19th Annual Bikes 4 Kids Holiday Distribution](https://www.vandenberg.spaceforce.mil/News/Article-Display/Article/4673177/vandenberg-leadership-joins-community-for-19th-annual-bikes-4-kids-holiday-dist/)
 
-via Vandenberg Base News · 2026-12-10, updated 2026-12-30
+via Vandenberg Base News · 2026-12-10, updated 2026-12-31
 
 Col. James T. Horne III, Space Launch Delta 30 Commander, alongside installation Senior Enlisted Leader CMSgt. Shannan K. Sanchez, will visit military families and local volunteers during the 19th annual Bikes 4 Kids distribution Saturday, Dec. 12, 2026, in Lompoc.
 
@@ -1729,52 +1791,4 @@ Federal officials have determined that California failed to follow a coastal law
 via The LAist · 2026-12-10
 
 The city has activated cameras at dozens of locations and has plans to roll out more soon.
-
-## [Applications are open for Santa Ana City Council’s Ward 3 seat. Here’s how to submit](https://laist.com/news/politics/applications-are-open-for-santa-ana-city-councils-ward-3-seat-heres-how-to-submit)
-
-via The LAist · 2026-12-09
-
-Former Councilmember Jessie Lopez was elected to the California State Assembly in November.
-
-## [Reps. Whitesides, Goodlander, Houlahan Introduce Bill to Stop Misuse of Military Housing by the Trump Administration](https://whitesides.house.gov/2026/12/09/reps-whitesides-goodlander-houlahan-introduce-bill-to-stop-misuse-of-military-housing-by-the-trump-administration/)
-
-via Congressman George Whitesides, district 27 · 2026-12-09, updated 2026-12-24
-
-WASHINGTON, D.C. – Today, Reps. George Whitesides (CA-27), Maggie Goodlander (NH-02), and Chrissy Houlahan (PA-06) introduced the Preventing Abuse of Military Housing Act to increase transparency around Trump Administration officials’ use of military housing intended for servicemembers and their families. While the Secretary of Defense is required by law to pay fair market value rent, \[…\]
-
-## [Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure](https://laist.com/news/politics/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure)
-
-via The LAist · 2026-12-09
-
-The Federal Reserve brushed off President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate.
-
-## [Santa Ana’s new mayor takes office with plan to keep ICE out of city facilities](https://laist.com/news/politics/santa-anas-new-mayor-takes-office-with-plan-to-keep-ice-out-of-city-facilities)
-
-via The LAist · 2026-12-09, updated 2026-12-10
-
-The new mayor and two City Council members were sworn in Tuesday night, deepening the sanctuary city’s progressive bench.
-
-## [Informants case in front of California Supreme Court could reverse hundreds of murder convictions](https://laist.com/news/criminal-justice/california-supreme-court-perkins-informants-murder-convictions-people-v-allen)
-
-via The LAist · 2026-12-09
-
-Defense attorneys want the court to ban a tactic they call deceptive and coercive. The L.A. DA’s office argues hundreds of murder convictions could be at risk.
-
-## [It's the first study to gauge what actually happened with HIV deaths after USAID cuts](https://laist.com/first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts)
-
-via The LAist · 2026-12-09
-
-After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.
-
-## [Best things to do in LA and SoCal: Dec. 9-15](https://laist.com/news/arts-and-entertainment/best-things-to-do/music-arts-events-weekly-weekend-los-angeles-dec-9-15)
-
-via The LAist · 2026-12-09, updated 2026-12-10
-
-A Phoebe Bridgers planetarium experience, a bad poetry workshop in Venice, ornament-making at an art gallery, free dim sum and more of the best things to do this week.
-
-## [Faith leaders, community members stopped while attempting to enter LA’s basement immigration court](https://laist.com/news/politics/faith-leaders-community-members-stopped-while-attempting-to-enter-las-basement-immigration-court)
-
-via The LAist · 2026-12-09
-
-The group tried to observe immigration hearings at the Los Angeles Federal Building in downtown, but security guards said the public was not allowed inside.
 

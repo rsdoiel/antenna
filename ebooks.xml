@@ -5,10 +5,47 @@
     <title><![CDATA[eBooks]]></title>
     <description><![CDATA[New eBook releases.]]></description>
     <link>https://rsdoiel.github.io/antenna/ebooks.xml</link>
-    <lastBuildDate>30 Dec 26 07:02 -0800</lastBuildDate>
+    <lastBuildDate>31 Dec 26 06:52 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>The Cabala</title>
+      <link>https://standardebooks.org/ebooks/thornton-wilder/the-cabala</link>
+      <description>
+        <![CDATA[A young American travels to Rome and becomes associated with an influential group of aristocrats.]]>
+      </description>
+      <source:markdown>A young American travels to Rome and becomes associated with an influential group of aristocrats.</source:markdown>
+      <dc:creator>Thornton Wilder</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/thornton-wilder/the-cabala/downloads/thornton-wilder_the-cabala.epub?source=feed" length="612245" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/thornton-wilder/the-cabala/downloads/thornton-wilder_the-cabala_advanced.epub?source=feed" length="1405309" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/thornton-wilder/the-cabala/downloads/thornton-wilder_the-cabala.kepub.epub?source=feed" length="549438" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/thornton-wilder/the-cabala/downloads/thornton-wilder_the-cabala.azw3?source=feed" length="635601" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/thornton-wilder/the-cabala/text/single-page" length="358674" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/thornton-wilder/the-cabala</guid>
+      <category>Upper class--Fiction</category>
+      <category>Rome (Italy)--Social life and customs--1870-1945</category>
+      <category>Americans--Italy--Fiction</category>
+      <category>Fiction</category>
+      <pubDate>Thu, 31 Dec 2026 03:00:32 +0000</pubDate>
+    </item>    <item>
+      <title>Christianity and Liberalism</title>
+      <link>https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism</link>
+      <description>
+        <![CDATA[A professor of theology argues that twentieth-century liberal theology, with its attempt to adapt Christianity to the modern era, is really an entirely different religion.]]>
+      </description>
+      <source:markdown>A professor of theology argues that twentieth-century liberal theology, with its attempt to adapt Christianity to the modern era, is really an entirely different religion.</source:markdown>
+      <dc:creator>J. Gresham Machen</dc:creator>
+      <enclosure url="https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism/downloads/j-gresham-machen_christianity-and-liberalism.epub?source=feed" length="668929" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism/downloads/j-gresham-machen_christianity-and-liberalism_advanced.epub?source=feed" length="1040367" type="application/epub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism/downloads/j-gresham-machen_christianity-and-liberalism.kepub.epub?source=feed" length="569730" type="application/kepub+zip" />
+      <enclosure url="https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism/downloads/j-gresham-machen_christianity-and-liberalism.azw3?source=feed" length="698267" type="application/x-mobipocket-ebook" />
+      <enclosure url="https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism/text/single-page" length="426637" type="application/xhtml+xml" />
+      <guid isPermaLink="false">cid://https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism</guid>
+      <category>Liberalism (Religion)</category>
+      <category>Nonfiction</category>
+      <category>Spirituality</category>
+      <pubDate>Thu, 31 Dec 2026 01:40:59 +0000</pubDate>
+    </item>    <item>
       <title>Eudemian Ethics</title>
       <link>https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon</link>
       <description>

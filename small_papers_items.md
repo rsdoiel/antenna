@@ -1,18 +1,110 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Wed, 30 Dec 2026 13:30:00 GMT
+pubDate: Thu, 31 Dec 2026 04:09:52 GMT
 aggregateOf: "small_papers.md"
-dateModified: Wed, 30 Dec 2026 15:02:36 GMT
-itemCount: 67
+dateModified: Thu, 31 Dec 2026 14:52:45 GMT
+itemCount: 74
 generator: antenna/0.2.3
 ---
 
 # Small Papers
 
+## [Flotilla con temática del Valle lista para debutar en el Rose Parade a pesar de la lluvia intensa](https://sanfernandosun.com/2026/12/30/flotilla-con-tematica-del-valle-lista-para-debutar-en-el-rose-parade-a-pesar-de-la-lluvia-intensa/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/IMG_1840-scaled.jpg?fit=1024%2C768&ssl=1)
+
+El 138.º Desfile de las Rosas, previsto inicialmente para el viernes 1 de enero de 2027, ha sido pospuesto debido a una potente tormenta de tipo «río atmosférico» que se \[…\]
+
+The post [Flotilla con temática del Valle lista para debutar en el Rose Parade a pesar de la lluvia intensa](https://sanfernandosun.com/2026/12/30/flotilla-con-tematica-del-valle-lista-para-debutar-en-el-rose-parade-a-pesar-de-la-lluvia-intensa/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Estudiantes de SFV y otros integrantes del conjunto de bandas de marcha de toda la ciudad regresan al Rose Parade](https://sanfernandosun.com/2026/12/30/estudiantes-de-sfv-y-otros-integrantes-del-conjunto-de-bandas-de-marcha-de-toda-la-ciudad-regresan-al-rose-parade/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/03-San-Fernando-HS-Group.jpg?fit=1024%2C819&ssl=1)
+
+Estudiantes de siete escuelas de todo el Valle de San Fernando marcharán en unísono por Colorado Boulevard en Pasadena el Día de Año Nuevo, en el Tournament of Roses Parade \[…\]
+
+The post [Estudiantes de SFV y otros integrantes del conjunto de bandas de marcha de toda la ciudad regresan al Rose Parade](https://sanfernandosun.com/2026/12/30/estudiantes-de-sfv-y-otros-integrantes-del-conjunto-de-bandas-de-marcha-de-toda-la-ciudad-regresan-al-rose-parade/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [El senador Alex Padilla fue nombrado para el Comité de Asignaciones del Senado](https://sanfernandosun.com/2026/12/30/el-senador-alex-padilla-fue-nombrado-para-el-comite-de-asignaciones-del-senado/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Padilla_Alex-Headshot-2021-3-scaled-1-2-e1798689768476.jpg?fit=819%2C1024&ssl=1)
+
+Esta semana, el senador de Estados Unidos Alex Padilla fue nombrado para el Comité de Asignaciones del Senado, uno de los comités más poderosos en Washington, D.C., para el 120.º \[…\]
+
+The post [El senador Alex Padilla fue nombrado para el Comité de Asignaciones del Senado](https://sanfernandosun.com/2026/12/30/el-senador-alex-padilla-fue-nombrado-para-el-comite-de-asignaciones-del-senado/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Horóscopo](https://sanfernandosun.com/2026/12/30/horoscopo-300/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+ARIES (21 de mar – 19 de abr) Aries, si esta semana parece haber un poco de confusión, tal vez sea porque has estado corriendo de un lado a otro \[…\]
+
+The post [Horóscopo](https://sanfernandosun.com/2026/12/30/horoscopo-300/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [EVENTOS Locales – Semana de 31 de diciembre, 2026](https://sanfernandosun.com/2026/12/30/eventos-locales-semana-de-31-de-diciembre-2026/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+Viernes, 1 al 11 de enero Reciclaje de Arboles Navideños Estacionamiento del Centro Cívico 1000 First St. San Fernando 2 p.m. – 3 p.m. Traiga su árbol de Navidad para \[…\]
+
+The post [EVENTOS Locales – Semana de  31 de diciembre, 2026](https://sanfernandosun.com/2026/12/30/eventos-locales-semana-de-31-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [La alcaldesa Nithya Raman prueba un nuevo plan piloto de limpieza coordinada en Sun Valley](https://sanfernandosun.com/2026/12/30/la-alcaldesa-nithya-raman-prueba-un-nuevo-plan-piloto-de-limpieza-coordinada-en-sun-valley/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/55720096698_25b2c56133_z.jpg?fit=890%2C771&ssl=1)
+
+Los reportes de tiraderos ilegales, grafiti y calles sucias son persistentes en el Valle de San Fernando. Tan solo el año pasado, los residentes presentaron miles de reportes sobre tiraderos \[…\]
+
+The post [La alcaldesa Nithya Raman prueba un nuevo plan piloto de limpieza coordinada en Sun Valley](https://sanfernandosun.com/2026/12/30/la-alcaldesa-nithya-raman-prueba-un-nuevo-plan-piloto-de-limpieza-coordinada-en-sun-valley/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Periodo de registro de candidatos abierto para elecciones de consejos vecinales en el North Valley](https://sanfernandosun.com/2026/12/30/periodo-de-registro-de-candidatos-abierto-para-elecciones-de-consejos-vecinales-en-el-north-valley/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+Las personas interesadas en aparecer en la boleta para representar al consejo vecinal en su comunidad del North Valley pueden registrarse durante el periodo de registro de candidatos, el cual \[…\]
+
+The post [Periodo de registro de candidatos abierto para elecciones de consejos vecinales en el North Valley](https://sanfernandosun.com/2026/12/30/periodo-de-registro-de-candidatos-abierto-para-elecciones-de-consejos-vecinales-en-el-north-valley/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Qué saber sobre los cambios a Medi-Cal que entran en vigor el 1 de enero de 2027](https://sanfernandosun.com/2026/12/30/que-saber-sobre-los-cambios-a-medi-cal-que-entran-en-vigor-el-1-de-enero-de-2027/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Medi-cal.jpg?fit=940%2C316&ssl=1)
+
+Se exhorta a los beneficiarios de Medi-Cal en todo el estado a estar al tanto de los cambios del programa que entran en vigor el 1 de enero de 2027, \[…\]
+
+The post [Qué saber sobre los cambios a Medi-Cal que entran en vigor el 1 de enero de 2027](https://sanfernandosun.com/2026/12/30/que-saber-sobre-los-cambios-a-medi-cal-que-entran-en-vigor-el-1-de-enero-de-2027/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [Girls at GALS Charter School en Van Nuys aprenden autoconversación positiva y un nuevo deporte](https://sanfernandosun.com/2026/12/30/girls-at-gals-charter-school-en-van-nuys-aprenden-autoconversacion-positiva-y-un-nuevo-deporte/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Students-01-1-e1798688991786.jpg?fit=1024%2C623&ssl=1)
+
+Aproximadamente una docena de alumnas de secundaria disfrutaron recientemente de una tarde de actividades para fortalecer la confianza y practicar trabajo en equipo gracias a un nuevo programa de colaboración \[…\]
+
+The post [Girls at GALS Charter School en Van Nuys aprenden autoconversación positiva y un nuevo deporte](https://sanfernandosun.com/2026/12/30/girls-at-gals-charter-school-en-van-nuys-aprenden-autoconversacion-positiva-y-un-nuevo-deporte/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
+## [En respuesta a Matthew Stone](https://sanfernandosun.com/2026/12/30/en-respuesta-a-matthew-stone/)
+
+via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-31
+
+Por Roberto Barragán El más reciente “Comentario” de Mathew Stone intenta apropiarse del 59.º Desfile Navideño Anual de Pacoima para sus “angelinos”, en lugar de los residentes y negocios que \[…\]
+
+The post [En respuesta a Matthew Stone](https://sanfernandosun.com/2026/12/30/en-respuesta-a-matthew-stone/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
+
 ## [A cherished Long Beach restaurant needed a redesign, so it turned to Long Beach students](https://lbpost.com/news/place/design/modicas-deli-redesign-students-creative-class-collective)
 
-via Long Beach Post · 2026-12-30, updated 2026-12-29
+via Long Beach Post · 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/13113113/12oct26-csulb-64-813183-ajnvapbg-689396-pvSDKmUv-1024x713.jpg)
 
@@ -22,7 +114,7 @@ The post [A cherished Long Beach restaurant needed a redesign, so it turned to L
 
 ## [How some Long Beach neighbors have stepped up to fight for traffic safety](https://lbpost.com/news/traffic-safety/speed-cameras/traffic-safety-neighbors-own-hands-south-street)
 
-via Long Beach Post · 2026-12-29
+via Long Beach Post · 2026-12-29, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/10/14112819/speed-cam-1-211151-0gsp920a-362305-1mijHs5w-1024x683.jpg)
 
@@ -32,7 +124,7 @@ The post [How some Long Beach neighbors have stepped up to fight for traffic saf
 
 ## [A new California law restricts ICE’s use of electric shock gloves. Will it hold up in court?](https://lbpost.com/news/state/ice-shock-glove-new-law-legal-challenge-california)
 
-via Long Beach Post · 2026-12-29
+via Long Beach Post · 2026-12-29, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/08/28145524/082726-shock-gloves-dl-ap-cm-01-467243-niinlkso-056329-bGkeuR0i-1024x682.webp)
 
@@ -42,7 +134,7 @@ The post [A new California law restricts ICE’s use of electric shock gloves. W
 
 ## [Long Beach braces for a soaking New Year’s Eve as atmospheric river nears](https://lbpost.com/news/el-nino/rain-new-years-storm-forecast-el-nino)
 
-via Long Beach Post · 2026-12-28, updated 2026-12-29
+via Long Beach Post · 2026-12-28, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/12/30111319/12-26-25-storm-7-347064-jd0xmrgi-499580-dfAe2UgS-1024x641.jpg)
 
@@ -52,7 +144,7 @@ The post [Long Beach braces for a soaking New Year’s Eve as atmospheric river 
 
 ## [California says you can sue an immigration agent who violates your rights. Will it hold up in court?](https://lbpost.com/news/immigration/california-says-you-can-sue-an-immigration-agent-who-violates-your-rights-will-it-hold-up-in-court)
 
-via Long Beach Post · 2026-12-28, updated 2026-12-29
+via Long Beach Post · 2026-12-28, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/28072913/070725-macarthur-park-feds-jw-cm-14-582536-7ujvkn4j-687671-e0s6UH2X-1024x683.webp)
 
@@ -62,7 +154,7 @@ The post [California says you can sue an immigration agent who violates your rig
 
 ## [Small plane makes emergency landing on the beach near Belmont Pier](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier)
 
-via Long Beach Post · 2026-12-27, updated 2026-12-29
+via Long Beach Post · 2026-12-27, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/27145003/plane-landing-beach-lb-305072-yqprwg4n-607204-9f5dSVVA-1024x662.jpeg)
 
@@ -72,7 +164,7 @@ The post [Small plane makes emergency landing on the beach near Belmont Pier](ht
 
 ## [An inclusive education program is welcoming intellectually disabled students at CSULB](https://lbpost.com/news/education/thinks-beach-intellectually-disabled-students-csulb)
 
-via Long Beach Post · 2026-12-25, updated 2026-12-29
+via Long Beach Post · 2026-12-25, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/21113939/02nov26-think-beach-6200-044795-meqq8tm9-835831-KhOJkqyt-1024x757.jpg)
 
@@ -82,7 +174,7 @@ The post [An inclusive education program is welcoming intellectually disabled st
 
 ## [This teacher built a tool to ensure each student got the help they needed. It earned her Teacher of the Year](https://lbpost.com/news/education/teacher-of-year-denise-ramirez-anguiano-lbusd)
 
-via Long Beach Post · 2026-12-24, updated 2026-12-29
+via Long Beach Post · 2026-12-24, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/11/18111954/17nov26-teacher-7049-544973-hwr0sdgy-551460-evcOVqWT-1024x658.jpg)
 
@@ -184,7 +276,7 @@ The post [El Día más Largo de la Noche: líderes de fe se reúnen en conmemora
 
 ## [Man riding scooter killed in crash in Cal Heights area, police say](https://lbpost.com/news/traffic-safety/scooter-crash-death-cal-heights-traffic)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-29
+via Long Beach Post · 2026-12-23, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/04/04124012/1030-Body-96.jpg)
 
@@ -194,7 +286,7 @@ The post [Man riding scooter killed in crash in Cal Heights area, police say](ht
 
 ## [Long Beach opens complaint portal to report city employees who violate its sanctuary city law](https://lbpost.com/news/immigration/complaint-portal-sanctuary-city-long-beach-values-act)
 
-via Long Beach Post · 2026-12-23, updated 2026-12-29
+via Long Beach Post · 2026-12-23, updated 2026-12-30
 
 ![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/01/25170110/1-25-26-protest-0-806870-doksoisg-908993-ZJTuao7o-1024x614.jpg)
 
@@ -623,34 +715,4 @@ via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
 LOS ANGELES (CNS) — La Universidad de California, Los Ángeles (UCLA) anunció el martes 8 de diciembre que una nueva investigación revisada por pares encontró que el crecimiento de la \[…\]
 
 The post [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment)
-
-via Long Beach Post · 2026-12-09, updated 2026-12-15
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/10/19125725/19oct26-garcia-119-255296-jzql7uyt-883911-hqkN4Cka-1024x665.jpg)
-
-The bill would reverse a cost-saving move by Gov. Gavin Newsom in last year’s budget that blocked undocumented immigrants from enrolling in the state’s health insurance program starting Jan. 1 of this year.
-
-The post [Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants](https://lbpost.com/news/health/medical-undocumented-immigrants-state-law-reopen-enrollment) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach)
-
-via Long Beach Post · 2026-12-09, updated 2026-12-15
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2023/03/24180411/1212-Chase-199-1.jpg)
-
-The crash happened shortly after 5:20 p.m. Tuesday on Santa Fe Avenue near 25th Street, according to Long Beach police.
-
-The post [Woman killed while crossing street in West Long Beach, the city’s 41st fatal crash this year](https://lbpost.com/news/crime/fatal-crash-santa-fe-west-long-beach) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill)
-
-via Long Beach Post · 2026-12-09, updated 2026-12-11
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/02/07103426/3w3a2178-885676-ijahy0tm-709919-3Fj2mzID-1024x683.jpg)
-
-The city faces at least five different lawsuits over water damage sustained by homes in Bixby Hill after a water main near Ranchos Los Alamitos failed last year.
-
-The post [Neighbors sue Long Beach over massive water main break that flooded their homes](https://lbpost.com/news/water-main-break-lawsuit-sue-bixby-hill) appeared first on [Long Beach Post News](https://lbpost.com/news).
 

@@ -1,14 +1,158 @@
 ---
 title: "STEM"
 description: "Science and technology news and blogs."
-pubDate: Wed, 30 Dec 2026 13:11:00 GMT
+pubDate: Thu, 31 Dec 2026 14:09:47 GMT
 aggregateOf: "science_and_technology.md"
-dateModified: Wed, 30 Dec 2026 15:02:33 GMT
-itemCount: 493
+dateModified: Thu, 31 Dec 2026 14:52:42 GMT
+itemCount: 472
 generator: antenna/0.2.3
 ---
 
 # STEM
+
+## [Ladybird browser flies onto Windows](https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+Indie browser hits alpha status and is an alternative to the status quo
+
+## [Pushing 50, Voyager 1 returns to science operations](https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+Veteran probes get ready for a half century since launch
+
+## [Acorn A3000 finds new life in a modern desktop companion](https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor."
+
+## [Ruby 4.1.0 addresses the RAMpocalypse](https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support
+
+## [Microsoft Windows woefully behind the times at keeping time](https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+Microsoft serves single-source timekeeping to over a billion devices like it was 1992
+
+## [Airbus wings it to French cloud, but leaves plenty of baggage at AWS](https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028
+
+## [Phishers created fake video conference to fool CEO into giving up his password](https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643)
+
+via The Register (UK I.T. News) · 2026-12-31
+
+Be wary when someone asks you to download an update over Telegram
+
+## [APOD: 2026 December 31 – A Year of Launches](https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/)
+
+via NASA breaking news · 2026-12-31
+
+APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year \[…\]
+
+## [Counting Down to 2027: One](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/)
+
+via NASA breaking news · 2026-12-31
+
+A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”
+
+## [Developer stumbles upon invaluable treasure trove of detailed chip documents](https://www.osnews.com/story/147368/developer-stumbles-upon-invaluable-treasure-trove-of-detailed-chip-documents/)
+
+via OS News · 2026-12-30
+
+Developer gloriouscow, creator of, among other things, the cycle-accurate MartyPC IBM PC/XT/Jr/Tandy emulator, has stumbled upon an absolutely invaluable treasure trove of documentation about a massive number of chips. The documents in question contain incredibly detailed evaluations, studies, and explanations of all kinds of processors and other chips, down to gate-level reverse-engineering analyses, photos taken using electron microscopes, and more. They were all done by the Rome Air Development Center – so the US Air Force – and make it possible to create gate-level simulations of many of these chips. The list of documents is incredibly long, and since not all of them have been scanned yet, gloriouscow is going to travel down to the Smithsonian Institute’s archives in Washington, DC, to scan more of them. They are in the process of uploading the documents to the Internet Archive to save them for posterity. This is possible one of the largest discoveries of its kind, and will provide developers of emulators, simulators, and so on with incredible insights.
+
+## [The Hurd moves to typed IPC, adds initial support for UEFI boot](https://www.osnews.com/story/147365/the-hurd-moves-to-typed-ipc-adds-initial-support-for-uefi-boot/)
+
+via OS News · 2026-12-30
+
+The Hurd project has published its latest quarterly report – almost three months late – and it opens with a few words on the project’s “AI” policy, namely in that it doesn’t have one. While they state they won’t merge “substantial ‘AI’ contributed code”, they did see developer fix a few bug with “AI”. I obviously hope the Hurd remains “AI”-free, like, say, Haiku and NetBSD, but we’ll see where things go from here. Aside from that, Hurd now exclusively uses typed IPC, GNU Mach now runs on rel RISC-V hardware, the partfs translator has been finalised, and work is progressing on adding support for booting from UEFI. Be sure to read the complete report for the remainder of the improvements and changes in the third quarter.
+
+## [In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew](https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/)
+
+via Smithsonian Magazine · 2026-12-30
+
+The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government
+
+## [2026 NASA Engineering & Safety Center Honor Awards](https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/)
+
+via NASA breaking news · 2026-12-30, updated 2026-12-31
+
+NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, \[…\]
+
+## [Bringing old OSes back to life on modern hardware](https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633)
+
+via The Register (UK I.T. News) · 2026-12-30
+
+Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?
+
+## [For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill](https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/)
+
+via Smithsonian Magazine · 2026-12-30
+
+After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden
+
+## [NASA’s Artemis III Short Stack Tanking Test Countdown Explained](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/)
+
+via NASA breaking news · 2026-12-30, updated 2026-12-31
+
+Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting \[…\]
+
+## [TB 26-11: Woven Fabric for Use in a High Oxygen Environment](https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/)
+
+via NASA breaking news · 2026-12-30, updated 2026-12-31
+
+For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® \[…\]
+
+## [You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus](https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/)
+
+via Smithsonian Magazine · 2026-12-30
+
+When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as "foxfire." Researchers figured out a way to recreate the ghostly green glow
+
+## [Snowy Chicago](https://www.nasa.gov/image-article/snowy-chicago/)
+
+via NASA breaking news · 2026-12-30, updated 2026-12-31
+
+A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. \[…\]
+
+## [Two Nazi-Looted 14th-Century Masterpieces Were Almost Sold for $214 Each. Now, They Could Fetch Up to $600,000 Apiece](https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/)
+
+via Smithsonian Magazine · 2026-12-30
+
+After a Christie's specialist recognized the misdated panels online, researchers traced them to Sienese master Andrea Vanni and a Jewish family's collection seized during World War II
+
+## [SpaceX unveils plans to sling satellites at the Moon](https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627)
+
+via The Register (UK I.T. News) · 2026-12-30
+
+Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon
+
+## [A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flocking to It but Still Can't Identify Its Species](https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/)
+
+via Smithsonian Magazine · 2026-12-30
+
+The leading theory is that the far-from-home visitor is a hybrid of a western kingbird and either a tropical or Couch's kingbird
+
+## [Airport departure board has lost the GPS plot](https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595)
+
+via The Register (UK I.T. News) · 2026-12-30
+
+Chrome wants Windows services while passengers just want to get away
+
+## [International Space Station chills out during the holidays](https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603)
+
+via The Register (UK I.T. News) · 2026-12-30
+
+Three spacewalks = one restored cooling loop
 
 ## [Less power, less complexity, less latency: Lambda sings praise for CPO switching](https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365)
 
@@ -62,13 +206,13 @@ See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collect
 
 ## [APOD: 2026 December 30 – Geminids Above the Road to a New Year](https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/)
 
-via NASA breaking news · 2026-12-30
+via NASA breaking news · 2026-12-30, updated 2026-12-31
 
 APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the \[…\]
 
 ## [Counting Down to 2027: Two](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/)
 
-via NASA breaking news · 2026-12-30
+via NASA breaking news · 2026-12-30, updated 2026-12-31
 
 A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.
 
@@ -80,19 +224,19 @@ The FBI is reportedly on the case
 
 ## [Orange FM: an FM radio cartridge for the Game Boy](https://www.osnews.com/story/147308/orange-fm-an-fm-radio-cartridge-for-the-game-boy/)
 
-via OS News · 2026-12-29
+via OS News · 2026-12-29, updated 2026-12-30
 
 I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound directly into the Game Boy’s speaker using a rarely used feature of the Game Boy’s cartridge bus. I call this cartridge “Orange FM”, and I spent nearly two years developing it. There’s much more information on the Orange FM website. ↫ Evan Barger The Orange FM is quite well-integrated with the Game Boy’s hardware, using a feature that, as far as anyone seems to know, was never used by any official cartridge; you can send mono audio to the cartridge connector, which is then mixed with the Game Boy’s hardware and output by the device itself. I has a wide-enough band to be useful in most countries. You can buy a ready-made Orange FM, or build your own.
 
 ## [NMH BASIC](https://www.osnews.com/story/147306/nmh-basic/)
 
-via OS News · 2026-12-29
+via OS News · 2026-12-29, updated 2026-12-30
 
 I wrote the first version of NMH BASIC in 1994, recycling some parts that I had written in the years 1991..1993. The first version that I wrote in 1994 was a prototype in BASYL-II which I then translated, function by function, to 8086 assembly language. The resulting executable had a size of about 4700 bytes and because the token representation that the interpreter uses internally is quite efficient, you could do interesting things with NMH BASIC in as little as 12Kbytes of memory. I had named the interpreter 12K-BASIC initially, but soon learned that others had had that idea before me. ↫ Nils M Holm Neat.
 
 ## [NASA Awards Program Analysis, Support Services Contract](https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/)
 
-via NASA breaking news · 2026-12-29, updated 2026-12-30
+via NASA breaking news · 2026-12-29, updated 2026-12-31
 
 NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, \[…\]
 
@@ -116,7 +260,7 @@ The newly released Claude Conjectures catalog contains ideas about everything fr
 
 ## [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/)
 
-via NASA breaking news · 2026-12-29, updated 2026-12-30
+via NASA breaking news · 2026-12-29, updated 2026-12-31
 
 Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out \[…\]
 
@@ -238,15 +382,15 @@ via The Register (UK I.T. News) · 2026-12-28
 
 Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?
 
-## [What happens to your body under anaesthesia?](https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery)
+## [What happens to your body under anesthesia?](https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery)
 
 via NPR Short Wave · 2026-12-28, updated 2026-12-30
 
-We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. [Alopi Patel](https://rwjms.rutgers.edu/people/alopi-patel) as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring.
+We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. [Alopi Patel](https://rwjms.rutgers.edu/people/alopi-patel) as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all this is occurring.
 
 **If you liked this episode, check out our episode on** [**the science of inner monologues**](https://lnk.to/2gUXp3) **.**
 
-_Interested in more_ _medical science?_ _Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
+_Interested in more medical science? Email us your question at_ [_shortwave@npr.org_](mailto:shortwave@npr.org) _._
 
 _Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
 
@@ -286,31 +430,31 @@ APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions 
 
 ## [Windows to finally get real NVMe support](https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/)
 
-via OS News · 2026-12-26, updated 2026-12-29
+via OS News · 2026-12-26, updated 2026-12-30
 
 So I learned something new today. You know what NVMe drives are, right? Despite the standard being 15 years old and by now the standard storage interface for personal computers – and beyond – Windows actually does not properly support the technology. Right now, Windows converts NVMe requests into SCSI blocks, which introduces considerable overhead and thus hampers performance quite a bit, because not only does this conversion not take advantage of NVMe’s various performance features, the it also requires CPU cycles. This seems to finally be changing. Around a year ago, Windows Server received native NVMe I/O support, cutting CPU usage by up to 47% and boosting random read performance by up to 78%. Within days, users discovered a registry tweak to bring the NVMe driver to consumer Windows. Within months, Microsoft blocked that registry tweak. Now, native NVMe support is working its way back to consumer Windows in an official capacity, with the driver targeting Windows Insider builds in the Canary channel with build number 29500 or greater this year. ↫ Jake Roach at Tom’s Hardware Somehow, I’m not surprised Windows doesn’t yet properly support NVMe storage. Using a conversion bridge seems like such a Microsoft thing to do, while leaving it in place for this long is even more of a Microsoft thing to do.
 
 ## [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 
-via OS News · 2026-12-26, updated 2026-12-29
+via OS News · 2026-12-26, updated 2026-12-30
 
 I’ve been hoping that Microsoft would, at some point, release Windows 3.x and Windows 9x as open source, and in a very roundabout way, that’s exactly what happened over Christmas – at least when it comes to Windows 3.x. Someone leaked the source code to Windows 3.1 to archive.org, or, to be more specific, the version of Windows 3.1 included in OS/2 2.x. The included description is terse: Raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1. ↫ IBM OS/2 v2.x Windows 3.1 source code If you need a refresher: OS/2 was originally a project jointly-developed by IBM and Microsoft. This joint development project ran into a number of difficulties, and eventually the two companies parted ways, with IBM continuing development of OS/2 and Microsoft developing what would become Windows NT. As a leftover of this joint development, OS/2 2.x and later came with a full copy of Windows 3.x (and MS-DOS) that could be run inside OS/2 itself using VDMs. You could run multiple copies of Windows 3.x (and MS-DOS) at the same time, either in windows or fullscreen, which led IBM to use the marketing slogan “a better DOS than DOS and a better Windows than Windows” for OS/2. It does indeed feel like magic to run multiple copies of Windows and DOS inside OS/2, especially considering it was the mid-’90s. Even today, in ArcaOS, which still includes copies of Windows 3.x and MS-DOS, this functionality is incredibly cool and seamless, and a ton of fun to use. Anyway, this source code leak pertains the version of Windows 3.1 included in OS/2 2.x, and seems to include the source code for both the operating system and various applications, which is pretty neat. I hope we can get some interesting insights out of this, and perhaps a proper “open source” version of Windows 3.x that isn’t tied to OS/2 specifically. I’d love to play around with an improved Windows 3.x with a ton of affordances for modern hardware.
 
 ## [KDE working on tool to expose hidden settings useful for large-scale deployments](https://www.osnews.com/story/147182/kde-working-on-tool-to-expose-hidden-settings-useful-for-large-scale-deployments/)
 
-via OS News · 2026-12-26, updated 2026-12-29
+via OS News · 2026-12-26, updated 2026-12-30
 
 KDE is working on improving support for large-scale deployments within organisations, and one of the ways in which it’s doing that is by better exposing its KConfig framework. KConfig is KDE’s system to read and write grouped key-value pairs stored in INI files, used to store settings and options and countless other related things. In turn, KConfigXT sits on top of KConfig to enable managing KConfig, since dealing with it directly is not a great experience. While many of the settings in KConfig are exposed within applications and other GUIs, there are also a lot of possible settings that are effectively hidden, but which may be useful for large-scale deployments. It’s exactly these that KDE wants to make visible. KConfigXT is based on kcfg schema files. These are XML files that describe in a machine-readable form what configuration keys are available for a given component, what type (int, string, url, etc) they have, and what their built-in default value is. It also may contain additional labels and descriptions about the purpose of the config entry. Using a tool called kconfig\_compiler we can also generate code for using the config from the interface description, greatly reducing the potential for programming errors when dealing with configuration. This system has existed for many years, and a few years ago there was a big push to adopt it in more places, particularly in Plasma. Generating code isn’t the only use case for these schema files though. We can also use them to discover which options are available, and build a graphical visualization of that. A few months ago I started prototyping something like that, and I’m happy to report that it’s turning into a useful product: KConfigEditor. ↫ Nicolas Fella With this new tool, you can browse and edit hidden settings for the current user, and intends to expand its scope in the future. It looks like a very useful tool, and reminds me of things like the Local Group Policy Editor in Windows, even if it’s not as full-featured or all-encompassing.
 
 ## [The Shellvetica font operating system](https://www.osnews.com/story/147180/the-shellvetica-font-operating-system/)
 
-via OS News · 2026-12-26, updated 2026-12-29
+via OS News · 2026-12-26, updated 2026-12-30
 
 Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping. Unix users will feel at home with Shellvetica. It is appropriate for basic data processing (cut, grep, etc.) and text editing (using ed, the standard Unix text editor). It respects Unix conventions for file and directory permissions. Shellvetica is distributed entirely via a font file; there is no JavaScript on this page. ↫ Nolen Royalty I’ve seen some cursed things over the decades running OSNews, and this one goes right into the top 5. One the one hand, I can’t believe someone came up with this idea and then implemented it, but on the other hand, I’m not surprised at all. If something can run code, someone will make it run code. Now comes the fun part: trying to use Shelvetica in the oddest of applications that supports TrueType fonts.
 
 ## [Guix deployed on Top-500 supercomputer Adastra](https://www.osnews.com/story/147178/guix-deployed-on-top-500-supercomputer-adastra/)
 
-via OS News · 2026-12-26, updated 2026-12-29
+via OS News · 2026-12-26, updated 2026-12-30
 
 As we’re wrapping up the year, we’d like to share great news: for a couple of months now, Guix has been available on Adastra, a 100 PFlop/s supercomputer operated by CINES in France and ranked #10 in Top-500 when it came out in 2022. While we have been working for many years with HPC cluster system administrators who installed Guix, it goes without saying that having Guix on a Top-500 machine is a major milestone. This post goes into some detail as to what this entails, the challenges we had to overcome, and those that are still ahead. ↫ Ludovic Courtès Awesome work by the Guix team and everyone else involved. This is incredibly cool.
 
@@ -830,7 +974,7 @@ SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A
 
 ## [OSNews needs your support and donations to survive](https://www.osnews.com/story/147005/osnews-nees-your-support-and-donations-to-survive/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 The Christmas and holiday season is here, with the end of the year following right behind. This means it’s time to remind everyone that OSNews is a volunteer effort. We are funded entirely by you, our readers. There are no ads on OSNews, we are not part of a massive corporate publishing conglomerate like virtually every other technology news website, there are no wealthy (corporate) benefactors – it’s just whatever funds you, our readers, send our way. ➡️ Donate through Ko-Fi➡️ Become an OSNews Patreon➡️ Donate through SEPA transfer\*➡️ Buy merch from our store \*Name: Thom Holwerda – IBAN: SE08 8000 0820 1684 4657 8414 – BIC: SWEDSESS If you want to support a truly independent technology news website, free from the corrupting influences of corporate interests, advertising companies, managers pushing “AI”, and all the other nonsense destroying the web we once loved, you can do so by donating to keep OSNews alive. Without your support, OSNews will not survive. These past 1-2 years have been particularly hard on my family’s financial situation, as my wife has been unable to work due to long-term illness. She’s recovering now, which is amazing and a blessing, but for now, me, my wife, and our two kids are still dependent on my OSNews income and the pittance my wife gets in sickness benefits. Every little bit you send helps. If you want to make a single, non-recurring donation, you can donate to the OSNews Ko-Fi. Every amount, large or small, is deeply appreciated. If you want to make recurring donations, you can become an OSNews Patreon. You can also buy some OSNews merch! We’ve got some great shirts and mugs with awesome designs, and every individual purchase nets OSNews about $8. We’ve reached the second incentive of our long-term incentive list, so hopefully we can make it to the next two incentives over the course of 2027: a macOS review in the style of my month with Windows 11 (that you paid me to endure), and as a big finisher, a tattoo of the OSNews logo on my arm. On top of that, there are also other things I really want to cover, most pressingly a review of Jolla’s brand new Sailfish OS smartphone. Thank you for everyone’s support over the years – nay, decades. OSNews will be 30 years old next year, an absolute unicum in internet history. I’ll have been at the helm for 22 of those 30 years, and it’s been, and will continue to be, a privilege. ❤️
 
@@ -842,7 +986,7 @@ Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU op
 
 ## [KDE’s Oxygen Labs: new experiments with styling](https://www.osnews.com/story/147003/kdes-oxygen-labs-new-experiments-with-styling/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 It seems the pendulum is finally swinging back. We’ve had to endure ever flatter, ever less clear and thus less usable user interfaces for two decades now, but the tides are turning. At the forefront of this return to normalcy is KDE, and to further cement that, they’ve created Oxygen Labs, a place where they can perform all kinds of UI experiments. It’s important to say they’re not a collection of “I think it looks cool-s”. There is meaning behind every experiment. The general philosophy driving them is the notion that user interfaces should offer users warm, friendly, and beautiful spaces, and adjust to the their desires. The general design guideline is to take inspiration from nature. It’s a complex design we’ve been surrounded with for millions of years and have come to see as beautiful. I say complex because nature doesn’t tend to do sharp corners, outlines, single colors, and so on. Some of the stuff us humans do to make very functional objects… which don’t always excel equally in other aspects. The experiments here also very consciously a protest against, not the world, but human creation losing color. ↫ Filip Fila There’s a lot going on here, with a strong focus on depth, shadows, clear borders on UI elements, sliders to set your own perfect corner radii (from straight to fully rounded corners), and much more. They’re also experimenting with textures and glow to further make clear delineations between elements and components – all the things we’ve been missing from our user interfaces. If even half of this makes it into Plasma, we’re going to end up with a much clearer UI, with the affordances for usability that we’ve lost over the past two decades. Now, that’s not to say these examples are going to be in the next version of KDE; they’re still experiments, and serve to explore what future versions of KDE could adopt. While some of these examples could clearly use some work, they’re going in the right direction. I want my affordances back.
 
@@ -878,7 +1022,7 @@ AI silicon delivers 81% revenue growth, but tighter US export controls and falli
 
 ## [Lethargic OS: a JavaScript operating system with persistent local storage](https://www.osnews.com/story/146999/lethargic-os-a-javascript-operating-system-with-persistent-local-storage/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 There’s countless “online” operating systems out there, but more often than not they’re just glorified websites that aren’t particularly useful for anything other than looking pretty. Lethargic OS is a bit more complex than that, and actually allows for some neat things. I decided to try and build an “operating system” written in JavaScript that runs inside a web browser. It has its own filesystem, apps, and command-line interface. It installs itself in your browser storage so that data is saved between visits, and this also lets it work without an internet connection: just visit the URL, even if you’re offline. After you hit the start button below, the site will “boot up” and launch the installer. This will start to store files in your web browser’s site-specific storage (note: nothing has been stored yet). To begin with, all of the operating system files are installed, and any files you create later will be stored too. However, you retain full control: none of this data will be sent outside your browser, and you can access and edit all of it. Yes, you can even start editing the operating system files from inside the OS itself, if you like! Although… maybe don’t try this unless you know what you’re doing, as you can break the OS and leave your version of the site in an unusable state until you wipe and reinstall. ↫ Lethargic OS website After performing an installation, neat BIOS bootscreen and automated installation procedure and all, you’re dumped at a relatively basic terminal. It clearly still needs a lot of work to become anything even remotely fully-featured, but it’s definitely interesting, and the persistence in local browser storage is really cool.
 
@@ -892,7 +1036,7 @@ The post [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](
 
 ## [Os-test: a set of test suites for POSIX operating systems](https://www.osnews.com/story/146997/os-test-a-set-of-test-suites-for-posix-operating-systems/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 os-test is a set of test suites for POSIX operating systems designed to make it easy to compare differences between operating systems and to find operating system bugs. It consists of test suites that focus on different operating system areas. ↫ The os-test website The project currently supports AIX, DragonFly, FreeBSD, Haiku, Hurd, Linux, macOS, Managarm, Minix, NetBSD, OmniOS, OpenBSD, Redox, Solaris, and Sortix, and is seeking to add support for more, including HP-UX, z/OS, and more. Os-test is part of the Sortix operating system project, and receives funding from NLnet’s NGI0 Commons Fund. It does sadden me that my beloved HP-UX is not yet being tested – due to a lack of access, I presume – and I wonder if my own HP c8000 workstation could be of use here. The answer is probably negative, since the c8000 maxes out at running HP-UX 11i v1, while the latest version is the much newer 11i v3 running on Itanium and PA-RISC servers. I do intend to at some point buy an HP Itanium server specifically so I can run 11i v3, so maybe at that point I can grant remote access to a default install and help os-test out. If you yourself have access to any of the listed operating systems and can help them out, please do so.
 
@@ -904,7 +1048,7 @@ SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates i
 
 ## [Diskless Gentoo Linux on Raspberry Pis with TFTP and iSCSI](https://www.osnews.com/story/146995/diskless-gentoo-linux-on-raspberry-pis-with-tftp-and-iscsi/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 I have a five node Kubernetes cluster that runs on Raspberry Pi 4Bs that has worked great for years off the old SD cards. But these SD cards have a limited lifespan and they will stop working at some point. While it’s not so provision a new card and get the node back up (it’s about 20 minutes of work), the SD cards are pretty expensive now due to wide spread memory shortages. That makes it all the more important to stop feeding money into the SD card machine while I have an old Synology NAS here that is more than capable of hosting the storage for the cluster – and why not, it’s already hosting the cluster’s persistent storage. But it’s not so straightforward to me because I’ve never done diskless physical nodes before. And so I set out to do research to figure out how to do it, with many, many detours. ↫ Lisa Seelye This is for a very specific type of person, but if you’re that type of person, you’re going to have a great time.
 
@@ -998,13 +1142,13 @@ APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submi
 
 ## [Intel’s long-lost Larrabee GPU turns up in storage unit with working drivers](https://www.osnews.com/story/146965/intels-long-lost-larrabee-gpu-turns-up-in-storage-unit-with-working-drivers/)
 
-via OS News · 2026-12-21, updated 2026-12-29
+via OS News · 2026-12-21, updated 2026-12-30
 
 We may have Intel Arc graphic cards now, but way back in the late 2000s, Intel also tried to bring a GPU to market to compete with Nvidia and AMD. Intel employed a rather unique approach, basing it on x86 and using far less dedicated graphics hardware, opting to perform many tasks in software instead. The project was cancelled due to delays and disappointing performance, but Larrabee’s technologies would eventually find their way to Xeon Phi. Finding working Larrabee cards is a rarity, and even if you did find one, they were basically useless since the drivers and additional software was never released – until now. A Reddit user bought the contents of a storage unit at auction and ended up with what looked like an old Intel desktop. Inside was a development machine labeled “Intel Visual Adrenaline,” containing an Intel DX58SO motherboard, a working Larrabee prototype and a separate diagnostic card. According to the user, getting it to boot took some work. The card produced no image over HDMI and only worked over DVI. The GPU itself is a C0-stepping engineering sample, reportedly one of the later Larrabee revisions. The real find was two USB drives stored with the system that included graphics drivers and documentation. The owner has since backed them up and published them on the Internet Archive. ↫ Julio Franco at Techspot Performance of the prototype card isn’t great, according to tests, but did improve dramatically with newer driver builds found on the USB drives – which makes sense considering software played such a crucial role in the Larrabee concept. This find is amazing, and ensures future Larrabee cards that may be found can actually be used and explored.
 
 ## [What code looks like when you’re blind](https://www.osnews.com/story/146961/what-code-looks-like-when-youre-blind/)
 
-via OS News · 2026-12-20, updated 2026-12-29
+via OS News · 2026-12-20, updated 2026-12-30
 
 Most of us have at least a vague idea of how a blind or otherwise visually impaired person uses a computer – a screen reader reads aloud the contents of the screen, with the user controlling which part is being read aloud. It’s much more complex and nuanced than that, of course, but that’s the basic gist. But what if you’re a programmer who happens to be blind or visually impaired? Quin Gillespie explains how they code wile being visually impaired, and what really jumped out at me was this: “ spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like”. Gillespie uses a screen reader to read code aloud to them, but with a whole bunch of unique customisations and specific tricks that make sense to them. For instance, the level of indent of a line of code is indicated by the pitch of a tone that plays while the code is being read aloud, and certain characters are not read aloud at all because Gillespie just knows they’re going to be there regardless. I had never stopped to think about this specific topic, and I found it incredibly fascinating to read. Gillespie also uploaded a sound fragment of what code sounds like to them, and as anyone who has ever heard a blind or visually impaired person use a screen reader will know, it’s incredibly fast and basically impossible to understand for people not used to it. All of this highlights once again just how complex and deeply personal accessibility tools really are.
 
@@ -1438,7 +1582,7 @@ This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026,
 
 ## [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)
 
-via NVidia blog · 2026-12-17, updated 2026-12-28
+via NVidia blog · 2026-12-17, updated 2026-12-30
 
 Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through \[…\]
 
@@ -2178,7 +2322,7 @@ Law enforcement across the globe involved in years-long effort - with Russia not
 
 ## [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
 
-via NVidia blog · 2026-12-14, updated 2026-12-28
+via NVidia blog · 2026-12-14, updated 2026-12-30
 
 Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots \[…\]
 
@@ -2843,290 +2987,4 @@ More hacks roil nation after Woolworths closed web stores and told people to sho
 via The Register (UK I.T. News) · 2026-12-10
 
 The Gentlemen came calling and the AI chipmaker didn't answer
-
-## [NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life](https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part \[…\]
-
-## [From space, cloud computing looks like cloud polluting](https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly
-
-## [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://www.osnews.com/story/146568/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
-
-via OS News · 2026-12-09, updated 2026-12-18
-
-There used to be a whole cottage industry of Windows CE-based palmtops, really tiny laptop-like devices with a keyboard and a display. The HP Jornada line is probably one of the better known product series from this old market segment, but old as they may be, they can still run modern operating systems. Case in point: the latest NetBSD release can be installed and run on an HP Jornada 680. I regret to say I found a working HP Jornada 680 (without charger) on eBay for a very reasonable price. So as soon as I took delivery of it I just had to try a NetBSD installation on it. I found this was not straightforward, or at least not AS straightforward as I thought it would be. But, unlike my first attempts at running hpcarm on the HP iPaq 36X0’s I have, eventually I succeeded. ↫ requiem at The BSD Cafe Journal This installation procedure is not for the faint-hearted, as it requires some serious work and quite a few steps. The Jornada 680 was released in 1998 and packs 133 MHz Hitachi SH3 processor with a mere 16MB of RAM, so it’s not exactly a powerhouse. As the article notes, you can theoretically even get networking and Wi-Fi support working, but chipset support is limited and it’ll be a hit-or-miss afair. Still, not bad for a 1998 palmtop to be able to run the latest NetBSD release.
-
-## [NASA Awards Moon Base Transportation Engineering Support Contract](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award \[…\]
-
-## [Redox gets Wayland support](https://www.osnews.com/story/146566/redox-gets-wayland-support/)
-
-via OS News · 2026-12-09, updated 2026-12-18
-
-Another monthly report from Redox, and once again they backdated their blog post, to 30 November. Anyway, this past month was a busy one for the Rust-based general purpose operating system, bringing Wayland support to Orbital, Redox’ desktop environment, allowing for Wayland applications to run alongside Orbital applications on the same display server. For now, this is limited to GTK 3, but will obviously expand to cover more toolkits in he future. There’s also improved handling of out-of-memory situations, various kernel deadlock fixes, POSIX poll performance improvements, and much more. Tor is now also available on Redox, thanks to a port of Arti, and package management was improved in several ways, including the ability for ongoing transactions to recover from interruptions. Of course, there’s also the usual long list of kernel, driver, and relibc fixes and changes.
-
-## [Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure](https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Thanks, AI
-
-## [What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery](https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-At the Whitney Museum of American Art's "artport: A History of Internet Art" exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City
-
-## [NASA Upgrades Weather Models for Weeks, Months Ahead](https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.
-
-## [HTC’s bootloader unlocking service to shut down](https://www.osnews.com/story/146564/htcs-bootloader-unlocking-service-to-shut-down/)
-
-via OS News · 2026-12-09, updated 2026-12-18
-
-Remember when HTC made smartphones? They also had a website dedicated to kernel source code, developer information, and most notably, a bootloader unlocking service. Sadly, after 15 years, HTC will be shutting this website, and this the unlocking service, down at the end of the year. A note on the website reads: Service Termination Notice: HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact Customer Support. ↫ Notice on HTCDev.com With bootloader unlocking being under continuous, unrelenting assault for years now, this sadly another loss for consumers the world over. The fact we needed a website to unlock a bootloader is absolutely bonkers in the first place – it should be a toggle in the settings application, at most – but now that this is going the way of the dodo too, users re going to be left in the lurch unless someone sets up a third-party service. What hell has this timeline wrought.
-
-## [Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever](https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction
-
-## [NASA Invites Media to Artemis III Short Stack Tanking Test](https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core \[…\]
-
-## [NASA’s Chandra Confirms Record-Breaking Black Hole Pair](https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe \[…\]
-
-## [Texas A&M University Opens Space Institute Near NASA Johnson](https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-The future of space exploration is taking shape in Houston.   The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.  The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed \[…\]
-
-## [The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars](https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour
-
-## [A Colorful View from the International Space Station](https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed \[…\]
-
-## [NASA bids farewell to Mars Odyssey after a quarter-century in orbit](https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft
-
-## [Open-weight models are now dominating OpenRouter](https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Their share of token traffic on OpenRouter jumped from 31% to 78%, but closed-weight models still dominate spending
-
-## [NASA Missions Benefit US Economy with Jobs, New Technologies](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/)
-
-via NASA breaking news · 2026-12-09, updated 2026-12-10
-
-NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, \[…\]
-
-## [Hargreaves Lansdown breach exposes investor details and holdings balances](https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Investment platform says funds are safe, but won't say how many clients were affected
-
-## [Meet the 2027 Thunderbird Community Council](https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/)
-
-via Thunderbird Pro · 2026-12-09, updated 2026-12-17
-
-The Thunderbird Community Council is made up of kind people that care a lot about the Thunderbird project. Its members include a campsite owner in France, a translator who has been with Thunderbird since version 0.1, and an open source developer who maintains many projects on donations. Each of them chose to spend their spare \[…\]
-
-The post [Meet the 2027 Thunderbird Community Council](https://blog.thunderbird.net/2026/12/meet-the-2027-thunderbird-community-council/) appeared first on [The Thunderbird Blog](https://blog.thunderbird.net).
-
-## [Most workers say babysitting AI agents is more hassle than just doing the job](https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix
-
-## [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
-
-via Quanta Magazine · 2026-12-09, updated 2026-12-18
-
-A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.
-
-The post [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) first appeared on [Quanta Magazine](https://www.quantamagazine.org)
-
-## [AI appetite pushes colocation revenue past $20B a quarter](https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground
-
-## [Help grow the System76 desktop ecosystem by joining COSMIC Orbit](https://system76.com/blog/post/join-cosmic-orbit)
-
-via System 76 Blog · 2026-12-09, updated 2026-12-16
-
-Help grow the System76 desktop ecosystem by joining COSMIC Orbit
-
-## [Kodak brings microfilm back into the picture](https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-New range goes on sale in 2027, promising centuries of preservation without software updates
-
-## [These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests](https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates
-
-## [Scale Across the New Era of AI Networking](https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-SPONSORED POST: Data center interconnect has been around for years, so The Register’s Tim Phillips asked Cisco’s Rakesh Chopra what makes Scale-Across any different.
-
-## [SMS blaster operator busted after phishing texts hit the cops who pulled him over](https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-28-month sentence suspended for man who planned to drive his rogue base station around London and beyond
-
-## [US satellites sneak a peek inside China's secretive spaceplane](https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Vantor images reveal an open payload bay, a deployed solar array, and hardware analysts have yet to identify
-
-## [Cloudflare hikes R2 storage prices 23%, keeps egress free](https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Hardware costs take the blame as new subscribers pay more from January, existing customers from March
-
-## [Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook](https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns
-
-## [Microsoft issues a hotpatch for a hotpatch on the same day](https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-October certificate update left some Windows Server 2025 systems without December's RCE fix
-
-## [This elevator is headed for a kernel panic](https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Who needs adverts when there's a boot problem to diagnose?
-
-## [UK plans new powers to keep suspected hackers on a tight leash](https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Computer Misuse Act overhaul also promises a statutory defense for legitimate security research
-
-## ['Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction](https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/)
-
-via Smithsonian Magazine · 2026-12-09, updated 2026-12-30
-
-"The Thinker," which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, "The Gates of Hell"
-
-## [UK public sector spending with Capita down 62% since 2016](https://www.theregister.com/public-sector/2026/12/09/uk-public-sector-spending-with-capita-down-62-since-2016/5315336)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Outsourcer still lands £1.7B in contract awards since civil service pension troubles began
-
-## [Talon gets its claws into Royal Navy's carrier drone trials](https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Jet-powered aircraft will launch from a flight deck in late 2027, but head ashore to land
-
-## [No more application data silos: Everpure outlines the secret to data management success](https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Data stuck in application silos holds up everything. And it really holds up AI success.
-
-## [The big problem with using AI in science](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt)
-
-via NPR Short Wave · 2026-12-09, updated 2026-12-30
-
-In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: [protein folding](http://lnk.to/sZnITC), the [Navier-Stokes problem](http://lnk.to/ZcosPI), and most recently, [the Riemann hypothesis](https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out). But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to humans. In other words, we’re seeing AI systems’ answers, but they’re not showing their work.
-
-In this episode, we talk to AI reporter [Grace Huckins](https://www.technologyreview.com/author/grace-huckins/), winner of the Nine Dots Prize, about the AI prediction problem. What does a future of AI science predictions look like… and what are its implications for human scientists?
-
-**Grace Huckins’ book,** [The Prediction Revolution: AI and the Future of Science](https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/) **, is out now. For more information about the Nine Dots Prize and past winners,** [**check out their website**](https://ninedotsprize.org) **.**
-
-_Interested in more technology and science news? Email us at_ [_shortwave@npr.org_](mailto:shortwave@npr.org)
-
-_Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at_ [_plus.npr.org_](http://plus.npr.org) _._
-
-See [pcm.adswizz.com](https://pcm.adswizz.com) for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.
-
-[NPR Privacy Policy](https://www.npr.org/about-npr/179878450/privacy-policy)
-
-## [OpenWrt shrinks security support window, citing its small and part-time team](https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-This is not great news, given the open-source router OS is widely used by commercial vendors
-
-## [APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/)
-
-via NASA breaking news · 2026-12-09
-
-APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view \[…\]
-
-## [Hunting for Hidden Fires in the Amazon](https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/)
-
-via NASA breaking news · 2026-12-09
-
-NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.
-
-## [Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus](https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Chaebol clearly thinks the datacenter boom has years to run
-
-## [Perseverance Update: When Hearing Hoofbeats, Think… Zebras](https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/)
-
-via NASA breaking news · 2026-12-09
-
-Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, \[…\]
-
-## [AI may have become dangerously radioactive, Microsoft president warns](https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457)
-
-via The Register (UK I.T. News) · 2026-12-09
-
-Calls for government to take over research and cloudy rivals to vet users
 

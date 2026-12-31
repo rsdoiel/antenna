@@ -5,10 +5,104 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>30 Dec 26 07:00 -0800</lastBuildDate>
+    <lastBuildDate>31 Dec 26 06:51 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Results of Union Vote</title>
+      <link>https://blog.archive.org/2026/12/30/results-of-union-vote/</link>
+      <description>
+        <![CDATA[<p>Today, eligible Internet Archive employees voted in favor of union representation. We respect our employees’ decision and appreciate everyone who participated in the election and made their voices heard. We [&#8230;]</p>
+        <p>The post <a href="https://blog.archive.org/2026/12/30/results-of-union-vote/">Results of Union Vote</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
+      </description>
+      <source:markdown>Today, eligible Internet Archive employees voted in favor of union representation. We respect our employees’ decision and appreciate everyone who participated in the election and made their voices heard. We \[…\]
+
+The post [Results of Union Vote](https://blog.archive.org/2026/12/30/results-of-union-vote/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
+      <dc:creator>Brewster Kahle</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31426</guid>
+      <category>Announcements</category>
+      <pubDate>Wed, 30 Dec 2026 23:37:25 +0000</pubDate>
+    </item>    <item>
+      <title>The Archivist Is Not Your AI’s Verification Layer</title>
+      <link>https://metaarchivist.substack.com/p/the-archivist-is-not-your-ais-verification</link>
+      <description>
+        <![CDATA[Agentic research, the economics of archival reference, and the emerging rules of engagement]]>
+      </description>
+      <source:markdown>Agentic research, the economics of archival reference, and the emerging rules of engagement</source:markdown>
+      <dc:creator>Andrew Potter</dc:creator>
+      <enclosure url="https://substackcdn.com/image/fetch/$s_!Y1Wc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a473c66-47be-4c9f-ab96-1e1777084a1c_1774x887.png" length="0" type="image/jpeg" />
+      <guid isPermaLink="false">cid://https://metaarchivist.substack.com/p/the-archivist-is-not-your-ais-verification</guid>
+      <pubDate>Wed, 30 Dec 2026 17:03:35 +0000</pubDate>
+    </item>    <item>
+      <title>The Front Matter Blog migrated to Hugo</title>
+      <link>https://front-matter.de/posts/the-front-matter-blog-migrated-to-hugo/</link>
+      <description>
+        <![CDATA[<p>This week the Front Matter Blog migrated to a new blogging platform (Ghost -&gt; Hugo). Hugo is a better fit for a single-author blog where I want to have full control over content and metadata and don&rsquo;t mind working in a text editor (Zed) and the command line (Ghostty). A nice side effect is that hosting a blog with a static site generator is much cheaper (basically free vs. about 30 EUR/month for hosted Ghost Pro) and safer (hosting public static files and no database or server infrastructure).</p>
+        <p>Part of the motivation to migrate the Front Matter Blog was also to start a new dedicated blog for the Rogue Scholar science blog archive, which I have done on Monday <span class="citation" data-cites="fennerWelcomeRogueScholar2026">(<a href="#ref-fennerWelcomeRogueScholar2026" role="doc-biblioref">Fenner, 2026b</a>)</span>. Until now the Front Matter blog published regular updates about Rogue Scholar. Both blogs use the same publication workflow, but are otherwise separate.</p>
+        <p>Migrating 650 blog posts published since 2007 turned out to be straightforward thanks to the archival PDF with attached HTML content and embedded schema.org metadata that Rogue Scholar generates for every blog post <span class="citation" data-cites="fennerRogueScholarHas2026a">(<a href="#ref-fennerRogueScholarHas2026a" role="doc-biblioref">Fenner, 2026a</a>)</span>.</p>
+        <p>The Front Matter Blog now uses <a href="https://www.jsonfeed.org/" target="_blank" rel="noopener">JSON Feed</a> to publish its blog posts, and Rogue Scholar was already doing that for other blogs. JSON Feed can be extended with custom extensions, and I took advantage of work by Egon Willighagen <span class="citation" data-cites="willighagenRogueScholarKeeps2026">(<a href="#ref-willighagenRogueScholarKeeps2026" role="doc-biblioref">Willighagen, 2026</a>)</span> to provide custom metadata for references and funding, and added affiliation metadata in similar fashion.</p>
+        <p>The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library <span class="citation" data-cites="collectifZotero102026">(<a href="#ref-collectifZotero102026" role="doc-biblioref">Collectif, 2026</a>)</span>, and integrates them into the Hugo markdown file very similar to how Pandoc <a href="https://pandoc.org/demo/example33/8.20-citation-syntax.html" target="_blank" rel="noopener">does it</a>. Only that instead of requiring Pandoc, the blog uses a <a href="https://pkg.go.dev/github.com/front-matter/citeproc" target="_blank" rel="noopener">citeproc</a> Go library and <a href="https://pkg.go.dev/github.com/front-matter/goldmark-citeproc" target="_blank" rel="noopener">goldmark-citeproc</a> extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can&rsquo;t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 70% of blog posts now have references.</p>
+        <p>As part of the migration I added seven blog posts from my old blog (before I migrated to Nature Network), thankfully archived by the Internet Archive. This includes my very first scholarly blog post from May 1, 2007 about Papers <span class="citation" data-cites="fennerPapersITunesYour2007">(<a href="#ref-fennerPapersITunesYour2007" role="doc-biblioref">Fenner, 2007</a>)</span>.</p>
+        <p>Finally, the blog uses the <a href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a> theme that uses my favorite CSS library, <a href="https://tailwindcss.com/" target="_blank" rel="noopener">Tailwind CSS</a>, and is built and deployed using <a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub Pages</a>. The above toolchain is all open source software and instead of GitHub could also use Gitlab or Codeberg for hosting.</p>
+        <p>Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.</p>
+        <p><em>Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007.</em></p>
+        <h1 data-hextra-search-id="bibliography" class="unnumbered">References</h1><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+        <div id="ref-collectifZotero102026" class="csl-entry" role="listitem">Collectif. (2026, August 23). Zotero 10. <em>Front Matter</em>. <a href="https://doi.org/10.59350/95kwh-mbf64">https://doi.org/10.59350/95kwh-mbf64</a></div>
+        <div id="ref-fennerPapersITunesYour2007" class="csl-entry" role="listitem">Fenner, M. (2007, May 1). Papers: iTunes for your Scientific Papers. <em>Front Matter</em>. <a href="https://doi.org/10.53731/yhebc-avy02">https://doi.org/10.53731/yhebc-avy02</a></div>
+        <div id="ref-fennerRogueScholarHas2026a" class="csl-entry" role="listitem">Fenner, M. (2026a, September 7). Rogue Scholar has archived all blog posts as PDF. <em>Front Matter</em>. <a href="https://doi.org/10.53731/8nq07-21028">https://doi.org/10.53731/8nq07-21028</a></div>
+        <div id="ref-fennerWelcomeRogueScholar2026" class="csl-entry" role="listitem">Fenner, M. (2026b, December 28). Welcome to the Rogue Scholar Blog. <em>Front Matter</em>. <a href="https://doi.org/10.59350/m2z5q-apz13">https://doi.org/10.59350/m2z5q-apz13</a></div>
+        <div id="ref-willighagenRogueScholarKeeps2026" class="csl-entry" role="listitem">Willighagen, E. (2026, August 23). Rogue Scholar keeps challenging the functionality of my blog. <em>Front Matter</em>. <a href="https://doi.org/10.59350/ezrsn-psn52">https://doi.org/10.59350/ezrsn-psn52</a></div>
+        </div>]]>
+      </description>
+      <source:markdown>This week the Front Matter Blog migrated to a new blogging platform (Ghost -&#62; Hugo). Hugo is a better fit for a single-author blog where I want to have full control over content and metadata and don’t mind working in a text editor (Zed) and the command line (Ghostty). A nice side effect is that hosting a blog with a static site generator is much cheaper (basically free vs. about 30 EUR/month for hosted Ghost Pro) and safer (hosting public static files and no database or server infrastructure).
+
+Part of the motivation to migrate the Front Matter Blog was also to start a new dedicated blog for the Rogue Scholar science blog archive, which I have done on Monday ( [Fenner, 2026b](#ref-fennerWelcomeRogueScholar2026)). Until now the Front Matter blog published regular updates about Rogue Scholar. Both blogs use the same publication workflow, but are otherwise separate.
+
+Migrating 650 blog posts published since 2007 turned out to be straightforward thanks to the archival PDF with attached HTML content and embedded schema.org metadata that Rogue Scholar generates for every blog post ( [Fenner, 2026a](#ref-fennerRogueScholarHas2026a)).
+
+The Front Matter Blog now uses [JSON Feed](https://www.jsonfeed.org/) to publish its blog posts, and Rogue Scholar was already doing that for other blogs. JSON Feed can be extended with custom extensions, and I took advantage of work by Egon Willighagen ( [Willighagen, 2026](#ref-willighagenRogueScholarKeeps2026)) to provide custom metadata for references and funding, and added affiliation metadata in similar fashion.
+
+The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library ( [Collectif, 2026](#ref-collectifZotero102026)), and integrates them into the Hugo markdown file very similar to how Pandoc [does it](https://pandoc.org/demo/example33/8.20-citation-syntax.html). Only that instead of requiring Pandoc, the blog uses a [citeproc](https://pkg.go.dev/github.com/front-matter/citeproc) Go library and [goldmark-citeproc](https://pkg.go.dev/github.com/front-matter/goldmark-citeproc) extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can’t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 70% of blog posts now have references.
+
+As part of the migration I added seven blog posts from my old blog (before I migrated to Nature Network), thankfully archived by the Internet Archive. This includes my very first scholarly blog post from May 1, 2007 about Papers ( [Fenner, 2007](#ref-fennerPapersITunesYour2007)).
+
+Finally, the blog uses the [Hextra](https://github.com/imfing/hextra) theme that uses my favorite CSS library, [Tailwind CSS](https://tailwindcss.com/), and is built and deployed using [GitHub Pages](https://docs.github.com/en/pages). The above toolchain is all open source software and instead of GitHub could also use Gitlab or Codeberg for hosting.
+
+Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.
+
+_Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007._
+
+# References
+
+Collectif. (2026, August 23). Zotero 10. _Front Matter_. [https://doi.org/10.59350/95kwh-mbf64](https://doi.org/10.59350/95kwh-mbf64)
+
+Fenner, M. (2007, May 1). Papers: iTunes for your Scientific Papers. _Front Matter_. [https://doi.org/10.53731/yhebc-avy02](https://doi.org/10.53731/yhebc-avy02)
+
+Fenner, M. (2026a, September 7). Rogue Scholar has archived all blog posts as PDF. _Front Matter_. [https://doi.org/10.53731/8nq07-21028](https://doi.org/10.53731/8nq07-21028)
+
+Fenner, M. (2026b, December 28). Welcome to the Rogue Scholar Blog. _Front Matter_. [https://doi.org/10.59350/m2z5q-apz13](https://doi.org/10.59350/m2z5q-apz13)
+
+Willighagen, E. (2026, August 23). Rogue Scholar keeps challenging the functionality of my blog. _Front Matter_. [https://doi.org/10.59350/ezrsn-psn52](https://doi.org/10.59350/ezrsn-psn52)</source:markdown>
+      <guid isPermaLink="false">cid://https://front-matter.de/posts/the-front-matter-blog-migrated-to-hugo/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:45:39 +0000</pubDate>
+    </item>    <item>
+      <title>How the Public Domain is Bringing “The Joy of Cooking” to New Audiences</title>
+      <link>https://blog.archive.org/2026/12/30/the-joy-of-cooking/</link>
+      <description>
+        <![CDATA[<p>At midnight on January 1, the first edition of Irma S. Rombauer’s The Joy of Cooking will enter the public domain in the United States. The book is one of [&#8230;]</p>
+        <p>The post <a href="https://blog.archive.org/2026/12/30/the-joy-of-cooking/">How the Public Domain is Bringing “The Joy of Cooking” to New Audiences</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
+      </description>
+      <source:markdown>At midnight on January 1, the first edition of Irma S. Rombauer’s The Joy of Cooking will enter the public domain in the United States. The book is one of \[…\]
+
+The post [How the Public Domain is Bringing “The Joy of Cooking” to New Audiences](https://blog.archive.org/2026/12/30/the-joy-of-cooking/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
+      <dc:creator>alicebridgwood</dc:creator>
+      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31412</guid>
+      <category>Announcements</category>
+      <category>Books Archive</category>
+      <category>News</category>
+      <category>public domain</category>
+      <pubDate>Wed, 30 Dec 2026 16:29:00 +0000</pubDate>
+    </item>    <item>
       <title>Remixing Culture</title>
       <link>https://archive.org/details/future-knowledge-episode-49</link>
       <description>
@@ -1710,187 +1804,6 @@ Please see the [formal motions](https://www.crossref.org/board-and-governance/#m
       <dc:creator>Lucy Ofiesh</dc:creator>
       <guid isPermaLink="false">cid://https://www.crossref.org/blog/november-2026-board-meeting-summary/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Notes from Berlin: CORE meets the DSpace community</title>
-      <link>https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/</link>
-      <description>
-        <![CDATA[Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 &#8230; <a href="https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/" class="more-link">Continue reading <span class="screen-reader-text">Notes from Berlin: CORE meets the DSpace community</span></a>]]>
-      </description>
-      <source:markdown>Much of the repository community works together through video calls, mailing lists and issue trackers. That works well, but some things only happen when people share a room: a question asked in passing, a problem recognised by someone who has solved it before, a name finally matched to a face. On the evening of 2 … [Continue reading Notes from Berlin: CORE meets the DSpace community](https://blog.core.ac.uk/2026/12/09/notes-from-berlin-core-meets-the-dspace-community/)</source:markdown>
-      <dc:creator>Mo Ramushu</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.core.ac.uk/?p=2089</guid>
-      <category>Uncategorised</category>
-      <category>dashboard</category>
-      <category>DSpace</category>
-      <category>repositories</category>
-      <pubDate>Wed, 09 Dec 2026 19:20:58 +0000</pubDate>
-    </item>    <item>
-      <title>Celebrate “The Joy of the Public Domain” with the Internet Archive in January</title>
-      <link>https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/</link>
-      <description>
-        <![CDATA[<p>Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works [&#8230;]</p>
-        <p>The post <a href="https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/">Celebrate “The Joy of the Public Domain” with the Internet Archive in January</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
-      </description>
-      <source:markdown>Every January, a new collection of creative works enters the public domain in the United States, opening up new possibilities for discovery, creativity, and reuse. In January 2027, creative works \[…\]
-
-The post [Celebrate “The Joy of the Public Domain” with the Internet Archive in January](https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
-      <dc:creator>Chris Freeland</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31333</guid>
-      <category>Announcements</category>
-      <category>Event</category>
-      <category>public domain</category>
-      <category>public domain day</category>
-      <pubDate>Wed, 09 Dec 2026 16:55:16 +0000</pubDate>
-    </item>    <item>
-      <title>Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan</title>
-      <link>https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/</link>
-      <description>
-        <![CDATA[<p>From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/">Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>From Spotlight Delaware: In a surprising twist a day after city, state and Biden Foundation officials celebrated the announcement that the future Biden Presidential Library would be located within the Wilmington Public Library, the nonprofit institution’s board has opposed that plan. The board of managers of the Wilmington Institute Free Library – the legal name \[…\]
-
-The post [Delaware: Wilmington Library Board Opposes Biden Presidential Library Plan](https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169375</guid>
-      <category>Libraries</category>
-      <category>News</category>
-      <category>Public Libraries</category>
-      <pubDate>Wed, 09 Dec 2026 15:34:24 +0000</pubDate>
-    </item>    <item>
-      <title>How State Conditions Shape the Promise of Three-Year Degrees</title>
-      <link>https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/</link>
-      <description>
-        <![CDATA[<p>Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses [&#8230;]</p>
-        <p>The post <a href="https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/">How State Conditions Shape the Promise of Three-Year Degrees</a> appeared first on <a href="https://sr.ithaka.org">Ithaka S+R</a>.</p>]]>
-      </description>
-      <source:markdown>Three-year bachelor’s degrees are gaining traction as states, systems, and institutions look to reduce the time and cost of earning a degree and help graduates enter high-demand fields sooner. These programs require fewer credits than traditional 120-credit degrees—typically between 90 and 95. But their promise depends on more than simply reducing the number of courses \[…\]
-
-The post [How State Conditions Shape the Promise of Three-Year Degrees](https://sr.ithaka.org/blog/how-state-conditions-shape-the-promise-of-three-year-degrees/) appeared first on [Ithaka S+R](https://sr.ithaka.org).</source:markdown>
-      <guid isPermaLink="false">cid://https://sr.ithaka.org/?p=327258</guid>
-      <category>Access to higher education</category>
-      <category>Student outcomes</category>
-      <category>Workforce development</category>
-      <category>90-credit degree</category>
-      <category>Policy</category>
-      <category>Three-year degree</category>
-      <pubDate>Wed, 09 Dec 2026 14:57:04 +0000</pubDate>
-    </item>    <item>
-      <title>Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?</title>
-      <link>https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/</link>
-      <description>
-        <![CDATA[<p>How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. <span class="ellipsis">&#8230;</span> <span class="more-link-wrap"><a href="https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/" class="more-link"><span>Read More &#8594;</span></a></span></p>
-        <p>The post <a href="https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/">Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?</a> first appeared on <a href="https://blog.scielo.org/en">SciELO in Perspective</a>.</p>]]>
-      </description>
-      <source:markdown>How does Unifesp’s scientific output relate to the Sustainable Development Goals (SDGs)? An analysis of 46,000 publications reveals differences between overall output, open-access articles, and those published in SciELO, highlighting how open science can increase the visibility of research related to social challenges. …[Read More →](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/)
-
-The post [Universities, the SDGs, and Open Science: What Does Unifesp’s Scientific Output Reveal About Its Commitment to the SDGs?](https://blog.scielo.org/en/2026/12/09/universities-the-sdgs-and-open-science-what-does-unifesps-scientific-output-reveal-about-its-commitment-to-the-sdgs/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).</source:markdown>
-      <dc:creator>Evandro Coggo Cristofoletti, Yasmin Amaral Barreto dos Santos, Ana Clara Lopes Louzada e Rickson Sales Cavalcante</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.scielo.org/en/?p=6044</guid>
-      <category>Analysis</category>
-      <category>Open Access</category>
-      <category>Open Science</category>
-      <category>SciELO Program</category>
-      <pubDate>Wed, 09 Dec 2026 13:00:21 +0000</pubDate>
-    </item>    <item>
-      <title>Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation</title>
-      <link>https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/</link>
-      <description>
-        <![CDATA[<p>The announcement was made today. Here&#8217;s the full text of today&#8217;s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The [&#8230;]</p>
-        <p>The post <a href="https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/">Library of Congress Names &#8220;The Avengers&#8221;, &#8220;Finding Nemo&#8221;, &#8220;Rain Man&#8221;, &#8220;Stand by Me&#8221;, &#8220;9 to 5&#8221; and 20 More Films to the National Film Registry for Preservation</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
-      </description>
-      <source:markdown>The announcement was made today. Here’s the full text of today’s release that includes a brief look at each of the 2026 selections. The Library of Congress has selected 25 films for the National Film Registry due to their cultural, historical or aesthetic importance to preserve the nation’s film heritage, the Library announced today. The \[…\]
-
-The post [Library of Congress Names “The Avengers”, “Finding Nemo”, “Rain Man”, “Stand by Me”, “9 to 5” and 20 More Films to the National Film Registry for Preservation](https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
-      <dc:creator>Gary Price</dc:creator>
-      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169370</guid>
-      <category>Archives and Special Collections</category>
-      <category>Awards</category>
-      <category>Digital Preservation</category>
-      <category>Funding</category>
-      <category>Interviews</category>
-      <category>Journal Articles</category>
-      <category>Libraries</category>
-      <category>News</category>
-      <category>Preservation</category>
-      <category>Reports</category>
-      <pubDate>Wed, 09 Dec 2026 12:37:32 +0000</pubDate>
-    </item>    <item>
-      <title>PIDfest 2026 – Bringing People and PIDs Together Again!</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/</link>
-      <description>
-        <![CDATA[<p>Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today's post by Alice Meadows</p>
-        <p>The post <a href="https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/">PIDfest 2026 – Bringing People and PIDs Together Again! </a> appeared first on <a href="https://scholarlykitchen.sspnet.org">The Scholarly Kitchen</a>.</p>]]>
-      </description>
-      <source:markdown>Whether or not you attended #PIDfest 2026 you can read about some of the highlights in today&#39;s post by Alice Meadows
-
-The post [PIDfest 2026 – Bringing People and PIDs Together Again!](https://scholarlykitchen.sspnet.org/2026/12/09/pidfest-2026-bringing-people-and-pids-together-again/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).</source:markdown>
-      <dc:creator>Alice Meadows</dc:creator>
-      <guid isPermaLink="false">cid://https://scholarlykitchen.sspnet.org/?p=63500</guid>
-      <category>Design</category>
-      <category>Discovery</category>
-      <category>Infrastructure</category>
-      <category>Metrics and Analytics</category>
-      <category>Technology</category>
-      <category>Tools</category>
-      <category>Community</category>
-      <category>conference</category>
-      <category>persistence</category>
-      <category>persistent identifiers</category>
-      <category>PIDfest</category>
-      <category>PIDfest 2026</category>
-      <category>PIDs</category>
-      <category>preservation</category>
-      <pubDate>Wed, 09 Dec 2026 10:30:21 +0000</pubDate>
-    </item>    <item>
-      <title>ANR joins Crossref to steward its funding metadata in the open</title>
-      <link>https://www.crossref.org/blog/anr-joins-crossref-to-steward-its-funding-metadata-in-the-open/</link>
-      <description>
-        <![CDATA[<p>France&rsquo;s <a href="https://anr.fr/" target="_blank">Agence Nationale de la Recherche (ANR)</a> has joined Crossref as a member and is registering its grants through the Grant Linking System (GLS), assigning each award a Crossref grant DOI and contributing open funding metadata to the research ecosystem. Read <a href="https://anr.fr/fr/actus/details/news/attribution-dun-identifiant-unique-persistant-et-international-le-doi-crossref-pour-les-projets-f/" target="_blank">ANR&rsquo;s announcement</a> (in French).</p>
-        <p>The move marks a significant step for funding transparency and open funding metadata in France. By registering grants with <a href="https://www.crossref.org/services/grant-linking-system">Crossref GLS</a>, ANR is making possible automatic, machine-readable links between its awards, the outputs, people, and institutions related to that grant. This means that French publicly funded research projects and their related outputs become part of a globally accessible, persistent, and open record that any platform or tool downstream can reuse. This helps build the foundation for a more accountable and transparent research landscape, in line with <a href="https://anr.fr/en/anrs-role-in-research/commitments/open-science/" target="_blank">ANR&rsquo;s Open Science policy</a>.</p>
-        <p>The significance of ANR&rsquo;s membership extends beyond France. As one of Europe&rsquo;s largest research funders, ANR&rsquo;s participation brings weight to a <a href="https://www.crossref.org/categories/grant-linking-system/">growing movement of funders</a> committing to open research information. Each new funder that joins the GLS strengthens the <a href="https://www.crossref.org/documentation/research-nexus/">Research Nexus</a> and the global network of linked funding metadata, making it easier to trace the public investment behind scientific knowledge across borders, disciplines, and institutions.</p>
-        <p>A signatory of the <a href="https://barcelona-declaration.org/" target="_blank">Barcelona Declaration on Open Research Information</a>, ANR&rsquo;s decision to join Crossref is rooted in principle, allowing it to take responsibility for stewarding their own metadata and make openness the default for their funding activity. It also advances the Research Nexus vision, the shared ambition to build a comprehensive, open map of the connections underpinning the scholarly record: between funders, researchers, institutions, outputs, data, and more. Every Crossref grant DOI registered by ANR becomes a node in that network, increasing the transparency and integrity of the knowledge graph as a whole.</p>
-        <figure class="quotecite">
-        <blockquote><p>In line with the strategic orientations of the French Ministry of Higher Education, Research and Space, ANR is fully committed to contribute to a more transparent and accountable research ecosystem with open funding metadata. The adoption of Crossref Grant DOIs is a key milestone to move forward.</p>
-        </blockquote>
-        <figcaption><span aria-hidden="true">—&thinsp;</span>Claire Giry, Chief Executive Officer · ANR</figcaption>
-        </figure>
-        <figure class="quotecite">
-        <blockquote><p>ANR joining the Grant Linking System is the kind of commitment that moves open research information from aspiration to reality. When major funders like ANR make their funding metadata open and persistently linked, they strengthen the entire global infrastructure that research depends on.</p>
-        </blockquote>
-        <figcaption><span aria-hidden="true">—&thinsp;</span>Kora Korzec, Director of Community · Crossref</figcaption>
-        </figure>
-        <h2 id="about-anr">About ANR</h2>
-        <p>The Agence Nationale de la Recherche (ANR, French National Research Agency) is the funding agency for project-based research in France, under the supervision of the Ministry of Higher Education Research and Space. The ANR&rsquo;s mission is to support and promote the development of basic and applied research in all disciplines at national, European and international level.</p>
-        <h2 id="about-crossref">About Crossref</h2>
-        <p>Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.</p>]]>
-      </description>
-      <source:markdown>France’s [Agence Nationale de la Recherche (ANR)](https://anr.fr/) has joined Crossref as a member and is registering its grants through the Grant Linking System (GLS), assigning each award a Crossref grant DOI and contributing open funding metadata to the research ecosystem. Read [ANR’s announcement](https://anr.fr/fr/actus/details/news/attribution-dun-identifiant-unique-persistant-et-international-le-doi-crossref-pour-les-projets-f/) (in French).
-
-The move marks a significant step for funding transparency and open funding metadata in France. By registering grants with [Crossref GLS](https://www.crossref.org/services/grant-linking-system), ANR is making possible automatic, machine-readable links between its awards, the outputs, people, and institutions related to that grant. This means that French publicly funded research projects and their related outputs become part of a globally accessible, persistent, and open record that any platform or tool downstream can reuse. This helps build the foundation for a more accountable and transparent research landscape, in line with [ANR’s Open Science policy](https://anr.fr/en/anrs-role-in-research/commitments/open-science/).
-
-The significance of ANR’s membership extends beyond France. As one of Europe’s largest research funders, ANR’s participation brings weight to a [growing movement of funders](https://www.crossref.org/categories/grant-linking-system/) committing to open research information. Each new funder that joins the GLS strengthens the [Research Nexus](https://www.crossref.org/documentation/research-nexus/) and the global network of linked funding metadata, making it easier to trace the public investment behind scientific knowledge across borders, disciplines, and institutions.
-
-A signatory of the [Barcelona Declaration on Open Research Information](https://barcelona-declaration.org/), ANR’s decision to join Crossref is rooted in principle, allowing it to take responsibility for stewarding their own metadata and make openness the default for their funding activity. It also advances the Research Nexus vision, the shared ambition to build a comprehensive, open map of the connections underpinning the scholarly record: between funders, researchers, institutions, outputs, data, and more. Every Crossref grant DOI registered by ANR becomes a node in that network, increasing the transparency and integrity of the knowledge graph as a whole.
-
-&#62; In line with the strategic orientations of the French Ministry of Higher Education, Research and Space, ANR is fully committed to contribute to a more transparent and accountable research ecosystem with open funding metadata. The adoption of Crossref Grant DOIs is a key milestone to move forward.
-
-— Claire Giry, Chief Executive Officer · ANR
-
-&#62; ANR joining the Grant Linking System is the kind of commitment that moves open research information from aspiration to reality. When major funders like ANR make their funding metadata open and persistently linked, they strengthen the entire global infrastructure that research depends on.
-
-— Kora Korzec, Director of Community · Crossref
-
-## About ANR
-
-The Agence Nationale de la Recherche (ANR, French National Research Agency) is the funding agency for project-based research in France, under the supervision of the Ministry of Higher Education Research and Space. The ANR’s mission is to support and promote the development of basic and applied research in all disciplines at national, European and international level.
-
-## About Crossref
-
-Crossref is a not-for-profit membership organisation that runs open infrastructure for a connected scholarly research record. We connect 26,500+ members across 171 countries, registering over 185 million records and facilitating 2.1 billion metadata queries each month. Our mission is to make research objects easy to find, cite, link, assess, and reuse.</source:markdown>
-      <dc:creator>Rocío Gaudioso Pedraza</dc:creator>
-      <guid isPermaLink="false">cid://https://www.crossref.org/blog/anr-joins-crossref-to-steward-its-funding-metadata-in-the-open/</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

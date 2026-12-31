@@ -1,14 +1,26 @@
 ---
 title: "eBooks"
 description: "New eBook releases."
-pubDate: Wed, 30 Dec 2026 04:02:36 GMT
+pubDate: Thu, 31 Dec 2026 03:00:32 GMT
 aggregateOf: "ebooks.md"
-dateModified: Wed, 30 Dec 2026 15:02:40 GMT
-itemCount: 10
+dateModified: Thu, 31 Dec 2026 14:52:48 GMT
+itemCount: 12
 generator: antenna/0.2.3
 ---
 
 # eBooks
+
+## [The Cabala](https://standardebooks.org/ebooks/thornton-wilder/the-cabala)
+
+via Standard Books · 2026-12-31
+
+A young American travels to Rome and becomes associated with an influential group of aristocrats.
+
+## [Christianity and Liberalism](https://standardebooks.org/ebooks/j-gresham-machen/christianity-and-liberalism)
+
+via Standard Books · 2026-12-31
+
+A professor of theology argues that twentieth-century liberal theology, with its attempt to adapt Christianity to the modern era, is really an entirely different religion.
 
 ## [Eudemian Ethics](https://standardebooks.org/ebooks/aristotle/eudemian-ethics/j-solomon)
 
