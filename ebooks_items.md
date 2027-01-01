@@ -3,8 +3,8 @@ title: "eBooks"
 description: "New eBook releases."
 pubDate: Thu, 31 Dec 2026 03:00:32 GMT
 aggregateOf: "ebooks.md"
-dateModified: Thu, 31 Dec 2026 14:52:48 GMT
-itemCount: 12
+dateModified: Fri, 01 Jan 2027 14:56:09 GMT
+itemCount: 11
 generator: antenna/0.2.3
 ---
 
@@ -75,10 +75,4 @@ A young girl and her family move to a fairy country and tour its strange sights.
 via Standard Books · 2026-12-14
 
 Nancy Prince, a free Black woman from Boston, narrates her experiences traveling and living in Tsarist Russia, post-emancipation Jamaica, and the United States.
-
-## [Overshadowed](https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed)
-
-via Standard Books · 2026-12-10
-
-A young biracial woman becomes the target of a wealthy white man’s advances in Reconstruction Era Virginia.
 

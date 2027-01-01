@@ -457,3 +457,4 @@ description: Blogs, columns and snapshots from around the web.
 - [IRIS VAN ROOIJ](https://irisvanrooijcogsci.com/feed/)
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/feed)
 - [Programming at the right level](https://nemanjatrifunovic.substack.com/feed/)
+- [Reset.org](https://en.reset.org/feed/)

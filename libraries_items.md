@@ -1,18 +1,40 @@
 ---
 title: "GLAM"
 description: "Libraries, archives and museums."
-pubDate: Wed, 30 Dec 2026 23:37:25 GMT
+pubDate: Fri, 01 Jan 2027 14:19:59 GMT
 aggregateOf: "libraries.md"
-dateModified: Thu, 31 Dec 2026 14:51:19 GMT
-itemCount: 84
+dateModified: Fri, 01 Jan 2027 14:54:17 GMT
+itemCount: 79
 generator: antenna/0.2.3
 ---
 
 # GLAM
 
+## [New Online at the Library of Congress: 2026 Wrap-Up!](https://blogs.loc.gov/thesignal/2027/01/new-loc-2026-wrap/)
+
+via Library of Congress · 2027-01-01, updated 2026-12-30
+
+Happy 2027 to all of our Signal subscribers! In this special edition of "New Online at the Library of Congress,” we’re looking back on some of our new digital collections releases in 2026.
+
+## [Welcome to the Public Domain in 2027](https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/)
+
+via Internet Archive Blog · 2026-12-31
+
+Celebrate the public domain with the Internet Archive in the following ways: On January 1, 2027, we celebrate published works from 1931 and published sound recordings from 1926 entering the \[…\]
+
+The post [Welcome to the Public Domain in 2027](https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/) first appeared on [Internet Archive Blogs](https://blog.archive.org).
+
+## [Preprint: Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA](https://www.infodocket.com/2026/12/31/preprint-privacy-challenges-in-data-stewardship-at-higher-education-institutions-in-the-usa/)
+
+via Library Jounral · 2026-12-31
+
+The preprint linked below was recently posted on arXiv. Title Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA Authors Easton Kelso Arizona State University Wenqi Shan University of Illinois Urbana-Champaign Ece Gumusel Rutgers University Rakibul Hasan Arizona State University Source via arXiv Abstract Higher education institutions (HEIs) have become complex ecosystems \[…\]
+
+The post [Preprint: Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA](https://www.infodocket.com/2026/12/31/preprint-privacy-challenges-in-data-stewardship-at-higher-education-institutions-in-the-usa/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).
+
 ## [Results of Union Vote](https://blog.archive.org/2026/12/30/results-of-union-vote/)
 
-via Internet Archive Blog · 2026-12-30
+via Internet Archive Blog · 2026-12-30, updated 2026-12-31
 
 Today, eligible Internet Archive employees voted in favor of union representation. We respect our employees’ decision and appreciate everyone who participated in the election and made their voices heard. We \[…\]
 
@@ -20,7 +42,7 @@ The post [Results of Union Vote](https://blog.archive.org/2026/12/30/results-of-
 
 ## [The Archivist Is Not Your AI’s Verification Layer](https://metaarchivist.substack.com/p/the-archivist-is-not-your-ais-verification)
 
-via The Meta Archivist blog · 2026-12-30, updated 2026-12-31
+via The Meta Archivist blog · 2026-12-30, updated 2027-01-01
 
 Agentic research, the economics of archival reference, and the emerging rules of engagement
 
@@ -36,7 +58,7 @@ Migrating 650 blog posts published since 2007 turned out to be straightforward t
 
 The Front Matter Blog now uses [JSON Feed](https://www.jsonfeed.org/) to publish its blog posts, and Rogue Scholar was already doing that for other blogs. JSON Feed can be extended with custom extensions, and I took advantage of work by Egon Willighagen ( [Willighagen, 2026](#ref-willighagenRogueScholarKeeps2026)) to provide custom metadata for references and funding, and added affiliation metadata in similar fashion.
 
-The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library ( [Collectif, 2026](#ref-collectifZotero102026)), and integrates them into the Hugo markdown file very similar to how Pandoc [does it](https://pandoc.org/demo/example33/8.20-citation-syntax.html). Only that instead of requiring Pandoc, the blog uses a [citeproc](https://pkg.go.dev/github.com/front-matter/citeproc) Go library and [goldmark-citeproc](https://pkg.go.dev/github.com/front-matter/goldmark-citeproc) extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can’t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 70% of blog posts now have references.
+The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library ( [Collectif, 2026](#ref-collectifZotero102026)), and integrates them into the Hugo markdown file very similar to how Pandoc [does it](https://pandoc.org/demo/example33/8.20-citation-syntax.html). Only that instead of requiring Pandoc, the blog uses a [citeproc](https://pkg.go.dev/github.com/front-matter/citeproc) Go library and [goldmark-citeproc](https://pkg.go.dev/github.com/front-matter/goldmark-citeproc) extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can’t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 75% of blog posts now have references.
 
 As part of the migration I added seven blog posts from my old blog (before I migrated to Nature Network), thankfully archived by the Internet Archive. This includes my very first scholarly blog post from May 1, 2007 about Papers ( [Fenner, 2007](#ref-fennerPapersITunesYour2007)).
 
@@ -44,7 +66,7 @@ Finally, the blog uses the [Hextra](https://github.com/imfing/hextra) theme that
 
 Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.
 
-_Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007._
+_Update December 31, 2026: added paragraph about archiving seven blog posts from my first blog published in 2007._
 
 ### References
 
@@ -60,7 +82,7 @@ Willighagen, E. (2026, August 23). Rogue Scholar keeps challenging the functiona
 
 ## [How the Public Domain is Bringing “The Joy of Cooking” to New Audiences](https://blog.archive.org/2026/12/30/the-joy-of-cooking/)
 
-via Internet Archive Blog · 2026-12-30
+via Internet Archive Blog · 2026-12-30, updated 2026-12-31
 
 At midnight on January 1, the first edition of Irma S. Rombauer’s The Joy of Cooking will enter the public domain in the United States. The book is one of \[…\]
 
@@ -78,7 +100,7 @@ Check out all of the Future Knowledge episodes at [https://archive.org/details/f
 
 ## [New Journal Article: “The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers”](https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/)
 
-via Library Jounral · 2026-12-29
+via Library Jounral · 2026-12-29, updated 2026-12-31
 
 The article linked below was recently published by Learned Publishing. Title The Role of Generative Artificial Intelligence in Scholarly Publishing and Communication: An Analysis of Leading Academic Publishers Authors Yue Ma University of Chinese Academy of Sciences, Beijing, China Science Press, Beijing, China Kaiyue Deng Institutes of Science and Development, Chinese Academy of Sciences, Beijing, \[…\]
 
@@ -86,7 +108,7 @@ The post [New Journal Article: “The Role of Generative Artificial Intelligence
 
 ## [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https://blog.archive.org/2026/12/29/meet-the-lockette/)
 
-via Internet Archive Blog · 2026-12-29, updated 2026-12-30
+via Internet Archive Blog · 2026-12-29, updated 2026-12-31
 
 Every January, the Internet Archive celebrates the new creative works entering the public domain in the United States. And for the past few years, one character has been along for \[…\]
 
@@ -94,7 +116,7 @@ The post [Meet The Lockette: Public Domain Day’s Unofficial Ambassador](https:
 
 ## [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org/2026/12/28/top-10-2026/)
 
-via Internet Archive Blog · 2026-12-28, updated 2026-12-30
+via Internet Archive Blog · 2026-12-28, updated 2026-12-31
 
 From news organizations limiting access to the Wayback Machine to the disappearance of government data, 2026 offered plenty of reminders of why the web needs to be preserved. The following \[…\]
 
@@ -102,7 +124,7 @@ The post [Top 10 Internet Archive News Stories of 2026](https://blog.archive.org
 
 ## [Keeping the EPA’s Public Record Online: Introducing EPA Archive Search](https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/)
 
-via Internet Archive Blog · 2026-12-23, updated 2026-12-30
+via Internet Archive Blog · 2026-12-23, updated 2026-12-31
 
 The EPA plans to remove online records; the Internet Archive has preserved this valuable scientific and public-interest content and made it available via the Wayback Machine. The new EPA Archive \[…\]
 
@@ -110,7 +132,7 @@ The post [Keeping the EPA’s Public Record Online: Introducing EPA Archive Sear
 
 ## [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries (ITAL) is Now Available Online](https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/)
 
-via Library Jounral · 2026-12-22, updated 2026-12-29
+via Library Jounral · 2026-12-22, updated 2026-12-31
 
 A new issue (Vol. 45 No. 4 (2026)) of Information Technology and Libraries (ITAL) has been published and available online. ITAL is a, “peer-reviewed, open-access journal of ALA’s Core Division, ITALAs a peer-reviewed, open-access journal of ALA’s Core Division” Table of Contents EDITORIALS Letter from the Editors December 2026 Kenneth J. Varnum, Joanna DiPasquale FROM \[…\]
 
@@ -118,7 +140,7 @@ The post [A New Issue (Vol. 45 No. 4) of Informational Technology and Libraries 
 
 ## [USAID, Rebuilt: Another New Resource From The Internet Archive’s Wayback Machine Labs](https://www.infodocket.com/2026/12/22/usaid-rebuilt-another-new-resource-from-the-internet-archives-wayback-machine-labs/)
 
-via Library Jounral · 2026-12-22, updated 2026-12-29
+via Library Jounral · 2026-12-22, updated 2026-12-31
 
 Recently, we posted about the release of EPA Archive Search from The Internet Archive’s Wayback Labs. It’s one of the many tools Mark Graham and The Wayback Machine’s team have developed and made available during 2026.  Another recently released resource (it’s actually a collection of many resources) from Wayback Labs is USAID \[U.S. Agency for \[…\]
 
@@ -126,13 +148,13 @@ The post [USAID, Rebuilt: Another New Resource From The Internet Archive’s Way
 
 ## [Uniting Revolutionary Era Data: How Cross-Agency Collaboration is Fostering AI Innovation](https://blogs.loc.gov/thesignal/2026/12/uniting-revolutionary-era-data/)
 
-via Library of Congress · 2026-12-22
+via Library of Congress · 2026-12-22, updated 2026-12-30
 
 This post was written by Leah Weinryb Grohsgal, Senior Program Advisor to the Director of Digital Strategy at the Library of Congress, and Kelly Revak, Project Specialist, Office of Digital and Innovation in the Smithsonian Institution. In honor of America’s 250th birthday, the Smithsonian Institution and the Library of Congress have been examining how artificial intelligence might uncover new stories in founding era archival materials. The Revolution Crossroads initiative is exploring connections, relationships, and context using advanced technologies and some of the nation’s founding treasures.
 
 ## [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler Legislation](https://blog.archive.org/2026/12/21/internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-30
+via Internet Archive Blog · 2026-12-21, updated 2026-12-31
 
 As the director of the Internet Archive’s Wayback Machine, I welcome Governor Kathy Hochul’s decision to veto New York’s Stealth Crawler Prohibition Act. This is an important step toward protecting \[…\]
 
@@ -140,7 +162,7 @@ The post [Internet Archive Welcomes Governor Hochul’s Veto of Stealth Crawler 
 
 ## [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/)
 
-via Internet Archive Blog · 2026-12-21, updated 2026-12-30
+via Internet Archive Blog · 2026-12-21, updated 2026-12-31
 
 The web was built to be open, but that openness is increasingly under pressure. As websites adopt new restrictions to defend against aggressive AI scraping and control how their content \[…\]
 
@@ -148,7 +170,7 @@ The post [LISTEN: Legal Risks in Web Preservation](https://blog.archive.org/2026
 
 ## [National Library of Korea: “Old Newspapers Become Games, AI Recommends Books… How Library Data is Changing Everyday Life”](https://www.infodocket.com/2026/12/21/national-library-of-korea-old-newspapers-become-games-ai-recommends-books-how-library-data-is-changing-everyday-life/)
 
-via Library Jounral · 2026-12-21, updated 2026-12-29
+via Library Jounral · 2026-12-21, updated 2026-12-31
 
 From The Asia Business Daily: Applications to use National Library of Korea Open APIs up 3.3-fold year over yea Data used for book recommendations, publishing plans, and historical games 67.5 million character-level data records from national publications made available Knowledge resources accumulated by libraries are being used to develop a range of private-sector services, from \[…\]
 
@@ -385,7 +407,7 @@ The post [Happy Holidays, We Are Going On an Extended (Working) Break](https://s
 
 ## [Lipstick on a Pig 3.0: Why Academic Search Keeps Fixing the Wrong Problem](https://aarontay.substack.com/p/lipstick-on-a-pig-30-why-academic)
 
-via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2026-12-31
+via Aaron Tay's Musings about Librarianship · 2026-12-17, updated 2027-01-01
 
 Academic libraries have spent decades developing increasingly sophisticated ways to help users interact with search results.
 
@@ -431,13 +453,13 @@ With finals behind us and the winter break ahead, what better time is there to g
 
 ## [Matters Arising: trial issue, December 2026](https://metaarchivist.substack.com/p/matters-arising-trial-issue-december)
 
-via The Meta Archivist blog · 2026-12-16, updated 2026-12-31
+via The Meta Archivist blog · 2026-12-16, updated 2027-01-01
 
 A monthly guide to writing on records, evidence and AI
 
 ## [The Internet Archive’s Wayback Labs Launches EPA Archive Search](https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/)
 
-via Library Jounral · 2026-12-16, updated 2026-12-29
+via Library Jounral · 2026-12-16, updated 2026-12-31
 
 Note: The EPA’s archive site will be taken offline on December 31, 2026.  EPA Archive Search from the Internet Archive’s Wayback Labs provides access by page title, name, and web address to over 2.5 million EPA web pages. Additionally. over 2.4 million can also be searched by the text found on the web page or \[…\]
 
@@ -479,7 +501,7 @@ Aligning with established metadata practices is key for the interoperability of 
 
 ## [The One with the Hard to Say Acronyms: JUMBF, TOML and More Entries Join the Sustainability of Digital Formats](https://blogs.loc.gov/thesignal/2026/12/jumbf_toml_and_more/)
 
-via Library of Congress · 2026-12-15, updated 2026-12-22
+via Library of Congress · 2026-12-15, updated 2026-12-30
 
 This post is the 10th in the File Format Friends series and highlights new entries in the Sustainability of Digital Formats resource throughout 2026. These include entries broadly supporting AI-documentation efforts as well as updates to some long time favorites.
 
@@ -624,7 +646,7 @@ We are thankful to all the participants who shared their experiences in these wo
 
 ## [Dispatch from Phoenix: When Data Is Not Enough](https://metaarchivist.substack.com/p/dispatch-from-phoenix-when-data-is)
 
-via The Meta Archivist blog · 2026-12-14, updated 2026-12-31
+via The Meta Archivist blog · 2026-12-14, updated 2027-01-01
 
 From the Warwick Framework to agentic AI: scientific data curation and archival science are converging.
 
@@ -638,7 +660,7 @@ The post [ARL Daily Intelligence (December 14–17)](https://www.arl.org/daily-i
 
 ## [Coming January 1: A Culinary Classic Enters the Public Domain](https://blog.archive.org/2026/12/14/coming-january-1/)
 
-via Internet Archive Blog · 2026-12-14, updated 2026-12-30
+via Internet Archive Blog · 2026-12-14, updated 2026-12-31
 
 When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking \[…\]
 
@@ -646,7 +668,7 @@ The post [Coming January 1: A Culinary Classic Enters the Public Domain](https:/
 
 ## [Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)](https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-29
+via Library Jounral · 2026-12-14, updated 2026-12-31
 
 The report linked below was published today by Ithaka S+R. Title: Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU SystemNegotiating AI Literacy Authors: Ruby MacDougall, Dylan Ruediger DOI: 10.18665/sr.327319 From the Report: This report presents findings from interviews with faculty and students at California State University campuses, conducted in partnership with \[…\]
 
@@ -662,7 +684,7 @@ The post [The Contested Work of AI Literacy](https://sr.ithaka.org/blog/the-cont
 
 ## [Report: “‘Project Vellum’: Inside Meta’s Effort To Train AI on Millions of Books — Without Paying the Authors”](https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/)
 
-via Library Jounral · 2026-12-14, updated 2026-12-29
+via Library Jounral · 2026-12-14, updated 2026-12-31
 
 From Politico: Meta staffers laid out an aggressive strategy to acquire and scan up to 20 million books within months, through booksellers and vendors including ARC Document Solutions and Innodata, according to the recently unsealed internal documents. The company had a tier of particularly desired books – a “golden list” – that included mostly textbooks \[…\]
 
@@ -684,13 +706,13 @@ The post [Ask the Winners: The SSP EPIC Awards](https://scholarlykitchen.sspnet.
 
 ## [Reclaiming the Library of Congress](https://metaarchivist.substack.com/p/reclaiming-the-library-of-congress)
 
-via The Meta Archivist blog · 2026-12-12, updated 2026-12-31
+via The Meta Archivist blog · 2026-12-12, updated 2027-01-01
 
 Constitutional authority, institutional separation, and the stewardship of America’s cultural record
 
 ## [Public Data Project Announces Launch of EPA Archive Mirror](https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-29
+via Library Jounral · 2026-12-11, updated 2026-12-31
 
 From the Library Innovation Lab at Harvard Law School Blog: On October 26, the Public Data Project began capturing a present-day snapshot of the EPA Web Archive for long-term preservation. We’re happy to announce that this collection, comprising hundreds of thousands of web pages, PDFs, images, datasets, and more, is now available to search, browse, \[…\]
 
@@ -708,7 +730,7 @@ The post [Seeking a new model for scientific article peer review: some proposals
 
 ## [Library of Congress Announces Creation of Library of Congress Subject Headings (LCSH) Modernization Working Group](https://www.infodocket.com/2026/12/11/library-of-congress-announces-launch-of-library-of-congress-subject-headings-lcsh-modernization-working-group/)
 
-via Library Jounral · 2026-12-11, updated 2026-12-29
+via Library Jounral · 2026-12-11, updated 2026-12-31
 
 From the Library of Congress The Library of Congress Subject Headings (LCSH) is a controlled vocabulary with a history of over 100 years, widely used by many libraries to describe their collections. However, the Library of Congress recognizes that it is not perfect and offers many challenges. The Library has decided that it is time \[…\]
 
@@ -808,152 +830,4 @@ The workshop also aimed to make visible some of the often-overlooked foundations
 The workshop also benefited from being part of a multidisciplinary scientific congress. The central theme of CIIES26 was “Water Security, Human Health and One Health: Driving a Sustainable Future through Biotechnology.” By connecting different academic communities, initiatives like this can contribute to a more collective and inclusive understanding of today’s scholarly communication ecosystem.
 
 The Casablanca workshop demonstrated the value of making scholarly infrastructure visible and understandable to the people who use, create, and benefit from scholarly communication. Building metadata literacy is about helping researchers and institutions understand how their work can be connected, discovered, recognised, and reused within an increasingly interconnected global research ecosystem.
-
-## [Rogue Scholar remaining challenges for 2027](https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
-
-via Front Matter Blog · 2026-12-10, updated 2026-12-21
-
-Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of
-
-## [Rogue Scholar remaining challenges for 2027](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/)
-
-via Front Matter Blog · 2026-12-10
-
-Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
-
-### DOI registration fees are higher than the combined costs for the rest of Rogue Scholar infrastructure [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure)
-
-DOI registration is an important value proposition for Rogue Scholar, but the annual invoice for Crossref (more than 5000 € in 2026) is higher than the combined costs for renting servers with [Hetzner](https://www.hetzner.com/) (about 1200 €), hosting a Postgres database with [Ubicloud](https://www.ubicloud.com/) (about 1000 €), paying archiving services with the [Internet Archive](https://archive-it.org/) (about 700€), plus other auxillary services (email, DNS, etc.). This is mainly because Crossref DOI registration has fees per blog post whereas all the other fees are flat fees. Rogue Scholar has registered about 2500 blog posts each published in 2025 and 2026, but many more backfiles for a total of now 58K blog posts. This makes the one-time fee per blog post of less than 2 € reasonable, but becomes a challenge when Rogue Scholar continues to grow at this scale.
-
-Starting January 2027 Crossref no longer charges ( [Ofiesh et al., 2026](#ref-ofieshFeeUpdateLowering2026)) for DOI registration of backfiles (content published more than two years ago), so this will address a big part of the problem. What would also help is a flat fee structure for reasonable numbers of DOIs per year, as DataCite has done ( [Buys, 2026](#ref-buysNewMembershipModel2026)) in April.
-
-![](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/Bildschirmfoto-2026-12-10-um-22.48.33.png)
-
-Finally, with changes made this month, Rogue Scholar is making it easier to register DOIs with external credentials (i.e. distributing the DOI registration fees), e.g. an API token that can easily be revoked in case of DataCite accounts, or allowing the Rogue Scholar Crossref account to register DOIs for other member DOI prefixes.
-
-### Automated DOI string generation by blogs [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#automated-doi-string-generation-by-blogs)
-
-Rogue Scholar registered by Rogue Scholar use the DOI string generation mechanism built into the InvenioRDM repository platform, using base32-encoded random numbers ( [Fenner, 2025](#ref-fennerPersistentIdentifiersRandom2025)) with a checksum. For several reasons this is preferable to DOI strings with semantic information such as blog name or publication date, and many blogs participating in Rogue Scholar already use this format. This is relative easy to implement if your blogging platform is a static site generator such as Jekyll or Hugo, but more work if the blog is powered by a CMS, e.g. WordPress. Currently random DOI strings are generated by Rogue Scholar if the blog doesn’t provide one, but then the blog has to fetch the DOI string from the Rogue Scholar website or API to display the DOI on the blog, requiring extra work. Terence Eden has implemented this random DOI string generation ( [Eden, 2026](#ref-edenHowGetDOI2026)) for his WordPress blog, and I hope we can make this available to other WordPress blogs in 2027.
-
-### Author metadata are the biggest challenge for blog post metadata [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#author-metadata-are-the-biggest-challenge-for-blog-post-metadata)
-
-Metadata from RSS feeds work well in many cases, including properties such as publication dates that be challenging for other content types. But author names continue to raise problems, in particular multiple authors in WordPress blog posts. The reason is simple: in contrast to most other blogging platforms multiple authors in WordPress are only supported via plugins, e.g. [Co-Authors Plus](https://wordpress.org/plugins/co-authors-plus/). This means extra work and may require a more expensive hosting plan if the blog is not self-hosted. The alternatives are unsatisfactory: using a generic group author name or putting multiple authors into a single author field.
-
-This can only be fixed by the blog authors, but Rogue Scholar can raise the issue, and help with documentation how to configure Co-Authors Plus (or alternative plugins).
-
-### What blogs should be archived in Rogue Scholar [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#what-blogs-should-be-archived-in-rogue-scholar)
-
-The initial focus in Rogue Scholar was to make the registration of scholarly blogs easy, and allow all blogging platforms and scholarly subject areas, in contrast to for example [Hypotheses](https://en.hypotheses.org/) which focusses on the humanities and social sciences. These broad inclusion criteria can make it hard to decide which submitted blogs should be included. One step to address this challenge was the start of the Rogue Scholar Editorial Board ( [Fenner, 2026a](#ref-fennerRogueScholarLaunching2026a)) in September. It is too early to say whether this Editorial Board with currently five members makes adding new blogs to Rogue Scholar more structured and faster. As part of the Editorial Board work we learn from the experience and for example develop better criteria for the kinds of science blogs we are looking for. As part of this work I attempted in October to define content categories ( [Fenner, 2026b](#ref-fennerWhatContentCategories2026a)) for science blogs.
-
-In the General Assembly next Wednesday I will describe these four challenges in more detail. We will also have a brainstorming session to collect other challenges, and prioritize the work to address them.
-
-Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
-
-### References
-
-Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
-
-Eden, T. (2026, September 16). How to get a DOI for your blog posts. _Front Matter_. [https://doi.org/10.59350/5ck9b-kjv69](https://doi.org/10.59350/5ck9b-kjv69)
-
-Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. _Front Matter_. [https://doi.org/10.53731/z9v2s-bh329](https://doi.org/10.53731/z9v2s-bh329)
-
-Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. _Front Matter_. [https://doi.org/10.53731/6kfyy-nq280](https://doi.org/10.53731/6kfyy-nq280)
-
-Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. _Front Matter_. [https://doi.org/10.53731/wtf9v-y0n52](https://doi.org/10.53731/wtf9v-y0n52)
-
-Fenner, M. (2026b, October 19). What content categories are used in science blogs? _Front Matter_. [https://doi.org/10.53731/zvzh7-e8v51](https://doi.org/10.53731/zvzh7-e8v51)
-
-Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
-
-Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., & Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. _Front Matter_. [https://doi.org/10.64000/nvft4-n6x02](https://doi.org/10.64000/nvft4-n6x02)
-
-## [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/)
-
-via Ithaka S+R · 2026-12-10, updated 2026-12-17
-
-As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
-
-The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/) appeared first on [Ithaka S+R](https://sr.ithaka.org).
-
-## [Now Available on loc.gov: By the People Comprehensive Transcription Data Package](https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/)
-
-via Library of Congress · 2026-12-10, updated 2026-12-22
-
-Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!
-
-## [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
-
-via SciELO in Perspective · 2026-12-10, updated 2026-12-11
-
-Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
-
-The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).
-
-## [Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite](https://aarontay.substack.com/p/not-all-academic-search-mcp-servers)
-
-via Aaron Tay's Musings about Librarianship · 2026-12-10, updated 2026-12-31
-
-A technical comparison and preliminary retrieval experiment with three academic search MCP servers.
-
-## [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/)
-
-via Scholarly Kitchen · 2026-12-10, updated 2026-12-18
-
-SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
-
-The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).
-
-## [November 2026 board meeting summary](https://www.crossref.org/blog/november-2026-board-meeting-summary/)
-
-via Crossref Blog · 2026-12-10
-
-We’re providing a summary of the board’s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.
-
-The [resolutions are available](https://www.crossref.org/board-and-governance#motions) on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.
-
-### Board business
-
-### November board meeting agenda
-
-The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.
-
-### July board minutes
-
-The board voted unanimously to approve the minutes of the July 2026 board meeting.
-
-### Recapping the recent board election
-
-This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.
-
-We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.
-
-### 2026 in review
-
-Ed Pentz provided a review of the [progress made in 2026](https://doi.org/10.64000/5g8bf-zfy62). We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the [Principles of Open Scholarly Infrastructure](https://doi.org/10.64000/xv7gs-dsx34). Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.
-
-### Financial report & annual budget
-
-Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.
-
-Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited [system redesign project](https://doi.org/10.64000/enn8e-31771) the board previously approved in July.
-
-The board voted unanimously to approve the 2027 budget.
-
-### Nominating Committee review and remit
-
-Each year in November, the board reviews the recommendations from the [Nominating Committee](https://www.crossref.org/committees/nominating) in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.
-
-The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.
-
-### Member practices
-
-The board reviewed a [set of recommended member practices](https://doi.org/10.64000/1y3ve-3pw05) developed through extensive consultation with the community and a dedicated ad-hoc [working group](https://www.crossref.org/working-groups/member-practices/). The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.
-
-### Any other business & executive session
-
-We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.
-
-There being no other business, the meeting was adjourned.
-
-Please see the [formal motions](https://www.crossref.org/board-and-governance/#motions) from the meeting.
 

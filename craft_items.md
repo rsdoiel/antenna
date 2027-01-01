@@ -1,18 +1,38 @@
 ---
 title: "Craft"
 description: "Craft is a list of hand oriented craft and technology\nDo we really need all those power tools?"
-pubDate: Wed, 30 Dec 2026 17:04:23 GMT
+pubDate: Thu, 31 Dec 2026 21:07:00 GMT
 aggregateOf: "craft.md"
-dateModified: Thu, 31 Dec 2026 14:51:05 GMT
-itemCount: 34
+dateModified: Fri, 01 Jan 2027 14:54:01 GMT
+itemCount: 33
 generator: antenna/0.2.3
 ---
 
 # Craft
 
+## [121. Kevin Ryan](https://luthieronluthier.libsyn.com/121-kevin-ryan)
+
+via Luthier on Luthier with Michael Bashkin · 2026-12-31
+
+Kevin Ryan went from building wind tunnel models of stealth fighters to building some of the most distinctive acoustic guitars around.
+
+For episode 121 of the podcast, Kevin talks about the arm bevel, Zipflex, the value of failure and the transformative moment when a player told him he could do better.
+
+[https://ryanguitars.com](https://ryanguitars.com)
+
+Luthier on Luthier is hosted by Michael Bashkin of [Bashkin Guitars](https://www.bashkinguitars.com) and brought to you by the [Fretboard Journal](https://shop.fretboardjournal.com/products/fretboard-journal-annual-subscription). This episode is sponsored by [the Looth Group](https://loothgroup.com), [Dream Guitars](https://www.dreamguitars.com/) and [StewMac](https://www.stewmac.com/?irclickid=VA-TmuXZ%3AxyPUn0Ut-05ZTupUkHUPAzGE2bmy00&utm_source=3755630&utm_medium=Impact&utm_campaign=3755630&utm_content=Online%20Tracking%20Link_1303370&irgwc=1&partner=Fretboard%20Journal&mpid=3755630&group=).
+
+## [A Long Slow Death](https://www.popularwoodworking.com/editors-blog/a-long-slow-death/)
+
+via Popular Woodworking · 2026-12-31
+
+![](https://media.popularwoodworking.com/app/uploads/2026/12/21115450/8431b6d8-2617-44dd-8f98-265dfdc87ba9_2856x2142-819x1024.jpg)No fanfare, just a slow fade into obscurity, but you can help save it. In 1967 in Wisconsin a novel fungus was discovered in a species of the Juglans family,...
+
+[Source](https://www.popularwoodworking.com/editors-blog/a-long-slow-death/)
+
 ## [Dry-Erase Message Center](https://www.popularwoodworking.com/projects/i-can-do-that-message-center/)
 
-via Popular Woodworking · 2026-12-30, updated 2026-12-28
+via Popular Woodworking · 2026-12-30, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/04/22114832/1202_icdt_3_messagecenteropnr-1024x768.jpg)A low-tech solution for a family on the go. The kitchen is the crossroads for today’s busy family. And while we have high-tech gadgets to text messages, take notes and...
 
@@ -26,7 +46,7 @@ Of the 10 bog oak chairs I’ve built, this final one was the most difficult. Fo
 
 ## [More Than a Spatula: Introducing Kids to Woodworking](https://www.popularwoodworking.com/projects/more-than-a-spatula-introducing-kids-to-woodworking/)
 
-via Popular Woodworking · 2026-12-29, updated 2026-12-28
+via Popular Woodworking · 2026-12-29, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/23111709/img_0152-768x1024.jpeg)My son Asher, who is approaching his twelfth birthday, and I were recently trying to come up with a gift for James, an enthusiastic cook in our family. When Asher...
 
@@ -34,7 +54,7 @@ via Popular Woodworking · 2026-12-29, updated 2026-12-28
 
 ## [The Myth of Original Design](https://www.popularwoodworking.com/end-grain/end-grain-the-myth-of-original-design/)
 
-via Popular Woodworking · 2026-12-28
+via Popular Woodworking · 2026-12-28, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/03/22113714/1112_eg_3_bboggs_122-copy-1024x1024.jpg)Consider yourself a midwife to creativity. I have taught a number of classes on designing chairs and it’s always interesting to watch students’ creative processes. I like to keep my...
 
@@ -54,7 +74,7 @@ All Lost Art Press operations are closed until Jan. 4. We give all employees the
 
 ## [The Woodworking Side of Data Centers](https://www.popularwoodworking.com/article/the-woodworking-side-of-data-centers/)
 
-via Popular Woodworking · 2026-12-24, updated 2026-12-28
+via Popular Woodworking · 2026-12-24, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/23141108/ajblog-1281-image-copy-1024x648.jpg)It’s interesting to see — and a bit scary — how AI and data centers can impact those of us who make things out wood Love them or hate them,...
 
@@ -62,7 +82,7 @@ via Popular Woodworking · 2026-12-24, updated 2026-12-28
 
 ## [A Better Way to Sharpen Scrapers](https://www.popularwoodworking.com/techniques/a_better_way_to_sharpen_scrapers/)
 
-via Popular Woodworking · 2026-12-23, updated 2026-12-28
+via Popular Woodworking · 2026-12-23, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2021/07/22131039/3-scrapersharpening-819x1024.jpg)We compared 14 methods to find the fastest way to prepare this useful tool.
 
@@ -70,7 +90,7 @@ via Popular Woodworking · 2026-12-23, updated 2026-12-28
 
 ## [Shaker-Style Coffee Table](https://www.popularwoodworking.com/projects/coffee-with-the-brethren/)
 
-via Popular Woodworking · 2026-12-23, updated 2026-12-28
+via Popular Woodworking · 2026-12-23, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/03/23095534/1108_3_coffeetable_opnr-1024x768.jpg)Build a Shaker-inspired coffee table with through-drawers. Coffee tables didn’t exist as a furniture form until the 1920s  (when they were known as cocktail tables). So while there is no...
 
@@ -84,7 +104,7 @@ Editor’s note: Our Mind Upon Mind series is a nod to a 1937 Chips from the Chi
 
 ## [Glue Now, Screw Later](https://www.popularwoodworking.com/tricks/glue-now-screw-later/)
 
-via Popular Woodworking · 2026-12-22, updated 2026-12-28
+via Popular Woodworking · 2026-12-22, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2020/02/22112825/aw_16812_-005-copy-1024x768.jpg)Initially lining up the edges of two boards for gluing up a jig is pretty easy. But when you add clamps or screws, one board often shifts out of place....
 
@@ -92,7 +112,7 @@ via Popular Woodworking · 2026-12-22, updated 2026-12-28
 
 ## [What Splitting Firewood Teaches a Woodworker](https://www.popularwoodworking.com/editors-blog/what-splitting-firewood-teaches-a-woodworker/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-28
+via Popular Woodworking · 2026-12-21, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/18095648/img_0116-1024x768.jpeg)On a cold December morning, I reached for my lined work pants for the first time this season. I wear my unlined Duluth pants through most of the year, but...
 
@@ -100,7 +120,7 @@ via Popular Woodworking · 2026-12-21, updated 2026-12-28
 
 ## [Temple Tool Replacement Plane Blades](https://www.popularwoodworking.com/toolreviews/temple-tool-replacement-plane-blades/)
 
-via Popular Woodworking · 2026-12-21, updated 2026-12-28
+via Popular Woodworking · 2026-12-21, updated 2026-12-31
 
 ![](https://media.popularwoodworking.com/app/uploads/2026/12/21100633/newtools-4-copy-1024x768.jpg)Tool: Replacement Plane Blade — Japanese Laminated Blue Paper Steel Shop Now Manufacturer: Temple Tool MSRP: $129 Over the last several years, Temple Tool Co. has been bringing high-quality, Japanese-made tools...
 
@@ -252,28 +272,4 @@ via Popular Woodworking · 2026-12-11, updated 2026-12-17
 via Lost Arg Press blog · 2026-12-11, updated 2026-12-30
 
 Designed by Jeff Lefkowitz and Eric Cannizzaro, I built this side chair alongside Jeff at his home in rural Virginia last month. I recently wrote about the making of this chair in the Anarchist’s Apprentice Substack, here I’m giving you the deets. Off the bat, this chair is one of the most comfortable chairs I...
-
-## [The Live Edge Classroom (Part 5): Housed Joinery and a Custom Sofa Sideboard](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
-
-via Popular Woodworking · 2026-12-10, updated 2026-12-17
-
-![](https://media.popularwoodworking.com/app/uploads/2026/12/07131002/nancys-sideboard-1024x764.jpeg)Some of the most rewarding workshop projects begin with a strict spatial constraint. Nancy arrived at our Snow Farm live-edge class with a clear, practical goal: she needed a narrow...
-
-[Source](https://www.popularwoodworking.com/editors-blog/the-live-edge-classroom-part-5-housed-joinery-and-a-custom-sofa-sideboard/)
-
-## [Wood Moisture](https://www.popularwoodworking.com/techniques/wood-moisture/)
-
-via Popular Woodworking · 2026-12-10, updated 2026-12-16
-
-![](https://media.popularwoodworking.com/app/uploads/2026/11/17103841/94a33c97-bf1b-4732-b94b-d05d245c16d7_2856x2142-768x1024.jpg)How it’s calculated and how dry is dry enough. In Grade School biology you probably remember being told our bodies are mostly water. The same can be said for many...
-
-[Source](https://www.popularwoodworking.com/techniques/wood-moisture/)
-
-## [Band Saw Dust Collection](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
-
-via Popular Woodworking · 2026-12-10, updated 2026-12-15
-
-![](https://media.popularwoodworking.com/app/uploads/2020/01/10123227/asset-111-copy-1-1024x768.jpg)Band saws are notorious for poor dust collection, particularly older models that don’t include any sort of dust port. I’ve found that placing a 4″-diameter dust-collection hose directly underneath the...
-
-[Source](https://www.popularwoodworking.com/tricks/band-saw-dust-collection/)
 

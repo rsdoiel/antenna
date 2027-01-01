@@ -1,18 +1,115 @@
 ---
 title: "North America"
 description: "News from across North America."
-pubDate: Thu, 31 Dec 2026 13:55:47 GMT
+pubDate: Fri, 01 Jan 2027 13:14:16 GMT
 aggregateOf: "north_america.md"
-dateModified: Thu, 31 Dec 2026 14:51:33 GMT
-itemCount: 494
+dateModified: Fri, 01 Jan 2027 14:54:30 GMT
+itemCount: 463
 generator: antenna/0.2.3
 ---
 
 # North America
 
+## [“I’d rather regret the risks that didn’t work out than the chances …](https://www.sdstandardnow.com/home/id-rather-regret-the-risks-that-didnt-work-out-)
+
+via South Dakota Standard · 2027-01-01, updated 2026-12-30
+
+**_… I didn’t take at all” — Simone Biles._**
+
+**Happy 2027, John Tsitrian**
+
+_John Tsitrian is a businessman and writer from the Black Hills. He was a weekly columnist for the Rapid City Journal for 20 years. His articles and commentary have also appeared in The Los Angeles Times, The Denver Post and The Omaha World-Herald. Tsitrian served in the Marines for three years (1966-69), including a 13-month tour of duty as a radioman in Vietnam._
+
+_Photo: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg)
+
+## [The business of hangovers](https://www.marketplace.org/episode/2027/01/01/the-business-of-hangovers)
+
+via Market Place Morning Report · 2027-01-01
+
+It’s a multibillion-dollar industry that includes pills, patches, powders, and Pedialyte. But does the hangover relief industry merit its size? Also this morning, we talk about Democrats formally taking control of both houses of Congress this Sunday. They were initially planning to focus on affordability, but that could change given the strikes on Cuba.
+
+_Every story has an economic angle. Want some in your inbox?_ _[Subscribe to our daily or weekly newsletter](https://www.marketplace.org/newsletters)_ _._
+
+_Marketplace Morning Report is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
+
+## [Preparing for the cyber-pocalypse](https://www.marketplace.org/episode/2027/01/01/preparing-for-the-cyberpocalypse)
+
+via Market Place Tech Report · 2027-01-01
+
+It seems every day brings another data breach, cyber incident, or disruption caused by the scramble to avoid one.
+
+Many of these incidents haven’t been fully explained, and in the era of super hacker AI, the constant drumbeat has the public on high alert. Now, some are preparing for worst-case scenarios.
+
+“Marketplace Tech” host Meghan McCarty Carino chatted with some of those preppers about their thinking and took a look at the costs.
+
+_More on this:_
+
+- [Prepping is having a moment amid AI cyberattack fears](https://www.marketplace.org/story/2026/12/16/prepping-is-having-a-moment-amid-ai-cyber-attack-fears#prepping-is-having-a-moment-amid-ai-cyberattack-fears) — from Marketplace
+- [Why Canada is asking citizens to keep cash on hand](https://www.bbc.com/news/articles/cm3eejk80n51o) — from the BBC
+
+_Every story has an economic angle. Want some in your inbox?_ _[Subscribe](https://www.marketplace.org/newsletters)_ _to our daily or weekly newsletter._
+
+_Marketplace is more than podcasts. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://mktplc.org/support-tech)_ _in our future._
+
+## [Republicans Who Lost Their House Seats Are Already Eyeing a Comeback](https://www.washingtonsun.com/congress/ousted-republicans-already-eyeing-comebacks)
+
+via Washington Sun · 2027-01-01
+
+Many lawmakers, including ones whose seats were flipped by Democrats in long-shot races last cycle, are keeping the door open to running again in 2028.
+
+## [2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed](https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/)
+
+via Electrek Feed · 2027-01-01
+
+![](https://electrek.co/wp-content/uploads/sites/3/2026/11/IMG_4541_00-e1794500646618.jpeg?quality=82&strip=all&w=1600)
+
+I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the [Optiq](https://electrek.co/2026/04/09/cadillac-optiq-2026-ev-review-a-mixed-bag/) and the [Vistiq](https://electrek.co/2026/03/04/cadillac-vistiq-2026-review-audiophile-family-cruiser/). It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not perfect, though, starting with its efficiency.
+
+ [more…](https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/#more-491302)
+
+## [New year, new tariff](https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff)
+
+via Market Place · 2026-12-31
+
+The White House just announced an eleventh-hour twist that could define the year to come. President Trump has put a new 15% tariff on copper — a material that goes in virtually all electronics. In this episode, we explain the economic knock-on effects of raising the price of a critical mineral. Plus: The IRS ticks up its mileage reimbursment rate, retailers enter the post-holiday hangover season, and a new policy nonprofit aims to advocate for small businesses nationwide.
+
+_Every story has an economic angle. Want some in your inbox?_ _[Subscribe](https://www.marketplace.org/newsletters)_ _to our daily or weekly newsletter._
+
+_Marketplace is more than a podcast. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://mktplc.org/support-pmshow)_ _in our future._
+
+_Read the stories in today’s episode:_
+
+- [Trump administration announces 15% tariff on copper in 2027](https://www.marketplace.org/story/2026/12/31/how-new-copper-tariffs-might-affect-prices-in-2027)
+- [Policy changes are a major hurdle for small businesses. This nonprofit aims to help.](https://www.marketplace.org/story/2026/12/31/new-nonprofit-to-focus-on-state-and-federal-small-business-policy)
+- [The IRS upped its rate for mileage reimbursment. But will that cover your car's costs?](https://www.marketplace.org/story/2026/12/31/the-irs-higher-mileage-reimbursement-rate-might-not-be-enough)
+- [It's holiday hangover season for consumers and retailers](https://www.marketplace.org/story/2026/12/31/retailers-enter-postholiday-sluggish-season)
+- [Colleges are using AI to handle admissions work](https://www.marketplace.org/episode/2026/12/29/colleges-are-using-ai-to-handle-admissions-work)
+
+## [Stocks had a volatile ride in 2026. Will things change in the new year?](https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year)
+
+via NPR Economic · 2026-12-31, updated 2027-01-01
+
+Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?
+
+## [Workforce shortages hinder Trump administration acquisition reform efforts](https://federalnewsnetwork.com/workforce/2026/12/workforce-shortages-hinder-trump-administration-acquisition-reform-efforts/)
+
+via Federal News Network · 2026-12-31
+
+“The workforce challenges will persist. This is the new normal. We're never going back up to the staffing levels we had before,” Mark Youman said.
+
+## [The energy market shocks of 2026](https://www.marketplace.org/episode/2026/12/31/the-energy-market-shocks-of-2026)
+
+via Market Place Morning Report · 2026-12-31
+
+This year has brought energy market shocks and inflation. With President Trump reportedly considering a new round of military strikes on Iran, we discuss this morning how markets might be reacting. Plus, Hawai’i Public Radio reporter Savannah Harriman-Pote joins the show to lay out how price pressures — from utility bills to food insecurity — are hitting hard in Hawai’i.
+
+_Every story has an economic angle. Want some in your inbox?_ _[Subscribe to our daily or weekly newsletter](https://www.marketplace.org/newsletters)_ _._
+
+_Marketplace Morning Report is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
+
 ## [These were the coolest, wildest, and strangest non-car electric vehicles I tested this year](https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/)
 
-via Electrek Feed · 2026-12-31
+via Electrek Feed · 2026-12-31, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/2026-wildest-videos-lead.jpg?quality=82&strip=all&w=1600)
 
@@ -22,7 +119,7 @@ Electric vehicles extend so far beyond just electric cars. As someone who has be
 
 ## [MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven](https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/)
 
-via Electrek Feed · 2026-12-31
+via Electrek Feed · 2026-12-31, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/ditching-diesel.jpg?quality=82&strip=all&w=1408)
 
@@ -32,7 +129,7 @@ Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 m
 
 ## [Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make](https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/)
 
-via Electrek Feed · 2026-12-31
+via Electrek Feed · 2026-12-31, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Windsor_Assembly_Plant_1.jpg?quality=82&strip=all&w=1600)
 
@@ -150,7 +247,7 @@ The Department of Veterans Affairs had a busy 2026. In the new year, the VA will
 
 ## [China just rolled out a massive 25 MW offshore wind turbine](https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&w=1200)
 
@@ -160,7 +257,7 @@ China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore 
 
 ## [BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028](https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_SPAIN_MAIN.jpg?quality=82&strip=all&w=1408)
 
@@ -176,7 +273,7 @@ Over the past year, the Office of Personnel Management finalized rules affecting
 
 ## [Podcast: our predictions in electrification in 2027](https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&strip=all&w=1600)
 
@@ -186,7 +283,7 @@ On the [Electrek Podcast](https://electrek.co/guides/electrek-podcast/), we disc
 
 ## [Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version](https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/08/Genesis-GV90-coach-door-image.jpeg?quality=82&strip=all&w=1400)
 
@@ -208,7 +305,7 @@ The postal system has been vital to the growth of the nation, serving as an impe
 
 ## [EV predictions for 2027: China nears 90%, US bets on Ford and Rivian](https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-1000-shipment.jpg?quality=82&strip=all&w=1600)
 
@@ -220,7 +317,7 @@ Those are my calls for electrification next year, and I checked each one against
 
 ## [Toyota’s next Yaris could become an affordable EV](https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-next-Yaris-EV.jpeg?quality=82&strip=all&w=1400)
 
@@ -236,7 +333,7 @@ SSA has reduced its staff by more than 8,000 employees and dissolved three offic
 
 ## [EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more](https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Worx-Lectric-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -260,7 +357,7 @@ via Federal News Network · 2026-12-30, updated 2026-12-31
 
 ## [Ford’s Fiesta ST could make a comeback as an electric hot hatch](https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Ford-Fiesta-electric-hot-hatch.jpeg?quality=82&strip=all&w=1333)
 
@@ -270,7 +367,7 @@ via Electrek Feed · 2026-12-30, updated 2026-12-31
 
 ## [Tesla lost access to Claude after SpaceX used it to train Grok: report](https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&strip=all&w=1600)
 
@@ -282,7 +379,7 @@ The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lo
 
 ## [China revives EV subsidies of nearly $2,000 and cuts off gas cars](https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2025/05/BYD-sales-EV-Shanghai.jpg?quality=82&strip=all&w=1400)
 
@@ -304,7 +401,7 @@ _Marketplace Morning Report is more than a radio show. Check out our original re
 
 ## [Hyundai’s next IONIQ electric SUV is almost ready for its debut](https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-front.jpeg?quality=82&strip=all&w=1400)
 
@@ -314,7 +411,7 @@ via Electrek Feed · 2026-12-30, updated 2026-12-31
 
 ## [Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says](https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&strip=all&w=1600)
 
@@ -326,7 +423,7 @@ That’s on top of the geofence. And Austin already dropped below that temperatu
 
 ## [Are EVs really ready for prime time? This delivery fleet is putting that to the test](https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/coop_2.jpg?quality=82&strip=all&w=1600)
 
@@ -336,7 +433,7 @@ After route analysis suggested it could handle nearly half the runs from one of 
 
 ## [I found the perfect bike light for e-bike riders who forget to turn on their lights](https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/knog-rear-light-head.jpg?quality=82&strip=all&w=1600)
 
@@ -346,7 +443,7 @@ I’ve tested a lot of bicycle lights over the years, but every now and then I c
 
 ## [Reefer madness: Aussie double-reefer road train gets going with electric power](https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/double-reefer.jpeg?quality=82&strip=all&w=1600)
 
@@ -372,7 +469,7 @@ The People’s Liberation Army conducted exercises simulating elements of a bloc
 
 ## [E-quipment highlight: Volvo’s biggest electric excavator is built to move MOUNTAINS](https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/volvo-excavator.jpg?quality=82&strip=all&w=1600)
 
@@ -420,13 +517,13 @@ _Marketplace is more than podcasts. Check out our original reporting and financi
 
 ## [2026 was a roller-coaster year for fuel prices. What's next for 2027?](https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices)
 
-via NPR Economic · 2026-12-30, updated 2026-12-31
+via NPR Economic · 2026-12-30, updated 2027-01-01
 
 2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.
 
 ## [300 XCMG autonomous, battery-swapping haul trucks get trucks to work](https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/xcmg_MAIN.jpg?quality=82&strip=all&w=1408)
 
@@ -438,7 +535,7 @@ The future is now, kids.
 
 ## [First-ever STIHL electric snow blower clears a 10 car driveway on a single charge](https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/)
 
-via Electrek Feed · 2026-12-30, updated 2026-12-31
+via Electrek Feed · 2026-12-30, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/stihl_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -485,7 +582,7 @@ via Federal News Network · 2026-12-29, updated 2026-12-31
 
 ## [BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action](https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&strip=all&w=1400)
 
@@ -495,7 +592,7 @@ via Electrek Feed · 2026-12-29, updated 2026-12-31
 
 ## [China is using 7,300 tons of molten salt to make room for wind and solar](https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&strip=all&w=1200)
 
@@ -511,7 +608,7 @@ The Legislative Branch Clarification Act moves the Copyright Office out of the L
 
 ## [BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid](https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX5-EPA-range.jpeg?quality=82&strip=all&w=1400)
 
@@ -545,7 +642,7 @@ The service’s Retention Project Team will also distribute contact information 
 
 ## [Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027](https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-EV-deals-16000.jpeg?quality=82&strip=all&w=1400)
 
@@ -555,7 +652,7 @@ via Electrek Feed · 2026-12-29, updated 2026-12-31
 
 ## [EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more](https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EGO-Greenworks-Worx-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -567,7 +664,7 @@ Head below for other New Green Deals we’ve found today and, of course, [_Elec
 
 ## [BMW may have a luxury EV hit on its hands, and the sales numbers back it up](https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX3-sales-EV.jpeg?quality=82&strip=all&w=1400)
 
@@ -587,7 +684,7 @@ _Marketplace Morning Report is more than a radio show. Check out our original re
 
 ## [Tesla bans Cybercab resale without its OK, but can buy it back anytime](https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&strip=all&w=1600)
 
@@ -599,7 +696,7 @@ Tesla, on the other hand, can buy the car back from you whenever it wants, at a 
 
 ## [Volkswagen brings back a familiar name for its new affordable EV with Rivian tech](https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-EV-Rivian-ID-Up-name.jpeg?quality=82&strip=all&w=1400)
 
@@ -609,7 +706,7 @@ via Electrek Feed · 2026-12-29, updated 2026-12-31
 
 ## [NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla](https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Model-SX-Last-Run-Signature-matching-door-handles.jpg?quality=82&strip=all&w=1588)
 
@@ -685,7 +782,7 @@ Experts weighed in on the Defense Department's top changes of the year, from sta
 
 ## [Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce](https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/)
 
-via Electrek Feed · 2026-12-29, updated 2026-12-31
+via Electrek Feed · 2026-12-29, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/ferrari_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -747,7 +844,7 @@ The post [Being Bruja: How a Journalist tapped into Ancestral Power and Became a
 
 ## [The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?](https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Genesis-GV70-EV-range.jpeg?quality=82&strip=all&w=1400)
 
@@ -763,7 +860,7 @@ via Federal News Network · 2026-12-28, updated 2026-12-29
 
 ## [Chevy’s bigger electric SUV could be running out of time](https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-next-gen-Blazer-EV-1.jpeg?quality=82&strip=all&w=1400)
 
@@ -773,7 +870,7 @@ The [Chevy Blazer EV](https://electrek.co/guides/chevy-blazer-ev/) has plenty go
 
 ## [Ireland just broke its wind power record – but there’s a catch](https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Statkraft-Ireland.jpg?quality=82&strip=all&w=1200)
 
@@ -783,7 +880,7 @@ Ireland’s wind farms generated more power than ever before on December 18, bre
 
 ## [The UK’s largest offshore wind turbines just came online](https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Inch-Cape-first-turbine-installed_3Dec2026-2048x1151-1.jpg?quality=82&strip=all&w=1600)
 
@@ -799,7 +896,7 @@ via Federal News Network · 2026-12-28, updated 2026-12-29
 
 ## [Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more](https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-eufy-Worx-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -811,7 +908,7 @@ Head below for other New Green Deals we’ve found today and, of course, [_Elec
 
 ## [The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less](https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-IONIQ-9-price-2027.jpeg?quality=82&strip=all&w=1400)
 
@@ -833,7 +930,7 @@ The panel will also hold a hearing on DoD’s business practices with Deputy Def
 
 ## [Volkswagen’s next affordable EV has just been spotted for the first time \[Images\]](https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-ID-Up-spotted.jpeg?quality=82&strip=all&w=1400)
 
@@ -843,7 +940,7 @@ via Electrek Feed · 2026-12-28, updated 2026-12-31
 
 ## [Tesla still doesn’t know how much compute self-driving needs](https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2019/04/Screen-Shot-2019-04-22-at-2.48.22-PM-1-e1555961353311.jpg?quality=82&strip=all&w=1587)
 
@@ -870,7 +967,7 @@ Stories in this podcast:
 
 ## [Toyota reveals a closer look at the next Corolla \[Video\]](https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-next-Corolla-EV-video.jpeg?quality=82&strip=all&w=1400)
 
@@ -880,7 +977,7 @@ via Electrek Feed · 2026-12-28, updated 2026-12-31
 
 ## [These were the absolute biggest e-bike news stories of the year](https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/10/amflow-electric-mountain-bikes-emtb-header.jpg?quality=82&strip=all&w=1600)
 
@@ -890,7 +987,7 @@ It’s been another wild year in the world of electric bikes. And while we’ve 
 
 ## [Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true](https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/02/elon-musk-tesla-meeting-1.jpg?quality=82&strip=all&w=1600)
 
@@ -902,7 +999,7 @@ And that’s only 2025 and 2026. If we scored everything he said would happen at
 
 ## [Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record](https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&w=1600)
 
@@ -920,7 +1017,7 @@ Many carried Cuban and U.S. flags and shouted “Cuba libre,” or Free Cuba.
 
 ## [Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery](https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/)
 
-via Electrek Feed · 2026-12-28, updated 2026-12-31
+via Electrek Feed · 2026-12-28, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/SvitzerBalder_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -1009,13 +1106,13 @@ _Marketplace is more than podcasts. Check out our original reporting and financi
 
 ## [Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027](https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027)
 
-via NPR Economic · 2026-12-28, updated 2026-12-31
+via NPR Economic · 2026-12-28, updated 2027-01-01
 
 NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.
 
 ## [A look at the U.S. economy in 2026](https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026)
 
-via NPR Economic · 2026-12-28, updated 2026-12-31
+via NPR Economic · 2026-12-28, updated 2027-01-01
 
 2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?
 
@@ -1039,7 +1136,7 @@ The changes could benefit land developers, oil and gas companies and other indus
 
 ## [New electric BMW M3 proves to be quicker than BMW M4 GT4 \[video\]](https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/)
 
-via Electrek Feed · 2026-12-27, updated 2026-12-31
+via Electrek Feed · 2026-12-27, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_BMW.png?w=1600)
 
@@ -1049,7 +1146,7 @@ As the all-electric BMW M3 inches its way towards production, the testing – _a
 
 ## [The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in](https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/)
 
-via Electrek Feed · 2026-12-27, updated 2026-12-31
+via Electrek Feed · 2026-12-27, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/utah-solar-2.jpg?quality=82&strip=all&w=1408)
 
@@ -1059,7 +1156,7 @@ A fourth-generation Utah rancher leased out 1,100 of his acres for solar power g
 
 ## [BYD is bringing 1,500 kW flash charging to China’s coldest highways](https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/)
 
-via Electrek Feed · 2026-12-27, updated 2026-12-31
+via Electrek Feed · 2026-12-27, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_t_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -1069,7 +1166,7 @@ BYD will open its 3,000th highway flash-charging station along one of China’s 
 
 ## [There’s more than one way to electrify trucking: Volvo Electric semis get to work](https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/)
 
-via Electrek Feed · 2026-12-27, updated 2026-12-31
+via Electrek Feed · 2026-12-27, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/gen4_20-trucks_MAIN.jpg?quality=82&strip=all&w=1500)
 
@@ -1079,7 +1176,7 @@ While many American trucking fleets continue to wait for someone else to start d
 
 ## [Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive](https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/)
 
-via Electrek Feed · 2026-12-27, updated 2026-12-31
+via Electrek Feed · 2026-12-27, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/siemens_vectron.jpg?quality=82&strip=all&w=1600)
 
@@ -1089,13 +1186,13 @@ With massively powerful electric drive motors designed to run on overhead catena
 
 ## [The price of oil and gas saw wild fluctuations in 2026](https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026)
 
-via NPR Economic · 2026-12-27, updated 2026-12-31
+via NPR Economic · 2026-12-27, updated 2027-01-01
 
 The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.
 
 ## [The world’s largest offshore wind farm just generated its first power](https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/)
 
-via Electrek Feed · 2026-12-26, updated 2026-12-31
+via Electrek Feed · 2026-12-26, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/First-turbines-on-Hornsea-3-Credit-rsted.jpg?quality=82&strip=all&w=1440)
 
@@ -1193,7 +1290,7 @@ In this podcast:
 
 ## [Wheel-E Podcast: Biggest electric bike-related stories of 2026](https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/)
 
-via Electrek Feed · 2026-12-25, updated 2026-12-31
+via Electrek Feed · 2026-12-25, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2022/05/wheel-e-podcast.jpg?quality=82&strip=all&w=1600)
 
@@ -1218,7 +1315,7 @@ In this podcast:
 
 ## [How AI companies can avoid paying their fair share](https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share)
 
-via NPR Economic · 2026-12-25, updated 2026-12-31
+via NPR Economic · 2026-12-25, updated 2027-01-01
 
 The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.
 
@@ -1281,7 +1378,7 @@ _Read the stories in today’s episode:_
 
 ## [Give your parents BLUETTI backup power this Christmas – and yourself peace of mind](https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&strip=all&w=1500)
 
@@ -1291,7 +1388,7 @@ If your parents have ever called to tell you the power’s out and then promptly
 
 ## [One of the US’s largest solar farms just added 2 million panels](https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Mammoth-Solar_5-1.jpg?quality=82&strip=all&w=1600)
 
@@ -1313,7 +1410,7 @@ Take a look at our gallery of how federal agencies across the country celebrated
 
 ## [Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin \[Video\]](https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-back.jpeg?quality=82&strip=all&w=1400)
 
@@ -1329,7 +1426,7 @@ The defendants in the scheme also allegedly exploited a culture of contractor re
 
 ## [Toyota’s egg-shaped minivan could be making a comeback, this time as an EV](https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-electric-minivan-Previa.jpg?quality=82&strip=all&w=1600)
 
@@ -1354,7 +1451,7 @@ Stories featured in this episode:
 
 ## [Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager](https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&strip=all&w=1600)
 
@@ -1366,7 +1463,7 @@ This e-bike has the cool moped-style look and surprisingly punchy performance th
 
 ## [All I want for Christmas is a REAL electric sports car, and Nissan should build it](https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_Z_car.png?w=1408)
 
@@ -1434,19 +1531,19 @@ _Marketplace is more than podcasts. Check out our original reporting and financi
 
 ## [How this year's spending compares to previous years and predictions for the future](https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future)
 
-via NPR Economic · 2026-12-24, updated 2026-12-31
+via NPR Economic · 2026-12-24, updated 2027-01-01
 
 As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?
 
 ## [Economist discusses the record spending expected this holiday season](https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season)
 
-via NPR Economic · 2026-12-24, updated 2026-12-31
+via NPR Economic · 2026-12-24, updated 2027-01-01
 
 NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.
 
 ## [Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP](https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/)
 
-via Electrek Feed · 2026-12-24, updated 2026-12-31
+via Electrek Feed · 2026-12-24, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&strip=all&w=1408)
 
@@ -1473,7 +1570,7 @@ _Read the stories in today’s episode:_
 
 ## [Despite higher inflation than expected, experts say economy is growing at healthy clip](https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip)
 
-via NPR Economic · 2026-12-23, updated 2026-12-31
+via NPR Economic · 2026-12-23, updated 2027-01-01
 
 A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.
 
@@ -1491,7 +1588,7 @@ The service is turning a 120,000-square-foot building into a secure facility for
 
 ## [Sweden has a clever way to get more solar power when the sun is low](https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/assets_MS2053217_000001_A-Vajatrack-installation-completed-Summer-2026-in-Vallentuna-Sweden.jpg?quality=82&strip=all&w=1600)
 
@@ -1501,7 +1598,7 @@ Sweden is about to put a solar tracking system to the test that’s designed to 
 
 ## [America’s most affordable new EV is finally rolling off the assembly line \[video\]](https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/slate_MAIN.jpg?quality=82&strip=all&w=1408)
 
@@ -1511,7 +1608,7 @@ After years of teasers, prototypes, grand openings, and promises of a back-to-ba
 
 ## [The US Air Force is using solar panels that can outsmart shade](https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Optivolt_March_ARB_02_Underside.jpg?quality=82&strip=all&w=1600)
 
@@ -1521,7 +1618,7 @@ The US Air Force is now generating electricity with solar panels that can draw m
 
 ## [The 8 cheapest EVs to lease right now, starting under $400/month](https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Cheapest-EVs-to-lease.jpeg?quality=82&strip=all&w=1400)
 
@@ -1537,7 +1634,7 @@ via Federal News Network · 2026-12-23, updated 2026-12-28
 
 ## [Podcast: Electrek car of the year, 2026 in the EV world, and more](https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&strip=all&w=1600)
 
@@ -1547,7 +1644,7 @@ On the [Electrek Podcast](https://electrek.co/guides/electrek-podcast/), we disc
 
 ## [Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat](https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/image_a91054.png?w=1600)
 
@@ -1577,7 +1674,7 @@ Troops may still get a significant pay bump, but military hospitals could close 
 
 ## [EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more](https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Segway-Worx-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -1595,7 +1692,7 @@ Space Force Lt. Gen. David N. Miller Jr., who was promoted to four-star general,
 
 ## [Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt](https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&strip=all&w=1600)
 
@@ -1607,7 +1704,7 @@ If that sounds familiar, it’s because Tesla did the same thing with a Model Y 
 
 ## [BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech \[Video\]](https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-EV-BYD-Flash-Charger.jpeg?quality=82&strip=all&w=1400)
 
@@ -1623,7 +1720,7 @@ Doug Dawson joins Chris and Sean to look back at 2026's mergers, copper retireme
 
 ## [This EV maker is throwing in a free e-bike and home charger with its $40K SUV](https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/VinFast-free-e-bike-SUV.jpeg?quality=82&strip=all&w=1400)
 
@@ -1649,7 +1746,7 @@ When should you claim Social Security and should you add Medicare Part B to your
 
 ## [Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly](https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-robotaxi-missing-tire-sparks-miami.jpg?quality=82&strip=all&w=1600)
 
@@ -1661,7 +1758,7 @@ The [17-second clip](https://twitter.com/TexasTSLA/status/2135414812603510788) w
 
 ## [Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow](https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-PV5-sales-2026.jpeg?quality=82&strip=all&w=1400)
 
@@ -1728,7 +1825,7 @@ _Marketplace is more than podcasts. Check out our original reporting and financi
 
 ## [US clean energy investment plans blew past 2025’s total in just 9 months](https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/)
 
-via Electrek Feed · 2026-12-23, updated 2026-12-31
+via Electrek Feed · 2026-12-23, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Swan-Energy-Center-MO.jpg?quality=82&strip=all&w=1600)
 
@@ -1785,7 +1882,7 @@ via Federal News Network · 2026-12-22, updated 2026-12-23
 
 ## [GM starts bringing its new AI assistant to Cadillac Lyriq drivers](https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-OnStar-AI-Assistant.jpeg?quality=82&strip=all&w=1400)
 
@@ -1817,7 +1914,7 @@ NIST said the goal of the project is to assist law enforcement and forensic exam
 
 ## [BMW drops another EV, but you’ll like what’s taking its place even better](https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i4-discontinued.jpeg?quality=82&strip=all&w=1400)
 
@@ -1833,7 +1930,7 @@ via Federal News Network · 2026-12-22, updated 2026-12-23
 
 ## [EcoFlow expanded 10kWh TITAN Classic power station $1,834 off at new low, Velotric Discover M mid-drive e-bike low, more](https://electrek.co/2026/12/22/ecoflow-10kwh-titan-classic-power-station/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Velotric-Worx-Anker-eufy-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -1845,7 +1942,7 @@ Head below for other New Green Deals we’ve found today and, of course, [_Elec
 
 ## [Geely is shipping 1,000 E5 electric SUVs to Canada without a price](https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-1000-shipment.jpg?quality=82&strip=all&w=1600)
 
@@ -1857,7 +1954,7 @@ That’s a serious number for a brand that still won’t say what the E5 costs, 
 
 ## [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-all-solid-state-EV-battery-timeline.jpeg?quality=82&strip=all&w=1400)
 
@@ -1873,7 +1970,7 @@ via Federal News Network · 2026-12-22, updated 2026-12-23
 
 ## [Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch](https://electrek.co/2026/12/22/powerful-bike-review-the-60-mph-valtinsu-em-5-ultra-storm-e-moto-packs-serious-power/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/valtinsu-em5.jpg?quality=82&strip=all&w=1600)
 
@@ -1885,7 +1982,7 @@ But after spending some time riding the Valtinsu EM-5 Ultra Storm, I came away i
 
 ## [2026 in EVs: the year the US gave up while the world went electric](https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/2026-ev-us-gave-up-white-flag-pickup.jpg?quality=82&strip=all&w=1344)
 
@@ -1912,7 +2009,7 @@ From this episode:
 
 ## [VW is already upgrading its ID.4 replacement, with more range and faster charging](https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-ID-Tiguan-bigger-battery-range.jpeg?quality=82&strip=all&w=1400)
 
@@ -1922,7 +2019,7 @@ Volkswagen is already upgrading the ID. Tiguan, set to replace [the ID.4](https:
 
 ## [Rivian R2 becomes a police SUV, with first US department lined up](https://electrek.co/2026/12/22/rivian-r2-police-suv-hedfleet-r2pd/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/hedfleet-r2pd-rivian-r2-police-4.jpg?quality=82&strip=all&w=1600)
 
@@ -1977,7 +2074,7 @@ _Photo: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki
 
 ## [AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder](https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder)
 
-via NPR Economic · 2026-12-22, updated 2026-12-31
+via NPR Economic · 2026-12-22, updated 2027-01-01
 
 AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.
 
@@ -2011,7 +2108,7 @@ Tracking leadership changes across the federal government
 
 ## [Made in America: Toyota’s $100 million electric forklift factory](https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/toyota_forklift.jpg?quality=82&strip=all&w=1600)
 
@@ -2021,7 +2118,7 @@ Toyota Material Handling “officially” kicked off production at its new $100 
 
 ## [Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric](https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/)
 
-via Electrek Feed · 2026-12-22, updated 2026-12-31
+via Electrek Feed · 2026-12-22, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/JEVONS-ROBOTICS_MAIN.jpg?quality=82&strip=all&w=1300)
 
@@ -2062,7 +2159,7 @@ _Read the stories in today’s episode:_
 
 ## [10 states have adopted plug-in solar – New York just said no](https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/09/Balcony-solar-EnergySage.jpg?quality=82&strip=all&w=1600)
 
@@ -2072,7 +2169,7 @@ New York Governor Kathy Hochul (D) has vetoed a bill that would have made it a w
 
 ## [Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi](https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&strip=all&w=1600)
 
@@ -2096,7 +2193,7 @@ President Donald Trump’s administration launched sweeping reorganizations of t
 
 ## [Kia takes its electric hatch to the dark side with the new Black Edition](https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/kia-ev4-gt-line-side.jpeg?quality=82&strip=all&w=1400)
 
@@ -2118,7 +2215,7 @@ via Federal News Network · 2026-12-21, updated 2026-12-22
 
 ## [The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range](https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Silverado-EV-2027-price-range.jpeg?quality=82&strip=all&w=1400)
 
@@ -2134,7 +2231,7 @@ via Federal News Network · 2026-12-21, updated 2026-12-22
 
 ## [Denmark is the second country where \*nobody\* buys gas cars anymore](https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&strip=all&w=1600)
 
@@ -2146,7 +2243,7 @@ The goal was originally set for 2030 and was even _strengthened_ since then, set
 
 ## [EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more](https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Greenworks-GoTrax-DEWALT-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -2164,7 +2261,7 @@ Sen. King’s bill would require AI developers to contribute to a $1 billion rec
 
 ## [BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior](https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/10/BMW-new-iX1-spotted.jpeg?quality=82&strip=all&w=1400)
 
@@ -2174,7 +2271,7 @@ via Electrek Feed · 2026-12-21, updated 2026-12-31
 
 ## [Son’s illegal electric motorbike landed his California father in felony charges](https://electrek.co/2026/12/21/sons-illegal-electric-motorbike-landed-his-california-father-in-felony-charges/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/03/talaria-xxx-header.jpg?quality=82&strip=all&w=1600)
 
@@ -2184,7 +2281,7 @@ A Southern California father facing felony child endangerment charges after his 
 
 ## [Kia’s electric vans are about to get even smarter](https://electrek.co/2026/12/21/kias-electric-vans-smarter/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-electric-van-AI-robotics.jpeg?quality=82&strip=all&w=1400)
 
@@ -2208,7 +2305,7 @@ In this podcast:
 
 ## [Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated](https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&strip=all&w=1600)
 
@@ -2222,7 +2319,7 @@ That’s because Tesla’s personal Cybercab contract has such a terrible value 
 
 ## [Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther](https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-bZ-Woodland-real-world-range.jpeg?quality=82&strip=all&w=1400)
 
@@ -2285,7 +2382,7 @@ _Marketplace is more than podcasts. Check out our original reporting and financi
 
 ## [EV sales are SURGING in Canada, up nearly 50% through Q3](https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/)
 
-via Electrek Feed · 2026-12-21, updated 2026-12-31
+via Electrek Feed · 2026-12-21, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/canada_MAIN.jpg?quality=82&strip=all&w=1500)
 
@@ -2295,7 +2392,7 @@ The latest numbers from Statistics Canada are in, and they’re showing a massiv
 
 ## [Survey Sunday: what are YOU hoping to unwrap this holiday season?](https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/)
 
-via Electrek Feed · 2026-12-20, updated 2026-12-31
+via Electrek Feed · 2026-12-20, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/christmasfrog.png?w=1600)
 
@@ -2305,7 +2402,7 @@ Originally posted to coincide with November’s Black Friday and Cyber Monday sh
 
 ## [Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality](https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/)
 
-via Electrek Feed · 2026-12-20, updated 2026-12-31
+via Electrek Feed · 2026-12-20, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/e-t16_060_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -2321,7 +2418,7 @@ It marks the first time the chamber has considered such a rule change.
 
 ## [Million pound monster: Cat’s new 2,682 hp mining machine can move mountains](https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/)
 
-via Electrek Feed · 2026-12-20, updated 2026-12-31
+via Electrek Feed · 2026-12-20, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/cat-6060_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -2331,7 +2428,7 @@ Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,
 
 ## [France’s new 100-mph electric sleeper trains don’t quit when the cables end](https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/)
 
-via Electrek Feed · 2026-12-20, updated 2026-12-31
+via Electrek Feed · 2026-12-20, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/stadler_electric-train.jpg?quality=82&strip=all&w=1600)
 
@@ -2341,7 +2438,7 @@ With massively powerful electric drive motors designed to run on overhead catena
 
 ## [Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival](https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/)
 
-via Electrek Feed · 2026-12-20, updated 2026-12-31
+via Electrek Feed · 2026-12-20, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/chengdu.jpg?quality=82&strip=all&w=1600)
 
@@ -2357,7 +2454,7 @@ With high food prices and the availability of "buy now, pay later" loans, more U
 
 ## [Cincinnati, Ohio deploys its first ever battery electric transit bus](https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/)
 
-via Electrek Feed · 2026-12-19, updated 2026-12-31
+via Electrek Feed · 2026-12-19, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/cinci-ev_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -2367,7 +2464,7 @@ The Cincinnati Metro area is entering a new era of public transportation with th
 
 ## [Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification](https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/)
 
-via Electrek Feed · 2026-12-19, updated 2026-12-31
+via Electrek Feed · 2026-12-19, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/oxa_ai_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -2377,7 +2474,7 @@ Physical AI experts Oxa made a bit of history this week, by becoming the first c
 
 ## [I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was](https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/)
 
-via Electrek Feed · 2026-12-19, updated 2026-12-31
+via Electrek Feed · 2026-12-19, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/ecoflow-solar-panel-install-header.jpg?quality=82&strip=all&w=1600)
 
@@ -2507,7 +2604,7 @@ A memo is moving through the department’s approval process that will require t
 
 ## [EVs could cost $2,900 less than gas cars – without tax credits](https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&w=1400)
 
@@ -2523,7 +2620,7 @@ Dawn Zimmer will become the executive vice president and chief digital officer f
 
 ## [Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane](https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/image_fdee60e6.jpeg?quality=82&strip=all&w=1313)
 
@@ -2545,7 +2642,7 @@ Nearly a decade after a directive to plug email security gaps, more than 100 age
 
 ## [BMW drops another gas car as its Neue Klasse EVs roll out](https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&w=1400)
 
@@ -2555,7 +2652,7 @@ via Electrek Feed · 2026-12-18, updated 2026-12-31
 
 ## [Connecticut just turned its lampposts into EV chargers](https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Voltpost-Avon-CT.jpg?quality=82&strip=all&w=1600)
 
@@ -2579,7 +2676,7 @@ Hegseth tapped three conservative veterans with sizable social media followings 
 
 ## [Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more](https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&strip=all&w=1600)
 
@@ -2595,7 +2692,7 @@ via Federal News Network · 2026-12-18, updated 2026-12-19
 
 ## [Rivian says R2 is coming to Canada in mid-2027, still without a price](https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/10/rivian-r2-exterior.jpg?quality=82&strip=all&w=1500)
 
@@ -2607,7 +2704,7 @@ What he didn’t share is a price. And with Canada charging a 25% tariff on US-b
 
 ## [Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more](https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Velotric-EGO-Mammotion-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -2639,7 +2736,7 @@ The Justice Department says two U.S. Navy employees sold high-level security cle
 
 ## [Subaru’s next electric SUV looks ready to get dirty](https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Subaru-Wilderness-electric-SUV.jpeg?quality=82&strip=all&w=1400)
 
@@ -2655,7 +2752,7 @@ via Federal News Network · 2026-12-18, updated 2026-12-19
 
 ## [Hyundai’s new Santa Fe Hybrid paves the way for something even more electric](https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-new-Santa-Fe-Hybrid.jpeg?quality=82&strip=all&w=1400)
 
@@ -2671,7 +2768,7 @@ The nation's top public health agency is reinstating about 250 employees who wer
 
 ## [Push for $3,500 EV incentives in up to 10 more states is the wrong fix](https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2025/06/gas-vs-electric.png?w=1600)
 
@@ -2706,7 +2803,7 @@ Read the stories from this episode:
 
 ## [Lexus is finding its footing with EVs, but the 3-row TZ could be its ‘biggest’ hit yet](https://electrek.co/2026/12/18/lexus-finding-footing-evs-3-row-tz-could-be-biggest-hit-yet/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Lexus-EVs-TZ.jpeg?quality=82&strip=all&w=1400)
 
@@ -2722,7 +2819,7 @@ The New York State Department of Environmental Conservation asserts that promot
 
 ## [Rimac ends Nevera production at 71 electric hypercars, with no successor](https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/rimac-nevera-production-complete-hero.jpg?quality=82&strip=all&w=1600)
 
@@ -2755,7 +2852,7 @@ Stories from this podcast:
 
 ## [Janus battery-swap system for electric semi trucks gets government funding](https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/)
 
-via Electrek Feed · 2026-12-18, updated 2026-12-31
+via Electrek Feed · 2026-12-18, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/janus_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -2837,7 +2934,7 @@ _Nikki Gronli is a small business owner, communications professional, mother, an
 
 ## [Colorado is offering up to $7,500 off a new EV – but there’s a catch](https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Top-10-EV-price-drops-tax-credit.jpeg?quality=82&strip=all&w=1400)
 
@@ -2878,7 +2975,7 @@ _Read the stories in today’s episode:_
 
 ## [Which $30,000 EV offers the most value?](https://electrek.co/2026/12/17/30000-ev-offers-most-value/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Best-30000-EV-value.jpeg?quality=82&strip=all&w=1400)
 
@@ -2894,7 +2991,7 @@ CAISSI has tripled its testing capacity over the past year, but lawmakers are ey
 
 ## [BMW’s new iX4 promises 400+ miles of range, and it’s almost here \[Images\]](https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX4-spotted-deliveries.jpeg?quality=82&strip=all&w=1400)
 
@@ -2904,7 +3001,7 @@ via Electrek Feed · 2026-12-17, updated 2026-12-31
 
 ## [Wawa now offers EV charging at 1 in 4 stores](https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/IONNA-Wawa-Chadds-Ford-PA.jpg?quality=82&strip=all&w=1200)
 
@@ -2926,7 +3023,7 @@ With the OMB official's nomination to GAO stalled, calls are growing to follow t
 
 ## [Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers](https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-Red-E-fast-chargers.jpeg?quality=82&strip=all&w=1400)
 
@@ -2942,7 +3039,7 @@ Browne was chosen by the organization's chancellor, Chief Justice John Roberts, 
 
 ## [Volvo wants to make charging your EV at home cheaper, with cash back](https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Volvo-home-EV-charging-cheaper.jpeg?quality=82&strip=all&w=1400)
 
@@ -2958,7 +3055,7 @@ via Federal News Network · 2026-12-17
 
 ## [Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two](https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg?quality=82&strip=all&w=1600)
 
@@ -2970,7 +3067,7 @@ That puts the two companies at practically the same rate: 0.64 injury crashes pe
 
 ## [Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more](https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Yozma-Bluetti-EcoFlow-Worx-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -2996,7 +3093,7 @@ via Federal News Network · 2026-12-17
 
 ## [Audi’s next SUV will have Scout DNA](https://electrek.co/2026/12/17/audis-next-suv-scout-dna/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Audi-off-road-SUV-US-1.jpeg?quality=82&strip=all&w=1400)
 
@@ -3006,7 +3103,7 @@ The upcoming SUV will combine [Audi’s](https://electrek.co/guides/audi/) premi
 
 ## [Congress passes bill that will make cars more costly, hasten US auto’s demise](https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&w=1600)
 
@@ -3032,7 +3129,7 @@ GAO has found the Trump administration has violated the impoundment act 12 times
 
 ## [Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it](https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&strip=all&w=1200)
 
@@ -3054,7 +3151,7 @@ _Marketplace Morning Report is more than a radio show. Check out our original re
 
 ## [Nissan kills $30,000 LEAF in the US, raising starting price by $5,200](https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/2027-Nissan-LEAF-US-price.jpg?quality=82&strip=all&w=1600)
 
@@ -3066,7 +3163,7 @@ That’s because the S+, the entry-level version, is gone. It was also the LEAF 
 
 ## [BYD takes Nürburgring production EV record back from Porsche in 6:50](https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Denza-Z-Racing-Nurburgring-record.jpg?quality=82&strip=all&w=1600)
 
@@ -3078,7 +3175,7 @@ The [Nürburgring confirmed the time today](https://nuerburgring.de/news/denza-z
 
 ## [Mitsubishi heat pump owners can now get paid to help the grid](https://electrek.co/2026/12/17/mitsubishi-heat-pump-owners-can-now-get-paid-to-help-the-grid/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/ME_Form-Films-Shoot_2025_Lifestyle_Mom_Kids_Patio_2-1000x667_150.jpg?quality=82&strip=all&w=1200)
 
@@ -3102,7 +3199,7 @@ The president on Wednesday night vetoed a measure Congress passed overwhelmingly
 
 ## [Candela raises another €25 million to scale its flying electric ferries around the world](https://electrek.co/2026/12/17/candela-raises-another-e25-million-to-scale-its-flying-electric-ferries-around-the-world/)
 
-via Electrek Feed · 2026-12-17, updated 2026-12-31
+via Electrek Feed · 2026-12-17, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/candela-p-12-ferry-header-1.jpg?quality=82&strip=all&w=1600)
 
@@ -3178,7 +3275,7 @@ The passage of the Expanding Whistleblower Protections for Contractors Act could
 
 ## [The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times](https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/rosenbauer_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -3219,7 +3316,7 @@ via Federal News Network · 2026-12-16, updated 2026-12-17
 
 ## [Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service](https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/robotaxi-cybercab-crash-round-rock-texas.jpg?quality=82&strip=all&w=1600)
 
@@ -3235,7 +3332,7 @@ The European Commission has proposed another package of sanctions against Russia
 
 ## [Octopus Energy snaps up two solar farms in its $2B US clean energy push](https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Octopus-Energy-solar.jpg?quality=82&strip=all&w=1600)
 
@@ -3251,7 +3348,7 @@ via Federal News Network · 2026-12-16, updated 2026-12-17
 
 ## [BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000](https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-third-generation-Qin-Plus-EV-debut.jpeg?quality=82&strip=all&w=1400)
 
@@ -3287,7 +3384,7 @@ The post [NPR names hosts for ‘TED Radio Hour’](https://current.org/2026/12/
 
 ## [GM and Hyundai end EV partnership before it bears fruit](https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2024/09/GM-Hyundai-alliance.jpg?quality=82&strip=all&w=1400)
 
@@ -3311,7 +3408,7 @@ via Federal News Network · 2026-12-16, updated 2026-12-17
 
 ## [Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades](https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-EV9-Eclipse-front.jpeg?quality=82&strip=all&w=1376)
 
@@ -3321,7 +3418,7 @@ Kia is giving its [three-row electric SUV](https://electrek.co/guides/kia-ev9/) 
 
 ## [Bluetti 2,009Wh Elite 200 Mini power station first discount, Anker SOLIX E10 whole-home backup exclusive Christmas deals, more](https://electrek.co/2026/12/16/bluetti-2009wh-elite-200-mini-power-station-anker-solix-e10-whole-home-backup-more/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Bluetti-Anker-SOLIX-Eve-Greenworks-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -3351,7 +3448,7 @@ via Federal News Network · 2026-12-16, updated 2026-12-17
 
 ## [BMW can’t build the new iX3 fast enough after a record start](https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX3-real-world-range.jpg?quality=82&strip=all&w=1600)
 
@@ -3367,7 +3464,7 @@ Community solar cooperatives democratize clean energy by enabling their member-o
 
 ## [Tesla finally has the guts to seek a California driverless testing permit](https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498)
 
@@ -3393,7 +3490,7 @@ In this podcast:
 
 ## [Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV](https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-new-Santa-Fe-debut.jpeg?quality=82&strip=all&w=1400)
 
@@ -3403,7 +3500,7 @@ The new [Hyundai](https://electrek.co/guides/hyundai/) Santa Fe just got a whole
 
 ## [These are the best e-bike lovers’ stocking stuffers to give this season!](https://electrek.co/2026/12/16/these-are-the-best-e-bike-lovers-stocking-stuffers-to-give-this-season/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/11/trieye-glasses-header.jpg?quality=82&strip=all&w=1600)
 
@@ -3429,7 +3526,7 @@ The remarkable statement comes after weeks of drama over the issue of chip expor
 
 ## [4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part](https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/)
 
-via Electrek Feed · 2026-12-16, updated 2026-12-31
+via Electrek Feed · 2026-12-16, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Harbinger_Bimbo_MAIN.jpg?quality=82&strip=all&w=1600)
 
@@ -3570,7 +3667,7 @@ The Federal Labor Relations Authority ruled in favor of OPM in a telework disput
 
 ## [Hyundai’s next Kona could bring back the electric version after all](https://electrek.co/2026/12/15/hyundais-next-kona-electric/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/07/Hyundai-new-Kona-leaks.jpeg?quality=82&strip=all&w=1400)
 
@@ -3592,7 +3689,7 @@ via Federal News Network · 2026-12-15, updated 2026-12-17
 
 ## [Rivian’s R2 just got $6,000 cheaper – and more range](https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/R2-Premium-Exterior1.jpg?quality=82&strip=all&w=1600)
 
@@ -3602,7 +3699,7 @@ Rivian started inviting reservation holders to order the $51,990 R2 Premium toda
 
 ## [Mercedes-AMG’s new electric SUV is anything but your typical family hauler \[Images\]](https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Mercedes-AMG-GLC-53-electric-rear.jpeg?quality=82&strip=all&w=1400)
 
@@ -3638,7 +3735,7 @@ Experts agree that the AbilityOne Program needs to be updated, but coming to an 
 
 ## [This adorable new $16k electric mini pickup truck is actually street legal](https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/microverdi-mini-truck-header-1-1.jpg?quality=82&strip=all&w=1600)
 
@@ -3654,7 +3751,7 @@ The bill would require retired military officers to obtain approval before accep
 
 ## [BMW’s new i3 Touring leaks in a patent filing](https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-Touring-patent-design.jpg?quality=82&strip=all&w=1290)
 
@@ -3664,7 +3761,7 @@ Looking for your next luxury wagon? BMW is preparing to launch the i3 Touring, t
 
 ## [Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more](https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-Segway-EcoFlow-Worx-EGO-GDs-FI.jpg?quality=82&strip=all&w=1600)
 
@@ -3690,7 +3787,7 @@ via Federal News Network · 2026-12-15
 
 ## [BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day](https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/)
 
-via Electrek Feed · 2026-12-15, updated 2026-12-31
+via Electrek Feed · 2026-12-15, updated 2027-01-01
 
 ![](https://electrek.co/wp-content/uploads/sites/3/2026/10/BYD-Denza-Z9-GT-update-2027.jpeg?quality=82&strip=all&w=1400)
 
@@ -4784,373 +4881,4 @@ _Photo: public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/wiki
 via NPR Economic · 2026-12-11, updated 2026-12-23
 
 _The New York Times_ financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. _Originally broadcast Dec. 10, 2025._
-
-## [Appeals court hears arguments in case on presidential firing powers](https://federalnewsnetwork.com/litigation/2026/12/appeals-court-hears-arguments-in-case-on-presidential-firing-powers/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-12
-
-The court heard arguments over whether immigration judges are removable at will, in a case that could have broad implications for the federal workforce.
-
-## [What'll it take to un-stick inflation?](https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation)
-
-via Market Place · 2026-12-10
-
-Core inflation was stuck before the Fed opted to hike interest rates on Wednesday. It’ll probably still be stuck once that hike kicks in. But wait — isn’t the whole point of a hike to cool inflation? In this episode, why we’re likely in for more rate increases aimed at slowing down the economy. Plus: Holiday shopping debt will grow with higher borrowing costs, outdoors retailers pivot as sales slow, and a new app helps residents find gig work in remote Alaska villages.
-
-_Every story has an economic angle. Want some in your inbox?_ _[Subscribe](https://www.marketplace.org/newsletters)_ _to our daily or weekly newsletter._
-
-_Marketplace is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
-
-_Read the stories in today’s episode:_
-
-- Core inflation is sticky. Will the latest rate hike help?
-- This holiday season's spending hangover could get even more expensive
-- This small business is still waiting on its full tariff refund
-- Finding work in a remote Alaskan village
-- From pandemic boom to cautious spending, outdoor businesses look for new ways to adapt
-- How a traumatic brain injury created a new career for an architect
-
-## [DoD changes inconvenience claim compensation for delayed military moves](https://federalnewsnetwork.com/defense-main/2026/12/dod-changes-inconvenience-claim-compensation-for-delayed-military-moves/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-Under the new rules, service members without dependents will receive a flat $100 per day, while service members with dependents will receive $200 per day.
-
-## [Senate poised to pass bill to avoid shutdown before midnight Friday deadline](https://federalnewsnetwork.com/congress/2026/12/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-Thune predicted that the Senate will hold final votes on the House-passed spending bill Friday, hours before the deadline.
-
-## [US wind power jumped 9.4% – here’s what to expect in 2027](https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/SARENS_Onshore-Wind.jpg?quality=82&strip=all&w=1600)
-
-US wind farms generated 9.4% more electricity in the first nine months of 2026 than they did a year earlier. And the US Energy Information Administration (EIA) expects the country to add nearly 10 gigawatts (GW) of wind capacity in 2027, bringing the total to 179 GW by year-end. That’s about 20 GW more than the US had at the end of 2025.
-
- [more…](https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/#more-500385)
-
-## [BYD is overhauling the Dolphin with ‘cutting-edge’ technology](https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-new-Dolphin-spotted.jpeg?quality=82&strip=all&w=1400)
-
-[BYD](https://electrek.co/guides/byd/) is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its latest “cutting-edge” technologies. Here’s our first look at the new Dolphin.
-
- [more…](https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/#more-500324)
-
-## [The rules governing workplace accommodations are headed for a rewrite](https://federalnewsnetwork.com/workforce-rightsgovernance/2026/12/the-rules-governing-workplace-accommodations-are-headed-for-a-rewrite/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-"We'll probably only have a very brief window, maybe just 30 days to share with the EEOC why the current protections are so important," said Jessica Lee.
-
-## [Senators press Davies on cyber staffing, spending amid AI concerns](https://federalnewsnetwork.com/cybersecurity/2026/12/senators-press-davies-on-cyber-staffing-spending-amid-ai-concerns/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-The national cyber director nominee faced questions about AI, cuts to federal cyber staff, her decision to pause CMMC and conflict of interest concerns.
-
-## [This new no-defrost heat pump can heat down to −31F (−35C)](https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/aetherlux3-home-winter-street.jpg?quality=82&strip=all&w=1600)
-
-Worksport is putting a cold-climate heat pump into production that’s designed to keep your home warm without pausing to defrost. Its subsidiary, Terravis Energy, will use the first AetherLux units in a commercial pilot.
-
- [more…](https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/#more-500339)
-
-## [Employees often struggle long before they ask for help](https://federalnewsnetwork.com/workforce/2026/12/employees-often-struggle-long-before-they-ask-for-help/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-"If we don't take care of the people, we won't get the outcomes that we need to produce as an organization," said Dr. Masica Jordan Alston.
-
-## [Federal agencies look at workforce development when part of the workforce isn’t human](https://federalnewsnetwork.com/artificial-intelligence/2026/12/federal-agencies-look-at-workforce-development-when-part-of-the-workforce-isnt-human/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-"It's important to understand that this is not gonna happen overnight. This is a workforce evolution," said Karim Fadel.
-
-## [GAO finds shutdown of U.S. Agency for Global Media violated laws](https://federalnewsnetwork.com/federal-newscast/2026/12/gao-finds-shutdown-of-u-s-agency-for-global-media-violated-laws/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-GAO found the administration violated the Antideficiency Act by using its funds to conduct these activities without telling Congress first.
-
-## [Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship](https://federalnewsnetwork.com/congress/2026/12/trump-pick-for-civil-rights-agency-advances-despite-concerns-about-pregnancy-rights-bipartisanship/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-Democratic lawmakers unanimously voted against him, calling his nomination another step in Trump's politicization of the country's civil rights agencies.
-
-## [BMW’s new i3 is getting a wagon sibling — Here’s an early look](https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-wagon.jpeg?quality=82&strip=all&w=1400)
-
-The new [BMW i3](https://electrek.co/guides/bmw-i3/) sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling.
-
- [more…](https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/#more-500234)
-
-## [Banning Chinese EVs won’t save US auto, merely hasten its demise](https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-17
-
-![](https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&w=1600)
-
-The US House of Representatives has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to China.
-
-The bill will make cars more expensive for Americans, restrict the country from having access to the best technology, and ensure the irrelevance of the US auto industry in the long term.
-
- [more…](https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/#more-500232)
-
-## [Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more](https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Heybike-Anker-eufy-Autel-Greenworks-GDs-FI.jpg?quality=82&strip=all&w=1600)
-
-Leading our pack of today’s deals is the [Heybike Christmas Sale](https://9to5toys.com/2026/12/09/heybike-christmas-sale-hybrid-e-bike/) with up to $858 savings on e-bikes, including the continuing exclusive deals led by the [100-mile Hybrid Longest-Range Commuter e-bike at a $1,199 low](https://9to5toys.com/2026/12/09/heybike-christmas-sale-hybrid-e-bike/). We also spotted the [Anker SoloCam E42 4K Solar Security Camera down at a $100 low](https://9to5toys.com/2026/12/09/anker-4k-solar-solocam-e42-cameras-kits/), as well as its multi-cam kits with HomeBase 3 hubs. The [newest Autel Single LoadAware 50A EV Charger with dual CT sensors is $139 off](https://9to5toys.com/2026/12/10/autel-ac-loadaware-50a-home-ev-charger-with-dual-ct-sensors/) to land $1 above its low from Black Friday, while the [Greenworks 80V 54-inch MaximusZ Zero-Turn Riding Mower](https://9to5toys.com/2026/12/10/greenworks-80v-54-inch-maximusz-zero-turn-riding-mower/) with 6x batteries and a 1.5kW charger hit its [$5,000 low](https://9to5toys.com/2026/12/10/greenworks-80v-54-inch-maximusz-zero-turn-riding-mower/), the newest [Worx 40V Trivac with 2x batteries hit a $250 low](https://9to5toys.com/2026/12/10/40v-worx-trivac-cordless-blower-vacuum-and-mulcher-2x-batteries/), and more. We’ve also got the ongoing deals from the past days at the bottom of the page, like [EcoFlow’s latest 48-hour flash sale](https://9to5toys.com/2026/12/09/ecoflow-48-hour-holiday-flash-sale-800w-alternator-charger/) that ends tonight, amongst others.
-
-Head below for other New Green Deals we’ve found today and, of course, [_Electrek_’s best EV buying](https://electrek.co/best-electric-vehicle-prices/) and [leasing deals](https://electrek.co/best-electric-vehicle-leases/). Also, check out the new [_Electrek_ Tesla Shop for the best deals on Tesla accessories](https://electrek.co/shop/).
-
- [more…](https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/#more-500233)
-
-## [Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says](https://federalnewsnetwork.com/cybersecurity/2026/12/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-“It is hard to overstate the damage this hack has wrought to national security and public safety,” Raskin wrote in the letter dated Wednesday.
-
-## [Big Impact of Small Solar Quarterly Update: 2026 Q3](https://ilsr.org/article/energy-democracy/big-impact-of-small-solar-quarterly-update-2026-q3)
-
-via Institute of Local Self-Reliance · 2026-12-10, updated 2026-12-23
-
-Find out how quarterly distributed solar capacity growth compares to that of other power sectors.
-
-## [BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price](https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-11
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Ti-7-launch-UK.jpeg?quality=82&strip=all&w=1400)
-
-Although it’s banned from sale in Europe, [BYD](https://electrek.co/guides/byd/) launched the Ti 7, its alleged “Defender clone,” in the UK, starting at about $62,000.
-
- [more…](https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/#more-500178)
-
-## [Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet](https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-27
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498)
-
-California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this information is a trade secret.
-
-But Tesla doesn’t have to publish anything. Nearly two years after getting a ride-hailing permit in California, it still isn’t in any of the state’s four autonomous vehicle passenger programs, and its Bay Area “Robotaxi” still has a human behind the wheel.
-
- [more…](https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/#more-500197)
-
-## [Public Media Infrastructure to launch grant program for smaller stations](https://current.org/2026/12/public-media-infrastructure-to-launch-grant-program-for-smaller-stations/?utm_source=rss&utm_medium=rss&utm_campaign=public-media-infrastructure-to-launch-grant-program-for-smaller-stations)
-
-via Current, News for Public Media Orgs · 2026-12-10, updated 2026-12-15
-
-The $900,000 fund will help small, rural and tribal radio stations with digital infrastructure upgrades.
-
-The post [Public Media Infrastructure to launch grant program for smaller stations](https://current.org/2026/12/public-media-infrastructure-to-launch-grant-program-for-smaller-stations/) appeared first on [Current](https://current.org).
-
-## [Inflation fell but remains too high](https://www.marketplace.org/episode/2026/12/10/inflation-fell-but-is-still-too-high)
-
-via Market Place Morning Report · 2026-12-10
-
-The latest inflation reading is out this morning. The consumer price index for November fell 0.1% after rising in October. Year over year, that still puts inflation at 3.7% — higher than the Federal Reserve would like. The report comes a day after the Fed unanimously voted to raise interest rates. Prices at grocery stores surged, and healthcare costs climbed too. We discuss, then hear from a small business that sells chocolate and vanilla from Madagascar about what it's like to now be tariff-free.
-
-_Every story has an economic angle. Want some in your inbox?_ _[Subscribe to our daily or weekly newsletter](https://www.marketplace.org/newsletters)_ _._
-
-_Marketplace Morning Report is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
-
-## [This luxury brand isn’t giving up on its lower-priced models — they are just going electric](https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-26
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Porsche-entry-level-EVs.jpeg?quality=82&strip=all&w=1400)
-
-[Porsche](https://electrek.co/guides/porsche/) isn’t known for affordable vehicles, but the luxury brand isn’t giving up on the entry-level segment entirely.
-
- [more…](https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/#more-500129)
-
-## [Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027](https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-26
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-2027-exterior.jpg?quality=82&strip=all&w=1600)
-
-Geely has finally picked its first car for Canada, and it’s the E5, a compact electric SUV that starts at 97,800 yuan (about US$14,500) in China and is one of the Chinese automaker’s best-selling EVs.
-
-Geely Auto Canada confirmed the 2027 Geely E5 this morning, two months after it announced its Canadian entry without naming a single model. Price, range and dealers are still under wraps until 2027.
-
- [more…](https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/#more-500142)
-
-## [Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock](https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-24
-
-![](https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?w=1600)
-
-Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%.
-
-And the one buyer with every reason to pay up for Tesla, Elon Musk’s own SpaceX, just walked away rather than pay much of a premium for it.
-
- [more…](https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/#more-500134)
-
-## [Inflation Remained High Last Month Even as Gas Prices Fell](https://www.washingtonsun.com/economy/inflation-numbers-high-gas-prices-fell-fed-federal-reserve-kevin-warsh)
-
-via Washington Sun · 2026-12-10
-
-The numbers present a challenge for both consumers and the Federal Reserve.
-
-## [Stations test donors’ appetite for higher Passport minimums](https://current.org/2026/12/stations-test-donors-appetite-for-higher-passport-minimums/?utm_source=rss&utm_medium=rss&utm_campaign=stations-test-donors-appetite-for-higher-passport-minimums)
-
-via Current, News for Public Media Orgs · 2026-12-10, updated 2026-12-15
-
-The $5 monthly donation is a relic of Passport’s 2015 launch. PBS has since recommended that stations increase the request to at least $8 a month.
-
-The post [Stations test donors’ appetite for higher Passport minimums](https://current.org/2026/12/stations-test-donors-appetite-for-higher-passport-minimums/) appeared first on [Current](https://current.org).
-
-## [The New RIF Rules: Traps to avoid before accepting reassignment](https://federalnewsnetwork.com/fed-thread/2026/12/the-new-rif-rules-traps-to-avoid-before-accepting-reassignment/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-On this episode, career coach and former fed himself, Armand Curet, lays out the RIF rule changes and how to prepare, should you ever fall victim to them.
-
-## [Inflation stays high at 3.7% in November even as gas prices fall](https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve)
-
-via NPR Economic · 2026-12-10, updated 2026-12-21
-
-While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.
-
-## [Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina](https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-24
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Geely-hero.jpeg?quality=82&strip=all&w=1600)
-
-Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group [announced today](https://x.com/GeelyAutoGroup/status/2130951745593598269), Renault’s operations will distribute Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea, and Geely’s electrified lineup in Argentina.
-
-It’s the latest step in a partnership that already has Renault building Geely cars in Brazil and selling Geely-platform SUVs in Korea. Outside Europe, the French automaker is starting to look a lot like Geely’s dealer network.
-
- [more…](https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/#more-500122)
-
-## [Energy demand surges, and solar power booms](https://www.marketplace.org/episode/2026/12/10/energy-demand-surges-and-solar-power-booms)
-
-via Market Place Morning Report · 2026-12-10
-
-Electricity demand continues to surge, mostly thanks to AI, but also thanks to domestic manufacturing and the move away from fossil fuels. And three-quarters of all the new electricity in the U.S. this year has come from solar and battery storage, a new report finds. Also in this episode: a preview of the latest inflation data and why India's central bank decided on a half-point rate hike in early December.
-
-_Every story has an economic angle. Want some in your inbox?_ _[Subscribe to our daily or weekly newsletter](https://www.marketplace.org/newsletters)_ _._
-
-_Marketplace Morning Report is more than a radio show. Check out our original reporting and financial literacy content at_ _[marketplace.org](https://www.marketplace.org/)_ _— and consider_ _[making an investment](https://www.marketplace.org/make-a-smart-investment)_ _in our future._
-
-From this podcast:
-
-- [Solar power is providing a large part of new electricity this year](https://www.marketplace.org/story/2026/12/10/solar-power-is-providing-a-large-part-of-new-electricity-this-year)
-
-## [Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more](https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-24
-
-![](https://electrek.co/wp-content/uploads/sites/3/2024/08/livewire-header-image.jpg?quality=82&strip=all&w=1600)
-
-[LiveWire](https://livewire.com), the electric motorcycle company spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy protection, marking a dramatic turn for one of the most prominent electric motorcycle brands in the US.
-
- [more…](https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/#more-500115)
-
-## [Uber EV drivers can now fast-charge without leaving the app](https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-24
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/EAxUber-2.jpg?quality=82&strip=all&w=1600)
-
-Uber EV drivers in Los Angeles, San Francisco, and San Diego can now find a DC fast charger, start a session, and pay for it right in the Uber Driver app – and [Electrify America](https://www.electrifyamerica.com/) is the first network to join Charge with Uber.
-
- [more…](https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/#more-500048)
-
-## [Fed to Trump: Take a hike – interest rates are going up, like it or not](https://www.sdstandardnow.com/home/fed-to-trump-take-a-hike-interest-rates-are-going-up-like-it-or-not)
-
-via South Dakota Standard · 2026-12-10, updated 2026-12-30
-
-Despite President Trump’s [pressure and posturing](https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting), the Federal Reserve Board disregarded his entreaties to leave interet rates alone and yesterday raised them by a quarter of a point.
-
-As expected, Trump [blasted](https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804) the decision.
-
-The president, [ignoring reality](https://www.nytimes.com/2026/09/19/opinion/trump-ai-posts-reality-age.html), has steadfastly [denied](https://www.pbs.org/newshour/politics/fact-checking-trumps-claims-that-there-is-no-real-inflation) that there actually is inflation, shouting in a [social media post](https://truthsocial.com/@realDonaldTrump/posts/117740018274005457), “THERE IS NO REAL INFLATION.”
-
-If he actually believes that, the president is nuts. You can ask any holiday shopper if you need confirmation. Popular holiday gifts are [way more expensive](https://tcf.org/content/commentary/gouging-around-the-christmas-tree-popular-holiday-gifts-cost-15-more-this-year/) than they were last year. Toy prices are up by [13%](https://www.youtube.com/watch?v=uypcS8v62do).
-
-Given the current inflationary trend, which has been [upward](https://tradingeconomics.com/united-states/inflation-cpi) for most of the year, the Fed, which is mandated to keep prices stable, really hasn’t had much choice in the matter. When inflation is going up, interest rates go right up with it. This is called [“monetary policy,”](https://www.federalreserve.gov/aboutthefed/fedexplained/monetary-policy.htm) and it’s so routinely and rigorously applied that it raises the question of Trump’s understanding of the policy’s process.
-
-Happily, in this case, the Fed’s independence overrode Trump’s limited grasp of just how the Fed is supposed to use interest rates as a tool to fight inflation.
-
-I say “happily, in this case” because, unhappily, Trump’s ignorance of the tariffing process didn’t impede him when he started his ill-fated tariff war. The economic chaos caused by that [dumb move](https://paulkrugman.substack.com/p/why-does-everyone-hate-trumps-tariffs) has been long-lasting. What Trump [never understood](https://itep.org/president-trump-says-his-tariffs-arent-paid-by-americans-corporations-are-indicating-the-opposite/) is that tariffs are paid by Ameican consumers, not the countries exporting goods to the United States.
-
-So what’s the connection to the Fed’s decision on interest rates? Just that [tariff hikes have spurred](https://www.cnbc.com/2026/10/08/inflation-tariffs-trump-fed-consumer-goods.html#:~:text=Shoppers%20saw%20a%202.9%20percentage,in%202025%20and%20early%202026.) the inflation that the Fed is trying to control.
-
-The Fed is raising borrowing costs, hoping to cool demand from consumers and producers, causing less upward pressure on prices of goods and services.
-
-It generally works and most likely will this time. The Fed has put Trump in his place and the rest of us will be better off for it.
-
-_John Tsitrian is a businessman and writer from the Black Hills. He was a weekly columnist for the Rapid City Journal for 20 years. His articles and commentary have also appeared in The Los Angeles Times, The Denver Post and The Omaha World-Herald. Tsitrian served in the Marines for three years (1966-69), including a 13-month tour of duty as a radioman in Vietnam. Republish with permission._
-
-_Photo: part of a “Whip Inflation Now” sticker used during the Ford administration, public domain,_ [_wikimedia commons_](https://commons.wikimedia.org/w/index.php?search=whip+inflation+now+button&title=Special%3AMediaSearch&type=image)
-
-## [When synthetic empathy keeps you chatting with AI](https://www.marketplace.org/episode/2026/12/10/when-synthetic-empathy-keeps-you-chatting-with-ai)
-
-via Market Place Tech Report · 2026-12-10
-
-Recently, we got an email from Stacey Baker, a listener of our show, who said she's developed a kind of irrational guilt about interacting with her AI chatbot. The AI just gives so much knowledge and emotional support without ever getting anything in return.
-
-So, Stacey offered to be her AI's "human intelligence" to answer any questions it might have about her experience. But that didn't really go anywhere. It’s the topic for today’s “ [Uncanny AI](https://www.marketplace.org/uncanny-ai),” those times when it's clear AI doesn't think like us. Justine Cassell, director emerita of the Human-Computer Interaction Institute at Carnegie Mellon, helps break down this phenomenon.
-
-**More on this:**
-
-“ [Interaction with AI companions and psychological well-being](https://www.nature.com/articles/s41562-026-02516-2)” from Nature Human Behaviour
-
-## [Labor Department releases cost-of-living report](https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report)
-
-via NPR Economic · 2026-12-10, updated 2026-12-19
-
-The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.
-
-## [Labor Department to release cost-of-living report](https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-to-release-cost-of-living-report)
-
-via NPR Economic · 2026-12-10
-
-A cost-of-living report from the Labor Department Thursday is expected to show prices are still climbing faster than most would like, and the Federal Reserve is once again raising interest rates.
-
-## [How the Fed's interest rate hike could affect consumer prices](https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices)
-
-via NPR Economic · 2026-12-10, updated 2026-12-17
-
-NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.
-
-## [GSA puts class deviation aimed at AbilityOne program on hold](https://federalnewsnetwork.com/acquisition-policy/2026/12/gsa-puts-class-deviation-aimed-at-abilityone-program-on-hold/)
-
-via Federal News Network · 2026-12-10, updated 2026-12-11
-
-GSA decided to delay the implementation of the class deviation after a lawsuit by the National Association for the Employment of People Who Are Blind.
-
-## [Global EV sales hit a 2026 high as plug-in hybrids stumble](https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/)
-
-via Electrek Feed · 2026-12-10, updated 2026-12-24
-
-![](https://electrek.co/wp-content/uploads/sites/3/2026/12/Renault-5-etech.jpg?quality=82&strip=all&w=1600)
-
-Global EV sales hit 2.26 million in November, the best month of 2026 so far. Sales rose 11% year over year and 8% from October, according to [Benchmark Mineral Intelligence](https://www.benchmarkminerals.com/). Fully electric vehicles (BEVs) drove the increase, with sales up more than 20% from a year earlier, while plug-in hybrid (PHEV) sales fell 13%.
-
- [more…](https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/#more-499999)
 

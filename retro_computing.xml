@@ -5,10 +5,119 @@
     <title><![CDATA[Retro]]></title>
     <description><![CDATA[Computer history and vintage systems.]]></description>
     <link>https://rsdoiel.github.io/antenna/retro_computing.xml</link>
-    <lastBuildDate>31 Dec 26 06:52 -0800</lastBuildDate>
+    <lastBuildDate>01 Jan 27 06:55 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>Meetings and events in January</title>
+      <link>https://www.riscository.com/2027/meetings-and-events-january-2027/</link>
+      <description>
+        <![CDATA[It&#8217;s the first of January, 2027, so it&#8217;s time to look at what user group meetings happening over the coming month! Wessex ARM User Group (WAUG) meeting &#8211; 9th January, 10:30am WAUG usually meets online, using Zoom, on the second Saturday of the month. These meetings are much more informal than those with guest speakers, and are more a group of RISC OS users (or ex-users) who get together online and have a general discussion, which may not even touch much upon RISC OS itself. Wakefield RISC OS Computer Club&#8230;]]>
+      </description>
+      <source:markdown>It’s the first of January, 2027, so it’s time to look at what user group meetings happening over the coming month! Wessex ARM User Group (WAUG) meeting – 9th January, 10:30am WAUG usually meets online, using Zoom, on the second Saturday of the month. These meetings are much more informal than those with guest speakers, and are more a group of RISC OS users (or ex-users) who get together online and have a general discussion, which may not even touch much upon RISC OS itself. Wakefield RISC OS Computer Club…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11183</guid>
+      <category>User groups</category>
+      <pubDate>Fri, 01 Jan 2027 14:06:13 +0000</pubDate>
+    </item>    <item>
+      <title>Tweet: New animated video about the first ARM processor</title>
+      <link>https://www.riscository.com/2027/tweet-animated-video-first-arm-processor/</link>
+      <description>
+        <![CDATA[A short animated video about the how first ARM chip came about. The creator notes there may be inaccuracies &#38; would like feedback if people spot any. Note: AI was used for the animation, voiceover, and part of the writing. Some people might want to skip by this!]]>
+      </description>
+      <source:markdown>A short animated video about the how first ARM chip came about. The creator notes there may be inaccuracies &#38; would like feedback if people spot any. Note: AI was used for the animation, voiceover, and part of the writing. Some people might want to skip by this!</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11181</guid>
+      <category>Tweets</category>
+      <category>Tweet</category>
+      <category>Video</category>
+      <pubDate>Fri, 01 Jan 2027 13:46:04 +0000</pubDate>
+    </item>    <item>
+      <title>Introducing the ‘Tweet’ format posts</title>
+      <link>https://www.riscository.com/2027/introducing-tweet-format-posts/</link>
+      <description>
+        <![CDATA[Although I no longer use Twitter on a regular basis, and instead use Bluesky (with only an account in my own name, rather than a separate RISCOSitory one), I do still tend to refer to posts as tweets &#8211; and sometimes may tweet (or retweet) something there that is relevant to RISC OS users, but which doesn&#8217;t get its own post on this site. So with that in mind, I&#8217;m introducing a new experimental post format on RISCOSitory which, in a nod to when Twitter used to be a half&#8230;]]>
+      </description>
+      <source:markdown>Although I no longer use Twitter on a regular basis, and instead use Bluesky (with only an account in my own name, rather than a separate RISCOSitory one), I do still tend to refer to posts as tweets – and sometimes may tweet (or retweet) something there that is relevant to RISC OS users, but which doesn’t get its own post on this site. So with that in mind, I’m introducing a new experimental post format on RISCOSitory which, in a nod to when Twitter used to be a half…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11179</guid>
+      <category>Administrivia</category>
+      <category>Bluesky</category>
+      <category>Tweet</category>
+      <category>Twitter</category>
+      <pubDate>Fri, 01 Jan 2027 13:41:02 +0000</pubDate>
+    </item>    <item>
+      <title>Code the Classics volume 1 games updated</title>
+      <link>https://www.riscository.com/2027/code-the-classics-volume-1-games-updated/</link>
+      <description>
+        <![CDATA[Having completed RISC OS versions of the games found in the Raspberry Pi Code the Classics volume 2 book, and found a new web home for the games on itch.io, Jeroen Vermeulen has gone back to the games from volume 1, which he&#8217;d already long since ported. As with the games from volume 2, all five of the games can also now be found at jvsgames.itch.io &#8211; or, as ever, via !Store &#8211; but more importantly, the Python versions have also received an update. The games in Code the Classics&#8230;]]>
+      </description>
+      <source:markdown>Having completed RISC OS versions of the games found in the Raspberry Pi Code the Classics volume 2 book, and found a new web home for the games on itch.io, Jeroen Vermeulen has gone back to the games from volume 1, which he’d already long since ported. As with the games from volume 2, all five of the games can also now be found at jvsgames.itch.io – or, as ever, via !Store – but more importantly, the Python versions have also received an update. The games in Code the Classics…</source:markdown>
+      <dc:creator>VinceH</dc:creator>
+      <guid isPermaLink="false">cid://https://www.riscository.com/?p=11177</guid>
+      <category>Software</category>
+      <category>Code the Classics</category>
+      <category>games</category>
+      <pubDate>Fri, 01 Jan 2027 13:24:15 +0000</pubDate>
+    </item>    <item>
+      <title>b.log 2026/12/31 - My parcels, The banks are shut, The Great Summary Of The Year That Was.</title>
+      <link>https://heyrick.eu/blog/entry/20261231</link>
+      <description>
+        <![CDATA[My parcels, The banks are shut, The Great Summary Of The Year That Was.]]>
+      </description>
+      <source:markdown>My parcels, The banks are shut, The Great Summary Of The Year That Was.</source:markdown>
+      <guid isPermaLink="false">cid://https://heyrick.eu/blog/entry/20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 19:02:02 +0000</pubDate>
+    </item>    <item>
+      <title>New mTCP available</title>
+      <link>https://sourceforge.net/p/freedos/news/2026/12/new-mtcp-available/</link>
+      <description>
+        <![CDATA[<div class="markdown_content"><p>Good news everyone! A new mTCP is available! mTCP is a set of TCP/IP applications for personal computers running DOS; networking tools include DHCP, FTP, HTGET, IRCJR, NetDrive, and Telnet. This version has some bug fixes and adds the ability to mount a CD-ROM image (ISO 9660) over the network using NetDrive. It uses MSCDEX, just like a real CD-ROM device driver. Get it from the <a href="https://www.brutman.com/mTCP/mTCP.html" rel="nofollow">mTCP home page</a>.</p></div>]]>
+      </description>
+      <source:markdown>Good news everyone! A new mTCP is available! mTCP is a set of TCP/IP applications for personal computers running DOS; networking tools include DHCP, FTP, HTGET, IRCJR, NetDrive, and Telnet. This version has some bug fixes and adds the ability to mount a CD-ROM image (ISO 9660) over the network using NetDrive. It uses MSCDEX, just like a real CD-ROM device driver. Get it from the [mTCP home page](https://www.brutman.com/mTCP/mTCP.html).</source:markdown>
+      <dc:creator>Jim Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://sourceforge.net624946aca45b35948182e03f17a4dd49bbbd9fec</guid>
+      <pubDate>Thu, 31 Dec 2026 17:12:26 +0000</pubDate>
+    </item>    <item>
+      <title>DOjS 1.15.0</title>
+      <link>https://sourceforge.net/p/freedos/news/2026/12/dojs-1150/</link>
+      <description>
+        <![CDATA[<div class="markdown_content"><p>DOjS is a JavaScript programming environment for DOS. Developer SuperIlu has posted a new version of DOjS that collects updates to the libraries like mbedTLS, cURL, Allegro, MuJS, libpng, and others. Read the notes at the <a href="https://github.com/SuperIlu/DOjS/releases/tag/v1.150" rel="nofollow">Version 1.15.0</a> release at GitHub. The source code is at <a href="https://github.com/SuperIlu/DOjS" rel="nofollow">DOjS at GitHub</a>.</p></div>]]>
+      </description>
+      <source:markdown>DOjS is a JavaScript programming environment for DOS. Developer SuperIlu has posted a new version of DOjS that collects updates to the libraries like mbedTLS, cURL, Allegro, MuJS, libpng, and others. Read the notes at the [Version 1.15.0](https://github.com/SuperIlu/DOjS/releases/tag/v1.150) release at GitHub. The source code is at [DOjS at GitHub](https://github.com/SuperIlu/DOjS).</source:markdown>
+      <dc:creator>Jim Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://sourceforge.net18731080aa7dbdccf9601188dfe309a85cd755de</guid>
+      <pubDate>Thu, 31 Dec 2026 17:09:54 +0000</pubDate>
+    </item>    <item>
+      <title>Debug/X v2.52</title>
+      <link>https://sourceforge.net/p/freedos/news/2026/12/debugx-v252/</link>
+      <description>
+        <![CDATA[<div class="markdown_content"><p>Japheth has released a new version of Debug/X, which is the extended version of the original DOS Debug program. "There's a few fixes in the disassembler, a reboot cmd for the PL0 variant and a command line option (<code>/Cn</code>) to redirect debugger I/O to COMn (which isn't activated in Debug/DebugX ). The <code>/Cn</code> option was tested in Qemu only, not on real hardware yet." Find the source code at the <a href="https://github.com/Baron-von-Riedesel/DOS-debug" rel="nofollow">DOS-debug</a> project on GitHub. Download the new version from the <a href="https://github.com/Baron-von-Riedesel/DOS-debug/releases/tag/v2.52" rel="nofollow">2.52 release</a> tag.</p></div>]]>
+      </description>
+      <source:markdown>Japheth has released a new version of Debug/X, which is the extended version of the original DOS Debug program. &#34;There&#39;s a few fixes in the disassembler, a reboot cmd for the PL0 variant and a command line option ( `/Cn`) to redirect debugger I/O to COMn (which isn&#39;t activated in Debug/DebugX ). The `/Cn` option was tested in Qemu only, not on real hardware yet.&#34; Find the source code at the [DOS-debug](https://github.com/Baron-von-Riedesel/DOS-debug) project on GitHub. Download the new version from the [2.52 release](https://github.com/Baron-von-Riedesel/DOS-debug/releases/tag/v2.52) tag.</source:markdown>
+      <dc:creator>Jim Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://sourceforge.net3abed09e42f7cd6d3228567c68c0200c37ebda31</guid>
+      <pubDate>Thu, 31 Dec 2026 17:05:00 +0000</pubDate>
+    </item>    <item>
+      <title>SPEEDSYS 5.00</title>
+      <link>https://sourceforge.net/p/freedos/news/2026/12/speedsys-500/</link>
+      <description>
+        <![CDATA[<div class="markdown_content"><p>SPEEDSYS 5.00 is a modified version of Vladimir Afanasiev's System Speed Test, which runs system benchmarks to measure your computer's performance. The new version is converted to NASM. SPEEDSYS 5.00 has new tests for 386 and later PCs. See the <a href="https://github.com/RetroStorage/speedsys/tree/main/nasm" rel="nofollow">nasm/ directory</a> on the <a href="https://github.com/RetroStorage/speedsys/tree/main" rel="nofollow">SPEEDSYS GitHub</a> for a full list of changes.</p></div>]]>
+      </description>
+      <source:markdown>SPEEDSYS 5.00 is a modified version of Vladimir Afanasiev&#39;s System Speed Test, which runs system benchmarks to measure your computer&#39;s performance. The new version is converted to NASM. SPEEDSYS 5.00 has new tests for 386 and later PCs. See the [nasm/ directory](https://github.com/RetroStorage/speedsys/tree/main/nasm) on the [SPEEDSYS GitHub](https://github.com/RetroStorage/speedsys/tree/main) for a full list of changes.</source:markdown>
+      <dc:creator>Jim Hall</dc:creator>
+      <guid isPermaLink="false">cid://https://sourceforge.net414f26f31d51978d82db04ae32bfdbb5d67278e6</guid>
+      <pubDate>Thu, 31 Dec 2026 17:01:13 +0000</pubDate>
+    </item>    <item>
+      <title>Jeroen Vermeulen sneaks a final games update into 2026...</title>
+      <link>http://www.iconbar.com/comments/rss/news2456.html</link>
+      <description>
+        <![CDATA[As you will know from previous articles, Jeroen Vermeulen has been busy converting the Games from Raspberry Pi Ltd&rsquo;s books Code the Classics (originally in Python) to run on BBC BASIC.]]>
+      </description>
+      <source:markdown>As you will know from previous articles, Jeroen Vermeulen has been busy converting the Games from Raspberry Pi Ltd’s books Code the Classics (originally in Python) to run on BBC BASIC.</source:markdown>
+      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2456.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:52:00 +0000</pubDate>
+    </item>    <item>
       <title>December 2026 News Summary</title>
       <link>http://www.iconbar.com/comments/rss/news2432.html</link>
       <description>
@@ -1493,25 +1602,6 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
       <source:markdown>The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.</source:markdown>
       <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2427.html</guid>
       <pubDate>Fri, 11 Dec 2026 07:53:00 +0000</pubDate>
-    </item>    <item>
-      <title>DosView 1.9</title>
-      <link>https://sourceforge.net/p/freedos/news/2026/12/dosview-19/</link>
-      <description>
-        <![CDATA[<div class="markdown_content"><p>DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can read and write lots of common image formats, including BMP, PCX, JPG, JPG 2000, JPG XL, PNG, WEBP, TIFF, GIF, and others. Version 1.9 added support to load JPG XL files. You can find it at the <a href="https://github.com/SuperIlu/DosView/releases/tag/v1.9" rel="nofollow">DosView 1.9</a> release page on the DosView GitHub. Thanks, SuperIlu!</p></div>]]>
-      </description>
-      <source:markdown>DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can read and write lots of common image formats, including BMP, PCX, JPG, JPG 2000, JPG XL, PNG, WEBP, TIFF, GIF, and others. Version 1.9 added support to load JPG XL files. You can find it at the [DosView 1.9](https://github.com/SuperIlu/DosView/releases/tag/v1.9) release page on the DosView GitHub. Thanks, SuperIlu!</source:markdown>
-      <dc:creator>Jim Hall</dc:creator>
-      <guid isPermaLink="false">cid://https://sourceforge.netb23c6ee9b9135d291693890cdb8c2eed268163ad</guid>
-      <pubDate>Thu, 10 Dec 2026 23:44:39 +0000</pubDate>
-    </item>    <item>
-      <title>RISC OS &#39;Advent&#39; Calendar 2026 - Richard Windley introduces Velarcet</title>
-      <link>http://www.iconbar.com/comments/rss/news2440.html</link>
-      <description>
-        <![CDATA[Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).]]>
-      </description>
-      <source:markdown>Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It&#39;s not too late to send us yours).</source:markdown>
-      <guid isPermaLink="false">cid://http://www.iconbar.com/comments/rss/news2440.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

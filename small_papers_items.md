@@ -1,14 +1,24 @@
 ---
 title: "Small Papers"
 description: "Small regional papers, blogs and news."
-pubDate: Thu, 31 Dec 2026 04:09:52 GMT
+pubDate: Thu, 31 Dec 2026 13:30:00 GMT
 aggregateOf: "small_papers.md"
-dateModified: Thu, 31 Dec 2026 14:52:45 GMT
-itemCount: 74
+dateModified: Fri, 01 Jan 2027 14:56:05 GMT
+itemCount: 63
 generator: antenna/0.2.3
 ---
 
 # Small Papers
+
+## [Faces of Long Beach: The best portraits of locals in 2026](https://lbpost.com/news/faces-of-long-beach-the-best-portraits-of-locals-in-2026)
+
+via Long Beach Post · 2026-12-31, updated 2026-12-30
+
+![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/12/09145714/port-9094378725-recordjpg-452146-0ogyebkh-626820-TkrcPKXF-1024x648.jpg)
+
+These are the people of Long Beach, shown in some of this year's most gorgeous photos published in the Long Beach Post.
+
+The post [Faces of Long Beach: The best portraits of locals in 2026](https://lbpost.com/news/faces-of-long-beach-the-best-portraits-of-locals-in-2026) appeared first on [Long Beach Post News](https://lbpost.com/news).
 
 ## [Flotilla con temática del Valle lista para debutar en el Rose Parade a pesar de la lluvia intensa](https://sanfernandosun.com/2026/12/30/flotilla-con-tematica-del-valle-lista-para-debutar-en-el-rose-parade-a-pesar-de-la-lluvia-intensa/)
 
@@ -605,114 +615,4 @@ via Long Beach Post · 2026-12-11, updated 2026-12-16
 The annual ceremony saw 2,200 people who died in 2023 buried in a communal grave.
 
 The post [LA County residents whose bodies went unclaimed were laid to rest. These neighbors honored them](https://lbpost.com/news/la-county-unclaimed-dead-burial-ceremony-2026) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Police arrest driver suspected of killing local grandma who was an anchor in her neighborhood](https://lbpost.com/news/crime/song-tate-hit-run-arrest-neighborhood)
-
-via Long Beach Post · 2026-12-10, updated 2026-12-15
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2026/09/21155250/img-4945-313308-g7d2fjzq-892500-PHTVfP6v-scaled-e1790031512324-1024x810.jpeg)
-
-Neighbors and family members had been waiting months for any news on the suspect's whereabouts.
-
-The post [Police arrest driver suspected of killing local grandma who was an anchor in her neighborhood](https://lbpost.com/news/crime/song-tate-hit-run-arrest-neighborhood) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Port says it will hit record 10 million containers moved this year](https://lbpost.com/news/ports/port-says-it-will-hit-record-10-million-containers-moved-this-year)
-
-via Long Beach Post · 2026-12-10, updated 2026-12-15
-
-![](https://img.lbpost.com/wp-content/uploads/sites/2/2025/09/25134141/10sep25-9-10-25-port-4519-904892-tmioz6rx-119175-O9f92ugA-1024x565.jpg)
-
-Port of Long Beach CEO Noel Hacegaba hailed the benchmark as a step toward his goal of doubling cargo movement — reaching 20 million containers — by 2050.
-
-The post [Port says it will hit record 10 million containers moved this year](https://lbpost.com/news/ports/port-says-it-will-hit-record-10-million-containers-moved-this-year) appeared first on [Long Beach Post News](https://lbpost.com/news).
-
-## [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/LAUSD_Meeting_08_30_2022_LEOPO-18-1024x683-2.jpg?fit=1024%2C683&ssl=1)
-
-Por Mallika SeshadriEdSource Los rumores sobre posibles cierres y consolidaciones de escuelas se están extendiendo en el Distrito Escolar Unificado de Los Ángeles (LAUSD), mientras algunos líderes buscan aportes de \[…\]
-
-The post [Preocupa a la comunidad mientras el LAUSD se prepara para cierres y consolidaciones escolares](https://sanfernandosun.com/2026/12/09/preocupa-a-la-comunidad-mientras-el-lausd-se-prepara-para-cierres-y-consolidaciones-escolares/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-Mientras surgen reportes de que el Distrito Escolar Unificado de Los Ángeles (LAUSD) cerrará y consolidará escuelas en el futuro cercano debido a restricciones presupuestarias y baja matrícula, padres, maestros \[…\]
-
-The post [El vicepresidente de UTLA expresa preocupación por posibles cierres de escuelas del LAUSD](https://sanfernandosun.com/2026/12/09/el-vicepresidente-de-utla-expresa-preocupacion-por-posibles-cierres-de-escuelas-del-lausd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-10.30.02-PM-1.png?fit=656%2C345&ssl=1)
-
-El lunes, los integrantes del Ayuntamiento de la ciudad de San Fernando votaron por unanimidad para designar a dos consejeros municipales para servir en nombramientos consecutivos de un año como \[…\]
-
-The post [El Ayuntamiento de San Fernando designa a García y Solorio para suceder a Adán Ortega como representantes de MWD](https://sanfernandosun.com/2026/12/09/el-ayuntamiento-de-san-fernando-designa-a-garcia-y-solorio-para-suceder-a-adan-ortega-como-representantes-de-mwd/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-ARIES (21 de mar – 19 de abr) Tu espíritu pionero está en pleno auge esta semana, Aries. Acepta los nuevos desafíos y no dudes en ponerte al frente y \[…\]
-
-The post [Horóscopo](https://sanfernandosun.com/2026/12/09/horoscopo-297/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [EVENTOS Locales – Semana de 10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-Viernes 11 de diciembre Eventos Gratuitos de Encendido del Arbol Navideño Pacoima City Hall 13520 Van Nuys Blvd. Pacoima 6 p.m. – 9 p.m. Acompáñenos para tomarse fotos con Santa \[…\]
-
-The post [EVENTOS Locales – Semana de  10 de diciembre, 2026](https://sanfernandosun.com/2026/12/09/eventos-locales-semana-de-10-de-diciembre-2026/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/PXL_20261206_023350719.MP_-1-scaled-e1796882199727.jpg?fit=771%2C1024&ssl=1)
-
-El San Fernando Mall se iluminó el sábado durante la ceremonia anual del encendido del árbol navideño de la ciudad, para dar inicio oficialmente a la temporada festiva. Sin embargo, \[…\]
-
-The post [Las luces navideñas de San Fernando llegan con menos alboroto este año](https://sanfernandosun.com/2026/12/09/las-luces-navidenas-de-san-fernando-llegan-con-menos-alboroto-este-ano/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/08-OLG-School-1.jpg?fit=1024%2C768&ssl=1)
-
-Docenas de niños saltaron y gritaron de alegría bajo una llovizna de nieve, cortesía de una máquina de nieve, en el patio de Our Lady of Grace (OLG) Catholic School \[…\]
-
-The post [Escuela católica en Encino celebra festival navideño arraigado en la misión de “ayudar a los demás”](https://sanfernandosun.com/2026/12/09/escuela-catolica-en-encino-celebra-festival-navideno-arraigado-en-la-mision-de-ayudar-a-los-demas/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-![](https://i0.wp.com/sanfernandosun.com/wp-content/uploads/2026/12/Mock-Trial-02-scaled-e1796881799883.jpg?fit=1024%2C685&ssl=1)
-
-Tras semanas de competir en la competencia de Los Angeles County Mock Trial organizada por Teach Democracy en el Stanley Mosk Courthouse, en el centro de LA, estudiantes de Notre \[…\]
-
-The post [Notre Dame High School y Sierra Canyon School avanzan a la final estatal de California del Mock Trial](https://sanfernandosun.com/2026/12/09/notre-dame-high-school-y-sierra-canyon-school-avanzan-a-la-final-estatal-de-california-del-mock-trial/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-LOS ANGELES (CNS) — Los negocios pequeños elegibles en la ciudad de Los Ángeles pueden solicitar apoyos de DoorDash de $2,000 destinados a ayudarlos a prepararse para posibles lluvias intensas, \[…\]
-
-The post [DoorDash ofrece $50,000 en apoyos para tormentas a negocios de Los Ángeles](https://sanfernandosun.com/2026/12/09/doordash-ofrece-50000-en-apoyos-para-tormentas-a-negocios-de-los-angeles/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
-
-## [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/)
-
-via the San Fernando Valley Sun/el Sol de Valle San Fernando · 2026-12-10
-
-LOS ANGELES (CNS) — La Universidad de California, Los Ángeles (UCLA) anunció el martes 8 de diciembre que una nueva investigación revisada por pares encontró que el crecimiento de la \[…\]
-
-The post [UCLA: investigaciones resaltan el papel latino en la economía de California](https://sanfernandosun.com/2026/12/09/ucla-investigaciones-resaltan-el-papel-latino-en-la-economia-de-california/) appeared first on [The San Fernando Valley Sun](https://sanfernandosun.com).
 

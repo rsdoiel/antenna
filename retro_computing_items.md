@@ -1,60 +1,120 @@
 ---
 title: "Retro"
 description: "Computer history and vintage systems."
-pubDate: Thu, 31 Dec 2026 07:34:00 GMT
+pubDate: Fri, 01 Jan 2027 14:06:13 GMT
 aggregateOf: "retro_computing.md"
-dateModified: Thu, 31 Dec 2026 14:52:38 GMT
-itemCount: 47
+dateModified: Fri, 01 Jan 2027 14:55:57 GMT
+itemCount: 55
 generator: antenna/0.2.3
 ---
 
 # Retro
 
+## [Meetings and events in January](https://www.riscository.com/2027/meetings-and-events-january-2027/)
+
+via RiscOS Story · 2027-01-01
+
+It’s the first of January, 2027, so it’s time to look at what user group meetings happening over the coming month! Wessex ARM User Group (WAUG) meeting – 9th January, 10:30am WAUG usually meets online, using Zoom, on the second Saturday of the month. These meetings are much more informal than those with guest speakers, and are more a group of RISC OS users (or ex-users) who get together online and have a general discussion, which may not even touch much upon RISC OS itself. Wakefield RISC OS Computer Club…
+
+## [Tweet: New animated video about the first ARM processor](https://www.riscository.com/2027/tweet-animated-video-first-arm-processor/)
+
+via RiscOS Story · 2027-01-01
+
+A short animated video about the how first ARM chip came about. The creator notes there may be inaccuracies & would like feedback if people spot any. Note: AI was used for the animation, voiceover, and part of the writing. Some people might want to skip by this!
+
+## [Introducing the ‘Tweet’ format posts](https://www.riscository.com/2027/introducing-tweet-format-posts/)
+
+via RiscOS Story · 2027-01-01
+
+Although I no longer use Twitter on a regular basis, and instead use Bluesky (with only an account in my own name, rather than a separate RISCOSitory one), I do still tend to refer to posts as tweets – and sometimes may tweet (or retweet) something there that is relevant to RISC OS users, but which doesn’t get its own post on this site. So with that in mind, I’m introducing a new experimental post format on RISCOSitory which, in a nod to when Twitter used to be a half…
+
+## [Code the Classics volume 1 games updated](https://www.riscository.com/2027/code-the-classics-volume-1-games-updated/)
+
+via RiscOS Story · 2027-01-01
+
+Having completed RISC OS versions of the games found in the Raspberry Pi Code the Classics volume 2 book, and found a new web home for the games on itch.io, Jeroen Vermeulen has gone back to the games from volume 1, which he’d already long since ported. As with the games from volume 2, all five of the games can also now be found at jvsgames.itch.io – or, as ever, via !Store – but more importantly, the Python versions have also received an update. The games in Code the Classics…
+
+## [b.log 2026/12/31 - My parcels, The banks are shut, The Great Summary Of The Year That Was.](https://heyrick.eu/blog/entry/20261231)
+
+via Richard Murray's blog · 2026-12-31
+
+My parcels, The banks are shut, The Great Summary Of The Year That Was.
+
+## [New mTCP available](https://sourceforge.net/p/freedos/news/2026/12/new-mtcp-available/)
+
+via FreeDOS News · 2026-12-31
+
+Good news everyone! A new mTCP is available! mTCP is a set of TCP/IP applications for personal computers running DOS; networking tools include DHCP, FTP, HTGET, IRCJR, NetDrive, and Telnet. This version has some bug fixes and adds the ability to mount a CD-ROM image (ISO 9660) over the network using NetDrive. It uses MSCDEX, just like a real CD-ROM device driver. Get it from the [mTCP home page](https://www.brutman.com/mTCP/mTCP.html).
+
+## [DOjS 1.15.0](https://sourceforge.net/p/freedos/news/2026/12/dojs-1150/)
+
+via FreeDOS News · 2026-12-31
+
+DOjS is a JavaScript programming environment for DOS. Developer SuperIlu has posted a new version of DOjS that collects updates to the libraries like mbedTLS, cURL, Allegro, MuJS, libpng, and others. Read the notes at the [Version 1.15.0](https://github.com/SuperIlu/DOjS/releases/tag/v1.150) release at GitHub. The source code is at [DOjS at GitHub](https://github.com/SuperIlu/DOjS).
+
+## [Debug/X v2.52](https://sourceforge.net/p/freedos/news/2026/12/debugx-v252/)
+
+via FreeDOS News · 2026-12-31
+
+Japheth has released a new version of Debug/X, which is the extended version of the original DOS Debug program. "There's a few fixes in the disassembler, a reboot cmd for the PL0 variant and a command line option ( `/Cn`) to redirect debugger I/O to COMn (which isn't activated in Debug/DebugX ). The `/Cn` option was tested in Qemu only, not on real hardware yet." Find the source code at the [DOS-debug](https://github.com/Baron-von-Riedesel/DOS-debug) project on GitHub. Download the new version from the [2.52 release](https://github.com/Baron-von-Riedesel/DOS-debug/releases/tag/v2.52) tag.
+
+## [SPEEDSYS 5.00](https://sourceforge.net/p/freedos/news/2026/12/speedsys-500/)
+
+via FreeDOS News · 2026-12-31
+
+SPEEDSYS 5.00 is a modified version of Vladimir Afanasiev's System Speed Test, which runs system benchmarks to measure your computer's performance. The new version is converted to NASM. SPEEDSYS 5.00 has new tests for 386 and later PCs. See the [nasm/ directory](https://github.com/RetroStorage/speedsys/tree/main/nasm) on the [SPEEDSYS GitHub](https://github.com/RetroStorage/speedsys/tree/main) for a full list of changes.
+
+## [Jeroen Vermeulen sneaks a final games update into 2026...](http://www.iconbar.com/comments/rss/news2456.html)
+
+via Icon Bar, RISC OS News · 2026-12-31, updated 2026-12-11
+
+As you will know from previous articles, Jeroen Vermeulen has been busy converting the Games from Raspberry Pi Ltd’s books Code the Classics (originally in Python) to run on BBC BASIC.
+
 ## [December 2026 News Summary](http://www.iconbar.com/comments/rss/news2432.html)
 
-via Icon Bar, RISC OS News · 2026-12-31, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-31, updated 2026-12-11
 
 Some things we noticed this month. What did you see?
 
 ## [b.log 2026/12/30 - The Arduinos that weren't, Mars WHAT?, Supermarket Spend, Parcels, Testing TeaBASIC.](https://heyrick.eu/blog/entry/20261230)
 
-via Richard Murray's blog · 2026-12-30
+via Richard Murray's blog · 2026-12-30, updated 2026-12-31
 
 The Arduinos that weren't, Mars WHAT?, Supermarket Spend, Parcels, Testing TeaBASIC.
 
 ## [Version 3.00 of TimeZones is now available](https://www.riscository.com/2026/timezones-3-00/)
 
-via RiscOS Story · 2026-12-30
+via RiscOS Story · 2026-12-30, updated 2027-01-01
 
 Some two years after its last release, when it hit version 2.00, a new version of TimeZones has been released by Kevsoft, aka Kevin Wells. The main reason behind the update is that the application programmer interface (API) provider previously used by the software is no longer active, meaning a new one had to be built into the application. With version 3.00, therefore, the software makes use of the API provided by Time Now. Another change Kevin has made with this version is to increase the number of time zones…
 
 ## [Costa GUI for DOS](https://sourceforge.net/p/freedos/news/2026/12/costa-gui-for-dos/)
 
-via FreeDOS News · 2026-12-29
+via FreeDOS News · 2026-12-29, updated 2026-12-31
 
 Costa is a small and lightweight application which runs on top of MS-DOS or compatible operating systems. It replaces the DOS-prompt with a clean, user-friendly interface - a so-called GUI (Graphical User Interface). Costa comes packed with a bunch of useful accessories and can be used with or without a mouse. The developer recently released version 2.0, rewritten in Turbo Pascal with some inline Assembly. "Previously, it was written in BASIC, but I wanted to squeeze out more performance and to reduce the system requirements. The size of Costa on disk has been almost cut in half as a result of the rewrite, and it runs noticeably faster." Find it at the [Costa GUI](https://costa.jacobpalm.dk/) website.
 
 ## [b.log 2026/12/29 - Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.](https://heyrick.eu/blog/entry/20261229)
 
-via Richard Murray's blog · 2026-12-29, updated 2026-12-30
+via Richard Murray's blog · 2026-12-29, updated 2026-12-31
 
 Sunday night sucked, Picard parcel, Duh Amazon, Outdoor lights repair, TeaBASIC v0.16.
 
 ## [Repositories KIM-1 related](http://retro.hansotten.nl/repositories-kim-1-related/)
 
-via Hans Otten's Retro blog · 2026-12-29
+via Hans Otten's Retro blog · 2026-12-29, updated 2027-01-01
 
 On my github repositories I have added the original commented sources and binaries of chess programs for the KIM-1: Besides the original user interface a front end for a VT100 capable serial TTY terminal has been added, that offers a user friendly input with standard chess notation and a chess board. – MICROCHESS – QCHESS \[…\]
 
 ## [b.log 2026/12/27 - Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.](https://heyrick.eu/blog/entry/20261227)
 
-via Richard Murray's blog · 2026-12-27, updated 2026-12-30
+via Richard Murray's blog · 2026-12-27, updated 2026-12-31
 
 Collapse!, TeaBASIC v0.15, A little safety warning, Brioche.
 
 ## [b.log 2026/12/26 - Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!](https://heyrick.eu/blog/entry/20261226)
 
-via Richard Murray's blog · 2026-12-26, updated 2026-12-30
+via Richard Murray's blog · 2026-12-26, updated 2026-12-31
 
 Sanitising my build process, Some festive slop, What did YOU get for Christmas?, Cluck!
 
@@ -66,7 +126,7 @@ Jeder, der mit einem halben Auge die RISC OS-Szene verfolgt, wird bemerkt haben:
 
 ## [b.log 2026/12/25 - Christmas Day..., Optimising, Frozen stuff, Anna approves.](https://heyrick.eu/blog/entry/20261225)
 
-via Richard Murray's blog · 2026-12-25, updated 2026-12-30
+via Richard Murray's blog · 2026-12-25, updated 2026-12-31
 
 Christmas Day..., Optimising, Frozen stuff, Anna approves.
 
@@ -203,67 +263,67 @@ Merry Christmas to those of you who celebrate it, and a very happy holiday to al
 
 ## [b.log 2026/12/24 - Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.](https://heyrick.eu/blog/entry/20261224)
 
-via Richard Murray's blog · 2026-12-24, updated 2026-12-30
+via Richard Murray's blog · 2026-12-24, updated 2026-12-31
 
 Yahoo!, Eff off Google, Lindt, Frozen, Telescope eyepieces, Cards, Adding Clementine to the Mint Sound Control, TeaBASIC v0.12 and TeaCompress.
 
 ## [R-Comp release two new Pi 5-based systems](https://www.riscository.com/2026/r-comp-two-new-pi-5-systems/)
 
-via RiscOS Story · 2026-12-24, updated 2026-12-30
+via RiscOS Story · 2026-12-24, updated 2027-01-01
 
 Describing them as their ‘next generation’ systems, two new computers are now available from R-Comp – both based around the 64-bit Raspberry Pi 5. These machines will be able to run the 64-bit version of RISC OS when it is formally available, but for the moment they run ‘RISC OS Direct for Pi 5’ – the 32-bit version of RISC OS that runs as a user mode program under Linux. Both of the computers are available now – simply pop along to RISC OS Computers for more details, and to…
 
 ## [Archive Edition 28:05 reviewed](http://www.iconbar.com/comments/rss/news2451.html)
 
-via Icon Bar, RISC OS News · 2026-12-24, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-24, updated 2026-12-11
 
 The PDF of Archive Magazine 28:05 has been mailed out and paper copies are in the post so you can hopefully read it cover to cover over the holiday
 
 ## [R-Comp releases new RISC OS machines](http://www.iconbar.com/comments/rss/news2450.html)
 
-via Icon Bar, RISC OS News · 2026-12-23, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-23, updated 2026-12-11
 
 If you are looking for a last minute Christmas present, R-Comp have released a really nice range of RISC OS systems based around the Pi5.
 
 ## [b.log 2026/12/22 - Parrot shower.](https://heyrick.eu/blog/entry/20261222)
 
-via Richard Murray's blog · 2026-12-22, updated 2026-12-30
+via Richard Murray's blog · 2026-12-22, updated 2026-12-31
 
 Parrot shower.
 
 ## [Impression finally becomes 32-bit](https://www.riscository.com/2026/impression-becomes-32-bit/)
 
-via RiscOS Story · 2026-12-22, updated 2026-12-30
+via RiscOS Story · 2026-12-22, updated 2027-01-01
 
 A new version of Impression has been released by RISC OS Developments, and it’s one that will please long time users who are stuck with using Aemulor to run the desktop publishing application on RISC OS 5.xx computers – because it is fully 32-bit compatible. Starting life back in the 1990s as an application from Computer Concepts (CC), there have been a number of different ‘editions’ of Impression, none of which ever achieved 32-bit compatibility under their time – because 32-bit RISC OS itself didn’t appear until after CC had…
 
 ## [b.log 2026/12/21 - TeaCompress a little harder, Presents!](https://heyrick.eu/blog/entry/20261221)
 
-via Richard Murray's blog · 2026-12-21, updated 2026-12-30
+via Richard Murray's blog · 2026-12-21, updated 2026-12-31
 
 TeaCompress a little harder, Presents!
 
 ## [Prophet puts customers and suppliers in their place in version 4.16](https://www.riscository.com/2026/prophet-4-16/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-30
+via RiscOS Story · 2026-12-21, updated 2027-01-01
 
 A new version of professional accounting software Prophet is now available from Elesar. Version 4.16 is available as a free update to anyone who has version 3.93 or later from the company – you should have received an updated installer by email – and these are amongst the changes: The customer and supplier databases have gained a new ‘show on map’ button, which can be used to look up their location using Sine Nomine’s Nominatim application. If you sort the ledger, there has been a simple user interface improvement whereby…
 
 ## [Price reduction for older AMCOG titles](https://www.riscository.com/2026/amcog-price-reductions/)
 
-via RiscOS Story · 2026-12-21, updated 2026-12-30
+via RiscOS Story · 2026-12-21, updated 2027-01-01
 
 If there are any older titles from AMCOG Games that you haven’t yet added to your games collection, it’s worth taking a look at them now because, as of November 2026, some have been reduced in price. The announcement from Tony Bartram mentioned these titles specifically: CyborgReduced from £9.99 to £4.99, in this game you play a cyborg treasure hunter who has arrived at Castle Cyberdroid in search of ancient treasures. XeroidReduced from £6.99 to £4.99, this game sees you travelling along a perilous hyperspace highway, where any deviation or…
 
 ## [RISC OS 'Advent' Calendar 2026 - Elesar gives Prophet users an early Christmas present](http://www.iconbar.com/comments/rss/news2449.html)
 
-via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-21, updated 2026-12-11
 
 Many thanks to Rob for the scoop on new Prophet release and reminder of the excellent RiscOSM integration. (It's not too late to send us yours).
 
 ## [b.log 2026/12/20 - TeaCompress, Gimp weirdness.](https://heyrick.eu/blog/entry/20261220)
 
-via Richard Murray's blog · 2026-12-20, updated 2026-12-30
+via Richard Murray's blog · 2026-12-20, updated 2026-12-31
 
 TeaCompress, Gimp weirdness.
 
@@ -666,37 +726,37 @@ The source code for the Tutor Transfer Terminal (and future upgrades to the Tuto
 
 ## [FTP for DOS](https://sourceforge.net/p/freedos/news/2026/12/ftp-for-dos/)
 
-via FreeDOS News · 2026-12-19, updated 2026-12-29
+via FreeDOS News · 2026-12-19, updated 2026-12-31
 
 FTP2P is a dual-pane fullscreen FTP client for MS-DOS systems. It is developed as a separate utility on top of an mTCP-based source tree, based in part on the original mTCP FTP client by Michael B. Brutman. FTP2P intentionally follows classic DOS filesystem constraints, long filename (LFN) support is not planned. Get the latest version from [FTP2P at GitHub](https://github.com/radozd/ftp2p)
 
 ## [DOS SSH](https://sourceforge.net/p/freedos/news/2026/12/dos-ssh/)
 
-via FreeDOS News · 2026-12-19, updated 2026-12-29
+via FreeDOS News · 2026-12-19, updated 2026-12-31
 
 DOSSSH is an SSH terminal for MS-DOS. It runs in 16-bit real mode on a 386 or newer PC, using mTCP and a packet driver. DOSSSH has a narrow purpose. It is an interactive SSH terminal, not a file transfer client, a DOS Unix shell or a general-purpose network suite. No DOS extender is needed. If you use networking on FreeDOS, check out this project. Binaries and source code at the [DOSSSH GitHub](https://github.com/radozd/dosssh)
 
 ## [Free Pascal v3.2.4](https://sourceforge.net/p/freedos/news/2026/12/free-pascal-v324/)
 
-via FreeDOS News · 2026-12-19, updated 2026-12-29
+via FreeDOS News · 2026-12-19, updated 2026-12-31
 
 If you're a Pascal programmer, you may be interested in the latest Free Pascal version! Free Pascal 3.2.4 is a minor release of the 3.2.x fixes branch, and contains mostly bug fixes, plus some updates. The main highlights of this version include: \* large number of issue and bug fixes \* fixes to avoid year 2038 problem \* updated translations of compiler messages. Find the DOS binary in the ["Intel x86/i386"](https://www.freepascal.org/docs/download/binary/i386/go32v2/) folder on the [FreePascal website](https://www.freepascal.org/docs/download/)
 
 ## [uMD mouse driver](https://sourceforge.net/p/freedos/news/2026/12/umd-mouse-driver/)
 
-via FreeDOS News · 2026-12-19, updated 2026-12-29
+via FreeDOS News · 2026-12-19, updated 2026-12-31
 
 "uMD" is a "micro" Mouse Driver: a small PS/2 mouse driver for DOS systems. Works with PS/2 and serial mice: `UMD` uses the PS/2 mouse port with BIOS support (INT 15h, AH=C2h), and `UMDCOM` uses a serial mouse on COM1 to COM4 that speaks the Microsoft, Logitech, or Mouse Systems protocol. Get the latest version from [uMD on GitHub](https://github.com/vorvek/uMD)
 
 ## [uCDD virtual CD driver](https://sourceforge.net/p/freedos/news/2026/12/ucdd-virtual-cd-driver/)
 
-via FreeDOS News · 2026-12-19, updated 2026-12-29
+via FreeDOS News · 2026-12-19, updated 2026-12-31
 
 "uCDD" is a "micro" CD Drive: a virtual CD drive driver for MS-DOS and FreeDOS, with Red Book CD-Audio emulation. It mounts disc images from a local hard disk and plays their CD-Audio through the sound card, mixed with the game's own sound. The developer notes that they "did get help from ChatGPT on various parts of the driver," for those who prefer to avoid AI-generated code. You can find it at [uCDD on GitHub](https://github.com/vorvek/uCDD)
 
 ## [b.log 2026/12/19 - Seeing stars, Cheap game console - review and teardown, House of Lords.](https://heyrick.eu/blog/entry/20261219)
 
-via Richard Murray's blog · 2026-12-19, updated 2026-12-30
+via Richard Murray's blog · 2026-12-19, updated 2026-12-31
 
 Seeing stars, Cheap game console - review and teardown, House of Lords.
 
@@ -714,67 +774,67 @@ This article tells part of the story of the Infinity Engine games. Baldur’s Ga
 
 ## [RISC OS 'Advent' Calendar 2026 - RISCOSbits introduces AndroLink](http://www.iconbar.com/comments/rss/news2448.html)
 
-via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-18, updated 2026-12-11
 
 Many thanks to Andy for introducing us to AndroLink. (It's not too late to send us yours).
 
 ## [b.log 2026/12/17 - What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.](https://heyrick.eu/blog/entry/20261217)
 
-via Richard Murray's blog · 2026-12-17, updated 2026-12-30
+via Richard Murray's blog · 2026-12-17, updated 2026-12-31
 
 What does this look like to you?, A wild ride, The dumbest soup pack I have ever seen.
 
 ## [Is It the End for VirtualBox?](http://www.linux-magazine.com/Online/News/Is-It-the-End-for-VirtualBox)
 
-via Linux Magazine · 2026-12-17, updated 2026-12-31
+via Linux Magazine · 2026-12-17, updated 2027-01-01
 
 The long-time virtualization tool used by Linux users everywhere may have seen its last days of development under Oracle's umbrella.
 
 ## [RISC OS 'Advent' Calendar 2026 - Sprow gets up to speed with Desk library](http://www.iconbar.com/comments/rss/news2447.html)
 
-via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-17, updated 2026-12-11
 
 Many thanks to Sprow for flagging up the latest Desk library release.(It's not too late to send us yours).
 
 ## [b.log 2026/12/16 - Serendipity, The threat of AI.](https://heyrick.eu/blog/entry/20261216)
 
-via Richard Murray's blog · 2026-12-16, updated 2026-12-30
+via Richard Murray's blog · 2026-12-16, updated 2026-12-31
 
 Serendipity, The threat of AI.
 
 ## [Gravity Linux Now has Alpha Support for M4 Mac](http://www.linux-magazine.com/Online/News/Gravity-Linux-Now-has-Alpha-Support-for-M4-Mac)
 
-via Linux Magazine · 2026-12-16, updated 2026-12-31
+via Linux Magazine · 2026-12-16, updated 2027-01-01
 
 With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.
 
 ## [RISC OS 'Advent' Calendar 2026 - R-Comp updated MPro](http://www.iconbar.com/comments/rss/news2445.html)
 
-via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-16, updated 2026-12-11
 
 One of my personal highlights from 2026 has been MPro 10 (with support for Office365 which allows me to do email on RISC OS again). Here's some more of its features. (It's not too late to send us yours).
 
 ## [Owl OS 1.0 Officially Released](http://www.linux-magazine.com/Online/News/Owl-OS-1.0-Officially-Released)
 
-via Linux Magazine · 2026-12-14, updated 2026-12-31
+via Linux Magazine · 2026-12-14, updated 2027-01-01
 
 Owl OS "Athena" is officially available as a security-focused, pen-testing Linux distribution, three years in the making.
 
 ## [RISC OS 'Advent' Calendar 2026 - Anton Reiser gets rRaw](http://www.iconbar.com/comments/rss/news2444.html)
 
-via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-14, updated 2026-12-11
 
 Many thanks to Anton Reiser for taking time out from working on a new version of rRAW for RISC OS. Keep an eye on his page. (It's not too late to send us yours).
 
 ## [b.log 2026/12/12 - Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.](https://heyrick.eu/blog/entry/20261212)
 
-via Richard Murray's blog · 2026-12-12, updated 2026-12-30
+via Richard Murray's blog · 2026-12-12, updated 2026-12-31
 
 Playmobil messed up!, Lefties, Cards, Telescope, What has Russia ever done for us?, Lunch.
 
 ## [b.log 2026/12/11 - TeaBASIC v0.11.](https://heyrick.eu/blog/entry/20261211)
 
-via Richard Murray's blog · 2026-12-11, updated 2026-12-30
+via Richard Murray's blog · 2026-12-11, updated 2026-12-31
 
 TeaBASIC v0.11.
 
@@ -786,19 +846,7 @@ Opus 8: The Two Gentlemen of Verona
 
 ## [Fireside developer chat on saturday night](http://www.iconbar.com/comments/rss/news2427.html)
 
-via Icon Bar, RISC OS News · 2026-12-11, updated 2026-12-10
+via Icon Bar, RISC OS News · 2026-12-11
 
 The next developer fireside chat is saturday night (12th December). It is for anyone interested in a very informal event online aimed at RISC OS developers of all levels.
-
-## [DosView 1.9](https://sourceforge.net/p/freedos/news/2026/12/dosview-19/)
-
-via FreeDOS News · 2026-12-10, updated 2026-12-29
-
-DosView is an image viewer/converter for DOS systems, by SuperIlu. DosView can read and write lots of common image formats, including BMP, PCX, JPG, JPG 2000, JPG XL, PNG, WEBP, TIFF, GIF, and others. Version 1.9 added support to load JPG XL files. You can find it at the [DosView 1.9](https://github.com/SuperIlu/DosView/releases/tag/v1.9) release page on the DosView GitHub. Thanks, SuperIlu!
-
-## [RISC OS 'Advent' Calendar 2026 - Richard Windley introduces Velarcet](http://www.iconbar.com/comments/rss/news2440.html)
-
-via Icon Bar, RISC OS News · 2026-12-10
-
-Many thanks to Richard Windley (the really small software company) for giving us the scope on this exciting new application for RISC OS(It's not too late to send us yours).
 

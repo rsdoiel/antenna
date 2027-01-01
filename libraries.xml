@@ -5,10 +5,58 @@
     <title><![CDATA[GLAM]]></title>
     <description><![CDATA[Libraries, archives and museums.]]></description>
     <link>https://rsdoiel.github.io/antenna/libraries.xml</link>
-    <lastBuildDate>31 Dec 26 06:51 -0800</lastBuildDate>
+    <lastBuildDate>01 Jan 27 06:54 -0800</lastBuildDate>
     <generator>antenna/0.2.3</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <item>
+      <title>New Online at the Library of Congress: 2026 Wrap-Up!</title>
+      <link>https://blogs.loc.gov/thesignal/2027/01/new-loc-2026-wrap/</link>
+      <description>
+        <![CDATA[Happy 2027 to all of our Signal subscribers! In this special edition of "New Online at the Library of Congress,” we’re looking back on some of our new digital collections releases in 2026.]]>
+      </description>
+      <source:markdown>Happy 2027 to all of our Signal subscribers! In this special edition of &#34;New Online at the Library of Congress,” we’re looking back on some of our new digital collections releases in 2026.</source:markdown>
+      <dc:creator>Carlyn Osborn</dc:creator>
+      <guid isPermaLink="false">cid://https://blogs.loc.gov/thesignal/?p=38959</guid>
+      <category>New on loc.gov</category>
+      <pubDate>Fri, 01 Jan 2027 14:19:59 +0000</pubDate>
+    </item>    <item>
+      <title>Welcome to the Public Domain in 2027</title>
+      <link>https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/</link>
+      <description>
+        <![CDATA[<p>Celebrate the public domain with the Internet Archive in the following ways: On January 1, 2027, we celebrate published works from 1931 and published sound recordings from 1926 entering the [&#8230;]</p>
+        <p>The post <a href="https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/">Welcome to the Public Domain in 2027</a> first appeared on <a href="https://blog.archive.org">Internet Archive Blogs</a>.</p>]]>
+      </description>
+      <source:markdown>Celebrate the public domain with the Internet Archive in the following ways: On January 1, 2027, we celebrate published works from 1931 and published sound recordings from 1926 entering the \[…\]
+
+The post [Welcome to the Public Domain in 2027](https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/) first appeared on [Internet Archive Blogs](https://blog.archive.org).</source:markdown>
+      <dc:creator>Sterling Dudley</dc:creator>
+      <enclosure url="https://archive.org/details/JellyRollMortonsRedHotPeppersBlackBottomStomp/Jelly+Roll+Morton&#38;aposs+Red+Hot+Peppers+-+Black+Bottom+Stomp.mp3" length="0" type="audio/mpeg" />
+      <guid isPermaLink="false">cid://https://blog.archive.org/?p=31434</guid>
+      <category>News</category>
+      <category>public domain</category>
+      <category>public domain day</category>
+      <pubDate>Thu, 31 Dec 2026 22:21:04 +0000</pubDate>
+    </item>    <item>
+      <title>Preprint: Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA</title>
+      <link>https://www.infodocket.com/2026/12/31/preprint-privacy-challenges-in-data-stewardship-at-higher-education-institutions-in-the-usa/</link>
+      <description>
+        <![CDATA[<p>The preprint linked below was recently posted on arXiv. Title Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA Authors Easton Kelso Arizona State University Wenqi Shan University of Illinois Urbana-Champaign Ece Gumusel Rutgers University Rakibul Hasan Arizona State University Source via arXiv Abstract Higher education institutions (HEIs) have become complex ecosystems [&#8230;]</p>
+        <p>The post <a href="https://www.infodocket.com/2026/12/31/preprint-privacy-challenges-in-data-stewardship-at-higher-education-institutions-in-the-usa/">Preprint: Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA</a> appeared first on <a href="https://www.infodocket.com">Library Journal infoDOCKET</a>.</p>]]>
+      </description>
+      <source:markdown>The preprint linked below was recently posted on arXiv. Title Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA Authors Easton Kelso Arizona State University Wenqi Shan University of Illinois Urbana-Champaign Ece Gumusel Rutgers University Rakibul Hasan Arizona State University Source via arXiv Abstract Higher education institutions (HEIs) have become complex ecosystems \[…\]
+
+The post [Preprint: Privacy Challenges in Data Stewardship at Higher Education Institutions in the USA](https://www.infodocket.com/2026/12/31/preprint-privacy-challenges-in-data-stewardship-at-higher-education-institutions-in-the-usa/) appeared first on [Library Journal infoDOCKET](https://www.infodocket.com).</source:markdown>
+      <dc:creator>Gary Price</dc:creator>
+      <guid isPermaLink="false">cid://https://www.infodocket.com/?p=169444</guid>
+      <category>Companies (Publishers/Vendors)</category>
+      <category>Data Files</category>
+      <category>Interviews</category>
+      <category>Management and Leadership</category>
+      <category>News</category>
+      <category>Patrons and Users</category>
+      <category>Profiles</category>
+      <pubDate>Thu, 31 Dec 2026 18:12:58 +0000</pubDate>
+    </item>    <item>
       <title>Results of Union Vote</title>
       <link>https://blog.archive.org/2026/12/30/results-of-union-vote/</link>
       <description>
@@ -41,11 +89,11 @@ The post [Results of Union Vote](https://blog.archive.org/2026/12/30/results-of-
         <p>Part of the motivation to migrate the Front Matter Blog was also to start a new dedicated blog for the Rogue Scholar science blog archive, which I have done on Monday <span class="citation" data-cites="fennerWelcomeRogueScholar2026">(<a href="#ref-fennerWelcomeRogueScholar2026" role="doc-biblioref">Fenner, 2026b</a>)</span>. Until now the Front Matter blog published regular updates about Rogue Scholar. Both blogs use the same publication workflow, but are otherwise separate.</p>
         <p>Migrating 650 blog posts published since 2007 turned out to be straightforward thanks to the archival PDF with attached HTML content and embedded schema.org metadata that Rogue Scholar generates for every blog post <span class="citation" data-cites="fennerRogueScholarHas2026a">(<a href="#ref-fennerRogueScholarHas2026a" role="doc-biblioref">Fenner, 2026a</a>)</span>.</p>
         <p>The Front Matter Blog now uses <a href="https://www.jsonfeed.org/" target="_blank" rel="noopener">JSON Feed</a> to publish its blog posts, and Rogue Scholar was already doing that for other blogs. JSON Feed can be extended with custom extensions, and I took advantage of work by Egon Willighagen <span class="citation" data-cites="willighagenRogueScholarKeeps2026">(<a href="#ref-willighagenRogueScholarKeeps2026" role="doc-biblioref">Willighagen, 2026</a>)</span> to provide custom metadata for references and funding, and added affiliation metadata in similar fashion.</p>
-        <p>The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library <span class="citation" data-cites="collectifZotero102026">(<a href="#ref-collectifZotero102026" role="doc-biblioref">Collectif, 2026</a>)</span>, and integrates them into the Hugo markdown file very similar to how Pandoc <a href="https://pandoc.org/demo/example33/8.20-citation-syntax.html" target="_blank" rel="noopener">does it</a>. Only that instead of requiring Pandoc, the blog uses a <a href="https://pkg.go.dev/github.com/front-matter/citeproc" target="_blank" rel="noopener">citeproc</a> Go library and <a href="https://pkg.go.dev/github.com/front-matter/goldmark-citeproc" target="_blank" rel="noopener">goldmark-citeproc</a> extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can&rsquo;t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 70% of blog posts now have references.</p>
+        <p>The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library <span class="citation" data-cites="collectifZotero102026">(<a href="#ref-collectifZotero102026" role="doc-biblioref">Collectif, 2026</a>)</span>, and integrates them into the Hugo markdown file very similar to how Pandoc <a href="https://pandoc.org/demo/example33/8.20-citation-syntax.html" target="_blank" rel="noopener">does it</a>. Only that instead of requiring Pandoc, the blog uses a <a href="https://pkg.go.dev/github.com/front-matter/citeproc" target="_blank" rel="noopener">citeproc</a> Go library and <a href="https://pkg.go.dev/github.com/front-matter/goldmark-citeproc" target="_blank" rel="noopener">goldmark-citeproc</a> extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can&rsquo;t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 75% of blog posts now have references.</p>
         <p>As part of the migration I added seven blog posts from my old blog (before I migrated to Nature Network), thankfully archived by the Internet Archive. This includes my very first scholarly blog post from May 1, 2007 about Papers <span class="citation" data-cites="fennerPapersITunesYour2007">(<a href="#ref-fennerPapersITunesYour2007" role="doc-biblioref">Fenner, 2007</a>)</span>.</p>
         <p>Finally, the blog uses the <a href="https://github.com/imfing/hextra" target="_blank" rel="noopener">Hextra</a> theme that uses my favorite CSS library, <a href="https://tailwindcss.com/" target="_blank" rel="noopener">Tailwind CSS</a>, and is built and deployed using <a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub Pages</a>. The above toolchain is all open source software and instead of GitHub could also use Gitlab or Codeberg for hosting.</p>
         <p>Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.</p>
-        <p><em>Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007.</em></p>
+        <p><em>Update December 31, 2026: added paragraph about archiving seven blog posts from my first blog published in 2007.</em></p>
         <h1 data-hextra-search-id="bibliography" class="unnumbered">References</h1><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
         <div id="ref-collectifZotero102026" class="csl-entry" role="listitem">Collectif. (2026, August 23). Zotero 10. <em>Front Matter</em>. <a href="https://doi.org/10.59350/95kwh-mbf64">https://doi.org/10.59350/95kwh-mbf64</a></div>
         <div id="ref-fennerPapersITunesYour2007" class="csl-entry" role="listitem">Fenner, M. (2007, May 1). Papers: iTunes for your Scientific Papers. <em>Front Matter</em>. <a href="https://doi.org/10.53731/yhebc-avy02">https://doi.org/10.53731/yhebc-avy02</a></div>
@@ -62,7 +110,7 @@ Migrating 650 blog posts published since 2007 turned out to be straightforward t
 
 The Front Matter Blog now uses [JSON Feed](https://www.jsonfeed.org/) to publish its blog posts, and Rogue Scholar was already doing that for other blogs. JSON Feed can be extended with custom extensions, and I took advantage of work by Egon Willighagen ( [Willighagen, 2026](#ref-willighagenRogueScholarKeeps2026)) to provide custom metadata for references and funding, and added affiliation metadata in similar fashion.
 
-The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library ( [Collectif, 2026](#ref-collectifZotero102026)), and integrates them into the Hugo markdown file very similar to how Pandoc [does it](https://pandoc.org/demo/example33/8.20-citation-syntax.html). Only that instead of requiring Pandoc, the blog uses a [citeproc](https://pkg.go.dev/github.com/front-matter/citeproc) Go library and [goldmark-citeproc](https://pkg.go.dev/github.com/front-matter/goldmark-citeproc) extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can’t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 70% of blog posts now have references.
+The main challenge, and a major motivation for the migration, was integration of references. I built a workflow that exports all references in CSL format from my local Zotero library ( [Collectif, 2026](#ref-collectifZotero102026)), and integrates them into the Hugo markdown file very similar to how Pandoc [does it](https://pandoc.org/demo/example33/8.20-citation-syntax.html). Only that instead of requiring Pandoc, the blog uses a [citeproc](https://pkg.go.dev/github.com/front-matter/citeproc) Go library and [goldmark-citeproc](https://pkg.go.dev/github.com/front-matter/goldmark-citeproc) extension to integrate citeproc with Hugo markdown. This currently requires a patched version of Hugo, as Hugo can’t load outside goldmark extensions. The new toolchain (Hugo, citeproc, goldmark-citeproc) is completely written in Go and has already allowed me to fix many outdated and broken references, and more than 75% of blog posts now have references.
 
 As part of the migration I added seven blog posts from my old blog (before I migrated to Nature Network), thankfully archived by the Internet Archive. This includes my very first scholarly blog post from May 1, 2007 about Papers ( [Fenner, 2007](#ref-fennerPapersITunesYour2007)).
 
@@ -70,7 +118,7 @@ Finally, the blog uses the [Hextra](https://github.com/imfing/hextra) theme that
 
 Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.
 
-_Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007._
+_Update December 31, 2026: added paragraph about archiving seven blog posts from my first blog published in 2007._
 
 # References
 
@@ -1551,259 +1599,6 @@ The Casablanca workshop demonstrated the value of making scholarly infrastructur
       <dc:creator>Nadia Boutaleb</dc:creator>
       <guid isPermaLink="false">cid://https://www.crossref.org/blog/d%C3%A9velopper-la-culture-des-m%C3%A9tadonn%C3%A9es-gr%C3%A2ce-%C3%A0-des-ateliers-sur-la-science-ouverte-au-maroc/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    </item>    <item>
-      <title>Rogue Scholar remaining challenges for 2027</title>
-      <link>https://blog.front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/</link>
-      <description>
-        <![CDATA[<p>Next week Rogue Scholar will have the <a href="https://doi.org/10.53731/eeget-tb780" rel="noreferrer">inaugural General Assembly</a> to become a German non-profit organization. Since its<a href="https://doi.org/10.53731/z9v2s-bh329" rel="noreferrer"> launch in April 2023</a>, Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of</p>]]>
-      </description>
-      <source:markdown>Next week Rogue Scholar will have the [inaugural General Assembly](https://doi.org/10.53731/eeget-tb780) to become a German non-profit organization. Since its [launch in April 2023](https://doi.org/10.53731/z9v2s-bh329), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of</source:markdown>
-      <dc:creator>Martin Fenner</dc:creator>
-      <guid isPermaLink="false">cid://6b1afc85aa63120001d136b8</guid>
-      <category>Rogue Scholar</category>
-      <pubDate>Thu, 10 Dec 2026 22:00:05 +0000</pubDate>
-    </item>    <item>
-      <title>Rogue Scholar remaining challenges for 2027</title>
-      <link>https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/</link>
-      <description>
-        <![CDATA[<p>Next week Rogue Scholar will have the inaugural General Assembly <span class="citation" data-cites="fennerDocumentsDecember162026">(<a href="#ref-fennerDocumentsDecember162026" role="doc-biblioref">Fenner, 2026c</a>)</span> to become a German non-profit organization. Since its launch in April 2023 <span class="citation" data-cites="fennerRogueScholarNow2023a">(<a href="#ref-fennerRogueScholarNow2023a" role="doc-biblioref">Fenner, 2023</a>)</span>, Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.</p>
-        <h2 data-hextra-search-id="doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure">DOI registration fees are higher than the combined costs for the rest of Rogue Scholar infrastructure<span class="hx:absolute hx:-mt-20" id="doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure"></span>
-        <a href="#doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>DOI registration is an important value proposition for Rogue Scholar, but the annual invoice for Crossref (more than 5000 € in 2026) is higher than the combined costs for renting servers with <a href="https://www.hetzner.com/" target="_blank" rel="noopener">Hetzner</a> (about 1200 €), hosting a Postgres database with <a href="https://www.ubicloud.com/" target="_blank" rel="noopener">Ubicloud</a> (about 1000 €), paying archiving services with the <a href="https://archive-it.org/" target="_blank" rel="noopener">Internet Archive</a> (about 700€), plus other auxillary services (email, DNS, etc.). This is mainly because Crossref DOI registration has fees per blog post whereas all the other fees are flat fees. Rogue Scholar has registered about 2500 blog posts each published in 2025 and 2026, but many more backfiles for a total of now 58K blog posts. This makes the one-time fee per blog post of less than 2 € reasonable, but becomes a challenge when Rogue Scholar continues to grow at this scale.</p>
-        <p>Starting January 2027 Crossref no longer charges <span class="citation" data-cites="ofieshFeeUpdateLowering2026">(<a href="#ref-ofieshFeeUpdateLowering2026" role="doc-biblioref">Ofiesh et al., 2026</a>)</span> for DOI registration of backfiles (content published more than two years ago), so this will address a big part of the problem. What would also help is a flat fee structure for reasonable numbers of DOIs per year, as DataCite has done <span class="citation" data-cites="buysNewMembershipModel2026">(<a href="#ref-buysNewMembershipModel2026" role="doc-biblioref">Buys, 2026</a>)</span> in April.</p>
-        <p><img src="https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/Bildschirmfoto-2026-12-10-um-22.48.33.png" alt="" loading="lazy" /></p>
-        <p>Finally, with changes made this month, Rogue Scholar is making it easier to register DOIs with external credentials (i.e. distributing the DOI registration fees), e.g. an API token that can easily be revoked in case of DataCite accounts, or allowing the Rogue Scholar Crossref account to register DOIs for other member DOI prefixes.</p>
-        <h2 data-hextra-search-id="automated-doi-string-generation-by-blogs">Automated DOI string generation by blogs<span class="hx:absolute hx:-mt-20" id="automated-doi-string-generation-by-blogs"></span>
-        <a href="#automated-doi-string-generation-by-blogs" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Rogue Scholar registered by Rogue Scholar use the DOI string generation mechanism built into the InvenioRDM repository platform, using base32-encoded random numbers <span class="citation" data-cites="fennerPersistentIdentifiersRandom2025">(<a href="#ref-fennerPersistentIdentifiersRandom2025" role="doc-biblioref">Fenner, 2025</a>)</span> with a checksum. For several reasons this is preferable to DOI strings with semantic information such as blog name or publication date, and many blogs participating in Rogue Scholar already use this format. This is relative easy to implement if your blogging platform is a static site generator such as Jekyll or Hugo, but more work if the blog is powered by a CMS, e.g. WordPress. Currently random DOI strings are generated by Rogue Scholar if the blog doesn&rsquo;t provide one, but then the blog has to fetch the DOI string from the Rogue Scholar website or API to display the DOI on the blog, requiring extra work. Terence Eden has implemented this random DOI string generation <span class="citation" data-cites="edenHowGetDOI2026">(<a href="#ref-edenHowGetDOI2026" role="doc-biblioref">Eden, 2026</a>)</span> for his WordPress blog, and I hope we can make this available to other WordPress blogs in 2027.</p>
-        <h2 data-hextra-search-id="author-metadata-are-the-biggest-challenge-for-blog-post-metadata">Author metadata are the biggest challenge for blog post metadata<span class="hx:absolute hx:-mt-20" id="author-metadata-are-the-biggest-challenge-for-blog-post-metadata"></span>
-        <a href="#author-metadata-are-the-biggest-challenge-for-blog-post-metadata" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>Metadata from RSS feeds work well in many cases, including properties such as publication dates that be challenging for other content types. But author names continue to raise problems, in particular multiple authors in WordPress blog posts. The reason is simple: in contrast to most other blogging platforms multiple authors in WordPress are only supported via plugins, e.g. <a href="https://wordpress.org/plugins/co-authors-plus/" target="_blank" rel="noopener">Co-Authors Plus</a>. This means extra work and may require a more expensive hosting plan if the blog is not self-hosted. The alternatives are unsatisfactory: using a generic group author name or putting multiple authors into a single author field.</p>
-        <p>This can only be fixed by the blog authors, but Rogue Scholar can raise the issue, and help with documentation how to configure Co-Authors Plus (or alternative plugins).</p>
-        <h2 data-hextra-search-id="what-blogs-should-be-archived-in-rogue-scholar">What blogs should be archived in Rogue Scholar<span class="hx:absolute hx:-mt-20" id="what-blogs-should-be-archived-in-rogue-scholar"></span>
-        <a href="#what-blogs-should-be-archived-in-rogue-scholar" class="subheading-anchor" aria-label="Permalink for this section"></a></h2><p>The initial focus in Rogue Scholar was to make the registration of scholarly blogs easy, and allow all blogging platforms and scholarly subject areas, in contrast to for example <a href="https://en.hypotheses.org/" target="_blank" rel="noopener">Hypotheses</a> which focusses on the humanities and social sciences. These broad inclusion criteria can make it hard to decide which submitted blogs should be included. One step to address this challenge was the start of the Rogue Scholar Editorial Board <span class="citation" data-cites="fennerRogueScholarLaunching2026a">(<a href="#ref-fennerRogueScholarLaunching2026a" role="doc-biblioref">Fenner, 2026a</a>)</span> in September. It is too early to say whether this Editorial Board with currently five members makes adding new blogs to Rogue Scholar more structured and faster. As part of the Editorial Board work we learn from the experience and for example develop better criteria for the kinds of science blogs we are looking for. As part of this work I attempted in October to define content categories <span class="citation" data-cites="fennerWhatContentCategories2026a">(<a href="#ref-fennerWhatContentCategories2026a" role="doc-biblioref">Fenner, 2026b</a>)</span> for science blogs.</p>
-        <p>In the General Assembly next Wednesday I will describe these four challenges in more detail. We will also have a brainstorming session to collect other challenges, and prioritize the work to address them.</p>
-        <p>Please reach out via <a href="https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA" target="_blank" rel="noopener">Slack</a>, <a href="mailto:info@rogue-scholar.org">email</a>, <a href="https://wisskomm.social/@rogue_scholar" target="_blank" rel="noopener">Mastodon</a>, or <a href="https://bsky.app/profile/rogue-scholar.bsky.social" target="_blank" rel="noopener">Bluesky</a> if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT <a href="https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ" target="_blank" rel="noopener">here</a>.</p>
-        <h1 data-hextra-search-id="bibliography" class="unnumbered">References</h1><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
-        <div id="ref-buysNewMembershipModel2026" class="csl-entry" role="listitem">Buys, M. (2026). <em>A New Membership Model for a More Equitable DataCite</em> [Text/html]. <a href="https://doi.org/10.5438/GC07-AH64">https://doi.org/10.5438/GC07-AH64</a></div>
-        <div id="ref-edenHowGetDOI2026" class="csl-entry" role="listitem">Eden, T. (2026, September 16). How to get a DOI for your blog posts. <em>Front Matter</em>. <a href="https://doi.org/10.59350/5ck9b-kjv69">https://doi.org/10.59350/5ck9b-kjv69</a></div>
-        <div id="ref-fennerRogueScholarNow2023a" class="csl-entry" role="listitem">Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. <em>Front Matter</em>. <a href="https://doi.org/10.53731/z9v2s-bh329">https://doi.org/10.53731/z9v2s-bh329</a></div>
-        <div id="ref-fennerPersistentIdentifiersRandom2025" class="csl-entry" role="listitem">Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. <em>Front Matter</em>. <a href="https://doi.org/10.53731/6kfyy-nq280">https://doi.org/10.53731/6kfyy-nq280</a></div>
-        <div id="ref-fennerRogueScholarLaunching2026a" class="csl-entry" role="listitem">Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. <em>Front Matter</em>. <a href="https://doi.org/10.53731/wtf9v-y0n52">https://doi.org/10.53731/wtf9v-y0n52</a></div>
-        <div id="ref-fennerWhatContentCategories2026a" class="csl-entry" role="listitem">Fenner, M. (2026b, October 19). What content categories are used in science blogs? <em>Front Matter</em>. <a href="https://doi.org/10.53731/zvzh7-e8v51">https://doi.org/10.53731/zvzh7-e8v51</a></div>
-        <div id="ref-fennerDocumentsDecember162026" class="csl-entry" role="listitem">Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. <em>Front Matter</em>. <a href="https://doi.org/10.53731/eeget-tb780">https://doi.org/10.53731/eeget-tb780</a></div>
-        <div id="ref-ofieshFeeUpdateLowering2026" class="csl-entry" role="listitem">Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., &amp; Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. <em>Front Matter</em>. <a href="https://doi.org/10.64000/nvft4-n6x02">https://doi.org/10.64000/nvft4-n6x02</a></div>
-        </div>]]>
-      </description>
-      <source:markdown>Next week Rogue Scholar will have the inaugural General Assembly ( [Fenner, 2026c](#ref-fennerDocumentsDecember162026)) to become a German non-profit organization. Since its launch in April 2023 ( [Fenner, 2023](#ref-fennerRogueScholarNow2023a)), Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
-
-## DOI registration fees are higher than the combined costs for the rest of Rogue Scholar infrastructure [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#doi-registration-fees-are-higher-than-the-combined-costs-for-the-rest-of-rogue-scholar-infrastructure)
-
-DOI registration is an important value proposition for Rogue Scholar, but the annual invoice for Crossref (more than 5000 € in 2026) is higher than the combined costs for renting servers with [Hetzner](https://www.hetzner.com/) (about 1200 €), hosting a Postgres database with [Ubicloud](https://www.ubicloud.com/) (about 1000 €), paying archiving services with the [Internet Archive](https://archive-it.org/) (about 700€), plus other auxillary services (email, DNS, etc.). This is mainly because Crossref DOI registration has fees per blog post whereas all the other fees are flat fees. Rogue Scholar has registered about 2500 blog posts each published in 2025 and 2026, but many more backfiles for a total of now 58K blog posts. This makes the one-time fee per blog post of less than 2 € reasonable, but becomes a challenge when Rogue Scholar continues to grow at this scale.
-
-Starting January 2027 Crossref no longer charges ( [Ofiesh et al., 2026](#ref-ofieshFeeUpdateLowering2026)) for DOI registration of backfiles (content published more than two years ago), so this will address a big part of the problem. What would also help is a flat fee structure for reasonable numbers of DOIs per year, as DataCite has done ( [Buys, 2026](#ref-buysNewMembershipModel2026)) in April.
-
-![](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/Bildschirmfoto-2026-12-10-um-22.48.33.png)
-
-Finally, with changes made this month, Rogue Scholar is making it easier to register DOIs with external credentials (i.e. distributing the DOI registration fees), e.g. an API token that can easily be revoked in case of DataCite accounts, or allowing the Rogue Scholar Crossref account to register DOIs for other member DOI prefixes.
-
-## Automated DOI string generation by blogs [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#automated-doi-string-generation-by-blogs)
-
-Rogue Scholar registered by Rogue Scholar use the DOI string generation mechanism built into the InvenioRDM repository platform, using base32-encoded random numbers ( [Fenner, 2025](#ref-fennerPersistentIdentifiersRandom2025)) with a checksum. For several reasons this is preferable to DOI strings with semantic information such as blog name or publication date, and many blogs participating in Rogue Scholar already use this format. This is relative easy to implement if your blogging platform is a static site generator such as Jekyll or Hugo, but more work if the blog is powered by a CMS, e.g. WordPress. Currently random DOI strings are generated by Rogue Scholar if the blog doesn’t provide one, but then the blog has to fetch the DOI string from the Rogue Scholar website or API to display the DOI on the blog, requiring extra work. Terence Eden has implemented this random DOI string generation ( [Eden, 2026](#ref-edenHowGetDOI2026)) for his WordPress blog, and I hope we can make this available to other WordPress blogs in 2027.
-
-## Author metadata are the biggest challenge for blog post metadata [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#author-metadata-are-the-biggest-challenge-for-blog-post-metadata)
-
-Metadata from RSS feeds work well in many cases, including properties such as publication dates that be challenging for other content types. But author names continue to raise problems, in particular multiple authors in WordPress blog posts. The reason is simple: in contrast to most other blogging platforms multiple authors in WordPress are only supported via plugins, e.g. [Co-Authors Plus](https://wordpress.org/plugins/co-authors-plus/). This means extra work and may require a more expensive hosting plan if the blog is not self-hosted. The alternatives are unsatisfactory: using a generic group author name or putting multiple authors into a single author field.
-
-This can only be fixed by the blog authors, but Rogue Scholar can raise the issue, and help with documentation how to configure Co-Authors Plus (or alternative plugins).
-
-## What blogs should be archived in Rogue Scholar [Permalink for this section](https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/%5C#what-blogs-should-be-archived-in-rogue-scholar)
-
-The initial focus in Rogue Scholar was to make the registration of scholarly blogs easy, and allow all blogging platforms and scholarly subject areas, in contrast to for example [Hypotheses](https://en.hypotheses.org/) which focusses on the humanities and social sciences. These broad inclusion criteria can make it hard to decide which submitted blogs should be included. One step to address this challenge was the start of the Rogue Scholar Editorial Board ( [Fenner, 2026a](#ref-fennerRogueScholarLaunching2026a)) in September. It is too early to say whether this Editorial Board with currently five members makes adding new blogs to Rogue Scholar more structured and faster. As part of the Editorial Board work we learn from the experience and for example develop better criteria for the kinds of science blogs we are looking for. As part of this work I attempted in October to define content categories ( [Fenner, 2026b](#ref-fennerWhatContentCategories2026a)) for science blogs.
-
-In the General Assembly next Wednesday I will describe these four challenges in more detail. We will also have a brainstorming session to collect other challenges, and prioritize the work to address them.
-
-Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions or comments about the challenges still ahead for Rogue Scholar. Or register for virtual or in person attendence of the General Assembly Wednesday December 16 from 9 AM to 3 PM GMT [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ).
-
-# References
-
-Buys, M. (2026). _A New Membership Model for a More Equitable DataCite_ \[Text/html\]. [https://doi.org/10.5438/GC07-AH64](https://doi.org/10.5438/GC07-AH64)
-
-Eden, T. (2026, September 16). How to get a DOI for your blog posts. _Front Matter_. [https://doi.org/10.59350/5ck9b-kjv69](https://doi.org/10.59350/5ck9b-kjv69)
-
-Fenner, M. (2023, April 4). The Rogue Scholar is now open for business. _Front Matter_. [https://doi.org/10.53731/z9v2s-bh329](https://doi.org/10.53731/z9v2s-bh329)
-
-Fenner, M. (2025, January 16). Persistent identifiers, random strings, and checksums. _Front Matter_. [https://doi.org/10.53731/6kfyy-nq280](https://doi.org/10.53731/6kfyy-nq280)
-
-Fenner, M. (2026a, September 22). Rogue Scholar is launching an Editorial Board. _Front Matter_. [https://doi.org/10.53731/wtf9v-y0n52](https://doi.org/10.53731/wtf9v-y0n52)
-
-Fenner, M. (2026b, October 19). What content categories are used in science blogs? _Front Matter_. [https://doi.org/10.53731/zvzh7-e8v51](https://doi.org/10.53731/zvzh7-e8v51)
-
-Fenner, M. (2026c, December 2). Documents for the December 16 Rogue Scholar General Assembly. _Front Matter_. [https://doi.org/10.53731/eeget-tb780](https://doi.org/10.53731/eeget-tb780)
-
-Ofiesh, L., Hendricks, G., McFall, R., Bartell, A., Pentz, E., &#38; Korzec, K. (2026, August 13). Fee update: lowering and removing DOI registration fees in January 2027. _Front Matter_. [https://doi.org/10.64000/nvft4-n6x02](https://doi.org/10.64000/nvft4-n6x02)</source:markdown>
-      <guid isPermaLink="false">cid://https://front-matter.de/posts/rogue-scholar-remaining-challenges-for-2027/</guid>
-      <pubDate>Thu, 10 Dec 2026 22:00:05 +0000</pubDate>
-    </item>    <item>
-      <title>An Alternative Pathway to a Four-Year Credential</title>
-      <link>https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/</link>
-      <description>
-        <![CDATA[<p>As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. [&#8230;]</p>
-        <p>The post <a href="https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/">An Alternative Pathway to a Four-Year Credential</a> appeared first on <a href="https://sr.ithaka.org">Ithaka S+R</a>.</p>]]>
-      </description>
-      <source:markdown>As higher education evolves to meet changing student needs, workforce demands, and economic realities, states have an opportunity to rethink traditional pathways to postsecondary success. By pursuing innovative strategies and policies that aim to expand access, increase affordability, support degree completion, and strengthen workforce connections, states can build more responsive and sustainable higher education systems. \[…\]
-
-The post [An Alternative Pathway to a Four-Year Credential](https://sr.ithaka.org/blog/an-alternative-pathway-to-a-four-year-credential/) appeared first on [Ithaka S+R](https://sr.ithaka.org).</source:markdown>
-      <guid isPermaLink="false">cid://https://sr.ithaka.org/?p=327312</guid>
-      <category>Access to higher education</category>
-      <category>Student outcomes</category>
-      <category>Workforce development</category>
-      <category>Community colleges</category>
-      <category>Policy</category>
-      <pubDate>Thu, 10 Dec 2026 14:44:52 +0000</pubDate>
-    </item>    <item>
-      <title>Now Available on loc.gov: By the People Comprehensive Transcription Data Package</title>
-      <link>https://blogs.loc.gov/thesignal/2026/12/comprehensive-dataset/</link>
-      <description>
-        <![CDATA[Did you know that the 'By the People' crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!]]>
-      </description>
-      <source:markdown>Did you know that the &#39;By the People&#39; crowdsourced transcription program (crowd.loc.gov) also publishes datasets? Starting this year, we also publish a dataset of datasets, which combines 400,000 transcriptions of Library of Congress digital collections into one single, downloadable file. Click through to learn more!</source:markdown>
-      <dc:creator>Carlyn Osborn</dc:creator>
-      <guid isPermaLink="false">cid://https://blogs.loc.gov/thesignal/?p=38879</guid>
-      <category>By the People Transcription Program</category>
-      <category>Guest Posts</category>
-      <pubDate>Thu, 10 Dec 2026 14:40:03 +0000</pubDate>
-    </item>    <item>
-      <title>FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem</title>
-      <link>https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/</link>
-      <description>
-        <![CDATA[<p>Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. <span class="ellipsis">&#8230;</span> <span class="more-link-wrap"><a href="https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/" class="more-link"><span>Read More &#8594;</span></a></span></p>
-        <p>The post <a href="https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/">FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem</a> first appeared on <a href="https://blog.scielo.org/en">SciELO in Perspective</a>.</p>]]>
-      </description>
-      <source:markdown>Carmino de Souza and Niels Olsen discuss key aspects of the Publishing Ecosystem, particularly Brazilian journals, and the commitments of organizations to provide meaningful support for Brazilian scientific journals. …[Read More →](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/)
-
-The post [FAPESP’s Role in the Brazilian Scientific Publishing Ecosystem](https://blog.scielo.org/en/2026/12/10/fapesps-role-in-the-brazilian-scientific-publishing-ecosystem/) first appeared on [SciELO in Perspective](https://blog.scielo.org/en).</source:markdown>
-      <dc:creator>Carmino de Souza e Niels Olsen Saraiva Câmara</dc:creator>
-      <guid isPermaLink="false">cid://https://blog.scielo.org/en/?p=6055</guid>
-      <category>Analysis</category>
-      <category>SciELO Program</category>
-      <category>Science Communication</category>
-      <pubDate>Thu, 10 Dec 2026 14:00:49 +0000</pubDate>
-    </item>    <item>
-      <title>Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite</title>
-      <link>https://aarontay.substack.com/p/not-all-academic-search-mcp-servers</link>
-      <description>
-        <![CDATA[A technical comparison and preliminary retrieval experiment with three academic search MCP servers.]]>
-      </description>
-      <source:markdown>A technical comparison and preliminary retrieval experiment with three academic search MCP servers.</source:markdown>
-      <dc:creator>Aaron Tay</dc:creator>
-      <enclosure url="https://substackcdn.com/image/fetch/$s_!SQGP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3394a1f1-f2e8-4331-92e1-9a66d3d12567_2496x1662.webp" length="0" type="image/jpeg" />
-      <guid isPermaLink="false">cid://https://aarontay.substack.com/p/not-all-academic-search-mcp-servers</guid>
-      <pubDate>Thu, 10 Dec 2026 11:14:26 +0000</pubDate>
-    </item>    <item>
-      <title>The Future of Scholarly Publishing — SSP Pulse Check Report</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/</link>
-      <description>
-        <![CDATA[<p>SSP's latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.</p>
-        <p>The post <a href="https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/">The Future of Scholarly Publishing — SSP Pulse Check Report</a> appeared first on <a href="https://scholarlykitchen.sspnet.org">The Scholarly Kitchen</a>.</p>]]>
-      </description>
-      <source:markdown>SSP&#39;s latest Pulse Check Report signals an evolution in the perceived value proposition of scholarly publishing, with greater emphasis on the validation, stewardship, organization, and curation of scholarly information alongside its dissemination.
-
-The post [The Future of Scholarly Publishing — SSP Pulse Check Report](https://scholarlykitchen.sspnet.org/2026/12/10/the-future-of-scholarly-publishing-ssp-pulse-check-report/) appeared first on [The Scholarly Kitchen](https://scholarlykitchen.sspnet.org).</source:markdown>
-      <dc:creator>Melanie Dolechek</dc:creator>
-      <guid isPermaLink="false">cid://https://scholarlykitchen.sspnet.org/?p=63516</guid>
-      <category>Artificial Intelligence</category>
-      <category>Controversial Topics</category>
-      <category>Organizational Management</category>
-      <category>Reading</category>
-      <category>Social Role</category>
-      <category>Society for Scholarly Publishing</category>
-      <category>Technology</category>
-      <category>World of Tomorrow</category>
-      <category>2026 economic analysis</category>
-      <category>economic outlook</category>
-      <category>economic resilience</category>
-      <category>SSP Pulse Check Survey Report</category>
-      <pubDate>Thu, 10 Dec 2026 10:30:22 +0000</pubDate>
-    </item>    <item>
-      <title>November 2026 board meeting summary</title>
-      <link>https://www.crossref.org/blog/november-2026-board-meeting-summary/</link>
-      <description>
-        <![CDATA[<p>We&rsquo;re providing a summary of the board&rsquo;s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.</p>
-        <p>The <a href="https://www.crossref.org/board-and-governance#motions">resolutions are available</a> on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.</p>
-        <h2 id="board-business">Board business</h2>
-        <h3 id="november-board-meeting-agenda">November board meeting agenda</h3>
-        <p>The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.</p>
-        <h3 id="july-board-minutes">July board minutes</h3>
-        <p>The board voted unanimously to approve the minutes of the July 2026 board meeting.</p>
-        <h3 id="recapping-the-recent-board-election">Recapping the recent board election</h3>
-        <p>This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.</p>
-        <p>We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.</p>
-        <h2 id="2026-in-review">2026 in review</h2>
-        <p>Ed Pentz provided a review of the <a href="https://doi.org/10.64000/5g8bf-zfy62" target="_blank">progress made in 2026</a>. We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the <a href="https://doi.org/10.64000/xv7gs-dsx34" target="_blank">Principles of Open Scholarly Infrastructure</a>. Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.</p>
-        <h2 id="financial-report--annual-budget">Financial report &amp; annual budget</h2>
-        <p>Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.</p>
-        <p>Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited <a href="https://doi.org/10.64000/enn8e-31771" target="_blank">system redesign project</a> the board previously approved in July.</p>
-        <p>The board voted unanimously to approve the 2027 budget.</p>
-        <h2 id="nominating-committee-review-and-remit">Nominating Committee review and remit</h2>
-        <p>Each year in November, the board reviews the recommendations from the <a href="https://www.crossref.org/committees/nominating">Nominating Committee</a> in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.</p>
-        <p>The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.</p>
-        <h2 id="member-practices">Member practices</h2>
-        <p>The board reviewed a <a href="https://doi.org/10.64000/1y3ve-3pw05" target="_blank">set of recommended member practices</a> developed through extensive consultation with the community and a dedicated ad-hoc <a href="https://www.crossref.org/working-groups/member-practices/">working group</a>. The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.</p>
-        <h2 id="any-other-business--executive-session">Any other business &amp; executive session</h2>
-        <p>We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.</p>
-        <p>There being no other business, the meeting was adjourned.</p>
-        <p>Please see the <a href="https://www.crossref.org/board-and-governance/#motions">formal motions</a> from the meeting.</p>]]>
-      </description>
-      <source:markdown>We’re providing a summary of the board’s November 2026 meeting. The November board meeting is the last scheduled meeting of the year. We use it to resolve remaining board items planned for the year and prepare for the work of the upcoming board year. We also review the year’s financial performance and the following year’s budget.
-
-The [resolutions are available](https://www.crossref.org/board-and-governance#motions) on the dedicated section of our website, which also lists the members of the Board and offers further information about our governance.
-
-## Board business
-
-### November board meeting agenda
-
-The board voted unanimously to approve the agenda for the November 2026 meeting. The board then voted to approve the consent agenda, which includes a package of routine board business items.
-
-### July board minutes
-
-The board voted unanimously to approve the minutes of the July 2026 board meeting.
-
-### Recapping the recent board election
-
-This would be the last meeting for board members Ashley Towne of University of Chicago Press, Kihong Kim of Korean Council of Science Editors, Ivan Suazo of Universidad Autónoma de Chile, and Wendy Patterson of Beilstein-Institut. We thanked them for their service on the board.
-
-We look forward to welcoming to the board incoming members Bernard Bizimana of HEC Montréal, Cheol-Heui Yun of Korean Council Of Science Editors (KCSE), Pinar Dündar of The Scientific And Technological Research Council Of Turkey, Mochammad Tanzil Multazam of Universitas Muhammadiyah Sidoarjo; as well as returning board members renewed for another term, Marin Dacos of OpenEdition and the French Ministry, Vincas Grigas of Vilnius University, and James Phillpotts of Oxford University Press.
-
-## 2026 in review
-
-Ed Pentz provided a review of the [progress made in 2026](https://doi.org/10.64000/5g8bf-zfy62). We discussed investments Crossref has made in community initiatives. Ed then reviewed our progress towards fulfilling the [Principles of Open Scholarly Infrastructure](https://doi.org/10.64000/xv7gs-dsx34). Looking forward to 2027, we discussed an evolution of our strategic plan and positioning.
-
-## Financial report &#38; annual budget
-
-Lucy Ofiesh reviewed our 2026 financial performance. Crossref remains in a healthy financial position with steady growth in membership, Content Registration, and Similarity Check usage.
-
-Lucy then presented the draft 2027 budget. The budget would increase our operations to $15 million in operating costs and an additional $2 million in spending of cash reserves for the time limited [system redesign project](https://doi.org/10.64000/enn8e-31771) the board previously approved in July.
-
-The board voted unanimously to approve the 2027 budget.
-
-## Nominating Committee review and remit
-
-Each year in November, the board reviews the recommendations from the [Nominating Committee](https://www.crossref.org/committees/nominating) in order to plan for the incoming committee’s work for the following year. Nick Lindsay of MIT Press presented the committee’s findings. We had received 55 applications for seven board seats this year, with candidates from 29 countries. We added additional elements to the applications this year that the committee liked, and recommended future committees continue to use.
-
-The board reviewed the seats up for election in 2027, and unanimously approved a remit for the 2027 Nominating Committee to build a diverse slate of candidates for four available seats next year.
-
-## Member practices
-
-The board reviewed a [set of recommended member practices](https://doi.org/10.64000/1y3ve-3pw05) developed through extensive consultation with the community and a dedicated ad-hoc [working group](https://www.crossref.org/working-groups/member-practices/). The practices would be a part of the membership terms for eligibility in Crossref. The board discussed the practices in detail first in breakout groups and then together as a full group. Each breakout group recommended adoption of the practices. The board then voted unanimously to adopt the member practices as part of the terms of membership in Crossref. They will be pubished formally in the new year.
-
-## Any other business &#38; executive session
-
-We closed the meeting after asking if there was any other business board members wished to raise. We summarised the decisions and actions from the meeting. The board then went into Executive Session to discuss any closed issues.
-
-There being no other business, the meeting was adjourned.
-
-Please see the [formal motions](https://www.crossref.org/board-and-governance/#motions) from the meeting.</source:markdown>
-      <dc:creator>Lucy Ofiesh</dc:creator>
-      <guid isPermaLink="false">cid://https://www.crossref.org/blog/november-2026-board-meeting-summary/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
